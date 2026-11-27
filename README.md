@@ -116,6 +116,16 @@ D:\HikingMCP\.venv\Scripts\hiking-web.exe
 - 「申請須知與費用」按鈕會列出該單位的登山須知、申辦規定、收費基準、緊急聯絡資訊等官方頁面。
 - 每月 20 日以後預設顯示下個月（月底時本月通常已截止申請）。
 
+## 部署到 Render：用 Docker 映像檔（不需要 Render 存取 GitHub）
+
+1. 在 Docker Hub 建立私人儲存庫 `hiking-web`，並在 Account settings → Personal access tokens 建立權杖（Read & Write）。
+2. 在 GitHub 儲存庫 Settings → Secrets and variables → Actions 新增 `DOCKERHUB_USERNAME`、`DOCKERHUB_TOKEN`。
+3. 推送到 `main`（或在 Actions 頁手動 Run workflow）：`.github/workflows/docker-image.yml` 會先跑全部離線測試，通過後建置映像檔、推到 Docker Hub，再拉下來實際跑一次確認 `/healthz`、CSP 與公開模式。
+4. Render → New → Web Service → Existing Image：填 `docker.io/<帳號>/hiking-web:latest`；私人映像檔要在 Render 新增 Docker Hub 憑證（帳號＋權杖）。方案選 Free、區域選 Singapore、Health Check Path 填 `/healthz`。
+5. 之後更新：推送到 `main` 讓 Actions 重建，再到 Render 按 Manual Deploy（或設定 Deploy Hook）。
+
+映像檔已內建公開模式的環境變數（`HIKING_PUBLIC=1`、`HIKING_TRUST_PROXY=1`、`HIKING_DATA_DIR=/tmp/hikingmcp`），以非 root 使用者執行。
+
 ## 部署到 Render（公開版）
 
 `render.yaml` 已設定好（免費方案、新加坡機房、健康檢查 `/healthz`）。公開版和本機版的差別：

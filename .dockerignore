@@ -1,0 +1,19 @@
+# 只需要 pyproject.toml、README.md、src/；其他一律不進映像檔
+.git
+.github
+.gitignore
+.venv
+.claude
+.spec-workflow
+.pytest_cache
+**/__pycache__
+**/*.egg-info
+.env
+.env.*
+tests
+docs
+scripts
+render.yaml
+Dockerfile
+.dockerignore
+*.log

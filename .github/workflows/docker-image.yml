@@ -1,0 +1,89 @@
+# 測試通過後，建置山屋缺額網頁（公開版）的映像檔並推到 Docker Hub，供 Render「Deploy an existing image」使用。
+#
+# 需要在 GitHub 儲存庫 Settings → Secrets and variables → Actions 設定：
+#   DOCKERHUB_USERNAME  你的 Docker Hub 帳號名稱
+#   DOCKERHUB_TOKEN     Docker Hub 的存取權杖（Account settings → Personal access tokens，權限選 Read & Write）
+# 映像檔：<DOCKERHUB_USERNAME>/hiking-web:latest 與 :sha-<commit>
+
+name: docker-image
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docker-image
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HIKING_NO_DISK_CACHE: "1"
+      HIKING_NO_WATCH_LOOP: "1"
+      HIKING_NO_TOAST: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 安裝套件
+        run: pip install -e ".[dev]" pytest-playwright
+      - name: 安裝 Playwright 瀏覽器
+        run: python -m playwright install --with-deps chromium
+      - name: 離線測試（含 Playwright 網頁測試）
+        run: |
+          export HIKING_DATA_DIR="$RUNNER_TEMP/data"
+          export HIKING_PROGRESS_FILE="$RUNNER_TEMP/progress.json"
+          export HIKING_WATCH_FILE="$RUNNER_TEMP/watches.json"
+          python -m pytest -q -p no:cacheprovider -W ignore::pytest.PytestRemovedIn10Warning
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 檢查 Secrets
+        env:
+          U: ${{ secrets.DOCKERHUB_USERNAME }}
+          T: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [ -z "$U" ] || [ -z "$T" ]; then
+            echo "::error::請先在儲存庫 Settings → Secrets → Actions 設定 DOCKERHUB_USERNAME 與 DOCKERHUB_TOKEN"
+            exit 1
+          fi
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - name: 建置並推送
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: true
+          provenance: false
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/hiking-web:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/hiking-web:sha-${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: 冒煙測試：拉下映像檔跑起來看 /healthz
+        run: |
+          docker run -d --name web -p 10000:10000 "${{ secrets.DOCKERHUB_USERNAME }}/hiking-web:sha-${{ github.sha }}"
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:10000/healthz; then echo; break; fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:10000/healthz | grep -q '"public":true'
+          curl -fsSI http://127.0.0.1:10000/ | grep -qi 'content-security-policy'
+          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:10000/api/watches)" = "404"
+          docker rm -f web
