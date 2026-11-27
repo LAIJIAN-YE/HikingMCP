@@ -355,6 +355,25 @@
   .storeline { display: block; width: 100%; font-size: 12.5px; color: var(--muted); }
   .text-btn.food { padding: 2px 10px; font-size: 13px; }
   .sheet-body .back { margin: 8px 0 0; }
+  /* 行程規劃 */
+  .planwrap { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 18px; align-items: start; }
+  .plancfg { display: grid; gap: 10px; border: 1px solid var(--line); border-radius: 12px; padding: 14px; background: var(--paper); }
+  .plancfg label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+  .plancfg select, .plancfg input { width: 100%; }
+  .plvia { margin: 4px 0; padding-left: 1.4em; display: grid; gap: 4px; font-size: 13.5px; }
+  .plvia li span { margin-right: 6px; }
+  .mini { border: 1px solid var(--line); background: var(--paper); border-radius: 6px; padding: 0 6px; cursor: pointer; margin-left: 2px; }
+  .pladd { display: flex !important; grid-template-columns: none; gap: 6px; align-items: center; }
+  .text-btn.primary { background: var(--plenty); color: var(--on-plenty); border-color: var(--plenty); font-weight: 700; }
+  .planmap { height: 320px; }
+  .plt input.plrest { width: 4.5em; }
+  .plt .dayrow th { background: var(--paper-2); text-align: left; font-size: 13.5px; color: var(--ink); }
+  .pltxt { width: 100%; font: 13px/1.5 ui-monospace, Consolas, monospace; margin-top: 8px; }
+  .planres, .plancfg { min-width: 0; }
+  .plt td:first-child { min-width: 0; width: 2em; }
+  .plt td:nth-child(2) { min-width: 9em; }
+  @media (max-width: 760px) { .planwrap { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .gstats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gstats dd { font-size: 17px; } }
   /* GPX 估時 */
   .drop { border: 2px dashed var(--line); border-radius: 12px; padding: 22px 16px; text-align: center; background: var(--paper-2); }
   .drop.over { border-color: var(--lake); }
@@ -457,6 +476,7 @@
       <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋名額</button>
       <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="viewBaiyue">百岳路線</button>
       <button role="tab" id="tabTrails" data-view="trails" aria-selected="false" aria-controls="viewTrails" data-i18n="viewTrails">郊山步道</button>
+      <button role="tab" id="tabPlan" data-view="plan" aria-selected="false" aria-controls="viewPlan" data-i18n="viewPlan">行程規劃</button>
       <button role="tab" id="tabGpx" data-view="gpx" aria-selected="false" aria-controls="viewGpx" data-i18n="viewGpx">GPX 估時</button>
       <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
       <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
@@ -476,6 +496,7 @@
     <button class="park" data-park="林業署" aria-pressed="false"></button>
   </nav>
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
+  <div class="bigtitle" id="planTitle" hidden><span data-i18n="planTitle">百岳行程規劃</span><small data-i18n="planSub">排山頭、選過夜點、切天數，算出每天要走多久</small></div>
   <div class="bigtitle" id="gpxTitle" hidden><span data-i18n="gpxTitle">要爬多久？</span><small data-i18n="gpxSub">上傳 GPX（自己或別人的紀錄都可以），用公開公式估算行程時間，並算出你的速度</small></div>
   <div class="bigtitle" id="trailsTitle" hidden><span data-i18n="trailsTitle">郊山與步道</span><small data-i18n="trailsSub">小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請</small></div>
   <div class="mine-head" id="mineTitle" hidden>
@@ -599,6 +620,34 @@
       <p class="fine" data-i18n="calibHint">填一條你知道參考時間的路線（例如自己地圖上的時間）：會用 DIN 公式算出你的速度係數並套用到全站。數字只存在你的瀏覽器，不會上傳。</p>
     </form>
     <p class="note" data-i18n="gpxNote">時間用公開的 DIN 33466 健行時間公式：水平每小時 4 公里、上升每小時 300 公尺、下降每小時 500 公尺，總時間 = 較大者 ＋ 較小者的一半，不含休息。另附 Tobler 健行函數的結果對照。GPX 有時間戳記時，會算出實際移動時間（扣掉停留），實際 ÷ 公式 就是速度係數；設成你的係數後，百岳、小百岳每條路線的時間都會依你的速度換算。上河時間是上河文化的實測著作，這裡不使用也不推算。</p>
+  </section>
+
+  <!-- 行程規劃 -->
+  <section id="viewPlan" role="tabpanel" aria-labelledby="tabPlan" hidden>
+    <div class="planwrap">
+      <div class="plancfg">
+        <label><span data-i18n="plGroup">主路線</span><select id="plGroup" class="area"></select></label>
+        <label><span data-i18n="plTpl">行程模板</span><select id="plTpl" class="area"></select></label>
+        <label><span data-i18n="plStart">起點</span><select id="plStart" class="area"></select></label>
+        <label><span data-i18n="plEnd">終點</span><select id="plEnd" class="area"></select></label>
+        <div><span data-i18n="plVia">途經（依序）</span><ol id="plVia" class="plvia"></ol>
+          <label class="pladd"><select id="plAdd" class="area"></select><button type="button" class="text-btn" id="plAddBtn" data-i18n="plAddBtn">加入</button></label></div>
+        <label><span data-i18n="plDep">第 1 天出發</span><input type="time" id="plDep" value="06:00"></label>
+        <label><span data-i18n="paceLabel">我的速度係數</span><input type="number" id="plPace" min="0.4" max="2.5" step="0.05" value="1"></label>
+        <button class="text-btn primary" id="plGo" data-i18n="plGo">計算行程</button>
+      </div>
+      <div class="planres">
+        <dl class="gstats" id="plStats"></dl>
+        <div class="foodmap planmap" id="plMap" hidden></div>
+        <div id="plTable"></div>
+        <div class="linkrow" id="plExport" hidden>
+          <button class="text-btn" id="plGpx" data-i18n="plGpx">下載 GPX</button>
+          <button class="text-btn" id="plTxt" data-i18n="plTxt">產生 TXT</button>
+        </div>
+        <textarea id="plTxtOut" class="pltxt" rows="6" readonly hidden></textarea>
+        <p class="note" data-i18n="plNote">選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。</p>
+      </div>
+    </div>
   </section>
 
   <!-- 我的百岳 -->
@@ -904,6 +953,30 @@
   // 入園前幾天就截止申請，月底時本月幾乎沒有可申請的日子，所以 20 日以後預設看下個月
   const start = today.getDate() > 20 ? new Date(today.getFullYear(), today.getMonth() + 1, 1) : today;
   Object.assign(STR.zh, {
+    viewPlan: "行程規劃", planTitle: "百岳行程規劃", planSub: "排山頭、選過夜點、切天數，算出每天要走多久",
+    plGroup: "主路線", plTpl: "行程模板", plTplNone: "自訂（不套用模板）", plTplSingle: (p) => `${p} 單攻來回`,
+    plStart: "起點", plEnd: "終點", plVia: "途經（依序）", plAdd: "選一個山頭或山屋", plAddBtn: "加入", plDep: "第 1 天出發",
+    plGo: "計算行程", plGpx: "下載 GPX", plTxt: "產生 TXT", plUp: "上移", plDown: "下移", plDel: "移除",
+    plNote: "選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。",
+    plLoading: "讀取路網中…", plNoPath: "這些點之間在路網上沒有連通的路，請換起終點或途經點。", plPick: "先選起點與終點。",
+    plDays: "總天數", plWalk: "總步行", plRest: "總休息", plDist: "總距離", plUpDown: "總上升／總下降",
+    plColSeg: "區段", plColWalk: "行走(分)", plColArr: "抵達", plColRest: "休息(分)", plColNight: "過夜",
+    plDay: (n) => `第 ${n} 天`, plDayDep: "出發", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => `${n} 天`,
+    kind_peak: "山頭", kind_hut: "山屋", kind_camp: "營地", kind_trailhead: "登山口", kind_junction: "岔路",
+  });
+  Object.assign(STR.en, {
+    viewPlan: "Trip planner", planTitle: "Top 100 trip planner", planSub: "Order peaks, pick overnight stops, split days and see how long each day takes",
+    plGroup: "Route area", plTpl: "Template", plTplNone: "Custom (no template)", plTplSingle: (p) => `${p} out and back`,
+    plStart: "Start", plEnd: "End", plVia: "Via (in order)", plAdd: "Pick a peak or hut", plAddBtn: "Add", plDep: "Day 1 start",
+    plGo: "Plan trip", plGpx: "Download GPX", plTxt: "Make TXT", plUp: "Move up", plDown: "Move down", plDel: "Remove",
+    plNote: "Choose an area, a start and an end (the same point means out and back), add the peaks or huts to pass, then press Plan trip. Tick Overnight in the table to start a new day; add rest time per segment. Times use DIN 33466 from distance and climb, multiplied by your pace factor (calibrate it on the GPX timing page). No publisher's walking times are used. The network only includes Top 100 routes that exist on OpenStreetMap.",
+    plLoading: "Loading the route network…", plNoPath: "These points aren't connected on the network. Change the start, end or via points.", plPick: "Choose a start and an end first.",
+    plDays: "Days", plWalk: "Walking", plRest: "Rest", plDist: "Distance", plUpDown: "Total climb / descent",
+    plColSeg: "Segment", plColWalk: "Walk (min)", plColArr: "Arrive", plColRest: "Rest (min)", plColNight: "Overnight",
+    plDay: (n) => `Day ${n}`, plDayDep: "Start", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => `${n} days`,
+    kind_peak: "Peak", kind_hut: "Hut", kind_camp: "Camp", kind_trailhead: "Trailhead", kind_junction: "Junction",
+  });
+  Object.assign(STR.zh, {
     ytLink: "YouTube 熱門影片", ytHint: "在 YouTube 搜尋這條路線，依觀看次數排序（另開網站）",
     mineTabsLabel: "百岳或小百岳", mineTabBaiyue: "百岳", mineTabSmall: "小百岳",
     smallNextTitle: "下一座小百岳建議", smallAreaTitle: "各縣市進度",
@@ -938,7 +1011,7 @@
     routesN: (n) => `${n} 條路線`, routeNo: (i) => `路線 ${i}`, colTimeEst: "預估時間",
     trOsm: "更多步道", trCountOsm: (a, n) => `OpenStreetMap 步道 ${a} 條，列出 ${n} 條`,
     osmNote: "步道來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）具名的步道、古道與登山路線，同名相連路段自動合併；長度、上升為估算，登山口取兩端中海拔較低的一端。部分步道可能已封閉或改道，出發前請查當地公告。",
-    estShort: "估", ascentCompare: "上升比對", src_official: "官方軌跡", src_osm: "OSM", src_estimate: "海拔估計",
+    estShort: "估", oneWayUpDown: (u, d) => `去程：上升 ${u} 公尺、下降 ${d} 公尺；來回總上升＝總下降`, ascentCompare: "上升比對", src_official: "官方軌跡", src_osm: "OSM", src_estimate: "海拔估計",
     osmGpx: "GPX（OpenStreetMap 同名步道）", ascentFromOsm: "這條沒有林業署官方軌跡，GPX 與上升取自 OpenStreetMap 上同名、位置相近的步道，可能和官方路線不完全相同",
     osmLink: "在 OpenStreetMap 查看", realAscent: "軌跡實測上升", officialGpx: "林業署官方軌跡 GPX", ascentFromTrack: "上升依林業署官方軌跡計算",
     trHot: "野溪溫泉", trCountHot: (n) => `野溪溫泉，列出 ${n} 處`, colUpDown: "下切／爬升", hotNoRoute: "OpenStreetMap 在溫泉附近找不到可步行的路，暫無路線，常需溯溪或涉水。",
@@ -951,7 +1024,7 @@
     foodReview: "Google 評價", foodNav: "導航", back: "返回", mapLoading: "地圖載入中…", mapFail: "地圖載入失敗，請直接用下面的清單。",
     foodNote: "店家來自 OpenStreetMap（ODbL），取登山口往最近便利商店（下山往鄉鎮）方向 1.5 公里走廊內，以直線近似，不是實際行車路線；沒有評分，評價與營業時間請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
     lgTrailhead: "登山口", lgStore: "便利商店", lgFood: "美食",
-    apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `${a.distance_km} 公里，上升約 ${a.ascent_m} 公尺、下降約 ${a.descent_m} 公尺`,
+    apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `登山口來回 ${Math.round(a.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${a.ascent_m + a.descent_m} 公尺（上山段 ${a.distance_km} 公里：上升 ${a.ascent_m}、下降 ${a.descent_m} 公尺）`,
     apVia: (v) => `經 ${v}`, apSegments: "沿途路段（OpenStreetMap 路線）", apTitleSingle: "單攻 GPX（登山口 → 山頂，原路來回）",
     traverseN: (n) => `縱走／長路線（${n} 條，含這座山的整段路線）`, noSingle: "OpenStreetMap 上沒有這座山的單攻路線，只有經過它的縱走路線。",
     apNote: "把 OSM 上的百岳路線接起來，從道路旁的登山口算到山頂；多日行程為總步行時間，不含休息與住宿。實際常用登山口可能不同。",
@@ -979,7 +1052,7 @@
     routesN: (n) => `${n} routes`, routeNo: (i) => `Route ${i}`, colTimeEst: "Est. time",
     trOsm: "More trails", trCountOsm: (a, n) => `${a} OpenStreetMap trails, showing ${n}`,
     osmNote: "Trails come from named paths, historic trails and hiking routes on OpenStreetMap (© OpenStreetMap contributors, ODbL); connected segments with the same name are merged automatically. Length and climb are estimates, and the trailhead is the lower end. Some trails may be closed or rerouted; check local notices before you go.",
-    estShort: "est.", ascentCompare: "Climb by source", src_official: "Official track", src_osm: "OSM", src_estimate: "Elevation estimate",
+    estShort: "est.", oneWayUpDown: (u, d) => `Way in: ${u} m up, ${d} m down; round trip climb = descent`, ascentCompare: "Climb by source", src_official: "Official track", src_osm: "OSM", src_estimate: "Elevation estimate",
     osmGpx: "GPX (same-named OpenStreetMap trail)", ascentFromOsm: "No official track for this trail; the GPX and climb come from a same-named trail nearby on OpenStreetMap and may differ from the official route",
     osmLink: "View on OpenStreetMap", realAscent: "Climb from track", officialGpx: "Official Forestry Agency GPX", ascentFromTrack: "Climb computed from the Forestry Agency's official track",
     trHot: "Wild hot springs", trCountHot: (n) => `Wild hot springs: showing ${n}`, colUpDown: "Down / up", hotNoRoute: "No walkable path near this spring on OpenStreetMap yet; reaching it often means river tracing or wading.",
@@ -992,7 +1065,7 @@
     foodReview: "Google reviews", foodNav: "Navigate", back: "Back", mapLoading: "Loading map…", mapFail: "The map couldn't load; use the list below.",
     foodNote: "Places come from OpenStreetMap (ODbL): within a 1.5 km corridor from the trailhead toward the nearest convenience store (the way down to town), as a straight-line approximation, not the actual driving route. There are no ratings; check reviews and opening hours with \"Google reviews\". Map © OpenFreeMap, © OpenStreetMap contributors.",
     lgTrailhead: "Trailhead", lgStore: "Convenience store", lgFood: "Food",
-    apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `${a.distance_km} km, about ${a.ascent_m} m up and ${a.descent_m} m down`,
+    apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `Round trip from the trailhead ${Math.round(a.distance_km * 20) / 10} km, total climb = total descent ≈ ${a.ascent_m + a.descent_m} m (way up ${a.distance_km} km: ${a.ascent_m} m up, ${a.descent_m} m down)`,
     apVia: (v) => `Via ${v}`, apSegments: "Route segments (OpenStreetMap)", apTitleSingle: "Summit-only GPX (trailhead → summit, same way back)",
     traverseN: (n) => `Traverses / long routes (${n}, the whole route that passes this peak)`, noSingle: "OpenStreetMap has no summit-only route for this peak, only traverses that pass it.",
     apNote: "OSM routes for the Top 100 are joined together and measured from a roadside trailhead to the summit. Multi-day routes show total walking time without breaks or overnight stops. The trailhead most people use may differ.",
@@ -1019,7 +1092,7 @@
     secAdmin: "管理單位", secLinks: "更多資訊", secNote: "備註", factPave: "鋪面", factSystem: "步道系統",
     colRoute: "登頂路線", colGpx: "GPX", roadSummit: "車道可達山頂附近", noRoute: "—",
     smallTrack: (k, a) => `${k} 公里・上升 ${a} 公尺`, secSmallTrack: "登頂路線（最近車道 → 山頂）", summitMap: "山頂位置",
-    smallTrackLine: (x) => `單程 ${x.distance_km} 公里，上升約 ${x.ascent_m} 公尺、下降約 ${x.descent_m} 公尺；登山口海拔約 ${x.start_ele_m} 公尺`,
+    smallTrackLine: (x) => `登山口來回 ${Math.round(x.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${x.ascent_m + x.descent_m} 公尺（去程上升 ${x.ascent_m}、下降 ${x.descent_m}）；登山口海拔約 ${x.start_ele_m} 公尺`,
     trailheadMap: "登山口地圖", noSmallTrack: "OpenStreetMap 路網在山頂附近找不到可步行的路，暫無軌跡。",
     smallTrackNote: "路線由 OpenStreetMap 路網自動算出「最近可開車抵達的道路 → 山頂」的最短步行路徑（單程），不一定是最熱門的登山口；海拔為 SRTM 30 公尺估算，矮山與陡坡誤差較大。© OpenStreetMap contributors（ODbL）。",
     smallNote: "小百岳清單整理自維基百科「台灣小百岳」（CC BY-SA 4.0），引用教育部體育署 i 運動資訊平台。郊山多無管制，但仍請注意天候與路況。",
@@ -1043,7 +1116,7 @@
     secAdmin: "Managed by", secLinks: "More", secNote: "Note", factPave: "Surface", factSystem: "Trail system",
     colRoute: "Summit route", colGpx: "GPX", roadSummit: "Road reaches near the top", noRoute: "—",
     smallTrack: (k, a) => `${k} km, ${a} m up`, secSmallTrack: "Summit route (nearest road → summit)", summitMap: "Summit location",
-    smallTrackLine: (x) => `One way ${x.distance_km} km, about ${x.ascent_m} m up and ${x.descent_m} m down; trailhead at about ${x.start_ele_m} m`,
+    smallTrackLine: (x) => `Round trip from the trailhead ${Math.round(x.distance_km * 20) / 10} km, total climb = total descent ≈ ${x.ascent_m + x.descent_m} m (way in: ${x.ascent_m} m up, ${x.descent_m} m down); trailhead at about ${x.start_ele_m} m`,
     trailheadMap: "Trailhead map", noSmallTrack: "No walkable path near the summit on OpenStreetMap yet, so there is no track.",
     smallTrackNote: "Routes are computed from the OpenStreetMap path network as the shortest walk from the nearest drivable road to the summit (one way). It may not be the most popular trailhead. Elevation is an SRTM 30 m estimate and is less accurate on small, steep hills. © OpenStreetMap contributors (ODbL).",
     smallNote: "Small 100 list from the Chinese Wikipedia article (CC BY-SA 4.0), citing the Sports Administration's i-Sport platform. Names stay in Chinese. Most hills have no controls, but check weather and trail conditions.",
@@ -1084,7 +1157,7 @@
     if (saved.metric) state.metric = saved.metric;
     if (["day", "week", "month"].includes(saved.mode)) state.mode = saved.mode;
     if (saved.lang === "en") lang = "en";
-    if (["baiyue", "trails", "gpx", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
+    if (["baiyue", "trails", "plan", "gpx", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
   } catch { /* 無痕模式等情況讀不到也沒關係 */ }
 
   const $ = (s) => document.querySelector(s);
@@ -2044,13 +2117,15 @@
   }
   // ---- 野溪溫泉：表格／手機列／面板 ----
   const hotWarnBadge = (x) => x.access_no ? ` <span class="badge alt">${esc(t("hotAccessNo"))}</span>` : "";
-  const upDown = (b) => b ? esc(`↓${b.descent_m} m／↑${b.ascent_m} m`) : "—";
+  // 從登山口出發再回到登山口：總上升＝總下降＝去程上升＋去程下降；滑鼠移上去看去程數字
+  const upDown = (b) => b
+    ? `<span title="${esc(t("oneWayUpDown", b.ascent_m, b.descent_m))}">${esc(`↓${b.ascent_m + b.descent_m}／↑${b.ascent_m + b.descent_m} m`)}</span>` : "—";
   // 林業署：有軌跡用軌跡的上升下降；沒有就只顯示估計上升（最高海拔－登山口），標「估」
   const forestUpDown = (x) => {
     const r = x.ascent_range_m;
     if (x.gpx) return r && r[1] - r[0] >= 50 && Object.keys(x.ascent_sources || {}).length > 1
-      ? esc(`↓${x.gpx.descent_m} m／↑${r[0]}–${r[1]} m`) : upDown(x.gpx);
-    return x.est_ascent_m != null ? esc(`↑${x.est_ascent_m} m（${t("estShort")}）`) : "—";
+      ? esc(`↓↑ ${r[0] + x.gpx.descent_m}–${r[1] + x.gpx.descent_m} m`) : upDown(x.gpx);
+    return x.est_ascent_m != null ? esc(`↓↑ ${x.est_ascent_m * 2} m（${t("estShort")}）`) : "—";
   };
   function hotTable(items) {
     const cols = ["colName", "colLoc", "colLen", "colUpDown", "colEffort", "colTime", "colGpx"];
@@ -2173,6 +2248,260 @@
     mark(th[0], th[1], "#2E7A55", t("lgTrailhead"));
     if (p.store) mark(p.store.lat, p.store.lon, "#22608F", `${p.store.brand} ${p.store.name}`);
     p.food.forEach((f, i) => mark(f.lat, f.lon, "#C9962F", `${i + 1}. ${f.name}`));
+  }
+
+  // ---------------------------------------------------------------- 百岳行程規劃
+  const plan = { data: null, group: 0, start: null, end: null, via: [], rest: {}, night: {}, dayStart: {}, result: null };
+  async function loadPlanner() {
+    if (!plan.data) {
+      $("#plTable").innerHTML = `<p class="empty">${esc(t("plLoading"))}</p>`;
+      try { plan.data = await getJSON(`/api/planner?v=${DATA_VER}`); } catch (e) { $("#plTable").innerHTML = `<p class="empty">${esc(friendly(e))}</p>`; return; }
+      await loadPoi();
+      const adj = new Map();
+      plan.data.edges.forEach((e, i) => {
+        if (!adj.has(e.a)) adj.set(e.a, []);
+        if (!adj.has(e.b)) adj.set(e.b, []);
+        adj.get(e.a).push([e.b, i, false]);
+        adj.get(e.b).push([e.a, i, true]);   // 反向走：上升下降對調、軌跡反轉
+      });
+      plan.adj = adj;
+    }
+    $("#plPace").value = String(pace);
+    renderPlanCfg();
+  }
+  const plNode = (id) => plan.data.nodes[id];
+  const plLabel = (n) => `${nm(n.name)}（${t("kind_" + n.kind) ?? n.kind}${n.ele != null ? `・${num(n.ele)} m` : ""}）`;
+  const edgeHours = (e, rev) => din(e.km, rev ? e.down : e.up, rev ? e.up : e.down);
+  function plPath(from, to) {
+    // Dijkstra：權重是 DIN 時間（考慮方向）
+    const dist = new Map([[from, 0]]), prev = new Map(), done = new Set();
+    const heap = [[0, from]];
+    while (heap.length) {
+      heap.sort((a, b) => a[0] - b[0]);
+      const [d, n] = heap.shift();
+      if (done.has(n)) continue;
+      done.add(n);
+      if (n === to) break;
+      for (const [m, i, rev] of plan.adj.get(n) || []) {
+        const nd = d + edgeHours(plan.data.edges[i], rev);
+        if (nd < (dist.get(m) ?? Infinity)) { dist.set(m, nd); prev.set(m, [n, i, rev]); heap.push([nd, m]); }
+      }
+    }
+    if (!dist.has(to)) return null;
+    const steps = [];
+    for (let n = to; n !== from;) { const [p, i, rev] = prev.get(n); steps.unshift({ from: p, to: n, edge: i, rev }); n = p; }
+    return steps;
+  }
+  function renderPlanCfg() {
+    const g = plan.data.groups;
+    const gs = $("#plGroup");
+    gs.innerHTML = g.map((x, i) => `<option value="${i}"${i === plan.group ? " selected" : ""}>${esc(nm(x.name))}（${esc(x.peaks.map(nm).join("、"))}）</option>`).join("");
+    const grp = g[plan.group];
+    const ids = grp.nodes.filter((id) => plNode(id).kind !== "junction");
+    const opt = (id, sel) => `<option value="${id}"${id === sel ? " selected" : ""}>${esc(plLabel(plNode(id)))}</option>`;
+    // 起終點：登山口優先，其次山屋營地、山頭
+    const order = { trailhead: 0, hut: 1, camp: 2, peak: 3 };
+    const ends = ids.slice().sort((a, b) => order[plNode(a).kind] - order[plNode(b).kind] || (plNode(a).ele ?? 0) - (plNode(b).ele ?? 0));
+    if (plan.start == null || !grp.nodes.includes(plan.start)) plan.start = ends[0];
+    if (plan.end == null || !grp.nodes.includes(plan.end)) plan.end = plan.start;
+    $("#plStart").innerHTML = ends.map((id) => opt(id, plan.start)).join("");
+    $("#plEnd").innerHTML = ends.map((id) => opt(id, plan.end)).join("");
+    $("#plAdd").innerHTML = `<option value="">${esc(t("plAdd"))}</option>` +
+      ids.filter((id) => ["peak", "hut", "camp"].includes(plNode(id).kind)).map((id) => opt(id, -1)).join("");
+    $("#plTpl").innerHTML = `<option value="">${esc(t("plTplNone"))}</option>` +
+      grp.peaks.map((p) => `<option value="${esc(p)}">${esc(t("plTplSingle", nm(p)))}</option>`).join("");
+    plan.via = plan.via.filter((id) => grp.nodes.includes(id));
+    $("#plVia").innerHTML = plan.via.map((id, i) => `<li><span>${esc(plLabel(plNode(id)))}</span>` +
+      `<button type="button" class="mini" data-plmv="${i}" data-d="-1" aria-label="${esc(t("plUp"))}">↑</button>` +
+      `<button type="button" class="mini" data-plmv="${i}" data-d="1" aria-label="${esc(t("plDown"))}">↓</button>` +
+      `<button type="button" class="mini" data-pldel="${i}" aria-label="${esc(t("plDel"))}">✕</button></li>`).join("");
+  }
+  function applyTemplate(peakName) {
+    const grp = plan.data.groups[plan.group];
+    const pk = grp.nodes.find((id) => plNode(id).kind === "peak" && plNode(id).name === peakName);
+    if (pk == null) return;
+    // 單攻：找走到山頂最省時的登山口（沒有登山口就用海拔最低的山屋／營地）
+    const starts = grp.nodes.filter((id) => plNode(id).kind === "trailhead");
+    const pool = starts.length ? starts : grp.nodes.filter((id) => ["hut", "camp"].includes(plNode(id).kind));
+    let best = null, bestH = Infinity;
+    for (const s of pool) {
+      const p = plPath(s, pk);
+      if (!p) continue;
+      const h = p.reduce((a, x) => a + edgeHours(plan.data.edges[x.edge], x.rev), 0);
+      if (h < bestH) { bestH = h; best = s; }
+    }
+    if (best == null) return;
+    plan.start = plan.end = best; plan.via = [pk]; plan.rest = {}; plan.night = {}; plan.dayStart = {};
+    renderPlanCfg(); computePlan();
+  }
+  function computePlan() {
+    if (plan.start == null || plan.end == null) { $("#plTable").innerHTML = `<p class="empty">${esc(t("plPick"))}</p>`; return; }
+    const seq = [plan.start, ...plan.via, plan.end];
+    const steps = [];
+    for (let i = 0; i < seq.length - 1; i++) {
+      if (seq[i] === seq[i + 1]) continue;
+      const p = plPath(seq[i], seq[i + 1]);
+      if (!p) { plan.result = null; $("#plTable").innerHTML = `<p class="empty">${esc(t("plNoPath"))}</p>`; $("#plStats").innerHTML = ""; $("#plExport").hidden = true; return; }
+      steps.push(...p);
+    }
+    // 把岔路合併：表格只列到下一個非岔路的節點
+    const rows = [];
+    let cur = null;
+    for (const st of steps) {
+      const e = plan.data.edges[st.edge];
+      const up = st.rev ? e.down : e.up, down = st.rev ? e.up : e.down;
+      const pts = st.rev ? e.pts.slice().reverse() : e.pts;
+      if (!cur) cur = { from: st.from, km: 0, up: 0, down: 0, pts: [] };
+      cur.km += e.km; cur.up += up; cur.down += down; cur.pts.push(...(cur.pts.length ? pts.slice(1) : pts));
+      if (plNode(st.to).kind !== "junction" || st === steps[steps.length - 1]) { cur.to = st.to; rows.push(cur); cur = null; }
+    }
+    plan.result = rows.flatMap(splitRow);
+    renderPlanResult();
+  }
+  // 累積上升下降（3 點平滑、5 公尺門檻，與後端一致）
+  function climbOf(eles) {
+    const v = eles.filter((e) => e != null);
+    if (v.length < 2) return [0, 0];
+    const sm = v.map((_, i) => { const w = v.slice(Math.max(0, i - 1), i + 2); return w.reduce((a, b) => a + b, 0) / w.length; });
+    let up = 0, down = 0, ref = sm[0];
+    for (const x of sm.slice(1)) { if (x - ref >= 5) { up += x - ref; ref = x; } else if (ref - x >= 5) { down += ref - x; ref = x; } }
+    return [up, down];
+  }
+  const segOf = (from, to, pts) => {
+    const [up, down] = climbOf(pts.map((p) => p[2]));
+    let km = 0;
+    for (let i = 1; i < pts.length; i++) km += hav(pts[i - 1], pts[i]) / 1000;
+    return { from, to, km, up, down, pts };
+  };
+  // 路線經過（120 公尺內）的山屋、營地、山頭、登山口也列成一站，方便勾過夜
+  function splitRow(r) {
+    const grp = plan.data.groups[plan.group];
+    const stops = [];
+    for (const id of grp.nodes) {
+      const n = plNode(id);
+      if (n.kind === "junction" || id === r.from || id === r.to) continue;
+      let bi = -1, bd = 120;
+      r.pts.forEach((p, i) => { const d = hav([n.lat, n.lon], p); if (d < bd) { bd = d; bi = i; } });
+      if (bi > 0 && bi < r.pts.length - 1) stops.push([bi, id]);
+    }
+    if (!stops.length) return [r];
+    stops.sort((a, b) => a[0] - b[0]);
+    const out = [];
+    let start = 0, from = r.from;
+    for (const [i, id] of stops) {
+      if (i <= start) continue;
+      out.push(segOf(from, id, r.pts.slice(start, i + 1)));
+      start = i; from = id;
+    }
+    out.push(segOf(from, r.to, r.pts.slice(start)));
+    return out;
+  }
+  const plHM = (m) => { const r = Math.round(m); return `${String(Math.floor(r / 60) % 24).padStart(2, "0")}:${String(r % 60).padStart(2, "0")}`; };
+  const parseHM = (v) => { const [h, m] = String(v || "06:00").split(":").map(Number); return (h || 0) * 60 + (m || 0); };
+  function planTimeline() {
+    const rows = plan.result || [];
+    let day = 1, clock = parseHM($("#plDep").value), walk = 0, rest = 0;
+    const out = [];
+    rows.forEach((r, i) => {
+      const mins = Math.max(5, Math.round(din(r.km, r.up, r.down) * 60 * pace / 5) * 5);
+      clock += mins; walk += mins;
+      out.push({ ...r, i, mins, day, arrive: clock });
+      const rs = Number(plan.rest[i]) || 0;
+      clock += rs; rest += rs;
+      if (plan.night[i] && i < rows.length - 1) { day += 1; clock = parseHM(plan.dayStart[day] || "06:00"); }
+    });
+    return { out, day, walk, rest };
+  }
+  function renderPlanResult() {
+    const rows = plan.result;
+    if (!rows || !rows.length) return;
+    const { out, day, walk, rest } = planTimeline();
+    // 總上升下降用整條路線一次計算（分段加總會累積誤差）；起終點相同時，總上升＝總下降
+    const km = rows.reduce((a, r) => a + r.km, 0);
+    let [up, down] = climbOf(rows.flatMap((r, i) => (i ? r.pts.slice(1) : r.pts)).map((p) => p[2]));
+    if (plan.start === plan.end) up = down = (up + down) / 2;
+    const st = (k, v) => `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>`;
+    $("#plStats").innerHTML = st("plDays", t("plDaysN", day)) + st("plWalk", t("hm", walk / 60)) + st("plRest", t("hm", rest / 60)) +
+      st("plDist", t("km", Math.round(km * 10) / 10)) + st("plUpDown", `↑${Math.round(up)}／↓${Math.round(down)} m`);
+    let html = `<div class="lwrap"><table class="ltable plt"><thead><tr><th>#</th><th>${esc(t("plColSeg"))}</th><th>${esc(t("plColWalk"))}</th>` +
+      `<th>${esc(t("plColArr"))}</th><th>${esc(t("plColRest"))}</th><th>${esc(t("plColNight"))}</th></tr></thead><tbody>`;
+    let lastDay = 0;
+    for (const r of out) {
+      if (r.day !== lastDay) {
+        lastDay = r.day;
+        const dep = r.day === 1 ? $("#plDep").value : (plan.dayStart[r.day] || "06:00");
+        html += `<tr class="dayrow"><th colspan="6">${esc(t("plDay", r.day))}　${esc(t("plDayDep"))} ` +
+          (r.day === 1 ? esc(dep) : `<input type="time" data-pldaystart="${r.day}" value="${esc(dep)}">`) + `</th></tr>`;
+      }
+      const a = plNode(r.from), b = plNode(r.to);
+      html += `<tr><td class="num">${r.i + 1}</td><td>${esc(nm(a.name))} → ${esc(nm(b.name))}<span class="alias">${esc(`${Math.round(r.km * 10) / 10} km ↑${Math.round(r.up)} ↓${Math.round(r.down)} m`)}</span></td>` +
+        `<td class="num">${r.mins}</td><td class="nowrap">${esc(t("plArr", r.day, plHM(r.arrive)))}</td>` +
+        `<td><input type="number" class="plrest" data-plrest="${r.i}" min="0" max="600" step="5" value="${Number(plan.rest[r.i]) || 0}"></td>` +
+        `<td>${r.i < out.length - 1 ? `<input type="checkbox" data-plnight="${r.i}"${plan.night[r.i] ? " checked" : ""} aria-label="${esc(t("plColNight"))}">` : ""}</td></tr>`;
+    }
+    $("#plTable").innerHTML = html + `</tbody></table></div>`;
+    $("#plExport").hidden = false;
+    drawPlanMap().catch(() => { $("#plMap").hidden = true; });
+  }
+  let planMap = null;
+  async function drawPlanMap() {
+    const rows = plan.result;
+    if (!rows) return;
+    await loadMapLibre();
+    const el = $("#plMap");
+    el.hidden = false;
+    const line = rows.flatMap((r) => r.pts).map((p) => [p[1], p[0]]);
+    const lons = line.map((p) => p[0]), lats = line.map((p) => p[1]);
+    const bounds = [[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]];
+    const geo = { type: "Feature", geometry: { type: "LineString", coordinates: line }, properties: {} };
+    const addLine = () => {
+      if (planMap.getSource("plan")) planMap.getSource("plan").setData(geo);
+      else {
+        planMap.addSource("plan", { type: "geojson", data: geo });
+        planMap.addLayer({ id: "plan", type: "line", source: "plan", paint: { "line-color": "#C25A4C", "line-width": 4 } });
+      }
+      planMap.fitBounds(bounds, { padding: 30, maxZoom: 14 });
+    };
+    if (!planMap) {
+      planMap = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty", bounds, fitBoundsOptions: { padding: 30 }, attributionControl: false });
+      planMap.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+      planMap.on("load", addLine);
+    } else addLine();
+    (plan.markers || []).forEach((m) => m.remove());
+    const seen = new Set();
+    plan.markers = rows.flatMap((r) => [r.from, r.to]).filter((id) => !seen.has(id) && seen.add(id)).map((id) => {
+      const n = plNode(id);
+      const color = n.kind === "peak" ? "#C25A4C" : n.kind === "hut" || n.kind === "camp" ? "#22608F" : "#2E7A55";
+      return new maplibregl.Marker({ color, scale: 0.7 }).setLngLat([n.lon, n.lat]).setPopup(new maplibregl.Popup({ offset: 20 }).setText(plLabel(n))).addTo(planMap);
+    });
+  }
+  function planGpx() {
+    const rows = plan.result;
+    if (!rows) return;
+    const x = (v) => String(v).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, "").replace(/[<>&"']/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;", "'": "&apos;" }[c]));
+    const name = `${nm(plNode(plan.start).name)} → ${plan.via.map((id) => nm(plNode(id).name)).join(" → ")}${plan.via.length ? " → " : ""}${nm(plNode(plan.end).name)}`;
+    const wpts = [...new Set(rows.flatMap((r) => [r.from, r.to]))].map((id) => plNode(id)).filter((n) => n.kind !== "junction")
+      .map((n) => `<wpt lat="${Number(n.lat)}" lon="${Number(n.lon)}">${n.ele != null ? `<ele>${Number(n.ele)}</ele>` : ""}<name>${x(n.name)}</name></wpt>`).join("\n");
+    const pts = rows.flatMap((r) => r.pts).map((p) => `<trkpt lat="${Number(p[0])}" lon="${Number(p[1])}">${p[2] != null ? `<ele>${Number(p[2])}</ele>` : ""}</trkpt>`).join("\n");
+    const gpx = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="HikingMCP planner" xmlns="http://www.topografix.com/GPX/1/1">\n` +
+      `<metadata><name>${x(name)}</name><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright></metadata>\n` +
+      `${wpts}\n<trk><name>${x(name)}</name><trkseg>\n${pts}\n</trkseg></trk>\n</gpx>`;
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([gpx], { type: "application/gpx+xml" }));
+    a.download = "plan.gpx";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+  function planTxt() {
+    const { out } = planTimeline();
+    const days = new Map();
+    for (const r of out) {
+      if (!days.has(r.day)) days.set(r.day, [`${nm(plNode(r.from).name)}(${plHM(r.arrive - r.mins)})`]);
+      days.get(r.day).push(`${nm(plNode(r.to).name)}(${plHM(r.arrive)})${plan.night[r.i] ? `(${lang === "en" ? "overnight" : "宿"})` : ""}`);
+    }
+    const txt = [...days.entries()].map(([d, a]) => `D${d}：${a.join("→")}`).join("\n");
+    const ta = $("#plTxtOut");
+    ta.hidden = false; ta.value = txt; ta.select();
   }
 
   // ---- 頁首「手機版／電腦版」按鈕：顯示目前偵測結果，按了強制切換 ----
@@ -2506,11 +2835,11 @@
   }
 
   // ---------------------------------------------------------------- 頁面切換
-  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
+  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", plan: "viewPlan", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
   function setView(view) {
     state.view = view;
-    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
-    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
+    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", plan: "#viewPlan", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", plan: "#tabPlan", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
     for (const v of Object.keys(panels)) {
       $(tabs[v]).setAttribute("aria-selected", String(v === view));
       $(panels[v]).hidden = v !== view;
@@ -2520,11 +2849,13 @@
     $("#mineTitle").hidden = view !== "mine";
     $("#trailsTitle").hidden = view !== "trails";
     $("#gpxTitle").hidden = view !== "gpx";
+    $("#planTitle").hidden = view !== "plan";
     document.title = t(VIEW_TITLE[view]);
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
     if (view === "trails") loadTrails();
     if (view === "gpx") renderGpx();
+    if (view === "plan") loadPlanner();
     if (view === "mine") loadMine();
     if (view === "watch") loadWatches();
     save();
@@ -2645,6 +2976,31 @@
     try { localStorage.setItem("hike-mine-tab", JSON.stringify(mine.tab)); } catch {}
     renderMine();
   });
+  $("#plGroup").addEventListener("change", (e) => { plan.group = Number(e.target.value); plan.start = plan.end = null; plan.via = []; plan.result = null; $("#plStats").innerHTML = ""; $("#plTable").innerHTML = ""; $("#plExport").hidden = true; renderPlanCfg(); });
+  $("#plTpl").addEventListener("change", (e) => { if (e.target.value) applyTemplate(e.target.value); });
+  $("#plStart").addEventListener("change", (e) => { plan.start = Number(e.target.value); });
+  $("#plEnd").addEventListener("change", (e) => { plan.end = Number(e.target.value); });
+  $("#plAddBtn").addEventListener("click", () => { const v = $("#plAdd").value; if (v !== "") { plan.via.push(Number(v)); renderPlanCfg(); } });
+  $("#plVia").addEventListener("click", (e) => {
+    const mv = e.target.closest("[data-plmv]"), del = e.target.closest("[data-pldel]");
+    if (mv) { const i = Number(mv.dataset.plmv), j = i + Number(mv.dataset.d); if (j >= 0 && j < plan.via.length) [plan.via[i], plan.via[j]] = [plan.via[j], plan.via[i]]; }
+    if (del) plan.via.splice(Number(del.dataset.pldel), 1);
+    if (mv || del) renderPlanCfg();
+  });
+  $("#plGo").addEventListener("click", () => { plan.rest = {}; plan.night = {}; plan.dayStart = {}; computePlan(); });
+  $("#plPace").addEventListener("change", (e) => { setPace(e.target.value); $("#plPace").value = String(pace); renderPlanResult(); });
+  $("#plDep").addEventListener("change", () => renderPlanResult());
+  $("#plTable").addEventListener("change", (e) => {
+    const el = e.target;
+    if (el.dataset.plrest != null) plan.rest[el.dataset.plrest] = Math.max(0, Math.min(600, Math.round(Number(el.value) || 0)));
+    else if (el.dataset.plnight != null) plan.night[el.dataset.plnight] = el.checked;
+    else if (el.dataset.pldaystart != null) plan.dayStart[el.dataset.pldaystart] = el.value;
+    else return;
+    renderPlanResult();
+  });
+  $("#plGpx").addEventListener("click", planGpx);
+  $("#plTxt").addEventListener("click", planTxt);
+
   $("#mineSuggest").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-sopen]");
     if (b) openSmall(b.dataset.sopen);

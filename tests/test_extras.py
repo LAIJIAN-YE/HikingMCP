@@ -87,7 +87,7 @@ def test_small100_tracks():
     assert len(with_coords) >= 90 and len(with_track) >= 80
     for p in with_track:
         tr = p["track"]
-        assert tr["file"] == f"small-{p['no']}.gpx"
+        assert tr["file"] in (f"small-{p['no']}.gpx",) or tr["file"].startswith(("ft-", "ot-"))   # 林業署官方軌跡可能排第一
         assert 0 <= tr["distance_km"] < 15 and 0 <= tr["ascent_m"] < 2000
         assert tr["trailhead_map_url"].startswith("https://www.google.com/maps/search/?api=1&query=")
         # 山頂座標離登山口不會超過路線長度（直線距離 ≤ 路線距離）
@@ -101,7 +101,7 @@ def test_small_multiple_routes_and_times():
     assert len(multi) >= 30
     for p in multi:
         files = [x["file"] for x in p["tracks"]]
-        assert len(set(files)) == len(files) and files[0] == f"small-{p['no']}.gpx"
+        assert len(set(files)) == len(files) and f"small-{p['no']}.gpx" in files
         assert all(x["round_trip_h"] >= x["time_h"] > 0 or x["road_to_summit"] for x in p["tracks"])
         assert all(x["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/") for x in p["tracks"])
     qx = next(p for p in peaks if p["name"] == "七星山")
@@ -328,3 +328,54 @@ def test_large_json_is_gzipped(monkeypatch, tmp_path):
         r = c.get("/api/poi", headers={"Accept-Encoding": "gzip"})
     assert r.headers.get("content-encoding") == "gzip"
     assert r.headers["cache-control"] == "public, max-age=86400" and r.headers["x-content-type-options"] == "nosniff"
+
+
+def test_planner_network(monkeypatch, tmp_path):
+    d = extras.planner()
+    kinds = {n["kind"] for n in d["nodes"]}
+    assert {"peak", "hut", "trailhead", "junction"} <= kinds and len(d["groups"]) >= 10
+    ids = {n["id"] for n in d["nodes"]}
+    for e in d["edges"]:
+        assert e["a"] in ids and e["b"] in ids and e["km"] >= 0 and len(e["pts"]) >= 2   # 重疊路線的節點可能同點，長度 0
+    yushan = next(g for g in d["groups"] if "玉山" in g["peaks"])
+    assert "玉山北峰" in yushan["peaks"]
+    assert any(d["nodes"][i]["name"] == "排雲山莊" for i in yushan["nodes"])
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        r = c.get("/api/planner")
+    assert r.status_code == 200 and r.headers["cache-control"] == "public, max-age=86400"
+
+
+def test_data_quality_fixes():
+    small = {p["name"]: p for p in extras.small100()["peaks"]}
+    # 同名不同山不能配對：配到的林業署步道，登山口一定在山頂 5 公里內（桃園石門山不能配到別縣市的石門山步道）
+    assert not any("林業署" in (x.get("label") or "") for x in small["石門山"]["tracks"])
+    for p in small.values():
+        for x in p["tracks"]:
+            if "林業署" in (x.get("label") or ""):
+                th, c = x["trailhead"], p["coords"]
+                assert abs(th["lat"] - c["lat"]) < 0.05 and abs(th["lon"] - c["lon"]) < 0.06, p["name"]
+    # 長的官方步道群不排第一（鯉魚山步道群 9 公里）
+    assert "林業署" not in small["鯉魚山"]["tracks"][0]["label"]
+    # 加里山有林業署官方軌跡，排第一條
+    k = small["加里山"]["tracks"][0]
+    assert "林業署" in k["label"] and k["distance_km"] < 5
+    forest = extras.forest_trails()["trails"]
+    # 官方沒有長度、但有軌跡的，用軌跡長度補上
+    assert all(t["length_km"] is not None for t in forest if t.get("gpx"))
+    # 估計上升不可靠時是「未知」，不是 0
+    assert not any(t["est_ascent_m"] == 0 and (t["length_km"] or 0) > 2 for t in forest)
+    # 籠統名稱的 OSM 步道不列
+    assert not any(t["name"] in extras.GENERIC_NAMES for t in extras.osm_trails()["trails"])
+    # 規劃路網：每個可選節點都連得到路段
+    pl = extras.planner()
+    linked = {e["a"] for e in pl["edges"]} | {e["b"] for e in pl["edges"]}
+    assert all(i in linked for g in pl["groups"] for i in g["nodes"])
+
+
+def test_static_json_served_once(monkeypatch, tmp_path):
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        a = c.get("/api/planner").content
+        b = c.get("/api/planner").content
+    assert a == b and "planner" in web._STATIC_JSON

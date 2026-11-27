@@ -89,7 +89,7 @@ def data_version() -> str:
     global _DATA_VERSION
     if _DATA_VERSION is None:
         h = hashlib.sha256()
-        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json"):
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json", "planner.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
@@ -367,10 +367,10 @@ async def api_baiyue(_: Request) -> JSONResponse:
     })
 
 
-async def api_extras(_: Request) -> JSONResponse:
+def _extras_payload() -> dict:
     """小百岳＋林業署步道：靜態資料，可讓瀏覽器快取一天。"""
     small, trails = extras.small100(), extras.forest_trails()
-    return JSONResponse({
+    return {
         "small100": small["peaks"],
         "small100_source": small["source"],
         "small100_tracks_source": small["tracks_source"],
@@ -385,17 +385,37 @@ async def api_extras(_: Request) -> JSONResponse:
         "trails_source": trails["source"],
         "trails_note": trails["note"],
         "levels": trails["levels"],
-    }, headers={"Cache-Control": "public, max-age=86400"})
+    }
 
 
-async def api_names(_: Request) -> JSONResponse:
+_STATIC_JSON: dict[str, bytes] = {}
+
+
+def _static_json(key: str, build) -> Response:
+    """靜態資料只序列化一次（資安審查：避免每次請求都重新轉 JSON 吃 CPU）。"""
+    if key not in _STATIC_JSON:
+        _STATIC_JSON[key] = json.dumps(build(), ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    return Response(_STATIC_JSON[key], media_type="application/json", headers={"Cache-Control": "public, max-age=86400"})
+
+
+async def api_extras(_: Request) -> Response:
+    """小百岳、林業署步道、OSM 步道、溫泉：靜態資料，序列化一次後重複使用，可讓瀏覽器快取一天。"""
+    return _static_json("extras", _extras_payload)
+
+
+async def api_names(_: Request) -> Response:
     """英文介面的名稱對照（山名、步道、縣市、分區）。"""
-    return JSONResponse(extras.en_names(), headers={"Cache-Control": "public, max-age=86400"})
+    return _static_json("names", extras.en_names)
 
 
-async def api_poi(_: Request) -> JSONResponse:
+async def api_planner(_: Request) -> Response:
+    """百岳行程規劃路網（靜態資料）。"""
+    return _static_json("planner", extras.planner)
+
+
+async def api_poi(_: Request) -> Response:
     """登山口周邊便利商店與下山順路美食（靜態資料）。"""
-    return JSONResponse(extras.poi(), headers={"Cache-Control": "public, max-age=86400"})
+    return _static_json("poi", extras.poi)
 
 
 async def _progress_payload(climbed: dict) -> dict:
@@ -639,6 +659,7 @@ _routes = [
     Route("/api/extras", api_extras),
     Route("/api/names", api_names),
     Route("/api/poi", api_poi),
+    Route("/api/planner", api_planner),
     Route("/api/progress", api_progress, methods=["GET", "PUT"]),
     Route("/api/users", api_users, methods=["POST"]),
 ]

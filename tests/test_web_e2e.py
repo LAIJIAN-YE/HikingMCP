@@ -882,6 +882,37 @@ def test_baiyue_summit_only_gpx_first(page: Page, server_url: str, api_calls: li
     expect(sheet.locator("details.traverse")).to_contain_text("南二段")
 
 
+def test_trip_planner(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="行程規劃").click()
+    expect(page.locator("#planTitle")).to_be_visible()
+    grp = page.locator("#plGroup option", has_text="玉山群峰").first.get_attribute("value")
+    page.locator("#plGroup").select_option(grp)
+    page.locator("#plTpl").select_option("玉山北峰")
+    stats = page.locator("#plStats")
+    expect(stats).to_contain_text("1 天")
+    # 起終點相同（單攻來回）：總上升＝總下降
+    m = re.search(r"↑(\d+)／↓(\d+)", stats.inner_text())
+    assert m and m.group(1) == m.group(2)
+    # 經過排雲山莊會自動列成一站；勾過夜就切成兩天
+    row = page.locator("#plTable tbody tr", has_text="→ 排雲山莊").first
+    row.locator("input[type=checkbox]").check()
+    expect(stats).to_contain_text("2 天")
+    expect(page.locator("#plTable .dayrow")).to_have_count(2)
+    # 休息時間會讓抵達時間延後
+    before = page.locator("#plTable tbody tr").nth(1).locator("td").nth(3).inner_text()
+    page.locator("#plTable input.plrest").first.fill("30")
+    page.locator("#plTable input.plrest").first.dispatch_event("change")
+    expect(stats).to_contain_text("30 分鐘")
+    page.locator("#plTxt").click()
+    expect(page.locator("#plTxtOut")).to_have_value(re.compile(r"^D1：.+排雲山莊\(\d\d:\d\d\)\(宿\)\nD2："))
+    with page.expect_download() as dl:
+        page.locator("#plGpx").click()
+    path = dl.value.path()
+    gpx = open(path, encoding="utf-8").read()
+    assert "<trkpt" in gpx and "排雲山莊" in gpx and "OpenStreetMap" in gpx
+
+
 def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
     page = mocked
     f = tmp_path / "x.gpx"

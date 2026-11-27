@@ -31,6 +31,30 @@ def _load(name: str) -> dict:
     return json.loads(files("hiking_mcp").joinpath("data", name).read_text(encoding="utf-8"))
 
 
+def _forest_route_for(peak: str, near: dict | None) -> dict | None:
+    """小百岳若有同名的林業署步道（例如加里山 → 加里山登山步道）且有軌跡，轉成一條小百岳路線。"""
+    for t in forest_trails()["trails"]:
+        g = t.get("gpx")
+        if not g or not t["entrances"] or not t["name"].startswith(peak) or not near:
+            continue
+        # 同名不一定同一座山（例如不同縣市都有石門山）：登山口要在山頂 5 公里內
+        from math import cos, radians
+        if min(((e["lat"] - near["lat"]) * 111) ** 2 + ((e["lon"] - near["lon"]) * 111 * cos(radians(near["lat"]))) ** 2
+               for e in t["entrances"]) > 25:
+            continue
+        e = min(t["entrances"], key=lambda x: x.get("ele") or 9999)
+        km = g["distance_km"]
+        x = {"file": g["file"], "label": f"{t['name']}（林業署{'官方軌跡' if g.get('source') == 'official' else '步道'}）",
+             "trail_name": t["name"], "road_name": "", "distance_km": km, "ascent_m": g["ascent_m"], "descent_m": g["descent_m"],
+             "max_ele_m": g.get("max_ele_m"), "start_ele_m": round(e["ele"]) if e.get("ele") is not None else None,
+             "trailhead": {"lat": e["lat"], "lon": e["lon"]}, "road_to_summit": False,
+             "trailhead_map_url": f"{GMAPS}{e['lat']},{e['lon']}", "trailhead_nav_url": nav_url(e["lat"], e["lon"])}
+        x.update(effort(km, g["ascent_m"]) or {})
+        x.update(times(km, g["ascent_m"], g["descent_m"], out_and_back=True))
+        return x
+    return None
+
+
 @lru_cache(maxsize=1)
 def small100() -> dict:
     data = _load("small100.json")
@@ -53,6 +77,14 @@ def small100() -> dict:
             x.update(effort(x["distance_km"], x["ascent_m"]) or {})
             x.update(times(x["distance_km"], x["ascent_m"], x["descent_m"], out_and_back=True))  # 小百岳多半原路來回
             p["tracks"].append(x)
+        official = _forest_route_for(p["name"], p["coords"])
+        if official:
+            # 官方軌跡不太長（≤ 5 公里或 ≤ 最短路線 2 倍）才排第一；步道群之類的長軌跡放最後
+            shortest = min((x["distance_km"] for x in p["tracks"]), default=None)
+            if shortest is None or official["distance_km"] <= max(5, 2 * shortest):
+                p["tracks"].insert(0, official)
+            else:
+                p["tracks"].append(official)
         seen: dict[str, int] = {}
         for i, x in enumerate(p["tracks"], 1):   # 同名路線（例如都從同一條路進去）加上編號區分
             lab = x.get("label") or f"路線 {i}"
@@ -86,11 +118,17 @@ def forest_trails() -> dict:
         top = float(t["altitude_m"]) if str(t.get("altitude_m", "")).replace(".", "", 1).isdigit() else None
         eles = [e["ele"] for e in t["entrances"] if e.get("ele") is not None]
         t["est_ascent_m"] = round(max(0.0, top - min(eles))) if top is not None and eles else None
+        # 「最高海拔」不比登山口高（資料只記到登山口附近），估計值沒有意義：當作未知，不要顯示成 0
+        if t["est_ascent_m"] is not None and t["est_ascent_m"] < 20 and (t["length_km"] or 0) > 2:
+            t["est_ascent_m"] = None
         t["high_altitude"] = (top or 0) >= HIGH_ALTITUDE_M
         t.update(effort(t["length_km"], t["est_ascent_m"]) or {"effort_km": None, "effort_level": None})
         t.update(times(t["length_km"], t["est_ascent_m"], 0))
         # 有林業署官方軌跡：改用軌跡實際算出的上升下降（方向不一定，取較大者當去程上升）
         g = official.get(t["id"]) or osm_for.get(t["id"])
+        if t["length_km"] is None and g:   # 官方資料沒有長度：用軌跡長度
+            t["length_km"] = g["distance_km"]
+            t["length_from_track"] = True
         t["gpx"] = None
         if g:
             km = t["length_km"] if t["length_km"] is not None else g["distance_km"]
@@ -179,6 +217,11 @@ def hot_springs() -> dict:
 _FILE_OK = re.compile(r"(?:osm|small|hs|ot|ft|ap)-\d{1,12}(?:-\d)?\.gpx")
 
 
+# 名稱太籠統（看不出是哪裡的步道）就不列在「更多步道」
+GENERIC_NAMES = {"步道", "登山步道", "森林步道", "環山步道", "環湖步道", "櫻花步道", "健行步道", "自然步道", "親山步道",
+                 "景觀步道", "生態步道", "登山路線", "登山路徑", "古道", "山徑", "產業道路步道"}
+
+
 def _ok_track(t: dict) -> bool:
     try:
         th = t["trailhead"]
@@ -206,6 +249,21 @@ def baiyue_approach() -> dict:
 
 
 @lru_cache(maxsize=1)
+def planner() -> dict:
+    """百岳行程規劃路網（scripts/build_planner.py 產生）。"""
+    try:
+        data = _load("planner.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "nodes": [], "edges": [], "groups": []}
+    linked = {e["a"] for e in data["edges"]} | {e["b"] for e in data["edges"]}
+    for g in data["groups"]:
+        g["nodes"] = [i for i in g["nodes"] if i in linked]
+        g["peaks"] = [data["nodes"][i]["name"] for i in g["nodes"] if data["nodes"][i]["kind"] == "peak"]
+    data["groups"] = [g for g in data["groups"] if len(g["nodes"]) >= 2 and g["peaks"]]
+    return data
+
+
+@lru_cache(maxsize=1)
 def poi() -> dict:
     """登山口周邊：最後一間便利商店、下山順路美食（scripts/build_poi.py 產生）。"""
     try:
@@ -227,7 +285,7 @@ def osm_trails() -> dict:
         return {"source": "", "note": "", "trails": []}
     known = _county_points()
     # 林業署同名步道的軌跡已併到林業署那邊；檔名或數值不合格的項目一律略過（防建置資料被汙染）
-    data["trails"] = [t for t in data["trails"] if not t.get("forest_id") and _ok_track(t)]
+    data["trails"] = [t for t in data["trails"] if not t.get("forest_id") and _ok_track(t) and t["name"] not in GENERIC_NAMES]
     for t in data["trails"]:
         th = t["trailhead"]
         near = min(known, key=lambda k: (k[0] - th["lat"]) ** 2 + (k[1] - th["lon"]) ** 2) if known else None
