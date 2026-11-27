@@ -32,6 +32,7 @@ from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
+from .timeutil import now_tw, stamp, today_tw
 from .progress import create_user, load_progress, normalize_code, save_progress, summarize, user_progress_path
 from .watch import DEFAULT_INTERVAL, MIN_INTERVAL, WatchStore, check_all, describe
 
@@ -175,7 +176,7 @@ async def api_calendar(request: Request) -> JSONResponse:
     if park not in PARKS or not cabin or not 1 <= month <= 12:
         return JSONResponse({"error": "參數錯誤：需要 park、cabin、year、month"}, status_code=400)
     # 只接受今年前後一年，避免超出範圍的年份讓伺服器對官網連打二十幾次
-    this_year = dt.date.today().year
+    this_year = today_tw().year
     if not this_year - 1 <= year <= this_year + 1:
         return JSONResponse({"error": "year 只能是今年前後一年"}, status_code=400)
     # 山屋名稱必須和官網清單完全一致（用官網的名稱當快取鍵，避免任意字串塞爆快取、放大對官網的查詢）
@@ -224,7 +225,7 @@ async def _fetch_calendar(park: str, cabin: str, year: int, month: int) -> dict:
         "park": park,
         "cabin": name,
         "month": f"{year}-{month:02d}",
-        "queried_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "queried_at": stamp(),
         "days": days,
     }
 
@@ -332,7 +333,7 @@ async def api_baiyue(_: Request) -> JSONResponse:
         return JSONResponse({"error": str(e)}, status_code=502)
     meta = load_tracks()
     return JSONResponse({
-        "queried_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "queried_at": stamp(),
         "peaks": [p.to_dict() for p in plans],
         "tracks_source": meta.get("source", ""),
         "tracks_note": meta.get("note", ""),
@@ -498,7 +499,7 @@ async def _watch_loop() -> None:
             await _run_check()
         except Exception as e:  # 背景工作不能因單次錯誤停掉
             logging.getLogger(__name__).warning("缺額檢查失敗：%s", e)
-        _watch_state["next_check"] = (dt.datetime.now() + dt.timedelta(seconds=interval)).strftime("%H:%M")
+        _watch_state["next_check"] = (now_tw() + dt.timedelta(seconds=interval)).strftime("%H:%M")
         await asyncio.sleep(interval)
 
 

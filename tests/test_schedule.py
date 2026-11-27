@@ -44,7 +44,9 @@ def test_kuaigu_has_its_own_rule():
 
 
 def test_phase():
-    today = dt.date.today()
+    from hiking_mcp.timeutil import today_tw
+
+    today = today_tw()
     far = (today + dt.timedelta(days=200)).isoformat()
     assert key_dates("玉山", "", far)["phase"] == "尚未開放申請"
     soon = (today + dt.timedelta(days=2)).isoformat()

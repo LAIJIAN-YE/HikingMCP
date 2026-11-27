@@ -18,6 +18,7 @@ from .guide import permit_guide
 from .parks import national_parks
 from .notify import toast
 from .schedule import key_dates, rule_for
+from .timeutil import stamp, today_tw
 from .progress import load_progress, normalize_code, progress_path, save_progress, summarize, user_progress_path
 from .watch import WatchStore, check_all, describe
 from .portal import FORESTRY_ALIASES, PARK_CABIN_PAGES, HikePortal, PortalError, resolve_park
@@ -40,7 +41,7 @@ portal = HikePortal()
 
 
 def _now() -> str:
-    return dt.datetime.now().strftime("%Y-%m-%d %H:%M")
+    return stamp()
 
 
 def _norm(s: str) -> str:
@@ -163,7 +164,7 @@ async def get_cabin_availability(
         month: 月份 1-12，預設本月。
         only_available: 只回傳還有餘額的日期。
     """
-    today = dt.date.today()
+    today = today_tw()
     year = year or today.year
     month = month or today.month
     if not 1 <= month <= 12:

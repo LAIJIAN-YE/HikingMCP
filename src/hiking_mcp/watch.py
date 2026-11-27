@@ -15,6 +15,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from .portal import FORESTRY_ALIASES, PARK_CABIN_PAGES, HikePortal, PortalError
+from .timeutil import stamp, today_tw
 
 KINDS = ("any", "beds", "tents")
 MAX_DATES = 31
@@ -47,7 +48,7 @@ class Watch:
     notified: dict[str, bool] = field(default_factory=dict)
 
     def active_dates(self, today: dt.date | None = None) -> list[str]:
-        today = today or dt.date.today()
+        today = today or today_tw()
         return [d for d in self.dates if d >= today.isoformat()]
 
 
@@ -67,7 +68,7 @@ class Event:
 
 
 def _now() -> str:
-    return dt.datetime.now().strftime("%Y-%m-%d %H:%M")
+    return stamp()
 
 
 def _norm_park(park: str) -> str:
@@ -91,7 +92,7 @@ def _check_dates(dates: list[str]) -> list[str]:
         raise ValueError("至少要有一個日期")
     if len(out) > MAX_DATES:
         raise ValueError(f"一次最多盯 {MAX_DATES} 天")
-    if out[-1] < dt.date.today().isoformat():
+    if out[-1] < today_tw().isoformat():
         raise ValueError("日期都已經過了")
     return out
 

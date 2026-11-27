@@ -12,6 +12,8 @@ from __future__ import annotations
 import datetime as dt
 from dataclasses import asdict, dataclass
 
+from .timeutil import today_tw
+
 HIKE = "https://hike.taiwan.gov.tw/"
 
 
@@ -112,7 +114,7 @@ def key_dates(park: str, cabin: str, date: str | dt.date) -> dict:
         out["lottery"] = (d - dt.timedelta(days=r.lottery_days)).isoformat()
     if r.close_days:
         out["closes"] = (d - dt.timedelta(days=r.close_days)).isoformat()
-    today = dt.date.today().isoformat()
+    today = today_tw().isoformat()
     if "opens" in out and today < out["opens"]:
         out["phase"] = "尚未開放申請"
     elif "closes" in out and today > out["closes"]:
