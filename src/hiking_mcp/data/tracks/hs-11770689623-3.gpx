@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泡湯區：虷仔崙橋</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11770689623"><text>OpenStreetMap node 11770689623</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.528880" lon="120.965561"><name>泡湯區</name></wpt>
+<wpt lat="22.530039" lon="120.949510"><name>登山口（車道）</name></wpt>
+<trk><name>泡湯區：虷仔崙橋</name>
+<trkseg>
+<trkpt lat="22.530039" lon="120.949510"><ele>29</ele></trkpt>
+<trkpt lat="22.529753" lon="120.949658"><ele>29</ele></trkpt>
+<trkpt lat="22.529717" lon="120.950143"><ele>27</ele></trkpt>
+<trkpt lat="22.529683" lon="120.950628"><ele>27</ele></trkpt>
+<trkpt lat="22.529649" lon="120.951114"><ele>25</ele></trkpt>
+<trkpt lat="22.529615" lon="120.951599"><ele>25</ele></trkpt>
+<trkpt lat="22.529582" lon="120.952085"><ele>25</ele></trkpt>
+<trkpt lat="22.529548" lon="120.952570"><ele>24</ele></trkpt>
+<trkpt lat="22.529506" lon="120.953055"><ele>22</ele></trkpt>
+<trkpt lat="22.529462" lon="120.953539"><ele>20</ele></trkpt>
+<trkpt lat="22.529418" lon="120.954024"><ele>20</ele></trkpt>
+<trkpt lat="22.529374" lon="120.954508"><ele>21</ele></trkpt>
+<trkpt lat="22.529324" lon="120.954992"><ele>20</ele></trkpt>
+<trkpt lat="22.529273" lon="120.955476"><ele>19</ele></trkpt>
+<trkpt lat="22.529220" lon="120.955959"><ele>18</ele></trkpt>
+<trkpt lat="22.529167" lon="120.956443"><ele>19</ele></trkpt>
+<trkpt lat="22.529114" lon="120.956926"><ele>18</ele></trkpt>
+<trkpt lat="22.529061" lon="120.957409"><ele>17</ele></trkpt>
+<trkpt lat="22.529008" lon="120.957893"><ele>16</ele></trkpt>
+<trkpt lat="22.528955" lon="120.958376"><ele>16</ele></trkpt>
+<trkpt lat="22.528902" lon="120.958860"><ele>13</ele></trkpt>
+<trkpt lat="22.528844" lon="120.959342"><ele>13</ele></trkpt>
+<trkpt lat="22.528782" lon="120.959825"><ele>13</ele></trkpt>
+<trkpt lat="22.528721" lon="120.960307"><ele>12</ele></trkpt>
+<trkpt lat="22.528659" lon="120.960789"><ele>11</ele></trkpt>
+<trkpt lat="22.528822" lon="120.961154"><ele>12</ele></trkpt>
+<trkpt lat="22.528827" lon="120.961597"><ele>12</ele></trkpt>
+<trkpt lat="22.528804" lon="120.962082"><ele>12</ele></trkpt>
+<trkpt lat="22.528588" lon="120.962385"><ele>11</ele></trkpt>
+<trkpt lat="22.528478" lon="120.962843"><ele>10</ele></trkpt>
+<trkpt lat="22.528463" lon="120.963329"><ele>9</ele></trkpt>
+<trkpt lat="22.528448" lon="120.963816"><ele>8</ele></trkpt>
+<trkpt lat="22.528441" lon="120.964303"><ele>9</ele></trkpt>
+<trkpt lat="22.528437" lon="120.964790"><ele>9</ele></trkpt>
+<trkpt lat="22.528676" lon="120.965096"><ele>9</ele></trkpt>
+<trkpt lat="22.528969" lon="120.965338"><ele>9</ele></trkpt>
+<trkpt lat="22.528880" lon="120.965561"><ele>9</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

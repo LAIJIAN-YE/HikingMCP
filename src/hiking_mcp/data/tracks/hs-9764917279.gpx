@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>舊金山總督溫泉：由民生路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9764917279"><text>OpenStreetMap node 9764917279</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.222199" lon="121.646010"><name>舊金山總督溫泉</name></wpt>
+<wpt lat="25.222562" lon="121.646575"><name>登山口（民生路）</name></wpt>
+<trk><name>舊金山總督溫泉：由民生路</name>
+<trkseg>
+<trkpt lat="25.222562" lon="121.646575"><ele>6</ele></trkpt>
+<trkpt lat="25.222262" lon="121.646272"><ele>7</ele></trkpt>
+<trkpt lat="25.222199" lon="121.646010"><ele>10</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

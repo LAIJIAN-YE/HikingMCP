@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>SPA：由中正路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/13476285969"><text>OpenStreetMap node 13476285969</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.738565" lon="120.627713"><name>SPA</name></wpt>
+<wpt lat="22.735205" lon="120.627163"><name>登山口（中正路）</name></wpt>
+<trk><name>SPA：由中正路</name>
+<trkseg>
+<trkpt lat="22.735205" lon="120.627163"><ele>125</ele></trkpt>
+<trkpt lat="22.735587" lon="120.627420"><ele>124</ele></trkpt>
+<trkpt lat="22.735969" lon="120.627677"><ele>127</ele></trkpt>
+<trkpt lat="22.736382" lon="120.627848"><ele>130</ele></trkpt>
+<trkpt lat="22.736830" lon="120.627814"><ele>129</ele></trkpt>
+<trkpt lat="22.737279" lon="120.627782"><ele>129</ele></trkpt>
+<trkpt lat="22.737718" lon="120.627886"><ele>128</ele></trkpt>
+<trkpt lat="22.738153" lon="120.628009"><ele>129</ele></trkpt>
+<trkpt lat="22.738588" lon="120.628132"><ele>130</ele></trkpt>
+<trkpt lat="22.738820" lon="120.628056"><ele>129</ele></trkpt>
+<trkpt lat="22.738538" lon="120.627822"><ele>128</ele></trkpt>
+<trkpt lat="22.738565" lon="120.627713"><ele>127</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

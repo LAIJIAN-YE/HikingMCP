@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泡湯區：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11770689623"><text>OpenStreetMap node 11770689623</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.528880" lon="120.965561"><name>泡湯區</name></wpt>
+<wpt lat="22.530881" lon="120.963668"><name>登山口（車道）</name></wpt>
+<trk><name>泡湯區：路線 1</name>
+<trkseg>
+<trkpt lat="22.530881" lon="120.963668"><ele>26</ele></trkpt>
+<trkpt lat="22.530609" lon="120.964053"><ele>23</ele></trkpt>
+<trkpt lat="22.530421" lon="120.964494"><ele>19</ele></trkpt>
+<trkpt lat="22.530312" lon="120.964965"><ele>18</ele></trkpt>
+<trkpt lat="22.530107" lon="120.965385"><ele>15</ele></trkpt>
+<trkpt lat="22.529680" lon="120.965452"><ele>11</ele></trkpt>
+<trkpt lat="22.529248" lon="120.965316"><ele>9</ele></trkpt>
+<trkpt lat="22.528924" lon="120.965425"><ele>9</ele></trkpt>
+<trkpt lat="22.528880" lon="120.965561"><ele>9</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

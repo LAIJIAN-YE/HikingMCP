@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>六重溪溫泉：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9792732712"><text>OpenStreetMap node 9792732712</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.312979" lon="120.478541"><name>六重溪溫泉</name></wpt>
+<wpt lat="23.304539" lon="120.472176"><name>登山口（車道）</name></wpt>
+<trk><name>六重溪溫泉：路線 1</name>
+<trkseg>
+<trkpt lat="23.304539" lon="120.472176"><ele>142</ele></trkpt>
+<trkpt lat="23.304955" lon="120.472357"><ele>132</ele></trkpt>
+<trkpt lat="23.305200" lon="120.472755"><ele>132</ele></trkpt>
+<trkpt lat="23.305516" lon="120.472970"><ele>131</ele></trkpt>
+<trkpt lat="23.305900" lon="120.472716"><ele>129</ele></trkpt>
+<trkpt lat="23.306318" lon="120.472544"><ele>127</ele></trkpt>
+<trkpt lat="23.306726" lon="120.472607"><ele>124</ele></trkpt>
+<trkpt lat="23.306981" lon="120.473008"><ele>121</ele></trkpt>
+<trkpt lat="23.307141" lon="120.473459"><ele>120</ele></trkpt>
+<trkpt lat="23.307304" lon="120.473892"><ele>119</ele></trkpt>
+<trkpt lat="23.307630" lon="120.474229"><ele>119</ele></trkpt>
+<trkpt lat="23.308011" lon="120.474162"><ele>120</ele></trkpt>
+<trkpt lat="23.308433" lon="120.474049"><ele>123</ele></trkpt>
+<trkpt lat="23.308874" lon="120.474021"><ele>125</ele></trkpt>
+<trkpt lat="23.309308" lon="120.473891"><ele>126</ele></trkpt>
+<trkpt lat="23.309680" lon="120.473628"><ele>128</ele></trkpt>
+<trkpt lat="23.310004" lon="120.473292"><ele>130</ele></trkpt>
+<trkpt lat="23.310139" lon="120.472832"><ele>121</ele></trkpt>
+<trkpt lat="23.310401" lon="120.472435"><ele>117</ele></trkpt>
+<trkpt lat="23.310681" lon="120.472122"><ele>118</ele></trkpt>
+<trkpt lat="23.311111" lon="120.472264"><ele>122</ele></trkpt>
+<trkpt lat="23.311544" lon="120.472381"><ele>117</ele></trkpt>
+<trkpt lat="23.311992" lon="120.472377"><ele>112</ele></trkpt>
+<trkpt lat="23.311964" lon="120.472739"><ele>116</ele></trkpt>
+<trkpt lat="23.311574" lon="120.472964"><ele>123</ele></trkpt>
+<trkpt lat="23.311448" lon="120.473425"><ele>130</ele></trkpt>
+<trkpt lat="23.311495" lon="120.473908"><ele>132</ele></trkpt>
+<trkpt lat="23.311854" lon="120.474181"><ele>127</ele></trkpt>
+<trkpt lat="23.311917" lon="120.474639"><ele>131</ele></trkpt>
+<trkpt lat="23.311969" lon="120.475108"><ele>135</ele></trkpt>
+<trkpt lat="23.311850" lon="120.475574"><ele>139</ele></trkpt>
+<trkpt lat="23.312098" lon="120.475943"><ele>145</ele></trkpt>
+<trkpt lat="23.312492" lon="120.476158"><ele>151</ele></trkpt>
+<trkpt lat="23.312789" lon="120.475818"><ele>146</ele></trkpt>
+<trkpt lat="23.313157" lon="120.476019"><ele>162</ele></trkpt>
+<trkpt lat="23.313464" lon="120.476375"><ele>177</ele></trkpt>
+<trkpt lat="23.313816" lon="120.476674"><ele>187</ele></trkpt>
+<trkpt lat="23.314078" lon="120.477061"><ele>194</ele></trkpt>
+<trkpt lat="23.313693" lon="120.477012"><ele>197</ele></trkpt>
+<trkpt lat="23.313286" lon="120.476929"><ele>190</ele></trkpt>
+<trkpt lat="23.313134" lon="120.477359"><ele>192</ele></trkpt>
+<trkpt lat="23.313153" lon="120.477838"><ele>199</ele></trkpt>
+<trkpt lat="23.313028" lon="120.478303"><ele>202</ele></trkpt>
+<trkpt lat="23.312979" lon="120.478541"><ele>203</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

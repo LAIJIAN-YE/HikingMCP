@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泡泡湧泉：由嶺腳路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3611938526"><text>OpenStreetMap node 3611938526</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.613715" lon="121.857064"><name>泡泡湧泉</name></wpt>
+<wpt lat="24.612922" lon="121.855089"><name>登山口（嶺腳路）</name></wpt>
+<trk><name>泡泡湧泉：由嶺腳路</name>
+<trkseg>
+<trkpt lat="24.612922" lon="121.855089"><ele>10</ele></trkpt>
+<trkpt lat="24.612892" lon="121.855577"><ele>11</ele></trkpt>
+<trkpt lat="24.612983" lon="121.856060"><ele>12</ele></trkpt>
+<trkpt lat="24.613295" lon="121.856411"><ele>10</ele></trkpt>
+<trkpt lat="24.613625" lon="121.856746"><ele>6</ele></trkpt>
+<trkpt lat="24.613701" lon="121.857055"><ele>4</ele></trkpt>
+<trkpt lat="24.613715" lon="121.857064"><ele>4</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

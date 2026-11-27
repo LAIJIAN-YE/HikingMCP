@@ -750,6 +750,56 @@ def test_gpx_upload_estimates_time_and_pace(mocked: Page, tmp_path):
     expect(page.locator("#paceText")).to_have_text("標準速度")
 
 
+def test_hot_springs_tab(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="郊山步道").click()
+    page.locator("#trKindSeg button[data-kind=hot]").click()
+    expect(page.locator("#trSummary")).to_contain_text("野溪溫泉")
+    expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "下切／爬升", "體力", "所需時間", "GPX"])
+    assert page.locator("#trList tbody tr").count() >= 50
+    expect(page.locator("#trList")).not_to_contain_text("浴室")
+    page.locator("#trSearch").fill("栗松")
+    page.locator("#trList button.nm").first.click()
+    sheet = page.locator("#peakSheet")
+    expect(sheet.locator(".warnnote")).to_contain_text("溪水暴漲")
+    expect(sheet.get_by_role("link", name="溫泉位置")).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/"))
+    page.keyboard.press("Escape")
+    expect(page.locator("#trNote")).to_contain_text("OpenStreetMap")
+
+
+def test_week_view(mocked: Page):
+    page = mocked
+    page.locator("#modeSeg button[data-mode=week]").click()
+    expect(page.locator("#modeSeg button[data-mode=week]")).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#dayView")).to_be_visible()
+    expect(page.locator("#gridWrap")).to_be_visible()
+    expect(page.locator("#dayList")).to_be_hidden()
+    expect(page.locator("#grid thead th")).to_have_count(8)          # 山屋欄＋7 天
+    expect(page.locator("#dayTitle")).to_contain_text("～")
+    page.locator("#dayStrip button[data-day='2026-12-10']").click()
+    expect(page.locator("#grid thead th").nth(1)).to_contain_text("10")
+    expect(page.locator("#dayStrip button.inweek")).to_have_count(6)
+    page.reload()
+    expect(page.locator("#modeSeg button[data-mode=week]")).to_have_attribute("aria-pressed", "true")
+
+
+def test_store_waypoint_and_food_list(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="郊山步道").click()
+    page.locator("#trSearch").fill("七星山")
+    page.locator("#trList button.nm").first.click()
+    sheet = page.locator("#peakSheet")
+    nav = sheet.get_by_role("link", name=re.compile("先經")).first
+    expect(nav).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/\?api=1&destination=[\d.]+,[\d.]+&waypoints=[\d.]+,[\d.]+$"))
+    expect(sheet.locator(".storeline").first).to_contain_text(re.compile(r"進山前最後補給.*(有廁所|廁所未確認)"))
+    sheet.locator("button[data-food]").first.click()
+    expect(sheet.locator("h2")).to_contain_text("下山順路美食")
+    assert sheet.locator(".routecards li").count() >= 3
+    expect(sheet.get_by_role("link", name="Google 評價").first).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/search/"))
+    sheet.locator("button.back").click()
+    expect(sheet.locator(".routecards li").first).to_contain_text("路線 1")
+
+
 def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
     page = mocked
     f = tmp_path / "x.gpx"

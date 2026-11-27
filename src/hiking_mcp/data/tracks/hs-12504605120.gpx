@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>知本野溪溫泉露頭：龍泉路148巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12504605120"><text>OpenStreetMap node 12504605120</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.693357" lon="120.997761"><name>知本野溪溫泉露頭</name></wpt>
+<wpt lat="22.690987" lon="120.997431"><name>登山口（龍泉路）</name></wpt>
+<trk><name>知本野溪溫泉露頭：龍泉路148巷</name>
+<trkseg>
+<trkpt lat="22.690987" lon="120.997431"><ele>137</ele></trkpt>
+<trkpt lat="22.691398" lon="120.997622"><ele>132</ele></trkpt>
+<trkpt lat="22.691838" lon="120.997647"><ele>124</ele></trkpt>
+<trkpt lat="22.692211" lon="120.997563"><ele>119</ele></trkpt>
+<trkpt lat="22.692447" lon="120.997926"><ele>115</ele></trkpt>
+<trkpt lat="22.692797" lon="120.997908"><ele>109</ele></trkpt>
+<trkpt lat="22.693232" lon="120.997790"><ele>109</ele></trkpt>
+<trkpt lat="22.693357" lon="120.997761"><ele>110</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

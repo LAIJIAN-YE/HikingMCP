@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>豐漁社區公共溫泉浴室：水尾景觀橋</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11633964363"><text>OpenStreetMap node 11633964363</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.222061" lon="121.646931"><name>豐漁社區公共溫泉浴室</name></wpt>
+<wpt lat="25.216838" lon="121.649801"><name>登山口（下社路）</name></wpt>
+<trk><name>豐漁社區公共溫泉浴室：水尾景觀橋</name>
+<trkseg>
+<trkpt lat="25.216838" lon="121.649801"><ele>4</ele></trkpt>
+<trkpt lat="25.217252" lon="121.649985"><ele>5</ele></trkpt>
+<trkpt lat="25.217693" lon="121.650032"><ele>3</ele></trkpt>
+<trkpt lat="25.218121" lon="121.649887"><ele>2</ele></trkpt>
+<trkpt lat="25.218487" lon="121.649601"><ele>3</ele></trkpt>
+<trkpt lat="25.218855" lon="121.649317"><ele>3</ele></trkpt>
+<trkpt lat="25.219240" lon="121.649059"><ele>1</ele></trkpt>
+<trkpt lat="25.219627" lon="121.648807"><ele>1</ele></trkpt>
+<trkpt lat="25.220013" lon="121.648552"><ele>1</ele></trkpt>
+<trkpt lat="25.220403" lon="121.648304"><ele>3</ele></trkpt>
+<trkpt lat="25.220818" lon="121.648114"><ele>3</ele></trkpt>
+<trkpt lat="25.221194" lon="121.647880"><ele>4</ele></trkpt>
+<trkpt lat="25.221560" lon="121.647601"><ele>5</ele></trkpt>
+<trkpt lat="25.221996" lon="121.647597"><ele>4</ele></trkpt>
+<trkpt lat="25.222256" lon="121.647240"><ele>3</ele></trkpt>
+<trkpt lat="25.222132" lon="121.646941"><ele>3</ele></trkpt>
+<trkpt lat="25.222061" lon="121.646931"><ele>2</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

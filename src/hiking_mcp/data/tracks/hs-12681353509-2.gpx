@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>溫泉露頭：榮華巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12681353509"><text>OpenStreetMap node 12681353509</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.025231" lon="121.193950"><name>溫泉露頭</name></wpt>
+<wpt lat="24.015782" lon="121.187052"><name>登山口（榮華巷）</name></wpt>
+<trk><name>溫泉露頭：榮華巷</name>
+<trkseg>
+<trkpt lat="24.015782" lon="121.187052"><ele>1136</ele></trkpt>
+<trkpt lat="24.016202" lon="121.187164"><ele>1135</ele></trkpt>
+<trkpt lat="24.016626" lon="121.187326"><ele>1130</ele></trkpt>
+<trkpt lat="24.017028" lon="121.187499"><ele>1128</ele></trkpt>
+<trkpt lat="24.017290" lon="121.187887"><ele>1132</ele></trkpt>
+<trkpt lat="24.017311" lon="121.188371"><ele>1143</ele></trkpt>
+<trkpt lat="24.017062" lon="121.188537"><ele>1154</ele></trkpt>
+<trkpt lat="24.016660" lon="121.188352"><ele>1160</ele></trkpt>
+<trkpt lat="24.016403" lon="121.188322"><ele>1165</ele></trkpt>
+<trkpt lat="24.016698" lon="121.188677"><ele>1168</ele></trkpt>
+<trkpt lat="24.016789" lon="121.189063"><ele>1174</ele></trkpt>
+<trkpt lat="24.017005" lon="121.189393"><ele>1174</ele></trkpt>
+<trkpt lat="24.017357" lon="121.189700"><ele>1174</ele></trkpt>
+<trkpt lat="24.017613" lon="121.190096"><ele>1178</ele></trkpt>
+<trkpt lat="24.018007" lon="121.190273"><ele>1182</ele></trkpt>
+<trkpt lat="24.018445" lon="121.190276"><ele>1169</ele></trkpt>
+<trkpt lat="24.018755" lon="121.190609"><ele>1169</ele></trkpt>
+<trkpt lat="24.019084" lon="121.190384"><ele>1159</ele></trkpt>
+<trkpt lat="24.019534" lon="121.190402"><ele>1160</ele></trkpt>
+<trkpt lat="24.019983" lon="121.190400"><ele>1163</ele></trkpt>
+<trkpt lat="24.020432" lon="121.190386"><ele>1180</ele></trkpt>
+<trkpt lat="24.020794" lon="121.190109"><ele>1175</ele></trkpt>
+<trkpt lat="24.020953" lon="121.189656"><ele>1156</ele></trkpt>
+<trkpt lat="24.021087" lon="121.189187"><ele>1144</ele></trkpt>
+<trkpt lat="24.021455" lon="121.189357"><ele>1164</ele></trkpt>
+<trkpt lat="24.021851" lon="121.189584"><ele>1163</ele></trkpt>
+<trkpt lat="24.022243" lon="121.189812"><ele>1160</ele></trkpt>
+<trkpt lat="24.022691" lon="121.189804"><ele>1146</ele></trkpt>
+<trkpt lat="24.023035" lon="121.190098"><ele>1146</ele></trkpt>
+<trkpt lat="24.023209" lon="121.190524"><ele>1150</ele></trkpt>
+<trkpt lat="24.023423" lon="121.190574"><ele>1144</ele></trkpt>
+<trkpt lat="24.023484" lon="121.190102"><ele>1134</ele></trkpt>
+<trkpt lat="24.023378" lon="121.189627"><ele>1124</ele></trkpt>
+<trkpt lat="24.023543" lon="121.189259"><ele>1107</ele></trkpt>
+<trkpt lat="24.023790" lon="121.188865"><ele>1098</ele></trkpt>
+<trkpt lat="24.024004" lon="121.189168"><ele>1101</ele></trkpt>
+<trkpt lat="24.024100" lon="121.189644"><ele>1104</ele></trkpt>
+<trkpt lat="24.024215" lon="121.190120"><ele>1107</ele></trkpt>
+<trkpt lat="24.024311" lon="121.190600"><ele>1112</ele></trkpt>
+<trkpt lat="24.024190" lon="121.191052"><ele>1123</ele></trkpt>
+<trkpt lat="24.024197" lon="121.191540"><ele>1124</ele></trkpt>
+<trkpt lat="24.024195" lon="121.192029"><ele>1125</ele></trkpt>
+<trkpt lat="24.024294" lon="121.192502"><ele>1117</ele></trkpt>
+<trkpt lat="24.024294" lon="121.192862"><ele>1114</ele></trkpt>
+<trkpt lat="24.024348" lon="121.193341"><ele>1113</ele></trkpt>
+<trkpt lat="24.024421" lon="121.193820"><ele>1140</ele></trkpt>
+<trkpt lat="24.024459" lon="121.194066"><ele>1158</ele></trkpt>
+<trkpt lat="24.024891" lon="121.194081"><ele>1140</ele></trkpt>
+<trkpt lat="24.025231" lon="121.193950"><ele>1138</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

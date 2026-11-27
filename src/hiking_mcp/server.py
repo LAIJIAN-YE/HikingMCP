@@ -515,6 +515,31 @@ def search_popular_trails(
 
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def search_hot_springs(keyword: str = "", county: str = "", wild_only: bool = True, limit: int = 20) -> dict:
+    """查臺灣的野溪溫泉（與溫泉區）位置，以及由 OpenStreetMap 路網算出的步行路線：
+    距離、下切／爬升、體力等級、預估時間、登山口導航與 GPX。
+
+    野溪溫泉常因颱風、豪雨、落石、林道中斷、私有地或保護區而封閉；資料只是群眾標記，
+    回答時務必提醒使用者出發前查當地公告、注意溪水暴漲。
+
+    Args:
+        keyword: 溫泉名稱，例如「栗松」「四重溪」。
+        county: 縣市（依最近的已知地點估算），例如「臺東」「宜蘭」。
+        wild_only: 只列野溪溫泉（排除開發過的溫泉區、浴室）。
+        limit: 最多回傳幾處（預設 20）。
+    """
+    data = extras.hot_springs()
+    hits = extras.search_hot_springs(keyword, county, wild_only)
+    return {
+        "source": data["source"],
+        "total_matches": len(hits),
+        "springs": hits[: max(1, limit)],
+        "note": data["note"],
+        "safety": "雨季與颱風後溪水暴漲、落石頻繁；請勿單獨前往，避開午後雷陣雨，並確認沒有封閉或禁止進入的公告。",
+    }
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def estimate_hiking_time(
     gpx_text: str = "", distance_km: float = 0, ascent_m: float = 0, descent_m: float = 0, pace_factor: float = 1.0
 ) -> dict:

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石湯溫泉：由大窩橋</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/287035727"><text>OpenStreetMap way 287035727</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.417023" lon="120.863597"><name>石湯溫泉</name></wpt>
+<wpt lat="24.411692" lon="120.866382"><name>登山口（大窩橋）</name></wpt>
+<trk><name>石湯溫泉：由大窩橋</name>
+<trkseg>
+<trkpt lat="24.411692" lon="120.866382"><ele>263</ele></trkpt>
+<trkpt lat="24.412119" lon="120.866502"><ele>264</ele></trkpt>
+<trkpt lat="24.412568" lon="120.866506"><ele>266</ele></trkpt>
+<trkpt lat="24.413011" lon="120.866424"><ele>263</ele></trkpt>
+<trkpt lat="24.413426" lon="120.866238"><ele>263</ele></trkpt>
+<trkpt lat="24.413794" lon="120.865960"><ele>264</ele></trkpt>
+<trkpt lat="24.413997" lon="120.865521"><ele>261</ele></trkpt>
+<trkpt lat="24.414171" lon="120.865065"><ele>260</ele></trkpt>
+<trkpt lat="24.414347" lon="120.864611"><ele>261</ele></trkpt>
+<trkpt lat="24.414523" lon="120.864157"><ele>262</ele></trkpt>
+<trkpt lat="24.414757" lon="120.863745"><ele>260</ele></trkpt>
+<trkpt lat="24.415100" lon="120.863425"><ele>260</ele></trkpt>
+<trkpt lat="24.415460" lon="120.863140"><ele>260</ele></trkpt>
+<trkpt lat="24.415885" lon="120.863239"><ele>261</ele></trkpt>
+<trkpt lat="24.416295" lon="120.863442"><ele>262</ele></trkpt>
+<trkpt lat="24.416703" lon="120.863648"><ele>264</ele></trkpt>
+<trkpt lat="24.417023" lon="120.863597"><ele>261</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

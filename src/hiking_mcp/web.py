@@ -57,6 +57,11 @@ async def _portal_pool() -> asyncio.Queue[HikePortal]:
     return _pool
 
 
+# 美食地圖：MapLibre GL 固定版本（前端另用 SRI 驗證檔案沒被竄改），圖磚用 OpenFreeMap（免金鑰、需標示出處）
+MAPLIBRE_BASE = "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/"
+TILES = "https://tiles.openfreemap.org"
+
+
 def _csp_for(html: str) -> str:
     """只允許頁面裡這段內嵌程式（以 SHA-256 雜湊指定），其餘一律不准執行。"""
     hashes = " ".join(
@@ -65,11 +70,12 @@ def _csp_for(html: str) -> str:
     )
     return (
         "default-src 'self'; "
-        f"script-src {hashes}; "
-        "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+        f"script-src {hashes} {MAPLIBRE_BASE}maplibre-gl.js; "
+        f"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com {MAPLIBRE_BASE}maplibre-gl.css; "
         "font-src https://fonts.gstatic.com; "
-        "img-src 'self' data:; "
-        "connect-src 'self'; "
+        f"img-src 'self' data: blob: {TILES}; "
+        f"connect-src 'self' {TILES}; "
+        "worker-src blob:; frame-src 'none'; "
         "frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
     )
 
@@ -82,7 +88,7 @@ def data_version() -> str:
     global _DATA_VERSION
     if _DATA_VERSION is None:
         h = hashlib.sha256()
-        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json"):
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
@@ -367,6 +373,9 @@ async def api_extras(_: Request) -> JSONResponse:
         "small100_source": small["source"],
         "small100_tracks_source": small["tracks_source"],
         "small100_tracks_note": small["tracks_note"],
+        "hot_springs": extras.hot_springs()["springs"],
+        "hot_source": extras.hot_springs()["source"],
+        "hot_note": extras.hot_springs()["note"],
         "trails": trails["trails"],
         "trails_source": trails["source"],
         "trails_note": trails["note"],
@@ -377,6 +386,11 @@ async def api_extras(_: Request) -> JSONResponse:
 async def api_names(_: Request) -> JSONResponse:
     """英文介面的名稱對照（山名、步道、縣市、分區）。"""
     return JSONResponse(extras.en_names(), headers={"Cache-Control": "public, max-age=86400"})
+
+
+async def api_poi(_: Request) -> JSONResponse:
+    """登山口周邊便利商店與下山順路美食（靜態資料）。"""
+    return JSONResponse(extras.poi(), headers={"Cache-Control": "public, max-age=86400"})
 
 
 async def _progress_payload(climbed: dict) -> dict:
@@ -590,7 +604,7 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^(?:osm|small)-\d{1,12}(?:-\d)?\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small|hs)-\d{1,12}(?:-\d)?\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:
@@ -617,6 +631,7 @@ _routes = [
     Route("/api/baiyue", api_baiyue),
     Route("/api/extras", api_extras),
     Route("/api/names", api_names),
+    Route("/api/poi", api_poi),
     Route("/api/progress", api_progress, methods=["GET", "PUT"]),
     Route("/api/users", api_users, methods=["POST"]),
 ]

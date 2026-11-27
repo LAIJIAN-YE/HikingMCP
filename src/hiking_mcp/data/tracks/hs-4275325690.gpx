@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>野溪溫泉露頭：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4275325690"><text>OpenStreetMap node 4275325690</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.890020" lon="121.069693"><name>野溪溫泉露頭</name></wpt>
+<wpt lat="22.890045" lon="121.070010"><name>登山口（車道）</name></wpt>
+<trk><name>野溪溫泉露頭：路線 1</name>
+<trkseg>
+<trkpt lat="22.890045" lon="121.070010"><ele>187</ele></trkpt>
+<trkpt lat="22.889944" lon="121.069792"><ele>184</ele></trkpt>
+<trkpt lat="22.890020" lon="121.069693"><ele>185</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

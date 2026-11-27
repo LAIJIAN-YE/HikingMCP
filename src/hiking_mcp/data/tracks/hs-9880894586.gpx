@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>萬榮溫泉：萬榮溫泉溯溪路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9880894586"><text>OpenStreetMap node 9880894586</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.724196" lon="121.370839"><name>萬榮溫泉</name></wpt>
+<wpt lat="23.720507" lon="121.389144"><name>登山口（車道）</name></wpt>
+<trk><name>萬榮溫泉：萬榮溫泉溯溪路線</name>
+<trkseg>
+<trkpt lat="23.720507" lon="121.389144"><ele>187</ele></trkpt>
+<trkpt lat="23.720554" lon="121.388686"><ele>179</ele></trkpt>
+<trkpt lat="23.720176" lon="121.388618"><ele>174</ele></trkpt>
+<trkpt lat="23.720226" lon="121.388139"><ele>170</ele></trkpt>
+<trkpt lat="23.720348" lon="121.387666"><ele>170</ele></trkpt>
+<trkpt lat="23.720472" lon="121.387194"><ele>175</ele></trkpt>
+<trkpt lat="23.720695" lon="121.386788"><ele>175</ele></trkpt>
+<trkpt lat="23.720919" lon="121.386376"><ele>177</ele></trkpt>
+<trkpt lat="23.721076" lon="121.385915"><ele>180</ele></trkpt>
+<trkpt lat="23.721248" lon="121.385462"><ele>179</ele></trkpt>
+<trkpt lat="23.721346" lon="121.384988"><ele>179</ele></trkpt>
+<trkpt lat="23.721179" lon="121.384569"><ele>177</ele></trkpt>
+<trkpt lat="23.721105" lon="121.384139"><ele>179</ele></trkpt>
+<trkpt lat="23.720900" lon="121.383703"><ele>178</ele></trkpt>
+<trkpt lat="23.720642" lon="121.383303"><ele>179</ele></trkpt>
+<trkpt lat="23.720343" lon="121.382936"><ele>181</ele></trkpt>
+<trkpt lat="23.720055" lon="121.382561"><ele>183</ele></trkpt>
+<trkpt lat="23.719715" lon="121.382247"><ele>181</ele></trkpt>
+<trkpt lat="23.719401" lon="121.381926"><ele>178</ele></trkpt>
+<trkpt lat="23.719196" lon="121.381498"><ele>180</ele></trkpt>
+<trkpt lat="23.718972" lon="121.381076"><ele>188</ele></trkpt>
+<trkpt lat="23.718708" lon="121.380689"><ele>186</ele></trkpt>
+<trkpt lat="23.718733" lon="121.380203"><ele>186</ele></trkpt>
+<trkpt lat="23.718562" lon="121.379767"><ele>191</ele></trkpt>
+<trkpt lat="23.718558" lon="121.379278"><ele>195</ele></trkpt>
+<trkpt lat="23.718657" lon="121.378810"><ele>203</ele></trkpt>
+<trkpt lat="23.718826" lon="121.378354"><ele>207</ele></trkpt>
+<trkpt lat="23.718845" lon="121.377873"><ele>206</ele></trkpt>
+<trkpt lat="23.718873" lon="121.377383"><ele>199</ele></trkpt>
+<trkpt lat="23.719058" lon="121.376950"><ele>195</ele></trkpt>
+<trkpt lat="23.719342" lon="121.376573"><ele>193</ele></trkpt>
+<trkpt lat="23.719620" lon="121.376242"><ele>211</ele></trkpt>
+<trkpt lat="23.720027" lon="121.376394"><ele>216</ele></trkpt>
+<trkpt lat="23.720411" lon="121.376650"><ele>207</ele></trkpt>
+<trkpt lat="23.720816" lon="121.376854"><ele>208</ele></trkpt>
+<trkpt lat="23.721259" lon="121.376853"><ele>205</ele></trkpt>
+<trkpt lat="23.721661" lon="121.376639"><ele>202</ele></trkpt>
+<trkpt lat="23.722004" lon="121.376338"><ele>216</ele></trkpt>
+<trkpt lat="23.722432" lon="121.376187"><ele>215</ele></trkpt>
+<trkpt lat="23.722826" lon="121.375963"><ele>223</ele></trkpt>
+<trkpt lat="23.723215" lon="121.375753"><ele>220</ele></trkpt>
+<trkpt lat="23.723625" lon="121.375578"><ele>220</ele></trkpt>
+<trkpt lat="23.724064" lon="121.375546"><ele>223</ele></trkpt>
+<trkpt lat="23.724505" lon="121.375486"><ele>235</ele></trkpt>
+<trkpt lat="23.724643" lon="121.375065"><ele>235</ele></trkpt>
+<trkpt lat="23.724843" lon="121.374637"><ele>234</ele></trkpt>
+<trkpt lat="23.724858" lon="121.374155"><ele>226</ele></trkpt>
+<trkpt lat="23.724834" lon="121.373666"><ele>233</ele></trkpt>
+<trkpt lat="23.724625" lon="121.373240"><ele>227</ele></trkpt>
+<trkpt lat="23.724367" lon="121.372837"><ele>220</ele></trkpt>
+<trkpt lat="23.724071" lon="121.372469"><ele>220</ele></trkpt>
+<trkpt lat="23.723901" lon="121.372061"><ele>215</ele></trkpt>
+<trkpt lat="23.723817" lon="121.371595"><ele>230</ele></trkpt>
+<trkpt lat="23.723962" lon="121.371144"><ele>217</ele></trkpt>
+<trkpt lat="23.724196" lon="121.370839"><ele>219</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

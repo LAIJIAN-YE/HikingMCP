@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大油坑溫泉：挑硫古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/6929241885"><text>OpenStreetMap node 6929241885</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.172213" lon="121.580040"><name>大油坑溫泉</name></wpt>
+<wpt lat="25.179806" lon="121.579763"><name>登山口（竹子湖路）</name></wpt>
+<trk><name>大油坑溫泉：挑硫古道</name>
+<trkseg>
+<trkpt lat="25.179806" lon="121.579763"><ele>390</ele></trkpt>
+<trkpt lat="25.179905" lon="121.580220"><ele>392</ele></trkpt>
+<trkpt lat="25.179679" lon="121.580564"><ele>406</ele></trkpt>
+<trkpt lat="25.179530" lon="121.580510"><ele>410</ele></trkpt>
+<trkpt lat="25.179387" lon="121.580236"><ele>410</ele></trkpt>
+<trkpt lat="25.179231" lon="121.580235"><ele>414</ele></trkpt>
+<trkpt lat="25.178970" lon="121.580226"><ele>424</ele></trkpt>
+<trkpt lat="25.178560" lon="121.580388"><ele>443</ele></trkpt>
+<trkpt lat="25.178362" lon="121.580101"><ele>445</ele></trkpt>
+<trkpt lat="25.178191" lon="121.579796"><ele>442</ele></trkpt>
+<trkpt lat="25.177783" lon="121.579958"><ele>458</ele></trkpt>
+<trkpt lat="25.177573" lon="121.579588"><ele>449</ele></trkpt>
+<trkpt lat="25.177199" lon="121.579659"><ele>468</ele></trkpt>
+<trkpt lat="25.176853" lon="121.579947"><ele>490</ele></trkpt>
+<trkpt lat="25.176538" lon="121.579862"><ele>490</ele></trkpt>
+<trkpt lat="25.176229" lon="121.579535"><ele>482</ele></trkpt>
+<trkpt lat="25.176012" lon="121.579904"><ele>500</ele></trkpt>
+<trkpt lat="25.175733" lon="121.580193"><ele>510</ele></trkpt>
+<trkpt lat="25.175306" lon="121.580346"><ele>514</ele></trkpt>
+<trkpt lat="25.174893" lon="121.580443"><ele>522</ele></trkpt>
+<trkpt lat="25.174458" lon="121.580374"><ele>526</ele></trkpt>
+<trkpt lat="25.174466" lon="121.580493"><ele>526</ele></trkpt>
+<trkpt lat="25.174379" lon="121.580687"><ele>527</ele></trkpt>
+<trkpt lat="25.173972" lon="121.580522"><ele>531</ele></trkpt>
+<trkpt lat="25.173616" lon="121.580306"><ele>540</ele></trkpt>
+<trkpt lat="25.173208" lon="121.580219"><ele>539</ele></trkpt>
+<trkpt lat="25.172847" lon="121.580081"><ele>543</ele></trkpt>
+<trkpt lat="25.172468" lon="121.580197"><ele>545</ele></trkpt>
+<trkpt lat="25.172213" lon="121.580040"><ele>553</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

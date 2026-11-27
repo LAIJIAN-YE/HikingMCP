@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中崙溫泉：由澐密戰備道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/8871249095"><text>OpenStreetMap node 8871249095</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.375920" lon="120.560492"><name>中崙溫泉</name></wpt>
+<wpt lat="23.376934" lon="120.562275"><name>登山口（澐密戰備道路）</name></wpt>
+<trk><name>中崙溫泉：由澐密戰備道路</name>
+<trkseg>
+<trkpt lat="23.376934" lon="120.562275"><ele>348</ele></trkpt>
+<trkpt lat="23.377307" lon="120.562504"><ele>350</ele></trkpt>
+<trkpt lat="23.377706" lon="120.562545"><ele>351</ele></trkpt>
+<trkpt lat="23.378009" lon="120.562191"><ele>357</ele></trkpt>
+<trkpt lat="23.378147" lon="120.561801"><ele>362</ele></trkpt>
+<trkpt lat="23.377836" lon="120.561537"><ele>366</ele></trkpt>
+<trkpt lat="23.377768" lon="120.561244"><ele>366</ele></trkpt>
+<trkpt lat="23.377869" lon="120.560797"><ele>368</ele></trkpt>
+<trkpt lat="23.377487" lon="120.560574"><ele>368</ele></trkpt>
+<trkpt lat="23.377103" lon="120.560318"><ele>373</ele></trkpt>
+<trkpt lat="23.376736" lon="120.560040"><ele>376</ele></trkpt>
+<trkpt lat="23.376351" lon="120.559970"><ele>385</ele></trkpt>
+<trkpt lat="23.376125" lon="120.560383"><ele>383</ele></trkpt>
+<trkpt lat="23.375920" lon="120.560492"><ele>383</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

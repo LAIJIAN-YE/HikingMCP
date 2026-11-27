@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>馬陵溫泉：由台8臨37線 (中橫便道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4134783078"><text>OpenStreetMap node 4134783078</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.229081" lon="121.055713"><name>馬陵溫泉</name></wpt>
+<wpt lat="24.227340" lon="121.056569"><name>登山口（台8臨37線 (中橫便道)）</name></wpt>
+<trk><name>馬陵溫泉：由台8臨37線 (中橫便道)</name>
+<trkseg>
+<trkpt lat="24.227340" lon="121.056569"><ele>1056</ele></trkpt>
+<trkpt lat="24.227750" lon="121.056367"><ele>1051</ele></trkpt>
+<trkpt lat="24.228160" lon="121.056165"><ele>968</ele></trkpt>
+<trkpt lat="24.228571" lon="121.055964"><ele>919</ele></trkpt>
+<trkpt lat="24.228981" lon="121.055762"><ele>872</ele></trkpt>
+<trkpt lat="24.229081" lon="121.055713"><ele>856</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

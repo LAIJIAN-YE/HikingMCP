@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金崙溫泉 之 丹堤泡湯區：由虹橋</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11656327314"><text>OpenStreetMap node 11656327314</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.526917" lon="120.938651"><name>金崙溫泉 之 丹堤泡湯區</name></wpt>
+<wpt lat="22.528444" lon="120.940012"><name>登山口（虹橋）</name></wpt>
+<trk><name>金崙溫泉 之 丹堤泡湯區：由虹橋</name>
+<trkseg>
+<trkpt lat="22.528444" lon="120.940012"><ele>47</ele></trkpt>
+<trkpt lat="22.528104" lon="120.939742"><ele>52</ele></trkpt>
+<trkpt lat="22.527888" lon="120.939316"><ele>49</ele></trkpt>
+<trkpt lat="22.527696" lon="120.938876"><ele>46</ele></trkpt>
+<trkpt lat="22.527516" lon="120.938430"><ele>49</ele></trkpt>
+<trkpt lat="22.527213" lon="120.938078"><ele>50</ele></trkpt>
+<trkpt lat="22.526794" lon="120.937949"><ele>50</ele></trkpt>
+<trkpt lat="22.526924" lon="120.938339"><ele>49</ele></trkpt>
+<trkpt lat="22.526917" lon="120.938651"><ele>52</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

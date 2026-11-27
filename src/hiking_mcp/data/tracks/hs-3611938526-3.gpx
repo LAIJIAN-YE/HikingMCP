@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泡泡湧泉：由港口路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3611938526"><text>OpenStreetMap node 3611938526</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.613715" lon="121.857064"><name>泡泡湧泉</name></wpt>
+<wpt lat="24.618894" lon="121.848196"><name>登山口（港口路）</name></wpt>
+<trk><name>泡泡湧泉：由港口路</name>
+<trkseg>
+<trkpt lat="24.618894" lon="121.848196"><ele>5</ele></trkpt>
+<trkpt lat="24.619186" lon="121.848571"><ele>6</ele></trkpt>
+<trkpt lat="24.619157" lon="121.848969"><ele>6</ele></trkpt>
+<trkpt lat="24.619407" lon="121.849314"><ele>5</ele></trkpt>
+<trkpt lat="24.619134" lon="121.849706"><ele>6</ele></trkpt>
+<trkpt lat="24.618850" lon="121.850089"><ele>6</ele></trkpt>
+<trkpt lat="24.618515" lon="121.850418"><ele>7</ele></trkpt>
+<trkpt lat="24.618226" lon="121.850790"><ele>6</ele></trkpt>
+<trkpt lat="24.617901" lon="121.851133"><ele>5</ele></trkpt>
+<trkpt lat="24.617565" lon="121.851461"><ele>4</ele></trkpt>
+<trkpt lat="24.617282" lon="121.851844"><ele>3</ele></trkpt>
+<trkpt lat="24.616932" lon="121.852153"><ele>4</ele></trkpt>
+<trkpt lat="24.616652" lon="121.852525"><ele>8</ele></trkpt>
+<trkpt lat="24.616542" lon="121.852881"><ele>6</ele></trkpt>
+<trkpt lat="24.616187" lon="121.853184"><ele>10</ele></trkpt>
+<trkpt lat="24.615846" lon="121.853507"><ele>11</ele></trkpt>
+<trkpt lat="24.615581" lon="121.853902"><ele>8</ele></trkpt>
+<trkpt lat="24.615261" lon="121.854184"><ele>5</ele></trkpt>
+<trkpt lat="24.614874" lon="121.854410"><ele>7</ele></trkpt>
+<trkpt lat="24.614573" lon="121.854701"><ele>9</ele></trkpt>
+<trkpt lat="24.614339" lon="121.855095"><ele>9</ele></trkpt>
+<trkpt lat="24.614342" lon="121.855308"><ele>7</ele></trkpt>
+<trkpt lat="24.614062" lon="121.855692"><ele>7</ele></trkpt>
+<trkpt lat="24.613708" lon="121.855996"><ele>9</ele></trkpt>
+<trkpt lat="24.613273" lon="121.856070"><ele>11</ele></trkpt>
+<trkpt lat="24.613187" lon="121.856301"><ele>10</ele></trkpt>
+<trkpt lat="24.613514" lon="121.856639"><ele>8</ele></trkpt>
+<trkpt lat="24.613656" lon="121.856966"><ele>5</ele></trkpt>
+<trkpt lat="24.613715" lon="121.857064"><ele>4</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

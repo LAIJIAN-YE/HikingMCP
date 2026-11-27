@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芃芃溫泉：芃芃溫泉溪床路徑 (不定)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4394331229"><text>OpenStreetMap node 4394331229</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.615635" lon="121.523612"><name>芃芃溫泉</name></wpt>
+<wpt lat="24.612792" lon="121.526727"><name>登山口（車道）</name></wpt>
+<trk><name>芃芃溫泉：芃芃溫泉溪床路徑 (不定)</name>
+<trkseg>
+<trkpt lat="24.612792" lon="121.526727"><ele>320</ele></trkpt>
+<trkpt lat="24.613022" lon="121.526302"><ele>300</ele></trkpt>
+<trkpt lat="24.613243" lon="121.525871"><ele>302</ele></trkpt>
+<trkpt lat="24.613270" lon="121.525462"><ele>303</ele></trkpt>
+<trkpt lat="24.612907" lon="121.525253"><ele>298</ele></trkpt>
+<trkpt lat="24.612716" lon="121.524929"><ele>302</ele></trkpt>
+<trkpt lat="24.612479" lon="121.524917"><ele>301</ele></trkpt>
+<trkpt lat="24.612764" lon="121.524539"><ele>304</ele></trkpt>
+<trkpt lat="24.613151" lon="121.524294"><ele>311</ele></trkpt>
+<trkpt lat="24.613343" lon="121.523981"><ele>311</ele></trkpt>
+<trkpt lat="24.613748" lon="121.523837"><ele>312</ele></trkpt>
+<trkpt lat="24.614135" lon="121.524081"><ele>322</ele></trkpt>
+<trkpt lat="24.614510" lon="121.524344"><ele>338</ele></trkpt>
+<trkpt lat="24.614751" lon="121.524640"><ele>348</ele></trkpt>
+<trkpt lat="24.615124" lon="121.524830"><ele>356</ele></trkpt>
+<trkpt lat="24.615425" lon="121.524472"><ele>329</ele></trkpt>
+<trkpt lat="24.615570" lon="121.524018"><ele>325</ele></trkpt>
+<trkpt lat="24.615876" lon="121.523717"><ele>325</ele></trkpt>
+<trkpt lat="24.616319" lon="121.523640"><ele>328</ele></trkpt>
+<trkpt lat="24.616561" lon="121.523270"><ele>332</ele></trkpt>
+<trkpt lat="24.616426" lon="121.523228"><ele>332</ele></trkpt>
+<trkpt lat="24.616023" lon="121.523411"><ele>329</ele></trkpt>
+<trkpt lat="24.615635" lon="121.523612"><ele>331</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

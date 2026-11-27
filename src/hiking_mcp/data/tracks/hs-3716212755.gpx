@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>清泉將軍溫泉湯：由清石道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3716212755"><text>OpenStreetMap node 3716212755</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.573149" lon="121.105570"><name>清泉將軍溫泉湯</name></wpt>
+<wpt lat="24.573077" lon="121.105395"><name>登山口（清石道路）</name></wpt>
+<trk><name>清泉將軍溫泉湯：由清石道路</name>
+<trkseg>
+<trkpt lat="24.573077" lon="121.105395"><ele>540</ele></trkpt>
+<trkpt lat="24.573149" lon="121.105570"><ele>550</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

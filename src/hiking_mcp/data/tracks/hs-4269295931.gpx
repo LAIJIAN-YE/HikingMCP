@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南澳溫泉示範區：由金岳路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4269295931"><text>OpenStreetMap node 4269295931</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.503825" lon="121.764034"><name>南澳溫泉示範區</name></wpt>
+<wpt lat="24.503448" lon="121.763904"><name>登山口（金岳路）</name></wpt>
+<trk><name>南澳溫泉示範區：由金岳路</name>
+<trkseg>
+<trkpt lat="24.503448" lon="121.763904"><ele>118</ele></trkpt>
+<trkpt lat="24.503825" lon="121.764034"><ele>106</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

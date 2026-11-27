@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金崙野溪溫泉：金崙野溪溫泉溪床路徑 (不固定)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3270042565"><text>OpenStreetMap node 3270042565</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.528798" lon="120.937827"><name>金崙野溪溫泉</name></wpt>
+<wpt lat="22.530179" lon="120.940015"><name>登山口（車道）</name></wpt>
+<trk><name>金崙野溪溫泉：金崙野溪溫泉溪床路徑 (不固定)</name>
+<trkseg>
+<trkpt lat="22.530179" lon="120.940015"><ele>50</ele></trkpt>
+<trkpt lat="22.529871" lon="120.939792"><ele>50</ele></trkpt>
+<trkpt lat="22.529513" lon="120.939610"><ele>47</ele></trkpt>
+<trkpt lat="22.529292" lon="120.939228"><ele>46</ele></trkpt>
+<trkpt lat="22.529010" lon="120.938920"><ele>47</ele></trkpt>
+<trkpt lat="22.528839" lon="120.938483"><ele>45</ele></trkpt>
+<trkpt lat="22.528813" lon="120.937998"><ele>45</ele></trkpt>
+<trkpt lat="22.528798" lon="120.937827"><ele>45</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茂林情人谷溫泉：情人谷聯絡道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10582240055"><text>OpenStreetMap node 10582240055</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.884422" lon="120.665339"><name>茂林情人谷溫泉</name></wpt>
+<wpt lat="22.882210" lon="120.650521"><name>登山口（茂林巷）</name></wpt>
+<trk><name>茂林情人谷溫泉：情人谷聯絡道</name>
+<trkseg>
+<trkpt lat="22.882210" lon="120.650521"><ele>170</ele></trkpt>
+<trkpt lat="22.882618" lon="120.650723"><ele>176</ele></trkpt>
+<trkpt lat="22.882939" lon="120.651063"><ele>185</ele></trkpt>
+<trkpt lat="22.883275" lon="120.651386"><ele>173</ele></trkpt>
+<trkpt lat="22.883606" lon="120.651712"><ele>169</ele></trkpt>
+<trkpt lat="22.884009" lon="120.651916"><ele>165</ele></trkpt>
+<trkpt lat="22.884390" lon="120.652171"><ele>169</ele></trkpt>
+<trkpt lat="22.884680" lon="120.652538"><ele>166</ele></trkpt>
+<trkpt lat="22.884962" lon="120.652915"><ele>169</ele></trkpt>
+<trkpt lat="22.885110" lon="120.653372"><ele>168</ele></trkpt>
+<trkpt lat="22.885349" lon="120.653785"><ele>175</ele></trkpt>
+<trkpt lat="22.885579" lon="120.654203"><ele>180</ele></trkpt>
+<trkpt lat="22.885709" lon="120.654670"><ele>185</ele></trkpt>
+<trkpt lat="22.885685" lon="120.655150"><ele>182</ele></trkpt>
+<trkpt lat="22.885586" lon="120.655625"><ele>179</ele></trkpt>
+<trkpt lat="22.885449" lon="120.656085"><ele>176</ele></trkpt>
+<trkpt lat="22.885170" lon="120.656466"><ele>172</ele></trkpt>
+<trkpt lat="22.884823" lon="120.656777"><ele>167</ele></trkpt>
+<trkpt lat="22.884470" lon="120.657078"><ele>162</ele></trkpt>
+<trkpt lat="22.884165" lon="120.657428"><ele>163</ele></trkpt>
+<trkpt lat="22.883914" lon="120.657832"><ele>167</ele></trkpt>
+<trkpt lat="22.883633" lon="120.658213"><ele>165</ele></trkpt>
+<trkpt lat="22.883373" lon="120.658609"><ele>165</ele></trkpt>
+<trkpt lat="22.883202" lon="120.659059"><ele>167</ele></trkpt>
+<trkpt lat="22.883010" lon="120.659500"><ele>167</ele></trkpt>
+<trkpt lat="22.882811" lon="120.659938"><ele>169</ele></trkpt>
+<trkpt lat="22.882607" lon="120.660372"><ele>171</ele></trkpt>
+<trkpt lat="22.882419" lon="120.660816"><ele>171</ele></trkpt>
+<trkpt lat="22.882230" lon="120.661259"><ele>170</ele></trkpt>
+<trkpt lat="22.882079" lon="120.661705"><ele>170</ele></trkpt>
+<trkpt lat="22.881886" lon="120.662145"><ele>172</ele></trkpt>
+<trkpt lat="22.881751" lon="120.662610"><ele>171</ele></trkpt>
+<trkpt lat="22.881802" lon="120.663089"><ele>171</ele></trkpt>
+<trkpt lat="22.881893" lon="120.663567"><ele>172</ele></trkpt>
+<trkpt lat="22.881939" lon="120.664050"><ele>169</ele></trkpt>
+<trkpt lat="22.882053" lon="120.664521"><ele>173</ele></trkpt>
+<trkpt lat="22.882200" lon="120.664982"><ele>178</ele></trkpt>
+<trkpt lat="22.882395" lon="120.665421"><ele>181</ele></trkpt>
+<trkpt lat="22.882720" lon="120.665749"><ele>184</ele></trkpt>
+<trkpt lat="22.883159" lon="120.665833"><ele>186</ele></trkpt>
+<trkpt lat="22.883558" lon="120.665623"><ele>189</ele></trkpt>
+<trkpt lat="22.883988" lon="120.665576"><ele>196</ele></trkpt>
+<trkpt lat="22.884225" lon="120.665989"><ele>193</ele></trkpt>
+<trkpt lat="22.884437" lon="120.666419"><ele>192</ele></trkpt>
+<trkpt lat="22.884821" lon="120.666412"><ele>195</ele></trkpt>
+<trkpt lat="22.884714" lon="120.666169"><ele>195</ele></trkpt>
+<trkpt lat="22.884652" lon="120.665753"><ele>200</ele></trkpt>
+<trkpt lat="22.884438" lon="120.665449"><ele>204</ele></trkpt>
+<trkpt lat="22.884422" lon="120.665339"><ele>204</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

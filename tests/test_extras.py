@@ -135,6 +135,59 @@ def test_din_and_gpx_analysis():
     assert _t.perf_counter() - t0 < 3
 
 
+def test_hot_springs(monkeypatch, tmp_path):
+    data = extras.hot_springs()
+    springs = data["springs"]
+    wild = [s for s in springs if s["kind"] == "wild"]
+    assert len(wild) >= 50
+    assert "OpenStreetMap" in data["source"] and "封閉" in data["note"]
+    with_route = [s for s in wild if s["tracks"]]
+    assert len(with_route) >= 30
+    for s in with_route:
+        for r in s["tracks"]:
+            assert r["file"].startswith(f"hs-{s['osm_id']}") and r["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/")
+            assert r["round_trip_h"] >= r["time_h"] >= 0
+    assert all(s["county"] for s in springs)
+    assert all(s["nav_url"].startswith("https://www.google.com/maps/dir/") for s in springs)
+    # 開發過的溫泉區、浴室不算野溪
+    assert not any("浴室" in s["name"] for s in wild)
+    r = server.search_hot_springs(keyword="栗松")
+    assert r["total_matches"] >= 1 and "暴漲" in r["safety"]
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    f = with_route[0]["tracks"][0]["file"]
+    with TestClient(web.app) as c:
+        assert c.get(f"/tracks/{f}").status_code == 200
+        assert len(c.get("/api/extras").json()["hot_springs"]) == len(springs)
+    assert extras.en_names()["names"].get(wild[0]["name"])
+
+
+def test_poi_store_and_food(monkeypatch, tmp_path):
+    data = extras.poi()
+    ths = data["trailheads"]
+    assert len(ths) >= 500 and "OpenStreetMap" in data["source"]
+    assert sum(1 for v in ths.values() if v["store"]) / len(ths) > 0.95
+    for v in ths.values():
+        if v["store"]:
+            assert v["store"]["brand"] in ("7-ELEVEN", "全家", "萊爾富") and v["store"]["dist_km"] <= 40
+            assert v["store"]["toilet"] in ("yes", "unknown")          # 標示沒有廁所的不會被選
+        assert len(v["food"]) <= 12 and all(f["name"] for f in v["food"])
+    p = next(x for x in extras.small100()["peaks"] if x["name"] == "七星山")
+    th = p["tracks"][0]["trailhead"]
+    v = extras.poi_for(th["lat"], th["lon"])
+    assert v and v["store"] and v["food"]
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        r = c.get("/api/poi")
+        assert r.status_code == 200 and r.headers["cache-control"] == "public, max-age=86400"
+        csp = c.get("/").headers["content-security-policy"]
+    # 地圖只放行固定版本的 MapLibre 與 OpenFreeMap，其他外部腳本仍然禁止
+    assert "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js" in csp
+    assert "connect-src 'self' https://tiles.openfreemap.org" in csp
+    assert "'unsafe-eval'" not in csp and "script-src *" not in csp
+    assert "frame-src 'none'" in csp and "child-src" not in csp
+    assert sum(1 for v in ths.values() if v["store"] and v["store"]["toilet"] == "yes") / len(ths) > 0.7
+
+
 def test_estimate_tool():
     r = server.estimate_hiking_time(distance_km=4, ascent_m=600, pace_factor=0.8)
     assert r["din_h"] == 2.5 and r["your_estimate_h"] == 2.0

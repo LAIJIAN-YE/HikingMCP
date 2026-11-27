@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>利吉溫泉：利吉溫泉小徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4691879610"><text>OpenStreetMap node 4691879610</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.864411" lon="121.161066"><name>利吉溫泉</name></wpt>
+<wpt lat="22.864137" lon="121.161016"><name>登山口（環山路）</name></wpt>
+<trk><name>利吉溫泉：利吉溫泉小徑</name>
+<trkseg>
+<trkpt lat="22.864137" lon="121.161016"><ele>232</ele></trkpt>
+<trkpt lat="22.864411" lon="121.161066"><ele>229</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

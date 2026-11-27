@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>八煙野溪溫泉：八煙溫泉步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3081126108"><text>OpenStreetMap node 3081126108</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.194146" lon="121.590377"><name>八煙野溪溫泉</name></wpt>
+<wpt lat="25.185937" lon="121.574653"><name>登山口（竹子湖路251巷）</name></wpt>
+<trk><name>八煙野溪溫泉：八煙溫泉步道</name>
+<trkseg>
+<trkpt lat="25.185937" lon="121.574653"><ele>445</ele></trkpt>
+<trkpt lat="25.186160" lon="121.575072"><ele>444</ele></trkpt>
+<trkpt lat="25.186508" lon="121.575385"><ele>446</ele></trkpt>
+<trkpt lat="25.186717" lon="121.575809"><ele>448</ele></trkpt>
+<trkpt lat="25.186857" lon="121.576279"><ele>450</ele></trkpt>
+<trkpt lat="25.187150" lon="121.576643"><ele>452</ele></trkpt>
+<trkpt lat="25.187221" lon="121.577131"><ele>455</ele></trkpt>
+<trkpt lat="25.187400" lon="121.577578"><ele>450</ele></trkpt>
+<trkpt lat="25.187604" lon="121.578014"><ele>447</ele></trkpt>
+<trkpt lat="25.187951" lon="121.578322"><ele>438</ele></trkpt>
+<trkpt lat="25.188240" lon="121.578686"><ele>433</ele></trkpt>
+<trkpt lat="25.188502" lon="121.579083"><ele>431</ele></trkpt>
+<trkpt lat="25.188814" lon="121.579416"><ele>422</ele></trkpt>
+<trkpt lat="25.189046" lon="121.579836"><ele>415</ele></trkpt>
+<trkpt lat="25.189303" lon="121.580243"><ele>414</ele></trkpt>
+<trkpt lat="25.189520" lon="121.580674"><ele>413</ele></trkpt>
+<trkpt lat="25.189873" lon="121.580910"><ele>401</ele></trkpt>
+<trkpt lat="25.190295" lon="121.581050"><ele>384</ele></trkpt>
+<trkpt lat="25.190634" lon="121.581374"><ele>366</ele></trkpt>
+<trkpt lat="25.191044" lon="121.581504"><ele>348</ele></trkpt>
+<trkpt lat="25.191385" lon="121.581765"><ele>330</ele></trkpt>
+<trkpt lat="25.191831" lon="121.581703"><ele>303</ele></trkpt>
+<trkpt lat="25.192267" lon="121.581640"><ele>269</ele></trkpt>
+<trkpt lat="25.192688" lon="121.581611"><ele>244</ele></trkpt>
+<trkpt lat="25.193062" lon="121.581882"><ele>227</ele></trkpt>
+<trkpt lat="25.193499" lon="121.581998"><ele>216</ele></trkpt>
+<trkpt lat="25.193825" lon="121.582263"><ele>204</ele></trkpt>
+<trkpt lat="25.194197" lon="121.582423"><ele>197</ele></trkpt>
+<trkpt lat="25.194030" lon="121.582827"><ele>187</ele></trkpt>
+<trkpt lat="25.193814" lon="121.583228"><ele>193</ele></trkpt>
+<trkpt lat="25.193948" lon="121.583687"><ele>203</ele></trkpt>
+<trkpt lat="25.194305" lon="121.583931"><ele>199</ele></trkpt>
+<trkpt lat="25.194221" lon="121.584375"><ele>210</ele></trkpt>
+<trkpt lat="25.193885" lon="121.584623"><ele>217</ele></trkpt>
+<trkpt lat="25.193499" lon="121.584877"><ele>230</ele></trkpt>
+<trkpt lat="25.193194" lon="121.584803"><ele>243</ele></trkpt>
+<trkpt lat="25.192929" lon="121.585147"><ele>268</ele></trkpt>
+<trkpt lat="25.192812" lon="121.585584"><ele>282</ele></trkpt>
+<trkpt lat="25.192517" lon="121.585854"><ele>290</ele></trkpt>
+<trkpt lat="25.192267" lon="121.585973"><ele>294</ele></trkpt>
+<trkpt lat="25.192504" lon="121.586366"><ele>292</ele></trkpt>
+<trkpt lat="25.192573" lon="121.586845"><ele>291</ele></trkpt>
+<trkpt lat="25.192898" lon="121.587155"><ele>280</ele></trkpt>
+<trkpt lat="25.193244" lon="121.587337"><ele>272</ele></trkpt>
+<trkpt lat="25.193386" lon="121.587712"><ele>271</ele></trkpt>
+<trkpt lat="25.193756" lon="121.587523"><ele>252</ele></trkpt>
+<trkpt lat="25.193892" lon="121.587903"><ele>246</ele></trkpt>
+<trkpt lat="25.193716" lon="121.588357"><ele>240</ele></trkpt>
+<trkpt lat="25.193887" lon="121.588810"><ele>232</ele></trkpt>
+<trkpt lat="25.193840" lon="121.589292"><ele>227</ele></trkpt>
+<trkpt lat="25.194017" lon="121.589744"><ele>222</ele></trkpt>
+<trkpt lat="25.194213" lon="121.590192"><ele>211</ele></trkpt>
+<trkpt lat="25.194146" lon="121.590377"><ele>211</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

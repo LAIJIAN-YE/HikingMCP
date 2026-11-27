@@ -158,14 +158,15 @@ def climb(elev: list[float | None]) -> tuple[float, float]:
     return up, down
 
 
-def write_gpx(path: Path, name: str, segs: list[list[tuple[float, float, float | None]]], wpts: list[dict], osm_id: int) -> None:
+def write_gpx(path: Path, name: str, segs: list[list[tuple[float, float, float | None]]], wpts: list[dict], osm_id: int,
+              osm_type: str = "relation") -> None:
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">',
         "<metadata>",
         f"<name>{escape(name)}</name>",
         "<copyright author=\"OpenStreetMap contributors\"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>",
-        f"<link href=\"https://www.openstreetmap.org/relation/{osm_id}\"><text>OpenStreetMap relation {osm_id}</text></link>",
+        f"<link href=\"https://www.openstreetmap.org/{osm_type}/{osm_id}\"><text>OpenStreetMap {osm_type} {osm_id}</text></link>",
         "<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>",
         "</metadata>",
     ]

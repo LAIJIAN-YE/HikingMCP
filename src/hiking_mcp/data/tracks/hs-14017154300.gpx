@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>安通野溪溫泉：由玉長公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/14017154300"><text>OpenStreetMap node 14017154300</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.280104" lon="121.342450"><name>安通野溪溫泉</name></wpt>
+<wpt lat="23.280519" lon="121.341837"><name>登山口（玉長公路）</name></wpt>
+<trk><name>安通野溪溫泉：由玉長公路</name>
+<trkseg>
+<trkpt lat="23.280519" lon="121.341837"><ele>181</ele></trkpt>
+<trkpt lat="23.280249" lon="121.342206"><ele>181</ele></trkpt>
+<trkpt lat="23.280104" lon="121.342450"><ele>183</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

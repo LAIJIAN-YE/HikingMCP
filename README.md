@@ -7,6 +7,10 @@
   - 山屋缺額：用月曆熱圖看玉山、雪霸、太魯閣、林業署每個山屋和營地每天還剩多少名額。
   - 百岳路線：100 座百岳各要申請什麼、走哪條官方路線、沿線住哪些山屋，點山屋直接看缺額。
   - 郊山步道：小百岳 100 座與林業署 117 條自然步道／國家步道，可依縣市、步道分級篩選；小百岳附登頂路線距離、爬升與 GPX，步道附登山口地圖。
+  - 野溪溫泉：OpenStreetMap 標記的 95 處野溪溫泉，步行路線（下切／爬升）、來回時間、GPX、安全提醒。
+  - 每個登山口：導航會先經過進山前最後一間 7-ELEVEN／全家／萊爾富；「下山順路美食」清單與地圖。
+  - GPX 估時：上傳 GPX（只在瀏覽器分析），DIN 33466／Tobler 估時、個人速度係數。
+  - 山屋缺額可切換單日／一週／整月。
   - 自動偵測手機或電腦：手機顯示精簡清單與底部面板，電腦顯示完整表格；頁首「手機版／電腦版」按鈕可手動切換。
   - 我的百岳：勾選爬過的山，看完成度、各分區進度和下一座建議。
   - 缺額通知：指定山屋、日期、人數，扣掉排隊人數後仍有空位時跳出 Windows 通知（只是提醒，不會代為申請）。
@@ -58,6 +62,8 @@ Claude Desktop：在 `claude_desktop_config.json` 加入：
 | `search_baiyue` | 百岳要申請哪些證、對應的官方路線（含即時開放狀態）、沿線山屋 |
 | `search_small_baiyue` | 小百岳：編號、標高、縣市、山頂座標、登頂路線距離／爬升／GPX（都不需申請） |
 | `search_popular_trails` | 林業署自然步道與國家步道：長度、海拔、分級 1–6、所需時間、最佳季節、登山口地圖 |
+| `search_hot_springs` | 野溪溫泉位置、步行路線、時間、GPX，附安全提醒 |
+| `estimate_hiking_time` | 用 GPX 或距離＋爬升估算行程時間（DIN 33466），可套個人速度係數 |
 | `get_my_baiyue_progress` | 你的百岳完成度、各分區進度、下一座建議（和網頁「我的百岳」共用） |
 | `mark_baiyue_climbed` | 記錄或取消爬過某座百岳（只改本機進度檔） |
 | `list_national_parks` | 所有國家公園的登山申請規定與管道（含陽明山磺嘴山、墾丁南仁山） |
@@ -74,6 +80,8 @@ Claude Desktop：在 `claude_desktop_config.json` 加入：
 - 步道資料來自農業部林業及自然保育署「自然步道基本資料」開放資料（政府資料開放授權條款第 1 版）；登山口座標由 TWD97 TM2 換算為經緯度。
 - 小百岳登頂路線：`scripts/build_small_tracks.py` 從 OpenStreetMap 找山頂，沿 OSM 路網算出「最近可開車抵達的道路 → 山頂」的最短步行路徑，海拔用 SRTM 30 m 算爬升，並產生 GPX（`data/tracks/small-<編號>.gpx`）。不一定是最熱門的登山口。
 - 英文介面：`scripts/build_en_names.py` 用漢語拼音產生山名、步道名、縣市鄉鎮的英文（`data/en_names.json`），山屋名稱維持官網中文。
+- 野溪溫泉：`scripts/build_hotsprings.py`；登山口周邊便利商店與美食：`scripts/build_poi.py`（都來自 OpenStreetMap）。
+- 美食地圖用 MapLibre GL 4.7.1（jsDelivr，SRI 驗證）與 OpenFreeMap 圖磚；CSP 只放行這兩個來源。
 - 不轉載健行筆記等第三方網站的內容（受著作權保護，網站也禁止轉載與嵌入），路線資料都來自開放資料。
 - 重新產生資料：`.venv\Scripts\python.exe scripts\build_extra.py`。
 

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>四稜溫泉：由復興路十段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/7654000386"><text>OpenStreetMap node 7654000386</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.637985" lon="121.434723"><name>四稜溫泉</name></wpt>
+<wpt lat="24.645387" lon="121.434963"><name>登山口（復興路十段）</name></wpt>
+<trk><name>四稜溫泉：由復興路十段</name>
+<trkseg>
+<trkpt lat="24.645387" lon="121.434963"><ele>1158</ele></trkpt>
+<trkpt lat="24.644953" lon="121.434911"><ele>1136</ele></trkpt>
+<trkpt lat="24.644804" lon="121.434664"><ele>1121</ele></trkpt>
+<trkpt lat="24.644411" lon="121.434649"><ele>1107</ele></trkpt>
+<trkpt lat="24.644010" lon="121.434624"><ele>1106</ele></trkpt>
+<trkpt lat="24.643614" lon="121.434743"><ele>1097</ele></trkpt>
+<trkpt lat="24.643227" lon="121.434898"><ele>1095</ele></trkpt>
+<trkpt lat="24.642848" lon="121.434843"><ele>1088</ele></trkpt>
+<trkpt lat="24.642457" lon="121.434757"><ele>1088</ele></trkpt>
+<trkpt lat="24.642025" lon="121.434675"><ele>1096</ele></trkpt>
+<trkpt lat="24.641598" lon="121.434774"><ele>1092</ele></trkpt>
+<trkpt lat="24.641164" lon="121.434706"><ele>1075</ele></trkpt>
+<trkpt lat="24.640791" lon="121.434500"><ele>1059</ele></trkpt>
+<trkpt lat="24.640433" lon="121.434346"><ele>1036</ele></trkpt>
+<trkpt lat="24.640003" lon="121.434381"><ele>1010</ele></trkpt>
+<trkpt lat="24.639597" lon="121.434172"><ele>988</ele></trkpt>
+<trkpt lat="24.639161" lon="121.434204"><ele>956</ele></trkpt>
+<trkpt lat="24.638798" lon="121.434332"><ele>932</ele></trkpt>
+<trkpt lat="24.638478" lon="121.434331"><ele>917</ele></trkpt>
+<trkpt lat="24.638329" lon="121.434445"><ele>913</ele></trkpt>
+<trkpt lat="24.638199" lon="121.434772"><ele>923</ele></trkpt>
+<trkpt lat="24.637985" lon="121.434723"><ele>933</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

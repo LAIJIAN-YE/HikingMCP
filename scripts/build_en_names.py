@@ -103,6 +103,28 @@ def words(s: str) -> str:
     return "–".join(one(p) for p in parts) if parts else s
 
 
+def spring_en(name: str, osm_en: str = "") -> str:
+    """溫泉名：OSM 有英文名就用（去掉怪翻譯），否則拼音＋意譯後綴。"""
+    if osm_en and re.fullmatch(r"[A-Za-z0-9' ().,-]+", osm_en) and "Soup" not in osm_en:
+        return osm_en
+    for zh, en in (("野溪溫泉露頭", "Wild Hot Spring Outcrop"), ("野溪溫泉", "Wild Hot Spring"), ("溫泉露頭", "Hot Spring Outcrop"),
+                   ("洞窟溫泉", "Cave Hot Spring"), ("洞穴溫泉", "Cave Hot Spring"), ("溫泉", "Hot Spring"), ("露頭", "Outcrop"),
+                   ("地熱", "Geothermal Area"), ("湧泉", "Spring"), ("冷泉", "Cold Spring")):
+        if name.endswith(zh):
+            base = name[: -len(zh)]
+            return f"{pinyin(base)} {en}".strip() if base else en
+        m = re.match(rf"(.*){zh}(.+)$", name)
+        if m and len(m.group(2)) <= 3:   # 例：芃芃溫泉A區、南屏公共溫泉浴室
+            tail = {"浴室": "Bathhouse", "瀑布": "Waterfall", "頭": "Source", "湯": "Bath", "示範區": "Demonstration Area"}.get(m.group(2))
+            if tail is None:
+                tail = re.sub(r"[一-鿿]+", lambda x: pinyin(x.group()), m.group(2).replace("區", " Area"))
+            base = m.group(1)
+            pub = base.endswith("公共")
+            base = base[:-2] if pub else base
+            return " ".join(x for x in (pinyin(base), "Public" if pub else "", en, tail) if x).strip()
+    return words(name)
+
+
 def county_en(s: str) -> str:
     s = s.replace("台", "臺")
     return COUNTIES.get(s, s)
@@ -153,6 +175,10 @@ def main() -> None:
         names[t["location"]] = place_en(t["location"])
         if t["system"]:
             names.setdefault(t["system"], t["system"])
+    hs_file = DATA / "hotsprings.json"
+    if hs_file.exists():
+        for s in json.loads(hs_file.read_text(encoding="utf-8"))["springs"]:
+            names.setdefault(s["name"], spring_en(s["name"], s.get("name_en", "")))
     names.update({k: v for k, v in COUNTIES.items()})
     names.update({k.replace("臺", "台"): v for k, v in COUNTIES.items()})
     names.update(AREAS)

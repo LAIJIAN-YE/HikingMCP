@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>關子嶺溫泉 之 寶泉：寶泉橋</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11238536037"><text>OpenStreetMap node 11238536037</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.339522" lon="120.504122"><name>關子嶺溫泉 之 寶泉</name></wpt>
+<wpt lat="23.339545" lon="120.504571"><name>登山口（車道）</name></wpt>
+<trk><name>關子嶺溫泉 之 寶泉：寶泉橋</name>
+<trkseg>
+<trkpt lat="23.339545" lon="120.504571"><ele>273</ele></trkpt>
+<trkpt lat="23.339619" lon="120.504271"><ele>275</ele></trkpt>
+<trkpt lat="23.339522" lon="120.504122"><ele>281</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

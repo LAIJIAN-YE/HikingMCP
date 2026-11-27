@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泰崗野溪溫泉：泰崗溫泉步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/8692592117"><text>OpenStreetMap node 8692592117</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.622926" lon="121.295969"><name>泰崗野溪溫泉</name></wpt>
+<wpt lat="24.620137" lon="121.286858"><name>登山口（秀巒道路）</name></wpt>
+<trk><name>泰崗野溪溫泉：泰崗溫泉步道</name>
+<trkseg>
+<trkpt lat="24.620137" lon="121.286858"><ele>840</ele></trkpt>
+<trkpt lat="24.620227" lon="121.287331"><ele>832</ele></trkpt>
+<trkpt lat="24.620355" lon="121.287749"><ele>843</ele></trkpt>
+<trkpt lat="24.620758" lon="121.287939"><ele>847</ele></trkpt>
+<trkpt lat="24.620953" lon="121.288350"><ele>852</ele></trkpt>
+<trkpt lat="24.621027" lon="121.288756"><ele>863</ele></trkpt>
+<trkpt lat="24.620689" lon="121.288864"><ele>870</ele></trkpt>
+<trkpt lat="24.621070" lon="121.289106"><ele>883</ele></trkpt>
+<trkpt lat="24.621317" lon="121.289506"><ele>880</ele></trkpt>
+<trkpt lat="24.621150" lon="121.289924"><ele>891</ele></trkpt>
+<trkpt lat="24.621062" lon="121.290383"><ele>887</ele></trkpt>
+<trkpt lat="24.621062" lon="121.290827"><ele>875</ele></trkpt>
+<trkpt lat="24.621172" lon="121.291301"><ele>856</ele></trkpt>
+<trkpt lat="24.620900" lon="121.291674"><ele>876</ele></trkpt>
+<trkpt lat="24.620775" lon="121.292142"><ele>878</ele></trkpt>
+<trkpt lat="24.620599" lon="121.292576"><ele>886</ele></trkpt>
+<trkpt lat="24.620603" lon="121.293071"><ele>878</ele></trkpt>
+<trkpt lat="24.620774" lon="121.293505"><ele>881</ele></trkpt>
+<trkpt lat="24.621177" lon="121.293642"><ele>873</ele></trkpt>
+<trkpt lat="24.621625" lon="121.293595"><ele>871</ele></trkpt>
+<trkpt lat="24.622061" lon="121.293508"><ele>875</ele></trkpt>
+<trkpt lat="24.622462" lon="121.293349"><ele>869</ele></trkpt>
+<trkpt lat="24.622898" lon="121.293461"><ele>876</ele></trkpt>
+<trkpt lat="24.623339" lon="121.293489"><ele>870</ele></trkpt>
+<trkpt lat="24.623698" lon="121.293752"><ele>870</ele></trkpt>
+<trkpt lat="24.623852" lon="121.294217"><ele>889</ele></trkpt>
+<trkpt lat="24.623949" lon="121.294667"><ele>900</ele></trkpt>
+<trkpt lat="24.624143" lon="121.295090"><ele>900</ele></trkpt>
+<trkpt lat="24.624049" lon="121.295539"><ele>894</ele></trkpt>
+<trkpt lat="24.623985" lon="121.295932"><ele>895</ele></trkpt>
+<trkpt lat="24.623651" lon="121.296099"><ele>895</ele></trkpt>
+<trkpt lat="24.623208" lon="121.296020"><ele>885</ele></trkpt>
+<trkpt lat="24.622926" lon="121.295969"><ele>881</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

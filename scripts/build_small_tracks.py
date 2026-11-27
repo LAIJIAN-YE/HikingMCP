@@ -222,7 +222,7 @@ def build_one(p: dict, c: dict, ways: list[dict]) -> dict:
         bt.write_gpx(TRACKS / fname, f"小百岳 #{p['no']} {p['name']}：{label}",
                      [[(la, lo, z) for (la, lo), z in zip(rs, elev)]],
                      [{"name": p["name"], "lat": c["lat"], "lon": c["lon"], "ele": p["height_m"]},
-                      {"name": f"登山口（{r['road'] or '車道'}）", "lat": pts[0][0], "lon": pts[0][1]}], c["osm"])
+                      {"name": f"登山口（{r['road'] or '車道'}）", "lat": pts[0][0], "lon": pts[0][1]}], c["osm"], "node")
         routes.append({
             "file": fname, "label": label, "trail_name": r["trail"], "road_name": r["road"],
             "distance_km": round(dist / 1000, 2), "ascent_m": round(up), "descent_m": round(down),

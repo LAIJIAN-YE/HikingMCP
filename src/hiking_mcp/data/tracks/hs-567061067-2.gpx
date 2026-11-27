@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>硫磺谷：硫磺谷步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/567061067"><text>OpenStreetMap way 567061067</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.143963" lon="121.523623"><name>硫磺谷</name></wpt>
+<wpt lat="25.143709" lon="121.526510"><name>登山口（泉源路）</name></wpt>
+<trk><name>硫磺谷：硫磺谷步道</name>
+<trkseg>
+<trkpt lat="25.143709" lon="121.526510"><ele>205</ele></trkpt>
+<trkpt lat="25.143990" lon="121.526131"><ele>197</ele></trkpt>
+<trkpt lat="25.144371" lon="121.525971"><ele>200</ele></trkpt>
+<trkpt lat="25.144570" lon="121.525530"><ele>193</ele></trkpt>
+<trkpt lat="25.144780" lon="121.525103"><ele>182</ele></trkpt>
+<trkpt lat="25.144813" lon="121.524632"><ele>171</ele></trkpt>
+<trkpt lat="25.144818" lon="121.524261"><ele>164</ele></trkpt>
+<trkpt lat="25.144561" lon="121.523871"><ele>157</ele></trkpt>
+<trkpt lat="25.144335" lon="121.523474"><ele>153</ele></trkpt>
+<trkpt lat="25.143963" lon="121.523623"><ele>147</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

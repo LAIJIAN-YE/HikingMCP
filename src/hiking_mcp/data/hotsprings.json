@@ -1,0 +1,3550 @@
+{
+ "source": "溫泉位置：© OpenStreetMap contributors（ODbL）natural=hot_spring；路網同上；海拔：SRTM 30 m（OpenTopoData）",
+ "note": "野溪溫泉多位於溪谷，常因颱風、豪雨、落石、林道中斷或私有地、保護區而封閉，OSM 標記不代表可以進入。路線為「可開車抵達的道路 → 溫泉」的最短步行路徑估算（單程），往往需要溯溪或涉水，實際路況請查當地公所、林業署或國家公園公告。",
+ "built_at": "2026-11-27",
+ "springs": [
+  {
+   "id": "n7475444486",
+   "osm_type": "node",
+   "osm_id": 7475444486,
+   "name": "南屏公共溫泉浴室",
+   "name_en": "",
+   "lat": 25.228975,
+   "lon": 121.648927,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-7475444486.gpx",
+     "label": "由磺港路",
+     "trail_name": "",
+     "road_name": "磺港路",
+     "distance_km": 0.04,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 20,
+     "start_ele_m": 20,
+     "end_ele_m": 11,
+     "trailhead": {
+      "lat": 25.228644,
+      "lon": 121.649082
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n7475453186",
+   "osm_type": "node",
+   "osm_id": 7475453186,
+   "name": "社寮公共溫泉浴室",
+   "name_en": "",
+   "lat": 25.228835,
+   "lon": 121.640088,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-7475453186.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.03,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 6,
+     "start_ele_m": 6,
+     "end_ele_m": 5,
+     "trailhead": {
+      "lat": 25.228889,
+      "lon": 121.63983
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "hs-7475453186-2.gpx",
+     "label": "青年路(已封閉)",
+     "trail_name": "青年路(已封閉)",
+     "road_name": "磺港路",
+     "distance_km": 0.76,
+     "ascent_m": 0,
+     "descent_m": 19,
+     "max_ele_m": 29,
+     "start_ele_m": 29,
+     "end_ele_m": 5,
+     "trailhead": {
+      "lat": 25.224967,
+      "lon": 121.643581
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n9764917279",
+   "osm_type": "node",
+   "osm_id": 9764917279,
+   "name": "舊金山總督溫泉",
+   "name_en": "",
+   "lat": 25.222199,
+   "lon": 121.64601,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9764917279.gpx",
+     "label": "由民生路",
+     "trail_name": "",
+     "road_name": "民生路",
+     "distance_km": 0.08,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 10,
+     "start_ele_m": 6,
+     "end_ele_m": 10,
+     "trailhead": {
+      "lat": 25.222562,
+      "lon": 121.646575
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n11633964363",
+   "osm_type": "node",
+   "osm_id": 11633964363,
+   "name": "豐漁社區公共溫泉浴室",
+   "name_en": "",
+   "lat": 25.222061,
+   "lon": 121.646931,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-11633964363.gpx",
+     "label": "由民生路",
+     "trail_name": "",
+     "road_name": "民生路",
+     "distance_km": 0.09,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 6,
+     "start_ele_m": 6,
+     "end_ele_m": 2,
+     "trailhead": {
+      "lat": 25.222621,
+      "lon": 121.646623
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "hs-11633964363-2.gpx",
+     "label": "水尾景觀橋",
+     "trail_name": "水尾景觀橋",
+     "road_name": "下社路",
+     "distance_km": 0.76,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 5,
+     "start_ele_m": 4,
+     "end_ele_m": 2,
+     "trailhead": {
+      "lat": 25.216838,
+      "lon": 121.649801
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n9765061340",
+   "osm_type": "node",
+   "osm_id": 9765061340,
+   "name": "萬里加投溫泉",
+   "name_en": "",
+   "lat": 25.215715,
+   "lon": 121.643471,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9765061340.gpx",
+     "label": "由加投路",
+     "trail_name": "",
+     "road_name": "加投路",
+     "distance_km": 0.04,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 8,
+     "start_ele_m": 8,
+     "end_ele_m": 7,
+     "trailhead": {
+      "lat": 25.215913,
+      "lon": 121.643124
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n3081126108",
+   "osm_type": "node",
+   "osm_id": 3081126108,
+   "name": "八煙野溪溫泉",
+   "name_en": "Bayan Hot Spring",
+   "lat": 25.194146,
+   "lon": 121.590377,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-3081126108.gpx",
+     "label": "八煙溫泉步道",
+     "trail_name": "八煙溫泉步道",
+     "road_name": "",
+     "distance_km": 0.87,
+     "ascent_m": 0,
+     "descent_m": 90,
+     "max_ele_m": 306,
+     "start_ele_m": 305,
+     "end_ele_m": 211,
+     "trailhead": {
+      "lat": 25.190289,
+      "lon": 121.589112
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-3081126108-2.gpx",
+     "label": "八煙溫泉步道",
+     "trail_name": "八煙溫泉步道",
+     "road_name": "陽金公路",
+     "distance_km": 1.56,
+     "ascent_m": 78,
+     "descent_m": 25,
+     "max_ele_m": 211,
+     "start_ele_m": 158,
+     "end_ele_m": 211,
+     "trailhead": {
+      "lat": 25.205137,
+      "lon": 121.594217
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-3081126108-3.gpx",
+     "label": "八煙溫泉步道",
+     "trail_name": "八煙溫泉步道",
+     "road_name": "竹子湖路251巷",
+     "distance_km": 2.57,
+     "ascent_m": 98,
+     "descent_m": 328,
+     "max_ele_m": 455,
+     "start_ele_m": 445,
+     "end_ele_m": 211,
+     "trailhead": {
+      "lat": 25.185937,
+      "lon": 121.574653
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n7146605869",
+   "osm_type": "node",
+   "osm_id": 7146605869,
+   "name": "下七股溫泉",
+   "name_en": "Xia Qi Gu Hot Spring",
+   "lat": 25.182034,
+   "lon": 121.580389,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-7146605869.gpx",
+     "label": "下七股溫泉山徑",
+     "trail_name": "下七股溫泉山徑",
+     "road_name": "竹子湖路",
+     "distance_km": 0.24,
+     "ascent_m": 0,
+     "descent_m": 34,
+     "max_ele_m": 384,
+     "start_ele_m": 384,
+     "end_ele_m": 344,
+     "trailhead": {
+      "lat": 25.180243,
+      "lon": 121.580314
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n9764971289",
+   "osm_type": "node",
+   "osm_id": 9764971289,
+   "name": "磺溪溫泉",
+   "name_en": "",
+   "lat": 25.173898,
+   "lon": 121.577315,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9764971289.gpx",
+     "label": "挑硫古道",
+     "trail_name": "挑硫古道",
+     "road_name": "竹子湖路",
+     "distance_km": 1.58,
+     "ascent_m": 152,
+     "descent_m": 31,
+     "max_ele_m": 553,
+     "start_ele_m": 390,
+     "end_ele_m": 508,
+     "trailhead": {
+      "lat": 25.179806,
+      "lon": 121.579763
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-9764971289-2.gpx",
+     "label": "金包里大路",
+     "trail_name": "金包里大路",
+     "road_name": "陽金公路",
+     "distance_km": 3.19,
+     "ascent_m": 200,
+     "descent_m": 36,
+     "max_ele_m": 554,
+     "start_ele_m": 348,
+     "end_ele_m": 508,
+     "trailhead": {
+      "lat": 25.187719,
+      "lon": 121.585623
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-9764971289-3.gpx",
+     "label": "金包里大路",
+     "trail_name": "金包里大路",
+     "road_name": "冷水坑支線產業道路",
+     "distance_km": 3.71,
+     "ascent_m": 57,
+     "descent_m": 281,
+     "max_ele_m": 781,
+     "start_ele_m": 731,
+     "end_ele_m": 508,
+     "trailhead": {
+      "lat": 25.165758,
+      "lon": 121.565182
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n6929241885",
+   "osm_type": "node",
+   "osm_id": 6929241885,
+   "name": "大油坑溫泉",
+   "name_en": "Sulfur Creek Hot Spring",
+   "lat": 25.172213,
+   "lon": 121.58004,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-6929241885.gpx",
+     "label": "挑硫古道",
+     "trail_name": "挑硫古道",
+     "road_name": "竹子湖路",
+     "distance_km": 1.39,
+     "ascent_m": 156,
+     "descent_m": 0,
+     "max_ele_m": 553,
+     "start_ele_m": 390,
+     "end_ele_m": 553,
+     "trailhead": {
+      "lat": 25.179806,
+      "lon": 121.579763
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-6929241885-2.gpx",
+     "label": "金包里大路",
+     "trail_name": "金包里大路",
+     "road_name": "陽金公路",
+     "distance_km": 2.84,
+     "ascent_m": 207,
+     "descent_m": 5,
+     "max_ele_m": 553,
+     "start_ele_m": 348,
+     "end_ele_m": 553,
+     "trailhead": {
+      "lat": 25.187719,
+      "lon": 121.585623
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-6929241885-3.gpx",
+     "label": "金包里大路",
+     "trail_name": "金包里大路",
+     "road_name": "冷水坑支線產業道路",
+     "distance_km": 3.35,
+     "ascent_m": 57,
+     "descent_m": 240,
+     "max_ele_m": 781,
+     "start_ele_m": 731,
+     "end_ele_m": 553,
+     "trailhead": {
+      "lat": 25.165758,
+      "lon": 121.565182
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "w567061067",
+   "osm_type": "way",
+   "osm_id": 567061067,
+   "name": "硫磺谷",
+   "name_en": "",
+   "lat": 25.143963,
+   "lon": 121.523623,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-567061067.gpx",
+     "label": "硫磺谷步道",
+     "trail_name": "硫磺谷步道",
+     "road_name": "東昇路",
+     "distance_km": 0.16,
+     "ascent_m": 0,
+     "descent_m": 5,
+     "max_ele_m": 153,
+     "start_ele_m": 151,
+     "end_ele_m": 147,
+     "trailhead": {
+      "lat": 25.144182,
+      "lon": 121.522438
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-567061067-2.gpx",
+     "label": "硫磺谷步道",
+     "trail_name": "硫磺谷步道",
+     "road_name": "泉源路",
+     "distance_km": 0.44,
+     "ascent_m": 0,
+     "descent_m": 49,
+     "max_ele_m": 205,
+     "start_ele_m": 205,
+     "end_ele_m": 147,
+     "trailhead": {
+      "lat": 25.143709,
+      "lon": 121.52651
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n9942443821",
+   "osm_type": "node",
+   "osm_id": 9942443821,
+   "name": "我的家",
+   "name_en": "",
+   "lat": 25.053268,
+   "lon": 121.446549,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9942443821.gpx",
+     "label": "由中原路",
+     "trail_name": "",
+     "road_name": "中原路",
+     "distance_km": 0.26,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 16,
+     "start_ele_m": 8,
+     "end_ele_m": 10,
+     "trailhead": {
+      "lat": 25.054328,
+      "lon": 121.44692
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n13620563101",
+   "osm_type": "node",
+   "osm_id": 13620563101,
+   "name": "源來如池",
+   "name_en": "",
+   "lat": 24.829148,
+   "lon": 121.770799,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-13620563101.gpx",
+     "label": "由德陽路",
+     "trail_name": "",
+     "road_name": "德陽路",
+     "distance_km": 0.07,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 21,
+     "start_ele_m": 21,
+     "end_ele_m": 21,
+     "trailhead": {
+      "lat": 24.829056,
+      "lon": 121.771173
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n7952999785",
+   "osm_type": "node",
+   "osm_id": 7952999785,
+   "name": "小錦屏野溪溫泉",
+   "name_en": "",
+   "lat": 24.650514,
+   "lon": 121.204637,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n12749314883",
+   "osm_type": "node",
+   "osm_id": 12749314883,
+   "name": "小錦屏野溪溫泉舊跡 (曾坍壓)",
+   "name_en": "",
+   "lat": 24.650131,
+   "lon": 121.205033,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n6799307258",
+   "osm_type": "node",
+   "osm_id": 6799307258,
+   "name": "四陵溫泉",
+   "name_en": "",
+   "lat": 24.638178,
+   "lon": 121.434793,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-6799307258.gpx",
+     "label": "由復興路十段",
+     "trail_name": "",
+     "road_name": "復興路十段",
+     "distance_km": 1.0,
+     "ascent_m": 0,
+     "descent_m": 226,
+     "max_ele_m": 1158,
+     "start_ele_m": 1158,
+     "end_ele_m": 924,
+     "trailhead": {
+      "lat": 24.645387,
+      "lon": 121.434963
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n7654000386",
+   "osm_type": "node",
+   "osm_id": 7654000386,
+   "name": "四稜溫泉",
+   "name_en": "Sileng Hot Spring",
+   "lat": 24.637985,
+   "lon": 121.434723,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-7654000386.gpx",
+     "label": "由復興路十段",
+     "trail_name": "",
+     "road_name": "復興路十段",
+     "distance_km": 1.02,
+     "ascent_m": 7,
+     "descent_m": 226,
+     "max_ele_m": 1158,
+     "start_ele_m": 1158,
+     "end_ele_m": 933,
+     "trailhead": {
+      "lat": 24.645387,
+      "lon": 121.434963
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4720360139",
+   "osm_type": "node",
+   "osm_id": 4720360139,
+   "name": "嘎拉賀野溪溫泉",
+   "name_en": "",
+   "lat": 24.630804,
+   "lon": 121.41091,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n8692592117",
+   "osm_type": "node",
+   "osm_id": 8692592117,
+   "name": "泰崗野溪溫泉",
+   "name_en": "",
+   "lat": 24.622926,
+   "lon": 121.295969,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-8692592117.gpx",
+     "label": "泰崗溫泉步道",
+     "trail_name": "泰崗溫泉步道",
+     "road_name": "秀巒道路",
+     "distance_km": 1.58,
+     "ascent_m": 77,
+     "descent_m": 26,
+     "max_ele_m": 900,
+     "start_ele_m": 840,
+     "end_ele_m": 881,
+     "trailhead": {
+      "lat": 24.620137,
+      "lon": 121.286858
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12989732319",
+   "osm_type": "node",
+   "osm_id": 12989732319,
+   "name": "芃芃溫泉A區",
+   "name_en": "",
+   "lat": 24.616885,
+   "lon": 121.522273,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12989732319.gpx",
+     "label": "芃芃溫泉溪床路徑 (不定)",
+     "trail_name": "芃芃溫泉溪床路徑 (不定)",
+     "road_name": "",
+     "distance_km": 1.16,
+     "ascent_m": 63,
+     "descent_m": 29,
+     "max_ele_m": 356,
+     "start_ele_m": 320,
+     "end_ele_m": 346,
+     "trailhead": {
+      "lat": 24.612792,
+      "lon": 121.526727
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4394331229",
+   "osm_type": "node",
+   "osm_id": 4394331229,
+   "name": "芃芃溫泉",
+   "name_en": "",
+   "lat": 24.615635,
+   "lon": 121.523612,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4394331229.gpx",
+     "label": "芃芃溫泉溪床路徑 (不定)",
+     "trail_name": "芃芃溫泉溪床路徑 (不定)",
+     "road_name": "",
+     "distance_km": 1.1,
+     "ascent_m": 46,
+     "descent_m": 29,
+     "max_ele_m": 356,
+     "start_ele_m": 320,
+     "end_ele_m": 331,
+     "trailhead": {
+      "lat": 24.612792,
+      "lon": 121.526727
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n3611938526",
+   "osm_type": "node",
+   "osm_id": 3611938526,
+   "name": "泡泡湧泉",
+   "name_en": "",
+   "lat": 24.613715,
+   "lon": 121.857064,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-3611938526.gpx",
+     "label": "由嶺腳路",
+     "trail_name": "",
+     "road_name": "嶺腳路",
+     "distance_km": 0.25,
+     "ascent_m": 0,
+     "descent_m": 6,
+     "max_ele_m": 12,
+     "start_ele_m": 10,
+     "end_ele_m": 4,
+     "trailhead": {
+      "lat": 24.612922,
+      "lon": 121.855089
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-3611938526-2.gpx",
+     "label": "漁人步道",
+     "trail_name": "漁人步道",
+     "road_name": "港邊路",
+     "distance_km": 1.18,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 11,
+     "start_ele_m": 6,
+     "end_ele_m": 4,
+     "trailhead": {
+      "lat": 24.609444,
+      "lon": 121.863054
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-3611938526-3.gpx",
+     "label": "由港口路",
+     "trail_name": "",
+     "road_name": "港口路",
+     "distance_km": 1.37,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 11,
+     "start_ele_m": 5,
+     "end_ele_m": 4,
+     "trailhead": {
+      "lat": 24.618894,
+      "lon": 121.848196
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n3393458405",
+   "osm_type": "node",
+   "osm_id": 3393458405,
+   "name": "清水地熱",
+   "name_en": "Shimizu geothermal",
+   "lat": 24.611822,
+   "lon": 121.636354,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n9049852506",
+   "osm_type": "node",
+   "osm_id": 9049852506,
+   "name": "排骨溪溫泉",
+   "name_en": "",
+   "lat": 24.603503,
+   "lon": 121.507183,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9049852506.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.31,
+     "ascent_m": 26,
+     "descent_m": 0,
+     "max_ele_m": 377,
+     "start_ele_m": 348,
+     "end_ele_m": 377,
+     "trailhead": {
+      "lat": 24.601306,
+      "lon": 121.508594
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n3297963379",
+   "osm_type": "node",
+   "osm_id": 3297963379,
+   "name": "清泉溫泉",
+   "name_en": "",
+   "lat": 24.574219,
+   "lon": 121.105201,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-3297963379.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.01,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 544,
+     "start_ele_m": 544,
+     "end_ele_m": 539,
+     "trailhead": {
+      "lat": 24.57421,
+      "lon": 121.105342
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n3716212755",
+   "osm_type": "node",
+   "osm_id": 3716212755,
+   "name": "清泉將軍溫泉湯",
+   "name_en": "Qingquan General Hot Spring Soup",
+   "lat": 24.573149,
+   "lon": 121.10557,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-3716212755.gpx",
+     "label": "由清石道路",
+     "trail_name": "",
+     "road_name": "清石道路",
+     "distance_km": 0.02,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 550,
+     "start_ele_m": 540,
+     "end_ele_m": 550,
+     "trailhead": {
+      "lat": 24.573077,
+      "lon": 121.105395
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n8522798459",
+   "osm_type": "node",
+   "osm_id": 8522798459,
+   "name": "二號井",
+   "name_en": "",
+   "lat": 24.546724,
+   "lon": 121.50949,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-8522798459.gpx",
+     "label": "由燒水巷",
+     "trail_name": "",
+     "road_name": "燒水巷",
+     "distance_km": 0.11,
+     "ascent_m": 0,
+     "descent_m": 10,
+     "max_ele_m": 575,
+     "start_ele_m": 575,
+     "end_ele_m": 557,
+     "trailhead": {
+      "lat": 24.547591,
+      "lon": 121.509675
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n8522973395",
+   "osm_type": "node",
+   "osm_id": 8522973395,
+   "name": "裸湯區",
+   "name_en": "",
+   "lat": 24.545996,
+   "lon": 121.506724,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-8522973395.gpx",
+     "label": "由燒水巷",
+     "trail_name": "",
+     "road_name": "燒水巷",
+     "distance_km": 0.05,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 529,
+     "start_ele_m": 529,
+     "end_ele_m": 524,
+     "trailhead": {
+      "lat": 24.545823,
+      "lon": 121.506891
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n8767132176",
+   "osm_type": "node",
+   "osm_id": 8767132176,
+   "name": "一號井",
+   "name_en": "",
+   "lat": 24.545755,
+   "lon": 121.50579,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-8767132176.gpx",
+     "label": "由燒水巷",
+     "trail_name": "",
+     "road_name": "燒水巷",
+     "distance_km": 0.14,
+     "ascent_m": 6,
+     "descent_m": 0,
+     "max_ele_m": 545,
+     "start_ele_m": 529,
+     "end_ele_m": 535,
+     "trailhead": {
+      "lat": 24.545823,
+      "lon": 121.506891
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n11409627324",
+   "osm_type": "node",
+   "osm_id": 11409627324,
+   "name": "芽丁溫泉",
+   "name_en": "",
+   "lat": 24.544879,
+   "lon": 121.722769,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n7509111286",
+   "osm_type": "node",
+   "osm_id": 7509111286,
+   "name": "四區溫泉",
+   "name_en": "",
+   "lat": 24.51428,
+   "lon": 121.750006,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n7509111285",
+   "osm_type": "node",
+   "osm_id": 7509111285,
+   "name": "拉卡溫泉",
+   "name_en": "",
+   "lat": 24.50946,
+   "lon": 121.747691,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n4269295931",
+   "osm_type": "node",
+   "osm_id": 4269295931,
+   "name": "南澳溫泉示範區",
+   "name_en": "",
+   "lat": 24.503825,
+   "lon": 121.764034,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4269295931.gpx",
+     "label": "由金岳路",
+     "trail_name": "",
+     "road_name": "金岳路",
+     "distance_km": 0.04,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 118,
+     "start_ele_m": 118,
+     "end_ele_m": 106,
+     "trailhead": {
+      "lat": 24.503448,
+      "lon": 121.763904
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n4845059754",
+   "osm_type": "node",
+   "osm_id": 4845059754,
+   "name": "莫很溫泉",
+   "name_en": "",
+   "lat": 24.430624,
+   "lon": 121.603497,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n12582341185",
+   "osm_type": "node",
+   "osm_id": 12582341185,
+   "name": "魯基岳夫溫泉 (掩埋)",
+   "name_en": "",
+   "lat": 24.429066,
+   "lon": 121.797549,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12582341185.gpx",
+     "label": "沙灘路 刁車 四輪傳動輕車限定",
+     "trail_name": "沙灘路 刁車 四輪傳動輕車限定",
+     "road_name": "",
+     "distance_km": 1.22,
+     "ascent_m": 8,
+     "descent_m": 20,
+     "max_ele_m": 30,
+     "start_ele_m": 12,
+     "end_ele_m": 0,
+     "trailhead": {
+      "lat": 24.438368,
+      "lon": 121.801019
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-12582341185-2.gpx",
+     "label": "沙灘路 刁車 四輪傳動輕車限定",
+     "trail_name": "沙灘路 刁車 四輪傳動輕車限定",
+     "road_name": "海岸路",
+     "distance_km": 3.1,
+     "ascent_m": 16,
+     "descent_m": 30,
+     "max_ele_m": 30,
+     "start_ele_m": 16,
+     "end_ele_m": 0,
+     "trailhead": {
+      "lat": 24.447986,
+      "lon": 121.800845
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4845059755",
+   "osm_type": "node",
+   "osm_id": 4845059755,
+   "name": "布蕭丸溫泉",
+   "name_en": "",
+   "lat": 24.421314,
+   "lon": 121.622192,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "w287035727",
+   "osm_type": "way",
+   "osm_id": 287035727,
+   "name": "石湯溫泉",
+   "name_en": "",
+   "lat": 24.417023,
+   "lon": 120.863597,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-287035727.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.27,
+     "ascent_m": 0,
+     "descent_m": 5,
+     "max_ele_m": 269,
+     "start_ele_m": 269,
+     "end_ele_m": 261,
+     "trailhead": {
+      "lat": 24.418581,
+      "lon": 120.863576
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-287035727-2.gpx",
+     "label": "由中豐公路",
+     "trail_name": "",
+     "road_name": "中豐公路",
+     "distance_km": 0.31,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 264,
+     "start_ele_m": 261,
+     "end_ele_m": 261,
+     "trailhead": {
+      "lat": 24.414733,
+      "lon": 120.862808
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-287035727-3.gpx",
+     "label": "由大窩橋",
+     "trail_name": "",
+     "road_name": "大窩橋",
+     "distance_km": 0.79,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 266,
+     "start_ele_m": 263,
+     "end_ele_m": 261,
+     "trailhead": {
+      "lat": 24.411692,
+      "lon": 120.866382
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n9960717759",
+   "osm_type": "node",
+   "osm_id": 9960717759,
+   "name": "硬骨溫泉",
+   "name_en": "",
+   "lat": 24.370232,
+   "lon": 121.630798,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n4134783078",
+   "osm_type": "node",
+   "osm_id": 4134783078,
+   "name": "馬陵溫泉",
+   "name_en": "",
+   "lat": 24.229081,
+   "lon": 121.055713,
+   "kind": "wild",
+   "access_no": true,
+   "osm_note": "",
+   "water": "",
+   "fee": "no",
+   "routes": [
+    {
+     "file": "hs-4134783078.gpx",
+     "label": "由台8臨37線 (中橫便道)",
+     "trail_name": "",
+     "road_name": "台8臨37線 (中橫便道)",
+     "distance_km": 0.21,
+     "ascent_m": 0,
+     "descent_m": 190,
+     "max_ele_m": 1056,
+     "start_ele_m": 1056,
+     "end_ele_m": 856,
+     "trailhead": {
+      "lat": 24.22734,
+      "lon": 121.056569
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n13399530448",
+   "osm_type": "node",
+   "osm_id": 13399530448,
+   "name": "谷關神駒谷野溪溫泉",
+   "name_en": "",
+   "lat": 24.206769,
+   "lon": 121.010919,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-13399530448.gpx",
+     "label": "由東關路一段溫泉巷",
+     "trail_name": "",
+     "road_name": "東關路一段溫泉巷",
+     "distance_km": 0.94,
+     "ascent_m": 28,
+     "descent_m": 30,
+     "max_ele_m": 743,
+     "start_ele_m": 740,
+     "end_ele_m": 743,
+     "trailhead": {
+      "lat": 24.202812,
+      "lon": 121.011415
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4849778221",
+   "osm_type": "node",
+   "osm_id": 4849778221,
+   "name": "文山溫泉",
+   "name_en": "Wenshan Hotsprings",
+   "lat": 24.201655,
+   "lon": 121.490792,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4849778221.gpx",
+     "label": "文山溫泉步道",
+     "trail_name": "文山溫泉步道",
+     "road_name": "中部橫貫公路",
+     "distance_km": 0.08,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 605,
+     "start_ele_m": 599,
+     "end_ele_m": 602,
+     "trailhead": {
+      "lat": 24.20111,
+      "lon": 121.490923
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n2664713045",
+   "osm_type": "node",
+   "osm_id": 2664713045,
+   "name": "北港溪洞窟溫泉",
+   "name_en": "",
+   "lat": 24.102033,
+   "lon": 121.073504,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n6374952800",
+   "osm_type": "node",
+   "osm_id": 6374952800,
+   "name": "雲海溫泉",
+   "name_en": "",
+   "lat": 24.031795,
+   "lon": 121.214681,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n5419690443",
+   "osm_type": "node",
+   "osm_id": 5419690443,
+   "name": "精英溫泉",
+   "name_en": "",
+   "lat": 24.030435,
+   "lon": 121.197558,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-5419690443.gpx",
+     "label": "布拉魯橋",
+     "trail_name": "布拉魯橋",
+     "road_name": "富貴路",
+     "distance_km": 2.7,
+     "ascent_m": 28,
+     "descent_m": 254,
+     "max_ele_m": 1418,
+     "start_ele_m": 1410,
+     "end_ele_m": 1181,
+     "trailhead": {
+      "lat": 24.033121,
+      "lon": 121.184782
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12681353509",
+   "osm_type": "node",
+   "osm_id": 12681353509,
+   "name": "溫泉露頭",
+   "name_en": "",
+   "lat": 24.025231,
+   "lon": 121.19395,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12681353509.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 1.04,
+     "ascent_m": 54,
+     "descent_m": 14,
+     "max_ele_m": 1157,
+     "start_ele_m": 1099,
+     "end_ele_m": 1138,
+     "trailhead": {
+      "lat": 24.022858,
+      "lon": 121.18646
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-12681353509-2.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 2.39,
+     "ascent_m": 105,
+     "descent_m": 102,
+     "max_ele_m": 1182,
+     "start_ele_m": 1136,
+     "end_ele_m": 1138,
+     "trailhead": {
+      "lat": 24.015782,
+      "lon": 121.187052
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12681344495",
+   "osm_type": "node",
+   "osm_id": 12681344495,
+   "name": "廬山溫泉頭",
+   "name_en": "",
+   "lat": 24.024822,
+   "lon": 121.194352,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12681344495.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 1.0,
+     "ascent_m": 70,
+     "descent_m": 6,
+     "max_ele_m": 1167,
+     "start_ele_m": 1099,
+     "end_ele_m": 1167,
+     "trailhead": {
+      "lat": 24.022858,
+      "lon": 121.18646
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-12681344495-2.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 2.36,
+     "ascent_m": 121,
+     "descent_m": 94,
+     "max_ele_m": 1182,
+     "start_ele_m": 1136,
+     "end_ele_m": 1167,
+     "trailhead": {
+      "lat": 24.015782,
+      "lon": 121.187052
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12687762622",
+   "osm_type": "node",
+   "osm_id": 12687762622,
+   "name": "春陽野溪溫泉",
+   "name_en": "",
+   "lat": 24.024691,
+   "lon": 121.165581,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12687762622.gpx",
+     "label": "虎門巷",
+     "trail_name": "虎門巷",
+     "road_name": "埔霧公路",
+     "distance_km": 2.45,
+     "ascent_m": 55,
+     "descent_m": 193,
+     "max_ele_m": 1188,
+     "start_ele_m": 1188,
+     "end_ele_m": 1043,
+     "trailhead": {
+      "lat": 24.030147,
+      "lon": 121.164569
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12681344477",
+   "osm_type": "node",
+   "osm_id": 12681344477,
+   "name": "廬山野溪溫泉",
+   "name_en": "",
+   "lat": 24.024345,
+   "lon": 121.192586,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12681344477.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 0.83,
+     "ascent_m": 22,
+     "descent_m": 6,
+     "max_ele_m": 1124,
+     "start_ele_m": 1099,
+     "end_ele_m": 1116,
+     "trailhead": {
+      "lat": 24.022858,
+      "lon": 121.18646
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-12681344477-2.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 2.18,
+     "ascent_m": 74,
+     "descent_m": 90,
+     "max_ele_m": 1182,
+     "start_ele_m": 1136,
+     "end_ele_m": 1116,
+     "trailhead": {
+      "lat": 24.015782,
+      "lon": 121.187052
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12681344487",
+   "osm_type": "node",
+   "osm_id": 12681344487,
+   "name": "溫泉露頭",
+   "name_en": "",
+   "lat": 24.024075,
+   "lon": 121.194181,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12681344487.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 0.95,
+     "ascent_m": 71,
+     "descent_m": 6,
+     "max_ele_m": 1165,
+     "start_ele_m": 1099,
+     "end_ele_m": 1165,
+     "trailhead": {
+      "lat": 24.022858,
+      "lon": 121.18646
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-12681344487-2.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 2.31,
+     "ascent_m": 122,
+     "descent_m": 94,
+     "max_ele_m": 1182,
+     "start_ele_m": 1136,
+     "end_ele_m": 1165,
+     "trailhead": {
+      "lat": 24.015782,
+      "lon": 121.187052
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n6464143158",
+   "osm_type": "node",
+   "osm_id": 6464143158,
+   "name": "廬山溫泉",
+   "name_en": "",
+   "lat": 24.02352,
+   "lon": 121.188884,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-6464143158.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 0.41,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 1100,
+     "start_ele_m": 1099,
+     "end_ele_m": 1100,
+     "trailhead": {
+      "lat": 24.022858,
+      "lon": 121.18646
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-6464143158-2.gpx",
+     "label": "榮華巷",
+     "trail_name": "榮華巷",
+     "road_name": "榮華巷",
+     "distance_km": 1.69,
+     "ascent_m": 56,
+     "descent_m": 88,
+     "max_ele_m": 1182,
+     "start_ele_m": 1136,
+     "end_ele_m": 1100,
+     "trailhead": {
+      "lat": 24.015782,
+      "lon": 121.187052
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12687762431",
+   "osm_type": "node",
+   "osm_id": 12687762431,
+   "name": "大眾池",
+   "name_en": "",
+   "lat": 24.022126,
+   "lon": 121.188163,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n12681344447",
+   "osm_type": "node",
+   "osm_id": 12681344447,
+   "name": "溫泉露頭",
+   "name_en": "",
+   "lat": 24.018897,
+   "lon": 121.189782,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n12582372614",
+   "osm_type": "node",
+   "osm_id": 12582372614,
+   "name": "馬海濮野溪溫泉",
+   "name_en": "",
+   "lat": 24.018747,
+   "lon": 121.189725,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n10284710145",
+   "osm_type": "node",
+   "osm_id": 10284710145,
+   "name": "萬大北溪溫泉",
+   "name_en": "",
+   "lat": 23.9429,
+   "lon": 121.224363,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n10284710119",
+   "osm_type": "node",
+   "osm_id": 10284710119,
+   "name": "萬大南溪溫泉",
+   "name_en": "",
+   "lat": 23.940576,
+   "lon": 121.197696,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n3274229911",
+   "osm_type": "node",
+   "osm_id": 3274229911,
+   "name": "二子溫泉",
+   "name_en": "",
+   "lat": 23.882549,
+   "lon": 121.356365,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "w1117118763",
+   "osm_type": "way",
+   "osm_id": 1117118763,
+   "name": "二子泉旅",
+   "name_en": "Onsen Futagoyama",
+   "lat": 23.805046,
+   "lon": 121.455918,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "距離花蓮市區最近的平地溫泉，二子泉旅位於丘丘森旅內，有雙人湯屋、家庭湯屋、男女裸湯與大眾風呂，湯屋數量有限，敬請提前預約。",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-1117118763.gpx",
+     "label": "由永豐路",
+     "trail_name": "",
+     "road_name": "永豐路",
+     "distance_km": 0.06,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 150,
+     "start_ele_m": 150,
+     "end_ele_m": 146,
+     "trailhead": {
+      "lat": 23.805418,
+      "lon": 121.456403
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n9886787928",
+   "osm_type": "node",
+   "osm_id": 9886787928,
+   "name": "三分所溫泉",
+   "name_en": "",
+   "lat": 23.745973,
+   "lon": 121.070308,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n9880784242",
+   "osm_type": "node",
+   "osm_id": 9880784242,
+   "name": "加年端溫泉",
+   "name_en": "",
+   "lat": 23.738773,
+   "lon": 121.088378,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n9880894586",
+   "osm_type": "node",
+   "osm_id": 9880894586,
+   "name": "萬榮溫泉",
+   "name_en": "",
+   "lat": 23.724196,
+   "lon": 121.370839,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "另有異名鴛鴦谷温泉",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9880894586.gpx",
+     "label": "萬榮溫泉溯溪路線",
+     "trail_name": "萬榮溫泉溯溪路線",
+     "road_name": "",
+     "distance_km": 2.7,
+     "ascent_m": 63,
+     "descent_m": 23,
+     "max_ele_m": 235,
+     "start_ele_m": 187,
+     "end_ele_m": 219,
+     "trailhead": {
+      "lat": 23.720507,
+      "lon": 121.389144
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n7259862185",
+   "osm_type": "node",
+   "osm_id": 7259862185,
+   "name": "摩里沙卡洞穴溫泉",
+   "name_en": "Malishaka cave hot spring",
+   "lat": 23.719555,
+   "lon": 121.375967,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-7259862185.gpx",
+     "label": "萬榮溫泉溯溪路線",
+     "trail_name": "萬榮溫泉溯溪路線",
+     "road_name": "",
+     "distance_km": 1.57,
+     "ascent_m": 53,
+     "descent_m": 15,
+     "max_ele_m": 228,
+     "start_ele_m": 187,
+     "end_ele_m": 228,
+     "trailhead": {
+      "lat": 23.720507,
+      "lon": 121.389144
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n6224088495",
+   "osm_type": "node",
+   "osm_id": 6224088495,
+   "name": "無雙溫泉",
+   "name_en": "",
+   "lat": 23.592353,
+   "lon": 121.011358,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "Accessible only when the water level is low, usually in winter. Inaccessible and dangerous to even reach when the water level is high.",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n7008464185",
+   "osm_type": "node",
+   "osm_id": 7008464185,
+   "name": "湧泉露天風呂",
+   "name_en": "Yong Quan Open-air Hot Spring",
+   "lat": 23.587888,
+   "lon": 121.352865,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-7008464185.gpx",
+     "label": "Main Trail 1",
+     "trail_name": "Main Trail 1",
+     "road_name": "",
+     "distance_km": 0.18,
+     "ascent_m": 0,
+     "descent_m": 6,
+     "max_ele_m": 238,
+     "start_ele_m": 238,
+     "end_ele_m": 230,
+     "trailhead": {
+      "lat": 23.588745,
+      "lon": 121.353832
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n10080957148",
+   "osm_type": "node",
+   "osm_id": 10080957148,
+   "name": "東埔源頭溫泉",
+   "name_en": "",
+   "lat": 23.565185,
+   "lon": 120.931966,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-10080957148.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.1,
+     "ascent_m": 10,
+     "descent_m": 0,
+     "max_ele_m": 1299,
+     "start_ele_m": 1282,
+     "end_ele_m": 1299,
+     "trailhead": {
+      "lat": 23.564851,
+      "lon": 120.93248
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n5436561722",
+   "osm_type": "node",
+   "osm_id": 5436561722,
+   "name": "東埔溫泉",
+   "name_en": "Dongpu Hot spring",
+   "lat": 23.563184,
+   "lon": 120.931435,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-5436561722.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.04,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 1234,
+     "start_ele_m": 1234,
+     "end_ele_m": 1223,
+     "trailhead": {
+      "lat": 23.563573,
+      "lon": 120.931326
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n4791417628",
+   "osm_type": "node",
+   "osm_id": 4791417628,
+   "name": "樂樂野溪溫泉",
+   "name_en": "Leleyexi Hot Spring",
+   "lat": 23.54626,
+   "lon": 120.953487,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n9880112735",
+   "osm_type": "node",
+   "osm_id": 9880112735,
+   "name": "塔達芬溫泉瀑布",
+   "name_en": "",
+   "lat": 23.399798,
+   "lon": 121.103195,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "位於米亞桑溪,發現者命名為塔達芬大露頭",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n9880886506",
+   "osm_type": "node",
+   "osm_id": 9880886506,
+   "name": "大分溫泉",
+   "name_en": "",
+   "lat": 23.391157,
+   "lon": 121.108036,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n8871249095",
+   "osm_type": "node",
+   "osm_id": 8871249095,
+   "name": "中崙溫泉",
+   "name_en": "",
+   "lat": 23.37592,
+   "lon": 120.560492,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "6-11月 w3休息",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-8871249095.gpx",
+     "label": "由澐密戰備道路",
+     "trail_name": "",
+     "road_name": "澐密戰備道路",
+     "distance_km": 0.64,
+     "ascent_m": 35,
+     "descent_m": 0,
+     "max_ele_m": 385,
+     "start_ele_m": 348,
+     "end_ele_m": 383,
+     "trailhead": {
+      "lat": 23.376934,
+      "lon": 120.562275
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n9670912861",
+   "osm_type": "node",
+   "osm_id": 9670912861,
+   "name": "關子嶺溫泉 之 警光山莊",
+   "name_en": "",
+   "lat": 23.340111,
+   "lon": 120.50422,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9670912861.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.05,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 273,
+     "start_ele_m": 273,
+     "end_ele_m": 266,
+     "trailhead": {
+      "lat": 23.339958,
+      "lon": 120.504568
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n11238575073",
+   "osm_type": "node",
+   "osm_id": 11238575073,
+   "name": "手湯",
+   "name_en": "",
+   "lat": 23.339753,
+   "lon": 120.504271,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-11238575073.gpx",
+     "label": "寶泉橋",
+     "trail_name": "寶泉橋",
+     "road_name": "",
+     "distance_km": 0.06,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 274,
+     "start_ele_m": 273,
+     "end_ele_m": 272,
+     "trailhead": {
+      "lat": 23.339545,
+      "lon": 120.504571
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n11238536037",
+   "osm_type": "node",
+   "osm_id": 11238536037,
+   "name": "關子嶺溫泉 之 寶泉",
+   "name_en": "",
+   "lat": 23.339522,
+   "lon": 120.504122,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-11238536037.gpx",
+     "label": "寶泉橋",
+     "trail_name": "寶泉橋",
+     "road_name": "",
+     "distance_km": 0.07,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 281,
+     "start_ele_m": 273,
+     "end_ele_m": 281,
+     "trailhead": {
+      "lat": 23.339545,
+      "lon": 120.504571
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n9792732712",
+   "osm_type": "node",
+   "osm_id": 9792732712,
+   "name": "六重溪溫泉",
+   "name_en": "",
+   "lat": 23.312979,
+   "lon": 120.478541,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9792732712.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 2.13,
+     "ascent_m": 79,
+     "descent_m": 18,
+     "max_ele_m": 203,
+     "start_ele_m": 142,
+     "end_ele_m": 203,
+     "trailhead": {
+      "lat": 23.304539,
+      "lon": 120.472176
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-9792732712-2.gpx",
+     "label": "檳榔腳二號橋",
+     "trail_name": "檳榔腳二號橋",
+     "road_name": "",
+     "distance_km": 2.58,
+     "ascent_m": 120,
+     "descent_m": 6,
+     "max_ele_m": 203,
+     "start_ele_m": 84,
+     "end_ele_m": 203,
+     "trailhead": {
+      "lat": 23.310686,
+      "lon": 120.461023
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-9792732712-3.gpx",
+     "label": "六溪香路古道",
+     "trail_name": "六溪香路古道",
+     "road_name": "",
+     "distance_km": 4.93,
+     "ascent_m": 116,
+     "descent_m": 289,
+     "max_ele_m": 377,
+     "start_ele_m": 377,
+     "end_ele_m": 203,
+     "trailhead": {
+      "lat": 23.325155,
+      "lon": 120.480533
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n14017154300",
+   "osm_type": "node",
+   "osm_id": 14017154300,
+   "name": "安通野溪溫泉",
+   "name_en": "",
+   "lat": 23.280104,
+   "lon": 121.34245,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-14017154300.gpx",
+     "label": "由玉長公路",
+     "trail_name": "",
+     "road_name": "玉長公路",
+     "distance_km": 0.09,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 183,
+     "start_ele_m": 181,
+     "end_ele_m": 183,
+     "trailhead": {
+      "lat": 23.280519,
+      "lon": 121.341837
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n7212999581",
+   "osm_type": "node",
+   "osm_id": 7212999581,
+   "name": "復興溫泉",
+   "name_en": "Fuxing Hot Spring",
+   "lat": 23.214693,
+   "lon": 120.842146,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n7284666385",
+   "osm_type": "node",
+   "osm_id": 7284666385,
+   "name": "復興野溪溫泉",
+   "name_en": "",
+   "lat": 23.214517,
+   "lon": 120.842531,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n3497242350",
+   "osm_type": "node",
+   "osm_id": 3497242350,
+   "name": "栗松溫泉",
+   "name_en": "Lisong Hot Spring",
+   "lat": 23.196652,
+   "lon": 121.035678,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "sulfurous",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-3497242350.gpx",
+     "label": "栗松溫泉山徑",
+     "trail_name": "栗松溫泉山徑",
+     "road_name": "南部橫貫公路",
+     "distance_km": 2.51,
+     "ascent_m": 51,
+     "descent_m": 522,
+     "max_ele_m": 1543,
+     "start_ele_m": 1543,
+     "end_ele_m": 1069,
+     "trailhead": {
+      "lat": 23.198592,
+      "lon": 121.027463
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n5477024982",
+   "osm_type": "node",
+   "osm_id": 5477024982,
+   "name": "碧山溫泉",
+   "name_en": "",
+   "lat": 23.174925,
+   "lon": 121.030273,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-5477024982.gpx",
+     "label": "由南部橫貫公路",
+     "trail_name": "",
+     "road_name": "南部橫貫公路",
+     "distance_km": 0.03,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 897,
+     "start_ele_m": 897,
+     "end_ele_m": 897,
+     "trailhead": {
+      "lat": 23.174865,
+      "lon": 121.029989
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n10599214175",
+   "osm_type": "node",
+   "osm_id": 10599214175,
+   "name": "龜丹溫泉 之 天喜悅泡湯區",
+   "name_en": "",
+   "lat": 23.133057,
+   "lon": 120.509023,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-10599214175.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.13,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 108,
+     "start_ele_m": 108,
+     "end_ele_m": 103,
+     "trailhead": {
+      "lat": 23.133243,
+      "lon": 120.50959
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n9792730307",
+   "osm_type": "node",
+   "osm_id": 9792730307,
+   "name": "龜丹溫泉 之 天喜悅湯屋",
+   "name_en": "",
+   "lat": 23.132894,
+   "lon": 120.508958,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9792730307.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.12,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 108,
+     "start_ele_m": 108,
+     "end_ele_m": 104,
+     "trailhead": {
+      "lat": 23.133243,
+      "lon": 120.50959
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n3156192612",
+   "osm_type": "node",
+   "osm_id": 3156192612,
+   "name": "轆轆溫泉",
+   "name_en": "",
+   "lat": 23.124562,
+   "lon": 121.054536,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n6295230851",
+   "osm_type": "node",
+   "osm_id": 6295230851,
+   "name": "十三坑溫泉",
+   "name_en": "",
+   "lat": 23.123078,
+   "lon": 120.827333,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n5668896617",
+   "osm_type": "node",
+   "osm_id": 5668896617,
+   "name": "新萬山溫泉",
+   "name_en": "New Wanshan Hot Spring",
+   "lat": 22.902888,
+   "lon": 120.684589,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-5668896617.gpx",
+     "label": "由萬山巷",
+     "trail_name": "",
+     "road_name": "萬山巷",
+     "distance_km": 0.09,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 212,
+     "start_ele_m": 208,
+     "end_ele_m": 210,
+     "trailhead": {
+      "lat": 22.90332,
+      "lon": 120.683873
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n4108261728",
+   "osm_type": "node",
+   "osm_id": 4108261728,
+   "name": "紅葉野溪溫泉",
+   "name_en": "",
+   "lat": 22.897271,
+   "lon": 121.072572,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4108261728.gpx",
+     "label": "四輪驅動車輛才可前行",
+     "trail_name": "四輪驅動車輛才可前行",
+     "road_name": "紅谷路",
+     "distance_km": 1.03,
+     "ascent_m": 0,
+     "descent_m": 94,
+     "max_ele_m": 274,
+     "start_ele_m": 274,
+     "end_ele_m": 180,
+     "trailhead": {
+      "lat": 22.900327,
+      "lon": 121.069288
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-4108261728-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.11,
+     "ascent_m": 17,
+     "descent_m": 66,
+     "max_ele_m": 233,
+     "start_ele_m": 233,
+     "end_ele_m": 180,
+     "trailhead": {
+      "lat": 22.902248,
+      "lon": 121.072711
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4108262143",
+   "osm_type": "node",
+   "osm_id": 4108262143,
+   "name": "紅葉野溪溫泉露頭",
+   "name_en": "",
+   "lat": 22.896843,
+   "lon": 121.072607,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4108262143.gpx",
+     "label": "四輪驅動車輛才可前行",
+     "trail_name": "四輪驅動車輛才可前行",
+     "road_name": "紅谷路",
+     "distance_km": 0.98,
+     "ascent_m": 0,
+     "descent_m": 89,
+     "max_ele_m": 274,
+     "start_ele_m": 274,
+     "end_ele_m": 182,
+     "trailhead": {
+      "lat": 22.900327,
+      "lon": 121.069288
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-4108262143-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.14,
+     "ascent_m": 17,
+     "descent_m": 66,
+     "max_ele_m": 233,
+     "start_ele_m": 233,
+     "end_ele_m": 182,
+     "trailhead": {
+      "lat": 22.902248,
+      "lon": 121.072711
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4268556789",
+   "osm_type": "node",
+   "osm_id": 4268556789,
+   "name": "野溪溫泉露頭",
+   "name_en": "",
+   "lat": 22.893933,
+   "lon": 121.073229,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4268556789.gpx",
+     "label": "由下里路",
+     "trail_name": "",
+     "road_name": "下里路",
+     "distance_km": 0.23,
+     "ascent_m": 0,
+     "descent_m": 26,
+     "max_ele_m": 233,
+     "start_ele_m": 233,
+     "end_ele_m": 193,
+     "trailhead": {
+      "lat": 22.892169,
+      "lon": 121.073246
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4108266265",
+   "osm_type": "node",
+   "osm_id": 4108266265,
+   "name": "野溪溫泉露頭",
+   "name_en": "",
+   "lat": 22.890143,
+   "lon": 121.069235,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4108266265.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.11,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 187,
+     "start_ele_m": 187,
+     "end_ele_m": 184,
+     "trailhead": {
+      "lat": 22.890045,
+      "lon": 121.07001
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n4275325690",
+   "osm_type": "node",
+   "osm_id": 4275325690,
+   "name": "野溪溫泉露頭",
+   "name_en": "",
+   "lat": 22.89002,
+   "lon": 121.069693,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4275325690.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.07,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 187,
+     "start_ele_m": 187,
+     "end_ele_m": 185,
+     "trailhead": {
+      "lat": 22.890045,
+      "lon": 121.07001
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n10582240055",
+   "osm_type": "node",
+   "osm_id": 10582240055,
+   "name": "茂林情人谷溫泉",
+   "name_en": "",
+   "lat": 22.884422,
+   "lon": 120.665339,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-10582240055.gpx",
+     "label": "情人谷聯絡道",
+     "trail_name": "情人谷聯絡道",
+     "road_name": "茂林巷",
+     "distance_km": 0.72,
+     "ascent_m": 6,
+     "descent_m": 54,
+     "max_ele_m": 254,
+     "start_ele_m": 254,
+     "end_ele_m": 204,
+     "trailhead": {
+      "lat": 22.88585,
+      "lon": 120.663333
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-10582240055-2.gpx",
+     "label": "情人谷聯絡道",
+     "trail_name": "情人谷聯絡道",
+     "road_name": "",
+     "distance_km": 1.05,
+     "ascent_m": 50,
+     "descent_m": 31,
+     "max_ele_m": 204,
+     "start_ele_m": 184,
+     "end_ele_m": 204,
+     "trailhead": {
+      "lat": 22.878315,
+      "lon": 120.667047
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-10582240055-3.gpx",
+     "label": "情人谷聯絡道",
+     "trail_name": "情人谷聯絡道",
+     "road_name": "茂林巷",
+     "distance_km": 2.36,
+     "ascent_m": 55,
+     "descent_m": 25,
+     "max_ele_m": 204,
+     "start_ele_m": 170,
+     "end_ele_m": 204,
+     "trailhead": {
+      "lat": 22.88221,
+      "lon": 120.650521
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4104133946",
+   "osm_type": "node",
+   "osm_id": 4104133946,
+   "name": "上里溫泉",
+   "name_en": "",
+   "lat": 22.870914,
+   "lon": 121.035096,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n4104133945",
+   "osm_type": "node",
+   "osm_id": 4104133945,
+   "name": "桃林溫泉",
+   "name_en": "",
+   "lat": 22.8705,
+   "lon": 120.959749,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n4691879610",
+   "osm_type": "node",
+   "osm_id": 4691879610,
+   "name": "利吉溫泉",
+   "name_en": "",
+   "lat": 22.864411,
+   "lon": 121.161066,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-4691879610.gpx",
+     "label": "利吉溫泉小徑",
+     "trail_name": "利吉溫泉小徑",
+     "road_name": "環山路",
+     "distance_km": 0.05,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 232,
+     "start_ele_m": 232,
+     "end_ele_m": 229,
+     "trailhead": {
+      "lat": 22.864137,
+      "lon": 121.161016
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n7038909642",
+   "osm_type": "node",
+   "osm_id": 7038909642,
+   "name": "哈尤溪溫泉",
+   "name_en": "",
+   "lat": 22.759819,
+   "lon": 120.824323,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n13476285952",
+   "osm_type": "node",
+   "osm_id": 13476285952,
+   "name": "大武山溫泉",
+   "name_en": "",
+   "lat": 22.738654,
+   "lon": 120.627761,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-13476285952.gpx",
+     "label": "由中正路",
+     "trail_name": "",
+     "road_name": "中正路",
+     "distance_km": 0.5,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 130,
+     "start_ele_m": 125,
+     "end_ele_m": 128,
+     "trailhead": {
+      "lat": 22.735205,
+      "lon": 120.627163
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n13476285969",
+   "osm_type": "node",
+   "osm_id": 13476285969,
+   "name": "SPA",
+   "name_en": "",
+   "lat": 22.738565,
+   "lon": 120.627713,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-13476285969.gpx",
+     "label": "由中正路",
+     "trail_name": "",
+     "road_name": "中正路",
+     "distance_km": 0.51,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 130,
+     "start_ele_m": 125,
+     "end_ele_m": 127,
+     "trailhead": {
+      "lat": 22.735205,
+      "lon": 120.627163
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n13476285964",
+   "osm_type": "node",
+   "osm_id": 13476285964,
+   "name": "女湯/男湯",
+   "name_en": "",
+   "lat": 22.738429,
+   "lon": 120.627738,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-13476285964.gpx",
+     "label": "由中正路",
+     "trail_name": "",
+     "road_name": "中正路",
+     "distance_km": 0.53,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 130,
+     "start_ele_m": 125,
+     "end_ele_m": 128,
+     "trailhead": {
+      "lat": 22.735205,
+      "lon": 120.627163
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n14362318701",
+   "osm_type": "node",
+   "osm_id": 14362318701,
+   "name": "Toyugi Hot Springs",
+   "name_en": "",
+   "lat": 22.696541,
+   "lon": 121.019621,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-14362318701.gpx",
+     "label": "由溫泉路376巷",
+     "trail_name": "",
+     "road_name": "溫泉路376巷",
+     "distance_km": 0.12,
+     "ascent_m": 6,
+     "descent_m": 0,
+     "max_ele_m": 77,
+     "start_ele_m": 69,
+     "end_ele_m": 77,
+     "trailhead": {
+      "lat": 22.695741,
+      "lon": 121.018862
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n12504605120",
+   "osm_type": "node",
+   "osm_id": 12504605120,
+   "name": "知本野溪溫泉露頭",
+   "name_en": "",
+   "lat": 22.693357,
+   "lon": 120.997761,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12504605120.gpx",
+     "label": "龍泉路148巷",
+     "trail_name": "龍泉路148巷",
+     "road_name": "龍泉路",
+     "distance_km": 0.31,
+     "ascent_m": 0,
+     "descent_m": 25,
+     "max_ele_m": 137,
+     "start_ele_m": 137,
+     "end_ele_m": 110,
+     "trailhead": {
+      "lat": 22.690987,
+      "lon": 120.997431
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12800598109",
+   "osm_type": "node",
+   "osm_id": 12800598109,
+   "name": "溫泉浴室",
+   "name_en": "",
+   "lat": 22.692391,
+   "lon": 121.016214,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12800598109.gpx",
+     "label": "由龍泉路",
+     "trail_name": "",
+     "road_name": "龍泉路",
+     "distance_km": 0.01,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 76,
+     "start_ele_m": 76,
+     "end_ele_m": 75,
+     "trailhead": {
+      "lat": 22.69231,
+      "lon": 121.016241
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n12906334171",
+   "osm_type": "node",
+   "osm_id": 12906334171,
+   "name": "ㄚ ㄧㄚ 旺泡湯區",
+   "name_en": "",
+   "lat": 22.691892,
+   "lon": 121.000499,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12906334171.gpx",
+     "label": "由龍泉路",
+     "trail_name": "",
+     "road_name": "龍泉路",
+     "distance_km": 0.19,
+     "ascent_m": 0,
+     "descent_m": 6,
+     "max_ele_m": 133,
+     "start_ele_m": 133,
+     "end_ele_m": 124,
+     "trailhead": {
+      "lat": 22.691669,
+      "lon": 121.001759
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "w430619087",
+   "osm_type": "way",
+   "osm_id": 430619087,
+   "name": "海底溫泉",
+   "name_en": "",
+   "lat": 22.637391,
+   "lon": 121.505365,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n11261819065",
+   "osm_type": "node",
+   "osm_id": 11261819065,
+   "name": "Zhaori",
+   "name_en": "",
+   "lat": 22.636861,
+   "lon": 121.504431,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n5305759799",
+   "osm_type": "node",
+   "osm_id": 5305759799,
+   "name": "金峰溫泉",
+   "name_en": "Jinfeng Hotspring",
+   "lat": 22.592413,
+   "lon": 120.938554,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-5305759799.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.05,
+     "ascent_m": 0,
+     "descent_m": 13,
+     "max_ele_m": 135,
+     "start_ele_m": 135,
+     "end_ele_m": 109,
+     "trailhead": {
+      "lat": 22.592407,
+      "lon": 120.938057
+     },
+     "road_to_summit": true
+    }
+   ]
+  },
+  {
+   "id": "n11644235641",
+   "osm_type": "node",
+   "osm_id": 11644235641,
+   "name": "富の山 泡湯區",
+   "name_en": "",
+   "lat": 22.535639,
+   "lon": 120.962018,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-11644235641.gpx",
+     "label": "由金崙林道",
+     "trail_name": "",
+     "road_name": "金崙林道",
+     "distance_km": 0.26,
+     "ascent_m": 16,
+     "descent_m": 0,
+     "max_ele_m": 58,
+     "start_ele_m": 38,
+     "end_ele_m": 58,
+     "trailhead": {
+      "lat": 22.533429,
+      "lon": 120.962275
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n11770689623",
+   "osm_type": "node",
+   "osm_id": 11770689623,
+   "name": "泡湯區",
+   "name_en": "",
+   "lat": 22.52888,
+   "lon": 120.965561,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-11770689623.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.37,
+     "ascent_m": 0,
+     "descent_m": 13,
+     "max_ele_m": 26,
+     "start_ele_m": 26,
+     "end_ele_m": 9,
+     "trailhead": {
+      "lat": 22.530881,
+      "lon": 120.963668
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-11770689623-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.74,
+     "ascent_m": 6,
+     "descent_m": 19,
+     "max_ele_m": 33,
+     "start_ele_m": 25,
+     "end_ele_m": 9,
+     "trailhead": {
+      "lat": 22.533342,
+      "lon": 120.96693
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-11770689623-3.gpx",
+     "label": "虷仔崙橋",
+     "trail_name": "虷仔崙橋",
+     "road_name": "",
+     "distance_km": 1.79,
+     "ascent_m": 0,
+     "descent_m": 16,
+     "max_ele_m": 29,
+     "start_ele_m": 29,
+     "end_ele_m": 9,
+     "trailhead": {
+      "lat": 22.530039,
+      "lon": 120.94951
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n3270042565",
+   "osm_type": "node",
+   "osm_id": 3270042565,
+   "name": "金崙野溪溫泉",
+   "name_en": "",
+   "lat": 22.528798,
+   "lon": 120.937827,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-3270042565.gpx",
+     "label": "金崙野溪溫泉溪床路徑 (不固定)",
+     "trail_name": "金崙野溪溫泉溪床路徑 (不固定)",
+     "road_name": "",
+     "distance_km": 0.32,
+     "ascent_m": 0,
+     "descent_m": 5,
+     "max_ele_m": 50,
+     "start_ele_m": 50,
+     "end_ele_m": 45,
+     "trailhead": {
+      "lat": 22.530179,
+      "lon": 120.940015
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n12454417149",
+   "osm_type": "node",
+   "osm_id": 12454417149,
+   "name": "金崙溫泉 (虷子崙溫泉) 舊址地",
+   "name_en": "",
+   "lat": 22.527572,
+   "lon": 120.939253,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-12454417149.gpx",
+     "label": "由虹橋",
+     "trail_name": "",
+     "road_name": "虹橋",
+     "distance_km": 0.14,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 52,
+     "start_ele_m": 47,
+     "end_ele_m": 50,
+     "trailhead": {
+      "lat": 22.528444,
+      "lon": 120.940012
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "hs-12454417149-2.gpx",
+     "label": "魯拉克斯吊橋",
+     "trail_name": "魯拉克斯吊橋",
+     "road_name": "",
+     "distance_km": 2.88,
+     "ascent_m": 58,
+     "descent_m": 104,
+     "max_ele_m": 125,
+     "start_ele_m": 104,
+     "end_ele_m": 50,
+     "trailhead": {
+      "lat": 22.525114,
+      "lon": 120.923635
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n11656327314",
+   "osm_type": "node",
+   "osm_id": 11656327314,
+   "name": "金崙溫泉 之 丹堤泡湯區",
+   "name_en": "",
+   "lat": 22.526917,
+   "lon": 120.938651,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-11656327314.gpx",
+     "label": "由虹橋",
+     "trail_name": "",
+     "road_name": "虹橋",
+     "distance_km": 0.38,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 52,
+     "start_ele_m": 47,
+     "end_ele_m": 52,
+     "trailhead": {
+      "lat": 22.528444,
+      "lon": 120.940012
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-11656327314-2.gpx",
+     "label": "魯拉克斯吊橋",
+     "trail_name": "魯拉克斯吊橋",
+     "road_name": "",
+     "distance_km": 2.73,
+     "ascent_m": 58,
+     "descent_m": 104,
+     "max_ele_m": 125,
+     "start_ele_m": 104,
+     "end_ele_m": 52,
+     "trailhead": {
+      "lat": 22.525114,
+      "lon": 120.923635
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n13399651997",
+   "osm_type": "node",
+   "osm_id": 13399651997,
+   "name": "煮蛋區",
+   "name_en": "",
+   "lat": 22.52683,
+   "lon": 120.938077,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-13399651997.gpx",
+     "label": "由虹橋",
+     "trail_name": "",
+     "road_name": "虹橋",
+     "distance_km": 0.31,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 52,
+     "start_ele_m": 47,
+     "end_ele_m": 50,
+     "trailhead": {
+      "lat": 22.528444,
+      "lon": 120.940012
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "hs-13399651997-2.gpx",
+     "label": "魯拉克斯吊橋",
+     "trail_name": "魯拉克斯吊橋",
+     "road_name": "",
+     "distance_km": 2.68,
+     "ascent_m": 58,
+     "descent_m": 104,
+     "max_ele_m": 125,
+     "start_ele_m": 104,
+     "end_ele_m": 50,
+     "trailhead": {
+      "lat": 22.525114,
+      "lon": 120.923635
+     },
+     "road_to_summit": false
+    }
+   ]
+  },
+  {
+   "id": "n4714509887",
+   "osm_type": "node",
+   "osm_id": 4714509887,
+   "name": "近黃溫泉",
+   "name_en": "",
+   "lat": 22.513835,
+   "lon": 120.85483,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n10106693418",
+   "osm_type": "node",
+   "osm_id": 10106693418,
+   "name": "士文溪野溪溫泉",
+   "name_en": "",
+   "lat": 22.368507,
+   "lon": 120.653292,
+   "kind": "wild",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": []
+  },
+  {
+   "id": "n9769423470",
+   "osm_type": "node",
+   "osm_id": 9769423470,
+   "name": "四重溪溫泉公共浴室",
+   "name_en": "",
+   "lat": 22.094386,
+   "lon": 120.747852,
+   "kind": "developed",
+   "access_no": false,
+   "osm_note": "",
+   "water": "",
+   "fee": "",
+   "routes": [
+    {
+     "file": "hs-9769423470.gpx",
+     "label": "施工維修",
+     "trail_name": "施工維修",
+     "road_name": "溫泉路",
+     "distance_km": 0.13,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 53,
+     "start_ele_m": 50,
+     "end_ele_m": 53,
+     "trailhead": {
+      "lat": 22.094139,
+      "lon": 120.748792
+     },
+     "road_to_summit": true
+    }
+   ]
+  }
+ ]
+}

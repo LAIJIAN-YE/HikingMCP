@@ -102,6 +102,61 @@ def search_small(keyword: str = "", county: str = "") -> list[dict]:
             if _match(keyword, p["name"], p["alias"], p["note"]) and _match(county, p["district"])]
 
 
+def _county_points() -> list[tuple[float, float, str]]:
+    """已知縣市的點（林業署登山口、小百岳山頂），用來估算溫泉在哪個縣市（取最近的點）。"""
+    pts = [(e["lat"], e["lon"], t["county"]) for t in forest_trails()["trails"] for e in t["entrances"] if t.get("county")]
+    pts += [(p["coords"]["lat"], p["coords"]["lon"], p["district"].split("、")[0].replace("台", "臺"))
+            for p in small100()["peaks"] if p.get("coords")]
+    return pts
+
+
+@lru_cache(maxsize=1)
+def hot_springs() -> dict:
+    """野溪溫泉與溫泉區（scripts/build_hotsprings.py 產生；還沒建置時回傳空清單）。"""
+    try:
+        data = _load("hotsprings.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "springs": []}
+    known = _county_points()
+    for s in data["springs"]:
+        near = min(known, key=lambda k: (k[0] - s["lat"]) ** 2 + (k[1] - s["lon"]) ** 2) if known else None
+        s["county"] = near[2] if near else ""
+        s["map_url"] = f"{GMAPS}{s['lat']},{s['lon']}"
+        s["nav_url"] = nav_url(s["lat"], s["lon"])
+        seen: dict[str, int] = {}
+        for i, r in enumerate(s.get("routes", []), 1):
+            th = r["trailhead"]
+            r["trailhead_map_url"] = f"{GMAPS}{th['lat']},{th['lon']}"
+            r["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
+            # 溫泉多在溪谷：去程下切、回程爬升，體力等級用上升與下降較大者
+            r.update(effort(r["distance_km"], max(r["ascent_m"], r["descent_m"])) or {})
+            r.update(times(r["distance_km"], r["ascent_m"], r["descent_m"], out_and_back=True))
+            lab = r.get("label") or f"路線 {i}"
+            seen[lab] = seen.get(lab, 0) + 1
+            r["label"] = lab if seen[lab] == 1 else f"{lab}（{seen[lab]}）"
+        s["tracks"] = s.pop("routes", [])
+        s["track"] = s["tracks"][0] if s["tracks"] else None
+    return data
+
+
+@lru_cache(maxsize=1)
+def poi() -> dict:
+    """登山口周邊：最後一間便利商店、下山順路美食（scripts/build_poi.py 產生）。"""
+    try:
+        return _load("poi.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "trailheads": {}}
+
+
+def poi_for(lat: float, lon: float) -> dict | None:
+    return poi()["trailheads"].get(f"{lat:.5f},{lon:.5f}")
+
+
+def search_hot_springs(keyword: str = "", county: str = "", wild_only: bool = True) -> list[dict]:
+    return [s for s in hot_springs()["springs"]
+            if (not wild_only or s["kind"] == "wild") and _match(keyword, s["name"], s["name_en"]) and _match(county, s["county"])]
+
+
 def search_trails(keyword: str = "", county: str = "", max_level: int = 6, national_only: bool = False) -> list[dict]:
     out = []
     for t in forest_trails()["trails"]:
