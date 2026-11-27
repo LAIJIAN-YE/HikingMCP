@@ -107,6 +107,8 @@ class SecurityHeaders:
                         headers.append((k.lower().encode(), v.encode()))
                 if scope.get("path", "").startswith("/api/"):
                     headers.append((b"cache-control", b"no-store"))
+                if os.environ.get("HIKING_PUBLIC") == "1":  # 公開版一定走 HTTPS：要求瀏覽器以後都用 HTTPS
+                    headers.append((b"strict-transport-security", b"max-age=31536000"))
                 message["headers"] = headers
             await send(message)
 

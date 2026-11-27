@@ -19,3 +19,5 @@ services:
         value: "1"
       - key: HIKING_DATA_DIR        # 免費方案沒有永久硬碟：重新部署或重啟後這裡的資料會消失
         value: /tmp/hikingmcp
+      - key: TZ                     # 主機預設 UTC；資料時間、申請階段判斷都要用台灣時間
+        value: Asia/Taipei

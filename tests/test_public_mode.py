@@ -21,7 +21,9 @@ def test_public_mode_disables_watches(monkeypatch):
         assert c.get("/healthz").json() == {"ok": True, "public": True}
         assert c.get("/api/watches").status_code == 404
         assert c.post("/api/watches", json={}).status_code in (404, 405)
-        assert 'data-public="1"' in c.get("/").text
+        page = c.get("/")
+        assert 'data-public="1"' in page.text
+        assert page.headers["strict-transport-security"] == "max-age=31536000"
 
 
 def test_local_mode_keeps_watches(monkeypatch, tmp_path):
@@ -30,7 +32,9 @@ def test_local_mode_keeps_watches(monkeypatch, tmp_path):
     with TestClient(web.app) as c:
         assert c.get("/healthz").json()["public"] is False
         assert c.get("/api/watches").status_code == 200
-        assert 'data-public="0"' in c.get("/").text
+        page = c.get("/")
+        assert 'data-public="0"' in page.text
+        assert "strict-transport-security" not in page.headers  # 本機是 http，不加 HSTS
 
 
 def test_main_reads_port_env(monkeypatch):

@@ -14,6 +14,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     HIKING_TRUST_PROXY=1 \
     # 免費方案沒有永久硬碟：資料放 /tmp，重啟會消失
     HIKING_DATA_DIR=/tmp/hikingmcp \
+    # 資料時間、申請階段判斷用台灣時間
+    TZ=Asia/Taipei \
     PORT=10000
 
 WORKDIR /app
