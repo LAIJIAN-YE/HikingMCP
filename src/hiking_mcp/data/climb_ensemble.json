@@ -1,0 +1,1096 @@
+{
+ "method": "每條登山口 → 山頂路線用 3 種海拔資料（SRTM 30 m、內政部 20 m DEM、Copernicus 90 m）× 多種取樣間距 × 2 種濾波，共約 20 筆估計；排除與中位數相差超過 3 倍 MAD 的極端值，取中位數與範圍。",
+ "sources": "SRTM（公有領域，OpenTopoData）；內政部數值地形模型（政府資料開放授權條款，osmhacktw terrain-rgb 圖磚）；Copernicus DEM GLO-90（© DLR e.V./Airbus，Open-Meteo）",
+ "built_at": "2026-11-27",
+ "peaks": {
+  "玉山北峰": {
+   "n": 20,
+   "kept": 18,
+   "ascent": {
+    "median": 1565,
+    "lo": 1395,
+    "hi": 1970
+   },
+   "descent": {
+    "median": 336,
+    "lo": 162,
+    "hi": 788
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2978,
+     "descent": 1834
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 2279,
+     "descent": 1135
+    }
+   ],
+   "site_value": {
+    "ascent": 1587,
+    "descent": 348
+   },
+   "consistent": false
+  },
+  "玉山南峰": {
+   "n": 20,
+   "kept": 18,
+   "ascent": {
+    "median": 1437,
+    "lo": 1283,
+    "hi": 1848
+   },
+   "descent": {
+    "median": 238,
+    "lo": 71,
+    "hi": 671
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2855,
+     "descent": 1678
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 1984,
+     "descent": 953
+    }
+   ],
+   "site_value": {
+    "ascent": 1442,
+    "descent": 224
+   },
+   "consistent": false
+  },
+  "玉山東峰": {
+   "n": 20,
+   "kept": 17,
+   "ascent": {
+    "median": 1550,
+    "lo": 1396,
+    "hi": 1925
+   },
+   "descent": {
+    "median": 306,
+    "lo": 153,
+    "hi": 691
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/中位數",
+     "ascent": 1948,
+     "descent": 790
+    },
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2869,
+     "descent": 1711
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 2210,
+     "descent": 1052
+    }
+   ],
+   "site_value": {
+    "ascent": 1557,
+    "descent": 323
+   },
+   "consistent": false
+  },
+  "玉山前峰": {
+   "n": 20,
+   "kept": 17,
+   "ascent": {
+    "median": 651,
+    "lo": 610,
+    "hi": 730
+   },
+   "descent": {
+    "median": 45,
+    "lo": 0,
+    "hi": 118
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/中位數",
+     "ascent": 748,
+     "descent": 188
+    },
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 1099,
+     "descent": 539
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 887,
+     "descent": 327
+    }
+   ],
+   "site_value": {
+    "ascent": 657,
+    "descent": 45
+   },
+   "consistent": true
+  },
+  "三叉山": {
+   "n": 20,
+   "kept": 19,
+   "ascent": {
+    "median": 2614,
+    "lo": 2245,
+    "hi": 2896
+   },
+   "descent": {
+    "median": 957,
+    "lo": 650,
+    "hi": 1255
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 3080,
+     "descent": 1536
+    }
+   ],
+   "site_value": {
+    "ascent": 2563,
+    "descent": 877
+   },
+   "consistent": false
+  },
+  "東郡大山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 3038,
+    "lo": 2888,
+    "hi": 3287
+   },
+   "descent": {
+    "median": 1968,
+    "lo": 1813,
+    "hi": 2211
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 3713,
+     "descent": 2686
+    }
+   ],
+   "site_value": {
+    "ascent": 2935,
+    "descent": 1877
+   },
+   "consistent": true
+  },
+  "北合歡山": {
+   "n": 20,
+   "kept": 18,
+   "ascent": {
+    "median": 458,
+    "lo": 424,
+    "hi": 467
+   },
+   "descent": {
+    "median": 0,
+    "lo": 0,
+    "hi": 6
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 515,
+     "descent": 54
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 495,
+     "descent": 37
+    }
+   ],
+   "site_value": {
+    "ascent": 455,
+    "descent": 0
+   },
+   "consistent": true
+  },
+  "劍山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 3160,
+    "lo": 2424,
+    "hi": 3381
+   },
+   "descent": {
+    "median": 2069,
+    "lo": 1380,
+    "hi": 2291
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 4498,
+     "descent": 3445
+    }
+   ],
+   "site_value": {
+    "ascent": 2932,
+    "descent": 1861
+   },
+   "consistent": false
+  },
+  "大劍山": {
+   "n": 20,
+   "kept": 17,
+   "ascent": {
+    "median": 2464,
+    "lo": 2175,
+    "hi": 2609
+   },
+   "descent": {
+    "median": 1074,
+    "lo": 813,
+    "hi": 1179
+   },
+   "outliers": [
+    {
+     "label": "內政部DEM/150m/中位數",
+     "ascent": 2036,
+     "descent": 654
+    },
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 3211,
+     "descent": 1847
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 2801,
+     "descent": 1437
+    }
+   ],
+   "site_value": {
+    "ascent": 2395,
+    "descent": 981
+   },
+   "consistent": true
+  },
+  "佳陽山": {
+   "n": 18,
+   "kept": 18,
+   "ascent": {
+    "median": 2910,
+    "lo": 2319,
+    "hi": 3416
+   },
+   "descent": {
+    "median": 1775,
+    "lo": 1212,
+    "hi": 2317
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 2745,
+    "descent": 1622
+   },
+   "consistent": false
+  },
+  "小霸尖山": {
+   "n": 18,
+   "kept": 18,
+   "ascent": {
+    "median": 2765,
+    "lo": 2171,
+    "hi": 3345
+   },
+   "descent": {
+    "median": 1551,
+    "lo": 999,
+    "hi": 2163
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 2576,
+    "descent": 1371
+   },
+   "consistent": false
+  },
+  "加利山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 2069,
+    "lo": 1419,
+    "hi": 2762
+   },
+   "descent": {
+    "median": 1006,
+    "lo": 358,
+    "hi": 1708
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 3592,
+     "descent": 2580
+    }
+   ],
+   "site_value": {
+    "ascent": 2024,
+    "descent": 967
+   },
+   "consistent": false
+  },
+  "雪山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 1824,
+    "lo": 1716,
+    "hi": 1878
+   },
+   "descent": {
+    "median": 112,
+    "lo": 42,
+    "hi": 175
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2133,
+     "descent": 469
+    }
+   ],
+   "site_value": {
+    "ascent": 1805,
+    "descent": 101
+   },
+   "consistent": true
+  },
+  "大雪山": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 1963,
+    "lo": 1379,
+    "hi": 2965
+   },
+   "descent": {
+    "median": 1026,
+    "lo": 443,
+    "hi": 2024
+   },
+   "outliers": [
+    {
+     "label": "SRTM30/50m/原始",
+     "ascent": 3760,
+     "descent": 2819
+    }
+   ],
+   "site_value": {
+    "ascent": 2495,
+    "descent": 1554
+   },
+   "consistent": false
+  },
+  "白姑大山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 1696,
+    "lo": 1534,
+    "hi": 1768
+   },
+   "descent": {
+    "median": 365,
+    "lo": 203,
+    "hi": 437
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 1635,
+    "descent": 305
+   },
+   "consistent": true
+  },
+  "中雪山": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 688,
+    "lo": 644,
+    "hi": 699
+   },
+   "descent": {
+    "median": 0,
+    "lo": 0,
+    "hi": 0
+   },
+   "outliers": [
+    {
+     "label": "內政部DEM/150m/中位數",
+     "ascent": 609,
+     "descent": 0
+    }
+   ],
+   "site_value": {
+    "ascent": 661,
+    "descent": 0
+   },
+   "consistent": true
+  },
+  "向陽山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 1291,
+    "lo": 1247,
+    "hi": 1324
+   },
+   "descent": {
+    "median": 26,
+    "lo": 0,
+    "hi": 66
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 1264,
+    "descent": 15
+   },
+   "consistent": true
+  },
+  "奇萊主山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 1110,
+    "lo": 960,
+    "hi": 1218
+   },
+   "descent": {
+    "median": 661,
+    "lo": 501,
+    "hi": 761
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 1072,
+    "descent": 627
+   },
+   "consistent": false
+  },
+  "奇萊南峰": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 498,
+    "lo": 439,
+    "hi": 513
+   },
+   "descent": {
+    "median": 25,
+    "lo": 0,
+    "hi": 43
+   },
+   "outliers": [
+    {
+     "label": "內政部DEM/150m/中位數",
+     "ascent": 413,
+     "descent": 0
+    }
+   ],
+   "site_value": {
+    "ascent": 485,
+    "descent": 13
+   },
+   "consistent": true
+  },
+  "畢祿山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 779,
+    "lo": 710,
+    "hi": 792
+   },
+   "descent": {
+    "median": 0,
+    "lo": 0,
+    "hi": 0
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 779,
+    "descent": 0
+   },
+   "consistent": true
+  },
+  "羊頭山": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 1090,
+    "lo": 1034,
+    "hi": 1146
+   },
+   "descent": {
+    "median": 105,
+    "lo": 49,
+    "hi": 147
+   },
+   "outliers": [
+    {
+     "label": "內政部DEM/150m/中位數",
+     "ascent": 970,
+     "descent": 16
+    }
+   ],
+   "site_value": {
+    "ascent": 1088,
+    "descent": 111
+   },
+   "consistent": true
+  },
+  "能高山": {
+   "n": 16,
+   "kept": 14,
+   "ascent": {
+    "median": 669,
+    "lo": 586,
+    "hi": 713
+   },
+   "descent": {
+    "median": 189,
+    "lo": 113,
+    "hi": 227
+   },
+   "outliers": [
+    {
+     "label": "SRTM30/100m/中位數",
+     "ascent": 572,
+     "descent": 107
+    },
+    {
+     "label": "內政部DEM/150m/中位數",
+     "ascent": 520,
+     "descent": 54
+    }
+   ],
+   "site_value": {
+    "ascent": 638,
+    "descent": 167
+   },
+   "consistent": true
+  },
+  "雪山北峰": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 2085,
+    "lo": 1859,
+    "hi": 2198
+   },
+   "descent": {
+    "median": 561,
+    "lo": 360,
+    "hi": 678
+   },
+   "outliers": [
+    {
+     "label": "內政部DEM/150m/中位數",
+     "ascent": 1774,
+     "descent": 300
+    }
+   ],
+   "site_value": {
+    "ascent": 2011,
+    "descent": 503
+   },
+   "consistent": true
+  },
+  "雪山東峰": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 1042,
+    "lo": 990,
+    "hi": 1072
+   },
+   "descent": {
+    "median": 9,
+    "lo": 0,
+    "hi": 30
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 1020,
+    "descent": 4
+   },
+   "consistent": true
+  },
+  "頭鷹山": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 2359,
+    "lo": 1689,
+    "hi": 3355
+   },
+   "descent": {
+    "median": 1435,
+    "lo": 764,
+    "hi": 2433
+   },
+   "outliers": [
+    {
+     "label": "SRTM30/50m/原始",
+     "ascent": 4146,
+     "descent": 3224
+    }
+   ],
+   "site_value": {
+    "ascent": 2855,
+    "descent": 1933
+   },
+   "consistent": false
+  },
+  "北大武山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 1014,
+    "lo": 907,
+    "hi": 1049
+   },
+   "descent": {
+    "median": 53,
+    "lo": 4,
+    "hi": 89
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 960,
+    "descent": 41
+   },
+   "consistent": true
+  },
+  "安東軍山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 2162,
+    "lo": 1921,
+    "hi": 2354
+   },
+   "descent": {
+    "median": 427,
+    "lo": 216,
+    "hi": 625
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 2143,
+    "descent": 413
+   },
+   "consistent": false
+  },
+  "卓社大山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 1355,
+    "lo": 1247,
+    "hi": 1443
+   },
+   "descent": {
+    "median": 90,
+    "lo": 16,
+    "hi": 154
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 1310,
+    "descent": 55
+   },
+   "consistent": true
+  },
+  "干卓萬山": {
+   "n": 16,
+   "kept": 16,
+   "ascent": {
+    "median": 2020,
+    "lo": 1809,
+    "hi": 2132
+   },
+   "descent": {
+    "median": 249,
+    "lo": 55,
+    "hi": 364
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 1932,
+    "descent": 171
+   },
+   "consistent": true
+  },
+  "秀姑巒山": {
+   "n": 16,
+   "kept": 15,
+   "ascent": {
+    "median": 987,
+    "lo": 949,
+    "hi": 1020
+   },
+   "descent": {
+    "median": 18,
+    "lo": 0,
+    "hi": 44
+   },
+   "outliers": [
+    {
+     "label": "SRTM30/50m/原始",
+     "ascent": 1034,
+     "descent": 69
+    }
+   ],
+   "site_value": {
+    "ascent": 966,
+    "descent": 13
+   },
+   "consistent": true
+  },
+  "白石山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 2653,
+    "lo": 2376,
+    "hi": 2847
+   },
+   "descent": {
+    "median": 888,
+    "lo": 623,
+    "hi": 1070
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 3262,
+     "descent": 1561
+    }
+   ],
+   "site_value": {
+    "ascent": 2628,
+    "descent": 853
+   },
+   "consistent": true
+  },
+  "萬東山西峰": {
+   "n": 20,
+   "kept": 20,
+   "ascent": {
+    "median": 2476,
+    "lo": 2041,
+    "hi": 3043
+   },
+   "descent": {
+    "median": 730,
+    "lo": 310,
+    "hi": 1361
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 2319,
+    "descent": 585
+   },
+   "consistent": false
+  },
+  "牧山": {
+   "n": 20,
+   "kept": 19,
+   "ascent": {
+    "median": 2251,
+    "lo": 1914,
+    "hi": 2667
+   },
+   "descent": {
+    "median": 517,
+    "lo": 196,
+    "hi": 953
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2940,
+     "descent": 1226
+    }
+   ],
+   "site_value": {
+    "ascent": 2128,
+    "descent": 410
+   },
+   "consistent": false
+  },
+  "火石山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 2208,
+    "lo": 2046,
+    "hi": 2336
+   },
+   "descent": {
+    "median": 1073,
+    "lo": 950,
+    "hi": 1189
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 2600,
+     "descent": 1514
+    }
+   ],
+   "site_value": {
+    "ascent": 2178,
+    "descent": 1046
+   },
+   "consistent": true
+  },
+  "馬利加南山": {
+   "n": 20,
+   "kept": 19,
+   "ascent": {
+    "median": 3440,
+    "lo": 3029,
+    "hi": 4213
+   },
+   "descent": {
+    "median": 1148,
+    "lo": 740,
+    "hi": 1940
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 4271,
+     "descent": 1998
+    }
+   ],
+   "site_value": {
+    "ascent": 3301,
+    "descent": 1048
+   },
+   "consistent": false
+  },
+  "丹大山": {
+   "n": 20,
+   "kept": 18,
+   "ascent": {
+    "median": 2883,
+    "lo": 2410,
+    "hi": 3307
+   },
+   "descent": {
+    "median": 1085,
+    "lo": 619,
+    "hi": 1487
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 3881,
+     "descent": 2094
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 3968,
+     "descent": 2181
+    }
+   ],
+   "site_value": {
+    "ascent": 2747,
+    "descent": 944
+   },
+   "consistent": false
+  },
+  "玉山西峰": {
+   "n": 18,
+   "kept": 16,
+   "ascent": {
+    "median": 1060,
+    "lo": 944,
+    "hi": 1467
+   },
+   "descent": {
+    "median": 172,
+    "lo": 51,
+    "hi": 570
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/中位數",
+     "ascent": 1435,
+     "descent": 633
+    },
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2490,
+     "descent": 1690
+    }
+   ],
+   "site_value": {
+    "ascent": 1091,
+    "descent": 188
+   },
+   "consistent": false
+  },
+  "玉山": {
+   "n": 20,
+   "kept": 18,
+   "ascent": {
+    "median": 1426,
+    "lo": 1329,
+    "hi": 1814
+   },
+   "descent": {
+    "median": 119,
+    "lo": 3,
+    "hi": 557
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2692,
+     "descent": 1478
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 2033,
+     "descent": 819
+    }
+   ],
+   "site_value": {
+    "ascent": 1450,
+    "descent": 138
+   },
+   "consistent": false
+  },
+  "光頭山": {
+   "n": 20,
+   "kept": 18,
+   "ascent": {
+    "median": 2986,
+    "lo": 2675,
+    "hi": 3183
+   },
+   "descent": {
+    "median": 1242,
+    "lo": 961,
+    "hi": 1441
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 3873,
+     "descent": 2200
+    },
+    {
+     "label": "Copernicus90/100m/原始",
+     "ascent": 3656,
+     "descent": 1929
+    }
+   ],
+   "site_value": {
+    "ascent": 2941,
+    "descent": 1203
+   },
+   "consistent": true
+  },
+  "大霸尖山": {
+   "n": 18,
+   "kept": 17,
+   "ascent": {
+    "median": 2778,
+    "lo": 2142,
+    "hi": 3030
+   },
+   "descent": {
+    "median": 1580,
+    "lo": 981,
+    "hi": 1829
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 3820,
+     "descent": 2683
+    }
+   ],
+   "site_value": {
+    "ascent": 2541,
+    "descent": 1361
+   },
+   "consistent": false
+  },
+  "馬博拉斯山": {
+   "n": 20,
+   "kept": 20,
+   "ascent": {
+    "median": 964,
+    "lo": 902,
+    "hi": 994
+   },
+   "descent": {
+    "median": 233,
+    "lo": 183,
+    "hi": 274
+   },
+   "outliers": [],
+   "site_value": {
+    "ascent": 941,
+    "descent": 217
+   },
+   "consistent": true
+  },
+  "志佳陽大山": {
+   "n": 18,
+   "kept": 16,
+   "ascent": {
+    "median": 1796,
+    "lo": 1749,
+    "hi": 1864
+   },
+   "descent": {
+    "median": 32,
+    "lo": 0,
+    "hi": 105
+   },
+   "outliers": [
+    {
+     "label": "Copernicus90/50m/中位數",
+     "ascent": 1883,
+     "descent": 164
+    },
+    {
+     "label": "Copernicus90/50m/原始",
+     "ascent": 2032,
+     "descent": 313
+    }
+   ],
+   "site_value": {
+    "ascent": 1797,
+    "descent": 35
+   },
+   "consistent": true
+  }
+ }
+}

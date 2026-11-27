@@ -101,6 +101,21 @@ def main() -> None:
         for x in peak_tracks(p["name"]):
             check_route("百岳 OSM 路段", f"{p['name']}／{x['name']}", x)
 
+    # ---------------- 百岳上升下降：多來源估計（約 20 筆）比對
+    try:
+        ens = json.loads((DATA / "climb_ensemble.json").read_text(encoding="utf-8"))["peaks"]
+    except FileNotFoundError:
+        ens = {}
+    stats["百岳多來源估計"] = len(ens)
+    for name, e in ens.items():
+        if not e["consistent"]:
+            flag("百岳上升下降比對", f"{name}：上升 {e['ascent']['lo']}–{e['ascent']['hi']}（中位數 {e['ascent']['median']}），各來源差距超過 20%")
+        if e["outliers"]:
+            flag("百岳上升下降比對", f"{name}：排除極端值 {len(e['outliers'])} 筆（{'、'.join(f'{o["label"]} ↑{o["ascent"]}↓{o["descent"]}' for o in e['outliers'][:4])}）")
+        sv = e["site_value"]
+        if abs(sv["ascent"] - e["ascent"]["median"]) > max(60, 0.08 * e["ascent"]["median"]):
+            flag("百岳上升下降比對", f"{name}：原本單一來源 ↑{sv['ascent']} 與多來源中位數 ↑{e['ascent']['median']} 差距大，已改用中位數")
+
     # ---------------- 小百岳
     small = extras.small100()["peaks"]
     stats["小百岳"] = len(small)
@@ -216,6 +231,7 @@ def main() -> None:
         "OSM 步道": "超過 40 公里的多為真實的長程路線（八通關古道、淡蘭、雪山西稜等）；同名多段的是不同地點的同名步道。",
         "便利商店": "偏遠山區最近的超商本來就遠。",
         "規劃路網": "這些節點所在的 OSM 路線斷開，網頁不會列為可選的起終點或途經點。",
+        "百岳上升下降比對": "每條登山口路線用 SRTM 30 m、內政部 20 m DEM、Copernicus 90 m × 多種取樣 × 2 種濾波，約 20 筆估計；排除與中位數相差超過 3 倍 MAD 的極端值後取中位數。差距大的通常是懸崖或峽谷路段（網格海拔誤差大），網頁會標示僅供參考。",
     }
     for cat, msgs in issues.items():
         lines += [f"### {cat}（{len(msgs)}）", ""] + ([f"> 判讀：{notes[cat]}", ""] if cat in notes else []) + [f"- {m}" for m in msgs[:60]]

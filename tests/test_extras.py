@@ -379,3 +379,18 @@ def test_static_json_served_once(monkeypatch, tmp_path):
         a = c.get("/api/planner").content
         b = c.get("/api/planner").content
     assert a == b and "planner" in web._STATIC_JSON
+
+
+def test_baiyue_climb_ensemble():
+    import json as _json
+    ens = _json.loads((Path(extras.__file__).parent / "data" / "climb_ensemble.json").read_text(encoding="utf-8"))["peaks"]
+    assert len(ens) >= 30
+    for name, e in ens.items():
+        assert e["n"] >= 12 and e["kept"] >= 8 and e["n"] - e["kept"] == len(e["outliers"])
+        assert e["ascent"]["lo"] <= e["ascent"]["median"] <= e["ascent"]["hi"]
+        assert e["descent"]["lo"] <= e["descent"]["median"] <= e["descent"]["hi"]
+    a = extras.baiyue_approach()["peaks"]
+    # 網站用的是排除極端值後的中位數
+    assert a["雪山"]["ascent_m"] == ens["雪山"]["ascent"]["median"] and a["雪山"]["estimates"]["consistent"]
+    assert 1650 <= a["雪山"]["ascent_m"] <= 1950            # 雪山登山口 → 主峰 實際約 1,800 公尺
+    assert a["雪山東峰"]["descent_m"] < 30 and a["雪山東峰"]["ascent_m"] > 950

@@ -1028,6 +1028,7 @@
     foodNote: "店家來自 OpenStreetMap（ODbL），取登山口往最近便利商店（下山往鄉鎮）方向 1.5 公里走廊內，以直線近似，不是實際行車路線；沒有評分，評價與營業時間請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
     lgTrailhead: "登山口", lgStore: "便利商店", lgFood: "美食",
     apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `登山口來回 ${Math.round(a.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${a.ascent_m + a.descent_m} 公尺（上山段 ${a.distance_km} 公里：上升 ${a.ascent_m}、${downZh(a.descent_m, a.distance_km)}）`,
+    apEnsemble: (a) => `上升 ${a.ascent_range_m[0]}–${a.ascent_range_m[1]}、下降 ${a.descent_range_m[0]}–${a.descent_range_m[1]} 公尺：${a.estimates.kept} 筆估計（共 ${a.estimates.n} 筆，排除 ${a.estimates.n - a.estimates.kept} 筆極端值）的範圍，取中位數${a.estimates.consistent ? "" : "；各海拔來源差距大，數字僅供參考"}`,
     apVia: (v) => `經 ${v}`, apSegments: "沿途路段（OpenStreetMap 路線）", apTitleSingle: "單攻 GPX（登山口 → 山頂，原路來回）",
     traverseN: (n) => `縱走／長路線（${n} 條，含這座山的整段路線）`, noSingle: "OpenStreetMap 上沒有這座山的單攻路線，只有經過它的縱走路線。",
     apNote: "把 OSM 上的百岳路線接起來，從道路旁的登山口算到山頂；多日行程為總步行時間，不含休息與住宿。實際常用登山口可能不同。",
@@ -1069,6 +1070,7 @@
     foodNote: "Places come from OpenStreetMap (ODbL): within a 1.5 km corridor from the trailhead toward the nearest convenience store (the way down to town), as a straight-line approximation, not the actual driving route. There are no ratings; check reviews and opening hours with \"Google reviews\". Map © OpenFreeMap, © OpenStreetMap contributors.",
     lgTrailhead: "Trailhead", lgStore: "Convenience store", lgFood: "Food",
     apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `Round trip from the trailhead ${Math.round(a.distance_km * 20) / 10} km, total climb = total descent ≈ ${a.ascent_m + a.descent_m} m (way up ${a.distance_km} km: ${a.ascent_m} m up, ${downEn(a.descent_m, a.distance_km)})`,
+    apEnsemble: (a) => `Climb ${a.ascent_range_m[0]}–${a.ascent_range_m[1]} m, descent ${a.descent_range_m[0]}–${a.descent_range_m[1]} m across ${a.estimates.kept} estimates (${a.estimates.n} in total, ${a.estimates.n - a.estimates.kept} outliers removed); the median is used${a.estimates.consistent ? "" : ". Sources disagree a lot, so treat these numbers as rough"}`,
     apVia: (v) => `Via ${v}`, apSegments: "Route segments (OpenStreetMap)", apTitleSingle: "Summit-only GPX (trailhead → summit, same way back)",
     traverseN: (n) => `Traverses / long routes (${n}, the whole route that passes this peak)`, noSingle: "OpenStreetMap has no summit-only route for this peak, only traverses that pass it.",
     apNote: "OSM routes for the Top 100 are joined together and measured from a roadside trailhead to the summit. Multi-day routes show total walking time without breaks or overnight stops. The trailhead most people use may differ.",
@@ -1712,7 +1714,9 @@
     const lowTh = tr.flatMap((x) => x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
     const ap = p.approach;
     const apCard = ap ? `<ul class="routecards"><li><span class="rt">${effBadge(ap)}${altBadge({ high_altitude: (ap.summit_ele_m || 0) >= 3000 })} ${esc(t("apTitle", ap.trailhead.ele))}</span>` +
-      `<span class="rm">${esc(t("apLine", ap))}</span><span class="timeline">${esc(timeText(ap, true))}</span>` +
+      `<span class="rm">${esc(t("apLine", ap))}</span>` +
+      (ap.estimates ? `<span class="rm">${esc(t("apEnsemble", ap))}</span>` : "") +
+      `<span class="timeline">${esc(timeText(ap, true))}</span>` +
       `<span class="rm">${esc(t("apVia", ap.via.slice(0, 3).join("、") + (ap.via.length > 3 ? "…" : "")))}</span>` +
       `<span class="linkrow">${thLinks(ap.trailhead.lat, ap.trailhead.lon, t("navAt", ap.trailhead.ele), p.name)}` +
       `<a href="/tracks/${encodeURIComponent(ap.file)}" download>${esc(t("apTitleSingle"))}</a></span></li></ul>` +

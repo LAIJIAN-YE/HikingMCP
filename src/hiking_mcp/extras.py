@@ -239,6 +239,18 @@ def baiyue_approach() -> dict:
     except FileNotFoundError:
         return {"source": "", "note": "", "peaks": {}}
     data["peaks"] = {k: a for k, a in data["peaks"].items() if _ok_track(a)}
+    # 多來源估計（scripts/build_climb_ensemble.py）：用排除極端值後的中位數取代單一來源的上升下降
+    try:
+        ens = _load("climb_ensemble.json")["peaks"]
+    except FileNotFoundError:
+        ens = {}
+    for name, a in data["peaks"].items():
+        e = ens.get(name)
+        if e and e.get("kept", 0) >= 8:
+            a["ascent_m"], a["descent_m"] = e["ascent"]["median"], e["descent"]["median"]
+            a["ascent_range_m"] = [e["ascent"]["lo"], e["ascent"]["hi"]]
+            a["descent_range_m"] = [e["descent"]["lo"], e["descent"]["hi"]]
+            a["estimates"] = {"n": e["n"], "kept": e["kept"], "consistent": e["consistent"]}
     for a in data["peaks"].values():
         th = a["trailhead"]
         a["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
