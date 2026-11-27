@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茂興懷舊步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>茂興懷舊步道</name>
+<trkseg>
+<trkpt lat="24.477755" lon="121.525779"><ele>1932</ele></trkpt>
+<trkpt lat="24.478032" lon="121.526168"><ele>1929</ele></trkpt>
+<trkpt lat="24.478332" lon="121.526514"><ele>1930</ele></trkpt>
+<trkpt lat="24.478774" lon="121.526605"><ele>1935</ele></trkpt>
+<trkpt lat="24.479193" lon="121.526760"><ele>1920</ele></trkpt>
+<trkpt lat="24.479573" lon="121.527025"><ele>1919</ele></trkpt>
+<trkpt lat="24.479487" lon="121.527362"><ele>1922</ele></trkpt>
+<trkpt lat="24.479189" lon="121.527732"><ele>1924</ele></trkpt>
+<trkpt lat="24.478851" lon="121.528053"><ele>1921</ele></trkpt>
+<trkpt lat="24.478485" lon="121.528339"><ele>1917</ele></trkpt>
+<trkpt lat="24.478231" lon="121.528744"><ele>1924</ele></trkpt>
+<trkpt lat="24.478003" lon="121.529166"><ele>1921</ele></trkpt>
+<trkpt lat="24.477965" lon="121.529658"><ele>1931</ele></trkpt>
+<trkpt lat="24.478050" lon="121.530139"><ele>1928</ele></trkpt>
+<trkpt lat="24.478189" lon="121.530602"><ele>1930</ele></trkpt>
+<trkpt lat="24.478478" lon="121.530980"><ele>1931</ele></trkpt>
+<trkpt lat="24.478768" lon="121.531358"><ele>1923</ele></trkpt>
+<trkpt lat="24.479025" lon="121.531763"><ele>1925</ele></trkpt>
+<trkpt lat="24.478971" lon="121.532173"><ele>1919</ele></trkpt>
+<trkpt lat="24.478722" lon="121.532584"><ele>1923</ele></trkpt>
+<trkpt lat="24.478473" lon="121.532995"><ele>1920</ele></trkpt>
+<trkpt lat="24.478224" lon="121.533406"><ele>1921</ele></trkpt>
+<trkpt lat="24.477975" lon="121.533818"><ele>1924</ele></trkpt>
+<trkpt lat="24.477826" lon="121.534066"><ele>1926</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

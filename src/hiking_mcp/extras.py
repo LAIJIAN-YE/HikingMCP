@@ -66,6 +66,16 @@ def small100() -> dict:
 @lru_cache(maxsize=1)
 def forest_trails() -> dict:
     data = _load("forest_trails.json")
+    try:
+        official_meta = _load("forest_tracks.json")
+    except FileNotFoundError:
+        official_meta = {"tracks": {}}
+    official = official_meta["tracks"]
+    # 沒有官方軌跡時，用 OSM 上同名、位置相近的步道（scripts/build_osm_trails.py 標記 forest_id）
+    try:
+        osm_for = {x["forest_id"]: x for x in _load("osm_trails.json")["trails"] if x.get("forest_id")}
+    except FileNotFoundError:
+        osm_for = {}
     for t in data["trails"]:
         t["level_text"] = TRAIL_LEVELS.get(str(t.get("difficulty")), "")
         for e in t["entrances"]:
@@ -78,7 +88,21 @@ def forest_trails() -> dict:
         t["high_altitude"] = (top or 0) >= HIGH_ALTITUDE_M
         t.update(effort(t["length_km"], t["est_ascent_m"]) or {"effort_km": None, "effort_level": None})
         t.update(times(t["length_km"], t["est_ascent_m"], 0))
+        # 有林業署官方軌跡：改用軌跡實際算出的上升下降（方向不一定，取較大者當去程上升）
+        g = official.get(t["id"]) or osm_for.get(t["id"])
+        t["gpx"] = None
+        if g:
+            km = t["length_km"] if t["length_km"] is not None else g["distance_km"]
+            up, down = max(g["ascent_m"], g["descent_m"]), min(g["ascent_m"], g["descent_m"])
+            t["gpx"] = {"file": g["file"], "distance_km": g["distance_km"], "ascent_m": up, "descent_m": down, "max_ele_m": g["max_ele_m"]}
+            t["ascent_source"] = "track" if t["id"] in official else "osm"
+            t["gpx"]["source"] = "official" if t["id"] in official else "osm"
+            t.update(effort(km, up) or {})
+            t.update(times(km, up, down, out_and_back=True))
+        else:
+            t["ascent_source"] = "estimate"
     data["levels"] = TRAIL_LEVELS
+    data["tracks_source"] = official_meta.get("source", "")
     data["effort_scale"] = scale()
     return data
 
@@ -150,6 +174,45 @@ def poi() -> dict:
 
 def poi_for(lat: float, lon: float) -> dict | None:
     return poi()["trailheads"].get(f"{lat:.5f},{lon:.5f}")
+
+
+@lru_cache(maxsize=1)
+def osm_trails() -> dict:
+    """OSM 全台具名步道（scripts/build_osm_trails.py 產生），格式整理成跟小百岳路線一樣，方便共用畫面。"""
+    try:
+        data = _load("osm_trails.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "trails": []}
+    known = _county_points()
+    data["trails"] = [t for t in data["trails"] if not t.get("forest_id")]   # 林業署同名步道的軌跡已併到林業署那邊
+    for t in data["trails"]:
+        th = t["trailhead"]
+        near = min(known, key=lambda k: (k[0] - th["lat"]) ** 2 + (k[1] - th["lon"]) ** 2) if known else None
+        t["county"] = near[2] if near else ""
+        top = t.get("max_ele_m") or 0
+        t["zone"] = "high" if top >= 3000 else "mid" if top >= 1500 else "low"
+        t["high_altitude"] = top >= HIGH_ALTITUDE_M
+        route = {"file": t["file"], "label": t["name"], "distance_km": t["distance_km"], "ascent_m": t["ascent_m"],
+                 "descent_m": t["descent_m"], "max_ele_m": t["max_ele_m"], "start_ele_m": t["start_ele_m"],
+                 "trailhead": th, "road_to_summit": False,
+                 "trailhead_map_url": f"{GMAPS}{th['lat']},{th['lon']}", "trailhead_nav_url": nav_url(th["lat"], th["lon"]),
+                 **(effort(t["distance_km"], t["ascent_m"]) or {}),
+                 **times(t["distance_km"], t["ascent_m"], t["descent_m"], out_and_back=True)}
+        t["tracks"] = [route]
+        t["track"] = route
+        t["osm_url"] = f"https://www.openstreetmap.org/{t['osm']}"
+    return data
+
+
+def search_osm_trails(keyword: str = "", county: str = "", max_level: int = 6) -> list[dict]:
+    out = []
+    for t in osm_trails()["trails"]:
+        lvl = t["track"].get("effort_level")
+        if (max_level < 6 and lvl is None) or (lvl or 0) > max_level:
+            continue
+        if _match(keyword, t["name"]) and _match(county, t["county"]):
+            out.append(t)
+    return out
 
 
 def search_hot_springs(keyword: str = "", county: str = "", wild_only: bool = True) -> list[dict]:

@@ -34,7 +34,7 @@ from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
 from .timeutil import now_tw, stamp, today_tw
-from .progress import create_user, load_progress, normalize_code, save_progress, summarize, user_progress_path
+from .progress import create_user, load_progress, load_small_progress, normalize_code, save_progress, summarize, user_progress_path
 from .watch import DEFAULT_INTERVAL, MIN_INTERVAL, WatchStore, check_all, describe
 
 PARKS = [*PARK_CABIN_PAGES, "林業署"]
@@ -88,7 +88,7 @@ def data_version() -> str:
     global _DATA_VERSION
     if _DATA_VERSION is None:
         h = hashlib.sha256()
-        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json"):
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
@@ -374,6 +374,9 @@ async def api_extras(_: Request) -> JSONResponse:
         "small100_tracks_source": small["tracks_source"],
         "small100_tracks_note": small["tracks_note"],
         "hot_springs": extras.hot_springs()["springs"],
+        "osm_trails": extras.osm_trails()["trails"],
+        "osm_source": extras.osm_trails()["source"],
+        "osm_note": extras.osm_trails()["note"],
         "hot_source": extras.hot_springs()["source"],
         "hot_note": extras.hot_springs()["note"],
         "trails": trails["trails"],
@@ -497,7 +500,9 @@ async def api_progress(request: Request) -> JSONResponse:
             body = json.loads(raw_body or b"{}")
             if not isinstance(body, dict) or not isinstance(body.get("climbed", {}), dict):
                 raise ValueError("格式錯誤")
-            climbed = save_progress(body.get("climbed", {}), path)
+            # 只送百岳或只送小百岳時，另一邊保留原本的
+            climbed = save_progress(body["climbed"] if "climbed" in body else load_progress(path), path,
+                                    small=body.get("small") if "small" in body else None)
         except (ValueError, TypeError, AttributeError) as e:
             return JSONResponse({"error": str(e)}, status_code=400)
         except OSError:
@@ -505,7 +510,7 @@ async def api_progress(request: Request) -> JSONResponse:
             return JSONResponse({"error": "存檔失敗，請稍後再試"}, status_code=500)
     else:
         climbed = load_progress(path)
-    return JSONResponse(await _progress_payload(climbed))
+    return JSONResponse({**await _progress_payload(climbed), "small": load_small_progress(path)})
 
 
 # ---------------------------------------------------------------- 缺額通知
@@ -604,7 +609,7 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^(?:osm|small|hs)-\d{1,12}(?:-\d)?\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft)-\d{1,12}(?:-\d)?\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:

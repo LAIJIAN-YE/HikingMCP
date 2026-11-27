@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>拳頭姆自然步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>拳頭姆自然步道</name>
+<trkseg>
+<trkpt lat="24.658540" lon="121.613187"><ele>258</ele></trkpt>
+<trkpt lat="24.658150" lon="121.613011"><ele>256</ele></trkpt>
+<trkpt lat="24.657876" lon="121.612619"><ele>258</ele></trkpt>
+<trkpt lat="24.657691" lon="121.612179"><ele>262</ele></trkpt>
+<trkpt lat="24.657462" lon="121.611759"><ele>263</ele></trkpt>
+<trkpt lat="24.657367" lon="121.611283"><ele>268</ele></trkpt>
+<trkpt lat="24.657336" lon="121.610806"><ele>275</ele></trkpt>
+<trkpt lat="24.657144" lon="121.610362"><ele>279</ele></trkpt>
+<trkpt lat="24.657004" lon="121.609923"><ele>283</ele></trkpt>
+<trkpt lat="24.657336" lon="121.609948"><ele>291</ele></trkpt>
+<trkpt lat="24.657728" lon="121.610121"><ele>296</ele></trkpt>
+<trkpt lat="24.658043" lon="121.610212"><ele>294</ele></trkpt>
+<trkpt lat="24.658198" lon="121.610672"><ele>288</ele></trkpt>
+<trkpt lat="24.658282" lon="121.611158"><ele>285</ele></trkpt>
+<trkpt lat="24.658307" lon="121.611650"><ele>278</ele></trkpt>
+<trkpt lat="24.658511" lon="121.612026"><ele>275</ele></trkpt>
+<trkpt lat="24.658860" lon="121.612314"><ele>266</ele></trkpt>
+<trkpt lat="24.658811" lon="121.612701"><ele>263</ele></trkpt>
+<trkpt lat="24.658554" lon="121.613088"><ele>260</ele></trkpt>
+<trkpt lat="24.658618" lon="121.613514"><ele>255</ele></trkpt>
+<trkpt lat="24.658291" lon="121.613385"><ele>253</ele></trkpt>
+<trkpt lat="24.657863" lon="121.613531"><ele>244</ele></trkpt>
+<trkpt lat="24.657467" lon="121.613719"><ele>235</ele></trkpt>
+<trkpt lat="24.657045" lon="121.613785"><ele>228</ele></trkpt>
+<trkpt lat="24.656612" lon="121.613819"><ele>222</ele></trkpt>
+<trkpt lat="24.656230" lon="121.613912"><ele>219</ele></trkpt>
+<trkpt lat="24.656053" lon="121.614282"><ele>214</ele></trkpt>
+<trkpt lat="24.656137" lon="121.614429"><ele>211</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

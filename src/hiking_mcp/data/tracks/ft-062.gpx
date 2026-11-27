@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>合歡東峰步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>合歡東峰步道</name>
+<trkseg>
+<trkpt lat="24.135679" lon="121.281063"><ele>3413</ele></trkpt>
+<trkpt lat="24.135968" lon="121.281261"><ele>3409</ele></trkpt>
+<trkpt lat="24.136240" lon="121.281469"><ele>3399</ele></trkpt>
+<trkpt lat="24.136625" lon="121.281640"><ele>3385</ele></trkpt>
+<trkpt lat="24.136715" lon="121.282063"><ele>3370</ele></trkpt>
+<trkpt lat="24.136889" lon="121.282394"><ele>3355</ele></trkpt>
+<trkpt lat="24.137275" lon="121.282584"><ele>3336</ele></trkpt>
+<trkpt lat="24.137632" lon="121.282858"><ele>3319</ele></trkpt>
+<trkpt lat="24.137862" lon="121.283241"><ele>3302</ele></trkpt>
+<trkpt lat="24.137955" lon="121.283541"><ele>3286</ele></trkpt>
+<trkpt lat="24.138077" lon="121.283973"><ele>3261</ele></trkpt>
+<trkpt lat="24.138110" lon="121.284401"><ele>3242</ele></trkpt>
+<trkpt lat="24.138266" lon="121.284760"><ele>3226</ele></trkpt>
+<trkpt lat="24.138610" lon="121.285069"><ele>3203</ele></trkpt>
+<trkpt lat="24.138963" lon="121.285365"><ele>3185</ele></trkpt>
+<trkpt lat="24.139262" lon="121.285661"><ele>3170</ele></trkpt>
+<trkpt lat="24.139441" lon="121.286007"><ele>3153</ele></trkpt>
+<trkpt lat="24.139701" lon="121.286305"><ele>3140</ele></trkpt>
+<trkpt lat="24.140141" lon="121.286299"><ele>3130</ele></trkpt>
+<trkpt lat="24.140537" lon="121.286186"><ele>3124</ele></trkpt>
+<trkpt lat="24.140265" lon="121.286534"><ele>3113</ele></trkpt>
+<trkpt lat="24.139952" lon="121.286881"><ele>3106</ele></trkpt>
+<trkpt lat="24.139798" lon="121.287327"><ele>3097</ele></trkpt>
+<trkpt lat="24.139801" lon="121.287347"><ele>3096</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

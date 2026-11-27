@@ -1,0 +1,682 @@
+{
+ "source": "軌跡：農業部林業及自然保育署「林業保育署所轄自然步道軌跡圖」開放資料（政府資料開放授權條款第 1 版）；海拔：SRTM 30 m",
+ "note": "官方軌跡約 2020 年製作，路線可能已改道；距離為軌跡總長（可能含支線），上升下降為估算。",
+ "built_at": "2026-11-27",
+ "tracks": {
+  "005": {
+   "file": "ft-005.gpx",
+   "distance_km": 1.32,
+   "ascent_m": 33,
+   "descent_m": 75,
+   "max_ele_m": 296,
+   "min_ele_m": 211,
+   "segments": 1
+  },
+  "006": {
+   "file": "ft-006.gpx",
+   "distance_km": 2.11,
+   "ascent_m": 0,
+   "descent_m": 206,
+   "max_ele_m": 517,
+   "min_ele_m": 306,
+   "segments": 1
+  },
+  "007": {
+   "file": "ft-007.gpx",
+   "distance_km": 5.37,
+   "ascent_m": 499,
+   "descent_m": 76,
+   "max_ele_m": 535,
+   "min_ele_m": 101,
+   "segments": 1
+  },
+  "008": {
+   "file": "ft-008.gpx",
+   "distance_km": 1.66,
+   "ascent_m": 53,
+   "descent_m": 56,
+   "max_ele_m": 317,
+   "min_ele_m": 249,
+   "segments": 1
+  },
+  "009": {
+   "file": "ft-009.gpx",
+   "distance_km": 1.27,
+   "ascent_m": 0,
+   "descent_m": 415,
+   "max_ele_m": 880,
+   "min_ele_m": 458,
+   "segments": 1
+  },
+  "013": {
+   "file": "ft-013.gpx",
+   "distance_km": 3.63,
+   "ascent_m": 120,
+   "descent_m": 28,
+   "max_ele_m": 1918,
+   "min_ele_m": 1788,
+   "segments": 1
+  },
+  "014": {
+   "file": "ft-014.gpx",
+   "distance_km": 3.47,
+   "ascent_m": 110,
+   "descent_m": 162,
+   "max_ele_m": 1982,
+   "min_ele_m": 1861,
+   "segments": 1
+  },
+  "016": {
+   "file": "ft-016.gpx",
+   "distance_km": 1.13,
+   "ascent_m": 5,
+   "descent_m": 13,
+   "max_ele_m": 1935,
+   "min_ele_m": 1917,
+   "segments": 1
+  },
+  "018": {
+   "file": "ft-018.gpx",
+   "distance_km": 0.95,
+   "ascent_m": 0,
+   "descent_m": 189,
+   "max_ele_m": 2196,
+   "min_ele_m": 1999,
+   "segments": 1
+  },
+  "019": {
+   "file": "ft-019.gpx",
+   "distance_km": 0.82,
+   "ascent_m": 14,
+   "descent_m": 14,
+   "max_ele_m": 1958,
+   "min_ele_m": 1930,
+   "segments": 1
+  },
+  "020": {
+   "file": "ft-020.gpx",
+   "distance_km": 0.96,
+   "ascent_m": 47,
+   "descent_m": 99,
+   "max_ele_m": 639,
+   "min_ele_m": 529,
+   "segments": 1
+  },
+  "022": {
+   "file": "ft-022.gpx",
+   "distance_km": 2.91,
+   "ascent_m": 170,
+   "descent_m": 351,
+   "max_ele_m": 193,
+   "min_ele_m": 11,
+   "segments": 2
+  },
+  "023": {
+   "file": "ft-023.gpx",
+   "distance_km": 6.11,
+   "ascent_m": 595,
+   "descent_m": 293,
+   "max_ele_m": 1150,
+   "min_ele_m": 568,
+   "segments": 1
+  },
+  "024": {
+   "file": "ft-024.gpx",
+   "distance_km": 16.57,
+   "ascent_m": 1638,
+   "descent_m": 471,
+   "max_ele_m": 1761,
+   "min_ele_m": 372,
+   "segments": 1
+  },
+  "026": {
+   "file": "ft-026.gpx",
+   "distance_km": 18.05,
+   "ascent_m": 1273,
+   "descent_m": 833,
+   "max_ele_m": 2077,
+   "min_ele_m": 1264,
+   "segments": 1
+  },
+  "027": {
+   "file": "ft-027.gpx",
+   "distance_km": 9.66,
+   "ascent_m": 182,
+   "descent_m": 1727,
+   "max_ele_m": 3377,
+   "min_ele_m": 1814,
+   "segments": 1
+  },
+  "028": {
+   "file": "ft-028.gpx",
+   "distance_km": 6.26,
+   "ascent_m": 76,
+   "descent_m": 323,
+   "max_ele_m": 736,
+   "min_ele_m": 451,
+   "segments": 1
+  },
+  "031": {
+   "file": "ft-031.gpx",
+   "distance_km": 5.94,
+   "ascent_m": 293,
+   "descent_m": 294,
+   "max_ele_m": 556,
+   "min_ele_m": 431,
+   "segments": 1
+  },
+  "035": {
+   "file": "ft-035.gpx",
+   "distance_km": 2.34,
+   "ascent_m": 96,
+   "descent_m": 491,
+   "max_ele_m": 1485,
+   "min_ele_m": 1016,
+   "segments": 1
+  },
+  "038": {
+   "file": "ft-038.gpx",
+   "distance_km": 0.93,
+   "ascent_m": 17,
+   "descent_m": 114,
+   "max_ele_m": 1739,
+   "min_ele_m": 1618,
+   "segments": 1
+  },
+  "042": {
+   "file": "ft-042.gpx",
+   "distance_km": 3.26,
+   "ascent_m": 809,
+   "descent_m": 5,
+   "max_ele_m": 1424,
+   "min_ele_m": 602,
+   "segments": 1
+  },
+  "043": {
+   "file": "ft-043.gpx",
+   "distance_km": 2.99,
+   "ascent_m": 6,
+   "descent_m": 793,
+   "max_ele_m": 2189,
+   "min_ele_m": 1397,
+   "segments": 1
+  },
+  "044": {
+   "file": "ft-044.gpx",
+   "distance_km": 2.25,
+   "ascent_m": 281,
+   "descent_m": 306,
+   "max_ele_m": 1046,
+   "min_ele_m": 744,
+   "segments": 1
+  },
+  "046": {
+   "file": "ft-046.gpx",
+   "distance_km": 1.4,
+   "ascent_m": 412,
+   "descent_m": 0,
+   "max_ele_m": 1102,
+   "min_ele_m": 683,
+   "segments": 1
+  },
+  "047": {
+   "file": "ft-047.gpx",
+   "distance_km": 4.6,
+   "ascent_m": 190,
+   "descent_m": 775,
+   "max_ele_m": 1386,
+   "min_ele_m": 953,
+   "segments": 4
+  },
+  "048": {
+   "file": "ft-048.gpx",
+   "distance_km": 6.39,
+   "ascent_m": 870,
+   "descent_m": 59,
+   "max_ele_m": 1840,
+   "min_ele_m": 1004,
+   "segments": 1
+  },
+  "049": {
+   "file": "ft-049.gpx",
+   "distance_km": 9.3,
+   "ascent_m": 198,
+   "descent_m": 757,
+   "max_ele_m": 2644,
+   "min_ele_m": 2148,
+   "segments": 6
+  },
+  "051": {
+   "file": "ft-051.gpx",
+   "distance_km": 3.23,
+   "ascent_m": 294,
+   "descent_m": 259,
+   "max_ele_m": 944,
+   "min_ele_m": 653,
+   "segments": 1
+  },
+  "052": {
+   "file": "ft-052.gpx",
+   "distance_km": 5.4,
+   "ascent_m": 0,
+   "descent_m": 1356,
+   "max_ele_m": 2372,
+   "min_ele_m": 1009,
+   "segments": 1
+  },
+  "053": {
+   "file": "ft-053.gpx",
+   "distance_km": 6.67,
+   "ascent_m": 425,
+   "descent_m": 581,
+   "max_ele_m": 1677,
+   "min_ele_m": 647,
+   "segments": 3
+  },
+  "054": {
+   "file": "ft-054.gpx",
+   "distance_km": 8.16,
+   "ascent_m": 719,
+   "descent_m": 739,
+   "max_ele_m": 1289,
+   "min_ele_m": 642,
+   "segments": 1
+  },
+  "055": {
+   "file": "ft-055.gpx",
+   "distance_km": 3.98,
+   "ascent_m": 68,
+   "descent_m": 1086,
+   "max_ele_m": 1767,
+   "min_ele_m": 739,
+   "segments": 1
+  },
+  "056": {
+   "file": "ft-056.gpx",
+   "distance_km": 5.97,
+   "ascent_m": 800,
+   "descent_m": 453,
+   "max_ele_m": 1978,
+   "min_ele_m": 835,
+   "segments": 5
+  },
+  "057": {
+   "file": "ft-057.gpx",
+   "distance_km": 7.34,
+   "ascent_m": 65,
+   "descent_m": 1284,
+   "max_ele_m": 2285,
+   "min_ele_m": 1059,
+   "segments": 1
+  },
+  "059": {
+   "file": "ft-059.gpx",
+   "distance_km": 5.51,
+   "ascent_m": 40,
+   "descent_m": 971,
+   "max_ele_m": 1503,
+   "min_ele_m": 541,
+   "segments": 1
+  },
+  "060": {
+   "file": "ft-060.gpx",
+   "distance_km": 16.12,
+   "ascent_m": 1226,
+   "descent_m": 882,
+   "max_ele_m": 2659,
+   "min_ele_m": 1808,
+   "segments": 5
+  },
+  "061": {
+   "file": "ft-061.gpx",
+   "distance_km": 0.44,
+   "ascent_m": 54,
+   "descent_m": 58,
+   "max_ele_m": 3204,
+   "min_ele_m": 3136,
+   "segments": 1
+  },
+  "062": {
+   "file": "ft-062.gpx",
+   "distance_km": 1.1,
+   "ascent_m": 0,
+   "descent_m": 311,
+   "max_ele_m": 3413,
+   "min_ele_m": 3096,
+   "segments": 1
+  },
+  "063": {
+   "file": "ft-063.gpx",
+   "distance_km": 3.89,
+   "ascent_m": 20,
+   "descent_m": 381,
+   "max_ele_m": 2268,
+   "min_ele_m": 1883,
+   "segments": 1
+  },
+  "064": {
+   "file": "ft-064.gpx",
+   "distance_km": 25.87,
+   "ascent_m": 1310,
+   "descent_m": 2127,
+   "max_ele_m": 2960,
+   "min_ele_m": 1571,
+   "segments": 22
+  },
+  "067": {
+   "file": "ft-067.gpx",
+   "distance_km": 1.67,
+   "ascent_m": 23,
+   "descent_m": 35,
+   "max_ele_m": 145,
+   "min_ele_m": 104,
+   "segments": 1
+  },
+  "069": {
+   "file": "ft-069.gpx",
+   "distance_km": 5.51,
+   "ascent_m": 473,
+   "descent_m": 188,
+   "max_ele_m": 322,
+   "min_ele_m": 126,
+   "segments": 4
+  },
+  "070": {
+   "file": "ft-070.gpx",
+   "distance_km": 1.06,
+   "ascent_m": 53,
+   "descent_m": 53,
+   "max_ele_m": 194,
+   "min_ele_m": 134,
+   "segments": 1
+  },
+  "072": {
+   "file": "ft-072.gpx",
+   "distance_km": 1.68,
+   "ascent_m": 0,
+   "descent_m": 222,
+   "max_ele_m": 388,
+   "min_ele_m": 164,
+   "segments": 1
+  },
+  "075": {
+   "file": "ft-075.gpx",
+   "distance_km": 2.63,
+   "ascent_m": 94,
+   "descent_m": 100,
+   "max_ele_m": 651,
+   "min_ele_m": 562,
+   "segments": 1
+  },
+  "078": {
+   "file": "ft-078.gpx",
+   "distance_km": 3.67,
+   "ascent_m": 93,
+   "descent_m": 260,
+   "max_ele_m": 323,
+   "min_ele_m": 105,
+   "segments": 4
+  },
+  "079": {
+   "file": "ft-079.gpx",
+   "distance_km": 3.07,
+   "ascent_m": 0,
+   "descent_m": 0,
+   "max_ele_m": 31,
+   "min_ele_m": 21,
+   "segments": 4
+  },
+  "080": {
+   "file": "ft-080.gpx",
+   "distance_km": 3.02,
+   "ascent_m": 5,
+   "descent_m": 349,
+   "max_ele_m": 2628,
+   "min_ele_m": 2274,
+   "segments": 1
+  },
+  "081": {
+   "file": "ft-081.gpx",
+   "distance_km": 6.66,
+   "ascent_m": 600,
+   "descent_m": 99,
+   "max_ele_m": 2343,
+   "min_ele_m": 1780,
+   "segments": 1
+  },
+  "082": {
+   "file": "ft-082.gpx",
+   "distance_km": 6.63,
+   "ascent_m": 873,
+   "descent_m": 253,
+   "max_ele_m": 1788,
+   "min_ele_m": 1274,
+   "segments": 3
+  },
+  "083": {
+   "file": "ft-083.gpx",
+   "distance_km": 10.68,
+   "ascent_m": 554,
+   "descent_m": 536,
+   "max_ele_m": 1504,
+   "min_ele_m": 884,
+   "segments": 11
+  },
+  "084": {
+   "file": "ft-084.gpx",
+   "distance_km": 3.29,
+   "ascent_m": 257,
+   "descent_m": 253,
+   "max_ele_m": 1441,
+   "min_ele_m": 1195,
+   "segments": 1
+  },
+  "085": {
+   "file": "ft-085.gpx",
+   "distance_km": 3.15,
+   "ascent_m": 309,
+   "descent_m": 222,
+   "max_ele_m": 878,
+   "min_ele_m": 565,
+   "segments": 1
+  },
+  "099": {
+   "file": "ft-099.gpx",
+   "distance_km": 5.97,
+   "ascent_m": 520,
+   "descent_m": 314,
+   "max_ele_m": 1698,
+   "min_ele_m": 1246,
+   "segments": 2
+  },
+  "100": {
+   "file": "ft-100.gpx",
+   "distance_km": 6.78,
+   "ascent_m": 609,
+   "descent_m": 669,
+   "max_ele_m": 1970,
+   "min_ele_m": 1464,
+   "segments": 4
+  },
+  "105": {
+   "file": "ft-105.gpx",
+   "distance_km": 3.21,
+   "ascent_m": 0,
+   "descent_m": 614,
+   "max_ele_m": 1232,
+   "min_ele_m": 612,
+   "segments": 1
+  },
+  "109": {
+   "file": "ft-109.gpx",
+   "distance_km": 1.91,
+   "ascent_m": 155,
+   "descent_m": 274,
+   "max_ele_m": 837,
+   "min_ele_m": 587,
+   "segments": 1
+  },
+  "119": {
+   "file": "ft-119.gpx",
+   "distance_km": 9.08,
+   "ascent_m": 112,
+   "descent_m": 1602,
+   "max_ele_m": 3057,
+   "min_ele_m": 1532,
+   "segments": 2
+  },
+  "122": {
+   "file": "ft-122.gpx",
+   "distance_km": 2.21,
+   "ascent_m": 65,
+   "descent_m": 39,
+   "max_ele_m": 1502,
+   "min_ele_m": 1431,
+   "segments": 1
+  },
+  "125": {
+   "file": "ft-125.gpx",
+   "distance_km": 1.71,
+   "ascent_m": 79,
+   "descent_m": 103,
+   "max_ele_m": 198,
+   "min_ele_m": 95,
+   "segments": 1
+  },
+  "130": {
+   "file": "ft-130.gpx",
+   "distance_km": 5.19,
+   "ascent_m": 468,
+   "descent_m": 157,
+   "max_ele_m": 775,
+   "min_ele_m": 306,
+   "segments": 1
+  },
+  "131": {
+   "file": "ft-131.gpx",
+   "distance_km": 14.52,
+   "ascent_m": 1337,
+   "descent_m": 828,
+   "max_ele_m": 1410,
+   "min_ele_m": 144,
+   "segments": 7
+  },
+  "133": {
+   "file": "ft-133.gpx",
+   "distance_km": 8.4,
+   "ascent_m": 908,
+   "descent_m": 511,
+   "max_ele_m": 1056,
+   "min_ele_m": 155,
+   "segments": 3
+  },
+  "136": {
+   "file": "ft-136.gpx",
+   "distance_km": 0.9,
+   "ascent_m": 0,
+   "descent_m": 290,
+   "max_ele_m": 375,
+   "min_ele_m": 75,
+   "segments": 1
+  },
+  "139": {
+   "file": "ft-139.gpx",
+   "distance_km": 12.41,
+   "ascent_m": 508,
+   "descent_m": 1401,
+   "max_ele_m": 3577,
+   "min_ele_m": 2673,
+   "segments": 5
+  },
+  "140": {
+   "file": "ft-140.gpx",
+   "distance_km": 3.79,
+   "ascent_m": 625,
+   "descent_m": 15,
+   "max_ele_m": 1185,
+   "min_ele_m": 564,
+   "segments": 1
+  },
+  "141": {
+   "file": "ft-141.gpx",
+   "distance_km": 1.07,
+   "ascent_m": 0,
+   "descent_m": 244,
+   "max_ele_m": 650,
+   "min_ele_m": 380,
+   "segments": 1
+  },
+  "147": {
+   "file": "ft-147.gpx",
+   "distance_km": 2.11,
+   "ascent_m": 48,
+   "descent_m": 55,
+   "max_ele_m": 58,
+   "min_ele_m": 16,
+   "segments": 1
+  },
+  "150": {
+   "file": "ft-150.gpx",
+   "distance_km": 1.04,
+   "ascent_m": 40,
+   "descent_m": 41,
+   "max_ele_m": 69,
+   "min_ele_m": 22,
+   "segments": 1
+  },
+  "152": {
+   "file": "ft-152.gpx",
+   "distance_km": 4.87,
+   "ascent_m": 228,
+   "descent_m": 180,
+   "max_ele_m": 610,
+   "min_ele_m": 401,
+   "segments": 1
+  },
+  "153": {
+   "file": "ft-153.gpx",
+   "distance_km": 2.18,
+   "ascent_m": 302,
+   "descent_m": 36,
+   "max_ele_m": 909,
+   "min_ele_m": 601,
+   "segments": 1
+  },
+  "154": {
+   "file": "ft-154.gpx",
+   "distance_km": 3.53,
+   "ascent_m": 110,
+   "descent_m": 120,
+   "max_ele_m": 336,
+   "min_ele_m": 237,
+   "segments": 1
+  },
+  "155": {
+   "file": "ft-155.gpx",
+   "distance_km": 3.73,
+   "ascent_m": 408,
+   "descent_m": 0,
+   "max_ele_m": 489,
+   "min_ele_m": 71,
+   "segments": 1
+  },
+  "156": {
+   "file": "ft-156.gpx",
+   "distance_km": 9.03,
+   "ascent_m": 1033,
+   "descent_m": 596,
+   "max_ele_m": 585,
+   "min_ele_m": 147,
+   "segments": 12
+  },
+  "159": {
+   "file": "ft-159.gpx",
+   "distance_km": 2.11,
+   "ascent_m": 220,
+   "descent_m": 84,
+   "max_ele_m": 378,
+   "min_ele_m": 162,
+   "segments": 2
+  }
+ }
+}

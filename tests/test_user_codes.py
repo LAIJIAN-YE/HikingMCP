@@ -101,3 +101,31 @@ def test_api_limits_code_creation(client):
 def test_api_does_not_accept_code_in_query(client):
     code = client.post("/api/users").json()["code"]
     assert client.get(f"/api/progress?code={code}").status_code == 401
+
+
+def test_small100_progress_saved_with_same_code(client):
+    code = client.post("/api/users").json()["code"]
+    h = {"X-Hike-Code": code}
+    j = client.put("/api/progress", headers=h, json={"small": {"1": {"date": "2026-11-01"}, "72": {"date": ""}}}).json()
+    assert j["small"] == {"1": {"date": "2026-11-01"}, "72": {"date": ""}} and j["climbed"] == {}
+    # 只送百岳時，小百岳保留
+    j = client.put("/api/progress", headers=h, json={"climbed": {"玉山": {"date": ""}}}).json()
+    assert "玉山" in j["climbed"] and set(j["small"]) == {"1", "72"}
+    # 只送小百岳時，百岳保留
+    j = client.put("/api/progress", headers=h, json={"small": {}}).json()
+    assert "玉山" in j["climbed"] and j["small"] == {}
+    assert client.get("/api/progress", headers=h).json()["small"] == {}
+    # 驗證：編號要 1～100、日期格式
+    for bad in ({"101": {}}, {"0": {}}, {"01": {}}, {"x": {}}, {"5": {"date": "2026/1/1"}}, {"5": "yes"}):
+        r = client.put("/api/progress", headers=h, json={"small": bad})
+        assert r.status_code == 400, bad
+    assert client.put("/api/progress", headers=h, json={"small": ["1"]}).status_code == 400
+
+
+def test_dates_must_be_real_ascii_dates(client):
+    code = client.post("/api/users").json()["code"]
+    h = {"X-Hike-Code": code}
+    for bad in ("2024-01-01\n", "٢٠٢٤-٠١-٠١", "9999-99-99", "2024-02-30"):
+        assert client.put("/api/progress", headers=h, json={"small": {"3": {"date": bad}}}).status_code == 400, repr(bad)
+        assert client.put("/api/progress", headers=h, json={"climbed": {"玉山": {"date": bad}}}).status_code == 400, repr(bad)
+    assert client.put("/api/progress", headers=h, json={"small": {"3": {"date": "2024-02-29"}}}).status_code == 200

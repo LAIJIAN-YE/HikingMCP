@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>冬瓜山登山步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>冬瓜山登山步道</name>
+<trkseg>
+<trkpt lat="24.459464" lon="120.969529"><ele>683</ele></trkpt>
+<trkpt lat="24.459031" lon="120.969547"><ele>696</ele></trkpt>
+<trkpt lat="24.458908" lon="120.969250"><ele>703</ele></trkpt>
+<trkpt lat="24.458551" lon="120.969058"><ele>718</ele></trkpt>
+<trkpt lat="24.458468" lon="120.968686"><ele>735</ele></trkpt>
+<trkpt lat="24.458379" lon="120.968232"><ele>750</ele></trkpt>
+<trkpt lat="24.458390" lon="120.967789"><ele>770</ele></trkpt>
+<trkpt lat="24.458064" lon="120.967506"><ele>803</ele></trkpt>
+<trkpt lat="24.457758" lon="120.967220"><ele>830</ele></trkpt>
+<trkpt lat="24.457806" lon="120.966746"><ele>840</ele></trkpt>
+<trkpt lat="24.458117" lon="120.966434"><ele>848</ele></trkpt>
+<trkpt lat="24.458564" lon="120.966473"><ele>859</ele></trkpt>
+<trkpt lat="24.458903" lon="120.966268"><ele>874</ele></trkpt>
+<trkpt lat="24.458715" lon="120.965823"><ele>933</ele></trkpt>
+<trkpt lat="24.458347" lon="120.965553"><ele>956</ele></trkpt>
+<trkpt lat="24.458112" lon="120.965352"><ele>960</ele></trkpt>
+<trkpt lat="24.458550" lon="120.965280"><ele>977</ele></trkpt>
+<trkpt lat="24.458994" lon="120.965214"><ele>982</ele></trkpt>
+<trkpt lat="24.459378" lon="120.965069"><ele>983</ele></trkpt>
+<trkpt lat="24.459359" lon="120.964631"><ele>991</ele></trkpt>
+<trkpt lat="24.459113" lon="120.964303"><ele>1008</ele></trkpt>
+<trkpt lat="24.458872" lon="120.963906"><ele>1033</ele></trkpt>
+<trkpt lat="24.458621" lon="120.963572"><ele>1068</ele></trkpt>
+<trkpt lat="24.458749" lon="120.963117"><ele>1094</ele></trkpt>
+<trkpt lat="24.458983" lon="120.962733"><ele>1091</ele></trkpt>
+<trkpt lat="24.459073" lon="120.962342"><ele>1101</ele></trkpt>
+<trkpt lat="24.459188" lon="120.961897"><ele>1102</ele></trkpt>
+<trkpt lat="24.459321" lon="120.961508"><ele>1102</ele></trkpt>
+<trkpt lat="24.459468" lon="120.961106"><ele>1099</ele></trkpt>
+<trkpt lat="24.459498" lon="120.961069"><ele>1097</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

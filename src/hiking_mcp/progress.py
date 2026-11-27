@@ -8,6 +8,7 @@
 
 from __future__ import annotations
 
+import datetime as _dt
 import hashlib
 import json
 import os
@@ -18,7 +19,7 @@ from pathlib import Path
 
 from .baiyue import ABC_ORDER, PeakPlan, load_peaks
 
-_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_DATE = re.compile(r"\d{4}-\d{2}-\d{2}", re.ASCII)   # 用 fullmatch：不接受結尾換行、非 ASCII 數字
 CODE_ALPHABET = "23456789ABCDEFGHJKMNPQRSTUVWXYZ"  # 去掉 0 O 1 I L
 CODE_LEN = 12
 
@@ -83,9 +84,49 @@ def load_progress(path: Path | None = None) -> dict[str, dict]:
     return {k: v for k, v in climbed.items() if isinstance(v, dict)}
 
 
-def save_progress(climbed: dict[str, dict], path: Path | None = None) -> dict[str, dict]:
-    """驗證後寫入：只接受百岳清單裡的山名，日期須為 YYYY-MM-DD 或空白。"""
+def _valid_date(date: str) -> bool:
+    if not _DATE.fullmatch(date):
+        return False
+    try:
+        _dt.date.fromisoformat(date)
+    except ValueError:
+        return False
+    return True
+
+
+def load_small_progress(path: Path | None = None) -> dict[str, dict]:
+    """小百岳進度：{"編號": {"date": ...}}（編號 1～100 的字串）。"""
     path = path or progress_path()
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    small = data.get("small", {}) if isinstance(data, dict) else {}
+    return {k: v for k, v in small.items() if isinstance(v, dict) and k.isascii() and k.isdigit() and 1 <= int(k) <= 100}
+
+
+def _clean_small(small: dict) -> dict[str, dict]:
+    if not isinstance(small, dict):
+        raise ValueError("小百岳格式錯誤")
+    clean: dict[str, dict] = {}
+    for no, info in small.items():
+        no = str(no)
+        if not (no.isdigit() and 1 <= int(no) <= 100 and no == str(int(no))):
+            raise ValueError(f"不是小百岳編號：{no[:10]}")
+        if info is not None and not isinstance(info, dict):
+            raise ValueError(f"格式錯誤：小百岳 {no}")
+        date = (info or {}).get("date", "") or ""
+        if not isinstance(date, str) or (date and not _valid_date(date)):
+            raise ValueError(f"日期格式要是 YYYY-MM-DD：小百岳 {no}")
+        clean[no] = {"date": date}
+    return clean
+
+
+def save_progress(climbed: dict[str, dict], path: Path | None = None, small: dict | None = None) -> dict[str, dict]:
+    """驗證後寫入：只接受百岳清單裡的山名，日期須為 YYYY-MM-DD 或空白。
+    small 是小百岳進度（編號 → 日期）；沒給就保留檔案裡原本的。"""
+    path = path or progress_path()
+    small_clean = _clean_small(small) if small is not None else load_small_progress(path)
     names = {p["name"] for p in load_peaks()}
     clean: dict[str, dict] = {}
     for name, info in climbed.items():
@@ -96,12 +137,12 @@ def save_progress(climbed: dict[str, dict], path: Path | None = None) -> dict[st
         date = (info or {}).get("date", "") or ""
         if not isinstance(date, str):
             raise ValueError(f"日期格式要是 YYYY-MM-DD：{name}")
-        if date and not _DATE.match(date):
+        if date and not _valid_date(date):
             raise ValueError(f"日期格式要是 YYYY-MM-DD：{name} {date}")
         clean[name] = {"date": date}
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"climbed": clean}, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.write_text(json.dumps({"climbed": clean, "small": small_clean}, ensure_ascii=False, indent=1), encoding="utf-8")
     tmp.replace(path)
     return clean
 

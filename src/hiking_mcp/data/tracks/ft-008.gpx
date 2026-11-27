@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>林美石磐步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>林美石磐步道</name>
+<trkseg>
+<trkpt lat="24.827092" lon="121.733557"><ele>263</ele></trkpt>
+<trkpt lat="24.827074" lon="121.733076"><ele>270</ele></trkpt>
+<trkpt lat="24.827406" lon="121.732882"><ele>273</ele></trkpt>
+<trkpt lat="24.827783" lon="121.732719"><ele>272</ele></trkpt>
+<trkpt lat="24.827967" lon="121.732331"><ele>264</ele></trkpt>
+<trkpt lat="24.827819" lon="121.731883"><ele>280</ele></trkpt>
+<trkpt lat="24.827627" lon="121.731449"><ele>298</ele></trkpt>
+<trkpt lat="24.827717" lon="121.731006"><ele>297</ele></trkpt>
+<trkpt lat="24.827900" lon="121.730557"><ele>288</ele></trkpt>
+<trkpt lat="24.827867" lon="121.730141"><ele>293</ele></trkpt>
+<trkpt lat="24.827707" lon="121.729679"><ele>300</ele></trkpt>
+<trkpt lat="24.827600" lon="121.729305"><ele>309</ele></trkpt>
+<trkpt lat="24.827745" lon="121.728846"><ele>298</ele></trkpt>
+<trkpt lat="24.827437" lon="121.728613"><ele>311</ele></trkpt>
+<trkpt lat="24.827024" lon="121.728444"><ele>317</ele></trkpt>
+<trkpt lat="24.826811" lon="121.728076"><ele>314</ele></trkpt>
+<trkpt lat="24.827063" lon="121.728170"><ele>310</ele></trkpt>
+<trkpt lat="24.827451" lon="121.728352"><ele>304</ele></trkpt>
+<trkpt lat="24.827864" lon="121.728335"><ele>299</ele></trkpt>
+<trkpt lat="24.828242" lon="121.728315"><ele>299</ele></trkpt>
+<trkpt lat="24.828276" lon="121.728800"><ele>287</ele></trkpt>
+<trkpt lat="24.828208" lon="121.729243"><ele>280</ele></trkpt>
+<trkpt lat="24.827895" lon="121.729423"><ele>288</ele></trkpt>
+<trkpt lat="24.828287" lon="121.729656"><ele>276</ele></trkpt>
+<trkpt lat="24.828517" lon="121.730003"><ele>274</ele></trkpt>
+<trkpt lat="24.828405" lon="121.730376"><ele>271</ele></trkpt>
+<trkpt lat="24.828204" lon="121.730753"><ele>266</ele></trkpt>
+<trkpt lat="24.828077" lon="121.731219"><ele>263</ele></trkpt>
+<trkpt lat="24.827892" lon="121.731667"><ele>272</ele></trkpt>
+<trkpt lat="24.828079" lon="121.732107"><ele>254</ele></trkpt>
+<trkpt lat="24.828188" lon="121.732579"><ele>249</ele></trkpt>
+<trkpt lat="24.827902" lon="121.732920"><ele>262</ele></trkpt>
+<trkpt lat="24.827518" lon="121.733150"><ele>266</ele></trkpt>
+<trkpt lat="24.827239" lon="121.733499"><ele>263</ele></trkpt>
+<trkpt lat="24.827169" lon="121.733557"><ele>263</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

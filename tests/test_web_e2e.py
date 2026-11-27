@@ -178,9 +178,13 @@ def install_mocks(page: Page, api_calls: list) -> None:
             if code == "ABCD-EFGH-JKMN" and route.request.method == "GET":
                 PROGRESS["climbed"] = {"玉山": {"date": "2024-05-01"}}
             if route.request.method == "PUT":
-                PROGRESS["climbed"] = json.loads(route.request.post_data)["climbed"]
+                sent = json.loads(route.request.post_data)
+                if "climbed" in sent:
+                    PROGRESS["climbed"] = sent["climbed"]
+                if "small" in sent:
+                    PROGRESS["small"] = sent["small"]
             n = len(PROGRESS["climbed"])
-            body = {"climbed": PROGRESS["climbed"], "summary": {
+            body = {"climbed": PROGRESS["climbed"], "small": PROGRESS.get("small", {}), "summary": {
                 "done": n, "total": 100, "percent": float(n), "highest": "玉山" if "玉山" in PROGRESS["climbed"] else "",
                 "areas": [{"area": "玉山群峰", "done": int("玉山" in PROGRESS["climbed"]), "total": 9}],
                 "suggestions": [{"name": "玉山北峰", "rank": 5, "area": "玉山群峰", "grade": "3", "height_m": "3854.9",
@@ -668,7 +672,7 @@ def test_trails_desktop_table_and_sheet(mocked: Page):
     gpx = page.locator("#trList tbody a[download]")
     assert gpx.count() >= 80
     expect(gpx.first).to_have_attribute("href", re.compile(r"^/tracks/small-\d+\.gpx$"))
-    expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "海拔", "體力", "所需時間", "GPX"])
+    expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "海拔", "下切／爬升", "體力", "所需時間", "GPX"])
     expect(first).to_contain_text(re.compile(r"來回(約 \d+ 小時|1 小時內)"))   # 時間取到小時
     expect(first.locator(".lv")).to_have_count(1)                                  # 體力等級徽章
     page.locator("#trSearch").fill("鳶山")
@@ -798,6 +802,32 @@ def test_store_waypoint_and_food_list(mocked: Page):
     expect(sheet.get_by_role("link", name="Google 評價").first).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/search/"))
     sheet.locator("button.back").click()
     expect(sheet.locator(".routecards li").first).to_contain_text("路線 1")
+
+
+def test_my_small100_tab(mocked: Page, api_calls: list):
+    page = mocked
+    page.get_by_role("tab", name="我的百岳").click()
+    expect(page.locator("#mineTabs button[data-mtab=baiyue]")).to_have_attribute("aria-selected", "true")
+    page.locator("#mineTabs button[data-mtab=small]").click()
+    expect(page.locator("#mineNextTitle")).to_have_text("下一座小百岳建議")
+    expect(page.locator("#mineAreaTitle")).to_have_text("各縣市進度")
+    expect(page.locator("#mineList .mrow")).to_have_count(100)
+    page.locator("#mineList input[data-sno='1']").check()
+    expect(page.locator("#mineDone")).to_have_text("1")
+    expect(page.locator("#mineStatus")).to_have_text("已儲存")
+    assert PROGRESS["small"] == {"1": {"date": ""}}
+    # 建議卡可以打開路線面板
+    page.locator("#mineSuggest button[data-sopen]").first.click()
+    expect(page.locator("#peakSheet")).to_be_visible()
+    expect(page.locator("#peakSheet").get_by_role("link", name=re.compile("YouTube"))).to_have_attribute(
+        "href", re.compile(r"^https://www\.youtube\.com/results\?search_query=.+&sp=CAM%253D$"))
+    page.keyboard.press("Escape")
+    # 切回百岳，百岳清單還在；分頁記住
+    page.locator("#mineTabs button[data-mtab=baiyue]").click()
+    expect(page.locator("#mineNextTitle")).to_have_text("下一座建議")
+    page.reload()
+    page.get_by_role("tab", name="我的百岳").click()
+    expect(page.locator("#mineTabs button[data-mtab=baiyue]")).to_have_attribute("aria-selected", "true")
 
 
 def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):

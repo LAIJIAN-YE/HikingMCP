@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麒麟山森林步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>麒麟山森林步道</name>
+<trkseg>
+<trkpt lat="23.861673" lon="120.610516"><ele>137</ele></trkpt>
+<trkpt lat="23.861863" lon="120.610444"><ele>140</ele></trkpt>
+<trkpt lat="23.861973" lon="120.610499"><ele>145</ele></trkpt>
+<trkpt lat="23.862094" lon="120.610604"><ele>152</ele></trkpt>
+<trkpt lat="23.862231" lon="120.611022"><ele>167</ele></trkpt>
+<trkpt lat="23.862291" lon="120.611335"><ele>173</ele></trkpt>
+<trkpt lat="23.862450" lon="120.611693"><ele>179</ele></trkpt>
+<trkpt lat="23.862440" lon="120.611943"><ele>187</ele></trkpt>
+<trkpt lat="23.862269" lon="120.612293"><ele>193</ele></trkpt>
+<trkpt lat="23.861981" lon="120.612655"><ele>194</ele></trkpt>
+<trkpt lat="23.861585" lon="120.612563"><ele>191</ele></trkpt>
+<trkpt lat="23.861301" lon="120.612241"><ele>189</ele></trkpt>
+<trkpt lat="23.860898" lon="120.612088"><ele>187</ele></trkpt>
+<trkpt lat="23.860941" lon="120.611714"><ele>183</ele></trkpt>
+<trkpt lat="23.860501" lon="120.611740"><ele>180</ele></trkpt>
+<trkpt lat="23.860521" lon="120.611499"><ele>177</ele></trkpt>
+<trkpt lat="23.860834" lon="120.611151"><ele>168</ele></trkpt>
+<trkpt lat="23.861202" lon="120.611078"><ele>160</ele></trkpt>
+<trkpt lat="23.861478" lon="120.611460"><ele>167</ele></trkpt>
+<trkpt lat="23.861487" lon="120.611226"><ele>158</ele></trkpt>
+<trkpt lat="23.861686" lon="120.610867"><ele>145</ele></trkpt>
+<trkpt lat="23.861661" lon="120.610426"><ele>135</ele></trkpt>
+<trkpt lat="23.861606" lon="120.610385"><ele>134</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

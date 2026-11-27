@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>合歡尖山步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>合歡尖山步道</name>
+<trkseg>
+<trkpt lat="24.146025" lon="121.284137"><ele>3141</ele></trkpt>
+<trkpt lat="24.145630" lon="121.283996"><ele>3144</ele></trkpt>
+<trkpt lat="24.145206" lon="121.283852"><ele>3165</ele></trkpt>
+<trkpt lat="24.144805" lon="121.283676"><ele>3190</ele></trkpt>
+<trkpt lat="24.144386" lon="121.283649"><ele>3204</ele></trkpt>
+<trkpt lat="24.143972" lon="121.283782"><ele>3197</ele></trkpt>
+<trkpt lat="24.143639" lon="121.284046"><ele>3177</ele></trkpt>
+<trkpt lat="24.143258" lon="121.284242"><ele>3154</ele></trkpt>
+<trkpt lat="24.142857" lon="121.284401"><ele>3141</ele></trkpt>
+<trkpt lat="24.142560" lon="121.284501"><ele>3136</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

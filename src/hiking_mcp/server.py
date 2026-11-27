@@ -515,6 +515,22 @@ def search_popular_trails(
 
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def search_more_trails(keyword: str = "", county: str = "", max_level: int = 6, limit: int = 20) -> dict:
+    """查 OpenStreetMap 上全台具名的步道、古道、登山路線（林業署步道以外的大眾路線，約上千條）：
+    長度、上升下降、最高海拔、體力等級、來回時間、登山口導航與 GPX。
+
+    Args:
+        keyword: 步道名稱，例如「皇帝殿」「鳶山」「淡蘭」。
+        county: 縣市（依最近的已知地點估算），例如「新北」「臺中」。
+        max_level: 只列體力等級不超過此值的（1 輕鬆～6 很困難）。
+        limit: 最多回傳幾條（預設 20）。
+    """
+    data = extras.osm_trails()
+    hits = extras.search_osm_trails(keyword, county, max_level)
+    return {"source": data["source"], "total_matches": len(hits), "trails": hits[: max(1, limit)], "note": data["note"]}
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def search_hot_springs(keyword: str = "", county: str = "", wild_only: bool = True, limit: int = 20) -> dict:
     """查臺灣的野溪溫泉（與溫泉區）位置，以及由 OpenStreetMap 路網算出的步行路線：
     距離、下切／爬升、體力等級、預估時間、登山口導航與 GPX。

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麻荖漏步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>麻荖漏步道</name>
+<trkseg>
+<trkpt lat="23.132514" lon="121.339823"><ele>609</ele></trkpt>
+<trkpt lat="23.132828" lon="121.339567"><ele>650</ele></trkpt>
+<trkpt lat="23.132961" lon="121.339934"><ele>633</ele></trkpt>
+<trkpt lat="23.132702" lon="121.340325"><ele>585</ele></trkpt>
+<trkpt lat="23.132341" lon="121.340615"><ele>559</ele></trkpt>
+<trkpt lat="23.131977" lon="121.340900"><ele>540</ele></trkpt>
+<trkpt lat="23.131809" lon="121.341351"><ele>477</ele></trkpt>
+<trkpt lat="23.131754" lon="121.341831"><ele>453</ele></trkpt>
+<trkpt lat="23.131773" lon="121.342320"><ele>443</ele></trkpt>
+<trkpt lat="23.131663" lon="121.342786"><ele>428</ele></trkpt>
+<trkpt lat="23.131707" lon="121.343263"><ele>415</ele></trkpt>
+<trkpt lat="23.131774" lon="121.343689"><ele>412</ele></trkpt>
+<trkpt lat="23.131861" lon="121.344108"><ele>415</ele></trkpt>
+<trkpt lat="23.131639" lon="121.344527"><ele>405</ele></trkpt>
+<trkpt lat="23.131484" lon="121.344983"><ele>396</ele></trkpt>
+<trkpt lat="23.131564" lon="121.345451"><ele>395</ele></trkpt>
+<trkpt lat="23.131485" lon="121.345927"><ele>395</ele></trkpt>
+<trkpt lat="23.131411" lon="121.346388"><ele>392</ele></trkpt>
+<trkpt lat="23.131114" lon="121.346691"><ele>401</ele></trkpt>
+<trkpt lat="23.130687" lon="121.346844"><ele>390</ele></trkpt>
+<trkpt lat="23.130334" lon="121.347133"><ele>385</ele></trkpt>
+<trkpt lat="23.129972" lon="121.347417"><ele>382</ele></trkpt>
+<trkpt lat="23.129841" lon="121.347509"><ele>380</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

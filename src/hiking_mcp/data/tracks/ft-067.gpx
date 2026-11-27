@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>桃源里森林步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>桃源里森林步道</name>
+<trkseg>
+<trkpt lat="24.058442" lon="120.568222"><ele>142</ele></trkpt>
+<trkpt lat="24.058665" lon="120.568042"><ele>138</ele></trkpt>
+<trkpt lat="24.058602" lon="120.568090"><ele>140</ele></trkpt>
+<trkpt lat="24.058535" lon="120.568455"><ele>138</ele></trkpt>
+<trkpt lat="24.058854" lon="120.568693"><ele>128</ele></trkpt>
+<trkpt lat="24.058630" lon="120.568377"><ele>139</ele></trkpt>
+<trkpt lat="24.058681" lon="120.567996"><ele>137</ele></trkpt>
+<trkpt lat="24.058421" lon="120.567868"><ele>144</ele></trkpt>
+<trkpt lat="24.058235" lon="120.567808"><ele>145</ele></trkpt>
+<trkpt lat="24.058291" lon="120.568188"><ele>144</ele></trkpt>
+<trkpt lat="24.058072" lon="120.568529"><ele>133</ele></trkpt>
+<trkpt lat="24.058316" lon="120.568812"><ele>126</ele></trkpt>
+<trkpt lat="24.058663" lon="120.568866"><ele>127</ele></trkpt>
+<trkpt lat="24.058868" lon="120.568504"><ele>129</ele></trkpt>
+<trkpt lat="24.058891" lon="120.568012"><ele>129</ele></trkpt>
+<trkpt lat="24.059255" lon="120.568050"><ele>125</ele></trkpt>
+<trkpt lat="24.059687" lon="120.568185"><ele>123</ele></trkpt>
+<trkpt lat="24.059567" lon="120.568374"><ele>121</ele></trkpt>
+<trkpt lat="24.059164" lon="120.568594"><ele>118</ele></trkpt>
+<trkpt lat="24.058914" lon="120.568861"><ele>125</ele></trkpt>
+<trkpt lat="24.059264" lon="120.568800"><ele>113</ele></trkpt>
+<trkpt lat="24.059428" lon="120.568552"><ele>115</ele></trkpt>
+<trkpt lat="24.059728" lon="120.568383"><ele>122</ele></trkpt>
+<trkpt lat="24.060079" lon="120.568271"><ele>123</ele></trkpt>
+<trkpt lat="24.060479" lon="120.568412"><ele>119</ele></trkpt>
+<trkpt lat="24.060903" lon="120.568547"><ele>116</ele></trkpt>
+<trkpt lat="24.061332" lon="120.568681"><ele>117</ele></trkpt>
+<trkpt lat="24.061762" lon="120.568792"><ele>114</ele></trkpt>
+<trkpt lat="24.061892" lon="120.568996"><ele>111</ele></trkpt>
+<trkpt lat="24.062018" lon="120.569426"><ele>104</ele></trkpt>
+<trkpt lat="24.062374" lon="120.569464"><ele>104</ele></trkpt>
+<trkpt lat="24.062613" lon="120.569750"><ele>112</ele></trkpt>
+<trkpt lat="24.062874" lon="120.570141"><ele>123</ele></trkpt>
+<trkpt lat="24.063092" lon="120.570549"><ele>131</ele></trkpt>
+<trkpt lat="24.063255" lon="120.570671"><ele>130</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

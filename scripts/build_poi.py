@@ -58,6 +58,8 @@ def trailheads() -> dict[str, tuple[float, float]]:
         pts += [(e["lat"], e["lon"]) for e in t["entrances"]]
     for s in extras.hot_springs()["springs"]:
         pts += [(x["trailhead"]["lat"], x["trailhead"]["lon"]) for x in s["tracks"]]
+    for t in extras.osm_trails()["trails"]:
+        pts.append((t["trailhead"]["lat"], t["trailhead"]["lon"]))
     for pk in load_peaks():
         ths = [h for x in peak_tracks(pk["name"]) for h in x["trailheads"] if h.get("ele") is not None]
         pts += [(h["lat"], h["lon"]) for h in ths]

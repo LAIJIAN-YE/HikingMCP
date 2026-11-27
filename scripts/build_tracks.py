@@ -120,10 +120,33 @@ def resample(seg: list[tuple[float, float]], step: float) -> list[tuple[float, f
     return out
 
 
+_OTD_DOWN = [False]   # OpenTopoData 公開 API 每天上限 1000 次；被拒絕後改用 Open-Meteo
+
+
+def _open_meteo(chunk: list[tuple[float, float]]) -> list[float | None] | None:
+    """備援：Open-Meteo Elevation API（Copernicus DEM 90 m，非商業使用免金鑰，一次最多 100 點）。"""
+    params = {"latitude": ",".join(f"{la:.6f}" for la, _ in chunk), "longitude": ",".join(f"{lo:.6f}" for _, lo in chunk)}
+    for attempt in range(4):
+        try:
+            r = httpx.get("https://api.open-meteo.com/v1/elevation", params=params, headers=UA, timeout=60)
+            if r.status_code == 200:
+                return [float(v) for v in r.json()["elevation"]]
+            print("  open-meteo", r.status_code)
+        except (httpx.HTTPError, ValueError, KeyError) as e:
+            print("  open-meteo", type(e).__name__)
+        time.sleep(3 * (attempt + 1))
+    return None
+
+
 def elevations(points: list[tuple[float, float]]) -> list[float | None]:
     out: list[float | None] = []
     for i in range(0, len(points), 100):
         chunk = points[i:i + 100]
+        if _OTD_DOWN[0]:
+            got = _open_meteo(chunk)
+            out += got if got else [None] * len(chunk)
+            time.sleep(0.3)
+            continue
         locs = "|".join(f"{lat:.6f},{lon:.6f}" for lat, lon in chunk)
         for attempt in range(5):
             try:
@@ -132,11 +155,19 @@ def elevations(points: list[tuple[float, float]]) -> list[float | None]:
                     out += [x.get("elevation") for x in r.json()["results"]]
                     break
                 print("  opentopodata", r.status_code)
+                if r.status_code == 429 and attempt >= 1:   # 連續被限流：多半是每日上限，改用備援
+                    break
             except httpx.HTTPError as e:
                 print("  opentopodata", type(e).__name__)
             time.sleep(3 * (attempt + 1))
         else:
-            out += [None] * len(chunk)
+            r = None
+        if r is None or r.status_code != 200:
+            print("  OpenTopoData 無法使用，改用 Open-Meteo")
+            _OTD_DOWN[0] = True
+            got = _open_meteo(chunk)
+            out += got if got else [None] * len(chunk)
+            continue
         time.sleep(1.1)  # 公開 API：每秒最多 1 次
     return out
 

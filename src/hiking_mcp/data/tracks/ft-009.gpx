@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>聖母登山步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>聖母登山步道</name>
+<trkseg>
+<trkpt lat="24.855153" lon="121.730683"><ele>880</ele></trkpt>
+<trkpt lat="24.855151" lon="121.731179"><ele>875</ele></trkpt>
+<trkpt lat="24.854979" lon="121.731617"><ele>872</ele></trkpt>
+<trkpt lat="24.854563" lon="121.731803"><ele>854</ele></trkpt>
+<trkpt lat="24.854165" lon="121.731997"><ele>827</ele></trkpt>
+<trkpt lat="24.853763" lon="121.731951"><ele>807</ele></trkpt>
+<trkpt lat="24.853373" lon="121.732195"><ele>783</ele></trkpt>
+<trkpt lat="24.853010" lon="121.732488"><ele>766</ele></trkpt>
+<trkpt lat="24.852602" lon="121.732665"><ele>741</ele></trkpt>
+<trkpt lat="24.852216" lon="121.732914"><ele>719</ele></trkpt>
+<trkpt lat="24.851805" lon="121.732976"><ele>702</ele></trkpt>
+<trkpt lat="24.851547" lon="121.733373"><ele>679</ele></trkpt>
+<trkpt lat="24.851157" lon="121.733352"><ele>662</ele></trkpt>
+<trkpt lat="24.850732" lon="121.733223"><ele>641</ele></trkpt>
+<trkpt lat="24.850342" lon="121.733304"><ele>618</ele></trkpt>
+<trkpt lat="24.850066" lon="121.733648"><ele>604</ele></trkpt>
+<trkpt lat="24.849960" lon="121.734087"><ele>585</ele></trkpt>
+<trkpt lat="24.850136" lon="121.734477"><ele>572</ele></trkpt>
+<trkpt lat="24.849913" lon="121.734882"><ele>545</ele></trkpt>
+<trkpt lat="24.849518" lon="121.734912"><ele>525</ele></trkpt>
+<trkpt lat="24.849125" lon="121.734935"><ele>513</ele></trkpt>
+<trkpt lat="24.848704" lon="121.735100"><ele>498</ele></trkpt>
+<trkpt lat="24.848254" lon="121.735097"><ele>487</ele></trkpt>
+<trkpt lat="24.847829" lon="121.735201"><ele>475</ele></trkpt>
+<trkpt lat="24.847389" lon="121.735202"><ele>469</ele></trkpt>
+<trkpt lat="24.847077" lon="121.734869"><ele>460</ele></trkpt>
+<trkpt lat="24.846984" lon="121.734691"><ele>458</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

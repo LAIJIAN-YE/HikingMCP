@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>坑內坑森林步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>坑內坑森林步道</name>
+<trkseg>
+<trkpt lat="23.832488" lon="120.629647"><ele>388</ele></trkpt>
+<trkpt lat="23.832798" lon="120.629912"><ele>388</ele></trkpt>
+<trkpt lat="23.832679" lon="120.629487"><ele>376</ele></trkpt>
+<trkpt lat="23.832740" lon="120.629208"><ele>364</ele></trkpt>
+<trkpt lat="23.832931" lon="120.628817"><ele>343</ele></trkpt>
+<trkpt lat="23.832972" lon="120.628329"><ele>329</ele></trkpt>
+<trkpt lat="23.833070" lon="120.627857"><ele>325</ele></trkpt>
+<trkpt lat="23.833229" lon="120.627400"><ele>322</ele></trkpt>
+<trkpt lat="23.833277" lon="120.626914"><ele>313</ele></trkpt>
+<trkpt lat="23.833420" lon="120.626449"><ele>302</ele></trkpt>
+<trkpt lat="23.833455" lon="120.625964"><ele>296</ele></trkpt>
+<trkpt lat="23.833541" lon="120.625484"><ele>287</ele></trkpt>
+<trkpt lat="23.833565" lon="120.624995"><ele>285</ele></trkpt>
+<trkpt lat="23.833597" lon="120.624505"><ele>281</ele></trkpt>
+<trkpt lat="23.833581" lon="120.624019"><ele>275</ele></trkpt>
+<trkpt lat="23.833504" lon="120.623535"><ele>269</ele></trkpt>
+<trkpt lat="23.833369" lon="120.623078"><ele>261</ele></trkpt>
+<trkpt lat="23.833264" lon="120.622615"><ele>258</ele></trkpt>
+<trkpt lat="23.833264" lon="120.622124"><ele>245</ele></trkpt>
+<trkpt lat="23.833210" lon="120.621642"><ele>240</ele></trkpt>
+<trkpt lat="23.833117" lon="120.621163"><ele>232</ele></trkpt>
+<trkpt lat="23.832909" lon="120.620774"><ele>224</ele></trkpt>
+<trkpt lat="23.832646" lon="120.620397"><ele>221</ele></trkpt>
+<trkpt lat="23.832391" lon="120.619998"><ele>216</ele></trkpt>
+<trkpt lat="23.832163" lon="120.619575"><ele>217</ele></trkpt>
+<trkpt lat="23.831879" lon="120.619202"><ele>221</ele></trkpt>
+<trkpt lat="23.831681" lon="120.618780"><ele>207</ele></trkpt>
+<trkpt lat="23.831547" lon="120.618311"><ele>199</ele></trkpt>
+<trkpt lat="23.831320" lon="120.617895"><ele>198</ele></trkpt>
+<trkpt lat="23.831087" lon="120.617475"><ele>183</ele></trkpt>
+<trkpt lat="23.830917" lon="120.617084"><ele>180</ele></trkpt>
+<trkpt lat="23.830753" lon="120.616651"><ele>174</ele></trkpt>
+<trkpt lat="23.830453" lon="120.616302"><ele>173</ele></trkpt>
+<trkpt lat="23.830075" lon="120.616070"><ele>168</ele></trkpt>
+<trkpt lat="23.829885" lon="120.615923"><ele>164</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鎮西堡巨木群步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>鎮西堡巨木群步道</name>
+<trkseg>
+<trkpt lat="24.547064" lon="121.290233"><ele>1728</ele></trkpt>
+<trkpt lat="24.547329" lon="121.290632"><ele>1739</ele></trkpt>
+<trkpt lat="24.547640" lon="121.290988"><ele>1729</ele></trkpt>
+<trkpt lat="24.547966" lon="121.291328"><ele>1717</ele></trkpt>
+<trkpt lat="24.548297" lon="121.291660"><ele>1721</ele></trkpt>
+<trkpt lat="24.548710" lon="121.291854"><ele>1712</ele></trkpt>
+<trkpt lat="24.549141" lon="121.291996"><ele>1705</ele></trkpt>
+<trkpt lat="24.549573" lon="121.291869"><ele>1701</ele></trkpt>
+<trkpt lat="24.549993" lon="121.291695"><ele>1706</ele></trkpt>
+<trkpt lat="24.550395" lon="121.291475"><ele>1696</ele></trkpt>
+<trkpt lat="24.550844" lon="121.291468"><ele>1676</ele></trkpt>
+<trkpt lat="24.551284" lon="121.291365"><ele>1672</ele></trkpt>
+<trkpt lat="24.551725" lon="121.291271"><ele>1688</ele></trkpt>
+<trkpt lat="24.552135" lon="121.291409"><ele>1696</ele></trkpt>
+<trkpt lat="24.552537" lon="121.291617"><ele>1689</ele></trkpt>
+<trkpt lat="24.552800" lon="121.292017"><ele>1662</ele></trkpt>
+<trkpt lat="24.553074" lon="121.292409"><ele>1633</ele></trkpt>
+<trkpt lat="24.553465" lon="121.292592"><ele>1618</ele></trkpt>
+<trkpt lat="24.553883" lon="121.292579"><ele>1635</ele></trkpt>
+<trkpt lat="24.554110" lon="121.292806"><ele>1637</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

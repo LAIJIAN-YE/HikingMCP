@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石門山步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>石門山步道</name>
+<trkseg>
+<trkpt lat="22.112802" lon="120.754338"><ele>375</ele></trkpt>
+<trkpt lat="22.113237" lon="120.754463"><ele>356</ele></trkpt>
+<trkpt lat="22.113397" lon="120.754898"><ele>333</ele></trkpt>
+<trkpt lat="22.113540" lon="120.755358"><ele>313</ele></trkpt>
+<trkpt lat="22.113692" lon="120.755815"><ele>296</ele></trkpt>
+<trkpt lat="22.113842" lon="120.756272"><ele>274</ele></trkpt>
+<trkpt lat="22.113989" lon="120.756731"><ele>262</ele></trkpt>
+<trkpt lat="22.113953" lon="120.757162"><ele>256</ele></trkpt>
+<trkpt lat="22.113760" lon="120.757599"><ele>236</ele></trkpt>
+<trkpt lat="22.113864" lon="120.758037"><ele>212</ele></trkpt>
+<trkpt lat="22.113816" lon="120.758517"><ele>190</ele></trkpt>
+<trkpt lat="22.113717" lon="120.758990"><ele>185</ele></trkpt>
+<trkpt lat="22.113637" lon="120.759468"><ele>175</ele></trkpt>
+<trkpt lat="22.113565" lon="120.759947"><ele>171</ele></trkpt>
+<trkpt lat="22.113603" lon="120.760427"><ele>156</ele></trkpt>
+<trkpt lat="22.113667" lon="120.760907"><ele>113</ele></trkpt>
+<trkpt lat="22.113343" lon="120.761156"><ele>99</ele></trkpt>
+<trkpt lat="22.112934" lon="120.761356"><ele>96</ele></trkpt>
+<trkpt lat="22.112565" lon="120.761633"><ele>75</ele></trkpt>
+<trkpt lat="22.112560" lon="120.761637"><ele>75</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -175,6 +175,10 @@ def main() -> None:
         names[t["location"]] = place_en(t["location"])
         if t["system"]:
             names.setdefault(t["system"], t["system"])
+    ot_file = DATA / "osm_trails.json"
+    if ot_file.exists():
+        for t in json.loads(ot_file.read_text(encoding="utf-8"))["trails"]:
+            names.setdefault(t["name"], trail_en(t["name"]))
     hs_file = DATA / "hotsprings.json"
     if hs_file.exists():
         for s in json.loads(hs_file.read_text(encoding="utf-8"))["springs"]:

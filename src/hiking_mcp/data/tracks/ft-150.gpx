@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大武觀海步道</name>
+<copyright author="農業部林業及自然保育署"><license>https://data.gov.tw/license</license></copyright>
+<link href="https://data.gov.tw/dataset/71520"><text>林業保育署自然步道（政府資料開放授權條款第 1 版）</text></link>
+<desc>軌跡：農業部林業及自然保育署開放資料。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<trk><name>大武觀海步道</name>
+<trkseg>
+<trkpt lat="22.355685" lon="120.902453"><ele>24</ele></trkpt>
+<trkpt lat="22.356113" lon="120.902503"><ele>31</ele></trkpt>
+<trkpt lat="22.356474" lon="120.902472"><ele>52</ele></trkpt>
+<trkpt lat="22.356687" lon="120.902418"><ele>59</ele></trkpt>
+<trkpt lat="22.357115" lon="120.902544"><ele>66</ele></trkpt>
+<trkpt lat="22.357391" lon="120.902819"><ele>66</ele></trkpt>
+<trkpt lat="22.357732" lon="120.903113"><ele>69</ele></trkpt>
+<trkpt lat="22.358046" lon="120.903445"><ele>63</ele></trkpt>
+<trkpt lat="22.358354" lon="120.903708"><ele>56</ele></trkpt>
+<trkpt lat="22.358637" lon="120.904071"><ele>48</ele></trkpt>
+<trkpt lat="22.358952" lon="120.904393"><ele>39</ele></trkpt>
+<trkpt lat="22.359144" lon="120.904800"><ele>42</ele></trkpt>
+<trkpt lat="22.359310" lon="120.905153"><ele>36</ele></trkpt>
+<trkpt lat="22.359522" lon="120.905377"><ele>30</ele></trkpt>
+<trkpt lat="22.359140" lon="120.905333"><ele>32</ele></trkpt>
+<trkpt lat="22.358776" lon="120.905064"><ele>33</ele></trkpt>
+<trkpt lat="22.358532" lon="120.904682"><ele>36</ele></trkpt>
+<trkpt lat="22.358265" lon="120.904334"><ele>38</ele></trkpt>
+<trkpt lat="22.357883" lon="120.904124"><ele>33</ele></trkpt>
+<trkpt lat="22.357549" lon="120.903877"><ele>32</ele></trkpt>
+<trkpt lat="22.357187" lon="120.903720"><ele>22</ele></trkpt>
+<trkpt lat="22.356980" lon="120.903559"><ele>23</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
