@@ -29,6 +29,7 @@ from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
+from . import extras
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
@@ -106,7 +107,7 @@ class SecurityHeaders:
                 for k, v in SECURITY_HEADERS.items():
                     if k.lower().encode() not in present:
                         headers.append((k.lower().encode(), v.encode()))
-                if scope.get("path", "").startswith("/api/"):
+                if scope.get("path", "").startswith("/api/") and b"cache-control" not in present:
                     headers.append((b"cache-control", b"no-store"))
                 if os.environ.get("HIKING_PUBLIC") == "1":  # 公開版一定走 HTTPS：要求瀏覽器以後都用 HTTPS
                     headers.append((b"strict-transport-security", b"max-age=31536000"))
@@ -338,6 +339,19 @@ async def api_baiyue(_: Request) -> JSONResponse:
         "tracks_source": meta.get("source", ""),
         "tracks_note": meta.get("note", ""),
     })
+
+
+async def api_extras(_: Request) -> JSONResponse:
+    """小百岳＋林業署步道：靜態資料，可讓瀏覽器快取一天。"""
+    small, trails = extras.small100(), extras.forest_trails()
+    return JSONResponse({
+        "small100": small["peaks"],
+        "small100_source": small["source"],
+        "trails": trails["trails"],
+        "trails_source": trails["source"],
+        "trails_note": trails["note"],
+        "levels": trails["levels"],
+    }, headers={"Cache-Control": "public, max-age=86400"})
 
 
 async def _progress_payload(climbed: dict) -> dict:
@@ -576,6 +590,7 @@ _routes = [
     Route("/api/cabins", api_cabins),
     Route("/api/calendar", api_calendar),
     Route("/api/baiyue", api_baiyue),
+    Route("/api/extras", api_extras),
     Route("/api/progress", api_progress, methods=["GET", "PUT"]),
     Route("/api/users", api_users, methods=["POST"]),
 ]

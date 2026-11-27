@@ -14,6 +14,7 @@ import json
 from importlib.resources import files
 
 from .baiyue import load_abc, load_peaks, load_tracks, peak_tracks
+from . import extras
 from .guide import permit_guide
 from .parks import national_parks
 from .notify import toast
@@ -460,6 +461,51 @@ async def check_vacancy_watches() -> dict:
     return {
         "new_events": [asdict(e) for e in events],
         "watches": [{"id": w.id, "cabin": w.cabin, "last_result": w.last_result, "last_error": w.last_error} for w in store.watches],
+    }
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def search_small_baiyue(keyword: str = "", county: str = "", limit: int = 20) -> dict:
+    """查臺灣小百岳（教育部體育署選定的 100 座郊山）：編號、標高、所在縣市，以及健行筆記搜尋連結。
+    小百岳都不需入園／入山申請。
+
+    Args:
+        keyword: 山名或別名，例如「大屯山」「鳶山」。空白列出全部。
+        county: 縣市，例如「新北市」「台中」。
+        limit: 最多回傳幾座（預設 20）。
+    """
+    data = extras.small100()
+    hits = extras.search_small(keyword, county)
+    return {
+        "source": data["source"],
+        "total_matches": len(hits),
+        "peaks": hits[: max(1, limit)],
+        "note": "小百岳不需申請；健行筆記連結只開啟該站的搜尋頁，路況請以當地公告為準。",
+    }
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def search_popular_trails(
+    keyword: str = "", county: str = "", max_level: int = 6, national_only: bool = False, limit: int = 20
+) -> dict:
+    """查林業保育署管理的自然步道與國家步道（大眾登山健行路線）：長度、海拔、步道分級 1–6、
+    鋪面、所需時間、最佳季節、登山口 Google 地圖連結。
+
+    Args:
+        keyword: 步道名或系統，例如「加里山」「淡蘭」「合歡山」。
+        county: 縣市或鄉鎮，例如「宜蘭」「南投縣仁愛鄉」。
+        max_level: 只列出分級不超過此值的步道（1 最容易～6 最困難），親子可設 2。
+        national_only: 只列國家步道。
+        limit: 最多回傳幾條（預設 20）。
+    """
+    data = extras.forest_trails()
+    hits = extras.search_trails(keyword, county, max_level, national_only)
+    return {
+        "source": data["source"],
+        "levels": data["levels"],
+        "total_matches": len(hits),
+        "trails": hits[: max(1, limit)],
+        "note": data["note"],
     }
 
 

@@ -1,0 +1,3963 @@
+{
+ "source": "農業部林業及自然保育署「自然步道基本資料」開放資料（政府資料開放授權條款第 1 版）",
+ "source_url": "https://data.moa.gov.tw/Service/OpenData/ForestRtBasic.aspx?IsTransData=1&UnitId=D51",
+ "note": "登山口座標由 TWD97 TM2 換算為經緯度；難度依林業署步道分級。開放狀態請以林業署公告為準。",
+ "built_at": "2026-11-27",
+ "trails": [
+  {
+   "id": "002",
+   "name": "南澳古道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9981060",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.5,
+   "length_text": "1.5公里",
+   "altitude_m": "350",
+   "pavement": "木棧道、碎石山徑",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.429261,
+     "lon": 121.691686,
+     "ele": 329.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.423756,
+     "lon": 121.708804,
+     "ele": 237.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "004",
+   "name": "金瓜寮魚蕨步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(02)33437640",
+   "location": "新北市坪林區",
+   "county": "新北市",
+   "length_km": 1.0,
+   "length_text": "1公里",
+   "altitude_m": "300",
+   "pavement": "枕木階梯、土徑",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.90343,
+     "lon": 121.674092,
+     "ele": 288.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.89975,
+     "lon": 121.673251,
+     "ele": 284.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "005",
+   "name": "拳頭姆自然步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9580168",
+   "location": "宜蘭縣三星鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.3,
+   "length_text": "1.3公里",
+   "altitude_m": "310",
+   "pavement": "原木及碎木屑鋪設",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.656122,
+     "lon": 121.614412,
+     "ele": 180.0,
+     "memo": "台七線9.5公里處"
+    }
+   ]
+  },
+  {
+   "id": "006",
+   "name": "松羅步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9882514",
+   "location": "宜蘭縣大同鄉",
+   "county": "宜蘭縣",
+   "length_km": 2.0,
+   "length_text": "2公里",
+   "altitude_m": "400",
+   "pavement": "石子路",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.668798,
+     "lon": 121.563838,
+     "ele": 281.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.670412,
+     "lon": 121.549558,
+     "ele": 414.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "007",
+   "name": "礁溪跑馬古道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9882514",
+   "location": "新北市坪林區；宜蘭縣礁溪鄉、頭城鎮",
+   "county": "新北市",
+   "length_km": 5.0,
+   "length_text": "5公里",
+   "altitude_m": "419",
+   "pavement": "土石路、碎石路",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.838132,
+     "lon": 121.772416,
+     "ele": 143.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.865119,
+     "lon": 121.775433,
+     "ele": 518.0,
+     "memo": "北宜公路59公里處"
+    }
+   ]
+  },
+  {
+   "id": "008",
+   "name": "林美石磐步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9882514",
+   "location": "宜蘭縣礁溪鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.7,
+   "length_text": "1.7公里",
+   "altitude_m": "300",
+   "pavement": "石子路",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.827359,
+     "lon": 121.733412,
+     "ele": 233.0,
+     "memo": "草湳湖旁"
+    }
+   ]
+  },
+  {
+   "id": "009",
+   "name": "聖母登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9882514",
+   "location": "宜蘭縣礁溪鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.6,
+   "length_text": "1.6公里",
+   "altitude_m": "950",
+   "pavement": "土木階梯",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.855125,
+     "lon": 121.730607,
+     "ele": 900.0,
+     "memo": "聖母山莊"
+    },
+    {
+     "lat": 24.846998,
+     "lon": 121.734725,
+     "ele": 410.0,
+     "memo": "通天橋產業道路"
+    }
+   ]
+  },
+  {
+   "id": "011",
+   "name": "新寮瀑布步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9580169",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.2,
+   "length_text": "單程1.2公里",
+   "altitude_m": "205",
+   "pavement": "路況良好",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年皆宜",
+   "special": "瀑布，溪濱生態",
+   "entrances": [
+    {
+     "lat": 24.599292,
+     "lon": 121.74364,
+     "ele": 164.0,
+     "memo": "新寮瀑布"
+    },
+    {
+     "lat": 24.606219,
+     "lon": 121.746841,
+     "ele": 107.0,
+     "memo": "冬山工作站旁"
+    }
+   ]
+  },
+  {
+   "id": "012",
+   "name": "九寮溪自然步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9882514",
+   "location": "宜蘭縣大同鄉",
+   "county": "宜蘭縣",
+   "length_km": 3.0,
+   "length_text": "單程3公里",
+   "altitude_m": "375",
+   "pavement": "土石路",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "附生植物",
+   "entrances": [
+    {
+     "lat": 24.684693,
+     "lon": 121.574473,
+     "ele": 330.0,
+     "memo": "玉蘭瀑布"
+    },
+    {
+     "lat": 24.683288,
+     "lon": 121.585138,
+     "ele": 142.0,
+     "memo": "台七線大同加油站"
+    }
+   ]
+  },
+  {
+   "id": "013",
+   "name": "台灣山毛櫸步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 3.8,
+   "length_text": "單程3.8公里",
+   "altitude_m": "1800",
+   "pavement": "自然土徑步道、原木步道及木棧道",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "秋季",
+   "special": "台灣山毛櫸變葉景觀",
+   "entrances": [
+    {
+     "lat": 24.509309,
+     "lon": 121.609867,
+     "ele": 1878.0,
+     "memo": "翠峰山莊旁"
+    },
+    {
+     "lat": 24.505583,
+     "lon": 121.631222,
+     "ele": 1828.0,
+     "memo": "山毛櫸林"
+    }
+   ]
+  },
+  {
+   "id": "014",
+   "name": "翠峰湖環山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 3.95,
+   "length_text": "3.95公里",
+   "altitude_m": "2000",
+   "pavement": "土石路、碎石路、棧橋、階梯",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.51284,
+     "lon": 121.600599,
+     "ele": 1837.0,
+     "memo": "翠峰景觀道路15.5公里"
+    },
+    {
+     "lat": 24.510813,
+     "lon": 121.608671,
+     "ele": 1843.0,
+     "memo": "翠峰湖入口"
+    }
+   ]
+  },
+  {
+   "id": "016",
+   "name": "茂興懷舊步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣大同鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.1,
+   "length_text": "主線：1.1公里、上環線：0.25公里、下環線：0.25公里",
+   "altitude_m": "1950",
+   "pavement": "土石路、木棧道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.478458,
+     "lon": 121.536084,
+     "ele": 1887.0,
+     "memo": "茂興月台"
+    },
+    {
+     "lat": 24.479545,
+     "lon": 121.527446,
+     "ele": 1907.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "018",
+   "name": "鐵杉林自然步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.3,
+   "length_text": "1.3公里",
+   "altitude_m": "2180",
+   "pavement": "木棧道、土石路、階梯",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.496795,
+     "lon": 121.526097,
+     "ele": 2189.0,
+     "memo": "和平60林班"
+    },
+    {
+     "lat": 24.495514,
+     "lon": 121.533433,
+     "ele": 2027.0,
+     "memo": "鎮南宮旁"
+    }
+   ]
+  },
+  {
+   "id": "019",
+   "name": "見晴懷古步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣大同鄉",
+   "county": "宜蘭縣",
+   "length_km": 0.9,
+   "length_text": "單程0.9公里",
+   "altitude_m": "2000",
+   "pavement": "碎石路、木棧道、階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.505409,
+     "lon": 121.525758,
+     "ele": 1896.0,
+     "memo": "運材軌道"
+    },
+    {
+     "lat": 24.498756,
+     "lon": 121.522958,
+     "ele": 1929.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "020",
+   "name": "鳩之澤自然步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣大同鄉",
+   "county": "宜蘭縣",
+   "length_km": 1.2,
+   "length_text": "單程1.2公里",
+   "altitude_m": "700",
+   "pavement": "碎石路、木棧道階梯",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.546653,
+     "lon": 121.507037,
+     "ele": 520.0,
+     "memo": "鳩之澤吊橋"
+    }
+   ]
+  },
+  {
+   "id": "021",
+   "name": "望洋山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 0.9,
+   "length_text": "主線0.9公里/支線0.3公里",
+   "altitude_m": "2050",
+   "pavement": "土石路、木棧道",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "全年",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.510189,
+     "lon": 121.608993,
+     "ele": 1880.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.511128,
+     "lon": 121.60887,
+     "ele": 1873.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.511116,
+     "lon": 121.616162,
+     "ele": 2043.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "022",
+   "name": "朝陽步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "(03)9981060",
+   "location": "宜蘭縣蘇澳鎮",
+   "county": "宜蘭縣",
+   "length_km": 2.2,
+   "length_text": "2.2公里",
+   "altitude_m": "182",
+   "pavement": "枕木階梯、土徑",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.459129,
+     "lon": 121.809699,
+     "ele": 11.0,
+     "memo": "朝陽路105巷"
+    },
+    {
+     "lat": 24.455928,
+     "lon": 121.817303,
+     "ele": 182.0,
+     "memo": "龜山(三角點)"
+    },
+    {
+     "lat": 24.460391,
+     "lon": 121.815093,
+     "ele": 10.0,
+     "memo": "大南澳圳第一幹線"
+    },
+    {
+     "lat": 24.4612,
+     "lon": 121.819083,
+     "ele": 10.0,
+     "memo": "南澳漁港旁"
+    }
+   ]
+  },
+  {
+   "id": "023",
+   "name": "東滿步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#240;森林育樂科:(03)5224163#243",
+   "location": "桃園市復興區；新北市三峽區",
+   "county": "桃園市",
+   "length_km": 7.36,
+   "length_text": "7.36公里",
+   "altitude_m": "1130",
+   "pavement": "土路面、木棧道、木階梯",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "沿線針、闊葉樹林交錯，林相鬱閉，自然生態資源完整",
+   "entrances": [
+    {
+     "lat": 24.814769,
+     "lon": 121.41145,
+     "ele": null,
+     "memo": "東眼山端"
+    },
+    {
+     "lat": 24.819452,
+     "lon": 121.449956,
+     "ele": null,
+     "memo": "滿月圓端"
+    }
+   ]
+  },
+  {
+   "id": "024",
+   "name": "福巴越嶺國家步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "自然保留區申請-自然保育科:(03)5224163#316;其餘步道資訊-森林育樂科:(03)5224163#240;其餘步道資訊-森林育樂科:(03)5224163#243",
+   "location": "新北市烏來區；桃園市復興區華陵里",
+   "county": "新北市",
+   "length_km": 18.0,
+   "length_text": "18 公里",
+   "altitude_m": "1666",
+   "pavement": "原始山徑",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "原始山林領域擴及棲蘭野生動物重要棲息環境，擁有相當珍貴的檜木、台灣扁柏、台灣山毛櫸林等，並有台灣黑熊、水鹿、帝雉、山羌等保育類動物棲息地",
+   "entrances": [
+    {
+     "lat": 24.711475,
+     "lon": 121.433546,
+     "ele": null,
+     "memo": "拉拉山巨木區"
+    },
+    {
+     "lat": 24.775493,
+     "lon": 121.5038,
+     "ele": null,
+     "memo": "烏來區福山里"
+    }
+   ]
+  },
+  {
+   "id": "025",
+   "name": "北插天山登山步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#240;森林育樂科:(03)5224163#243",
+   "location": "桃園市復興區",
+   "county": "桃園市",
+   "length_km": 9.0,
+   "length_text": "9公里",
+   "altitude_m": "1727",
+   "pavement": "原始山徑",
+   "difficulty": "3",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "終年雲霧繚繞，附近又有赫威巨木群，還可賞遊巨木景觀，尤其每年10月底至11月初，觀賞山毛櫸由綠轉黃澄的變葉景觀",
+   "entrances": [
+    {
+     "lat": 24.790372,
+     "lon": 121.440891,
+     "ele": null,
+     "memo": "東滿步道東眼山與滿月圓遊樂區交界處"
+    }
+   ]
+  },
+  {
+   "id": "026",
+   "name": "霞喀羅國家步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "新竹縣尖石鄉、五峰鄉",
+   "county": "新竹縣",
+   "length_km": 22.2,
+   "length_text": "22.2公里",
+   "altitude_m": "1900",
+   "pavement": "原始山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "霞喀羅國家步道， 西起新竹五峰鄉石鹿步道口到 尖石鄉養老東段步道口， 全長約22.5公里， 步道全線在 海拔1,500~2,000公尺之間的 中海拔山區霧林帶， 從闊葉林到針闊葉混淆林， 林相丶生物物種豐富： 全線規畫完善且路徑指示淸楚， 是一條兼具歷史人文與生態洗禮的古道。",
+   "entrances": [
+    {
+     "lat": 24.562001,
+     "lon": 121.169288,
+     "ele": null,
+     "memo": "五峰鄉石鹿端"
+    },
+    {
+     "lat": 24.588358,
+     "lon": 121.252375,
+     "ele": null,
+     "memo": "尖石鄉養老端"
+    }
+   ]
+  },
+  {
+   "id": "027",
+   "name": "大霸尖山登山步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#245;森林育樂科:(03)5224163#243",
+   "location": "新竹縣尖石鄉；苗栗縣泰安鄉",
+   "county": "新竹縣",
+   "length_km": 30.0,
+   "length_text": "30公里",
+   "altitude_m": "3380",
+   "pavement": "土路面、木棧道、砌石階梯",
+   "difficulty": "6",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.483223,
+     "lon": 121.193038,
+     "ele": null,
+     "memo": "馬達拉溪登山口"
+    }
+   ]
+  },
+  {
+   "id": "028",
+   "name": "桶後越嶺步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#240;森林育樂科:(03)5224163#243",
+   "location": "新北市烏來區",
+   "county": "新北市",
+   "length_km": 7.0,
+   "length_text": "7公里",
+   "altitude_m": "730",
+   "pavement": "原始山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.836879,
+     "lon": 121.648424,
+     "ele": null,
+     "memo": "烏來桶後端"
+    },
+    {
+     "lat": 24.816796,
+     "lon": 121.689756,
+     "ele": null,
+     "memo": "宜蘭礁溪端"
+    }
+   ]
+  },
+  {
+   "id": "030",
+   "name": "紅河谷越嶺步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#240;森林育樂科:(03)5224163#243",
+   "location": "新北市烏來區.三峽區",
+   "county": "新北市",
+   "length_km": 15.0,
+   "length_text": "15公里(因風災受損目前僅開放烏來端0-4公里)",
+   "altitude_m": "920",
+   "pavement": "階梯.原始山徑",
+   "difficulty": "2",
+   "tour": "",
+   "season": "",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.853681,
+     "lon": 121.466881,
+     "ele": null,
+     "memo": "三峽熊空"
+    },
+    {
+     "lat": 24.884316,
+     "lon": 121.538802,
+     "ele": null,
+     "memo": "烏來加九寮"
+    }
+   ]
+  },
+  {
+   "id": "031",
+   "name": "哈盆越嶺步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#240;森林育樂科:(03)5224163#243",
+   "location": "新北市烏來區",
+   "county": "新北市",
+   "length_km": 7.5,
+   "length_text": "7.5公里",
+   "altitude_m": "756",
+   "pavement": "土路面、木棧道、砌石階梯",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.775868,
+     "lon": 121.513037,
+     "ele": null,
+     "memo": "烏來福山端"
+    },
+    {
+     "lat": 24.775868,
+     "lon": 121.513037,
+     "ele": null,
+     "memo": "宜蘭員山端"
+    }
+   ]
+  },
+  {
+   "id": "034",
+   "name": "塔曼山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#240;森林育樂科:(03)5224163#243",
+   "location": "桃園市復興區",
+   "county": "桃園市",
+   "length_km": 2.95,
+   "length_text": "單程2.95公里",
+   "altitude_m": "2130",
+   "pavement": "原始山徑",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "步道沿途有台灣杉木、櫸木、烏心石、楠木、櫻花、楓樹等，冬季雲霧飄渺，夏季涼爽宜人",
+   "entrances": [
+    {
+     "lat": 24.698727,
+     "lon": 121.426949,
+     "ele": null,
+     "memo": "桃園復興區巴陵"
+    }
+   ]
+  },
+  {
+   "id": "035",
+   "name": "北得拉曼巨木步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "新竹縣尖石鄉",
+   "county": "新竹縣",
+   "length_km": 2.6,
+   "length_text": "2.6公里",
+   "altitude_m": "1300",
+   "pavement": "原始山徑，偶攀爬岩壁、木梯",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "北得拉曼是部落裡泰雅人視之為「聖域」的傳統狩獵領域，為全台灣海拔最低的檜木巨木群落。林相隨海拔高度變化，從人工造林地、天然闊葉林區及檜木林帶，多樣的植物孕育豐富的動物，步道上可見動物丟棄的果實，尤其闊葉林中以飛鼠最常見，成為部落發展生態旅遊的要角。沿途有迴音谷、小瀑布等景點，1.6K處下行往巨木群的步道為一循環線，沿途可欣賞四株紅檜巨木，號稱「四大天王」。",
+   "entrances": [
+    {
+     "lat": 24.738818,
+     "lon": 121.279835,
+     "ele": null,
+     "memo": "尖石水田"
+    }
+   ]
+  },
+  {
+   "id": "036",
+   "name": "馬里光瀑布步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "新竹縣尖石鄉",
+   "county": "新竹縣",
+   "length_km": 0.6,
+   "length_text": "0.6公里",
+   "altitude_m": "1400",
+   "pavement": "石砌",
+   "difficulty": "1",
+   "tour": "",
+   "season": "",
+   "special": "馬里光瀑布高約80餘公尺、寬約30公尺，位於尖石鄉玉峰村境內。落差大、水量豐沛、水聲迴盪溪谷，是一處賞瀑之最佳境地。",
+   "entrances": [
+    {
+     "lat": 24.643508,
+     "lon": 121.334517,
+     "ele": null,
+     "memo": "尖石玉峰"
+    }
+   ]
+  },
+  {
+   "id": "038",
+   "name": "鎮西堡巨木群步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "新竹縣尖石鄉",
+   "county": "新竹縣",
+   "length_km": 4.6,
+   "length_text": "4.6公里",
+   "altitude_m": "1927",
+   "pavement": "原始山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.55411,
+     "lon": 121.292799,
+     "ele": null,
+     "memo": "尖石鎮西堡"
+    }
+   ]
+  },
+  {
+   "id": "042",
+   "name": "鳥嘴山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "苗栗縣泰安鄉",
+   "county": "苗栗縣",
+   "length_km": 3.3,
+   "length_text": "3.3公里",
+   "altitude_m": "1437",
+   "pavement": "",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.470144,
+     "lon": 120.97663,
+     "ele": null,
+     "memo": "泰安虎山"
+    }
+   ]
+  },
+  {
+   "id": "043",
+   "name": "加里山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "苗栗縣南庄鄉",
+   "county": "苗栗縣",
+   "length_km": 3.4,
+   "length_text": "單程3.4公里；原路來回6.8公里",
+   "altitude_m": "2220",
+   "pavement": "觀賞大、小雪山與馬拉邦山山系",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "每年3、4月可見珍貴的台灣特有一葉蘭，加上山頂杜鵑綻放，吸引許多遊人與登山客慕名前來尋花賞花。11月時飄落的白色木荷花鋪滿山徑，甚是美麗。",
+   "entrances": [
+    {
+     "lat": 24.527098,
+     "lon": 121.024674,
+     "ele": null,
+     "memo": "南庄鹿場"
+    }
+   ]
+  },
+  {
+   "id": "044",
+   "name": "五指山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "新竹縣北埔鄉",
+   "county": "新竹縣",
+   "length_km": 4.5,
+   "length_text": "4.5公里",
+   "altitude_m": "1061",
+   "pavement": "山徑、枕木階梯",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.638302,
+     "lon": 121.086384,
+     "ele": null,
+     "memo": "五指山竹林禪寺"
+    },
+    {
+     "lat": 24.640915,
+     "lon": 121.095781,
+     "ele": null,
+     "memo": "五指山中指"
+    }
+   ]
+  },
+  {
+   "id": "046",
+   "name": "冬瓜山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "苗栗縣泰安鄉",
+   "county": "苗栗縣",
+   "length_km": 1.6,
+   "length_text": "1.6公里",
+   "altitude_m": "1200",
+   "pavement": "山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "臺灣櫸巨木",
+   "entrances": [
+    {
+     "lat": 24.459461,
+     "lon": 120.96952,
+     "ele": null,
+     "memo": "泰安騰龍"
+    }
+   ]
+  },
+  {
+   "id": "047",
+   "name": "馬那邦山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "新竹分署",
+   "phone": "森林育樂科:(03)5224163#243;森林育樂科:(03)5224163#240",
+   "location": "苗栗縣大湖鄉、泰安鄉",
+   "county": "苗栗縣",
+   "length_km": 4.2,
+   "length_text": "4.2公里",
+   "altitude_m": "1406",
+   "pavement": "木棧道、碎石路",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.366768,
+     "lon": 120.903165,
+     "ele": null,
+     "memo": "大湖上湖"
+    },
+    {
+     "lat": 24.377669,
+     "lon": 120.908382,
+     "ele": null,
+     "memo": "大湖東興"
+    }
+   ]
+  },
+  {
+   "id": "048",
+   "name": "橫嶺山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 6.6,
+   "length_text": "6.6公里",
+   "altitude_m": "1200",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.23704,
+     "lon": 120.949771,
+     "ele": 1200.0,
+     "memo": "大雪山林道27k隧道"
+    },
+    {
+     "lat": 24.240057,
+     "lon": 120.911425,
+     "ele": 850.0,
+     "memo": "大雪山社區研習中心"
+    }
+   ]
+  },
+  {
+   "id": "049",
+   "name": "大雪山國家森林遊樂區步道群",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 9.0,
+   "length_text": "9公里",
+   "altitude_m": "2300",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "1",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "4～7月賞蝶、賞鳥、雲海（埡口觀景台）、觀星、3～5月森氏杜鵑、台灣杜鵑花開（200林道）、5～7月毛地黃花開、11～1月楓紅景觀（木馬道）",
+   "entrances": [
+    {
+     "lat": 24.257807,
+     "lon": 121.009002,
+     "ele": 2270.0,
+     "memo": "派出所旁出入口"
+    }
+   ]
+  },
+  {
+   "id": "051",
+   "name": "德芙蘭步道",
+   "national": false,
+   "system": "中彰山域區域步道系統",
+   "sub_system": "谷關子區域步道系統",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 3.0,
+   "length_text": "3公里",
+   "altitude_m": "1000",
+   "pavement": "石階、山徑",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "春",
+   "special": "台灣二葉松林道、吊橋景觀",
+   "entrances": [
+    {
+     "lat": 24.178293,
+     "lon": 120.977284,
+     "ele": 700.0,
+     "memo": "臺8線29.15K"
+    }
+   ]
+  },
+  {
+   "id": "052",
+   "name": "八仙山主峰步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 6.0,
+   "length_text": "單程6公里",
+   "altitude_m": "2366",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "賞鳥、1-2月山櫻花、3-4月螢火蟲、6-9月賞蝶、10-1月變葉植物",
+   "entrances": [
+    {
+     "lat": 24.154312,
+     "lon": 121.011966,
+     "ele": 2366.0,
+     "memo": "八仙山主峰"
+    },
+    {
+     "lat": 24.188931,
+     "lon": 121.013751,
+     "ele": 1029.0,
+     "memo": "八仙山森林遊樂區"
+    }
+   ]
+  },
+  {
+   "id": "053",
+   "name": "東卯山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 6.7,
+   "length_text": "單程6.7公里",
+   "altitude_m": "1690",
+   "pavement": "石階、攀岩、山徑、木棧道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "登頂俯瞰大甲溪及東卯溪流域",
+   "entrances": [
+    {
+     "lat": 24.186018,
+     "lon": 120.957872,
+     "ele": 1691.0,
+     "memo": "東卯山"
+    },
+    {
+     "lat": 24.175061,
+     "lon": 120.944047,
+     "ele": 791.0,
+     "memo": "谷關大道院"
+    }
+   ]
+  },
+  {
+   "id": "054",
+   "name": "唐麻丹山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 5.1,
+   "length_text": "5.1公里",
+   "altitude_m": "1305",
+   "pavement": "石階、山徑、木馬道、木棧道",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "春",
+   "special": "瀑布景觀",
+   "entrances": [
+    {
+     "lat": 24.164736,
+     "lon": 120.957279,
+     "ele": 654.0,
+     "memo": "裡冷部落"
+    },
+    {
+     "lat": 24.166634,
+     "lon": 120.967523,
+     "ele": 773.0,
+     "memo": "松鶴部落"
+    }
+   ]
+  },
+  {
+   "id": "055",
+   "name": "波津加山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 3.6,
+   "length_text": "單程3.6公里",
+   "altitude_m": "1770",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.2069,
+     "lon": 121.008594,
+     "ele": 812.0,
+     "memo": "捎來步道前段"
+    }
+   ]
+  },
+  {
+   "id": "056",
+   "name": "屋我尾山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 6.1,
+   "length_text": "6.1公里",
+   "altitude_m": "1915",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "沿途可見體能訓練設施",
+   "entrances": [
+    {
+     "lat": 24.22659,
+     "lon": 120.971653,
+     "ele": 1915.0,
+     "memo": "大雪山林道31.2k"
+    },
+    {
+     "lat": 24.193699,
+     "lon": 120.989556,
+     "ele": 745.0,
+     "memo": "麗陽營區十文巷"
+    }
+   ]
+  },
+  {
+   "id": "057",
+   "name": "馬崙山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 7.0,
+   "length_text": "7公里",
+   "altitude_m": "2305",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "5月間殼斗科植物的開花盛況",
+   "entrances": [
+    {
+     "lat": 24.198438,
+     "lon": 121.018074,
+     "ele": 1051.0,
+     "memo": "斯可巴步道登山口"
+    },
+    {
+     "lat": 24.197201,
+     "lon": 121.018162,
+     "ele": 1053.0,
+     "memo": "谷關台電巷"
+    }
+   ]
+  },
+  {
+   "id": "059",
+   "name": "白毛山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 2.3,
+   "length_text": "單程2.3公里",
+   "altitude_m": "1522",
+   "pavement": "水泥產業道路、山徑、木棧道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "柳杉林、孟宗竹林",
+   "entrances": [
+    {
+     "lat": 24.168919,
+     "lon": 120.919013,
+     "ele": 913.0,
+     "memo": "馬鞍壩堤頂產業道路"
+    }
+   ]
+  },
+  {
+   "id": "060",
+   "name": "鳶嘴稍來小雪山國家步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "森林育樂科:(04)25150855",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 15.2,
+   "length_text": "15.2公里",
+   "altitude_m": "2600",
+   "pavement": "石階、攀岩、山徑、木棧道",
+   "difficulty": "3",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "岩稜景觀、楓紅景觀（鳶嘴-稍來中後段2.5K）、巨木(杉科、柏科、殼斗科)、桑寄生植物（鳶嘴稍來至山頂）、台灣杜鵑純林（鳶嘴稍來步道1.5K）",
+   "entrances": [
+    {
+     "lat": 24.234776,
+     "lon": 120.954469,
+     "ele": 1800.0,
+     "memo": "大雪山林道27.5k"
+    },
+    {
+     "lat": 24.245489,
+     "lon": 120.976996,
+     "ele": 2275.0,
+     "memo": "大雪山林道43k"
+    },
+    {
+     "lat": 24.267333,
+     "lon": 120.999458,
+     "ele": 2212.0,
+     "memo": "鞍馬山工作站後方"
+    },
+    {
+     "lat": 24.255613,
+     "lon": 121.009277,
+     "ele": 2312.0,
+     "memo": "大雪山林道43.2k"
+    },
+    {
+     "lat": 24.278789,
+     "lon": 121.025699,
+     "ele": 2600.0,
+     "memo": "小雪山旅遊資訊站停車場"
+    },
+    {
+     "lat": 24.255613,
+     "lon": 121.009277,
+     "ele": 2312.0,
+     "memo": "大雪山林道43.2k"
+    },
+    {
+     "lat": 24.268958,
+     "lon": 121.012755,
+     "ele": 2655.0,
+     "memo": "主線8k"
+    }
+   ]
+  },
+  {
+   "id": "061",
+   "name": "合歡尖山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "合歡山森林遊樂區:(049)282980",
+   "location": "南投縣仁愛鄉",
+   "county": "南投縣",
+   "length_km": 0.4,
+   "length_text": "0.4公里",
+   "altitude_m": "3217",
+   "pavement": "山徑",
+   "difficulty": "6",
+   "tour": "半天",
+   "season": "五、六月",
+   "special": "賞鳥、雲海、觀星、賞雪、5～6月玉山杜鵑、紅毛杜鵑花季、7月阿里山龍膽開花、8～9月虎杖、高山沙參開花",
+   "entrances": [
+    {
+     "lat": 24.144884,
+     "lon": 121.283781,
+     "ele": 3110.0,
+     "memo": "合歡山遊客服務中心"
+    },
+    {
+     "lat": 24.142625,
+     "lon": 121.284504,
+     "ele": 3138.0,
+     "memo": "臺14甲線33.5k"
+    }
+   ]
+  },
+  {
+   "id": "062",
+   "name": "合歡東峰步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "合歡山森林遊樂區:(049)2802980",
+   "location": "花蓮縣秀林鄉",
+   "county": "花蓮縣",
+   "length_km": 0.95,
+   "length_text": "0.95公里",
+   "altitude_m": "3421",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "6",
+   "tour": "半天",
+   "season": "5、6月",
+   "special": "賞鳥、雲海、觀星、賞雪、5～6月玉山杜鵑、紅毛杜鵑花季、7月阿里山龍膽開花、8～9月虎杖、高山沙參開花",
+   "entrances": [
+    {
+     "lat": 24.1405,
+     "lon": 121.286192,
+     "ele": 3100.0,
+     "memo": "松雪樓滑雪山莊"
+    }
+   ]
+  },
+  {
+   "id": "063",
+   "name": "桃山瀑布步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺中分署",
+   "phone": "梨山工作站:(04)25989208",
+   "location": "臺中市和平區",
+   "county": "臺中市",
+   "length_km": 4.3,
+   "length_text": "單程4.3公里",
+   "altitude_m": "2200",
+   "pavement": "石階、山徑、木棧道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "七家灣溪流景觀、5~7月賞鳥、10~11月賞魚、瀑布景觀、10~12月賞螢。",
+   "entrances": [
+    {
+     "lat": 24.397934,
+     "lon": 121.307828,
+     "ele": 1800.0,
+     "memo": "武陵山莊"
+    }
+   ]
+  },
+  {
+   "id": "064",
+   "name": "能高越嶺道-西段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "西段請洽049-2365226轉2510森林育樂科、東段請洽038-325141轉262森林育樂科",
+   "location": "南投縣仁愛鄉",
+   "county": "南投縣",
+   "length_km": 26.5,
+   "length_text": "26.5公里",
+   "altitude_m": "2860",
+   "pavement": "土路面、木棧道、木階梯、吊橋",
+   "difficulty": "3",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "從賽德克族的傳統領域、日治時期開闢警備道路，到二戰後台電闢建首條橫貫東西的輸電線路，能高越嶺道上具有豐富的山林生態與人文史蹟 陳歆怡 林欣怡 2018) 。 能高越嶺道全長 26.5 公里， 越嶺道里程數計算 是 以 西段 南投 屯原登山口 (0 公里 開始， 至 東段登山口 26.5 公里處為步道終點 ，而 光被八 表 碑 位於越嶺道 15.5 公里處，是越嶺道經中央山脈的越嶺點，也是越嶺道西段與東段的分界點。故能高越嶺道東段是指從東段登山口海拔1582公尺至光被八表碑海拔2787公尺，全長11公里海拔爬升1205公尺途中經五甲崩山、檜林保線所及上檜林吊橋等路段 。",
+   "entrances": [
+    {
+     "lat": 24.053244,
+     "lon": 121.211721,
+     "ele": 2150.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "066",
+   "name": "能高越嶺道：東段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "花蓮分署",
+   "phone": "南華工作站:(03)8527526",
+   "location": "花蓮縣秀林鄉",
+   "county": "花蓮縣",
+   "length_km": 26.5,
+   "length_text": "能高越嶺道全長26.5公里，越嶺道里程數計算是以西段南投屯原登山口(0公里)開始，至東段登山口26.5公里處為步道終點，而光被八表碑位於越嶺道15.5公里處，是越嶺道經中央山脈的越嶺點，也是越嶺道西段與東段的分界點。故能高越嶺道東段是指從東段登山口海拔1582公尺至光被八表碑海拔2787公尺，全長11公里，海拔爬升1205公尺，途中經五甲崩山、檜林保線所及上檜林吊橋等路段。",
+   "altitude_m": "3263",
+   "pavement": "聯外道路目前車輛可達奇萊路1K處磐石保線所，需從此處徒步行走，112年-114年歷多次颱風帶來的豪雨侵襲，造成多處邊坡大面積崩塌，通行具有極高的風險。",
+   "difficulty": "4",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.029162,
+     "lon": 121.27981,
+     "ele": 2811.0,
+     "memo": "台14甲15.1k"
+    },
+    {
+     "lat": 24.029322,
+     "lon": 121.33507,
+     "ele": 1554.0,
+     "memo": "台14甲26k"
+    }
+   ]
+  },
+  {
+   "id": "067",
+   "name": "桃源里森林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "竹山工作站:(049)2642003",
+   "location": "彰化縣彰化市",
+   "county": "彰化縣",
+   "length_km": 4.43,
+   "length_text": "4.43公里",
+   "altitude_m": "140",
+   "pavement": "山徑、木階梯、木棧橋、吊索橋、產業道路",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "桃源里森林步道位於八卦山大佛風景區南麓，附近有三清宮、八卦禪寺、慈惠堂及東山禪院等廟宇，市集小販群聚之地，成為居民健身的後花園。  步道植物多元，春季有白色油桐花，再由相思樹金黃花海接棒，夏季有楊桃林、龍眼林、荔枝林等果樹散發著芳香的氣味，以及自然生態環境，吸引鳥類、昆蟲、蝴蝶等生物棲息繁殖，每年3月灰面鵟鷹從南方北返過境，賞鷹平台鷹群天空遨翔，熱鬧非凡，景觀豐富。",
+   "entrances": [
+    {
+     "lat": 24.064979,
+     "lon": 120.567642,
+     "ele": 20.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.063398,
+     "lon": 120.564581,
+     "ele": null,
+     "memo": "三清宮下方(體適能)"
+    },
+    {
+     "lat": 24.060378,
+     "lon": 120.565605,
+     "ele": null,
+     "memo": "三清宮廟口(體適能)"
+    },
+    {
+     "lat": 24.059809,
+     "lon": 120.566118,
+     "ele": null,
+     "memo": "桃源里步道口"
+    },
+    {
+     "lat": 24.062896,
+     "lon": 120.567379,
+     "ele": null,
+     "memo": "歡喜園旁(桃源里)"
+    },
+    {
+     "lat": 24.063275,
+     "lon": 120.57072,
+     "ele": null,
+     "memo": "虎崗路旁(桃源里)"
+    },
+    {
+     "lat": 24.060516,
+     "lon": 120.568455,
+     "ele": null,
+     "memo": "產業道路旁(桃源里)"
+    },
+    {
+     "lat": 24.058478,
+     "lon": 120.567876,
+     "ele": null,
+     "memo": "產業道路旁(龍鳳谷)"
+    },
+    {
+     "lat": 24.0596,
+     "lon": 120.568139,
+     "ele": null,
+     "memo": "產業道路旁(龍鳳谷)"
+    }
+   ]
+  },
+  {
+   "id": "069",
+   "name": "清水岩步道群",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "竹山工作站:(049)2642003",
+   "location": "彰化縣社頭鄉、田中鎮",
+   "county": "彰化縣",
+   "length_km": 4.1,
+   "length_text": "4.1公里",
+   "altitude_m": "320",
+   "pavement": "土路面、木棧道、木階梯",
+   "difficulty": "1",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "中央嶺是民國45年的保安林地，中央嶺造林步道即為當時造林作業進出之路線，全程相思樹夾道，循著石階蜿蜒向上，經五峰觀景平台、福樂谷、中央嶺造林紀念碑、古藤老樹，最後陡直峭立的木梯呈現眼前，氣勢懾人有如天梯，調息慢行即登上步道終點擎天崗。可依時間或體力選擇續行接十八彎挑鹽古道，或折返於三峰繞行觀音山步道。全線視野絕佳，冬季溫煦、夏季涼爽，是健身休憩的好去處。",
+   "entrances": [
+    {
+     "lat": 23.882996,
+     "lon": 120.614022,
+     "ele": null,
+     "memo": "土地公旁(清水)"
+    },
+    {
+     "lat": 23.87886,
+     "lon": 120.613298,
+     "ele": null,
+     "memo": "自行車道交會處(清水)"
+    },
+    {
+     "lat": 23.877076,
+     "lon": 120.624726,
+     "ele": null,
+     "memo": "擎天崗口(清水)"
+    },
+    {
+     "lat": 23.878986,
+     "lon": 120.626269,
+     "ele": null,
+     "memo": "山頂口(十八彎)"
+    },
+    {
+     "lat": 23.882626,
+     "lon": 120.619987,
+     "ele": null,
+     "memo": "十八彎山腳口"
+    },
+    {
+     "lat": 23.884717,
+     "lon": 120.614546,
+     "ele": null,
+     "memo": "二棧坪(封閉中)"
+    },
+    {
+     "lat": 23.883904,
+     "lon": 120.615639,
+     "ele": null,
+     "memo": "停車場(清水)"
+    }
+   ]
+  },
+  {
+   "id": "070",
+   "name": "麒麟山森林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "竹山工作站:(049)2642003",
+   "location": "彰化縣田中鎮；南投縣名間鄉",
+   "county": "彰化縣",
+   "length_km": 1.2,
+   "length_text": "1.2公里",
+   "altitude_m": "200",
+   "pavement": "道路、自行車道、山徑、階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.862383,
+     "lon": 120.609361,
+     "ele": null,
+     "memo": "普興寺(停車場)"
+    },
+    {
+     "lat": 23.861917,
+     "lon": 120.610083,
+     "ele": null,
+     "memo": "自行車道交會口"
+    },
+    {
+     "lat": 23.862917,
+     "lon": 120.60975,
+     "ele": null,
+     "memo": "聯外道交會處"
+    },
+    {
+     "lat": 23.862944,
+     "lon": 120.610222,
+     "ele": null,
+     "memo": "自行車道交會口"
+    },
+    {
+     "lat": 23.861639,
+     "lon": 120.610333,
+     "ele": null,
+     "memo": "主步道口"
+    }
+   ]
+  },
+  {
+   "id": "072",
+   "name": "坑內坑森林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "竹山工作站:(049)2642003",
+   "location": "彰化縣二水鄉",
+   "county": "彰化縣",
+   "length_km": 2.11,
+   "length_text": "2.11公里",
+   "altitude_m": "380",
+   "pavement": "土路面、木棧道、木階梯、吊橋",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.832444,
+     "lon": 120.62975,
+     "ele": null,
+     "memo": "豐柏路交會處"
+    },
+    {
+     "lat": 23.833,
+     "lon": 120.62825,
+     "ele": null,
+     "memo": "產業道交會處"
+    }
+   ]
+  },
+  {
+   "id": "075",
+   "name": "澀水森林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "埔里工作站:049-2982155",
+   "location": "南投縣魚池鄉",
+   "county": "南投縣",
+   "length_km": 4.0,
+   "length_text": "4.0",
+   "altitude_m": "800",
+   "pavement": "木棧道、階梯、產業道路",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.924028,
+     "lon": 120.919056,
+     "ele": null,
+     "memo": "景觀橋-步道出入口處"
+    },
+    {
+     "lat": 23.926778,
+     "lon": 120.914694,
+     "ele": null,
+     "memo": "一號橋旁-步道出入口處"
+    }
+   ]
+  },
+  {
+   "id": "078",
+   "name": "龍過脈森林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "竹山工作站:(049)2642003",
+   "location": "雲林縣林內鄉",
+   "county": "雲林縣",
+   "length_km": 4.2,
+   "length_text": "4.2公里",
+   "altitude_m": "200",
+   "pavement": "土路面、木棧道、木階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "春",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.753944,
+     "lon": 120.615639,
+     "ele": null,
+     "memo": "林內濟公堂入口處"
+    },
+    {
+     "lat": 23.754306,
+     "lon": 120.624583,
+     "ele": null,
+     "memo": "產業道交會處"
+    },
+    {
+     "lat": 23.75125,
+     "lon": 120.633194,
+     "ele": null,
+     "memo": "產業道路交會處"
+    }
+   ]
+  },
+  {
+   "id": "079",
+   "name": "二崙自然步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "竹山工作站:(049)2642003",
+   "location": "雲林縣二崙鄉",
+   "county": "雲林縣",
+   "length_km": 4.0,
+   "length_text": "4公里",
+   "altitude_m": "30",
+   "pavement": "粉砂路面、木棧道、木階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.81575,
+     "lon": 120.394167,
+     "ele": null,
+     "memo": "市場旁"
+    }
+   ]
+  },
+  {
+   "id": "080",
+   "name": "塔山步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 3.5,
+   "length_text": "單程3.5公里",
+   "altitude_m": "2663",
+   "pavement": "枕木碎石步道、木棧道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.518092,
+     "lon": 120.814908,
+     "ele": 2252.0,
+     "memo": "位於阿里山遊樂區姊妹潭旁"
+    },
+    {
+     "lat": 23.535765,
+     "lon": 120.808508,
+     "ele": 2663.0,
+     "memo": "山頂"
+    }
+   ]
+  },
+  {
+   "id": "081",
+   "name": "特富野古道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉；南投縣信義鄉",
+   "county": "嘉義縣",
+   "length_km": 6.32,
+   "length_text": "6.32公里",
+   "altitude_m": "2282",
+   "pavement": "枕木碎石步道、山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.47109,
+     "lon": 120.793614,
+     "ele": 1775.0,
+     "memo": "位於特富野"
+    },
+    {
+     "lat": 23.484047,
+     "lon": 120.830189,
+     "ele": 2275.0,
+     "memo": "位於自忠"
+    }
+   ]
+  },
+  {
+   "id": "082",
+   "name": "嘉南雲峰步道",
+   "national": false,
+   "system": "雲嘉-大阿里山區域步道系統",
+   "sub_system": "草嶺、石壁子區域步道系統",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "雲林縣古坑鄉",
+   "county": "雲林縣",
+   "length_km": 4.0,
+   "length_text": "4.0公里",
+   "altitude_m": "1795",
+   "pavement": "枕木碎石步道、山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "步道沿途原始闊葉林密佈，牛樟巨木最具代表性，以其倒木築成之木棧道，為此步道特色之一。",
+   "entrances": [
+    {
+     "lat": 23.603662,
+     "lon": 120.724403,
+     "ele": 1751.0,
+     "memo": "石壁山三角點"
+    },
+    {
+     "lat": 23.610987,
+     "lon": 120.730571,
+     "ele": 1795.0,
+     "memo": "嘉南雲峰三角點"
+    },
+    {
+     "lat": 23.616571,
+     "lon": 120.727727,
+     "ele": 1500.0,
+     "memo": "北側入口"
+    },
+    {
+     "lat": 23.608659,
+     "lon": 120.721629,
+     "ele": 1440.0,
+     "memo": "南側入口"
+    },
+    {
+     "lat": 23.613769,
+     "lon": 120.720775,
+     "ele": 1225.0,
+     "memo": "中側入口"
+    }
+   ]
+  },
+  {
+   "id": "083",
+   "name": "瑞太古道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣梅山鄉",
+   "county": "嘉義縣",
+   "length_km": 5.2,
+   "length_text": "5.2公里",
+   "altitude_m": "1500",
+   "pavement": "山徑、枕木階梯",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.543155,
+     "lon": 120.683549,
+     "ele": 1123.0,
+     "memo": "位於茶場旁"
+    },
+    {
+     "lat": 23.538128,
+     "lon": 120.698272,
+     "ele": 1415.0,
+     "memo": "出入口"
+    }
+   ]
+  },
+  {
+   "id": "084",
+   "name": "四大天王山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣竹崎鄉",
+   "county": "嘉義縣",
+   "length_km": 3.9,
+   "length_text": "3.9公里",
+   "altitude_m": "1320",
+   "pavement": "山徑、石板階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.505586,
+     "lon": 120.660315,
+     "ele": 1194.0,
+     "memo": "位於水社寮火車站旁"
+    },
+    {
+     "lat": 23.511164,
+     "lon": 120.654886,
+     "ele": 1298.0,
+     "memo": "終點"
+    }
+   ]
+  },
+  {
+   "id": "085",
+   "name": "獨立山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣竹崎鄉",
+   "county": "嘉義縣",
+   "length_km": 3.5,
+   "length_text": "3.5公里",
+   "altitude_m": "816",
+   "pavement": "山徑、階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.532946,
+     "lon": 120.60258,
+     "ele": 555.0,
+     "memo": "位於樟腦寮火車站旁"
+    },
+    {
+     "lat": 23.542652,
+     "lon": 120.605685,
+     "ele": 873.0,
+     "memo": "位於廟旁"
+    }
+   ]
+  },
+  {
+   "id": "086",
+   "name": "獨立山-大巃頂步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣竹崎鄉",
+   "county": "嘉義縣",
+   "length_km": 1.6,
+   "length_text": "1.6公里",
+   "altitude_m": "1190",
+   "pavement": "枕木、山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "全年",
+   "special": "由獨立山步道延伸至大巃頂步道沿途多為闊葉次生林，山頂可觀賞日落及雲海。",
+   "entrances": [
+    {
+     "lat": 23.542652,
+     "lon": 120.605685,
+     "ele": 873.0,
+     "memo": "位於廟旁"
+    },
+    {
+     "lat": 23.542654,
+     "lon": 120.606341,
+     "ele": 860.0,
+     "memo": "終點"
+    }
+   ]
+  },
+  {
+   "id": "090",
+   "name": "石夢谷步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 4.8,
+   "length_text": "單程4.8公里",
+   "altitude_m": "1800",
+   "pavement": "枕木石板步道、木梯",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.572559,
+     "lon": 120.772559,
+     "ele": 984.0,
+     "memo": "位於吊橋旁"
+    },
+    {
+     "lat": 23.555853,
+     "lon": 120.778191,
+     "ele": 1697.0,
+     "memo": "石夢谷"
+    }
+   ]
+  },
+  {
+   "id": "092",
+   "name": "茶之道步道",
+   "national": false,
+   "system": "雲嘉-大阿里山區域步道系統",
+   "sub_system": "太和、瑞里子區域步道系統",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 1.9,
+   "length_text": "1.9公里",
+   "altitude_m": "1696",
+   "pavement": "枕木棧道、產業道路",
+   "difficulty": "1",
+   "tour": "一天",
+   "season": "全年",
+   "special": "主要以茶園風光為特色，沿途綠意盎然，可穿梭竹林與杉林間，感受阿里山的自然味；亦能與頂石棹步道串聯，展開另一段漫步之旅。",
+   "entrances": [
+    {
+     "lat": 23.485716,
+     "lon": 120.707163,
+     "ele": 1694.0,
+     "memo": "位於產業道路旁"
+    },
+    {
+     "lat": 23.477596,
+     "lon": 120.706221,
+     "ele": 1430.0,
+     "memo": "位於產業道路旁"
+    }
+   ]
+  },
+  {
+   "id": "093",
+   "name": "對高岳森林浴步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 1.7,
+   "length_text": "單程1.7公里",
+   "altitude_m": "2453",
+   "pavement": "山徑、木棧道",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "全年",
+   "special": "人工林、祝山線鐵路",
+   "entrances": [
+    {
+     "lat": 23.520852,
+     "lon": 120.820359,
+     "ele": 2376.0,
+     "memo": "位於阿里山遊樂區"
+    },
+    {
+     "lat": 23.522061,
+     "lon": 120.827536,
+     "ele": 2454.0,
+     "memo": "山頂"
+    }
+   ]
+  },
+  {
+   "id": "094",
+   "name": "阿里山國家森林遊樂區巨木群步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 1.1,
+   "length_text": "1.1公里",
+   "altitude_m": "2148",
+   "pavement": "木棧道",
+   "difficulty": "1",
+   "tour": "一天",
+   "season": "全年",
+   "special": "阿里山森林遊樂區內巨木群林下步道",
+   "entrances": [
+    {
+     "lat": 23.5171,
+     "lon": 120.808574,
+     "ele": 2202.0,
+     "memo": "巨木群棧道入口平台"
+    }
+   ]
+  },
+  {
+   "id": "095",
+   "name": "二萬坪步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 0.3,
+   "length_text": "0.3公里",
+   "altitude_m": "2036",
+   "pavement": "混凝土階梯、枕木步道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "二萬坪步道短短的約300公尺左右而已，單程約10到15分鐘左右就可以走完，走起來很輕鬆愜意，是一條簡單但是卻能夠近距離貼近原始森林、享受森林浴的健康步道。",
+   "entrances": [
+    {
+     "lat": 23.509293,
+     "lon": 120.790676,
+     "ele": 2000.0,
+     "memo": "位於青年活動中心旁"
+    },
+    {
+     "lat": 23.509159,
+     "lon": 120.791655,
+     "ele": 2000.0,
+     "memo": "位於青年活動中心旁"
+    }
+   ]
+  },
+  {
+   "id": "096",
+   "name": "十字路來吉古道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 0.7,
+   "length_text": "0.7公里",
+   "altitude_m": "1500",
+   "pavement": "山徑、石板階梯",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "全年",
+   "special": "十字路來吉古道前段約0.7公里為林務局整修的步道，沿途林木茂密，時可見竹林遍佈，後半段則為產業道路。",
+   "entrances": [
+    {
+     "lat": 23.4975,
+     "lon": 120.753889,
+     "ele": 1398.0,
+     "memo": "位於阿區14林班圖147號蔡瑞偉租地造林地旁"
+    },
+    {
+     "lat": 23.492787,
+     "lon": 120.75426,
+     "ele": 1524.0,
+     "memo": "位於十字路車站旁"
+    }
+   ]
+  },
+  {
+   "id": "098",
+   "name": "里佳-山美步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 1.2,
+   "length_text": "1.2公里",
+   "altitude_m": "1000",
+   "pavement": "木棧道、山徑",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "全年",
+   "special": "里佳-山美步道又名里(佳)美古道、鬼山古道，位於嘉義縣阿里山鄉，昔日步道全長原有5.6公里，連接里佳到山美兩處鄒族部落，是過去里佳、山美、新美部落在無公路之前唯一往來的路徑，但經歷多次風災地震後部分路段已崩毀中斷，目前僅可從里佳通行至里佳瀑布，現今步道約僅存1.2~2公里左右可行走。",
+   "entrances": [
+    {
+     "lat": 23.336429,
+     "lon": 120.707139,
+     "ele": 725.0,
+     "memo": "位於產業道路旁"
+    },
+    {
+     "lat": 23.332491,
+     "lon": 120.711431,
+     "ele": 726.0,
+     "memo": "步道崩塌終點"
+    }
+   ]
+  },
+  {
+   "id": "099",
+   "name": "奮瑞古道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣竹崎鄉",
+   "county": "嘉義縣",
+   "length_km": 6.5,
+   "length_text": "6.5公里",
+   "altitude_m": "1600",
+   "pavement": "山徑、石板步道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.504833,
+     "lon": 120.693148,
+     "ele": 1428.0,
+     "memo": "位於電力公司旁"
+    },
+    {
+     "lat": 23.543254,
+     "lon": 120.683382,
+     "ele": 1146.0,
+     "memo": "位於茶場旁"
+    }
+   ]
+  },
+  {
+   "id": "100",
+   "name": "奮起湖大凍山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣竹崎鄉",
+   "county": "嘉義縣",
+   "length_km": 3.6,
+   "length_text": "3.6公里",
+   "altitude_m": "1976",
+   "pavement": "山徑、石板步道、枕木碎石步道",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "全年",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.497822,
+     "lon": 120.719894,
+     "ele": 1976.0,
+     "memo": "山頂觀景平台三角點"
+    },
+    {
+     "lat": 23.500138,
+     "lon": 120.71235,
+     "ele": 1665.0,
+     "memo": "位於派出所旁"
+    },
+    {
+     "lat": 23.496334,
+     "lon": 120.716304,
+     "ele": 1770.0,
+     "memo": "頂湖石獅象入口"
+    },
+    {
+     "lat": 23.494776,
+     "lon": 120.723386,
+     "ele": 1880.0,
+     "memo": "頂湖產業道路入口"
+    }
+   ]
+  },
+  {
+   "id": "103",
+   "name": "土匪山步道",
+   "national": false,
+   "system": "雲嘉-大阿里山區域步道系統",
+   "sub_system": "奮起湖周邊子區域步道系統",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣番路鄉",
+   "county": "嘉義縣",
+   "length_km": null,
+   "length_text": "",
+   "altitude_m": "700",
+   "pavement": "枕木碎石步道、木棧道",
+   "difficulty": "1",
+   "tour": "",
+   "season": "全年",
+   "special": "土匪山步道為外腦寮部落通往觸口之路徑，又稱土匪山古道。途中設有涼亭、木椅，沿線建有木枕道，沿途原始森林密佈，山頂為茶園，整體環境優美。",
+   "entrances": [
+    {
+     "lat": 23.497822,
+     "lon": 120.719894,
+     "ele": 1976.0,
+     "memo": "山頂觀景平台三角點"
+    },
+    {
+     "lat": 23.429539,
+     "lon": 120.611814,
+     "ele": 356.0,
+     "memo": "終點"
+    }
+   ]
+  },
+  {
+   "id": "105",
+   "name": "關子嶺大凍山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市白河區",
+   "county": "臺南市",
+   "length_km": null,
+   "length_text": "",
+   "altitude_m": "1241",
+   "pavement": "枕木碎石步道、山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "全年",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.311323,
+     "lon": 120.522647,
+     "ele": 1220.0,
+     "memo": "三角點"
+    },
+    {
+     "lat": 23.318552,
+     "lon": 120.509666,
+     "ele": 474.0,
+     "memo": "土地公廟"
+    },
+    {
+     "lat": 23.311792,
+     "lon": 120.522567,
+     "ele": 1218.0,
+     "memo": "土地公廟"
+    }
+   ]
+  },
+  {
+   "id": "106",
+   "name": "關子嶺碧雲寺-水火同源登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市白河區",
+   "county": "臺南市",
+   "length_km": 1.3,
+   "length_text": "1.3公里",
+   "altitude_m": "500",
+   "pavement": "枕木步道、山徑",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "碧雲寺海拔高度約270公尺，下方的碧雲公園有許多奇特巨石景觀。從碧雲寺可步行至水火同源。",
+   "entrances": [
+    {
+     "lat": 23.325098,
+     "lon": 120.481294,
+     "ele": 391.0,
+     "memo": "位於廟旁"
+    },
+    {
+     "lat": 23.311323,
+     "lon": 120.522647,
+     "ele": 494.0,
+     "memo": "位於水火同源景點旁"
+    }
+   ]
+  },
+  {
+   "id": "107",
+   "name": "崁頂步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市白河區",
+   "county": "臺南市",
+   "length_km": 0.5,
+   "length_text": "0.5公里",
+   "altitude_m": "530",
+   "pavement": "枕木步道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.297239,
+     "lon": 120.503213,
+     "ele": 517.0,
+     "memo": "福安宮後方"
+    },
+    {
+     "lat": 23.297024,
+     "lon": 120.50382,
+     "ele": 530.0,
+     "memo": "福安宮後方"
+    }
+   ]
+  },
+  {
+   "id": "108",
+   "name": "雞籠山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市白河區",
+   "county": "臺南市",
+   "length_km": 1.6,
+   "length_text": "1.6公里",
+   "altitude_m": "889",
+   "pavement": "枕木、山徑、石板步道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "此登山步道屬於大眾化路線，沿途路標清楚且海拔落差不大，山頂上有一座涼亭，視野極佳，是歇腳休憩也能觀景的好地方。",
+   "entrances": [
+    {
+     "lat": 23.317577,
+     "lon": 120.515506,
+     "ele": 520.0,
+     "memo": "位於廟旁"
+    },
+    {
+     "lat": 23.317577,
+     "lon": 120.515506,
+     "ele": 520.0,
+     "memo": "位於廟旁"
+    }
+   ]
+  },
+  {
+   "id": "109",
+   "name": "崁頭山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市東山區",
+   "county": "臺南市",
+   "length_km": 3.2,
+   "length_text": "3.2 公里",
+   "altitude_m": "844",
+   "pavement": "山徑、石板步道",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.267352,
+     "lon": 120.50133,
+     "ele": 562.0,
+     "memo": "孚佑宮後方"
+    },
+    {
+     "lat": 23.265944,
+     "lon": 120.504492,
+     "ele": 836.0,
+     "memo": "孚佑宮後方"
+    }
+   ]
+  },
+  {
+   "id": "114",
+   "name": "鈺鼎步道",
+   "national": false,
+   "system": "其他",
+   "sub_system": "其他",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市南化區",
+   "county": "臺南市",
+   "length_km": 1.6,
+   "length_text": "1.6公里",
+   "altitude_m": "430",
+   "pavement": "石階、原木棧道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "步道擁有林相豐富的原始自然生態，沿途兩旁滿是山芙蓉、柚木等植物遍佈，林木幽深蓊鬱，動物資源亦相當豐富，蟲鳴鳥唧不絕於耳。其山頂可遠眺南化水庫、關山村、玉山村、淨水場及月世界與左鎮、南化，視野良好。",
+   "entrances": [
+    {
+     "lat": 23.084732,
+     "lon": 120.509981,
+     "ele": 753.0,
+     "memo": "步道入口"
+    },
+    {
+     "lat": 23.095062,
+     "lon": 120.515381,
+     "ele": 430.0,
+     "memo": "步道終點景觀涼亭"
+    }
+   ]
+  },
+  {
+   "id": "119",
+   "name": "北大武山步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "80潮州工作站:(087882647)877882647",
+   "location": "屏東縣泰武鄉",
+   "county": "屏東縣",
+   "length_km": 9.0,
+   "length_text": "9公里",
+   "altitude_m": "3092",
+   "pavement": "山徑、階梯",
+   "difficulty": "5",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "台灣鐵杉純林、雲海、成年禮、大武遺址",
+   "entrances": [
+    {
+     "lat": 22.624337,
+     "lon": 120.714575,
+     "ele": 1500.0,
+     "memo": "舊登山口（屏東事業區第32林班）"
+    },
+    {
+     "lat": 22.627024,
+     "lon": 120.761343,
+     "ele": 3092.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.627024,
+     "lon": 120.761343,
+     "ele": 3092.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "120",
+   "name": "六龜警備道：藤枝段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "六龜工作站:(07)6893118",
+   "location": "高雄市桃源區",
+   "county": "高雄市",
+   "length_km": 1.0,
+   "length_text": "1公里",
+   "altitude_m": "1800",
+   "pavement": "山徑、階梯",
+   "difficulty": "3",
+   "tour": "自東藤枝山三角點往下走，經藤枝步道群（西施花步道2.6K-2.5k）接六龜警備道後再接到西施花步道下段（1.6K））",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.075648,
+     "lon": 120.766318,
+     "ele": 1650.0,
+     "memo": "東藤枝山瞭望台"
+    },
+    {
+     "lat": 23.081739,
+     "lon": 120.769284,
+     "ele": 1600.0,
+     "memo": "府中分遣所遺址"
+    }
+   ]
+  },
+  {
+   "id": "122",
+   "name": "浸水營古道：西段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "潮州工作站:(08)7882647",
+   "location": "屏東縣春日鄉",
+   "county": "屏東縣",
+   "length_km": 2.7,
+   "length_text": "2.7公里",
+   "altitude_m": "1400",
+   "pavement": "",
+   "difficulty": "3",
+   "tour": "半天",
+   "season": "",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.40772,
+     "lon": 120.756601,
+     "ele": 1450.0,
+     "memo": "大漢林道約23.5k"
+    },
+    {
+     "lat": 22.407294,
+     "lon": 120.773687,
+     "ele": 1430.0,
+     "memo": "州廳界"
+    }
+   ]
+  },
+  {
+   "id": "125",
+   "name": "美濃雙溪樹木園步道",
+   "national": false,
+   "system": "高雄區域步道系統",
+   "sub_system": "旗山、美濃子區域步道系統",
+   "admin": "屏東分署",
+   "phone": "旗山工作站:(07)6612031",
+   "location": "高雄市美濃區",
+   "county": "高雄市",
+   "length_km": 1.5,
+   "length_text": "單程1.5公里",
+   "altitude_m": "200",
+   "pavement": "山徑",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "熱帶雨林林相、熱帶植物樹種、低海拔鳥類",
+   "entrances": [
+    {
+     "lat": 22.933315,
+     "lon": 120.59191,
+     "ele": 100.0,
+     "memo": "雙溪樹木園入口"
+    }
+   ]
+  },
+  {
+   "id": "127",
+   "name": "美濃靈山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "旗山工作站:(07)6612031",
+   "location": "高雄市美濃區",
+   "county": "高雄市",
+   "length_km": 1.3,
+   "length_text": "單程1.3公里",
+   "altitude_m": "476",
+   "pavement": "水泥鋪面及泥土路",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "",
+   "special": "靈山步道位於林務局轄下旗山事業區44林班內的規劃步道，位於旗山區、美濃區、杉林區交界處，最高點476公尺，步道長約1公里，爬升高度約為287公尺，靈山步道入口位於雷音寺旁，通常登山健行的遊客會將車子停在登山口，或停在山下的的福德祠，於靈山可遠眺美濃平原，另外山上福德祠後山徑可走到三角點，沿途林相優美，竹木錯落，行走來相當愜意。",
+   "entrances": [
+    {
+     "lat": 22.909345,
+     "lon": 120.519962,
+     "ele": 130.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.909167,
+     "lon": 120.514738,
+     "ele": 390.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.909167,
+     "lon": 120.514738,
+     "ele": 390.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "130",
+   "name": "六義山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "旗山工作站:(07)6612031",
+   "location": "高雄市甲仙區",
+   "county": "高雄市",
+   "length_km": 4.35,
+   "length_text": "4.35",
+   "altitude_m": "784",
+   "pavement": "階梯、產業道路、山徑",
+   "difficulty": "1",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "夕照、冬季賞梅",
+   "entrances": [
+    {
+     "lat": 23.068283,
+     "lon": 120.554066,
+     "ele": 334.0,
+     "memo": "臺20線-紫霞入口往北約200公尺"
+    },
+    {
+     "lat": 23.076137,
+     "lon": 120.559604,
+     "ele": 650.0,
+     "memo": "百葉入口"
+    },
+    {
+     "lat": 23.078692,
+     "lon": 120.562787,
+     "ele": 680.0,
+     "memo": "公館入口"
+    },
+    {
+     "lat": 23.094054,
+     "lon": 120.576374,
+     "ele": 660.0,
+     "memo": "甲仙區四德福德宮"
+    }
+   ]
+  },
+  {
+   "id": "131",
+   "name": "尾寮山登山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "潮州工作站:(08)7882647",
+   "location": "屏東縣高樹鄉、三地門鄉；高雄市茂林區",
+   "county": "屏東縣",
+   "length_km": 9.3,
+   "length_text": "單程9.3公里",
+   "altitude_m": "1430",
+   "pavement": "產業道路、山徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "黃毛榕、大津瀑布、荖濃溪賞景",
+   "entrances": [
+    {
+     "lat": 22.86052,
+     "lon": 120.64128,
+     "ele": 100.0,
+     "memo": "大津瀑布,慈津寶宮"
+    },
+    {
+     "lat": 22.874118,
+     "lon": 120.648203,
+     "ele": 350.0,
+     "memo": "主線西側約2k"
+    },
+    {
+     "lat": 22.862498,
+     "lon": 120.683871,
+     "ele": 780.0,
+     "memo": "東側登山口(沙溪林道23.5k"
+    }
+   ]
+  },
+  {
+   "id": "132",
+   "name": "筏灣泰武步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "潮州工作站:(08)7882647",
+   "location": "屏東縣瑪家鄉、泰武鄉",
+   "county": "屏東縣",
+   "length_km": null,
+   "length_text": "",
+   "altitude_m": "1450",
+   "pavement": "山徑",
+   "difficulty": "4",
+   "tour": "一至二天,大部分路段路跡不明,部分為危崖，    自莫拉克風災後,因工程難以修復,暫停開放迄今",
+   "season": "冬季及春季較佳",
+   "special": "臺灣杉造林地、闊葉林，懷舊步道",
+   "entrances": [
+    {
+     "lat": 22.654925,
+     "lon": 120.699206,
+     "ele": 1200.0,
+     "memo": "筏灣入口"
+    },
+    {
+     "lat": 22.624337,
+     "lon": 120.714575,
+     "ele": 1450.0,
+     "memo": "北大武山步道舊登山口"
+    },
+    {
+     "lat": 22.62513,
+     "lon": 120.713406,
+     "ele": 1450.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.647176,
+     "lon": 120.704078,
+     "ele": 1210.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "133",
+   "name": "里龍山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "潮州工作站:(08)7882647",
+   "location": "屏東縣獅子鄉",
+   "county": "屏東縣",
+   "length_km": 4.07,
+   "length_text": "4.07公里",
+   "altitude_m": "1050",
+   "pavement": "山徑、階梯",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "春",
+   "special": "海天一色美景、厚層砂岩景觀",
+   "entrances": [
+    {
+     "lat": 22.163869,
+     "lon": 120.732831,
+     "ele": 1062.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.163869,
+     "lon": 120.732831,
+     "ele": 1062.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.178887,
+     "lon": 120.710819,
+     "ele": 350.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "136",
+   "name": "石門山步道",
+   "national": false,
+   "system": "屏東區域步道系統",
+   "sub_system": "牡丹、雙流子區域步道系統",
+   "admin": "屏東分署",
+   "phone": "恆春工作站(08)8892031",
+   "location": "屏東縣牡丹鄉",
+   "county": "屏東縣",
+   "length_km": 1.05,
+   "length_text": "1.05公里",
+   "altitude_m": "384",
+   "pavement": "山徑、碎石路、木階梯",
+   "difficulty": "3",
+   "tour": "半天",
+   "season": "春",
+   "special": "白榕谷、石門古戰場、牡丹社事件",
+   "entrances": [
+    {
+     "lat": 22.112506,
+     "lon": 120.761627,
+     "ele": 80.0,
+     "memo": "屏199縣道29.5k"
+    },
+    {
+     "lat": 22.112603,
+     "lon": 120.75427,
+     "ele": 384.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.112603,
+     "lon": 120.75427,
+     "ele": 384.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "137",
+   "name": "高士佛步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "恆春工作站(08)8892031",
+   "location": "屏東縣牡丹鄉",
+   "county": "屏東縣",
+   "length_km": 2.5,
+   "length_text": "單程2.5公里",
+   "altitude_m": "514",
+   "pavement": "山徑、碎石路",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "春",
+   "special": "大頭茶林、大武蜘蛛抱蛋、小金石榴",
+   "entrances": [
+    {
+     "lat": 22.133004,
+     "lon": 120.814077,
+     "ele": 514.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.133004,
+     "lon": 120.814077,
+     "ele": 514.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.131681,
+     "lon": 120.795912,
+     "ele": 210.0,
+     "memo": "屏199縣道22.8k"
+    }
+   ]
+  },
+  {
+   "id": "139",
+   "name": "嘉明湖國家步道",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "關山工作站:(089)811020",
+   "location": "臺東縣海端鄉",
+   "county": "臺東縣",
+   "length_km": 13.0,
+   "length_text": "13公里",
+   "altitude_m": "3603",
+   "pavement": "土徑、草坡、碎石路、冬季路面偶有結冰",
+   "difficulty": "3",
+   "tour": "一天以上",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.28429,
+     "lon": 120.992502,
+     "ele": 3602.0,
+     "memo": "向陽山"
+    },
+    {
+     "lat": 23.29712,
+     "lon": 121.028655,
+     "ele": 3496.0,
+     "memo": "三叉山"
+    },
+    {
+     "lat": 23.248601,
+     "lon": 120.985331,
+     "ele": 2365.0,
+     "memo": "台20線154.5K向陽國家森林遊樂區大門口"
+    }
+   ]
+  },
+  {
+   "id": "140",
+   "name": "都蘭山步道",
+   "national": false,
+   "system": "東部區域步道系統",
+   "sub_system": "關山、鹿野、卑南及台東子區域步道系統",
+   "admin": "臺東分署",
+   "phone": "成功工作站:(089)851027",
+   "location": "臺東縣東河鄉",
+   "county": "臺東縣",
+   "length_km": 3.8,
+   "length_text": "3.8公里",
+   "altitude_m": "1190",
+   "pavement": "緩坡、階梯、陡坡",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.89513,
+     "lon": 121.188291,
+     "ele": 1190.0,
+     "memo": "都蘭山"
+    },
+    {
+     "lat": 22.872636,
+     "lon": 121.17942,
+     "ele": 586.0,
+     "memo": "台11線151.5K，至登山口約4K"
+    }
+   ]
+  },
+  {
+   "id": "141",
+   "name": "麻荖漏步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "成功工作站:(089)851027",
+   "location": "臺東縣成功鎮",
+   "county": "臺東縣",
+   "length_km": 1.2,
+   "length_text": "1.2 公里",
+   "altitude_m": "550",
+   "pavement": "枕木階梯、土徑、木棧橋、木爬梯、溪床步道",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.129883,
+     "lon": 121.34749,
+     "ele": 378.0,
+     "memo": "成功鎮三民國小斜對面路口，至登山口約5.4K"
+    }
+   ]
+  },
+  {
+   "id": "147",
+   "name": "鯉魚山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "知本工作站:(089)512214",
+   "location": "臺東縣臺東市",
+   "county": "臺東縣",
+   "length_km": 1.7,
+   "length_text": "1.7公里",
+   "altitude_m": "80",
+   "pavement": "階梯及枕木步道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.755733,
+     "lon": 121.140444,
+     "ele": 27.0,
+     "memo": "正氣北路109巷"
+    },
+    {
+     "lat": 22.751621,
+     "lon": 121.144442,
+     "ele": 12.0,
+     "memo": "桂林北路(台東縣政府社會處)"
+    },
+    {
+     "lat": 22.753472,
+     "lon": 121.144288,
+     "ele": 11.0,
+     "memo": "台東市博愛路、桂林北路口"
+    }
+   ]
+  },
+  {
+   "id": "150",
+   "name": "大武觀海步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "大武工作站:(089)791016",
+   "location": "臺東縣大武鄉",
+   "county": "臺東縣",
+   "length_km": 1.1,
+   "length_text": "1.1公里",
+   "altitude_m": "40",
+   "pavement": "枕木階梯步道、土徑步道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.355673,
+     "lon": 120.902439,
+     "ele": 37.0,
+     "memo": "大武工作站南側"
+    },
+    {
+     "lat": 22.356965,
+     "lon": 120.903594,
+     "ele": 22.0,
+     "memo": "大武工作站北側"
+    }
+   ]
+  },
+  {
+   "id": "152",
+   "name": "月眉山步道",
+   "national": true,
+   "system": "海岸山脈國家步道系統",
+   "sub_system": "",
+   "admin": "花蓮分署",
+   "phone": "南華工作站:(03)8527526",
+   "location": "花蓮縣壽豐鄉",
+   "county": "花蓮縣",
+   "length_km": 3.0,
+   "length_text": "3公里",
+   "altitude_m": "614",
+   "pavement": "自然土石山徑，陡坡設有枕木階梯",
+   "difficulty": "1",
+   "tour": "3~4小時",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.812792,
+     "lon": 121.541716,
+     "ele": null,
+     "memo": "台11丙線經米棧大橋至193縣道，左轉約100公尺右轉花38-1號道路7.5K處，抵南側步道口"
+    },
+    {
+     "lat": 23.843412,
+     "lon": 121.556744,
+     "ele": 614.0,
+     "memo": "台11線往海岸山脈嶺頂產業道路續行，抵北側步道口"
+    }
+   ]
+  },
+  {
+   "id": "153",
+   "name": "安通越嶺道：西段",
+   "national": true,
+   "system": "海岸山脈國家步道系統",
+   "sub_system": "",
+   "admin": "花蓮分署",
+   "phone": "玉里工作站:(03)8885450",
+   "location": "花蓮縣玉里鎮",
+   "county": "花蓮縣",
+   "length_km": 2.065,
+   "length_text": "2.065公里",
+   "altitude_m": "910",
+   "pavement": "自然土石路面，陡坡處設有木階梯",
+   "difficulty": "1",
+   "tour": "2~3小時",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.278847,
+     "lon": 121.348198,
+     "ele": null,
+     "memo": "台30線富祥橋旁"
+    },
+    {
+     "lat": 23.28469,
+     "lon": 121.371674,
+     "ele": null,
+     "memo": "台9線297k+850處轉台30線22.5k處"
+    }
+   ]
+  },
+  {
+   "id": "154",
+   "name": "八通關越道：鹿鳴吊橋段",
+   "national": true,
+   "system": "玉山橫斷國家步道系統",
+   "sub_system": "",
+   "admin": "花蓮分署",
+   "phone": "玉里工作站:(03)8885450",
+   "location": "花蓮縣卓溪鄉",
+   "county": "花蓮縣",
+   "length_km": 2.7,
+   "length_text": "2.7公里",
+   "altitude_m": "320",
+   "pavement": "自然土石路面",
+   "difficulty": "1",
+   "tour": "2~3小時",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.320726,
+     "lon": 121.250614,
+     "ele": null,
+     "memo": "台9線303-304K間轉縣道75號，往長良方向轉台30線2.5K處下坡步行500公尺，抵西側步道口"
+    },
+    {
+     "lat": 23.306979,
+     "lon": 121.263817,
+     "ele": null,
+     "memo": "台9線303-304K間轉縣道75號，往長良方向轉台30線經卓樂國小後方產業道路，車行約2.5K抵東側步道口"
+    }
+   ]
+  },
+  {
+   "id": "155",
+   "name": "佐倉步道",
+   "national": false,
+   "system": "東部區域步道系統",
+   "sub_system": "花蓮市、吉安及壽豐子區域步道系統",
+   "admin": "花蓮分署",
+   "phone": "新城工作站:(03)8611002",
+   "location": "花蓮縣秀林鄉",
+   "county": "花蓮縣",
+   "length_km": 3.95,
+   "length_text": "3.95 公里",
+   "altitude_m": "490",
+   "pavement": "水泥鋪面，少部分為碎石級配",
+   "difficulty": "1",
+   "tour": "3~4小時",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.018617,
+     "lon": 121.576468,
+     "ele": 484.0,
+     "memo": "自台9線進入花蓮市，經國福大橋於路底右彎，依標示可達入口"
+    }
+   ]
+  },
+  {
+   "id": "156",
+   "name": "鯉魚山步道群",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "花蓮分署",
+   "phone": "南華工作站:(03)8527526",
+   "location": "花蓮縣壽豐鄉",
+   "county": "花蓮縣",
+   "length_km": 10.04,
+   "length_text": "10.04公里",
+   "altitude_m": "601",
+   "pavement": "自然土石山徑、枕木、棧道、石板及塊石",
+   "difficulty": "1",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.922263,
+     "lon": 121.507949,
+     "ele": null,
+     "memo": "登山起點，由台9線接台9丙線，達鯉魚潭山邊，約670公尺抵步道口。"
+    },
+    {
+     "lat": 23.922324,
+     "lon": 121.508706,
+     "ele": null,
+     "memo": "野餐觀景起點，由台9線接台9丙線，達鯉魚潭山邊，約670公尺抵步道口。"
+    },
+    {
+     "lat": 23.921636,
+     "lon": 121.509273,
+     "ele": null,
+     "memo": "野趣起點，由台9線接台9丙線，達鯉魚潭山邊，約670公尺抵步道口。"
+    },
+    {
+     "lat": 23.922379,
+     "lon": 121.51123,
+     "ele": null,
+     "memo": "賞鳥起點，由台9線接台9丙線，達鯉魚潭山邊，約670公尺抵步道口。"
+    },
+    {
+     "lat": 23.928119,
+     "lon": 121.514661,
+     "ele": null,
+     "memo": "健身起點，由台9線接台9丙線，達鯉魚潭山邊，約670公尺抵步道口。"
+    },
+    {
+     "lat": 23.93099,
+     "lon": 121.525498,
+     "ele": null,
+     "memo": "遠眺起點，台九線志學登山口。"
+    }
+   ]
+  },
+  {
+   "id": "159",
+   "name": "虎頭山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "花蓮分署",
+   "phone": "玉里工作站:(03)8885450",
+   "location": "花蓮縣瑞穗鄉",
+   "county": "花蓮縣",
+   "length_km": 1.985,
+   "length_text": "1.985公里",
+   "altitude_m": "380",
+   "pavement": "自然土石山徑，碎石級配，木、石階梯",
+   "difficulty": "1",
+   "tour": "2~2.5小時",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 23.49532,
+     "lon": 121.347413,
+     "ele": null,
+     "memo": "過溫泉路三段163號後右轉抵入口2"
+    },
+    {
+     "lat": 23.494843,
+     "lon": 121.350839,
+     "ele": null,
+     "memo": "台9線南下，約270.5K處右轉進溫泉路一段，向西行至祥北路二段右轉續行，抵步道入口"
+    },
+    {
+     "lat": 23.495649,
+     "lon": 121.345789,
+     "ele": null,
+     "memo": "沿溫泉路三段右側見射箭場進入抵入口3"
+    }
+   ]
+  },
+  {
+   "id": "164",
+   "name": "九九峰森林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "南投分署",
+   "phone": "台中工作站:(04)22814026",
+   "location": "南投縣草屯鎮",
+   "county": "南投縣",
+   "length_km": 1.92,
+   "length_text": "1.92 公里",
+   "altitude_m": "485",
+   "pavement": "石礫.棧道.產業道路",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "秋冬季",
+   "special": "可及性高。九二一大地震時，九九峰產生嚴重崩坍，一夜間造成山峰光禿景象，回歸成演替初期之裸露地；沿途可飽覽九九峰自然保留區景觀，為中部踏青賞景的良好據點。",
+   "entrances": [
+    {
+     "lat": 23.994306,
+     "lon": 120.771556,
+     "ele": null,
+     "memo": "南入口座標"
+    },
+    {
+     "lat": 24.000361,
+     "lon": 120.772389,
+     "ele": null,
+     "memo": "北入口座標"
+    }
+   ]
+  },
+  {
+   "id": "165",
+   "name": "檜木原始林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "宜蘭分署",
+   "phone": "森林育樂科:(03)9545114",
+   "location": "宜蘭縣南澳鄉",
+   "county": "宜蘭縣",
+   "length_km": 0.6,
+   "length_text": "0.6公里",
+   "altitude_m": "2000",
+   "pavement": "木棧道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "原始檜木林",
+   "entrances": [
+    {
+     "lat": 24.495388,
+     "lon": 121.533255,
+     "ele": 2004.0,
+     "memo": ""
+    },
+    {
+     "lat": 24.493829,
+     "lon": 121.534896,
+     "ele": 1948.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "170",
+   "name": "浸水營國家步道東段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "大武工作站:(089)791016",
+   "location": "臺東縣達仁鄉",
+   "county": "臺東縣",
+   "length_km": 13.2,
+   "length_text": "13.2公里",
+   "altitude_m": "1450",
+   "pavement": "土徑",
+   "difficulty": "2",
+   "tour": "一天",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.4179,
+     "lon": 120.789328,
+     "ele": 1631.0,
+     "memo": "姑子崙山"
+    },
+    {
+     "lat": 22.407793,
+     "lon": 120.756669,
+     "ele": 1426.0,
+     "memo": ""
+    },
+    {
+     "lat": 22.367969,
+     "lon": 120.849694,
+     "ele": 724.0,
+     "memo": ""
+    }
+   ]
+  },
+  {
+   "id": "174",
+   "name": "鎮南宮步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市六甲區",
+   "county": "臺南市",
+   "length_km": 0.99,
+   "length_text": "0.99公里",
+   "altitude_m": "105",
+   "pavement": "枕木步道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "四季皆宜",
+   "special": "步道為低海拔天然闊葉林林相，其鳥類資源相當薈萃，沿途蜜源植物更吸引許多蝶類、蜜蜂，生物資源豐富。",
+   "entrances": [
+    {
+     "lat": 23.220243,
+     "lon": 120.36633,
+     "ele": 69.0,
+     "memo": "位於廟旁"
+    },
+    {
+     "lat": 23.222791,
+     "lon": 120.371203,
+     "ele": 92.0,
+     "memo": "終點"
+    }
+   ]
+  },
+  {
+   "id": "178",
+   "name": "福山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 2.1,
+   "length_text": "2.1公里",
+   "altitude_m": "1360",
+   "pavement": "泥土、石板步道",
+   "difficulty": "1",
+   "tour": "一天",
+   "season": "全年",
+   "special": "福山古道的前段又稱達那巴娃那古道，步道大致與柏油路平行，沿途可遠眺曾文溪谷、特富野聚落；後段生態資源相當豐富，沿線原生種金氏杜鵑、箭竹、水杉林和孟宗竹林等植物資源豐富且鳥況極佳，以中低海拔鳥類如五色鳥、藪鳥、山紅頭、冠羽畫眉、白耳畫眉等為主。",
+   "entrances": [
+    {
+     "lat": 23.456519,
+     "lon": 120.72049,
+     "ele": 1279.0,
+     "memo": "位於產業道路旁"
+    },
+    {
+     "lat": 23.458303,
+     "lon": 120.723374,
+     "ele": 1367.0,
+     "memo": "位於產業道路旁"
+    }
+   ]
+  },
+  {
+   "id": "179",
+   "name": "里美避難步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": 1.6,
+   "length_text": "1.6公里",
+   "altitude_m": "980",
+   "pavement": "枕木碎步道、木棧道",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "全年",
+   "special": "里美避難步道原為早期里佳通往山美之舊有古道，因公路開通，致步道逐漸荒廢，整建後可恢復舊有古道，呈現早期原住民之生活特色及串連兩村之風景據點，提供完整之旅遊動線。",
+   "entrances": [
+    {
+     "lat": 23.382834,
+     "lon": 120.68351,
+     "ele": 740.0,
+     "memo": "位於山美村吊橋旁"
+    },
+    {
+     "lat": 23.383657,
+     "lon": 120.692978,
+     "ele": 1020.0,
+     "memo": "位於里佳村內產業道路旁"
+    }
+   ]
+  },
+  {
+   "id": "180",
+   "name": "龍麟山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市南化區；高雄市內門區",
+   "county": "臺南市",
+   "length_km": 2.3,
+   "length_text": "2.3公里",
+   "altitude_m": "530",
+   "pavement": "枕木碎石步道、木棧道",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "全年",
+   "special": "龍麟山又稱桶頭山，早期稱作「王爺崙」。步道位於臺南市南化區及高雄市內門區交界，是烏山稜脈最南端的山頭，視野相當好，沿途景色優美，行至稜線高峰時，奇石分佈如龍麟，故名龍麟山。",
+   "entrances": [
+    {
+     "lat": 23.084741,
+     "lon": 120.509971,
+     "ele": 183.0,
+     "memo": "位於產業道路旁"
+    }
+   ]
+  },
+  {
+   "id": "198",
+   "name": "奮起湖肖楠母樹林步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣竹崎鄉",
+   "county": "嘉義縣",
+   "length_km": 0.1,
+   "length_text": "0.1公里",
+   "altitude_m": "1350",
+   "pavement": "木棧道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "肖楠母樹林步道位於奮起湖老街旁，區內主要為百年肖楠木組成，蓊鬱茂盛且環境清靜幽雅。",
+   "entrances": [
+    {
+     "lat": 23.504033,
+     "lon": 120.695382,
+     "ele": 1386.0,
+     "memo": "位於奮起湖老街旁"
+    },
+    {
+     "lat": 23.504178,
+     "lon": 120.695382,
+     "ele": 1386.0,
+     "memo": "位於奮起湖老街旁"
+    }
+   ]
+  },
+  {
+   "id": "200",
+   "name": "水山療癒步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "嘉義縣阿里山鄉",
+   "county": "嘉義縣",
+   "length_km": null,
+   "length_text": "",
+   "altitude_m": "2317",
+   "pavement": "碎石鋪面、木棧道、石板階梯、鐵道",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "全年",
+   "special": "位於阿里山森林遊樂區內，係利用舊有水山線鐵路稍加整理而成，沿途林木茂密，終點為水山巨木。",
+   "entrances": [
+    {
+     "lat": 23.512896,
+     "lon": 120.812135,
+     "ele": 2270.0,
+     "memo": "位於阿里山遊樂區"
+    },
+    {
+     "lat": 23.504893,
+     "lon": 120.803324,
+     "ele": 2313.0,
+     "memo": "水山巨木"
+    }
+   ]
+  },
+  {
+   "id": "201",
+   "name": "安通越嶺古道東段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "成功工作站:(089)851027",
+   "location": "臺東縣長濱鄉",
+   "county": "臺東縣",
+   "length_km": 4.04,
+   "length_text": "東段4.04公里，西段2.06公里。",
+   "altitude_m": "892",
+   "pavement": "土徑",
+   "difficulty": "3",
+   "tour": "一天",
+   "season": "",
+   "special": "",
+   "entrances": []
+  },
+  {
+   "id": "207",
+   "name": "浸水營步道：前段",
+   "national": true,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "屏東分署",
+   "phone": "潮州工作站:(08)7882647",
+   "location": "屏東縣春日鄉",
+   "county": "屏東縣",
+   "length_km": 2.7,
+   "length_text": "2.7公里",
+   "altitude_m": "72",
+   "pavement": "土石路面",
+   "difficulty": "2",
+   "tour": "半天",
+   "season": "春",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.410709,
+     "lon": 120.631801,
+     "ele": 50.0,
+     "memo": "新開苗圃旁"
+    },
+    {
+     "lat": 22.408614,
+     "lon": 120.648493,
+     "ele": 250.0,
+     "memo": "大漢林道5k"
+    }
+   ]
+  },
+  {
+   "id": "208",
+   "name": "綠島阿眉山步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "知本工作站:(089)512214",
+   "location": "臺東縣綠島鄉",
+   "county": "臺東縣",
+   "length_km": 0.94,
+   "length_text": "單程0.94公里",
+   "altitude_m": "277",
+   "pavement": "土徑",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.656005,
+     "lon": 121.486119,
+     "ele": 169.0,
+     "memo": "東管處綠島遊客中心旁叉路"
+    }
+   ]
+  },
+  {
+   "id": "209",
+   "name": "綠島觀海步道",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "臺東分署",
+   "phone": "知本工作站:(089)512214",
+   "location": "臺東縣綠島鄉",
+   "county": "臺東縣",
+   "length_km": 0.22,
+   "length_text": "單程0.22公里",
+   "altitude_m": "70",
+   "pavement": "木棧階梯",
+   "difficulty": "1",
+   "tour": "半天",
+   "season": "",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 22.644647,
+     "lon": 121.499769,
+     "ele": 15.0,
+     "memo": "環島公路約11.5K"
+    }
+   ]
+  },
+  {
+   "id": "212",
+   "name": "撒固兒步道",
+   "national": false,
+   "system": "東部區域步道系統",
+   "sub_system": "花蓮市、吉安及壽豐子區域步道系統",
+   "admin": "花蓮分署",
+   "phone": "新城工作站:(03)8611002",
+   "location": "花蓮縣花蓮市",
+   "county": "花蓮縣",
+   "length_km": 1.35,
+   "length_text": "1.35公里",
+   "altitude_m": "140",
+   "pavement": "自然土石路面，陡坡架設階梯及棧道",
+   "difficulty": "1",
+   "tour": "1~1.5小時",
+   "season": "四季皆宜",
+   "special": "",
+   "entrances": [
+    {
+     "lat": 24.018662,
+     "lon": 121.576596,
+     "ele": 163.0,
+     "memo": "自台9線進入花蓮市，經國福大橋於路底右彎，依標示可達入口"
+    }
+   ]
+  },
+  {
+   "id": "214",
+   "name": "烏山嶺水利古道-西段",
+   "national": false,
+   "system": "中央山脈脊樑國家步道系統",
+   "sub_system": "",
+   "admin": "嘉義分署",
+   "phone": "森林育樂科:(05)2787006",
+   "location": "臺南市楠西區",
+   "county": "臺南市",
+   "length_km": 4.2,
+   "length_text": "步道總長4.2公里，西段2.99公里由林業保育署嘉義分署管轄，東段1.21公里由農田水利署嘉南管理處管轄",
+   "altitude_m": "523",
+   "pavement": "",
+   "difficulty": "1",
+   "tour": "",
+   "season": "全年適宜",
+   "special": "",
+   "entrances": []
+  }
+ ]
+}

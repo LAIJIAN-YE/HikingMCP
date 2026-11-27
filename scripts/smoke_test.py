@@ -52,6 +52,10 @@ async def main() -> None:
         nid = int(news["news"][0]["url"].split("id=")[1])
         show("get_news_detail", await s.call_tool("get_news_detail", {"news_id": nid}))
         show("get_permit_guide", await s.call_tool("get_permit_guide", {}))
+        r = show("search_small_baiyue 大屯山", await s.call_tool("search_small_baiyue", {"keyword": "大屯山"}))
+        assert r["total_matches"] == 1
+        r = show("search_popular_trails 宜蘭", await s.call_tool("search_popular_trails", {"county": "宜蘭", "max_level": 2, "limit": 3}))
+        assert r["total_matches"] > 0
         r = show("list_national_parks", await s.call_tool("list_national_parks", {}))
         assert len(r["national_parks"]) >= 6
         show("list_cabins 林業署", await s.call_tool("list_cabins", {"park": "林業署"}))

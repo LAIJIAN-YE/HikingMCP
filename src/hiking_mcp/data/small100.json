@@ -1,0 +1,806 @@
+{
+ "source": "維基百科「台灣小百岳」（CC BY-SA 4.0），引用教育部體育署 i 運動資訊平台官方清單",
+ "built_at": "2026-11-27",
+ "peaks": [
+  {
+   "no": 1,
+   "name": "大屯山",
+   "alias": "",
+   "height_m": 1092,
+   "district": "台北市、新北市",
+   "note": ""
+  },
+  {
+   "no": 2,
+   "name": "七星山",
+   "alias": "",
+   "height_m": 1120,
+   "district": "台北市",
+   "note": "五嶽之北嶽"
+  },
+  {
+   "no": 3,
+   "name": "大武崙山",
+   "alias": "",
+   "height_m": 231,
+   "district": "基隆市",
+   "note": ""
+  },
+  {
+   "no": 4,
+   "name": "槓子寮山",
+   "alias": "",
+   "height_m": 163,
+   "district": "基隆市",
+   "note": ""
+  },
+  {
+   "no": 5,
+   "name": "觀音山",
+   "alias": "",
+   "height_m": 616,
+   "district": "新北市",
+   "note": ""
+  },
+  {
+   "no": 6,
+   "name": "基隆山",
+   "alias": "",
+   "height_m": 588,
+   "district": "新北市",
+   "note": ""
+  },
+  {
+   "no": 7,
+   "name": "紅淡山",
+   "alias": "",
+   "height_m": 210,
+   "district": "基隆市",
+   "note": ""
+  },
+  {
+   "no": 8,
+   "name": "大崙頭山",
+   "alias": "",
+   "height_m": 478,
+   "district": "台北市",
+   "note": ""
+  },
+  {
+   "no": 9,
+   "name": "劍潭山",
+   "alias": "",
+   "height_m": 153,
+   "district": "台北市",
+   "note": ""
+  },
+  {
+   "no": 10,
+   "name": "五分山",
+   "alias": "",
+   "height_m": 757,
+   "district": "新北市",
+   "note": "十崇"
+  },
+  {
+   "no": 11,
+   "name": "姜子寮山",
+   "alias": "",
+   "height_m": 729,
+   "district": "基隆市",
+   "note": "九嶂"
+  },
+  {
+   "no": 12,
+   "name": "大尖山",
+   "alias": "",
+   "height_m": 460,
+   "district": "新北市",
+   "note": "三尖之北尖"
+  },
+  {
+   "no": 13,
+   "name": "南港山",
+   "alias": "",
+   "height_m": 375,
+   "district": "台北市",
+   "note": ""
+  },
+  {
+   "no": 14,
+   "name": "土庫岳",
+   "alias": "大坪山",
+   "height_m": 389,
+   "district": "新北市",
+   "note": "近台北市界"
+  },
+  {
+   "no": 15,
+   "name": "大棟山",
+   "alias": "",
+   "height_m": 405,
+   "district": "新北市、桃園市",
+   "note": ""
+  },
+  {
+   "no": 16,
+   "name": "南勢角山",
+   "alias": "",
+   "height_m": 302,
+   "district": "新北市",
+   "note": ""
+  },
+  {
+   "no": 17,
+   "name": "二格山",
+   "alias": "石尖山",
+   "height_m": 678,
+   "district": "台北市、新北市",
+   "note": "九嶂"
+  },
+  {
+   "no": 18,
+   "name": "天上山",
+   "alias": "內坡山",
+   "height_m": 430,
+   "district": "新北市",
+   "note": ""
+  },
+  {
+   "no": 19,
+   "name": "鳶山",
+   "alias": "福德坑山",
+   "height_m": 321,
+   "district": "新北市",
+   "note": "非光復銅鐘附近、標高291公尺之鳶山（鳶山岩）"
+  },
+  {
+   "no": 20,
+   "name": "獅仔頭山",
+   "alias": "獅頭山",
+   "height_m": 858,
+   "district": "新北市",
+   "note": "十峻"
+  },
+  {
+   "no": 21,
+   "name": "金面山",
+   "alias": "",
+   "height_m": 667,
+   "district": "桃園市",
+   "note": ""
+  },
+  {
+   "no": 22,
+   "name": "東眼山",
+   "alias": "",
+   "height_m": 1212,
+   "district": "新北市、桃園市",
+   "note": "十崇"
+  },
+  {
+   "no": 23,
+   "name": "溪洲山",
+   "alias": "",
+   "height_m": 577,
+   "district": "桃園市",
+   "note": ""
+  },
+  {
+   "no": 24,
+   "name": "石門山",
+   "alias": "小竹坑山",
+   "height_m": 551,
+   "district": "桃園市",
+   "note": ""
+  },
+  {
+   "no": 25,
+   "name": "石牛山",
+   "alias": "",
+   "height_m": 671,
+   "district": "桃園市、新竹縣",
+   "note": ""
+  },
+  {
+   "no": 26,
+   "name": "十八尖山",
+   "alias": "",
+   "height_m": 132,
+   "district": "新竹市",
+   "note": ""
+  },
+  {
+   "no": 27,
+   "name": "中坑山",
+   "alias": "王爺坑山",
+   "height_m": 462,
+   "district": "新竹縣",
+   "note": "非雲谷寺、中坑山之間標高420公尺的飛鳳山"
+  },
+  {
+   "no": 28,
+   "name": "李棟山",
+   "alias": "李崠山",
+   "height_m": 1914,
+   "district": "桃園市、新竹縣",
+   "note": "十峻"
+  },
+  {
+   "no": 29,
+   "name": "獅頭山",
+   "alias": "",
+   "height_m": 492,
+   "district": "苗栗縣",
+   "note": ""
+  },
+  {
+   "no": 30,
+   "name": "五指山",
+   "alias": "",
+   "height_m": 1062,
+   "district": "新竹縣",
+   "note": "十峻"
+  },
+  {
+   "no": 31,
+   "name": "鵝公髻山",
+   "alias": "",
+   "height_m": 1579,
+   "district": "新竹縣、苗栗縣",
+   "note": "十峻"
+  },
+  {
+   "no": 32,
+   "name": "向天湖山",
+   "alias": "",
+   "height_m": 1225,
+   "district": "苗栗縣",
+   "note": ""
+  },
+  {
+   "no": 33,
+   "name": "仙山",
+   "alias": "紅毛館山",
+   "height_m": 967,
+   "district": "苗栗縣",
+   "note": ""
+  },
+  {
+   "no": 34,
+   "name": "加里山",
+   "alias": "",
+   "height_m": 2220,
+   "district": "苗栗縣",
+   "note": "台灣富士山。十峻"
+  },
+  {
+   "no": 35,
+   "name": "火炎山",
+   "alias": "",
+   "height_m": 596,
+   "district": "苗栗縣",
+   "note": "一奇"
+  },
+  {
+   "no": 36,
+   "name": "關刀山",
+   "alias": "",
+   "height_m": 889,
+   "district": "苗栗縣",
+   "note": "十崇"
+  },
+  {
+   "no": 37,
+   "name": "馬那邦山",
+   "alias": "",
+   "height_m": 1407,
+   "district": "苗栗縣",
+   "note": "十峻"
+  },
+  {
+   "no": 38,
+   "name": "鐵砧山",
+   "alias": "",
+   "height_m": 236,
+   "district": "台中市",
+   "note": ""
+  },
+  {
+   "no": 39,
+   "name": "稍來山",
+   "alias": "",
+   "height_m": 2307,
+   "district": "台中市",
+   "note": ""
+  },
+  {
+   "no": 40,
+   "name": "聚興山",
+   "alias": "",
+   "height_m": 500,
+   "district": "台中市",
+   "note": ""
+  },
+  {
+   "no": 41,
+   "name": "頭嵙山",
+   "alias": "",
+   "height_m": 859,
+   "district": "台中市",
+   "note": "九嶂"
+  },
+  {
+   "no": 42,
+   "name": "南觀音山",
+   "alias": "觀音山",
+   "height_m": 318,
+   "district": "台中市",
+   "note": ""
+  },
+  {
+   "no": 43,
+   "name": "三汀山",
+   "alias": "",
+   "height_m": 480,
+   "district": "台中市",
+   "note": ""
+  },
+  {
+   "no": 44,
+   "name": "暗影山",
+   "alias": "",
+   "height_m": 997,
+   "district": "台中市",
+   "note": "九嶂"
+  },
+  {
+   "no": 45,
+   "name": "大橫屏山",
+   "alias": "",
+   "height_m": 1206,
+   "district": "台中市、南投縣",
+   "note": "十峻"
+  },
+  {
+   "no": 46,
+   "name": "阿罩霧山",
+   "alias": "",
+   "height_m": 249,
+   "district": "台中市",
+   "note": ""
+  },
+  {
+   "no": 47,
+   "name": "九份二山",
+   "alias": "",
+   "height_m": 1174,
+   "district": "南投縣",
+   "note": "十崇"
+  },
+  {
+   "no": 48,
+   "name": "橫山",
+   "alias": "",
+   "height_m": 443,
+   "district": "南投縣",
+   "note": "近彰化縣界"
+  },
+  {
+   "no": 49,
+   "name": "貓囒山",
+   "alias": "",
+   "height_m": 1016,
+   "district": "南投縣",
+   "note": "十崇"
+  },
+  {
+   "no": 50,
+   "name": "集集大山",
+   "alias": "",
+   "height_m": 1392,
+   "district": "南投縣",
+   "note": "十峻"
+  },
+  {
+   "no": 51,
+   "name": "松柏坑山",
+   "alias": "",
+   "height_m": 431,
+   "district": "彰化縣、南投縣",
+   "note": ""
+  },
+  {
+   "no": 52,
+   "name": "後尖山",
+   "alias": "",
+   "height_m": 1008,
+   "district": "南投縣",
+   "note": "三尖之中尖"
+  },
+  {
+   "no": 53,
+   "name": "鳳凰山",
+   "alias": "",
+   "height_m": 1698,
+   "district": "南投縣",
+   "note": "十崇"
+  },
+  {
+   "no": 54,
+   "name": "金柑樹山",
+   "alias": "",
+   "height_m": 2091,
+   "district": "南投縣",
+   "note": ""
+  },
+  {
+   "no": 55,
+   "name": "石壁山",
+   "alias": "",
+   "height_m": 1751,
+   "district": "雲林縣、嘉義縣",
+   "note": "近南投縣界。九嶂"
+  },
+  {
+   "no": 56,
+   "name": "大尖山",
+   "alias": "",
+   "height_m": 1305,
+   "district": "雲林縣、嘉義縣",
+   "note": "五嶽之西嶽"
+  },
+  {
+   "no": 57,
+   "name": "梨子腳山",
+   "alias": "",
+   "height_m": 1176,
+   "district": "嘉義縣",
+   "note": ""
+  },
+  {
+   "no": 58,
+   "name": "獨立山",
+   "alias": "",
+   "height_m": 840,
+   "district": "嘉義縣",
+   "note": ""
+  },
+  {
+   "no": 59,
+   "name": "大塔山",
+   "alias": "",
+   "height_m": 2664,
+   "district": "嘉義縣、南投縣",
+   "note": "五嶽之中嶽"
+  },
+  {
+   "no": 60,
+   "name": "大凍山",
+   "alias": "糞箕山",
+   "height_m": 1976,
+   "district": "嘉義縣",
+   "note": ""
+  },
+  {
+   "no": 61,
+   "name": "大湖尖山",
+   "alias": "",
+   "height_m": 1316,
+   "district": "嘉義縣",
+   "note": ""
+  },
+  {
+   "no": 62,
+   "name": "紅毛埤山",
+   "alias": "",
+   "height_m": 150,
+   "district": "嘉義市",
+   "note": ""
+  },
+  {
+   "no": 63,
+   "name": "大棟山",
+   "alias": "",
+   "height_m": 1241,
+   "district": "臺南市、嘉義縣",
+   "note": "十峻"
+  },
+  {
+   "no": 64,
+   "name": "崁頭山",
+   "alias": "",
+   "height_m": 844,
+   "district": "臺南市",
+   "note": ""
+  },
+  {
+   "no": 65,
+   "name": "三腳南山",
+   "alias": "",
+   "height_m": 1186,
+   "district": "嘉義縣、臺南市",
+   "note": "九嶂"
+  },
+  {
+   "no": 66,
+   "name": "西阿里關山",
+   "alias": "",
+   "height_m": 973,
+   "district": "臺南市、高雄市",
+   "note": "九嶂"
+  },
+  {
+   "no": 67,
+   "name": "竹子尖山",
+   "alias": "",
+   "height_m": 1110,
+   "district": "臺南市",
+   "note": "三尖之南尖"
+  },
+  {
+   "no": 68,
+   "name": "藤枝山",
+   "alias": "",
+   "height_m": 1565,
+   "district": "高雄市",
+   "note": ""
+  },
+  {
+   "no": 69,
+   "name": "白雲山",
+   "alias": "廓亭山",
+   "height_m": 1044,
+   "district": "高雄市",
+   "note": "十崇"
+  },
+  {
+   "no": 70,
+   "name": "刣牛湖山",
+   "alias": "",
+   "height_m": 798,
+   "district": "臺南市、高雄市",
+   "note": ""
+  },
+  {
+   "no": 71,
+   "name": "鳴海山",
+   "alias": "",
+   "height_m": 1411,
+   "district": "高雄市",
+   "note": ""
+  },
+  {
+   "no": 72,
+   "name": "旗尾山",
+   "alias": "",
+   "height_m": 315,
+   "district": "高雄市",
+   "note": "非附近標高389公尺之人頭山（曾標示為「旗尾山」）"
+  },
+  {
+   "no": 73,
+   "name": "尾寮山",
+   "alias": "",
+   "height_m": 1427,
+   "district": "屏東縣、高雄市",
+   "note": ""
+  },
+  {
+   "no": 74,
+   "name": "大崗山",
+   "alias": "",
+   "height_m": 312,
+   "district": "高雄市",
+   "note": ""
+  },
+  {
+   "no": 75,
+   "name": "觀音山",
+   "alias": "",
+   "height_m": 177,
+   "district": "高雄市",
+   "note": ""
+  },
+  {
+   "no": 76,
+   "name": "笠頂山",
+   "alias": "",
+   "height_m": 659,
+   "district": "屏東縣",
+   "note": ""
+  },
+  {
+   "no": 77,
+   "name": "壽山",
+   "alias": "高雄山",
+   "height_m": 356,
+   "district": "高雄市",
+   "note": "非鼓山高中西北方標高254公尺之北壽山（北柴山）"
+  },
+  {
+   "no": 78,
+   "name": "棚集山",
+   "alias": "",
+   "height_m": 899,
+   "district": "屏東縣",
+   "note": "九嶂"
+  },
+  {
+   "no": 79,
+   "name": "女仍山",
+   "alias": "",
+   "height_m": 804,
+   "district": "屏東縣",
+   "note": "十崇"
+  },
+  {
+   "no": 80,
+   "name": "里龍山",
+   "alias": "",
+   "height_m": 1062,
+   "district": "屏東縣",
+   "note": "五嶽之南嶽"
+  },
+  {
+   "no": 81,
+   "name": "大山母山",
+   "alias": "",
+   "height_m": 325,
+   "district": "屏東縣",
+   "note": ""
+  },
+  {
+   "no": 82,
+   "name": "灣坑頭山",
+   "alias": "",
+   "height_m": 616,
+   "district": "宜蘭縣",
+   "note": ""
+  },
+  {
+   "no": 83,
+   "name": "三角崙山",
+   "alias": "",
+   "height_m": 1029,
+   "district": "新北市",
+   "note": "十峻"
+  },
+  {
+   "no": 84,
+   "name": "鵲子山",
+   "alias": "",
+   "height_m": 679,
+   "district": "宜蘭縣",
+   "note": "礁溪富士山"
+  },
+  {
+   "no": 85,
+   "name": "三星山",
+   "alias": "",
+   "height_m": 2352,
+   "district": "宜蘭縣",
+   "note": "十崇"
+  },
+  {
+   "no": 86,
+   "name": "卡拉寶山",
+   "alias": "",
+   "height_m": 2397,
+   "district": "花蓮縣",
+   "note": ""
+  },
+  {
+   "no": 87,
+   "name": "立霧山",
+   "alias": "",
+   "height_m": 1274,
+   "district": "花蓮縣",
+   "note": "九嶂"
+  },
+  {
+   "no": 88,
+   "name": "初音山",
+   "alias": "",
+   "height_m": 906,
+   "district": "花蓮縣",
+   "note": ""
+  },
+  {
+   "no": 89,
+   "name": "鯉魚山",
+   "alias": "",
+   "height_m": 601,
+   "district": "花蓮縣",
+   "note": ""
+  },
+  {
+   "no": 90,
+   "name": "月眉山",
+   "alias": "",
+   "height_m": 614,
+   "district": "花蓮縣",
+   "note": ""
+  },
+  {
+   "no": 91,
+   "name": "八里灣山",
+   "alias": "",
+   "height_m": 924,
+   "district": "花蓮縣",
+   "note": "十崇"
+  },
+  {
+   "no": 92,
+   "name": "萬人山",
+   "alias": "",
+   "height_m": 886,
+   "district": "花蓮縣",
+   "note": ""
+  },
+  {
+   "no": 93,
+   "name": "都蘭山",
+   "alias": "",
+   "height_m": 1190,
+   "district": "台東縣",
+   "note": "台東富士山。五嶽之東嶽"
+  },
+  {
+   "no": 94,
+   "name": "太麻里山",
+   "alias": "",
+   "height_m": 1340,
+   "district": "台東縣",
+   "note": ""
+  },
+  {
+   "no": 95,
+   "name": "加奈美山",
+   "alias": "",
+   "height_m": 780,
+   "district": "台東縣",
+   "note": ""
+  },
+  {
+   "no": 96,
+   "name": "巴塱衛山",
+   "alias": "",
+   "height_m": 325,
+   "district": "台東縣",
+   "note": ""
+  },
+  {
+   "no": 97,
+   "name": "紅頭山",
+   "alias": "",
+   "height_m": 552,
+   "district": "台東縣",
+   "note": ""
+  },
+  {
+   "no": 98,
+   "name": "雲台山",
+   "alias": "",
+   "height_m": 248,
+   "district": "連江縣",
+   "note": ""
+  },
+  {
+   "no": 99,
+   "name": "太武山",
+   "alias": "",
+   "height_m": 253,
+   "district": "金門縣",
+   "note": ""
+  },
+  {
+   "no": 100,
+   "name": "蛇頭山",
+   "alias": "",
+   "height_m": 20,
+   "district": "澎湖縣",
+   "note": ""
+  }
+ ]
+}

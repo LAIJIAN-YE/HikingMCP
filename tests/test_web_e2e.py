@@ -372,7 +372,8 @@ def test_baiyue_view_lists_peaks(mocked: Page):
     # 列表只放精簡資訊：證件簡稱與提示，不放路線連結
     yushan = peaks.filter(has_text="玉山")
     expect(yushan.locator(".badge")).to_have_text(["入園證", "入山證"])
-    expect(yushan.locator(".hint")).to_have_text("2 條路線・1 間山屋")
+    # 電腦版畫面寬：提示直接列出山屋名稱（手機版只給數量，見 test_phone_defaults_to_day_list）
+    expect(yushan.locator(".hint")).to_have_text("2 條路線・排雲山莊")
     expect(page.locator("#byList a")).to_have_count(0)
     expect(peaks.filter(has_text="合歡山")).to_contain_text("通常不需申請")
     expect(peaks.filter(has_text="白姑大山")).to_contain_text("一站式找不到對應路線")
@@ -648,9 +649,68 @@ def test_phone_defaults_to_day_list(phone: Page, server_url: str, api_calls: lis
     assert page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth") <= 0
     # 百岳詳情在手機上是底部面板
     page.get_by_role("tab", name="百岳路線").click()
+    expect(page.locator("button.peak").filter(has_text="玉山").locator(".hint")).to_have_text("2 條路線・1 間山屋")
     page.locator("button.peak").first.click()
     box = page.locator("#peakSheet").bounding_box()
     assert box and abs(box["y"] + box["height"] - 812) <= 2 and box["width"] >= 370
+
+
+def test_trails_desktop_table_and_sheet(mocked: Page):
+    page = mocked
+    expect(page.locator("#devBtn")).to_have_text("電腦版")
+    page.get_by_role("tab", name="郊山步道").click()
+    expect(page.locator("#trSummary")).to_contain_text("列出 100 座")
+    # 電腦版：表格，含別名、備註、健行筆記搜尋連結
+    expect(page.locator("#trList table.ltable tbody tr")).to_have_count(100)
+    first = page.locator("#trList tbody tr").first
+    expect(first).to_contain_text("大屯山")
+    expect(first.get_by_role("link", name="健行筆記")).to_have_attribute(
+        "href", re.compile(r"^https://hiking\.biji\.co/index\.php\?q=search&qStr="))
+    page.locator("#trSearch").fill("鳶山")
+    expect(page.locator("#trList tbody tr")).to_have_count(1)
+    page.locator("#trSearch").fill("")
+    page.locator("#trCounty").select_option("澎湖縣")
+    expect(page.locator("#trList tbody tr")).to_have_count(page.locator("#trList tbody tr").count())
+    assert all("澎湖" in r for r in page.locator("#trList tbody tr td:nth-child(4)").all_inner_texts())
+    # 林業署步道：分級篩選，點名稱開詳情面板（登山口地圖連結）
+    page.locator("#trKindSeg button[data-kind=forest]").click()
+    page.locator("#trCounty").select_option("")
+    page.locator("#trLevel").select_option("1")
+    levels = page.locator("#trList tbody .lv").all_inner_texts()
+    assert levels and all(x == "1 級" for x in levels)
+    page.locator("#trList button.nm").first.click()
+    sheet = page.locator("#peakSheet")
+    expect(sheet).to_be_visible()
+    expect(sheet.get_by_role("link", name="地圖").first).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/"))
+    sheet.locator("button.close").click()
+    expect(sheet).to_be_hidden()
+
+
+def test_device_detection_and_toggle(phone: Page, server_url: str, api_calls: list):
+    page = phone
+    install_mocks(page, api_calls)
+    page.goto(server_url)
+    # 手機自動偵測：頁首顯示「手機版」，郊山步道是精簡清單（不是表格）
+    expect(page.locator("html")).to_have_attribute("data-device", "phone")
+    expect(page.locator("#devBtn")).to_have_text("手機版")
+    page.get_by_role("tab", name="郊山步道").click()
+    expect(page.locator("#trList button.peak")).to_have_count(100)
+    expect(page.locator("#trList table")).to_have_count(0)
+    page.locator("#trList button.peak").first.click()
+    box = page.locator("#peakSheet").bounding_box()
+    assert box and abs(box["y"] + box["height"] - 812) <= 2   # 底部面板
+    page.keyboard.press("Escape")
+    # 按鈕強制改成電腦版：變表格，重新整理後仍記得
+    page.locator("#devBtn").click()
+    expect(page.locator("html")).to_have_attribute("data-device", "desktop")
+    expect(page.locator("#trList table.ltable")).to_be_visible()
+    page.reload()
+    expect(page.locator("#devBtn")).to_have_text("電腦版")
+    # 再按一次回到自動偵測
+    page.locator("#devBtn").click()
+    expect(page.locator("#devBtn")).to_have_text("手機版")
+    assert page.evaluate("JSON.parse(localStorage.getItem('hike-cabins')).device") is None
+    assert page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth") <= 0
 
 
 def test_mobile_layout_has_no_page_overflow(mocked: Page):

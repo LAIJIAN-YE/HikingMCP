@@ -318,6 +318,36 @@
   .daycard.loading .num { animation: none; }
   @media (prefers-reduced-motion: no-preference) { .daycard.loading .num { animation: breathe 1.4s ease-in-out infinite; } }
 
+  /* 郊山步道：電腦版用表格，手機版沿用 .peak 一列一條 */
+  .lwrap { overflow-x: auto; margin-top: 8px; }
+  .ltable { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .ltable th { text-align: left; font-weight: 600; font-size: 12.5px; color: var(--muted); padding: 6px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; position: sticky; top: 0; background: var(--paper); }
+  .ltable td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .ltable td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ltable td.nowrap { white-space: nowrap; }
+  .ltable td.wide { min-width: 16em; color: var(--muted); font-size: 13px; }
+  .ltable tbody tr:hover { background: var(--paper-2); }
+  .ltable .nm { border: 0; background: none; padding: 0; font: inherit; font-weight: 700; color: var(--ink); cursor: pointer; text-align: left; }
+  .ltable .nm:hover { color: var(--lake); text-decoration: underline; }
+  .ltable .alias { display: block; font-size: 12px; color: var(--muted); }
+  .ltable td:first-child { min-width: 11em; }
+  .ltable .badge { white-space: nowrap; }
+  .ltable td.season { min-width: 8em; font-size: 13px; }
+  .ltable a { white-space: nowrap; }
+  .lv { display: inline-block; text-align: center; font: 700 12px/1.6 "Noto Sans TC", sans-serif; border-radius: 4px; padding: 0 6px; margin-left: 6px; vertical-align: 2px; border: 1px solid currentColor; white-space: nowrap; }
+  .lv.l1, .lv.l2 { color: var(--plenty); }
+  .lv.l3 { color: var(--lake); }
+  .lv.l4 { color: #A46A12; }
+  .lv.l5, .lv.l6 { color: var(--full); }
+  .badge.nat { border-color: var(--lake); color: var(--lake); background: none; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px 14px; margin: 0; }
+  .facts dt { font-size: 12px; color: var(--muted); }
+  .facts dd { margin: 0; font-size: 15px; font-weight: 600; }
+  .linkrow { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; }
+  .head-btns { display: flex; gap: 6px; flex: 0 0 auto; }
+  .views { max-width: 100%; overflow-x: auto; }
+  .views button { white-space: nowrap; }
+
   @media (max-width: 640px) {
     body { font-size: 15.5px; }
     header { padding: 12px 16px 0; }
@@ -381,12 +411,16 @@
     <div class="views" role="tablist" data-i18n-aria="viewsLabel">
       <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋缺額</button>
       <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="viewBaiyue">百岳路線</button>
+      <button role="tab" id="tabTrails" data-view="trails" aria-selected="false" aria-controls="viewTrails" data-i18n="viewTrails">郊山步道</button>
       <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
       <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
     </div>
     <div class="head-end">
       <div class="source"><span data-i18n="source">資料來源：</span><a href="https://hike.taiwan.gov.tw/" target="_blank" rel="noopener" data-i18n="sourceName">臺灣登山申請一站式服務網</a></div>
-      <button class="lang" id="langBtn" lang="en">English</button>
+      <div class="head-btns">
+        <button class="lang" id="devBtn"></button>
+        <button class="lang" id="langBtn" lang="en">English</button>
+      </div>
     </div>
   </div>
   <nav class="parks" id="parks" data-i18n-aria="parksLabel">
@@ -396,6 +430,7 @@
     <button class="park" data-park="林業署" aria-pressed="false"></button>
   </nav>
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
+  <div class="bigtitle" id="trailsTitle" hidden><span data-i18n="trailsTitle">郊山與步道</span><small data-i18n="trailsSub">小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請</small></div>
   <div class="mine-head" id="mineTitle" hidden>
     <div class="count"><b id="mineDone">0</b><span>/ 100</span></div>
     <div class="mine-meta">
@@ -470,6 +505,22 @@
     <div id="byList"></div>
     <p class="note abc-legend" id="abcLegend"></p>
     <p class="note" data-i18n="byNote">百岳清單整理自維基百科「台灣百岳」；山與官方路線、山屋的對照是人工整理，路線的「可申請／本日開放」是即時資料。點山屋可以直接看缺額。申請前請以一站式服務網為準。</p>
+  </section>
+
+  <!-- 郊山步道：小百岳＋林業署步道 -->
+  <section id="viewTrails" role="tabpanel" aria-labelledby="tabTrails" hidden>
+    <div class="toolbar">
+      <div class="seg" role="group" id="trKindSeg" data-i18n-aria="trKind">
+        <button data-kind="small" aria-pressed="true" data-i18n="trSmall">小百岳</button>
+        <button data-kind="forest" aria-pressed="false" data-i18n="trForest">林業署步道</button>
+      </div>
+      <input type="search" class="search" id="trSearch" data-i18n-ph="trSearch" data-i18n-aria="trSearch">
+      <select class="area" id="trCounty" data-i18n-aria="trCounty"></select>
+      <select class="area" id="trLevel" data-i18n-aria="trLevel" hidden></select>
+      <span class="status summary" id="trSummary" aria-live="polite"></span>
+    </div>
+    <div id="trList"></div>
+    <p class="note" id="trNote"></p>
   </section>
 
   <!-- 我的百岳 -->
@@ -747,6 +798,50 @@
   const today = new Date();
   // 入園前幾天就截止申請，月底時本月幾乎沒有可申請的日子，所以 20 日以後預設看下個月
   const start = today.getDate() > 20 ? new Date(today.getFullYear(), today.getMonth() + 1, 1) : today;
+  Object.assign(STR.zh, {
+    viewTrails: "郊山步道", trailsTitle: "郊山與步道", trailsSub: "小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請",
+    trKind: "清單", trSmall: "小百岳", trForest: "林業署步道", trSearch: "搜尋山名或步道", trCounty: "縣市", trAllCounty: "全部縣市",
+    trLevel: "步道分級", trAllLevel: "全部分級", trLevelOpt: (n) => `${n} 級以下`, lvShort: (n) => `${n} 級`,
+    trLoading: "讀取郊山與步道資料中…", trFail: (m) => `讀不到資料：${m}`, trEmpty: "沒有符合的項目。換個關鍵字或縣市試試。",
+    trCountSmall: (n) => `小百岳 100 座，列出 ${n} 座`, trCountForest: (a, n) => `林業署步道 ${a} 條，列出 ${n} 條`,
+    colNo: "編號", colName: "名稱", colHeight: "標高", colCounty: "縣市", colNote: "備註", colLoc: "位置", colLen: "長度",
+    colAlt: "海拔", colLevel: "分級", colTime: "所需時間", colSeason: "最佳季節", colEntry: "登山口", colLinks: "連結",
+    biji: "健行筆記", mapIt: "地圖", entryN: (n) => `登山口 ${n}`, national: "國家步道", km: (n) => `${n} 公里`,
+    noPermitSmall: "小百岳不需入園或入山申請。", secInfo: "步道資料", secSpecial: "特色", secEntries: "登山口（Google 地圖）",
+    secAdmin: "管理單位", secLinks: "更多資訊", secNote: "備註", factPave: "鋪面", factSystem: "步道系統",
+    bijiHint: "在健行筆記搜尋這個名稱（另開網站，路線心得、軌跡歸該站與作者所有）",
+    smallNote: "小百岳清單整理自維基百科「台灣小百岳」（CC BY-SA 4.0），引用教育部體育署 i 運動資訊平台。郊山多無管制，但仍請注意天候與路況。",
+    forestNote: "步道資料來自農業部林業及自然保育署開放資料（政府資料開放授權條款第 1 版）；登山口座標由 TWD97 換算。步道是否封閉請以林業署「台灣山林悠遊網」公告為準。",
+    devPhone: "手機版", devDesktop: "電腦版", devSwitch: (d) => d === "phone" ? "改用電腦版顯示（較多欄位）" : "改用手機版顯示（精簡清單）",
+    trackShort: (k, a) => `${k} 公里・上升 ${a} 公尺`,
+  });
+  Object.assign(STR.en, {
+    viewTrails: "Day hikes", trailsTitle: "Hills and trails", trailsSub: "The Small 100 Peaks plus the Forestry Agency's nature and national trails; most need no permit",
+    trKind: "List", trSmall: "Small 100", trForest: "Forestry trails", trSearch: "Search a hill or trail", trCounty: "County", trAllCounty: "All counties",
+    trLevel: "Trail grade", trAllLevel: "All grades", trLevelOpt: (n) => `Grade ${n} or easier`, lvShort: (n) => `G${n}`,
+    trLoading: "Loading hills and trails…", trFail: (m) => `Couldn't load: ${m}`, trEmpty: "Nothing matches. Try another name or county.",
+    trCountSmall: (n) => `Small 100 Peaks: showing ${n}`, trCountForest: (a, n) => `${a} forestry trails, showing ${n}`,
+    colNo: "No.", colName: "Name", colHeight: "Height", colCounty: "County", colNote: "Note", colLoc: "Location", colLen: "Length",
+    colAlt: "Altitude", colLevel: "Grade", colTime: "Time", colSeason: "Best season", colEntry: "Trailheads", colLinks: "Links",
+    biji: "Hiking Biji", mapIt: "Map", entryN: (n) => `Trailhead ${n}`, national: "National trail", km: (n) => `${n} km`,
+    noPermitSmall: "The Small 100 Peaks need no park or mountain permit.", secInfo: "Trail facts", secSpecial: "Highlights (Chinese)", secEntries: "Trailheads (Google Maps)",
+    secAdmin: "Managed by", secLinks: "More", secNote: "Note", factPave: "Surface", factSystem: "Trail system",
+    bijiHint: "Search this name on Hiking Biji (opens another site; trip reports and tracks belong to that site and their authors)",
+    smallNote: "Small 100 list from the Chinese Wikipedia article (CC BY-SA 4.0), citing the Sports Administration's i-Sport platform. Names stay in Chinese. Most hills have no controls, but check weather and trail conditions.",
+    forestNote: "Trail data: Forestry and Nature Conservation Agency open data (Open Government Data License v1). Trailhead coordinates converted from TWD97. Check the agency's notices for closures. Details are in Chinese.",
+    devPhone: "Phone view", devDesktop: "Desktop view", devSwitch: (d) => d === "phone" ? "Switch to desktop view (more columns)" : "Switch to phone view (compact list)",
+    trackShort: (k, a) => `${k} km, ${a} m up`,
+  });
+
+  // ---------------------------------------------------------------- 裝置偵測：手機或電腦
+  // 依畫面寬度與觸控方式判斷；使用者也可以用頁首按鈕強制切換（記在 localStorage）
+  const phoneQuery = window.matchMedia("(max-width: 640px), (pointer: coarse) and (max-width: 900px)");
+  let deviceOverride = null;
+  try { const d = JSON.parse(localStorage.getItem("hike-cabins") || "{}").device; if (d === "phone" || d === "desktop") deviceOverride = d; } catch {}
+  const autoDevice = () => (phoneQuery.matches ? "phone" : "desktop");
+  const device = () => deviceOverride || autoDevice();
+  document.documentElement.dataset.device = device();
+
   const state = {
     view: "cabins",
     park: "玉山",
@@ -761,7 +856,7 @@
     statusMsg: ["loading"],
     baiyue: null,      // {peaks, queried_at} | {error}
     // 手機上月曆表格太擠，預設改看「單日清單」
-    mode: window.matchMedia("(max-width: 640px)").matches ? "day" : "month",
+    mode: device() === "phone" ? "day" : "month",
     day: null,         // 單日模式選到的日期（YYYY-MM-DD）
   };
   try {
@@ -770,14 +865,14 @@
     if (saved.metric) state.metric = saved.metric;
     if (saved.mode === "day" || saved.mode === "month") state.mode = saved.mode;
     if (saved.lang === "en") lang = "en";
-    if (["baiyue", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
+    if (["baiyue", "trails", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
   } catch { /* 無痕模式等情況讀不到也沒關係 */ }
 
   const $ = (s) => document.querySelector(s);
   const grid = $("#grid"), statusEl = $("#status");
 
   function save() {
-    try { localStorage.setItem("hike-cabins", JSON.stringify({ park: state.park, metric: state.metric, lang, view: state.view, mode: state.mode })); } catch {}
+    try { localStorage.setItem("hike-cabins", JSON.stringify({ park: state.park, metric: state.metric, lang, view: state.view, mode: state.mode, device: deviceOverride })); } catch {}
   }
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -793,7 +888,6 @@
   // ---------------------------------------------------------------- 語言
   function applyLang() {
     document.documentElement.lang = lang === "en" ? "en" : "zh-Hant-TW";
-    document.title = t(state.view === "baiyue" ? "viewBaiyue" : "title");
     document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
     document.querySelectorAll("[data-i18n-ph]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPh)));
@@ -809,9 +903,11 @@
     renderRule();
     render();
     renderBaiyue();
+    renderTrails();
+    renderDevBtn();
     renderMine();
     if (typeof renderWatches === "function" && watch) renderWatches();
-    document.title = t({ cabins: "title", baiyue: "viewBaiyue", mine: "viewMine", watch: "viewWatch" }[state.view]);
+    document.title = t(VIEW_TITLE[state.view]);
   }
 
   // ---------------------------------------------------------------- 山屋缺額
@@ -1241,11 +1337,17 @@
         const tags = p.no_permit ? [`<span class="badge np">${esc(t("noPermit"))}</span>`]
           : p.coverage === "未找到" ? [`<span class="badge miss">${esc(t("notFound"))}</span>`]
           : p.required_permits.map((x) => `<span class="badge">${esc(permitShort(x))}</span>`);
-        const hint = [
+        // 手機只給數量摘要；電腦畫面寬，直接把第一條軌跡的距離爬升與山屋名稱列出來
+        const tr0 = (p.tracks || [])[0];
+        const hint = (device() === "desktop" ? [
+          p.routes.length ? t("hintRoutes", p.routes.length) : "",
+          tr0 ? t("trackShort", tr0.distance_km, tr0.ascent_m) : "",
+          p.cabins.length ? p.cabins.slice(0, 4).map((c) => c.name).join("、") + (p.cabins.length > 4 ? "…" : "") : "",
+        ] : [
           p.routes.length ? t("hintRoutes", p.routes.length) : "",
           (p.tracks || []).length ? t("hintGpx") : "",
           p.cabins.length ? t("hintCabins", p.cabins.length) : "",
-        ].filter(Boolean).join("・");
+        ]).filter(Boolean).join("・");
         html.push(
           `<button class="peak" data-peak="${esc(p.name)}" aria-haspopup="dialog">` +
           `<span class="rank">#${p.rank}</span>` +
@@ -1305,6 +1407,150 @@
     dlg.querySelector(".sheet-body").scrollTop = 0;
   }
   function closePeak() { const dlg = $("#peakSheet"); if (dlg.open) dlg.close(); }
+  function openSheet(html) {
+    sheetPeak = null;
+    const dlg = $("#peakSheet");
+    dlg.innerHTML = html;
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector(".sheet-body").scrollTop = 0;
+  }
+
+  // ---------------------------------------------------------------- 郊山步道（小百岳＋林業署步道）
+  const trState = { data: null, kind: "small", q: "", county: "", level: 6 };
+  const COUNTIES = ["基隆市", "臺北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "臺中市", "彰化縣", "南投縣", "雲林縣",
+    "嘉義市", "嘉義縣", "臺南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣", "澎湖縣", "金門縣", "連江縣"];
+  const tw = (s) => String(s || "").replace(/台/g, "臺");
+  const num = (n) => Number(n).toLocaleString("en-US");
+  const lvBadge = (n) => /^[1-6]$/.test(String(n)) ? `<span class="lv l${n}">${esc(t("lvShort", n))}</span>` : "";
+  const ext = (url, label, title = "") =>
+    `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer"${title ? ` title="${esc(title)}"` : ""}>${esc(label)}</a>`;
+  const tel = (s) => { const d = String(s || "").replace(/[^\d#]/g, ""); return d ? `<a href="tel:${esc(d)}">${esc(s)}</a>` : esc(s); };
+
+  async function loadTrails() {
+    if (trState.data && !trState.data.error) return renderTrails();
+    trState.data = null;
+    renderTrails();
+    try { trState.data = await getJSON("/api/extras"); } catch (e) { trState.data = { error: friendly(e) }; }
+    renderTrails();
+  }
+
+  function trItems() {
+    const d = trState.data;
+    const q = tw(trState.q.trim()), c = trState.county;
+    if (trState.kind === "small") {
+      return d.small100.filter((p) => (!q || tw(p.name + p.alias + p.note).includes(q)) && (!c || tw(p.district).includes(c)));
+    }
+    return d.trails.filter((x) => (!q || tw(x.name + x.system + x.sub_system).includes(q)) && (!c || tw(x.location).includes(c))
+      && (Number(x.difficulty) || 0) <= trState.level);
+  }
+
+  function fillTrailFilters() {
+    const d = trState.data;
+    const src = trState.kind === "small" ? d.small100.flatMap((p) => tw(p.district).split("、")) : d.trails.map((x) => tw(x.location).slice(0, 3));
+    const have = new Set(src);
+    const list = COUNTIES.filter((c) => have.has(c));
+    if (!list.includes(trState.county)) trState.county = "";
+    $("#trCounty").innerHTML = `<option value="">${esc(t("trAllCounty"))}</option>` +
+      list.map((c) => `<option value="${esc(c)}"${c === trState.county ? " selected" : ""}>${esc(c)}</option>`).join("");
+    const lv = $("#trLevel");
+    lv.hidden = trState.kind !== "forest";
+    lv.innerHTML = `<option value="6">${esc(t("trAllLevel"))}</option>` +
+      [1, 2, 3, 4, 5].map((n) => `<option value="${n}"${n === trState.level ? " selected" : ""}>${esc(t("trLevelOpt", n))}</option>`).join("");
+    document.querySelectorAll("#trKindSeg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.kind === trState.kind)));
+  }
+
+  function renderTrails() {
+    const list = $("#trList");
+    if (!list) return;
+    const d = trState.data;
+    $("#trNote").textContent = t(trState.kind === "small" ? "smallNote" : "forestNote");
+    if (!d) { list.innerHTML = `<p class="empty">${esc(t("trLoading"))}</p>`; $("#trSummary").textContent = ""; return; }
+    if (d.error) { list.innerHTML = `<p class="empty">${esc(t("trFail", d.error))}</p>`; return; }
+    fillTrailFilters();
+    const items = trItems();
+    $("#trSummary").textContent = trState.kind === "small" ? t("trCountSmall", items.length) : t("trCountForest", d.trails.length, items.length);
+    if (!items.length) { list.innerHTML = `<p class="empty">${esc(t("trEmpty"))}</p>`; return; }
+    const desktop = device() === "desktop";
+    list.innerHTML = trState.kind === "small"
+      ? (desktop ? smallTable(items) : smallRows(items))
+      : (desktop ? forestTable(items) : forestRows(items));
+  }
+
+  // 電腦：一張表看完全部欄位；手機：一列只放名稱與兩三個重點，其餘點進面板
+  function smallTable(items) {
+    return `<div class="lwrap"><table class="ltable"><thead><tr><th>${esc(t("colNo"))}</th><th>${esc(t("colName"))}</th>` +
+      `<th>${esc(t("colHeight"))}</th><th>${esc(t("colCounty"))}</th><th>${esc(t("colNote"))}</th><th>${esc(t("colLinks"))}</th></tr></thead><tbody>` +
+      items.map((p) => `<tr><td class="num">${p.no}</td>` +
+        `<td><button class="nm" data-small="${p.no}" aria-haspopup="dialog">${esc(p.name)}</button>${p.alias ? `<span class="alias">${esc(p.alias)}</span>` : ""}</td>` +
+        `<td class="num">${p.height_m != null ? esc(t("height", num(p.height_m))) : "—"}</td><td class="nowrap">${esc(p.district)}</td>` +
+        `<td class="wide">${esc(p.note)}</td><td>${ext(p.biji_url, t("biji"), t("bijiHint"))}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+  function smallRows(items) {
+    return items.map((p) => `<button class="peak" data-small="${p.no}" aria-haspopup="dialog"><span class="rank">#${p.no}</span>` +
+      `<span class="pname"><b>${esc(p.name)}</b><span>${p.height_m != null ? esc(t("height", num(p.height_m))) + "・" : ""}${esc(p.district)}</span></span>` +
+      `<span class="pmeta">${p.alias ? `<span class="hint">${esc(p.alias)}</span>` : ""}</span><span class="go" aria-hidden="true">›</span></button>`).join("");
+  }
+  function forestTable(items) {
+    const cols = ["colName", "colLoc", "colLen", "colAlt", "colLevel", "colTime", "colSeason", "colEntry", "colLinks"];
+    return `<div class="lwrap"><table class="ltable"><thead><tr>${cols.map((c) => `<th>${esc(t(c))}</th>`).join("")}</tr></thead><tbody>` +
+      items.map((x) => `<tr><td><button class="nm" data-trail="${esc(x.id)}" aria-haspopup="dialog">${esc(x.name)}</button>` +
+        `${x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""}<span class="alias">${esc(x.system)}</span></td>` +
+        `<td class="nowrap">${esc(x.location)}</td><td class="num">${x.length_km != null ? esc(t("km", x.length_km)) : esc(x.length_text)}</td>` +
+        `<td class="nowrap">${esc(x.altitude_m)}</td><td>${lvBadge(x.difficulty)}</td><td class="nowrap">${esc(x.tour)}</td>` +
+        `<td class="season">${esc(x.season)}</td><td class="nowrap">${x.entrances.map((e, i) => ext(e.map_url, x.entrances.length > 1 ? t("entryN", i + 1) : t("mapIt"))).join("<br>")}</td>` +
+        `<td>${ext(x.biji_url, t("biji"), t("bijiHint"))}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+  function forestRows(items) {
+    return items.map((x) => `<button class="peak" data-trail="${esc(x.id)}" aria-haspopup="dialog"><span class="rank">${lvBadge(x.difficulty)}</span>` +
+      `<span class="pname"><b>${esc(x.name)}</b><span>${[x.length_km != null ? t("km", x.length_km) : x.length_text, x.tour, tw(x.location).slice(0, 3)].filter(Boolean).map(esc).join("・")}</span></span>` +
+      `<span class="pmeta">${x.national ? `<span class="badges"><span class="badge nat">${esc(t("national"))}</span></span>` : ""}</span>` +
+      `<span class="go" aria-hidden="true">›</span></button>`).join("");
+  }
+
+  function sheetShell(title, sub, body) {
+    return `<header class="sheet-head"><h2 id="sheetTitle">${title}</h2><p>${esc(sub)}</p>` +
+      `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header><div class="sheet-body">${body}</div>`;
+  }
+  function openSmall(no) {
+    const p = trState.data?.small100?.find((x) => String(x.no) === String(no));
+    if (!p) return;
+    const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + " " + p.district.split("、")[0])}`;
+    openSheet(sheetShell(esc(p.name), [`#${p.no}`, p.height_m != null ? t("height", num(p.height_m)) : "", p.district, p.alias].filter(Boolean).join("・"),
+      `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("noPermitSmall"))}</p></section>` +
+      (p.note ? `<section><h3>${esc(t("secNote"))}</h3><p class="pnote">${esc(p.note)}</p></section>` : "") +
+      `<section><h3>${esc(t("secLinks"))}</h3><div class="linkrow">${ext(p.biji_url, t("biji"), t("bijiHint"))}${ext(maps, t("mapIt"))}</div></section>`));
+  }
+  function openTrail(id) {
+    const x = trState.data?.trails?.find((y) => y.id === id);
+    if (!x) return;
+    const fact = (k, v) => v ? `<div><dt>${esc(t(k))}</dt><dd>${v}</dd></div>` : "";
+    const facts = fact("colLen", esc(x.length_km != null ? t("km", x.length_km) : x.length_text)) + fact("colAlt", esc(x.altitude_m)) +
+      fact("colLevel", lvBadge(x.difficulty)) + fact("colTime", esc(x.tour)) + fact("colSeason", esc(x.season)) +
+      fact("factPave", esc(x.pavement)) + fact("factSystem", esc([x.system, x.sub_system].filter(Boolean).join("／")));
+    const ents = x.entrances.map((e, i) => `<li><span>${esc(t("entryN", i + 1))}${e.ele ? `・${esc(t("height", Math.round(e.ele)))}` : ""}${e.memo ? `・${esc(e.memo)}` : ""}</span>${ext(e.map_url, t("mapIt"))}</li>`);
+    openSheet(sheetShell(esc(x.name) + (x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""), x.location,
+      `<section><h3>${esc(t("secInfo"))}</h3><dl class="facts">${facts}</dl>${x.level_text ? `<p class="pnote">${esc(x.level_text)}</p>` : ""}</section>` +
+      (x.special ? `<section><h3>${esc(t("secSpecial"))}</h3><p class="pnote">${esc(x.special)}</p></section>` : "") +
+      (ents.length ? `<section><h3>${esc(t("secEntries"))}</h3><ul class="tracklist">${ents.join("")}</ul></section>` : "") +
+      `<section><h3>${esc(t("secAdmin"))}</h3><p class="pnote">${esc(x.admin)} ${tel(x.phone)}</p></section>` +
+      `<section><h3>${esc(t("secLinks"))}</h3><div class="linkrow">${ext(x.biji_url, t("biji"), t("bijiHint"))}</div></section>`));
+  }
+
+  // ---- 頁首「手機版／電腦版」按鈕：顯示目前偵測結果，按了強制切換 ----
+  function renderDevBtn() {
+    const d = device(), b = $("#devBtn");
+    b.textContent = t(d === "phone" ? "devPhone" : "devDesktop");
+    b.title = t("devSwitch", d);
+    b.setAttribute("aria-label", t("devSwitch", d));
+  }
+  function applyDevice() {
+    document.documentElement.dataset.device = device();
+    renderDevBtn();
+    renderBaiyue();
+    renderTrails();
+  }
 
   // ---------------------------------------------------------------- 我的百岳
   const mine = { climbed: null, summary: null, error: null, q: "", todo: false, saveTimer: null, statusMsg: [] };
@@ -1539,10 +1785,11 @@
   }
 
   // ---------------------------------------------------------------- 頁面切換
+  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", mine: "viewMine", watch: "viewWatch" };
   function setView(view) {
     state.view = view;
-    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", mine: "#viewMine", watch: "#viewWatch" };
-    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", mine: "#tabMine", watch: "#tabWatch" };
+    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", mine: "#viewMine", watch: "#viewWatch" };
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", mine: "#tabMine", watch: "#tabWatch" };
     for (const v of Object.keys(panels)) {
       $(tabs[v]).setAttribute("aria-selected", String(v === view));
       $(panels[v]).hidden = v !== view;
@@ -1550,9 +1797,11 @@
     $("#parks").hidden = view !== "cabins";
     $("#baiyueTitle").hidden = view !== "baiyue";
     $("#mineTitle").hidden = view !== "mine";
-    document.title = t({ cabins: "title", baiyue: "viewBaiyue", mine: "viewMine", watch: "viewWatch" }[view]);
+    $("#trailsTitle").hidden = view !== "trails";
+    document.title = t(VIEW_TITLE[view]);
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
+    if (view === "trails") loadTrails();
     if (view === "mine") loadMine();
     if (view === "watch") loadWatches();
     save();
@@ -1565,9 +1814,9 @@
     state.focusCabin = null;
     save(); renderInfo(); load();
   }));
-  document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button[data-metric]").forEach((b) => b.addEventListener("click", () => {
     state.metric = b.dataset.metric;
-    document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    document.querySelectorAll(".seg button[data-metric]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     save(); hideDetail(); render();
   }));
   $("#infoBtn").addEventListener("click", () => {
@@ -1614,6 +1863,25 @@
     const chip = e.target.closest("button.chip");
     if (chip) { closePeak(); jumpToCabin(chip.dataset.park, chip.dataset.cabin); }  // 從百岳跳到這個山屋的缺額
   });
+
+  document.querySelectorAll("#trKindSeg button").forEach((b) => b.addEventListener("click", () => {
+    trState.kind = b.dataset.kind; renderTrails();
+  }));
+  $("#trSearch").addEventListener("input", (e) => { trState.q = e.target.value; renderTrails(); });
+  $("#trCounty").addEventListener("change", (e) => { trState.county = e.target.value; renderTrails(); });
+  $("#trLevel").addEventListener("change", (e) => { trState.level = Number(e.target.value) || 6; renderTrails(); });
+  $("#trList").addEventListener("click", (e) => {
+    const s = e.target.closest("[data-small]");
+    if (s) { openSmall(s.dataset.small); return; }
+    const tr = e.target.closest("[data-trail]");
+    if (tr) openTrail(tr.dataset.trail);
+  });
+  $("#devBtn").addEventListener("click", () => {
+    const next = device() === "phone" ? "desktop" : "phone";
+    deviceOverride = next === autoDevice() ? null : next;  // 切回與偵測結果相同時，就恢復自動偵測
+    save(); applyDevice();
+  });
+  phoneQuery.addEventListener("change", () => { if (!deviceOverride) applyDevice(); });
 
   $("#mineSuggest").addEventListener("click", (e) => {
     const chip = e.target.closest("button.chip");
@@ -1681,7 +1949,7 @@
 
   // ---------------------------------------------------------------- 初始狀態
   selectPark(state.park);
-  document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.metric === state.metric)));
+  document.querySelectorAll(".seg button[data-metric]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.metric === state.metric)));
   applyLang();
   setView(state.view);
   load();
