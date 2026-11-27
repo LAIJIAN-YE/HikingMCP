@@ -1004,7 +1004,7 @@
     plStart: "起點", plEnd: "終點", plVia: "途經（依序）", plAdd: "選一個山頭或山屋", plAddBtn: "加入", plDep: "第 1 天出發",
     plGo: "計算行程", plGpx: "下載 GPX", plTxt: "產生 TXT", plUp: "上移", plDown: "下移", plDel: "移除",
     plNote: "選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。",
-    plLoading: "讀取路網中…", plNoPath: "這些點之間在路網上沒有連通的路，請換起終點或途經點。", plPick: "先選起點與終點。",
+    plLoading: "讀取路網中…", plEmptyHint: "起點和終點相同，也還沒有途經點：請用「加入」選要去的山頭或山屋，或選一個行程模板，再按「計算行程」。", plNoPath: "這些點之間在路網上沒有連通的路，請換起終點或途經點。", plPick: "先選起點與終點。",
     plDays: "總天數", plWalk: "總步行", plRest: "總休息", plDist: "總距離", plUpDown: "總上升／總下降",
     plColSeg: "區段", plColWalk: "行走(分)", plColArr: "抵達", plColRest: "休息(分)", plColNight: "過夜",
     plDay: (n) => `第 ${n} 天`, plDayDep: "出發", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => `${n} 天`,
@@ -1016,7 +1016,7 @@
     plStart: "Start", plEnd: "End", plVia: "Via (in order)", plAdd: "Pick a peak or hut", plAddBtn: "Add", plDep: "Day 1 start",
     plGo: "Plan trip", plGpx: "Download GPX", plTxt: "Make TXT", plUp: "Move up", plDown: "Move down", plDel: "Remove",
     plNote: "Choose an area, a start and an end (the same point means out and back), add the peaks or huts to pass, then press Plan trip. Tick Overnight in the table to start a new day; add rest time per segment. Times use DIN 33466 from distance and climb, multiplied by your pace factor (calibrate it on the GPX timing page). No publisher's walking times are used. The network only includes Top 100 routes that exist on OpenStreetMap.",
-    plLoading: "Loading the route network…", plNoPath: "These points aren't connected on the network. Change the start, end or via points.", plPick: "Choose a start and an end first.",
+    plLoading: "Loading the route network…", plEmptyHint: "Start and end are the same and there are no via points yet. Add a peak or hut with Add, or pick a template, then press Plan trip.", plNoPath: "These points aren't connected on the network. Change the start, end or via points.", plPick: "Choose a start and an end first.",
     plDays: "Days", plWalk: "Walking", plRest: "Rest", plDist: "Distance", plUpDown: "Total climb / descent",
     plColSeg: "Segment", plColWalk: "Walk (min)", plColArr: "Arrive", plColRest: "Rest (min)", plColNight: "Overnight",
     plDay: (n) => `Day ${n}`, plDayDep: "Start", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => `${n} days`,
@@ -2388,6 +2388,13 @@
     }
     $("#plPace").value = String(pace);
     renderPlanCfg();
+    // 第一次打開（還沒有行程）：直接套用這條主路線第一座山的單攻模板，畫面馬上有結果
+    if (!plan.result) autoTemplate();
+  }
+  function autoTemplate() {
+    const first = plan.data.groups[plan.group]?.peaks?.[0];
+    if (first) { $("#plTpl").value = first; applyTemplate(first); }
+    else $("#plTable").innerHTML = `<p class="empty">${esc(t("plEmptyHint"))}</p>`;
   }
   const plNode = (id) => plan.data.nodes[id];
   const plLabel = (n) => `${nm(n.name)}（${t("kind_" + n.kind) ?? n.kind}${n.ele != null ? `・${num(n.ele)} m` : ""}）`;
@@ -2463,6 +2470,12 @@
       const p = plPath(seq[i], seq[i + 1]);
       if (!p) { plan.result = null; $("#plTable").innerHTML = `<p class="empty">${esc(t("plNoPath"))}</p>`; $("#plStats").innerHTML = ""; $("#plExport").hidden = true; return; }
       steps.push(...p);
+    }
+    if (!steps.length) {   // 起終點相同又沒有途經點：沒有路線可算，要明確告訴使用者
+      plan.result = null;
+      $("#plStats").innerHTML = ""; $("#plExport").hidden = true;
+      $("#plTable").innerHTML = `<p class="empty">${esc(t("plEmptyHint"))}</p>`;
+      return;
     }
     // 把岔路合併：表格只列到下一個非岔路的節點
     const rows = [];
@@ -3102,7 +3115,7 @@
   $("#swCounty").addEventListener("change", (e) => { sw.county = e.target.value; sw.shown = 120; renderSweets(); });
   $("#swSearch").addEventListener("input", (e) => { sw.q = e.target.value; sw.shown = 120; renderSweets(); });
   $("#swMore").addEventListener("click", () => { sw.shown += 200; renderSweets(); });
-  $("#plGroup").addEventListener("change", (e) => { plan.group = Number(e.target.value); plan.start = plan.end = null; plan.via = []; plan.result = null; $("#plStats").innerHTML = ""; $("#plTable").innerHTML = ""; $("#plExport").hidden = true; renderPlanCfg(); });
+  $("#plGroup").addEventListener("change", (e) => { plan.group = Number(e.target.value); plan.start = plan.end = null; plan.via = []; plan.result = null; $("#plStats").innerHTML = ""; $("#plTable").innerHTML = ""; $("#plExport").hidden = true; renderPlanCfg(); autoTemplate(); });
   $("#plTpl").addEventListener("change", (e) => { if (e.target.value) applyTemplate(e.target.value); });
   $("#plStart").addEventListener("change", (e) => { plan.start = Number(e.target.value); });
   $("#plEnd").addEventListener("change", (e) => { plan.end = Number(e.target.value); });

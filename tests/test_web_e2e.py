@@ -882,6 +882,25 @@ def test_baiyue_summit_only_gpx_first(page: Page, server_url: str, api_calls: li
     expect(sheet.locator("details.traverse")).to_contain_text("南二段")
 
 
+def test_trip_planner_shows_result_on_open(mocked: Page):
+    """打開分頁就自動套用第一個模板算出結果；起終點相同又沒途經點時按計算要有明確提示。"""
+    page = mocked
+    page.get_by_role("tab", name="行程規劃").click()
+    expect(page.locator("#plStats")).to_contain_text("天", timeout=15_000)
+    expect(page.locator("#plTable")).not_to_contain_text("讀取路網中")
+    # 換主路線也自動有結果
+    opts = page.locator("#plGroup option")
+    if opts.count() > 1:
+        page.locator("#plGroup").select_option(opts.nth(1).get_attribute("value"))
+        expect(page.locator("#plStats")).to_contain_text("天")
+    # 清掉途經點、起終點設成同一點 → 按計算會提示
+    while page.locator("#plVia [data-pldel]").count():
+        page.locator("#plVia [data-pldel]").first.click()
+    page.locator("#plEnd").select_option(page.locator("#plStart").input_value())
+    page.get_by_role("button", name="計算行程").click()
+    expect(page.locator("#plTable")).to_contain_text("請用「加入」選要去的山頭")
+
+
 def test_trip_planner(mocked: Page):
     page = mocked
     page.get_by_role("tab", name="行程規劃").click()
