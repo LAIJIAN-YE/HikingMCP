@@ -2598,8 +2598,10 @@
     if (!planMap) {
       planMap = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty", bounds, fitBoundsOptions: { padding: 30 }, attributionControl: false });
       planMap.addControl(new maplibregl.NavigationControl({ showCompass: false }));
-      planMap.on("load", addLine);
-    } else addLine();
+      planMap.once("load", addLine);
+    } else if (planMap.isStyleLoaded()) addLine();
+    else planMap.once("load", addLine);   // 連續快速重算時，底圖樣式可能還沒載完：等載完再畫（否則 addSource 會拋錯）
+    planMap.resize();
     (plan.markers || []).forEach((m) => m.remove());
     const seen = new Set();
     plan.markers = rows.flatMap((r) => [r.from, r.to]).filter((id) => !seen.has(id) && seen.add(id)).map((id) => {

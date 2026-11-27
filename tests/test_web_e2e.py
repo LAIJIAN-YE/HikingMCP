@@ -893,6 +893,8 @@ def test_trip_planner_shows_result_on_open(mocked: Page):
     if opts.count() > 1:
         page.locator("#plGroup").select_option(opts.nth(1).get_attribute("value"))
         expect(page.locator("#plStats")).to_contain_text("天")
+    # 連續重算（開分頁自動算＋換路線）後地圖仍要顯示
+    expect(page.locator("#plMap")).to_be_visible(timeout=15_000)
     # 清掉途經點、起終點設成同一點 → 按計算會提示
     while page.locator("#plVia [data-pldel]").count():
         page.locator("#plVia [data-pldel]").first.click()
