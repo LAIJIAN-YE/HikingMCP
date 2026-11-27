@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>汐止大尖山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7523274"><text>OpenStreetMap relation 7523274</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.051253" lon="121.668107"><name>登山口（低端）</name></wpt>
+<trk><name>汐止大尖山登山步道</name>
+<trkseg>
+<trkpt lat="25.051253" lon="121.668107"><ele>444</ele></trkpt>
+<trkpt lat="25.050612" lon="121.668412"><ele>451</ele></trkpt>
+<trkpt lat="25.049966" lon="121.668755"><ele>451</ele></trkpt>
+<trkpt lat="25.049689" lon="121.669352"><ele>451</ele></trkpt>
+<trkpt lat="25.049964" lon="121.670082"><ele>452</ele></trkpt>
+<trkpt lat="25.049884" lon="121.670828"><ele>455</ele></trkpt>
+<trkpt lat="25.049229" lon="121.671131"><ele>462</ele></trkpt>
+<trkpt lat="25.048592" lon="121.671478"><ele>468</ele></trkpt>
+<trkpt lat="25.048024" lon="121.671940"><ele>475</ele></trkpt>
+<trkpt lat="25.047521" lon="121.672474"><ele>499</ele></trkpt>
+<trkpt lat="25.047111" lon="121.673096"><ele>520</ele></trkpt>
+<trkpt lat="25.046721" lon="121.673721"><ele>536</ele></trkpt>
+<trkpt lat="25.046224" lon="121.674259"><ele>542</ele></trkpt>
+<trkpt lat="25.045646" lon="121.674675"><ele>554</ele></trkpt>
+<trkpt lat="25.045134" lon="121.675231"><ele>556</ele></trkpt>
+<trkpt lat="25.044487" lon="121.675357"><ele>561</ele></trkpt>
+<trkpt lat="25.043814" lon="121.675295"><ele>572</ele></trkpt>
+<trkpt lat="25.043440" lon="121.675914"><ele>569</ele></trkpt>
+<trkpt lat="25.043319" lon="121.676690"><ele>567</ele></trkpt>
+<trkpt lat="25.043135" lon="121.677449"><ele>561</ele></trkpt>
+<trkpt lat="25.042801" lon="121.678130"><ele>568</ele></trkpt>
+<trkpt lat="25.042237" lon="121.678622"><ele>581</ele></trkpt>
+<trkpt lat="25.041568" lon="121.678877"><ele>585</ele></trkpt>
+<trkpt lat="25.041421" lon="121.679396"><ele>597</ele></trkpt>
+<trkpt lat="25.041246" lon="121.680153"><ele>619</ele></trkpt>
+<trkpt lat="25.041054" lon="121.680837"><ele>631</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.052928" lon="121.662965"><ele>237</ele></trkpt>
+<trkpt lat="25.053070" lon="121.663690"><ele>250</ele></trkpt>
+<trkpt lat="25.052960" lon="121.664455"><ele>272</ele></trkpt>
+<trkpt lat="25.052888" lon="121.665231"><ele>303</ele></trkpt>
+<trkpt lat="25.052601" lon="121.665942"><ele>323</ele></trkpt>
+<trkpt lat="25.052291" lon="121.666654"><ele>364</ele></trkpt>
+<trkpt lat="25.051875" lon="121.667297"><ele>392</ele></trkpt>
+<trkpt lat="25.051505" lon="121.667973"><ele>431</ele></trkpt>
+<trkpt lat="25.051140" lon="121.668097"><ele>447</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.052911" lon="121.662891"><ele>235</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.049306" lon="121.666734"><ele>357</ele></trkpt>
+<trkpt lat="25.049525" lon="121.667452"><ele>389</ele></trkpt>
+<trkpt lat="25.049868" lon="121.668112"><ele>436</ele></trkpt>
+<trkpt lat="25.050534" lon="121.668261"><ele>448</ele></trkpt>
+<trkpt lat="25.050612" lon="121.668427"><ele>451</ele></trkpt>
+<trkpt lat="25.050030" lon="121.668895"><ele>449</ele></trkpt>
+<trkpt lat="25.049449" lon="121.669364"><ele>447</ele></trkpt>
+<trkpt lat="25.048874" lon="121.669833"><ele>427</ele></trkpt>
+<trkpt lat="25.048256" lon="121.670205"><ele>422</ele></trkpt>
+<trkpt lat="25.048567" lon="121.670031"><ele>424</ele></trkpt>
+<trkpt lat="25.049194" lon="121.669643"><ele>434</ele></trkpt>
+<trkpt lat="25.049657" lon="121.669519"><ele>449</ele></trkpt>
+<trkpt lat="25.049711" lon="121.669423"><ele>451</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>波津加山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8653382"><text>OpenStreetMap relation 8653382</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.206783" lon="121.008579"><name>登山口（低端）</name></wpt>
+<trk><name>波津加山步道</name>
+<trkseg>
+<trkpt lat="24.206783" lon="121.008579"><ele>867</ele></trkpt>
+<trkpt lat="24.207403" lon="121.008513"><ele>860</ele></trkpt>
+<trkpt lat="24.208045" lon="121.008549"><ele>820</ele></trkpt>
+<trkpt lat="24.208715" lon="121.008535"><ele>786</ele></trkpt>
+<trkpt lat="24.209349" lon="121.008856"><ele>816</ele></trkpt>
+<trkpt lat="24.210050" lon="121.008913"><ele>838</ele></trkpt>
+<trkpt lat="24.210639" lon="121.009265"><ele>851</ele></trkpt>
+<trkpt lat="24.211044" lon="121.009134"><ele>873</ele></trkpt>
+<trkpt lat="24.211643" lon="121.009067"><ele>895</ele></trkpt>
+<trkpt lat="24.212336" lon="121.009056"><ele>910</ele></trkpt>
+<trkpt lat="24.212829" lon="121.008774"><ele>928</ele></trkpt>
+<trkpt lat="24.213295" lon="121.008299"><ele>953</ele></trkpt>
+<trkpt lat="24.213839" lon="121.008220"><ele>989</ele></trkpt>
+<trkpt lat="24.214158" lon="121.007940"><ele>1012</ele></trkpt>
+<trkpt lat="24.214546" lon="121.007912"><ele>1045</ele></trkpt>
+<trkpt lat="24.214672" lon="121.007628"><ele>1060</ele></trkpt>
+<trkpt lat="24.215307" lon="121.007732"><ele>1093</ele></trkpt>
+<trkpt lat="24.215784" lon="121.007924"><ele>1136</ele></trkpt>
+<trkpt lat="24.216128" lon="121.007924"><ele>1152</ele></trkpt>
+<trkpt lat="24.216461" lon="121.007929"><ele>1178</ele></trkpt>
+<trkpt lat="24.216992" lon="121.007913"><ele>1222</ele></trkpt>
+<trkpt lat="24.217543" lon="121.008182"><ele>1275</ele></trkpt>
+<trkpt lat="24.218155" lon="121.008306"><ele>1325</ele></trkpt>
+<trkpt lat="24.218729" lon="121.008313"><ele>1356</ele></trkpt>
+<trkpt lat="24.219224" lon="121.008315"><ele>1386</ele></trkpt>
+<trkpt lat="24.219608" lon="121.007940"><ele>1415</ele></trkpt>
+<trkpt lat="24.219952" lon="121.007449"><ele>1452</ele></trkpt>
+<trkpt lat="24.220456" lon="121.007383"><ele>1481</ele></trkpt>
+<trkpt lat="24.220864" lon="121.007558"><ele>1505</ele></trkpt>
+<trkpt lat="24.221402" lon="121.007577"><ele>1530</ele></trkpt>
+<trkpt lat="24.222037" lon="121.007374"><ele>1541</ele></trkpt>
+<trkpt lat="24.222703" lon="121.007309"><ele>1552</ele></trkpt>
+<trkpt lat="24.223237" lon="121.007771"><ele>1555</ele></trkpt>
+<trkpt lat="24.223690" lon="121.008326"><ele>1556</ele></trkpt>
+<trkpt lat="24.224080" lon="121.008981"><ele>1575</ele></trkpt>
+<trkpt lat="24.224413" lon="121.009607"><ele>1603</ele></trkpt>
+<trkpt lat="24.224638" lon="121.009755"><ele>1612</ele></trkpt>
+<trkpt lat="24.225196" lon="121.010207"><ele>1655</ele></trkpt>
+<trkpt lat="24.225819" lon="121.010530"><ele>1691</ele></trkpt>
+<trkpt lat="24.226365" lon="121.010960"><ele>1706</ele></trkpt>
+<trkpt lat="24.226932" lon="121.011397"><ele>1706</ele></trkpt>
+<trkpt lat="24.227620" lon="121.011532"><ele>1725</ele></trkpt>
+<trkpt lat="24.228242" lon="121.011522"><ele>1756</ele></trkpt>
+<trkpt lat="24.228558" lon="121.011396"><ele>1770</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

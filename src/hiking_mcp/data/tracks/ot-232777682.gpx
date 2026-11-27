@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/232777682"><text>OpenStreetMap way 232777682</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.625267" lon="120.267212"><name>登山口（低端）</name></wpt>
+<trk><name>步道</name>
+<trkseg>
+<trkpt lat="22.627481" lon="120.268985"><ele>51</ele></trkpt>
+<trkpt lat="22.627079" lon="120.268398"><ele>52</ele></trkpt>
+<trkpt lat="22.626411" lon="120.268202"><ele>54</ele></trkpt>
+<trkpt lat="22.625818" lon="120.267912"><ele>53</ele></trkpt>
+<trkpt lat="22.625474" lon="120.267262"><ele>36</ele></trkpt>
+<trkpt lat="22.625267" lon="120.267212"><ele>37</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

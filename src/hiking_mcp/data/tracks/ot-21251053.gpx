@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>柴崁坪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/21251053"><text>OpenStreetMap relation 21251053</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.919415" lon="120.916793"><name>登山口（低端）</name></wpt>
+<trk><name>柴崁坪步道</name>
+<trkseg>
+<trkpt lat="23.921713" lon="120.914853"><ele>612</ele></trkpt>
+<trkpt lat="23.922429" lon="120.914886"><ele>618</ele></trkpt>
+<trkpt lat="23.923073" lon="120.915188"><ele>630</ele></trkpt>
+<trkpt lat="23.923390" lon="120.915350"><ele>629</ele></trkpt>
+<trkpt lat="23.923973" lon="120.915689"><ele>620</ele></trkpt>
+<trkpt lat="23.924122" lon="120.915880"><ele>620</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.920107" lon="120.913967"><ele>614</ele></trkpt>
+<trkpt lat="23.920639" lon="120.914296"><ele>615</ele></trkpt>
+<trkpt lat="23.921098" lon="120.914679"><ele>614</ele></trkpt>
+<trkpt lat="23.921650" lon="120.914820"><ele>612</ele></trkpt>
+<trkpt lat="23.921002" lon="120.914478"><ele>613</ele></trkpt>
+<trkpt lat="23.920354" lon="120.914137"><ele>615</ele></trkpt>
+<trkpt lat="23.920229" lon="120.914442"><ele>617</ele></trkpt>
+<trkpt lat="23.920033" lon="120.915165"><ele>603</ele></trkpt>
+<trkpt lat="23.919638" lon="120.915773"><ele>586</ele></trkpt>
+<trkpt lat="23.919215" lon="120.915433"><ele>589</ele></trkpt>
+<trkpt lat="23.918869" lon="120.916110"><ele>582</ele></trkpt>
+<trkpt lat="23.919007" lon="120.916711"><ele>587</ele></trkpt>
+<trkpt lat="23.919415" lon="120.916793"><ele>581</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

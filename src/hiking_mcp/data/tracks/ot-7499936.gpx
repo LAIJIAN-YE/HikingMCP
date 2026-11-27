@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>銀河洞越嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7499936"><text>OpenStreetMap relation 7499936</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.958698" lon="121.581166"><name>登山口（低端）</name></wpt>
+<trk><name>銀河洞越嶺步道</name>
+<trkseg>
+<trkpt lat="24.958698" lon="121.581166"><ele>180</ele></trkpt>
+<trkpt lat="24.958336" lon="121.581805"><ele>187</ele></trkpt>
+<trkpt lat="24.958369" lon="121.582556"><ele>222</ele></trkpt>
+<trkpt lat="24.958468" lon="121.583306"><ele>271</ele></trkpt>
+<trkpt lat="24.957950" lon="121.583493"><ele>299</ele></trkpt>
+<trkpt lat="24.958616" lon="121.583736"><ele>292</ele></trkpt>
+<trkpt lat="24.959114" lon="121.584250"><ele>326</ele></trkpt>
+<trkpt lat="24.959698" lon="121.584666"><ele>314</ele></trkpt>
+<trkpt lat="24.960077" lon="121.585185"><ele>324</ele></trkpt>
+<trkpt lat="24.960370" lon="121.584462"><ele>332</ele></trkpt>
+<trkpt lat="24.960795" lon="121.583839"><ele>351</ele></trkpt>
+<trkpt lat="24.961347" lon="121.583383"><ele>352</ele></trkpt>
+<trkpt lat="24.962052" lon="121.583396"><ele>345</ele></trkpt>
+<trkpt lat="24.962434" lon="121.583791"><ele>354</ele></trkpt>
+<trkpt lat="24.963124" lon="121.583607"><ele>342</ele></trkpt>
+<trkpt lat="24.963691" lon="121.583860"><ele>344</ele></trkpt>
+<trkpt lat="24.964266" lon="121.583849"><ele>345</ele></trkpt>
+<trkpt lat="24.964443" lon="121.583095"><ele>340</ele></trkpt>
+<trkpt lat="24.964687" lon="121.582768"><ele>341</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

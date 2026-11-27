@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>廣天宮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12803736"><text>OpenStreetMap relation 12803736</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.949086" lon="120.607645"><name>登山口（低端）</name></wpt>
+<trk><name>廣天宮步道</name>
+<trkseg>
+<trkpt lat="23.949086" lon="120.607645"><ele>97</ele></trkpt>
+<trkpt lat="23.948592" lon="120.608002"><ele>96</ele></trkpt>
+<trkpt lat="23.948768" lon="120.608608"><ele>116</ele></trkpt>
+<trkpt lat="23.948876" lon="120.609376"><ele>127</ele></trkpt>
+<trkpt lat="23.949363" lon="120.609914"><ele>131</ele></trkpt>
+<trkpt lat="23.949657" lon="120.610603"><ele>132</ele></trkpt>
+<trkpt lat="23.949680" lon="120.611318"><ele>138</ele></trkpt>
+<trkpt lat="23.949775" lon="120.612089"><ele>149</ele></trkpt>
+<trkpt lat="23.949666" lon="120.612814"><ele>159</ele></trkpt>
+<trkpt lat="23.949477" lon="120.613459"><ele>163</ele></trkpt>
+<trkpt lat="23.949285" lon="120.613385"><ele>161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

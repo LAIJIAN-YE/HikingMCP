@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>乾溪山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1478808834"><text>OpenStreetMap way 1478808834</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.976085" lon="121.737432"><name>登山口（低端）</name></wpt>
+<trk><name>乾溪山步道</name>
+<trkseg>
+<trkpt lat="24.979893" lon="121.738884"><ele>645</ele></trkpt>
+<trkpt lat="24.979361" lon="121.738491"><ele>654</ele></trkpt>
+<trkpt lat="24.978731" lon="121.738525"><ele>647</ele></trkpt>
+<trkpt lat="24.978294" lon="121.738236"><ele>643</ele></trkpt>
+<trkpt lat="24.977606" lon="121.738138"><ele>630</ele></trkpt>
+<trkpt lat="24.977005" lon="121.738048"><ele>614</ele></trkpt>
+<trkpt lat="24.976501" lon="121.737677"><ele>605</ele></trkpt>
+<trkpt lat="24.976085" lon="121.737432"><ele>600</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

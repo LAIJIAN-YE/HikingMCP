@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>猴探井登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/415433135"><text>OpenStreetMap way 415433135</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.909274" lon="120.626661"><name>登山口（低端）</name></wpt>
+<trk><name>猴探井登山步道</name>
+<trkseg>
+<trkpt lat="23.909274" lon="120.626661"><ele>289</ele></trkpt>
+<trkpt lat="23.909293" lon="120.627447"><ele>305</ele></trkpt>
+<trkpt lat="23.909311" lon="120.628234"><ele>316</ele></trkpt>
+<trkpt lat="23.909324" lon="120.629020"><ele>336</ele></trkpt>
+<trkpt lat="23.909350" lon="120.629798"><ele>355</ele></trkpt>
+<trkpt lat="23.908923" lon="120.630327"><ele>383</ele></trkpt>
+<trkpt lat="23.908635" lon="120.630479"><ele>399</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

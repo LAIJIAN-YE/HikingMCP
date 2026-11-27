@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南華山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/497478951"><text>OpenStreetMap way 497478951</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.029168" lon="121.279843"><name>登山口（低端）</name></wpt>
+<trk><name>南華山步道</name>
+<trkseg>
+<trkpt lat="24.029168" lon="121.279843"><ele>2798</ele></trkpt>
+<trkpt lat="24.029542" lon="121.280429"><ele>2813</ele></trkpt>
+<trkpt lat="24.030132" lon="121.280403"><ele>2840</ele></trkpt>
+<trkpt lat="24.030707" lon="121.280752"><ele>2855</ele></trkpt>
+<trkpt lat="24.031231" lon="121.281205"><ele>2882</ele></trkpt>
+<trkpt lat="24.031831" lon="121.281596"><ele>2927</ele></trkpt>
+<trkpt lat="24.032496" lon="121.281756"><ele>2938</ele></trkpt>
+<trkpt lat="24.033188" lon="121.281929"><ele>2960</ele></trkpt>
+<trkpt lat="24.033718" lon="121.282359"><ele>2979</ele></trkpt>
+<trkpt lat="24.034326" lon="121.282744"><ele>3001</ele></trkpt>
+<trkpt lat="24.034956" lon="121.282962"><ele>3022</ele></trkpt>
+<trkpt lat="24.035466" lon="121.283458"><ele>3043</ele></trkpt>
+<trkpt lat="24.036068" lon="121.283865"><ele>3057</ele></trkpt>
+<trkpt lat="24.036698" lon="121.284218"><ele>3083</ele></trkpt>
+<trkpt lat="24.037253" lon="121.284711"><ele>3106</ele></trkpt>
+<trkpt lat="24.037701" lon="121.285140"><ele>3118</ele></trkpt>
+<trkpt lat="24.038382" lon="121.285338"><ele>3143</ele></trkpt>
+<trkpt lat="24.039014" lon="121.285624"><ele>3166</ele></trkpt>
+<trkpt lat="24.039281" lon="121.285851"><ele>3170</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>壽山步道元亨寺線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17419047"><text>OpenStreetMap relation 17419047</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.640658" lon="120.277845"><name>登山口（低端）</name></wpt>
+<trk><name>壽山步道元亨寺線</name>
+<trkseg>
+<trkpt lat="22.640658" lon="120.277845"><ele>28</ele></trkpt>
+<trkpt lat="22.640935" lon="120.277186"><ele>43</ele></trkpt>
+<trkpt lat="22.641442" lon="120.276634"><ele>47</ele></trkpt>
+<trkpt lat="22.641021" lon="120.276919"><ele>52</ele></trkpt>
+<trkpt lat="22.640840" lon="120.276801"><ele>59</ele></trkpt>
+<trkpt lat="22.641311" lon="120.276254"><ele>66</ele></trkpt>
+<trkpt lat="22.640910" lon="120.276162"><ele>77</ele></trkpt>
+<trkpt lat="22.640256" lon="120.276034"><ele>84</ele></trkpt>
+<trkpt lat="22.640336" lon="120.275376"><ele>91</ele></trkpt>
+<trkpt lat="22.640753" lon="120.274763"><ele>95</ele></trkpt>
+<trkpt lat="22.641280" lon="120.274293"><ele>99</ele></trkpt>
+<trkpt lat="22.641593" lon="120.273598"><ele>103</ele></trkpt>
+<trkpt lat="22.642069" lon="120.273041"><ele>105</ele></trkpt>
+<trkpt lat="22.642273" lon="120.272322"><ele>103</ele></trkpt>
+<trkpt lat="22.642822" lon="120.271823"><ele>107</ele></trkpt>
+<trkpt lat="22.643488" lon="120.271672"><ele>108</ele></trkpt>
+<trkpt lat="22.644110" lon="120.271295"><ele>105</ele></trkpt>
+<trkpt lat="22.644763" lon="120.270977"><ele>102</ele></trkpt>
+<trkpt lat="22.645480" lon="120.270936"><ele>103</ele></trkpt>
+<trkpt lat="22.645774" lon="120.270728"><ele>113</ele></trkpt>
+<trkpt lat="22.645102" lon="120.270462"><ele>125</ele></trkpt>
+<trkpt lat="22.644393" lon="120.270357"><ele>135</ele></trkpt>
+<trkpt lat="22.643747" lon="120.270064"><ele>138</ele></trkpt>
+<trkpt lat="22.643098" lon="120.269770"><ele>147</ele></trkpt>
+<trkpt lat="22.642407" lon="120.269964"><ele>152</ele></trkpt>
+<trkpt lat="22.641698" lon="120.270080"><ele>157</ele></trkpt>
+<trkpt lat="22.641228" lon="120.269522"><ele>174</ele></trkpt>
+<trkpt lat="22.640689" lon="120.269016"><ele>181</ele></trkpt>
+<trkpt lat="22.639999" lon="120.268803"><ele>173</ele></trkpt>
+<trkpt lat="22.640066" lon="120.268556"><ele>185</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

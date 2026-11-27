@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖桶山稜線路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/589460059"><text>OpenStreetMap way 589460059</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.646912" lon="121.658952"><name>登山口（低端）</name></wpt>
+<trk><name>大湖桶山稜線路</name>
+<trkseg>
+<trkpt lat="24.646912" lon="121.658952"><ele>495</ele></trkpt>
+<trkpt lat="24.646417" lon="121.658428"><ele>516</ele></trkpt>
+<trkpt lat="24.645990" lon="121.657871"><ele>531</ele></trkpt>
+<trkpt lat="24.645758" lon="121.657167"><ele>527</ele></trkpt>
+<trkpt lat="24.645169" lon="121.656756"><ele>542</ele></trkpt>
+<trkpt lat="24.644745" lon="121.656796"><ele>554</ele></trkpt>
+<trkpt lat="24.644083" lon="121.656583"><ele>568</ele></trkpt>
+<trkpt lat="24.643763" lon="121.655923"><ele>573</ele></trkpt>
+<trkpt lat="24.643139" lon="121.655620"><ele>583</ele></trkpt>
+<trkpt lat="24.643233" lon="121.654881"><ele>590</ele></trkpt>
+<trkpt lat="24.642618" lon="121.654890"><ele>606</ele></trkpt>
+<trkpt lat="24.641956" lon="121.655065"><ele>637</ele></trkpt>
+<trkpt lat="24.641317" lon="121.654753"><ele>638</ele></trkpt>
+<trkpt lat="24.640623" lon="121.654643"><ele>651</ele></trkpt>
+<trkpt lat="24.639949" lon="121.654403"><ele>665</ele></trkpt>
+<trkpt lat="24.639287" lon="121.654546"><ele>692</ele></trkpt>
+<trkpt lat="24.638717" lon="121.654187"><ele>704</ele></trkpt>
+<trkpt lat="24.638149" lon="121.653798"><ele>707</ele></trkpt>
+<trkpt lat="24.637467" lon="121.653591"><ele>715</ele></trkpt>
+<trkpt lat="24.636858" lon="121.653212"><ele>716</ele></trkpt>
+<trkpt lat="24.636637" lon="121.653104"><ele>719</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

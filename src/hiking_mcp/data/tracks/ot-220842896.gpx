@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北大武山登山口聯絡道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/220842896"><text>OpenStreetMap way 220842896</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.620667" lon="120.703671"><name>登山口（低端）</name></wpt>
+<trk><name>北大武山登山口聯絡道路</name>
+<trkseg>
+<trkpt lat="22.620667" lon="120.703671"><ele>1379</ele></trkpt>
+<trkpt lat="22.621023" lon="120.704347"><ele>1391</ele></trkpt>
+<trkpt lat="22.621380" lon="120.705022"><ele>1413</ele></trkpt>
+<trkpt lat="22.621628" lon="120.705746"><ele>1416</ele></trkpt>
+<trkpt lat="22.622224" lon="120.706066"><ele>1416</ele></trkpt>
+<trkpt lat="22.622878" lon="120.706294"><ele>1434</ele></trkpt>
+<trkpt lat="22.623551" lon="120.706529"><ele>1438</ele></trkpt>
+<trkpt lat="22.623921" lon="120.706702"><ele>1442</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.619573" lon="120.701441"><ele>1348</ele></trkpt>
+<trkpt lat="22.619862" lon="120.702150"><ele>1352</ele></trkpt>
+<trkpt lat="22.620230" lon="120.702815"><ele>1366</ele></trkpt>
+<trkpt lat="22.620597" lon="120.703484"><ele>1377</ele></trkpt>
+<trkpt lat="22.620667" lon="120.703671"><ele>1379</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

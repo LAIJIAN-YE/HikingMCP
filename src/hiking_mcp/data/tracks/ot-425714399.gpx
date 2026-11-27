@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>濟公廟上稜線(溼滑)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/425714399"><text>OpenStreetMap way 425714399</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.880064" lon="121.373889"><name>登山口（低端）</name></wpt>
+<trk><name>濟公廟上稜線(溼滑)</name>
+<trkseg>
+<trkpt lat="24.880064" lon="121.373889"><ele>220</ele></trkpt>
+<trkpt lat="24.879492" lon="121.374137"><ele>257</ele></trkpt>
+<trkpt lat="24.878806" lon="121.374196"><ele>291</ele></trkpt>
+<trkpt lat="24.878098" lon="121.374143"><ele>347</ele></trkpt>
+<trkpt lat="24.877829" lon="121.374583"><ele>360</ele></trkpt>
+<trkpt lat="24.877684" lon="121.375087"><ele>375</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>上清宮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/379544849"><text>OpenStreetMap way 379544849</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.151281" lon="121.504675"><name>登山口（低端）</name></wpt>
+<trk><name>上清宮步道</name>
+<trkseg>
+<trkpt lat="25.151281" lon="121.504675"><ele>212</ele></trkpt>
+<trkpt lat="25.151897" lon="121.504450"><ele>240</ele></trkpt>
+<trkpt lat="25.152219" lon="121.504224"><ele>258</ele></trkpt>
+<trkpt lat="25.152843" lon="121.504208"><ele>271</ele></trkpt>
+<trkpt lat="25.153404" lon="121.503831"><ele>278</ele></trkpt>
+<trkpt lat="25.153701" lon="121.503942"><ele>283</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鹿林山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13678204"><text>OpenStreetMap relation 13678204</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.474549" lon="120.878884"><name>登山口（低端）</name></wpt>
+<trk><name>鹿林山登山步道</name>
+<trkseg>
+<trkpt lat="23.467702" lon="120.880774"><ele>2852</ele></trkpt>
+<trkpt lat="23.467889" lon="120.881466"><ele>2845</ele></trkpt>
+<trkpt lat="23.468344" lon="120.882026"><ele>2838</ele></trkpt>
+<trkpt lat="23.468971" lon="120.882140"><ele>2832</ele></trkpt>
+<trkpt lat="23.469677" lon="120.882128"><ele>2804</ele></trkpt>
+<trkpt lat="23.470353" lon="120.882296"><ele>2787</ele></trkpt>
+<trkpt lat="23.471018" lon="120.882542"><ele>2775</ele></trkpt>
+<trkpt lat="23.471693" lon="120.882650"><ele>2763</ele></trkpt>
+<trkpt lat="23.472207" lon="120.883101"><ele>2765</ele></trkpt>
+<trkpt lat="23.472712" lon="120.883616"><ele>2780</ele></trkpt>
+<trkpt lat="23.473275" lon="120.884061"><ele>2781</ele></trkpt>
+<trkpt lat="23.473448" lon="120.884702"><ele>2773</ele></trkpt>
+<trkpt lat="23.473602" lon="120.884870"><ele>2764</ele></trkpt>
+<trkpt lat="23.474181" lon="120.884829"><ele>2759</ele></trkpt>
+<trkpt lat="23.474829" lon="120.885079"><ele>2742</ele></trkpt>
+<trkpt lat="23.475348" lon="120.885380"><ele>2736</ele></trkpt>
+<trkpt lat="23.475486" lon="120.885314"><ele>2736</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.467831" lon="120.880732"><ele>2850</ele></trkpt>
+<trkpt lat="23.468235" lon="120.880700"><ele>2836</ele></trkpt>
+<trkpt lat="23.468416" lon="120.880055"><ele>2817</ele></trkpt>
+<trkpt lat="23.469077" lon="120.879767"><ele>2795</ele></trkpt>
+<trkpt lat="23.469781" lon="120.879783"><ele>2781</ele></trkpt>
+<trkpt lat="23.470384" lon="120.880194"><ele>2762</ele></trkpt>
+<trkpt lat="23.470628" lon="120.880061"><ele>2753</ele></trkpt>
+<trkpt lat="23.470959" lon="120.880610"><ele>2747</ele></trkpt>
+<trkpt lat="23.471323" lon="120.880773"><ele>2732</ele></trkpt>
+<trkpt lat="23.471386" lon="120.880411"><ele>2729</ele></trkpt>
+<trkpt lat="23.471912" lon="120.880729"><ele>2714</ele></trkpt>
+<trkpt lat="23.472020" lon="120.880073"><ele>2705</ele></trkpt>
+<trkpt lat="23.471770" lon="120.879712"><ele>2698</ele></trkpt>
+<trkpt lat="23.472050" lon="120.879647"><ele>2688</ele></trkpt>
+<trkpt lat="23.472327" lon="120.879438"><ele>2664</ele></trkpt>
+<trkpt lat="23.472683" lon="120.879075"><ele>2641</ele></trkpt>
+<trkpt lat="23.473054" lon="120.879442"><ele>2630</ele></trkpt>
+<trkpt lat="23.473316" lon="120.879480"><ele>2608</ele></trkpt>
+<trkpt lat="23.473648" lon="120.879373"><ele>2595</ele></trkpt>
+<trkpt lat="23.473860" lon="120.879067"><ele>2578</ele></trkpt>
+<trkpt lat="23.474266" lon="120.879048"><ele>2553</ele></trkpt>
+<trkpt lat="23.474549" lon="120.878884"><ele>2526</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

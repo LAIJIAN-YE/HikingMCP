@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麻斯廩水圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1268398017"><text>OpenStreetMap way 1268398017</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.184957" lon="121.649000"><name>登山口（低端）</name></wpt>
+<trk><name>麻斯廩水圳步道</name>
+<trkseg>
+<trkpt lat="25.178288" lon="121.650105"><ele>251</ele></trkpt>
+<trkpt lat="25.179006" lon="121.650126"><ele>250</ele></trkpt>
+<trkpt lat="25.179724" lon="121.650139"><ele>240</ele></trkpt>
+<trkpt lat="25.180443" lon="121.650164"><ele>237</ele></trkpt>
+<trkpt lat="25.181146" lon="121.650293"><ele>229</ele></trkpt>
+<trkpt lat="25.181827" lon="121.650547"><ele>228</ele></trkpt>
+<trkpt lat="25.182526" lon="121.650462"><ele>221</ele></trkpt>
+<trkpt lat="25.183168" lon="121.650136"><ele>214</ele></trkpt>
+<trkpt lat="25.183837" lon="121.649918"><ele>206</ele></trkpt>
+<trkpt lat="25.184402" lon="121.649469"><ele>205</ele></trkpt>
+<trkpt lat="25.184953" lon="121.649007"><ele>199</ele></trkpt>
+<trkpt lat="25.184957" lon="121.649000"><ele>199</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

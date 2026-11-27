@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中寮山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/457820830"><text>OpenStreetMap way 457820830</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.807488" lon="120.417028"><name>登山口（低端）</name></wpt>
+<trk><name>中寮山登山路線</name>
+<trkseg>
+<trkpt lat="22.807488" lon="120.417028"><ele>309</ele></trkpt>
+<trkpt lat="22.807585" lon="120.417786"><ele>315</ele></trkpt>
+<trkpt lat="22.807871" lon="120.418458"><ele>320</ele></trkpt>
+<trkpt lat="22.807727" lon="120.419134"><ele>317</ele></trkpt>
+<trkpt lat="22.807347" lon="120.419794"><ele>317</ele></trkpt>
+<trkpt lat="22.807252" lon="120.420541"><ele>321</ele></trkpt>
+<trkpt lat="22.807393" lon="120.420702"><ele>320</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

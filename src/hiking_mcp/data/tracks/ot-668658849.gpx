@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>沿山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/668658849"><text>OpenStreetMap way 668658849</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.264133" lon="120.479983"><name>登山口（低端）</name></wpt>
+<trk><name>沿山步道</name>
+<trkseg>
+<trkpt lat="23.265796" lon="120.478524"><ele>254</ele></trkpt>
+<trkpt lat="23.266064" lon="120.477960"><ele>243</ele></trkpt>
+<trkpt lat="23.265616" lon="120.478531"><ele>250</ele></trkpt>
+<trkpt lat="23.265142" lon="120.479090"><ele>261</ele></trkpt>
+<trkpt lat="23.264602" lon="120.479317"><ele>253</ele></trkpt>
+<trkpt lat="23.264184" lon="120.479917"><ele>250</ele></trkpt>
+<trkpt lat="23.264133" lon="120.479983"><ele>249</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

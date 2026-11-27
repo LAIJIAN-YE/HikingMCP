@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>榛山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13850011"><text>OpenStreetMap relation 13850011</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.494689" lon="121.111718"><name>登山口（低端）</name></wpt>
+<trk><name>榛山步道</name>
+<trkseg>
+<trkpt lat="24.494689" lon="121.111718"><ele>2040</ele></trkpt>
+<trkpt lat="24.494045" lon="121.111996"><ele>2049</ele></trkpt>
+<trkpt lat="24.493433" lon="121.112342"><ele>2052</ele></trkpt>
+<trkpt lat="24.493607" lon="121.113081"><ele>2050</ele></trkpt>
+<trkpt lat="24.493894" lon="121.113778"><ele>2038</ele></trkpt>
+<trkpt lat="24.493754" lon="121.114538"><ele>2050</ele></trkpt>
+<trkpt lat="24.493547" lon="121.115294"><ele>2037</ele></trkpt>
+<trkpt lat="24.493157" lon="121.115954"><ele>2049</ele></trkpt>
+<trkpt lat="24.492954" lon="121.116704"><ele>2049</ele></trkpt>
+<trkpt lat="24.492769" lon="121.117463"><ele>2034</ele></trkpt>
+<trkpt lat="24.492352" lon="121.118083"><ele>2040</ele></trkpt>
+<trkpt lat="24.491775" lon="121.118369"><ele>2045</ele></trkpt>
+<trkpt lat="24.491255" lon="121.118784"><ele>2037</ele></trkpt>
+<trkpt lat="24.490553" lon="121.118838"><ele>2044</ele></trkpt>
+<trkpt lat="24.490015" lon="121.118596"><ele>2068</ele></trkpt>
+<trkpt lat="24.490037" lon="121.117834"><ele>2099</ele></trkpt>
+<trkpt lat="24.490189" lon="121.117078"><ele>2139</ele></trkpt>
+<trkpt lat="24.490557" lon="121.116552"><ele>2172</ele></trkpt>
+<trkpt lat="24.490529" lon="121.116129"><ele>2200</ele></trkpt>
+<trkpt lat="24.490296" lon="121.115614"><ele>2240</ele></trkpt>
+<trkpt lat="24.490572" lon="121.115092"><ele>2271</ele></trkpt>
+<trkpt lat="24.491034" lon="121.114635"><ele>2288</ele></trkpt>
+<trkpt lat="24.491710" lon="121.114402"><ele>2281</ele></trkpt>
+<trkpt lat="24.491498" lon="121.114255"><ele>2284</ele></trkpt>
+<trkpt lat="24.490806" lon="121.114205"><ele>2293</ele></trkpt>
+<trkpt lat="24.490137" lon="121.114418"><ele>2305</ele></trkpt>
+<trkpt lat="24.489611" lon="121.114053"><ele>2308</ele></trkpt>
+<trkpt lat="24.490114" lon="121.113545"><ele>2285</ele></trkpt>
+<trkpt lat="24.490444" lon="121.113184"><ele>2251</ele></trkpt>
+<trkpt lat="24.491038" lon="121.112817"><ele>2196</ele></trkpt>
+<trkpt lat="24.491170" lon="121.112182"><ele>2168</ele></trkpt>
+<trkpt lat="24.490980" lon="121.111432"><ele>2138</ele></trkpt>
+<trkpt lat="24.491541" lon="121.111297"><ele>2121</ele></trkpt>
+<trkpt lat="24.492174" lon="121.111008"><ele>2104</ele></trkpt>
+<trkpt lat="24.492881" lon="121.110937"><ele>2090</ele></trkpt>
+<trkpt lat="24.493572" lon="121.111043"><ele>2074</ele></trkpt>
+<trkpt lat="24.494288" lon="121.111115"><ele>2055</ele></trkpt>
+<trkpt lat="24.494715" lon="121.111612"><ele>2039</ele></trkpt>
+<trkpt lat="24.494689" lon="121.111718"><ele>2040</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

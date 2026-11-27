@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>燦光寮古道支線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/706947328"><text>OpenStreetMap way 706947328</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.081248" lon="121.858805"><name>登山口（低端）</name></wpt>
+<trk><name>燦光寮古道支線</name>
+<trkseg>
+<trkpt lat="25.081248" lon="121.858805"><ele>219</ele></trkpt>
+<trkpt lat="25.081107" lon="121.859217"><ele>226</ele></trkpt>
+<trkpt lat="25.080700" lon="121.859453"><ele>253</ele></trkpt>
+<trkpt lat="25.080520" lon="121.860191"><ele>267</ele></trkpt>
+<trkpt lat="25.080376" lon="121.860886"><ele>294</ele></trkpt>
+<trkpt lat="25.080575" lon="121.861421"><ele>299</ele></trkpt>
+<trkpt lat="25.080258" lon="121.862087"><ele>325</ele></trkpt>
+<trkpt lat="25.080028" lon="121.862802"><ele>340</ele></trkpt>
+<trkpt lat="25.079986" lon="121.863572"><ele>345</ele></trkpt>
+<trkpt lat="25.079951" lon="121.864300"><ele>346</ele></trkpt>
+<trkpt lat="25.080102" lon="121.865024"><ele>353</ele></trkpt>
+<trkpt lat="25.080453" lon="121.865716"><ele>377</ele></trkpt>
+<trkpt lat="25.080836" lon="121.866389"><ele>380</ele></trkpt>
+<trkpt lat="25.081162" lon="121.867094"><ele>378</ele></trkpt>
+<trkpt lat="25.081680" lon="121.867631"><ele>374</ele></trkpt>
+<trkpt lat="25.082016" lon="121.867216"><ele>358</ele></trkpt>
+<trkpt lat="25.082350" lon="121.867863"><ele>365</ele></trkpt>
+<trkpt lat="25.082288" lon="121.868474"><ele>369</ele></trkpt>
+<trkpt lat="25.082518" lon="121.869165"><ele>377</ele></trkpt>
+<trkpt lat="25.083187" lon="121.869170"><ele>387</ele></trkpt>
+<trkpt lat="25.083259" lon="121.869921"><ele>401</ele></trkpt>
+<trkpt lat="25.083221" lon="121.870709"><ele>415</ele></trkpt>
+<trkpt lat="25.083137" lon="121.871399"><ele>429</ele></trkpt>
+<trkpt lat="25.083322" lon="121.872091"><ele>444</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳶嘴稍來山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/196111626"><text>OpenStreetMap way 196111626</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.235904" lon="120.962605"><name>登山口（低端）</name></wpt>
+<trk><name>鳶嘴稍來山步道</name>
+<trkseg>
+<trkpt lat="24.235904" lon="120.962605"><ele>1873</ele></trkpt>
+<trkpt lat="24.236575" lon="120.962468"><ele>1901</ele></trkpt>
+<trkpt lat="24.237281" lon="120.962351"><ele>1933</ele></trkpt>
+<trkpt lat="24.237993" lon="120.962373"><ele>1967</ele></trkpt>
+<trkpt lat="24.238402" lon="120.962118"><ele>2001</ele></trkpt>
+<trkpt lat="24.239099" lon="120.962124"><ele>2040</ele></trkpt>
+<trkpt lat="24.239684" lon="120.962096"><ele>2083</ele></trkpt>
+<trkpt lat="24.239990" lon="120.961529"><ele>2111</ele></trkpt>
+<trkpt lat="24.240288" lon="120.961463"><ele>2114</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

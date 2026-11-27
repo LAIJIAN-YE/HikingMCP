@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>杜仔湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/459989512"><text>OpenStreetMap way 459989512</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.518530" lon="120.725120"><name>登山口（低端）</name></wpt>
+<trk><name>杜仔湖步道</name>
+<trkseg>
+<trkpt lat="23.506667" lon="120.721753"><ele>1503</ele></trkpt>
+<trkpt lat="23.507291" lon="120.721885"><ele>1498</ele></trkpt>
+<trkpt lat="23.507955" lon="120.721943"><ele>1489</ele></trkpt>
+<trkpt lat="23.508516" lon="120.722428"><ele>1469</ele></trkpt>
+<trkpt lat="23.509194" lon="120.722537"><ele>1473</ele></trkpt>
+<trkpt lat="23.509876" lon="120.722526"><ele>1473</ele></trkpt>
+<trkpt lat="23.510516" lon="120.722883"><ele>1450</ele></trkpt>
+<trkpt lat="23.511184" lon="120.723054"><ele>1448</ele></trkpt>
+<trkpt lat="23.511663" lon="120.723628"><ele>1439</ele></trkpt>
+<trkpt lat="23.512109" lon="120.724238"><ele>1429</ele></trkpt>
+<trkpt lat="23.512504" lon="120.724307"><ele>1429</ele></trkpt>
+<trkpt lat="23.512951" lon="120.723714"><ele>1425</ele></trkpt>
+<trkpt lat="23.513498" lon="120.723282"><ele>1420</ele></trkpt>
+<trkpt lat="23.514019" lon="120.723792"><ele>1401</ele></trkpt>
+<trkpt lat="23.514491" lon="120.724316"><ele>1404</ele></trkpt>
+<trkpt lat="23.515196" lon="120.724470"><ele>1393</ele></trkpt>
+<trkpt lat="23.515865" lon="120.724449"><ele>1389</ele></trkpt>
+<trkpt lat="23.516347" lon="120.723988"><ele>1409</ele></trkpt>
+<trkpt lat="23.517017" lon="120.724261"><ele>1422</ele></trkpt>
+<trkpt lat="23.517638" lon="120.724657"><ele>1441</ele></trkpt>
+<trkpt lat="23.518221" lon="120.725096"><ele>1458</ele></trkpt>
+<trkpt lat="23.518530" lon="120.725120"><ele>1466</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

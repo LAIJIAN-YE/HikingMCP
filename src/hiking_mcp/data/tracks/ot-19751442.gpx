@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀日坪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19751442"><text>OpenStreetMap relation 19751442</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.761276" lon="121.108901"><name>登山口（低端）</name></wpt>
+<trk><name>觀日坪古道</name>
+<trkseg>
+<trkpt lat="24.764114" lon="121.115662"><ele>443</ele></trkpt>
+<trkpt lat="24.763615" lon="121.115119"><ele>426</ele></trkpt>
+<trkpt lat="24.763243" lon="121.114448"><ele>416</ele></trkpt>
+<trkpt lat="24.762962" lon="121.113745"><ele>405</ele></trkpt>
+<trkpt lat="24.762459" lon="121.113191"><ele>390</ele></trkpt>
+<trkpt lat="24.762079" lon="121.112576"><ele>368</ele></trkpt>
+<trkpt lat="24.761870" lon="121.111847"><ele>340</ele></trkpt>
+<trkpt lat="24.761984" lon="121.111110"><ele>310</ele></trkpt>
+<trkpt lat="24.761863" lon="121.110335"><ele>277</ele></trkpt>
+<trkpt lat="24.762017" lon="121.109611"><ele>251</ele></trkpt>
+<trkpt lat="24.761599" lon="121.108979"><ele>229</ele></trkpt>
+<trkpt lat="24.761276" lon="121.108901"><ele>223</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

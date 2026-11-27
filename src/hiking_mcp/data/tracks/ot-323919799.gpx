@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>光城山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/323919799"><text>OpenStreetMap way 323919799</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.784920" lon="121.283333"><name>登山口（低端）</name></wpt>
+<trk><name>光城山登山路線</name>
+<trkseg>
+<trkpt lat="24.784920" lon="121.283333"><ele>473</ele></trkpt>
+<trkpt lat="24.784486" lon="121.283943"><ele>496</ele></trkpt>
+<trkpt lat="24.784080" lon="121.284565"><ele>537</ele></trkpt>
+<trkpt lat="24.783722" lon="121.285224"><ele>583</ele></trkpt>
+<trkpt lat="24.783209" lon="121.285701"><ele>634</ele></trkpt>
+<trkpt lat="24.782711" lon="121.286156"><ele>680</ele></trkpt>
+<trkpt lat="24.782431" lon="121.286444"><ele>690</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

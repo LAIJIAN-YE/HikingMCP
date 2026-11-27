@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>siliq希利克步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/707648238"><text>OpenStreetMap way 707648238</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.254728" lon="121.245300"><name>登山口（低端）</name></wpt>
+<trk><name>siliq希利克步道</name>
+<trkseg>
+<trkpt lat="24.254728" lon="121.245300"><ele>1954</ele></trkpt>
+<trkpt lat="24.254178" lon="121.245583"><ele>1964</ele></trkpt>
+<trkpt lat="24.253763" lon="121.245984"><ele>1978</ele></trkpt>
+<trkpt lat="24.253634" lon="121.246638"><ele>1987</ele></trkpt>
+<trkpt lat="24.253760" lon="121.247408"><ele>1973</ele></trkpt>
+<trkpt lat="24.253781" lon="121.248095"><ele>1970</ele></trkpt>
+<trkpt lat="24.253827" lon="121.248644"><ele>1971</ele></trkpt>
+<trkpt lat="24.254066" lon="121.249064"><ele>1965</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.254477" lon="121.245331"><ele>1959</ele></trkpt>
+<trkpt lat="24.254455" lon="121.245422"><ele>1957</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

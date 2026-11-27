@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿凰臘森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18641817"><text>OpenStreetMap relation 18641817</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.089923" lon="120.594755"><name>登山口（低端）</name></wpt>
+<trk><name>阿凰臘森林步道</name>
+<trkseg>
+<trkpt lat="23.089923" lon="120.594755"><ele>348</ele></trkpt>
+<trkpt lat="23.089718" lon="120.595067"><ele>352</ele></trkpt>
+<trkpt lat="23.089915" lon="120.595762"><ele>353</ele></trkpt>
+<trkpt lat="23.090419" lon="120.595933"><ele>362</ele></trkpt>
+<trkpt lat="23.090173" lon="120.595198"><ele>361</ele></trkpt>
+<trkpt lat="23.090087" lon="120.594903"><ele>353</ele></trkpt>
+<trkpt lat="23.090599" lon="120.595419"><ele>361</ele></trkpt>
+<trkpt lat="23.090942" lon="120.596049"><ele>369</ele></trkpt>
+<trkpt lat="23.091563" lon="120.596379"><ele>368</ele></trkpt>
+<trkpt lat="23.091030" lon="120.595990"><ele>368</ele></trkpt>
+<trkpt lat="23.090403" lon="120.595606"><ele>365</ele></trkpt>
+<trkpt lat="23.090424" lon="120.595302"><ele>361</ele></trkpt>
+<trkpt lat="23.090867" lon="120.595918"><ele>369</ele></trkpt>
+<trkpt lat="23.091098" lon="120.596315"><ele>368</ele></trkpt>
+<trkpt lat="23.090661" lon="120.595694"><ele>366</ele></trkpt>
+<trkpt lat="23.090608" lon="120.595660"><ele>366</ele></trkpt>
+<trkpt lat="23.090923" lon="120.595975"><ele>368</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

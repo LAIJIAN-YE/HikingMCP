@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>幽情谷步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026394954"><text>OpenStreetMap way 1026394954</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.578144" lon="120.691977"><name>登山口（低端）</name></wpt>
+<trk><name>幽情谷步道</name>
+<trkseg>
+<trkpt lat="23.585602" lon="120.691022"><ele>759</ele></trkpt>
+<trkpt lat="23.585008" lon="120.690773"><ele>748</ele></trkpt>
+<trkpt lat="23.584291" lon="120.690810"><ele>736</ele></trkpt>
+<trkpt lat="23.583613" lon="120.690983"><ele>724</ele></trkpt>
+<trkpt lat="23.583031" lon="120.691410"><ele>720</ele></trkpt>
+<trkpt lat="23.582344" lon="120.691461"><ele>704</ele></trkpt>
+<trkpt lat="23.581684" lon="120.691495"><ele>691</ele></trkpt>
+<trkpt lat="23.581064" lon="120.691458"><ele>688</ele></trkpt>
+<trkpt lat="23.580380" lon="120.691615"><ele>680</ele></trkpt>
+<trkpt lat="23.579903" lon="120.692112"><ele>676</ele></trkpt>
+<trkpt lat="23.579230" lon="120.692339"><ele>664</ele></trkpt>
+<trkpt lat="23.578526" lon="120.692248"><ele>653</ele></trkpt>
+<trkpt lat="23.578144" lon="120.691977"><ele>644</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

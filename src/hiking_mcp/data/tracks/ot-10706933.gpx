@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石獅腳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10706933"><text>OpenStreetMap relation 10706933</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.972107" lon="121.580157"><name>登山口（低端）</name></wpt>
+<trk><name>石獅腳步道</name>
+<trkseg>
+<trkpt lat="24.969701" lon="121.580962"><ele>272</ele></trkpt>
+<trkpt lat="24.969977" lon="121.581606"><ele>260</ele></trkpt>
+<trkpt lat="24.970384" lon="121.581673"><ele>249</ele></trkpt>
+<trkpt lat="24.970862" lon="121.581595"><ele>238</ele></trkpt>
+<trkpt lat="24.971432" lon="121.581882"><ele>234</ele></trkpt>
+<trkpt lat="24.971743" lon="121.581599"><ele>248</ele></trkpt>
+<trkpt lat="24.971880" lon="121.581394"><ele>253</ele></trkpt>
+<trkpt lat="24.971989" lon="121.580634"><ele>263</ele></trkpt>
+<trkpt lat="24.972107" lon="121.580157"><ele>271</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

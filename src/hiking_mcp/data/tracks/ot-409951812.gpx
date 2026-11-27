@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嘉南雲峰步道(北側)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409951812"><text>OpenStreetMap way 409951812</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.620241" lon="120.728151"><name>登山口（低端）</name></wpt>
+<trk><name>嘉南雲峰步道(北側)</name>
+<trkseg>
+<trkpt lat="23.608946" lon="120.728689"><ele>1694</ele></trkpt>
+<trkpt lat="23.609569" lon="120.728753"><ele>1697</ele></trkpt>
+<trkpt lat="23.610077" lon="120.728339"><ele>1686</ele></trkpt>
+<trkpt lat="23.610607" lon="120.728009"><ele>1678</ele></trkpt>
+<trkpt lat="23.611212" lon="120.728413"><ele>1684</ele></trkpt>
+<trkpt lat="23.611496" lon="120.728958"><ele>1667</ele></trkpt>
+<trkpt lat="23.611936" lon="120.729495"><ele>1678</ele></trkpt>
+<trkpt lat="23.612254" lon="120.730134"><ele>1688</ele></trkpt>
+<trkpt lat="23.612814" lon="120.730383"><ele>1683</ele></trkpt>
+<trkpt lat="23.613461" lon="120.730536"><ele>1686</ele></trkpt>
+<trkpt lat="23.614144" lon="120.730302"><ele>1677</ele></trkpt>
+<trkpt lat="23.614768" lon="120.729956"><ele>1654</ele></trkpt>
+<trkpt lat="23.615200" lon="120.729655"><ele>1625</ele></trkpt>
+<trkpt lat="23.615701" lon="120.729784"><ele>1623</ele></trkpt>
+<trkpt lat="23.616262" lon="120.729398"><ele>1612</ele></trkpt>
+<trkpt lat="23.616319" lon="120.728653"><ele>1584</ele></trkpt>
+<trkpt lat="23.616485" lon="120.727941"><ele>1557</ele></trkpt>
+<trkpt lat="23.616825" lon="120.727937"><ele>1547</ele></trkpt>
+<trkpt lat="23.617284" lon="120.728454"><ele>1535</ele></trkpt>
+<trkpt lat="23.617732" lon="120.728900"><ele>1534</ele></trkpt>
+<trkpt lat="23.617937" lon="120.729607"><ele>1533</ele></trkpt>
+<trkpt lat="23.618644" lon="120.729677"><ele>1518</ele></trkpt>
+<trkpt lat="23.619328" lon="120.729602"><ele>1525</ele></trkpt>
+<trkpt lat="23.619805" lon="120.729046"><ele>1509</ele></trkpt>
+<trkpt lat="23.620031" lon="120.728323"><ele>1499</ele></trkpt>
+<trkpt lat="23.620241" lon="120.728151"><ele>1497</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

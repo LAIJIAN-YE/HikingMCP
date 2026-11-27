@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>擎天崗環形步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7423245"><text>OpenStreetMap relation 7423245</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.167040" lon="121.574303"><name>登山口（低端）</name></wpt>
+<trk><name>擎天崗環形步道</name>
+<trkseg>
+<trkpt lat="25.167040" lon="121.574303"><ele>761</ele></trkpt>
+<trkpt lat="25.166979" lon="121.574790"><ele>764</ele></trkpt>
+<trkpt lat="25.167068" lon="121.575464"><ele>760</ele></trkpt>
+<trkpt lat="25.166901" lon="121.576156"><ele>765</ele></trkpt>
+<trkpt lat="25.166251" lon="121.576469"><ele>759</ele></trkpt>
+<trkpt lat="25.166415" lon="121.577130"><ele>761</ele></trkpt>
+<trkpt lat="25.166552" lon="121.577818"><ele>755</ele></trkpt>
+<trkpt lat="25.166100" lon="121.578223"><ele>756</ele></trkpt>
+<trkpt lat="25.165783" lon="121.578088"><ele>758</ele></trkpt>
+<trkpt lat="25.165084" lon="121.577933"><ele>753</ele></trkpt>
+<trkpt lat="25.164406" lon="121.578043"><ele>753</ele></trkpt>
+<trkpt lat="25.163826" lon="121.577718"><ele>746</ele></trkpt>
+<trkpt lat="25.163213" lon="121.578110"><ele>736</ele></trkpt>
+<trkpt lat="25.162534" lon="121.578342"><ele>733</ele></trkpt>
+<trkpt lat="25.162635" lon="121.578054"><ele>732</ele></trkpt>
+<trkpt lat="25.162859" lon="121.577427"><ele>730</ele></trkpt>
+<trkpt lat="25.162559" lon="121.577177"><ele>739</ele></trkpt>
+<trkpt lat="25.162617" lon="121.576418"><ele>746</ele></trkpt>
+<trkpt lat="25.161928" lon="121.576372"><ele>761</ele></trkpt>
+<trkpt lat="25.161312" lon="121.576308"><ele>772</ele></trkpt>
+<trkpt lat="25.160771" lon="121.575796"><ele>787</ele></trkpt>
+<trkpt lat="25.160491" lon="121.575102"><ele>794</ele></trkpt>
+<trkpt lat="25.161080" lon="121.574787"><ele>782</ele></trkpt>
+<trkpt lat="25.161638" lon="121.574525"><ele>769</ele></trkpt>
+<trkpt lat="25.162257" lon="121.574395"><ele>758</ele></trkpt>
+<trkpt lat="25.162813" lon="121.574871"><ele>750</ele></trkpt>
+<trkpt lat="25.163319" lon="121.575399"><ele>751</ele></trkpt>
+<trkpt lat="25.164031" lon="121.575464"><ele>753</ele></trkpt>
+<trkpt lat="25.164750" lon="121.575484"><ele>756</ele></trkpt>
+<trkpt lat="25.165468" lon="121.575435"><ele>750</ele></trkpt>
+<trkpt lat="25.166166" lon="121.575249"><ele>752</ele></trkpt>
+<trkpt lat="25.166869" lon="121.575100"><ele>761</ele></trkpt>
+<trkpt lat="25.166894" lon="121.575104"><ele>761</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

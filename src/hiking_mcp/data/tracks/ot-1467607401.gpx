@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>柑子頭山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1467607401"><text>OpenStreetMap way 1467607401</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.468234" lon="121.752925"><name>登山口（低端）</name></wpt>
+<trk><name>柑子頭山登山路線</name>
+<trkseg>
+<trkpt lat="24.468234" lon="121.752925"><ele>181</ele></trkpt>
+<trkpt lat="24.467992" lon="121.752195"><ele>214</ele></trkpt>
+<trkpt lat="24.468146" lon="121.751454"><ele>253</ele></trkpt>
+<trkpt lat="24.468594" lon="121.751048"><ele>284</ele></trkpt>
+<trkpt lat="24.469168" lon="121.751261"><ele>333</ele></trkpt>
+<trkpt lat="24.469834" lon="121.751155"><ele>389</ele></trkpt>
+<trkpt lat="24.470477" lon="121.751023"><ele>441</ele></trkpt>
+<trkpt lat="24.471167" lon="121.750884"><ele>492</ele></trkpt>
+<trkpt lat="24.471759" lon="121.750533"><ele>538</ele></trkpt>
+<trkpt lat="24.472374" lon="121.750147"><ele>586</ele></trkpt>
+<trkpt lat="24.472902" lon="121.749633"><ele>627</ele></trkpt>
+<trkpt lat="24.473163" lon="121.749020"><ele>662</ele></trkpt>
+<trkpt lat="24.473862" lon="121.748844"><ele>721</ele></trkpt>
+<trkpt lat="24.474500" lon="121.748487"><ele>768</ele></trkpt>
+<trkpt lat="24.475109" lon="121.748084"><ele>822</ele></trkpt>
+<trkpt lat="24.475808" lon="121.747909"><ele>866</ele></trkpt>
+<trkpt lat="24.476519" lon="121.747911"><ele>921</ele></trkpt>
+<trkpt lat="24.477222" lon="121.747862"><ele>952</ele></trkpt>
+<trkpt lat="24.477917" lon="121.747996"><ele>970</ele></trkpt>
+<trkpt lat="24.478546" lon="121.747637"><ele>1016</ele></trkpt>
+<trkpt lat="24.479127" lon="121.747176"><ele>1075</ele></trkpt>
+<trkpt lat="24.479795" lon="121.746908"><ele>1128</ele></trkpt>
+<trkpt lat="24.480492" lon="121.746940"><ele>1180</ele></trkpt>
+<trkpt lat="24.481192" lon="121.746805"><ele>1233</ele></trkpt>
+<trkpt lat="24.481891" lon="121.746780"><ele>1284</ele></trkpt>
+<trkpt lat="24.482369" lon="121.747055"><ele>1308</ele></trkpt>
+<trkpt lat="24.482600" lon="121.747772"><ele>1292</ele></trkpt>
+<trkpt lat="24.482972" lon="121.748435"><ele>1294</ele></trkpt>
+<trkpt lat="24.483142" lon="121.749198"><ele>1279</ele></trkpt>
+<trkpt lat="24.483663" lon="121.749465"><ele>1287</ele></trkpt>
+<trkpt lat="24.484120" lon="121.749972"><ele>1273</ele></trkpt>
+<trkpt lat="24.484638" lon="121.750503"><ele>1264</ele></trkpt>
+<trkpt lat="24.484500" lon="121.750926"><ele>1266</ele></trkpt>
+<trkpt lat="24.484365" lon="121.750580"><ele>1267</ele></trkpt>
+<trkpt lat="24.484063" lon="121.750233"><ele>1273</ele></trkpt>
+<trkpt lat="24.484205" lon="121.750993"><ele>1262</ele></trkpt>
+<trkpt lat="24.484214" lon="121.751001"><ele>1262</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

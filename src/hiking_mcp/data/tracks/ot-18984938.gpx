@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>禮納里環區步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18984938"><text>OpenStreetMap relation 18984938</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.700064" lon="120.645414"><name>登山口（低端）</name></wpt>
+<trk><name>禮納里環區步道</name>
+<trkseg>
+<trkpt lat="22.700064" lon="120.645414"><ele>201</ele></trkpt>
+<trkpt lat="22.699476" lon="120.645102"><ele>202</ele></trkpt>
+<trkpt lat="22.698974" lon="120.645406"><ele>201</ele></trkpt>
+<trkpt lat="22.698995" lon="120.646182"><ele>205</ele></trkpt>
+<trkpt lat="22.698889" lon="120.646928"><ele>212</ele></trkpt>
+<trkpt lat="22.699179" lon="120.647469"><ele>218</ele></trkpt>
+<trkpt lat="22.699766" lon="120.647820"><ele>230</ele></trkpt>
+<trkpt lat="22.700413" lon="120.648158"><ele>234</ele></trkpt>
+<trkpt lat="22.701044" lon="120.648530"><ele>238</ele></trkpt>
+<trkpt lat="22.701364" lon="120.648556"><ele>237</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

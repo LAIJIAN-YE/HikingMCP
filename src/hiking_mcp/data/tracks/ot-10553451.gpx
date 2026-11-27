@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>內寮古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10553451"><text>OpenStreetMap relation 10553451</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.143334" lon="121.578651"><name>登山口（低端）</name></wpt>
+<trk><name>內寮古道</name>
+<trkseg>
+<trkpt lat="25.159327" lon="121.577541"><ele>770</ele></trkpt>
+<trkpt lat="25.158853" lon="121.576964"><ele>758</ele></trkpt>
+<trkpt lat="25.158407" lon="121.576413"><ele>737</ele></trkpt>
+<trkpt lat="25.157705" lon="121.576588"><ele>724</ele></trkpt>
+<trkpt lat="25.157024" lon="121.576789"><ele>712</ele></trkpt>
+<trkpt lat="25.156351" lon="121.576831"><ele>709</ele></trkpt>
+<trkpt lat="25.155787" lon="121.577066"><ele>706</ele></trkpt>
+<trkpt lat="25.155201" lon="121.577490"><ele>696</ele></trkpt>
+<trkpt lat="25.154560" lon="121.577563"><ele>690</ele></trkpt>
+<trkpt lat="25.153922" lon="121.577337"><ele>686</ele></trkpt>
+<trkpt lat="25.153281" lon="121.577014"><ele>682</ele></trkpt>
+<trkpt lat="25.152602" lon="121.576923"><ele>684</ele></trkpt>
+<trkpt lat="25.151968" lon="121.577259"><ele>682</ele></trkpt>
+<trkpt lat="25.151304" lon="121.577484"><ele>680</ele></trkpt>
+<trkpt lat="25.150625" lon="121.577708"><ele>670</ele></trkpt>
+<trkpt lat="25.149920" lon="121.577809"><ele>660</ele></trkpt>
+<trkpt lat="25.149238" lon="121.577870"><ele>646</ele></trkpt>
+<trkpt lat="25.148574" lon="121.577833"><ele>642</ele></trkpt>
+<trkpt lat="25.147888" lon="121.578070"><ele>634</ele></trkpt>
+<trkpt lat="25.147190" lon="121.578255"><ele>622</ele></trkpt>
+<trkpt lat="25.146611" lon="121.578644"><ele>602</ele></trkpt>
+<trkpt lat="25.146008" lon="121.579059"><ele>583</ele></trkpt>
+<trkpt lat="25.145408" lon="121.579237"><ele>568</ele></trkpt>
+<trkpt lat="25.144772" lon="121.579213"><ele>555</ele></trkpt>
+<trkpt lat="25.144075" lon="121.579271"><ele>543</ele></trkpt>
+<trkpt lat="25.143546" lon="121.578774"><ele>523</ele></trkpt>
+<trkpt lat="25.143334" lon="121.578651"><ele>517</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>親子峰山徑(艱難路線)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/963840088"><text>OpenStreetMap way 963840088</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.820003" lon="121.410655"><name>登山口（低端）</name></wpt>
+<trk><name>親子峰山徑(艱難路線)</name>
+<trkseg>
+<trkpt lat="24.825030" lon="121.416919"><ele>1189</ele></trkpt>
+<trkpt lat="24.824467" lon="121.416561"><ele>1184</ele></trkpt>
+<trkpt lat="24.824091" lon="121.416091"><ele>1187</ele></trkpt>
+<trkpt lat="24.823540" lon="121.416320"><ele>1178</ele></trkpt>
+<trkpt lat="24.823236" lon="121.416101"><ele>1167</ele></trkpt>
+<trkpt lat="24.822667" lon="121.415906"><ele>1150</ele></trkpt>
+<trkpt lat="24.822150" lon="121.415499"><ele>1153</ele></trkpt>
+<trkpt lat="24.821741" lon="121.415025"><ele>1155</ele></trkpt>
+<trkpt lat="24.821262" lon="121.414702"><ele>1159</ele></trkpt>
+<trkpt lat="24.820820" lon="121.414305"><ele>1168</ele></trkpt>
+<trkpt lat="24.820317" lon="121.414014"><ele>1183</ele></trkpt>
+<trkpt lat="24.819733" lon="121.414069"><ele>1164</ele></trkpt>
+<trkpt lat="24.820145" lon="121.413798"><ele>1183</ele></trkpt>
+<trkpt lat="24.820147" lon="121.413194"><ele>1159</ele></trkpt>
+<trkpt lat="24.819694" lon="121.412777"><ele>1139</ele></trkpt>
+<trkpt lat="24.819220" lon="121.412279"><ele>1112</ele></trkpt>
+<trkpt lat="24.819149" lon="121.412336"><ele>1110</ele></trkpt>
+<trkpt lat="24.819698" lon="121.412042"><ele>1119</ele></trkpt>
+<trkpt lat="24.820066" lon="121.411554"><ele>1101</ele></trkpt>
+<trkpt lat="24.820178" lon="121.411003"><ele>1080</ele></trkpt>
+<trkpt lat="24.820003" lon="121.410655"><ele>1061</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

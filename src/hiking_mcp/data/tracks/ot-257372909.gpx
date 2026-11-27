@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>玉稠湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/257372909"><text>OpenStreetMap way 257372909</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.110864" lon="121.543062"><name>登山口（低端）</name></wpt>
+<trk><name>玉稠湖步道</name>
+<trkseg>
+<trkpt lat="25.110864" lon="121.543062"><ele>100</ele></trkpt>
+<trkpt lat="25.111266" lon="121.543254"><ele>105</ele></trkpt>
+<trkpt lat="25.111829" lon="121.543438"><ele>117</ele></trkpt>
+<trkpt lat="25.112344" lon="121.543586"><ele>127</ele></trkpt>
+<trkpt lat="25.112943" lon="121.543999"><ele>135</ele></trkpt>
+<trkpt lat="25.113650" lon="121.544105"><ele>143</ele></trkpt>
+<trkpt lat="25.114295" lon="121.544422"><ele>165</ele></trkpt>
+<trkpt lat="25.114850" lon="121.544536"><ele>170</ele></trkpt>
+<trkpt lat="25.115460" lon="121.544946"><ele>177</ele></trkpt>
+<trkpt lat="25.115942" lon="121.545464"><ele>178</ele></trkpt>
+<trkpt lat="25.115970" lon="121.546242"><ele>176</ele></trkpt>
+<trkpt lat="25.116173" lon="121.546686"><ele>170</ele></trkpt>
+<trkpt lat="25.116838" lon="121.546954"><ele>173</ele></trkpt>
+<trkpt lat="25.117512" lon="121.547123"><ele>180</ele></trkpt>
+<trkpt lat="25.118005" lon="121.547156"><ele>182</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

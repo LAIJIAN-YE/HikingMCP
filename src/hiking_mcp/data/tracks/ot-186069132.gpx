@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>軍艦岩親山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/186069132"><text>OpenStreetMap way 186069132</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.122700" lon="121.516689"><name>登山口（低端）</name></wpt>
+<trk><name>軍艦岩親山步道</name>
+<trkseg>
+<trkpt lat="25.123187" lon="121.516866"><ele>76</ele></trkpt>
+<trkpt lat="25.123694" lon="121.517269"><ele>82</ele></trkpt>
+<trkpt lat="25.123734" lon="121.516815"><ele>89</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.121564" lon="121.514890"><ele>36</ele></trkpt>
+<trkpt lat="25.121059" lon="121.514338"><ele>25</ele></trkpt>
+<trkpt lat="25.120978" lon="121.513555"><ele>17</ele></trkpt>
+<trkpt lat="25.120914" lon="121.513749"><ele>15</ele></trkpt>
+<trkpt lat="25.121318" lon="121.514406"><ele>33</ele></trkpt>
+<trkpt lat="25.121723" lon="121.515063"><ele>39</ele></trkpt>
+<trkpt lat="25.122072" lon="121.515754"><ele>51</ele></trkpt>
+<trkpt lat="25.122506" lon="121.516386"><ele>57</ele></trkpt>
+<trkpt lat="25.122700" lon="121.516689"><ele>61</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

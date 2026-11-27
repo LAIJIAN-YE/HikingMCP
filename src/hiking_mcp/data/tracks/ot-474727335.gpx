@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>關門古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/474727335"><text>OpenStreetMap way 474727335</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.717758" lon="121.141000"><name>登山口（低端）</name></wpt>
+<trk><name>關門古道</name>
+<trkseg>
+<trkpt lat="23.717758" lon="121.141000"><ele>1087</ele></trkpt>
+<trkpt lat="23.718135" lon="121.140602"><ele>1080</ele></trkpt>
+<trkpt lat="23.717423" lon="121.140567"><ele>1117</ele></trkpt>
+<trkpt lat="23.716830" lon="121.140965"><ele>1161</ele></trkpt>
+<trkpt lat="23.716308" lon="121.141497"><ele>1165</ele></trkpt>
+<trkpt lat="23.715803" lon="121.142056"><ele>1202</ele></trkpt>
+<trkpt lat="23.715277" lon="121.142592"><ele>1202</ele></trkpt>
+<trkpt lat="23.714657" lon="121.142977"><ele>1214</ele></trkpt>
+<trkpt lat="23.713990" lon="121.143270"><ele>1214</ele></trkpt>
+<trkpt lat="23.713304" lon="121.143494"><ele>1219</ele></trkpt>
+<trkpt lat="23.713133" lon="121.144077"><ele>1244</ele></trkpt>
+<trkpt lat="23.712883" lon="121.144613"><ele>1269</ele></trkpt>
+<trkpt lat="23.712217" lon="121.144905"><ele>1267</ele></trkpt>
+<trkpt lat="23.711526" lon="121.145077"><ele>1275</ele></trkpt>
+<trkpt lat="23.710884" lon="121.145353"><ele>1280</ele></trkpt>
+<trkpt lat="23.710434" lon="121.144875"><ele>1274</ele></trkpt>
+<trkpt lat="23.709802" lon="121.144551"><ele>1285</ele></trkpt>
+<trkpt lat="23.709188" lon="121.144151"><ele>1275</ele></trkpt>
+<trkpt lat="23.708629" lon="121.143668"><ele>1281</ele></trkpt>
+<trkpt lat="23.707978" lon="121.143372"><ele>1276</ele></trkpt>
+<trkpt lat="23.707891" lon="121.143305"><ele>1275</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

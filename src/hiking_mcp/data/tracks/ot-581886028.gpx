@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>朗吾呂山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/581886028"><text>OpenStreetMap way 581886028</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.768549" lon="120.807330"><name>登山口（低端）</name></wpt>
+<trk><name>朗吾呂山步道</name>
+<trkseg>
+<trkpt lat="22.768549" lon="120.807330"><ele>707</ele></trkpt>
+<trkpt lat="22.768451" lon="120.807834"><ele>723</ele></trkpt>
+<trkpt lat="22.767900" lon="120.808314"><ele>759</ele></trkpt>
+<trkpt lat="22.767398" lon="120.808816"><ele>776</ele></trkpt>
+<trkpt lat="22.766869" lon="120.809227"><ele>793</ele></trkpt>
+<trkpt lat="22.766286" lon="120.809610"><ele>828</ele></trkpt>
+<trkpt lat="22.765731" lon="120.810072"><ele>841</ele></trkpt>
+<trkpt lat="22.765266" lon="120.810633"><ele>861</ele></trkpt>
+<trkpt lat="22.765093" lon="120.811377"><ele>879</ele></trkpt>
+<trkpt lat="22.764643" lon="120.811960"><ele>907</ele></trkpt>
+<trkpt lat="22.764468" lon="120.812686"><ele>932</ele></trkpt>
+<trkpt lat="22.764740" lon="120.813297"><ele>949</ele></trkpt>
+<trkpt lat="22.764320" lon="120.813853"><ele>988</ele></trkpt>
+<trkpt lat="22.763901" lon="120.814217"><ele>1025</ele></trkpt>
+<trkpt lat="22.763327" lon="120.814625"><ele>1046</ele></trkpt>
+<trkpt lat="22.762941" lon="120.813991"><ele>1033</ele></trkpt>
+<trkpt lat="22.762594" lon="120.813380"><ele>1030</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

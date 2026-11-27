@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>外挖子山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11167981"><text>OpenStreetMap relation 11167981</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.986454" lon="121.515468"><name>登山口（低端）</name></wpt>
+<trk><name>外挖子山步道</name>
+<trkseg>
+<trkpt lat="24.972627" lon="121.504309"><ele>207</ele></trkpt>
+<trkpt lat="24.973157" lon="121.504580"><ele>207</ele></trkpt>
+<trkpt lat="24.973563" lon="121.505230"><ele>197</ele></trkpt>
+<trkpt lat="24.973986" lon="121.505786"><ele>193</ele></trkpt>
+<trkpt lat="24.974653" lon="121.505982"><ele>191</ele></trkpt>
+<trkpt lat="24.975171" lon="121.506369"><ele>182</ele></trkpt>
+<trkpt lat="24.975611" lon="121.506945"><ele>172</ele></trkpt>
+<trkpt lat="24.975956" lon="121.507618"><ele>160</ele></trkpt>
+<trkpt lat="24.976295" lon="121.508304"><ele>137</ele></trkpt>
+<trkpt lat="24.976513" lon="121.509051"><ele>127</ele></trkpt>
+<trkpt lat="24.976988" lon="121.509636"><ele>125</ele></trkpt>
+<trkpt lat="24.977586" lon="121.510043"><ele>100</ele></trkpt>
+<trkpt lat="24.978058" lon="121.510521"><ele>77</ele></trkpt>
+<trkpt lat="24.978599" lon="121.510923"><ele>91</ele></trkpt>
+<trkpt lat="24.979246" lon="121.511115"><ele>92</ele></trkpt>
+<trkpt lat="24.979571" lon="121.511816"><ele>99</ele></trkpt>
+<trkpt lat="24.979822" lon="121.512554"><ele>84</ele></trkpt>
+<trkpt lat="24.980278" lon="121.513152"><ele>83</ele></trkpt>
+<trkpt lat="24.980920" lon="121.513383"><ele>92</ele></trkpt>
+<trkpt lat="24.981404" lon="121.513961"><ele>101</ele></trkpt>
+<trkpt lat="24.981962" lon="121.514238"><ele>77</ele></trkpt>
+<trkpt lat="24.982616" lon="121.513977"><ele>53</ele></trkpt>
+<trkpt lat="24.983318" lon="121.513854"><ele>41</ele></trkpt>
+<trkpt lat="24.983900" lon="121.514199"><ele>43</ele></trkpt>
+<trkpt lat="24.984468" lon="121.514654"><ele>43</ele></trkpt>
+<trkpt lat="24.985122" lon="121.514636"><ele>46</ele></trkpt>
+<trkpt lat="24.985751" lon="121.514887"><ele>49</ele></trkpt>
+<trkpt lat="24.986292" lon="121.515296"><ele>27</ele></trkpt>
+<trkpt lat="24.986454" lon="121.515468"><ele>22</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

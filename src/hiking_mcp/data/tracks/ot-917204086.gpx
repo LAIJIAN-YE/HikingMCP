@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>牛埔尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/917204086"><text>OpenStreetMap way 917204086</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.980391" lon="121.405265"><name>登山口（低端）</name></wpt>
+<trk><name>牛埔尾山步道</name>
+<trkseg>
+<trkpt lat="24.980391" lon="121.405265"><ele>30</ele></trkpt>
+<trkpt lat="24.980823" lon="121.405737"><ele>49</ele></trkpt>
+<trkpt lat="24.981368" lon="121.405566"><ele>82</ele></trkpt>
+<trkpt lat="24.982029" lon="121.405482"><ele>88</ele></trkpt>
+<trkpt lat="24.982721" lon="121.405398"><ele>99</ele></trkpt>
+<trkpt lat="24.983402" lon="121.405333"><ele>109</ele></trkpt>
+<trkpt lat="24.983816" lon="121.405943"><ele>114</ele></trkpt>
+<trkpt lat="24.983951" lon="121.406592"><ele>122</ele></trkpt>
+<trkpt lat="24.984036" lon="121.406842"><ele>119</ele></trkpt>
+<trkpt lat="24.984668" lon="121.406545"><ele>135</ele></trkpt>
+<trkpt lat="24.985287" lon="121.406333"><ele>154</ele></trkpt>
+<trkpt lat="24.985595" lon="121.407011"><ele>162</ele></trkpt>
+<trkpt lat="24.985508" lon="121.407589"><ele>155</ele></trkpt>
+<trkpt lat="24.985516" lon="121.407645"><ele>155</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

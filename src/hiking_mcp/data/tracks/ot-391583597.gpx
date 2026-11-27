@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>仙洞步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/391583597"><text>OpenStreetMap way 391583597</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="21.966410" lon="120.812877"><name>登山口（低端）</name></wpt>
+<trk><name>仙洞步道</name>
+<trkseg>
+<trkpt lat="21.966410" lon="120.812877"><ele>266</ele></trkpt>
+<trkpt lat="21.966607" lon="120.813525"><ele>281</ele></trkpt>
+<trkpt lat="21.966611" lon="120.814147"><ele>286</ele></trkpt>
+<trkpt lat="21.966832" lon="120.814836"><ele>293</ele></trkpt>
+<trkpt lat="21.967241" lon="120.815194"><ele>294</ele></trkpt>
+<trkpt lat="21.967097" lon="120.815557"><ele>291</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

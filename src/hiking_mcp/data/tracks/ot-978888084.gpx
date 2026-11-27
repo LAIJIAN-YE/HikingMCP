@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北大武山新登山口聯絡道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/978888084"><text>OpenStreetMap way 978888084</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.602910" lon="120.688176"><name>登山口（低端）</name></wpt>
+<trk><name>北大武山新登山口聯絡道路</name>
+<trkseg>
+<trkpt lat="22.602910" lon="120.688176"><ele>900</ele></trkpt>
+<trkpt lat="22.603346" lon="120.688789"><ele>902</ele></trkpt>
+<trkpt lat="22.603664" lon="120.689488"><ele>903</ele></trkpt>
+<trkpt lat="22.604138" lon="120.690061"><ele>913</ele></trkpt>
+<trkpt lat="22.604605" lon="120.690594"><ele>927</ele></trkpt>
+<trkpt lat="22.605046" lon="120.691206"><ele>924</ele></trkpt>
+<trkpt lat="22.605394" lon="120.691870"><ele>935</ele></trkpt>
+<trkpt lat="22.605619" lon="120.692595"><ele>932</ele></trkpt>
+<trkpt lat="22.606216" lon="120.692995"><ele>953</ele></trkpt>
+<trkpt lat="22.606392" lon="120.693722"><ele>955</ele></trkpt>
+<trkpt lat="22.606497" lon="120.694493"><ele>967</ele></trkpt>
+<trkpt lat="22.606709" lon="120.694515"><ele>978</ele></trkpt>
+<trkpt lat="22.607095" lon="120.694052"><ele>994</ele></trkpt>
+<trkpt lat="22.606923" lon="120.693302"><ele>993</ele></trkpt>
+<trkpt lat="22.606949" lon="120.692544"><ele>1001</ele></trkpt>
+<trkpt lat="22.607212" lon="120.691907"><ele>1017</ele></trkpt>
+<trkpt lat="22.607041" lon="120.691494"><ele>1017</ele></trkpt>
+<trkpt lat="22.607729" lon="120.691499"><ele>1035</ele></trkpt>
+<trkpt lat="22.608138" lon="120.692061"><ele>1044</ele></trkpt>
+<trkpt lat="22.608475" lon="120.692741"><ele>1058</ele></trkpt>
+<trkpt lat="22.608874" lon="120.693372"><ele>1068</ele></trkpt>
+<trkpt lat="22.608843" lon="120.693964"><ele>1066</ele></trkpt>
+<trkpt lat="22.608997" lon="120.694710"><ele>1075</ele></trkpt>
+<trkpt lat="22.609189" lon="120.695450"><ele>1085</ele></trkpt>
+<trkpt lat="22.609178" lon="120.696199"><ele>1088</ele></trkpt>
+<trkpt lat="22.609584" lon="120.696805"><ele>1098</ele></trkpt>
+<trkpt lat="22.609727" lon="120.697569"><ele>1109</ele></trkpt>
+<trkpt lat="22.609961" lon="120.698298"><ele>1117</ele></trkpt>
+<trkpt lat="22.610620" lon="120.698538"><ele>1127</ele></trkpt>
+<trkpt lat="22.611288" lon="120.698815"><ele>1133</ele></trkpt>
+<trkpt lat="22.611934" lon="120.699075"><ele>1149</ele></trkpt>
+<trkpt lat="22.612442" lon="120.699606"><ele>1153</ele></trkpt>
+<trkpt lat="22.612944" lon="120.700160"><ele>1160</ele></trkpt>
+<trkpt lat="22.613411" lon="120.700734"><ele>1169</ele></trkpt>
+<trkpt lat="22.613769" lon="120.701369"><ele>1181</ele></trkpt>
+<trkpt lat="22.614244" lon="120.701808"><ele>1188</ele></trkpt>
+<trkpt lat="22.614266" lon="120.701800"><ele>1189</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>拐圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/292690943"><text>OpenStreetMap way 292690943</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.148130" lon="121.529092"><name>登山口（低端）</name></wpt>
+<trk><name>拐圳步道</name>
+<trkseg>
+<trkpt lat="25.148130" lon="121.529092"><ele>289</ele></trkpt>
+<trkpt lat="25.148690" lon="121.529591"><ele>291</ele></trkpt>
+<trkpt lat="25.149279" lon="121.529988"><ele>296</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.152266" lon="121.531687"><ele>309</ele></trkpt>
+<trkpt lat="25.152829" lon="121.531404"><ele>320</ele></trkpt>
+<trkpt lat="25.153371" lon="121.531548"><ele>319</ele></trkpt>
+<trkpt lat="25.153882" lon="121.531948"><ele>315</ele></trkpt>
+<trkpt lat="25.154493" lon="121.531940"><ele>323</ele></trkpt>
+<trkpt lat="25.155025" lon="121.532044"><ele>326</ele></trkpt>
+<trkpt lat="25.155638" lon="121.531711"><ele>339</ele></trkpt>
+<trkpt lat="25.155704" lon="121.531729"><ele>338</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.149279" lon="121.529988"><ele>296</ele></trkpt>
+<trkpt lat="25.149576" lon="121.530611"><ele>296</ele></trkpt>
+<trkpt lat="25.150136" lon="121.531103"><ele>305</ele></trkpt>
+<trkpt lat="25.150661" lon="121.531629"><ele>302</ele></trkpt>
+<trkpt lat="25.151295" lon="121.531478"><ele>316</ele></trkpt>
+<trkpt lat="25.151904" lon="121.531634"><ele>309</ele></trkpt>
+<trkpt lat="25.152266" lon="121.531687"><ele>309</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.155742" lon="121.532137"><ele>330</ele></trkpt>
+<trkpt lat="25.156111" lon="121.531863"><ele>337</ele></trkpt>
+<trkpt lat="25.156338" lon="121.531221"><ele>352</ele></trkpt>
+<trkpt lat="25.156267" lon="121.531362"><ele>348</ele></trkpt>
+<trkpt lat="25.155740" lon="121.531903"><ele>334</ele></trkpt>
+<trkpt lat="25.155715" lon="121.531756"><ele>337</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

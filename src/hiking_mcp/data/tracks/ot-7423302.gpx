@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>冷擎步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7423302"><text>OpenStreetMap relation 7423302</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.165706" lon="121.563966"><name>登山口（低端）</name></wpt>
+<trk><name>冷擎步道</name>
+<trkseg>
+<trkpt lat="25.165706" lon="121.563966"><ele>743</ele></trkpt>
+<trkpt lat="25.165999" lon="121.564621"><ele>739</ele></trkpt>
+<trkpt lat="25.166279" lon="121.565309"><ele>731</ele></trkpt>
+<trkpt lat="25.166583" lon="121.566028"><ele>736</ele></trkpt>
+<trkpt lat="25.165997" lon="121.566161"><ele>736</ele></trkpt>
+<trkpt lat="25.165917" lon="121.566552"><ele>738</ele></trkpt>
+<trkpt lat="25.165702" lon="121.566964"><ele>739</ele></trkpt>
+<trkpt lat="25.165482" lon="121.567620"><ele>761</ele></trkpt>
+<trkpt lat="25.165206" lon="121.568160"><ele>761</ele></trkpt>
+<trkpt lat="25.164967" lon="121.568854"><ele>754</ele></trkpt>
+<trkpt lat="25.164557" lon="121.569487"><ele>746</ele></trkpt>
+<trkpt lat="25.164283" lon="121.570214"><ele>736</ele></trkpt>
+<trkpt lat="25.164088" lon="121.570919"><ele>726</ele></trkpt>
+<trkpt lat="25.163545" lon="121.571402"><ele>721</ele></trkpt>
+<trkpt lat="25.163229" lon="121.571871"><ele>723</ele></trkpt>
+<trkpt lat="25.163114" lon="121.572243"><ele>729</ele></trkpt>
+<trkpt lat="25.163419" lon="121.572906"><ele>730</ele></trkpt>
+<trkpt lat="25.163628" lon="121.573536"><ele>737</ele></trkpt>
+<trkpt lat="25.163414" lon="121.574073"><ele>744</ele></trkpt>
+<trkpt lat="25.162825" lon="121.574474"><ele>753</ele></trkpt>
+<trkpt lat="25.162644" lon="121.574657"><ele>754</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>硬漢嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7447002"><text>OpenStreetMap relation 7447002</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.128453" lon="121.424327"><name>登山口（低端）</name></wpt>
+<trk><name>硬漢嶺步道</name>
+<trkseg>
+<trkpt lat="25.128453" lon="121.424327"><ele>327</ele></trkpt>
+<trkpt lat="25.128699" lon="121.424788"><ele>349</ele></trkpt>
+<trkpt lat="25.128974" lon="121.424896"><ele>371</ele></trkpt>
+<trkpt lat="25.129612" lon="121.424550"><ele>398</ele></trkpt>
+<trkpt lat="25.130167" lon="121.424055"><ele>420</ele></trkpt>
+<trkpt lat="25.130654" lon="121.423909"><ele>448</ele></trkpt>
+<trkpt lat="25.131183" lon="121.423788"><ele>472</ele></trkpt>
+<trkpt lat="25.131596" lon="121.423620"><ele>486</ele></trkpt>
+<trkpt lat="25.131974" lon="121.424203"><ele>506</ele></trkpt>
+<trkpt lat="25.131832" lon="121.424903"><ele>526</ele></trkpt>
+<trkpt lat="25.132141" lon="121.425050"><ele>531</ele></trkpt>
+<trkpt lat="25.132680" lon="121.424547"><ele>521</ele></trkpt>
+<trkpt lat="25.133233" lon="121.424056"><ele>517</ele></trkpt>
+<trkpt lat="25.133876" lon="121.423714"><ele>527</ele></trkpt>
+<trkpt lat="25.134564" lon="121.423702"><ele>546</ele></trkpt>
+<trkpt lat="25.135282" lon="121.423673"><ele>565</ele></trkpt>
+<trkpt lat="25.135710" lon="121.424255"><ele>573</ele></trkpt>
+<trkpt lat="25.135952" lon="121.425003"><ele>580</ele></trkpt>
+<trkpt lat="25.136061" lon="121.425769"><ele>588</ele></trkpt>
+<trkpt lat="25.135954" lon="121.426549"><ele>594</ele></trkpt>
+<trkpt lat="25.135979" lon="121.426678"><ele>593</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

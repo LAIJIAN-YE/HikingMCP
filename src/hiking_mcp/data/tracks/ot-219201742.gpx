@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>銀行山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/219201742"><text>OpenStreetMap way 219201742</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.035238" lon="120.586151"><name>登山口（低端）</name></wpt>
+<trk><name>銀行山步道</name>
+<trkseg>
+<trkpt lat="24.035238" lon="120.586151"><ele>128</ele></trkpt>
+<trkpt lat="24.034863" lon="120.585968"><ele>121</ele></trkpt>
+<trkpt lat="24.034544" lon="120.586578"><ele>135</ele></trkpt>
+<trkpt lat="24.034200" lon="120.587260"><ele>146</ele></trkpt>
+<trkpt lat="24.033840" lon="120.587898"><ele>155</ele></trkpt>
+<trkpt lat="24.033376" lon="120.588246"><ele>163</ele></trkpt>
+<trkpt lat="24.033699" lon="120.588320"><ele>161</ele></trkpt>
+<trkpt lat="24.034029" lon="120.588578"><ele>156</ele></trkpt>
+<trkpt lat="24.033978" lon="120.589232"><ele>156</ele></trkpt>
+<trkpt lat="24.034177" lon="120.588747"><ele>152</ele></trkpt>
+<trkpt lat="24.034399" lon="120.588315"><ele>147</ele></trkpt>
+<trkpt lat="24.034395" lon="120.587547"><ele>139</ele></trkpt>
+<trkpt lat="24.034620" lon="120.586811"><ele>137</ele></trkpt>
+<trkpt lat="24.034624" lon="120.586431"><ele>133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

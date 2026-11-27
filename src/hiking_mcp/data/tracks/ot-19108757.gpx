@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巴唐古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19108757"><text>OpenStreetMap relation 19108757</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.849766" lon="121.734847"><name>登山口（低端）</name></wpt>
+<trk><name>巴唐古道</name>
+<trkseg>
+<trkpt lat="24.856496" lon="121.732301"><ele>944</ele></trkpt>
+<trkpt lat="24.856122" lon="121.732931"><ele>927</ele></trkpt>
+<trkpt lat="24.855911" lon="121.733625"><ele>908</ele></trkpt>
+<trkpt lat="24.855798" lon="121.734391"><ele>888</ele></trkpt>
+<trkpt lat="24.855617" lon="121.735154"><ele>872</ele></trkpt>
+<trkpt lat="24.855525" lon="121.735900"><ele>856</ele></trkpt>
+<trkpt lat="24.855652" lon="121.736636"><ele>839</ele></trkpt>
+<trkpt lat="24.855376" lon="121.737365"><ele>836</ele></trkpt>
+<trkpt lat="24.855374" lon="121.738151"><ele>839</ele></trkpt>
+<trkpt lat="24.854849" lon="121.738608"><ele>829</ele></trkpt>
+<trkpt lat="24.854488" lon="121.739251"><ele>815</ele></trkpt>
+<trkpt lat="24.853990" lon="121.739770"><ele>824</ele></trkpt>
+<trkpt lat="24.853454" lon="121.739505"><ele>811</ele></trkpt>
+<trkpt lat="24.852777" lon="121.739375"><ele>799</ele></trkpt>
+<trkpt lat="24.852102" lon="121.739207"><ele>774</ele></trkpt>
+<trkpt lat="24.851732" lon="121.738588"><ele>737</ele></trkpt>
+<trkpt lat="24.851687" lon="121.737802"><ele>695</ele></trkpt>
+<trkpt lat="24.851801" lon="121.737023"><ele>652</ele></trkpt>
+<trkpt lat="24.851488" lon="121.736445"><ele>618</ele></trkpt>
+<trkpt lat="24.850808" lon="121.736194"><ele>589</ele></trkpt>
+<trkpt lat="24.850214" lon="121.735780"><ele>568</ele></trkpt>
+<trkpt lat="24.849940" lon="121.735051"><ele>542</ele></trkpt>
+<trkpt lat="24.849766" lon="121.734847"><ele>538</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

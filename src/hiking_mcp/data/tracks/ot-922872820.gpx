@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大貢占山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/922872820"><text>OpenStreetMap way 922872820</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.984829" lon="120.620910"><name>登山口（低端）</name></wpt>
+<trk><name>大貢占山步道</name>
+<trkseg>
+<trkpt lat="22.984829" lon="120.620910"><ele>527</ele></trkpt>
+<trkpt lat="22.985522" lon="120.620901"><ele>521</ele></trkpt>
+<trkpt lat="22.985796" lon="120.621170"><ele>520</ele></trkpt>
+<trkpt lat="22.985097" lon="120.621321"><ele>535</ele></trkpt>
+<trkpt lat="22.984442" lon="120.621565"><ele>556</ele></trkpt>
+<trkpt lat="22.983825" lon="120.621301"><ele>580</ele></trkpt>
+<trkpt lat="22.983266" lon="120.620903"><ele>594</ele></trkpt>
+<trkpt lat="22.982620" lon="120.620563"><ele>614</ele></trkpt>
+<trkpt lat="22.982005" lon="120.620165"><ele>629</ele></trkpt>
+<trkpt lat="22.981404" lon="120.619828"><ele>640</ele></trkpt>
+<trkpt lat="22.980832" lon="120.619943"><ele>650</ele></trkpt>
+<trkpt lat="22.980125" lon="120.620075"><ele>668</ele></trkpt>
+<trkpt lat="22.979614" lon="120.619679"><ele>677</ele></trkpt>
+<trkpt lat="22.979211" lon="120.619050"><ele>695</ele></trkpt>
+<trkpt lat="22.978726" lon="120.618891"><ele>690</ele></trkpt>
+<trkpt lat="22.978467" lon="120.619557"><ele>693</ele></trkpt>
+<trkpt lat="22.977777" lon="120.619708"><ele>689</ele></trkpt>
+<trkpt lat="22.977172" lon="120.619947"><ele>703</ele></trkpt>
+<trkpt lat="22.976487" lon="120.620097"><ele>714</ele></trkpt>
+<trkpt lat="22.976202" lon="120.620357"><ele>726</ele></trkpt>
+<trkpt lat="22.976907" lon="120.620466"><ele>727</ele></trkpt>
+<trkpt lat="22.977455" lon="120.620927"><ele>747</ele></trkpt>
+<trkpt lat="22.978123" lon="120.621177"><ele>753</ele></trkpt>
+<trkpt lat="22.978101" lon="120.621549"><ele>770</ele></trkpt>
+<trkpt lat="22.978262" lon="120.621922"><ele>785</ele></trkpt>
+<trkpt lat="22.978788" lon="120.622359"><ele>781</ele></trkpt>
+<trkpt lat="22.978200" lon="120.622617"><ele>805</ele></trkpt>
+<trkpt lat="22.977849" lon="120.622668"><ele>811</ele></trkpt>
+<trkpt lat="22.977883" lon="120.621887"><ele>782</ele></trkpt>
+<trkpt lat="22.978400" lon="120.621805"><ele>779</ele></trkpt>
+<trkpt lat="22.978770" lon="120.622179"><ele>780</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

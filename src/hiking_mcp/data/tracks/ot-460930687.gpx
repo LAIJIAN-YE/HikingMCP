@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍鳳連稜(稜線路)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/460930687"><text>OpenStreetMap way 460930687</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.800220" lon="121.081020"><name>登山口（低端）</name></wpt>
+<trk><name>龍鳳連稜(稜線路)</name>
+<trkseg>
+<trkpt lat="24.802278" lon="121.074515"><ele>216</ele></trkpt>
+<trkpt lat="24.801946" lon="121.075184"><ele>215</ele></trkpt>
+<trkpt lat="24.801909" lon="121.075942"><ele>206</ele></trkpt>
+<trkpt lat="24.801801" lon="121.076677"><ele>203</ele></trkpt>
+<trkpt lat="24.801864" lon="121.077450"><ele>203</ele></trkpt>
+<trkpt lat="24.801695" lon="121.078163"><ele>197</ele></trkpt>
+<trkpt lat="24.801230" lon="121.078765"><ele>193</ele></trkpt>
+<trkpt lat="24.800841" lon="121.079425"><ele>197</ele></trkpt>
+<trkpt lat="24.800589" lon="121.080152"><ele>198</ele></trkpt>
+<trkpt lat="24.799980" lon="121.080415"><ele>177</ele></trkpt>
+<trkpt lat="24.800164" lon="121.081083"><ele>167</ele></trkpt>
+<trkpt lat="24.800050" lon="121.081526"><ele>162</ele></trkpt>
+<trkpt lat="24.799556" lon="121.081030"><ele>176</ele></trkpt>
+<trkpt lat="24.798842" lon="121.080971"><ele>176</ele></trkpt>
+<trkpt lat="24.798228" lon="121.080748"><ele>176</ele></trkpt>
+<trkpt lat="24.797896" lon="121.080072"><ele>163</ele></trkpt>
+<trkpt lat="24.797189" lon="121.080157"><ele>164</ele></trkpt>
+<trkpt lat="24.796549" lon="121.080458"><ele>161</ele></trkpt>
+<trkpt lat="24.795917" lon="121.080774"><ele>163</ele></trkpt>
+<trkpt lat="24.795624" lon="121.081485"><ele>160</ele></trkpt>
+<trkpt lat="24.795147" lon="121.082061"><ele>162</ele></trkpt>
+<trkpt lat="24.794867" lon="121.082191"><ele>161</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.799941" lon="121.080462"><ele>176</ele></trkpt>
+<trkpt lat="24.800220" lon="121.081020"><ele>169</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

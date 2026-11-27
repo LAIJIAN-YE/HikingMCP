@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>梅子古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/266315294"><text>OpenStreetMap way 266315294</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.269299" lon="120.799641"><name>登山口（低端）</name></wpt>
+<trk><name>梅子古道</name>
+<trkseg>
+<trkpt lat="24.269299" lon="120.799641"><ele>320</ele></trkpt>
+<trkpt lat="24.268700" lon="120.799257"><ele>328</ele></trkpt>
+<trkpt lat="24.268550" lon="120.798916"><ele>339</ele></trkpt>
+<trkpt lat="24.268280" lon="120.798236"><ele>361</ele></trkpt>
+<trkpt lat="24.268567" lon="120.797563"><ele>369</ele></trkpt>
+<trkpt lat="24.268426" lon="120.797402"><ele>372</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

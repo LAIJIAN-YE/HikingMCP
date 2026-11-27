@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>救千宮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7428592"><text>OpenStreetMap relation 7428592</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.975662" lon="121.571462"><name>登山口（低端）</name></wpt>
+<trk><name>救千宮步道</name>
+<trkseg>
+<trkpt lat="24.975662" lon="121.571462"><ele>67</ele></trkpt>
+<trkpt lat="24.975767" lon="121.571961"><ele>71</ele></trkpt>
+<trkpt lat="24.975629" lon="121.572612"><ele>77</ele></trkpt>
+<trkpt lat="24.975646" lon="121.573342"><ele>82</ele></trkpt>
+<trkpt lat="24.975409" lon="121.573936"><ele>105</ele></trkpt>
+<trkpt lat="24.975073" lon="121.574175"><ele>131</ele></trkpt>
+<trkpt lat="24.974397" lon="121.574312"><ele>154</ele></trkpt>
+<trkpt lat="24.973835" lon="121.574807"><ele>178</ele></trkpt>
+<trkpt lat="24.973272" lon="121.575302"><ele>187</ele></trkpt>
+<trkpt lat="24.973065" lon="121.575474"><ele>191</ele></trkpt>
+<trkpt lat="24.973685" lon="121.575250"><ele>176</ele></trkpt>
+<trkpt lat="24.974128" lon="121.574636"><ele>169</ele></trkpt>
+<trkpt lat="24.974442" lon="121.574274"><ele>151</ele></trkpt>
+<trkpt lat="24.973884" lon="121.574776"><ele>178</ele></trkpt>
+<trkpt lat="24.973327" lon="121.575277"><ele>187</ele></trkpt>
+<trkpt lat="24.972828" lon="121.575823"><ele>196</ele></trkpt>
+<trkpt lat="24.972941" lon="121.576438"><ele>190</ele></trkpt>
+<trkpt lat="24.972692" lon="121.577071"><ele>184</ele></trkpt>
+<trkpt lat="24.972616" lon="121.577654"><ele>191</ele></trkpt>
+<trkpt lat="24.972937" lon="121.578317"><ele>222</ele></trkpt>
+<trkpt lat="24.972872" lon="121.579006"><ele>244</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

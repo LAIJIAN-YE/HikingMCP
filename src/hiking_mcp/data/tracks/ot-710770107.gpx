@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>八六六森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/710770107"><text>OpenStreetMap way 710770107</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.955126" lon="121.789261"><name>登山口（低端）</name></wpt>
+<trk><name>八六六森林步道</name>
+<trkseg>
+<trkpt lat="24.955126" lon="121.789261"><ele>324</ele></trkpt>
+<trkpt lat="24.955264" lon="121.789679"><ele>344</ele></trkpt>
+<trkpt lat="24.955857" lon="121.789938"><ele>365</ele></trkpt>
+<trkpt lat="24.955794" lon="121.790606"><ele>380</ele></trkpt>
+<trkpt lat="24.955238" lon="121.791023"><ele>365</ele></trkpt>
+<trkpt lat="24.954932" lon="121.791113"><ele>346</ele></trkpt>
+<trkpt lat="24.954649" lon="121.791295"><ele>329</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

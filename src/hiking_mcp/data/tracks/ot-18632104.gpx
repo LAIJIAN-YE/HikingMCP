@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嘉南雲峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18632104"><text>OpenStreetMap relation 18632104</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.612956" lon="120.720463"><name>登山口（低端）</name></wpt>
+<trk><name>嘉南雲峰步道</name>
+<trkseg>
+<trkpt lat="23.612956" lon="120.720463"><ele>1276</ele></trkpt>
+<trkpt lat="23.612351" lon="120.720071"><ele>1274</ele></trkpt>
+<trkpt lat="23.611795" lon="120.720362"><ele>1301</ele></trkpt>
+<trkpt lat="23.611344" lon="120.720920"><ele>1339</ele></trkpt>
+<trkpt lat="23.611227" lon="120.721656"><ele>1365</ele></trkpt>
+<trkpt lat="23.611019" lon="120.722379"><ele>1397</ele></trkpt>
+<trkpt lat="23.610486" lon="120.722896"><ele>1434</ele></trkpt>
+<trkpt lat="23.610054" lon="120.723501"><ele>1466</ele></trkpt>
+<trkpt lat="23.609881" lon="120.724240"><ele>1514</ele></trkpt>
+<trkpt lat="23.609513" lon="120.724792"><ele>1539</ele></trkpt>
+<trkpt lat="23.608919" lon="120.725116"><ele>1592</ele></trkpt>
+<trkpt lat="23.608514" lon="120.725425"><ele>1637</ele></trkpt>
+<trkpt lat="23.608301" lon="120.726028"><ele>1667</ele></trkpt>
+<trkpt lat="23.608178" lon="120.726789"><ele>1688</ele></trkpt>
+<trkpt lat="23.607697" lon="120.727229"><ele>1691</ele></trkpt>
+<trkpt lat="23.607276" lon="120.726796"><ele>1704</ele></trkpt>
+<trkpt lat="23.606800" lon="120.726909"><ele>1704</ele></trkpt>
+<trkpt lat="23.606248" lon="120.726630"><ele>1707</ele></trkpt>
+<trkpt lat="23.605625" lon="120.726501"><ele>1697</ele></trkpt>
+<trkpt lat="23.605257" lon="120.725862"><ele>1705</ele></trkpt>
+<trkpt lat="23.604562" lon="120.725737"><ele>1710</ele></trkpt>
+<trkpt lat="23.603877" lon="120.725926"><ele>1709</ele></trkpt>
+<trkpt lat="23.603201" lon="120.726094"><ele>1707</ele></trkpt>
+<trkpt lat="23.602592" lon="120.726465"><ele>1700</ele></trkpt>
+<trkpt lat="23.601892" lon="120.726539"><ele>1701</ele></trkpt>
+<trkpt lat="23.602167" lon="120.726176"><ele>1709</ele></trkpt>
+<trkpt lat="23.602727" lon="120.725723"><ele>1721</ele></trkpt>
+<trkpt lat="23.603239" lon="120.725201"><ele>1737</ele></trkpt>
+<trkpt lat="23.603303" lon="120.724597"><ele>1730</ele></trkpt>
+<trkpt lat="23.602964" lon="120.723944"><ele>1691</ele></trkpt>
+<trkpt lat="23.603357" lon="120.723583"><ele>1685</ele></trkpt>
+<trkpt lat="23.604019" lon="120.723495"><ele>1670</ele></trkpt>
+<trkpt lat="23.604678" lon="120.723657"><ele>1656</ele></trkpt>
+<trkpt lat="23.605107" lon="120.723621"><ele>1642</ele></trkpt>
+<trkpt lat="23.605754" lon="120.723866"><ele>1627</ele></trkpt>
+<trkpt lat="23.606414" lon="120.723812"><ele>1607</ele></trkpt>
+<trkpt lat="23.607104" lon="120.723905"><ele>1610</ele></trkpt>
+<trkpt lat="23.607784" lon="120.723814"><ele>1574</ele></trkpt>
+<trkpt lat="23.607598" lon="120.723538"><ele>1556</ele></trkpt>
+<trkpt lat="23.607724" lon="120.723360"><ele>1543</ele></trkpt>
+<trkpt lat="23.608351" lon="120.722996"><ele>1480</ele></trkpt>
+<trkpt lat="23.608472" lon="120.722248"><ele>1452</ele></trkpt>
+<trkpt lat="23.608555" lon="120.721800"><ele>1439</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

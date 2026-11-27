@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>廣善堂登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1083451771"><text>OpenStreetMap way 1083451771</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.909828" lon="120.529260"><name>登山口（低端）</name></wpt>
+<trk><name>廣善堂登山步道</name>
+<trkseg>
+<trkpt lat="22.909828" lon="120.529260"><ele>113</ele></trkpt>
+<trkpt lat="22.910349" lon="120.529213"><ele>130</ele></trkpt>
+<trkpt lat="22.910798" lon="120.529189"><ele>151</ele></trkpt>
+<trkpt lat="22.911371" lon="120.529208"><ele>170</ele></trkpt>
+<trkpt lat="22.911885" lon="120.528828"><ele>189</ele></trkpt>
+<trkpt lat="22.912384" lon="120.528387"><ele>198</ele></trkpt>
+<trkpt lat="22.912802" lon="120.528006"><ele>209</ele></trkpt>
+<trkpt lat="22.913425" lon="120.527779"><ele>236</ele></trkpt>
+<trkpt lat="22.913772" lon="120.527388"><ele>258</ele></trkpt>
+<trkpt lat="22.914188" lon="120.527017"><ele>284</ele></trkpt>
+<trkpt lat="22.914801" lon="120.527255"><ele>301</ele></trkpt>
+<trkpt lat="22.915475" lon="120.527407"><ele>315</ele></trkpt>
+<trkpt lat="22.916121" lon="120.527528"><ele>328</ele></trkpt>
+<trkpt lat="22.916563" lon="120.527193"><ele>335</ele></trkpt>
+<trkpt lat="22.916582" lon="120.527183"><ele>335</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

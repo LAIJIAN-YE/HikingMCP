@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>素密達步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1106743852"><text>OpenStreetMap way 1106743852</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.813352" lon="120.636960"><name>登山口（低端）</name></wpt>
+<trk><name>素密達步道</name>
+<trkseg>
+<trkpt lat="23.813352" lon="120.636960"><ele>203</ele></trkpt>
+<trkpt lat="23.813813" lon="120.636457"><ele>211</ele></trkpt>
+<trkpt lat="23.814452" lon="120.636723"><ele>224</ele></trkpt>
+<trkpt lat="23.814979" lon="120.637251"><ele>241</ele></trkpt>
+<trkpt lat="23.815617" lon="120.637599"><ele>260</ele></trkpt>
+<trkpt lat="23.816204" lon="120.638040"><ele>270</ele></trkpt>
+<trkpt lat="23.816849" lon="120.638337"><ele>284</ele></trkpt>
+<trkpt lat="23.817557" lon="120.638404"><ele>295</ele></trkpt>
+<trkpt lat="23.818264" lon="120.638339"><ele>313</ele></trkpt>
+<trkpt lat="23.818980" lon="120.638397"><ele>331</ele></trkpt>
+<trkpt lat="23.819658" lon="120.638398"><ele>357</ele></trkpt>
+<trkpt lat="23.820288" lon="120.638395"><ele>383</ele></trkpt>
+<trkpt lat="23.820267" lon="120.639167"><ele>402</ele></trkpt>
+<trkpt lat="23.820428" lon="120.639907"><ele>418</ele></trkpt>
+<trkpt lat="23.820963" lon="120.640331"><ele>428</ele></trkpt>
+<trkpt lat="23.821402" lon="120.640557"><ele>428</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

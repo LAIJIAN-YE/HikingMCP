@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>錫隘古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13109676"><text>OpenStreetMap relation 13109676</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.534651" lon="120.913206"><name>登山口（低端）</name></wpt>
+<trk><name>錫隘古道</name>
+<trkseg>
+<trkpt lat="24.536614" lon="120.907427"><ele>468</ele></trkpt>
+<trkpt lat="24.536439" lon="120.908057"><ele>450</ele></trkpt>
+<trkpt lat="24.536574" lon="120.908709"><ele>430</ele></trkpt>
+<trkpt lat="24.536457" lon="120.909447"><ele>395</ele></trkpt>
+<trkpt lat="24.536441" lon="120.910221"><ele>364</ele></trkpt>
+<trkpt lat="24.535840" lon="120.910653"><ele>329</ele></trkpt>
+<trkpt lat="24.535288" lon="120.911151"><ele>292</ele></trkpt>
+<trkpt lat="24.535031" lon="120.911741"><ele>282</ele></trkpt>
+<trkpt lat="24.534850" lon="120.912415"><ele>272</ele></trkpt>
+<trkpt lat="24.534743" lon="120.913175"><ele>253</ele></trkpt>
+<trkpt lat="24.534651" lon="120.913206"><ele>253</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

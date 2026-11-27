@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>旗尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1118397055"><text>OpenStreetMap way 1118397055</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.912540" lon="120.518612"><name>登山口（低端）</name></wpt>
+<trk><name>旗尾山步道</name>
+<trkseg>
+<trkpt lat="22.912540" lon="120.518612"><ele>282</ele></trkpt>
+<trkpt lat="22.912821" lon="120.519318"><ele>286</ele></trkpt>
+<trkpt lat="22.913352" lon="120.519826"><ele>288</ele></trkpt>
+<trkpt lat="22.913865" lon="120.520339"><ele>305</ele></trkpt>
+<trkpt lat="22.913608" lon="120.520963"><ele>329</ele></trkpt>
+<trkpt lat="22.913586" lon="120.521738"><ele>349</ele></trkpt>
+<trkpt lat="22.913703" lon="120.522496"><ele>343</ele></trkpt>
+<trkpt lat="22.913747" lon="120.523203"><ele>341</ele></trkpt>
+<trkpt lat="22.914127" lon="120.523827"><ele>333</ele></trkpt>
+<trkpt lat="22.914716" lon="120.524115"><ele>310</ele></trkpt>
+<trkpt lat="22.915306" lon="120.524539"><ele>301</ele></trkpt>
+<trkpt lat="22.915762" lon="120.525066"><ele>310</ele></trkpt>
+<trkpt lat="22.915992" lon="120.525768"><ele>319</ele></trkpt>
+<trkpt lat="22.916188" lon="120.526419"><ele>321</ele></trkpt>
+<trkpt lat="22.916502" lon="120.527101"><ele>334</ele></trkpt>
+<trkpt lat="22.917161" lon="120.527246"><ele>330</ele></trkpt>
+<trkpt lat="22.917873" lon="120.527255"><ele>322</ele></trkpt>
+<trkpt lat="22.918558" lon="120.527237"><ele>320</ele></trkpt>
+<trkpt lat="22.919192" lon="120.527190"><ele>319</ele></trkpt>
+<trkpt lat="22.919826" lon="120.527551"><ele>329</ele></trkpt>
+<trkpt lat="22.920471" lon="120.527843"><ele>333</ele></trkpt>
+<trkpt lat="22.921172" lon="120.527953"><ele>332</ele></trkpt>
+<trkpt lat="22.921437" lon="120.528062"><ele>332</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

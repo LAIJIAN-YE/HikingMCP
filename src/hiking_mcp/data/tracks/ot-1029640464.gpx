@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>半天寮山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1029640464"><text>OpenStreetMap way 1029640464</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.375918" lon="120.482058"><name>登山口（低端）</name></wpt>
+<trk><name>半天寮山登山路線</name>
+<trkseg>
+<trkpt lat="23.375918" lon="120.482058"><ele>137</ele></trkpt>
+<trkpt lat="23.375398" lon="120.482443"><ele>148</ele></trkpt>
+<trkpt lat="23.375063" lon="120.482432"><ele>161</ele></trkpt>
+<trkpt lat="23.374600" lon="120.482632"><ele>171</ele></trkpt>
+<trkpt lat="23.374087" lon="120.482665"><ele>188</ele></trkpt>
+<trkpt lat="23.373608" lon="120.483011"><ele>187</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

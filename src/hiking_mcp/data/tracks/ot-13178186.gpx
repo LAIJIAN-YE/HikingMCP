@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>燕溪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13178186"><text>OpenStreetMap relation 13178186</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.103034" lon="121.558091"><name>登山口（低端）</name></wpt>
+<trk><name>燕溪古道</name>
+<trkseg>
+<trkpt lat="25.103034" lon="121.558091"><ele>58</ele></trkpt>
+<trkpt lat="25.103046" lon="121.558866"><ele>72</ele></trkpt>
+<trkpt lat="25.103174" lon="121.559647"><ele>84</ele></trkpt>
+<trkpt lat="25.103255" lon="121.560436"><ele>115</ele></trkpt>
+<trkpt lat="25.103786" lon="121.560845"><ele>136</ele></trkpt>
+<trkpt lat="25.104111" lon="121.561549"><ele>159</ele></trkpt>
+<trkpt lat="25.104249" lon="121.562293"><ele>185</ele></trkpt>
+<trkpt lat="25.104816" lon="121.562758"><ele>199</ele></trkpt>
+<trkpt lat="25.105349" lon="121.563081"><ele>213</ele></trkpt>
+<trkpt lat="25.105363" lon="121.563817"><ele>224</ele></trkpt>
+<trkpt lat="25.104813" lon="121.564217"><ele>232</ele></trkpt>
+<trkpt lat="25.104154" lon="121.564513"><ele>233</ele></trkpt>
+<trkpt lat="25.103499" lon="121.564235"><ele>235</ele></trkpt>
+<trkpt lat="25.102883" lon="121.564166"><ele>262</ele></trkpt>
+<trkpt lat="25.102744" lon="121.564905"><ele>290</ele></trkpt>
+<trkpt lat="25.102750" lon="121.565671"><ele>295</ele></trkpt>
+<trkpt lat="25.103292" lon="121.566138"><ele>299</ele></trkpt>
+<trkpt lat="25.103941" lon="121.566346"><ele>304</ele></trkpt>
+<trkpt lat="25.104589" lon="121.566605"><ele>315</ele></trkpt>
+<trkpt lat="25.105126" lon="121.567108"><ele>317</ele></trkpt>
+<trkpt lat="25.105226" lon="121.567824"><ele>332</ele></trkpt>
+<trkpt lat="25.104867" lon="121.568499"><ele>355</ele></trkpt>
+<trkpt lat="25.104571" lon="121.569139"><ele>385</ele></trkpt>
+<trkpt lat="25.104214" lon="121.569708"><ele>395</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

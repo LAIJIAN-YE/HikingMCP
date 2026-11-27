@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>細道邦山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/249913034"><text>OpenStreetMap way 249913034</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.379586" lon="120.908643"><name>登山口（低端）</name></wpt>
+<trk><name>細道邦山步道</name>
+<trkseg>
+<trkpt lat="24.379586" lon="120.908643"><ele>1014</ele></trkpt>
+<trkpt lat="24.380289" lon="120.908514"><ele>1007</ele></trkpt>
+<trkpt lat="24.380968" lon="120.908259"><ele>1011</ele></trkpt>
+<trkpt lat="24.381532" lon="120.907811"><ele>1029</ele></trkpt>
+<trkpt lat="24.382016" lon="120.907759"><ele>1044</ele></trkpt>
+<trkpt lat="24.382701" lon="120.907588"><ele>1041</ele></trkpt>
+<trkpt lat="24.383272" lon="120.907956"><ele>1032</ele></trkpt>
+<trkpt lat="24.383920" lon="120.908224"><ele>1020</ele></trkpt>
+<trkpt lat="24.384589" lon="120.908374"><ele>1021</ele></trkpt>
+<trkpt lat="24.385245" lon="120.908150"><ele>1003</ele></trkpt>
+<trkpt lat="24.385692" lon="120.907588"><ele>1010</ele></trkpt>
+<trkpt lat="24.386232" lon="120.907816"><ele>1027</ele></trkpt>
+<trkpt lat="24.386554" lon="120.908515"><ele>1030</ele></trkpt>
+<trkpt lat="24.386759" lon="120.908874"><ele>1034</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

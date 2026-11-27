@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>番子坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14115295"><text>OpenStreetMap relation 14115295</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.992929" lon="121.752506"><name>登山口（低端）</name></wpt>
+<trk><name>番子坑古道</name>
+<trkseg>
+<trkpt lat="24.992929" lon="121.752506"><ele>296</ele></trkpt>
+<trkpt lat="24.992408" lon="121.752270"><ele>297</ele></trkpt>
+<trkpt lat="24.992009" lon="121.751666"><ele>301</ele></trkpt>
+<trkpt lat="24.991458" lon="121.751278"><ele>306</ele></trkpt>
+<trkpt lat="24.990881" lon="121.751388"><ele>303</ele></trkpt>
+<trkpt lat="24.990461" lon="121.750787"><ele>314</ele></trkpt>
+<trkpt lat="24.990121" lon="121.750201"><ele>329</ele></trkpt>
+<trkpt lat="24.989925" lon="121.749476"><ele>334</ele></trkpt>
+<trkpt lat="24.989791" lon="121.748756"><ele>351</ele></trkpt>
+<trkpt lat="24.989297" lon="121.748466"><ele>364</ele></trkpt>
+<trkpt lat="24.989188" lon="121.749170"><ele>363</ele></trkpt>
+<trkpt lat="24.988710" lon="121.749662"><ele>384</ele></trkpt>
+<trkpt lat="24.988465" lon="121.750175"><ele>395</ele></trkpt>
+<trkpt lat="24.987905" lon="121.750231"><ele>427</ele></trkpt>
+<trkpt lat="24.987586" lon="121.750627"><ele>433</ele></trkpt>
+<trkpt lat="24.987272" lon="121.749991"><ele>450</ele></trkpt>
+<trkpt lat="24.986764" lon="121.749568"><ele>455</ele></trkpt>
+<trkpt lat="24.986231" lon="121.749272"><ele>456</ele></trkpt>
+<trkpt lat="24.985909" lon="121.748690"><ele>464</ele></trkpt>
+<trkpt lat="24.985592" lon="121.748139"><ele>474</ele></trkpt>
+<trkpt lat="24.985501" lon="121.747449"><ele>488</ele></trkpt>
+<trkpt lat="24.985181" lon="121.746949"><ele>493</ele></trkpt>
+<trkpt lat="24.985342" lon="121.746201"><ele>508</ele></trkpt>
+<trkpt lat="24.984744" lon="121.746086"><ele>506</ele></trkpt>
+<trkpt lat="24.984095" lon="121.745825"><ele>524</ele></trkpt>
+<trkpt lat="24.983592" lon="121.745986"><ele>520</ele></trkpt>
+<trkpt lat="24.983155" lon="121.746482"><ele>525</ele></trkpt>
+<trkpt lat="24.982810" lon="121.746271"><ele>525</ele></trkpt>
+<trkpt lat="24.982687" lon="121.745840"><ele>525</ele></trkpt>
+<trkpt lat="24.982358" lon="121.745766"><ele>525</ele></trkpt>
+<trkpt lat="24.981758" lon="121.745685"><ele>535</ele></trkpt>
+<trkpt lat="24.981468" lon="121.746005"><ele>536</ele></trkpt>
+<trkpt lat="24.980859" lon="121.745883"><ele>552</ele></trkpt>
+<trkpt lat="24.980252" lon="121.746024"><ele>560</ele></trkpt>
+<trkpt lat="24.979752" lon="121.745922"><ele>557</ele></trkpt>
+<trkpt lat="24.979252" lon="121.745455"><ele>553</ele></trkpt>
+<trkpt lat="24.978959" lon="121.745126"><ele>551</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

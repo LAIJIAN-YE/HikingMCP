@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>海空步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/985835349"><text>OpenStreetMap way 985835349</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.931384" lon="120.314817"><name>登山口（低端）</name></wpt>
+<trk><name>海空步道</name>
+<trkseg>
+<trkpt lat="23.931384" lon="120.314817"><ele>0</ele></trkpt>
+<trkpt lat="23.932091" lon="120.314921"><ele>0</ele></trkpt>
+<trkpt lat="23.932700" lon="120.315328"><ele>0</ele></trkpt>
+<trkpt lat="23.933259" lon="120.315817"><ele>0</ele></trkpt>
+<trkpt lat="23.933925" lon="120.316098"><ele>0</ele></trkpt>
+<trkpt lat="23.934181" lon="120.316809"><ele>0</ele></trkpt>
+<trkpt lat="23.934600" lon="120.317438"><ele>0</ele></trkpt>
+<trkpt lat="23.934747" lon="120.318145"><ele>1</ele></trkpt>
+<trkpt lat="23.934732" lon="120.318170"><ele>1</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

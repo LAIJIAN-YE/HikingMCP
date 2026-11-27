@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大刀山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/313572400"><text>OpenStreetMap way 313572400</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.853654" lon="121.557187"><name>登山口（低端）</name></wpt>
+<trk><name>大刀山步道</name>
+<trkseg>
+<trkpt lat="24.853654" lon="121.557187"><ele>513</ele></trkpt>
+<trkpt lat="24.853907" lon="121.556506"><ele>516</ele></trkpt>
+<trkpt lat="24.853476" lon="121.556720"><ele>512</ele></trkpt>
+<trkpt lat="24.852988" lon="121.557294"><ele>523</ele></trkpt>
+<trkpt lat="24.852579" lon="121.557927"><ele>550</ele></trkpt>
+<trkpt lat="24.851968" lon="121.558317"><ele>554</ele></trkpt>
+<trkpt lat="24.851297" lon="121.558423"><ele>588</ele></trkpt>
+<trkpt lat="24.850644" lon="121.558219"><ele>587</ele></trkpt>
+<trkpt lat="24.850621" lon="121.558739"><ele>590</ele></trkpt>
+<trkpt lat="24.850860" lon="121.559281"><ele>568</ele></trkpt>
+<trkpt lat="24.850272" lon="121.559586"><ele>548</ele></trkpt>
+<trkpt lat="24.849999" lon="121.559756"><ele>541</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

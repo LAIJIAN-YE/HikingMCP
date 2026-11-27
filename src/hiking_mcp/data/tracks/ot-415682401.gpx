@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>百二階古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/415682401"><text>OpenStreetMap way 415682401</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.025314" lon="121.857394"><name>登山口（低端）</name></wpt>
+<trk><name>百二階古道</name>
+<trkseg>
+<trkpt lat="25.025314" lon="121.857394"><ele>121</ele></trkpt>
+<trkpt lat="25.024799" lon="121.857927"><ele>133</ele></trkpt>
+<trkpt lat="25.024235" lon="121.858392"><ele>151</ele></trkpt>
+<trkpt lat="25.023787" lon="121.858973"><ele>171</ele></trkpt>
+<trkpt lat="25.023183" lon="121.859194"><ele>181</ele></trkpt>
+<trkpt lat="25.022538" lon="121.859099"><ele>190</ele></trkpt>
+<trkpt lat="25.022174" lon="121.859243"><ele>204</ele></trkpt>
+<trkpt lat="25.021930" lon="121.859797"><ele>215</ele></trkpt>
+<trkpt lat="25.021864" lon="121.859906"><ele>217</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

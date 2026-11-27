@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>得卡倫步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14701353"><text>OpenStreetMap relation 14701353</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.159265" lon="121.621684"><name>登山口（低端）</name></wpt>
+<trk><name>得卡倫步道</name>
+<trkseg>
+<trkpt lat="24.159265" lon="121.621684"><ele>105</ele></trkpt>
+<trkpt lat="24.159592" lon="121.621090"><ele>116</ele></trkpt>
+<trkpt lat="24.159703" lon="121.621778"><ele>129</ele></trkpt>
+<trkpt lat="24.159881" lon="121.621140"><ele>131</ele></trkpt>
+<trkpt lat="24.160001" lon="121.621169"><ele>139</ele></trkpt>
+<trkpt lat="24.159934" lon="121.621927"><ele>148</ele></trkpt>
+<trkpt lat="24.159999" lon="121.622654"><ele>168</ele></trkpt>
+<trkpt lat="24.159967" lon="121.623268"><ele>196</ele></trkpt>
+<trkpt lat="24.159501" lon="121.623463"><ele>193</ele></trkpt>
+<trkpt lat="24.159936" lon="121.624091"><ele>244</ele></trkpt>
+<trkpt lat="24.160089" lon="121.624794"><ele>285</ele></trkpt>
+<trkpt lat="24.160631" lon="121.625149"><ele>343</ele></trkpt>
+<trkpt lat="24.160999" lon="121.625723"><ele>395</ele></trkpt>
+<trkpt lat="24.161073" lon="121.625981"><ele>401</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

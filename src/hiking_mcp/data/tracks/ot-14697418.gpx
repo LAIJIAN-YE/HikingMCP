@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>10-4步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14697418"><text>OpenStreetMap relation 14697418</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.596163" lon="120.609213"><name>登山口（低端）</name></wpt>
+<trk><name>10-4步道</name>
+<trkseg>
+<trkpt lat="23.596163" lon="120.609213"><ele>648</ele></trkpt>
+<trkpt lat="23.596507" lon="120.609776"><ele>662</ele></trkpt>
+<trkpt lat="23.596981" lon="120.610308"><ele>667</ele></trkpt>
+<trkpt lat="23.597182" lon="120.610999"><ele>655</ele></trkpt>
+<trkpt lat="23.596959" lon="120.611579"><ele>665</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

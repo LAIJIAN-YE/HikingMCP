@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>司馬庫斯神木群新闢步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1381687328"><text>OpenStreetMap way 1381687328</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.575825" lon="121.368505"><name>登山口（低端）</name></wpt>
+<trk><name>司馬庫斯神木群新闢步道</name>
+<trkseg>
+<trkpt lat="24.575825" lon="121.368505"><ele>1689</ele></trkpt>
+<trkpt lat="24.575840" lon="121.368890"><ele>1710</ele></trkpt>
+<trkpt lat="24.575310" lon="121.368757"><ele>1704</ele></trkpt>
+<trkpt lat="24.575044" lon="121.369028"><ele>1723</ele></trkpt>
+<trkpt lat="24.575631" lon="121.369386"><ele>1739</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

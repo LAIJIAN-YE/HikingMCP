@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>番仔石崁古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1314155900"><text>OpenStreetMap way 1314155900</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.952808" lon="121.825991"><name>登山口（低端）</name></wpt>
+<trk><name>番仔石崁古道</name>
+<trkseg>
+<trkpt lat="24.952808" lon="121.825991"><ele>457</ele></trkpt>
+<trkpt lat="24.953491" lon="121.825970"><ele>456</ele></trkpt>
+<trkpt lat="24.954109" lon="121.825933"><ele>454</ele></trkpt>
+<trkpt lat="24.954771" lon="121.826083"><ele>465</ele></trkpt>
+<trkpt lat="24.955357" lon="121.825850"><ele>479</ele></trkpt>
+<trkpt lat="24.955908" lon="121.826206"><ele>505</ele></trkpt>
+<trkpt lat="24.956455" lon="121.826005"><ele>516</ele></trkpt>
+<trkpt lat="24.957023" lon="121.825805"><ele>515</ele></trkpt>
+<trkpt lat="24.957629" lon="121.826230"><ele>511</ele></trkpt>
+<trkpt lat="24.957983" lon="121.826838"><ele>522</ele></trkpt>
+<trkpt lat="24.957605" lon="121.827379"><ele>530</ele></trkpt>
+<trkpt lat="24.957872" lon="121.827718"><ele>535</ele></trkpt>
+<trkpt lat="24.957802" lon="121.828220"><ele>543</ele></trkpt>
+<trkpt lat="24.957505" lon="121.828874"><ele>557</ele></trkpt>
+<trkpt lat="24.957364" lon="121.829583"><ele>575</ele></trkpt>
+<trkpt lat="24.956749" lon="121.829926"><ele>589</ele></trkpt>
+<trkpt lat="24.956230" lon="121.830308"><ele>606</ele></trkpt>
+<trkpt lat="24.955764" lon="121.830767"><ele>622</ele></trkpt>
+<trkpt lat="24.955871" lon="121.831147"><ele>621</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

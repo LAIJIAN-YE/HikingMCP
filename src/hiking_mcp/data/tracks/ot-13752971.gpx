@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>九曲洞步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13752971"><text>OpenStreetMap relation 13752971</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.171602" lon="121.529469"><name>登山口（低端）</name></wpt>
+<trk><name>九曲洞步道</name>
+<trkseg>
+<trkpt lat="24.171602" lon="121.529469"><ele>513</ele></trkpt>
+<trkpt lat="24.171865" lon="121.530190"><ele>559</ele></trkpt>
+<trkpt lat="24.171579" lon="121.530861"><ele>545</ele></trkpt>
+<trkpt lat="24.170938" lon="121.531167"><ele>511</ele></trkpt>
+<trkpt lat="24.170261" lon="121.531371"><ele>481</ele></trkpt>
+<trkpt lat="24.169765" lon="121.531864"><ele>459</ele></trkpt>
+<trkpt lat="24.169705" lon="121.532634"><ele>458</ele></trkpt>
+<trkpt lat="24.169425" lon="121.533325"><ele>471</ele></trkpt>
+<trkpt lat="24.168976" lon="121.533919"><ele>505</ele></trkpt>
+<trkpt lat="24.168565" lon="121.534478"><ele>519</ele></trkpt>
+<trkpt lat="24.168560" lon="121.534500"><ele>520</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

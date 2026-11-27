@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>草原步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18706231"><text>OpenStreetMap relation 18706231</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.204746" lon="120.891751"><name>登山口（低端）</name></wpt>
+<trk><name>草原步道</name>
+<trkseg>
+<trkpt lat="22.204829" lon="120.885357"><ele>184</ele></trkpt>
+<trkpt lat="22.204930" lon="120.886097"><ele>194</ele></trkpt>
+<trkpt lat="22.204923" lon="120.886803"><ele>200</ele></trkpt>
+<trkpt lat="22.205340" lon="120.887407"><ele>205</ele></trkpt>
+<trkpt lat="22.205708" lon="120.888064"><ele>213</ele></trkpt>
+<trkpt lat="22.206057" lon="120.888732"><ele>208</ele></trkpt>
+<trkpt lat="22.206612" lon="120.889225"><ele>207</ele></trkpt>
+<trkpt lat="22.206709" lon="120.889969"><ele>204</ele></trkpt>
+<trkpt lat="22.206348" lon="120.890605"><ele>198</ele></trkpt>
+<trkpt lat="22.206037" lon="120.891222"><ele>180</ele></trkpt>
+<trkpt lat="22.205368" lon="120.891418"><ele>183</ele></trkpt>
+<trkpt lat="22.204763" lon="120.891745"><ele>182</ele></trkpt>
+<trkpt lat="22.204746" lon="120.891751"><ele>181</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

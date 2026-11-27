@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金獅步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18401056"><text>OpenStreetMap relation 18401056</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.874244" lon="121.068003"><name>登山口（低端）</name></wpt>
+<trk><name>金獅步道</name>
+<trkseg>
+<trkpt lat="24.874244" lon="121.068003"><ele>169</ele></trkpt>
+<trkpt lat="24.874208" lon="121.068777"><ele>188</ele></trkpt>
+<trkpt lat="24.874543" lon="121.069459"><ele>203</ele></trkpt>
+<trkpt lat="24.874088" lon="121.069629"><ele>209</ele></trkpt>
+<trkpt lat="24.873490" lon="121.069716"><ele>222</ele></trkpt>
+<trkpt lat="24.873490" lon="121.069718"><ele>222</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

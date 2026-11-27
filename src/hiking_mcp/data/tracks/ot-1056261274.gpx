@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>永春寮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1056261274"><text>OpenStreetMap way 1056261274</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.152343" lon="121.505488"><name>登山口（低端）</name></wpt>
+<trk><name>永春寮步道</name>
+<trkseg>
+<trkpt lat="25.152343" lon="121.505488"><ele>219</ele></trkpt>
+<trkpt lat="25.152651" lon="121.505859"><ele>233</ele></trkpt>
+<trkpt lat="25.153270" lon="121.506219"><ele>252</ele></trkpt>
+<trkpt lat="25.153756" lon="121.506738"><ele>278</ele></trkpt>
+<trkpt lat="25.154209" lon="121.507206"><ele>303</ele></trkpt>
+<trkpt lat="25.154439" lon="121.507102"><ele>302</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

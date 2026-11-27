@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>桃源里森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13752976"><text>OpenStreetMap relation 13752976</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.062905" lon="120.567410"><name>登山口（低端）</name></wpt>
+<trk><name>桃源里森林步道</name>
+<trkseg>
+<trkpt lat="24.060209" lon="120.566423"><ele>136</ele></trkpt>
+<trkpt lat="24.060166" lon="120.566964"><ele>118</ele></trkpt>
+<trkpt lat="24.059477" lon="120.567028"><ele>116</ele></trkpt>
+<trkpt lat="24.058927" lon="120.567434"><ele>128</ele></trkpt>
+<trkpt lat="24.058771" lon="120.567886"><ele>133</ele></trkpt>
+<trkpt lat="24.058227" lon="120.568261"><ele>142</ele></trkpt>
+<trkpt lat="24.058326" lon="120.568810"><ele>126</ele></trkpt>
+<trkpt lat="24.058919" lon="120.568823"><ele>125</ele></trkpt>
+<trkpt lat="24.059386" lon="120.569216"><ele>108</ele></trkpt>
+<trkpt lat="24.059945" lon="120.568876"><ele>111</ele></trkpt>
+<trkpt lat="24.060583" lon="120.568921"><ele>112</ele></trkpt>
+<trkpt lat="24.061205" lon="120.569293"><ele>117</ele></trkpt>
+<trkpt lat="24.061846" lon="120.569444"><ele>105</ele></trkpt>
+<trkpt lat="24.062511" lon="120.569304"><ele>102</ele></trkpt>
+<trkpt lat="24.063011" lon="120.569019"><ele>93</ele></trkpt>
+<trkpt lat="24.063043" lon="120.568487"><ele>91</ele></trkpt>
+<trkpt lat="24.063690" lon="120.568375"><ele>94</ele></trkpt>
+<trkpt lat="24.063999" lon="120.567712"><ele>95</ele></trkpt>
+<trkpt lat="24.063547" lon="120.567444"><ele>107</ele></trkpt>
+<trkpt lat="24.062951" lon="120.567443"><ele>120</ele></trkpt>
+<trkpt lat="24.062905" lon="120.567410"><ele>121</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

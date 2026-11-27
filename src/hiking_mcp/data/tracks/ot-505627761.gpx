@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>高坡彩虹瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/505627761"><text>OpenStreetMap way 505627761</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.767426" lon="121.351065"><name>登山口（低端）</name></wpt>
+<trk><name>高坡彩虹瀑布步道</name>
+<trkseg>
+<trkpt lat="24.767426" lon="121.351065"><ele>472</ele></trkpt>
+<trkpt lat="24.767614" lon="121.350522"><ele>476</ele></trkpt>
+<trkpt lat="24.767945" lon="121.350169"><ele>503</ele></trkpt>
+<trkpt lat="24.767702" lon="121.349463"><ele>524</ele></trkpt>
+<trkpt lat="24.767149" lon="121.348961"><ele>524</ele></trkpt>
+<trkpt lat="24.766754" lon="121.348389"><ele>558</ele></trkpt>
+<trkpt lat="24.766996" lon="121.347722"><ele>616</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

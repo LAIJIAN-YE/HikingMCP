@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三角崙山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19351488"><text>OpenStreetMap relation 19351488</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.855168" lon="121.730538"><name>登山口（低端）</name></wpt>
+<trk><name>三角崙山登山步道</name>
+<trkseg>
+<trkpt lat="24.855168" lon="121.730538"><ele>881</ele></trkpt>
+<trkpt lat="24.855617" lon="121.730917"><ele>891</ele></trkpt>
+<trkpt lat="24.855625" lon="121.731643"><ele>906</ele></trkpt>
+<trkpt lat="24.855694" lon="121.732163"><ele>922</ele></trkpt>
+<trkpt lat="24.856353" lon="121.732321"><ele>939</ele></trkpt>
+<trkpt lat="24.857034" lon="121.732221"><ele>961</ele></trkpt>
+<trkpt lat="24.857337" lon="121.731597"><ele>977</ele></trkpt>
+<trkpt lat="24.857859" lon="121.731106"><ele>988</ele></trkpt>
+<trkpt lat="24.858305" lon="121.730521"><ele>993</ele></trkpt>
+<trkpt lat="24.858908" lon="121.730123"><ele>1015</ele></trkpt>
+<trkpt lat="24.859213" lon="121.729696"><ele>1014</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

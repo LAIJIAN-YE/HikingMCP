@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>粗坑頭山山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/452901732"><text>OpenStreetMap way 452901732</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.783937" lon="120.739212"><name>登山口（低端）</name></wpt>
+<trk><name>粗坑頭山山徑</name>
+<trkseg>
+<trkpt lat="23.783937" lon="120.739212"><ele>417</ele></trkpt>
+<trkpt lat="23.784466" lon="120.739111"><ele>428</ele></trkpt>
+<trkpt lat="23.784484" lon="120.739877"><ele>428</ele></trkpt>
+<trkpt lat="23.784513" lon="120.740654"><ele>453</ele></trkpt>
+<trkpt lat="23.784655" lon="120.741417"><ele>482</ele></trkpt>
+<trkpt lat="23.785159" lon="120.741736"><ele>480</ele></trkpt>
+<trkpt lat="23.785869" lon="120.741651"><ele>497</ele></trkpt>
+<trkpt lat="23.786195" lon="120.741394"><ele>503</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

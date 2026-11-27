@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>七星山健走步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/6015577"><text>OpenStreetMap relation 6015577</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.597098" lon="121.850912"><name>登山口（低端）</name></wpt>
+<trk><name>七星山健走步道</name>
+<trkseg>
+<trkpt lat="24.602550" lon="121.837496"><ele>18</ele></trkpt>
+<trkpt lat="24.602878" lon="121.837953"><ele>35</ele></trkpt>
+<trkpt lat="24.603201" lon="121.838648"><ele>53</ele></trkpt>
+<trkpt lat="24.603455" lon="121.839268"><ele>62</ele></trkpt>
+<trkpt lat="24.603603" lon="121.839053"><ele>75</ele></trkpt>
+<trkpt lat="24.604035" lon="121.839677"><ele>93</ele></trkpt>
+<trkpt lat="24.604259" lon="121.840418"><ele>106</ele></trkpt>
+<trkpt lat="24.604681" lon="121.839939"><ele>115</ele></trkpt>
+<trkpt lat="24.604783" lon="121.840694"><ele>124</ele></trkpt>
+<trkpt lat="24.605118" lon="121.841333"><ele>134</ele></trkpt>
+<trkpt lat="24.605374" lon="121.842027"><ele>144</ele></trkpt>
+<trkpt lat="24.605600" lon="121.842717"><ele>152</ele></trkpt>
+<trkpt lat="24.605582" lon="121.843492"><ele>159</ele></trkpt>
+<trkpt lat="24.605281" lon="121.844115"><ele>161</ele></trkpt>
+<trkpt lat="24.605066" lon="121.844381"><ele>168</ele></trkpt>
+<trkpt lat="24.604483" lon="121.844039"><ele>175</ele></trkpt>
+<trkpt lat="24.603854" lon="121.843791"><ele>182</ele></trkpt>
+<trkpt lat="24.603309" lon="121.844232"><ele>205</ele></trkpt>
+<trkpt lat="24.602916" lon="121.843888"><ele>199</ele></trkpt>
+<trkpt lat="24.602557" lon="121.843494"><ele>206</ele></trkpt>
+<trkpt lat="24.602065" lon="121.843230"><ele>214</ele></trkpt>
+<trkpt lat="24.601496" lon="121.842879"><ele>226</ele></trkpt>
+<trkpt lat="24.601332" lon="121.843298"><ele>237</ele></trkpt>
+<trkpt lat="24.601786" lon="121.843861"><ele>242</ele></trkpt>
+<trkpt lat="24.602267" lon="121.844409"><ele>232</ele></trkpt>
+<trkpt lat="24.602605" lon="121.845097"><ele>222</ele></trkpt>
+<trkpt lat="24.602941" lon="121.845788"><ele>227</ele></trkpt>
+<trkpt lat="24.603389" lon="121.846378"><ele>230</ele></trkpt>
+<trkpt lat="24.603739" lon="121.847049"><ele>228</ele></trkpt>
+<trkpt lat="24.604039" lon="121.847764"><ele>218</ele></trkpt>
+<trkpt lat="24.604322" lon="121.848464"><ele>203</ele></trkpt>
+<trkpt lat="24.604830" lon="121.848869"><ele>184</ele></trkpt>
+<trkpt lat="24.605158" lon="121.849056"><ele>169</ele></trkpt>
+<trkpt lat="24.605043" lon="121.849715"><ele>163</ele></trkpt>
+<trkpt lat="24.605013" lon="121.850492"><ele>157</ele></trkpt>
+<trkpt lat="24.604657" lon="121.851140"><ele>166</ele></trkpt>
+<trkpt lat="24.604453" lon="121.851851"><ele>175</ele></trkpt>
+<trkpt lat="24.604313" lon="121.852509"><ele>193</ele></trkpt>
+<trkpt lat="24.603941" lon="121.852450"><ele>199</ele></trkpt>
+<trkpt lat="24.603377" lon="121.852528"><ele>213</ele></trkpt>
+<trkpt lat="24.602719" lon="121.852512"><ele>223</ele></trkpt>
+<trkpt lat="24.602476" lon="121.852068"><ele>204</ele></trkpt>
+<trkpt lat="24.601926" lon="121.852191"><ele>195</ele></trkpt>
+<trkpt lat="24.601512" lon="121.851985"><ele>182</ele></trkpt>
+<trkpt lat="24.601116" lon="121.851969"><ele>169</ele></trkpt>
+<trkpt lat="24.600862" lon="121.851779"><ele>151</ele></trkpt>
+<trkpt lat="24.600223" lon="121.851677"><ele>121</ele></trkpt>
+<trkpt lat="24.599528" lon="121.851603"><ele>99</ele></trkpt>
+<trkpt lat="24.599107" lon="121.851707"><ele>84</ele></trkpt>
+<trkpt lat="24.598582" lon="121.851421"><ele>62</ele></trkpt>
+<trkpt lat="24.597863" lon="121.851408"><ele>35</ele></trkpt>
+<trkpt lat="24.597172" lon="121.851331"><ele>16</ele></trkpt>
+<trkpt lat="24.597098" lon="121.850912"><ele>11</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

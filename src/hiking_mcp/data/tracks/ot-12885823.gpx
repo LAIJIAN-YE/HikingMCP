@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>福卯古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12885823"><text>OpenStreetMap relation 12885823</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.013917" lon="121.955876"><name>登山口（低端）</name></wpt>
+<trk><name>福卯古道</name>
+<trkseg>
+<trkpt lat="25.013917" lon="121.955876"><ele>25</ele></trkpt>
+<trkpt lat="25.013833" lon="121.956625"><ele>33</ele></trkpt>
+<trkpt lat="25.013331" lon="121.957117"><ele>28</ele></trkpt>
+<trkpt lat="25.012920" lon="121.957749"><ele>28</ele></trkpt>
+<trkpt lat="25.012859" lon="121.958520"><ele>30</ele></trkpt>
+<trkpt lat="25.012911" lon="121.959194"><ele>35</ele></trkpt>
+<trkpt lat="25.012907" lon="121.959854"><ele>38</ele></trkpt>
+<trkpt lat="25.012608" lon="121.960552"><ele>50</ele></trkpt>
+<trkpt lat="25.012618" lon="121.961343"><ele>49</ele></trkpt>
+<trkpt lat="25.012868" lon="121.961988"><ele>60</ele></trkpt>
+<trkpt lat="25.012898" lon="121.962781"><ele>77</ele></trkpt>
+<trkpt lat="25.012828" lon="121.963567"><ele>87</ele></trkpt>
+<trkpt lat="25.012352" lon="121.964118"><ele>105</ele></trkpt>
+<trkpt lat="25.011959" lon="121.964777"><ele>123</ele></trkpt>
+<trkpt lat="25.011725" lon="121.965498"><ele>133</ele></trkpt>
+<trkpt lat="25.011550" lon="121.966202"><ele>131</ele></trkpt>
+<trkpt lat="25.010854" lon="121.966367"><ele>149</ele></trkpt>
+<trkpt lat="25.010225" lon="121.966737"><ele>164</ele></trkpt>
+<trkpt lat="25.009885" lon="121.967376"><ele>173</ele></trkpt>
+<trkpt lat="25.009918" lon="121.968154"><ele>175</ele></trkpt>
+<trkpt lat="25.009914" lon="121.968907"><ele>180</ele></trkpt>
+<trkpt lat="25.010072" lon="121.969616"><ele>194</ele></trkpt>
+<trkpt lat="25.010006" lon="121.970404"><ele>211</ele></trkpt>
+<trkpt lat="25.010489" lon="121.970900"><ele>215</ele></trkpt>
+<trkpt lat="25.010774" lon="121.971595"><ele>224</ele></trkpt>
+<trkpt lat="25.011156" lon="121.972261"><ele>232</ele></trkpt>
+<trkpt lat="25.011442" lon="121.972988"><ele>248</ele></trkpt>
+<trkpt lat="25.011796" lon="121.973637"><ele>257</ele></trkpt>
+<trkpt lat="25.012240" lon="121.974219"><ele>270</ele></trkpt>
+<trkpt lat="25.012536" lon="121.974352"><ele>273</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

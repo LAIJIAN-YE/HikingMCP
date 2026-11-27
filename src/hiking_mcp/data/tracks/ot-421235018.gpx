@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芝山岩環狀步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/421235018"><text>OpenStreetMap way 421235018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.101673" lon="121.532953"><name>登山口（低端）</name></wpt>
+<trk><name>芝山岩環狀步道</name>
+<trkseg>
+<trkpt lat="25.101673" lon="121.532953"><ele>19</ele></trkpt>
+<trkpt lat="25.101928" lon="121.533324"><ele>20</ele></trkpt>
+<trkpt lat="25.102637" lon="121.533233"><ele>31</ele></trkpt>
+<trkpt lat="25.103225" lon="121.533392"><ele>28</ele></trkpt>
+<trkpt lat="25.103899" lon="121.533157"><ele>19</ele></trkpt>
+<trkpt lat="25.103817" lon="121.532603"><ele>25</ele></trkpt>
+<trkpt lat="25.103120" lon="121.532408"><ele>42</ele></trkpt>
+<trkpt lat="25.102422" lon="121.532212"><ele>20</ele></trkpt>
+<trkpt lat="25.102030" lon="121.532396"><ele>20</ele></trkpt>
+<trkpt lat="25.101673" lon="121.532953"><ele>19</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

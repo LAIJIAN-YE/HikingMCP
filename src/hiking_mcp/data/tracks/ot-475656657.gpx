@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樂活步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/475656657"><text>OpenStreetMap way 475656657</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.070133" lon="121.621373"><name>登山口（低端）</name></wpt>
+<trk><name>樂活步道</name>
+<trkseg>
+<trkpt lat="25.067928" lon="121.618383"><ele>15</ele></trkpt>
+<trkpt lat="25.068101" lon="121.619145"><ele>16</ele></trkpt>
+<trkpt lat="25.068531" lon="121.619781"><ele>11</ele></trkpt>
+<trkpt lat="25.068811" lon="121.620192"><ele>16</ele></trkpt>
+<trkpt lat="25.069241" lon="121.620829"><ele>13</ele></trkpt>
+<trkpt lat="25.069786" lon="121.621324"><ele>17</ele></trkpt>
+<trkpt lat="25.070133" lon="121.621373"><ele>13</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

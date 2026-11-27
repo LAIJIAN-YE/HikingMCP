@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>森林浴步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/310823563"><text>OpenStreetMap way 310823563</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.687580" lon="120.990391"><name>登山口（低端）</name></wpt>
+<trk><name>森林浴步道</name>
+<trkseg>
+<trkpt lat="22.687580" lon="120.990391"><ele>201</ele></trkpt>
+<trkpt lat="22.686882" lon="120.990426"><ele>207</ele></trkpt>
+<trkpt lat="22.686225" lon="120.990121"><ele>212</ele></trkpt>
+<trkpt lat="22.685606" lon="120.989724"><ele>204</ele></trkpt>
+<trkpt lat="22.685130" lon="120.989174"><ele>219</ele></trkpt>
+<trkpt lat="22.684528" lon="120.988780"><ele>231</ele></trkpt>
+<trkpt lat="22.684970" lon="120.988606"><ele>244</ele></trkpt>
+<trkpt lat="22.685505" lon="120.988288"><ele>261</ele></trkpt>
+<trkpt lat="22.686006" lon="120.988845"><ele>253</ele></trkpt>
+<trkpt lat="22.686647" lon="120.989038"><ele>256</ele></trkpt>
+<trkpt lat="22.687363" lon="120.988998"><ele>258</ele></trkpt>
+<trkpt lat="22.687462" lon="120.988980"><ele>256</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.692147" lon="120.989941"><ele>218</ele></trkpt>
+<trkpt lat="22.691766" lon="120.990191"><ele>201</ele></trkpt>
+<trkpt lat="22.691081" lon="120.990189"><ele>195</ele></trkpt>
+<trkpt lat="22.690799" lon="120.990527"><ele>177</ele></trkpt>
+<trkpt lat="22.690813" lon="120.991019"><ele>156</ele></trkpt>
+<trkpt lat="22.691359" lon="120.990510"><ele>180</ele></trkpt>
+<trkpt lat="22.691904" lon="120.990001"><ele>211</ele></trkpt>
+<trkpt lat="22.691777" lon="120.989780"><ele>221</ele></trkpt>
+<trkpt lat="22.691115" lon="120.989797"><ele>217</ele></trkpt>
+<trkpt lat="22.691034" lon="120.989517"><ele>228</ele></trkpt>
+<trkpt lat="22.690442" lon="120.989284"><ele>235</ele></trkpt>
+<trkpt lat="22.689773" lon="120.989003"><ele>245</ele></trkpt>
+<trkpt lat="22.689116" lon="120.988771"><ele>255</ele></trkpt>
+<trkpt lat="22.688558" lon="120.988720"><ele>259</ele></trkpt>
+<trkpt lat="22.687883" lon="120.988740"><ele>260</ele></trkpt>
+<trkpt lat="22.687462" lon="120.988980"><ele>256</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>繞山花步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/314680184"><text>OpenStreetMap way 314680184</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.657695" lon="120.891979"><name>登山口（低端）</name></wpt>
+<trk><name>繞山花步道</name>
+<trkseg>
+<trkpt lat="24.657695" lon="120.891979"><ele>35</ele></trkpt>
+<trkpt lat="24.657657" lon="120.892762"><ele>48</ele></trkpt>
+<trkpt lat="24.657529" lon="120.893440"><ele>57</ele></trkpt>
+<trkpt lat="24.657848" lon="120.894088"><ele>72</ele></trkpt>
+<trkpt lat="24.658489" lon="120.894379"><ele>77</ele></trkpt>
+<trkpt lat="24.659177" lon="120.894378"><ele>78</ele></trkpt>
+<trkpt lat="24.659748" lon="120.894048"><ele>65</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

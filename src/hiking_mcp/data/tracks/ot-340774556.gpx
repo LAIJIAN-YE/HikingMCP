@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>頭份後花園步道(老崎步道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/340774556"><text>OpenStreetMap way 340774556</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.691225" lon="120.950323"><name>登山口（低端）</name></wpt>
+<trk><name>頭份後花園步道(老崎步道)</name>
+<trkseg>
+<trkpt lat="24.691083" lon="120.950248"><ele>160</ele></trkpt>
+<trkpt lat="24.690398" lon="120.950078"><ele>162</ele></trkpt>
+<trkpt lat="24.689712" lon="120.949910"><ele>162</ele></trkpt>
+<trkpt lat="24.689003" lon="120.949784"><ele>164</ele></trkpt>
+<trkpt lat="24.688529" lon="120.949312"><ele>154</ele></trkpt>
+<trkpt lat="24.687893" lon="120.948977"><ele>148</ele></trkpt>
+<trkpt lat="24.687467" lon="120.948348"><ele>151</ele></trkpt>
+<trkpt lat="24.687123" lon="120.947667"><ele>154</ele></trkpt>
+<trkpt lat="24.687231" lon="120.947281"><ele>160</ele></trkpt>
+<trkpt lat="24.686554" lon="120.947027"><ele>156</ele></trkpt>
+<trkpt lat="24.685926" lon="120.947354"><ele>136</ele></trkpt>
+<trkpt lat="24.685373" lon="120.947851"><ele>123</ele></trkpt>
+<trkpt lat="24.684728" lon="120.948178"><ele>106</ele></trkpt>
+<trkpt lat="24.684020" lon="120.948271"><ele>90</ele></trkpt>
+<trkpt lat="24.683533" lon="120.948057"><ele>77</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.694737" lon="120.955130"><ele>117</ele></trkpt>
+<trkpt lat="24.694497" lon="120.954442"><ele>137</ele></trkpt>
+<trkpt lat="24.693811" lon="120.954339"><ele>136</ele></trkpt>
+<trkpt lat="24.694030" lon="120.954086"><ele>144</ele></trkpt>
+<trkpt lat="24.694503" lon="120.953502"><ele>162</ele></trkpt>
+<trkpt lat="24.694631" lon="120.952806"><ele>173</ele></trkpt>
+<trkpt lat="24.694155" lon="120.952298"><ele>171</ele></trkpt>
+<trkpt lat="24.693582" lon="120.951826"><ele>169</ele></trkpt>
+<trkpt lat="24.693164" lon="120.951199"><ele>173</ele></trkpt>
+<trkpt lat="24.692489" lon="120.950990"><ele>167</ele></trkpt>
+<trkpt lat="24.691825" lon="120.950756"><ele>161</ele></trkpt>
+<trkpt lat="24.691260" lon="120.950343"><ele>159</ele></trkpt>
+<trkpt lat="24.691225" lon="120.950323"><ele>159</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

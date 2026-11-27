@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蝴蝶步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/336068186"><text>OpenStreetMap way 336068186</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.046233" lon="121.424804"><name>登山口（低端）</name></wpt>
+<trk><name>蝴蝶步道</name>
+<trkseg>
+<trkpt lat="25.049518" lon="121.417453"><ele>203</ele></trkpt>
+<trkpt lat="25.049565" lon="121.418198"><ele>198</ele></trkpt>
+<trkpt lat="25.049496" lon="121.418858"><ele>196</ele></trkpt>
+<trkpt lat="25.048965" lon="121.419389"><ele>192</ele></trkpt>
+<trkpt lat="25.049054" lon="121.419813"><ele>199</ele></trkpt>
+<trkpt lat="25.048339" lon="121.419768"><ele>178</ele></trkpt>
+<trkpt lat="25.047856" lon="121.420302"><ele>172</ele></trkpt>
+<trkpt lat="25.047513" lon="121.420996"><ele>155</ele></trkpt>
+<trkpt lat="25.047241" lon="121.421705"><ele>140</ele></trkpt>
+<trkpt lat="25.046761" lon="121.422255"><ele>121</ele></trkpt>
+<trkpt lat="25.046689" lon="121.422968"><ele>99</ele></trkpt>
+<trkpt lat="25.046411" lon="121.423689"><ele>81</ele></trkpt>
+<trkpt lat="25.046367" lon="121.424444"><ele>49</ele></trkpt>
+<trkpt lat="25.046233" lon="121.424804"><ele>40</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

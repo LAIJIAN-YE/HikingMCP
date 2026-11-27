@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鎮西堡巨木群步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14577752"><text>OpenStreetMap relation 14577752</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.552613" lon="121.292243"><name>登山口（低端）</name></wpt>
+<trk><name>鎮西堡巨木群步道</name>
+<trkseg>
+<trkpt lat="24.552613" lon="121.292243"><ele>1651</ele></trkpt>
+<trkpt lat="24.552272" lon="121.291947"><ele>1668</ele></trkpt>
+<trkpt lat="24.551696" lon="121.291680"><ele>1672</ele></trkpt>
+<trkpt lat="24.551094" lon="121.291341"><ele>1675</ele></trkpt>
+<trkpt lat="24.550485" lon="121.291609"><ele>1686</ele></trkpt>
+<trkpt lat="24.549953" lon="121.292106"><ele>1683</ele></trkpt>
+<trkpt lat="24.549245" lon="121.292174"><ele>1692</ele></trkpt>
+<trkpt lat="24.548542" lon="121.292111"><ele>1692</ele></trkpt>
+<trkpt lat="24.547843" lon="121.292013"><ele>1697</ele></trkpt>
+<trkpt lat="24.547383" lon="121.291602"><ele>1700</ele></trkpt>
+<trkpt lat="24.547171" lon="121.291424"><ele>1695</ele></trkpt>
+<trkpt lat="24.546797" lon="121.291449"><ele>1687</ele></trkpt>
+<trkpt lat="24.546694" lon="121.290719"><ele>1690</ele></trkpt>
+<trkpt lat="24.546371" lon="121.291320"><ele>1709</ele></trkpt>
+<trkpt lat="24.546092" lon="121.291448"><ele>1733</ele></trkpt>
+<trkpt lat="24.546042" lon="121.291102"><ele>1760</ele></trkpt>
+<trkpt lat="24.545683" lon="121.291782"><ele>1758</ele></trkpt>
+<trkpt lat="24.545081" lon="121.292016"><ele>1777</ele></trkpt>
+<trkpt lat="24.544554" lon="121.291605"><ele>1801</ele></trkpt>
+<trkpt lat="24.544093" lon="121.291049"><ele>1821</ele></trkpt>
+<trkpt lat="24.544037" lon="121.290943"><ele>1823</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

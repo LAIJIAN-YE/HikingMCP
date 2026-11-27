@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巴塱衛山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391598"><text>OpenStreetMap relation 12391598</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.324700" lon="120.892024"><name>登山口（低端）</name></wpt>
+<trk><name>巴塱衛山步道</name>
+<trkseg>
+<trkpt lat="22.324700" lon="120.892024"><ele>12</ele></trkpt>
+<trkpt lat="22.324062" lon="120.891676"><ele>13</ele></trkpt>
+<trkpt lat="22.323397" lon="120.891480"><ele>9</ele></trkpt>
+<trkpt lat="22.323140" lon="120.890759"><ele>25</ele></trkpt>
+<trkpt lat="22.322873" lon="120.890039"><ele>44</ele></trkpt>
+<trkpt lat="22.322471" lon="120.889402"><ele>56</ele></trkpt>
+<trkpt lat="22.322122" lon="120.888770"><ele>66</ele></trkpt>
+<trkpt lat="22.322796" lon="120.888772"><ele>83</ele></trkpt>
+<trkpt lat="22.322966" lon="120.888296"><ele>98</ele></trkpt>
+<trkpt lat="22.322877" lon="120.887573"><ele>119</ele></trkpt>
+<trkpt lat="22.323218" lon="120.886908"><ele>127</ele></trkpt>
+<trkpt lat="22.322885" lon="120.886259"><ele>144</ele></trkpt>
+<trkpt lat="22.322768" lon="120.885497"><ele>162</ele></trkpt>
+<trkpt lat="22.322477" lon="120.884813"><ele>167</ele></trkpt>
+<trkpt lat="22.322373" lon="120.884074"><ele>180</ele></trkpt>
+<trkpt lat="22.322433" lon="120.883351"><ele>203</ele></trkpt>
+<trkpt lat="22.323092" lon="120.883049"><ele>219</ele></trkpt>
+<trkpt lat="22.323746" lon="120.882945"><ele>226</ele></trkpt>
+<trkpt lat="22.324155" lon="120.882376"><ele>237</ele></trkpt>
+<trkpt lat="22.323488" lon="120.882234"><ele>246</ele></trkpt>
+<trkpt lat="22.322889" lon="120.881807"><ele>260</ele></trkpt>
+<trkpt lat="22.322329" lon="120.881319"><ele>267</ele></trkpt>
+<trkpt lat="22.322361" lon="120.880557"><ele>279</ele></trkpt>
+<trkpt lat="22.322542" lon="120.879864"><ele>291</ele></trkpt>
+<trkpt lat="22.322934" lon="120.879470"><ele>295</ele></trkpt>
+<trkpt lat="22.322243" lon="120.879581"><ele>304</ele></trkpt>
+<trkpt lat="22.321814" lon="120.879218"><ele>311</ele></trkpt>
+<trkpt lat="22.322474" lon="120.878986"><ele>319</ele></trkpt>
+<trkpt lat="22.322497" lon="120.878923"><ele>320</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

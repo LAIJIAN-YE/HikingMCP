@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南邦寮古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18616402"><text>OpenStreetMap relation 18616402</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.984366" lon="121.622812"><name>登山口（低端）</name></wpt>
+<trk><name>南邦寮古道</name>
+<trkseg>
+<trkpt lat="24.984366" lon="121.622812"><ele>159</ele></trkpt>
+<trkpt lat="24.983739" lon="121.622678"><ele>177</ele></trkpt>
+<trkpt lat="24.983123" lon="121.622548"><ele>194</ele></trkpt>
+<trkpt lat="24.982446" lon="121.622599"><ele>217</ele></trkpt>
+<trkpt lat="24.981807" lon="121.622915"><ele>243</ele></trkpt>
+<trkpt lat="24.981157" lon="121.623095"><ele>247</ele></trkpt>
+<trkpt lat="24.980455" lon="121.623122"><ele>259</ele></trkpt>
+<trkpt lat="24.979849" lon="121.623410"><ele>258</ele></trkpt>
+<trkpt lat="24.979241" lon="121.623605"><ele>277</ele></trkpt>
+<trkpt lat="24.978620" lon="121.623811"><ele>278</ele></trkpt>
+<trkpt lat="24.978260" lon="121.623304"><ele>293</ele></trkpt>
+<trkpt lat="24.978569" lon="121.622722"><ele>310</ele></trkpt>
+<trkpt lat="24.977920" lon="121.622414"><ele>326</ele></trkpt>
+<trkpt lat="24.977270" lon="121.622358"><ele>333</ele></trkpt>
+<trkpt lat="24.976744" lon="121.622338"><ele>344</ele></trkpt>
+<trkpt lat="24.976192" lon="121.622183"><ele>355</ele></trkpt>
+<trkpt lat="24.975901" lon="121.621521"><ele>371</ele></trkpt>
+<trkpt lat="24.975749" lon="121.620755"><ele>382</ele></trkpt>
+<trkpt lat="24.975420" lon="121.620422"><ele>382</ele></trkpt>
+<trkpt lat="24.974977" lon="121.620058"><ele>389</ele></trkpt>
+<trkpt lat="24.974356" lon="121.619786"><ele>392</ele></trkpt>
+<trkpt lat="24.974265" lon="121.619031"><ele>417</ele></trkpt>
+<trkpt lat="24.973944" lon="121.618480"><ele>420</ele></trkpt>
+<trkpt lat="24.973721" lon="121.617897"><ele>419</ele></trkpt>
+<trkpt lat="24.973245" lon="121.617565"><ele>421</ele></trkpt>
+<trkpt lat="24.973725" lon="121.617070"><ele>407</ele></trkpt>
+<trkpt lat="24.974141" lon="121.616549"><ele>413</ele></trkpt>
+<trkpt lat="24.974332" lon="121.615952"><ele>421</ele></trkpt>
+<trkpt lat="24.974612" lon="121.615319"><ele>446</ele></trkpt>
+<trkpt lat="24.974851" lon="121.615040"><ele>450</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

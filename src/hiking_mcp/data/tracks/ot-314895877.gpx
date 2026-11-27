@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大屯溪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/314895877"><text>OpenStreetMap way 314895877</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.204143" lon="121.522511"><name>登山口（低端）</name></wpt>
+<trk><name>大屯溪古道</name>
+<trkseg>
+<trkpt lat="25.204143" lon="121.522511"><ele>392</ele></trkpt>
+<trkpt lat="25.203908" lon="121.523206"><ele>421</ele></trkpt>
+<trkpt lat="25.204016" lon="121.523962"><ele>424</ele></trkpt>
+<trkpt lat="25.203944" lon="121.524702"><ele>440</ele></trkpt>
+<trkpt lat="25.203761" lon="121.525404"><ele>447</ele></trkpt>
+<trkpt lat="25.203214" lon="121.525897"><ele>457</ele></trkpt>
+<trkpt lat="25.202602" lon="121.526238"><ele>483</ele></trkpt>
+<trkpt lat="25.202349" lon="121.526936"><ele>484</ele></trkpt>
+<trkpt lat="25.202019" lon="121.527522"><ele>492</ele></trkpt>
+<trkpt lat="25.201956" lon="121.527877"><ele>495</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

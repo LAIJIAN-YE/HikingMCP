@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>十八彎古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14694215"><text>OpenStreetMap relation 14694215</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.185449" lon="121.518863"><name>登山口（低端）</name></wpt>
+<trk><name>十八彎古道</name>
+<trkseg>
+<trkpt lat="25.185449" lon="121.518863"><ele>771</ele></trkpt>
+<trkpt lat="25.185709" lon="121.519577"><ele>780</ele></trkpt>
+<trkpt lat="25.185850" lon="121.520327"><ele>783</ele></trkpt>
+<trkpt lat="25.185962" lon="121.521068"><ele>790</ele></trkpt>
+<trkpt lat="25.186187" lon="121.521806"><ele>793</ele></trkpt>
+<trkpt lat="25.186474" lon="121.522388"><ele>789</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.188226" lon="121.511737"><ele>580</ele></trkpt>
+<trkpt lat="25.187894" lon="121.511892"><ele>590</ele></trkpt>
+<trkpt lat="25.187788" lon="121.512566"><ele>639</ele></trkpt>
+<trkpt lat="25.187170" lon="121.512926"><ele>668</ele></trkpt>
+<trkpt lat="25.186672" lon="121.513485"><ele>691</ele></trkpt>
+<trkpt lat="25.186322" lon="121.514049"><ele>699</ele></trkpt>
+<trkpt lat="25.186263" lon="121.514830"><ele>725</ele></trkpt>
+<trkpt lat="25.185813" lon="121.515395"><ele>724</ele></trkpt>
+<trkpt lat="25.185431" lon="121.516063"><ele>727</ele></trkpt>
+<trkpt lat="25.185248" lon="121.516770"><ele>738</ele></trkpt>
+<trkpt lat="25.185366" lon="121.517554"><ele>758</ele></trkpt>
+<trkpt lat="25.185461" lon="121.518342"><ele>768</ele></trkpt>
+<trkpt lat="25.185449" lon="121.518863"><ele>771</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

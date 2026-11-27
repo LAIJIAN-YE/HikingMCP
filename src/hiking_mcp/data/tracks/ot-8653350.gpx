@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>德芙蘭生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8653350"><text>OpenStreetMap relation 8653350</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.177432" lon="120.976467"><name>登山口（低端）</name></wpt>
+<trk><name>德芙蘭生態步道</name>
+<trkseg>
+<trkpt lat="24.178467" lon="120.977465"><ele>710</ele></trkpt>
+<trkpt lat="24.179147" lon="120.977469"><ele>717</ele></trkpt>
+<trkpt lat="24.179794" lon="120.977317"><ele>746</ele></trkpt>
+<trkpt lat="24.180468" lon="120.977312"><ele>782</ele></trkpt>
+<trkpt lat="24.180902" lon="120.977216"><ele>807</ele></trkpt>
+<trkpt lat="24.181058" lon="120.976809"><ele>806</ele></trkpt>
+<trkpt lat="24.181284" lon="120.976089"><ele>815</ele></trkpt>
+<trkpt lat="24.181162" lon="120.975593"><ele>834</ele></trkpt>
+<trkpt lat="24.180792" lon="120.975180"><ele>871</ele></trkpt>
+<trkpt lat="24.181356" lon="120.975260"><ele>853</ele></trkpt>
+<trkpt lat="24.180948" lon="120.974757"><ele>903</ele></trkpt>
+<trkpt lat="24.180978" lon="120.974496"><ele>923</ele></trkpt>
+<trkpt lat="24.180845" lon="120.974158"><ele>936</ele></trkpt>
+<trkpt lat="24.180409" lon="120.973946"><ele>939</ele></trkpt>
+<trkpt lat="24.180407" lon="120.973506"><ele>943</ele></trkpt>
+<trkpt lat="24.180465" lon="120.973003"><ele>922</ele></trkpt>
+<trkpt lat="24.180774" lon="120.972709"><ele>925</ele></trkpt>
+<trkpt lat="24.181018" lon="120.972051"><ele>925</ele></trkpt>
+<trkpt lat="24.180581" lon="120.971433"><ele>911</ele></trkpt>
+<trkpt lat="24.180255" lon="120.970872"><ele>906</ele></trkpt>
+<trkpt lat="24.179750" lon="120.970401"><ele>895</ele></trkpt>
+<trkpt lat="24.179185" lon="120.970675"><ele>849</ele></trkpt>
+<trkpt lat="24.178929" lon="120.970954"><ele>820</ele></trkpt>
+<trkpt lat="24.178674" lon="120.971458"><ele>793</ele></trkpt>
+<trkpt lat="24.178286" lon="120.971758"><ele>776</ele></trkpt>
+<trkpt lat="24.177573" lon="120.971703"><ele>756</ele></trkpt>
+<trkpt lat="24.176955" lon="120.971871"><ele>737</ele></trkpt>
+<trkpt lat="24.176294" lon="120.971979"><ele>710</ele></trkpt>
+<trkpt lat="24.176170" lon="120.972673"><ele>702</ele></trkpt>
+<trkpt lat="24.176438" lon="120.973343"><ele>711</ele></trkpt>
+<trkpt lat="24.176575" lon="120.974042"><ele>707</ele></trkpt>
+<trkpt lat="24.176859" lon="120.974760"><ele>708</ele></trkpt>
+<trkpt lat="24.177215" lon="120.975445"><ele>711</ele></trkpt>
+<trkpt lat="24.177619" lon="120.976079"><ele>698</ele></trkpt>
+<trkpt lat="24.177432" lon="120.976467"><ele>685</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

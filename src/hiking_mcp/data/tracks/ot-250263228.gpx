@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大屯溪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/250263228"><text>OpenStreetMap way 250263228</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.208555" lon="121.519625"><name>登山口（低端）</name></wpt>
+<trk><name>大屯溪古道</name>
+<trkseg>
+<trkpt lat="25.208555" lon="121.519625"><ele>345</ele></trkpt>
+<trkpt lat="25.208432" lon="121.519883"><ele>357</ele></trkpt>
+<trkpt lat="25.208250" lon="121.520647"><ele>379</ele></trkpt>
+<trkpt lat="25.207865" lon="121.521297"><ele>393</ele></trkpt>
+<trkpt lat="25.207512" lon="121.521986"><ele>405</ele></trkpt>
+<trkpt lat="25.207173" lon="121.522671"><ele>419</ele></trkpt>
+<trkpt lat="25.207290" lon="121.523349"><ele>420</ele></trkpt>
+<trkpt lat="25.206857" lon="121.523983"><ele>436</ele></trkpt>
+<trkpt lat="25.206385" lon="121.524578"><ele>447</ele></trkpt>
+<trkpt lat="25.205738" lon="121.524894"><ele>456</ele></trkpt>
+<trkpt lat="25.205244" lon="121.525446"><ele>469</ele></trkpt>
+<trkpt lat="25.205072" lon="121.526208"><ele>485</ele></trkpt>
+<trkpt lat="25.204754" lon="121.526705"><ele>486</ele></trkpt>
+<trkpt lat="25.204135" lon="121.526559"><ele>457</ele></trkpt>
+<trkpt lat="25.203700" lon="121.526981"><ele>459</ele></trkpt>
+<trkpt lat="25.203109" lon="121.527419"><ele>474</ele></trkpt>
+<trkpt lat="25.202486" lon="121.527781"><ele>486</ele></trkpt>
+<trkpt lat="25.201807" lon="121.527986"><ele>497</ele></trkpt>
+<trkpt lat="25.201357" lon="121.528543"><ele>512</ele></trkpt>
+<trkpt lat="25.201106" lon="121.529207"><ele>528</ele></trkpt>
+<trkpt lat="25.200396" lon="121.529260"><ele>546</ele></trkpt>
+<trkpt lat="25.199725" lon="121.529443"><ele>554</ele></trkpt>
+<trkpt lat="25.199071" lon="121.529736"><ele>560</ele></trkpt>
+<trkpt lat="25.198818" lon="121.530436"><ele>578</ele></trkpt>
+<trkpt lat="25.198580" lon="121.531156"><ele>591</ele></trkpt>
+<trkpt lat="25.198212" lon="121.531804"><ele>613</ele></trkpt>
+<trkpt lat="25.197943" lon="121.532524"><ele>628</ele></trkpt>
+<trkpt lat="25.197562" lon="121.533146"><ele>651</ele></trkpt>
+<trkpt lat="25.197030" lon="121.533644"><ele>657</ele></trkpt>
+<trkpt lat="25.196746" lon="121.534089"><ele>669</ele></trkpt>
+<trkpt lat="25.196273" lon="121.534675"><ele>693</ele></trkpt>
+<trkpt lat="25.195764" lon="121.535217"><ele>700</ele></trkpt>
+<trkpt lat="25.195274" lon="121.535768"><ele>709</ele></trkpt>
+<trkpt lat="25.194907" lon="121.536444"><ele>737</ele></trkpt>
+<trkpt lat="25.194345" lon="121.536924"><ele>743</ele></trkpt>
+<trkpt lat="25.193841" lon="121.537433"><ele>754</ele></trkpt>
+<trkpt lat="25.193698" lon="121.537761"><ele>765</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

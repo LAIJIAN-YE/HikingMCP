@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>滿月圓瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/289882302"><text>OpenStreetMap way 289882302</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.820037" lon="121.450078"><name>登山口（低端）</name></wpt>
+<trk><name>滿月圓瀑布步道</name>
+<trkseg>
+<trkpt lat="24.820037" lon="121.450078"><ele>506</ele></trkpt>
+<trkpt lat="24.819452" lon="121.449903"><ele>534</ele></trkpt>
+<trkpt lat="24.818775" lon="121.449847"><ele>548</ele></trkpt>
+<trkpt lat="24.818084" lon="121.449736"><ele>542</ele></trkpt>
+<trkpt lat="24.817505" lon="121.449757"><ele>559</ele></trkpt>
+<trkpt lat="24.817067" lon="121.449370"><ele>571</ele></trkpt>
+<trkpt lat="24.817396" lon="121.449570"><ele>565</ele></trkpt>
+<trkpt lat="24.818012" lon="121.449901"><ele>545</ele></trkpt>
+<trkpt lat="24.818379" lon="121.449754"><ele>548</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

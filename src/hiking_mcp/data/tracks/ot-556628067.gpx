@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>豆科植物步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/556628067"><text>OpenStreetMap way 556628067</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="21.963898" lon="120.810273"><name>登山口（低端）</name></wpt>
+<trk><name>豆科植物步道</name>
+<trkseg>
+<trkpt lat="21.963898" lon="120.810273"><ele>242</ele></trkpt>
+<trkpt lat="21.964475" lon="120.809959"><ele>243</ele></trkpt>
+<trkpt lat="21.965164" lon="120.809882"><ele>247</ele></trkpt>
+<trkpt lat="21.965538" lon="120.810108"><ele>248</ele></trkpt>
+<trkpt lat="21.964894" lon="120.810436"><ele>246</ele></trkpt>
+<trkpt lat="21.964646" lon="120.810600"><ele>247</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

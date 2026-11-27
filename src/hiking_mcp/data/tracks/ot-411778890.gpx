@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三角山B線步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411778890"><text>OpenStreetMap way 411778890</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.422146" lon="120.780602"><name>登山口（低端）</name></wpt>
+<trk><name>三角山B線步道</name>
+<trkseg>
+<trkpt lat="24.422146" lon="120.780602"><ele>397</ele></trkpt>
+<trkpt lat="24.422636" lon="120.780914"><ele>405</ele></trkpt>
+<trkpt lat="24.422970" lon="120.781419"><ele>418</ele></trkpt>
+<trkpt lat="24.422932" lon="120.781835"><ele>436</ele></trkpt>
+<trkpt lat="24.422802" lon="120.782396"><ele>458</ele></trkpt>
+<trkpt lat="24.422707" lon="120.783080"><ele>467</ele></trkpt>
+<trkpt lat="24.422339" lon="120.783750"><ele>475</ele></trkpt>
+<trkpt lat="24.421779" lon="120.784201"><ele>486</ele></trkpt>
+<trkpt lat="24.421431" lon="120.784830"><ele>503</ele></trkpt>
+<trkpt lat="24.420951" lon="120.785393"><ele>538</ele></trkpt>
+<trkpt lat="24.420723" lon="120.785637"><ele>547</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水汴頭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/952421509"><text>OpenStreetMap way 952421509</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.025129" lon="121.322210"><name>登山口（低端）</name></wpt>
+<trk><name>水汴頭步道</name>
+<trkseg>
+<trkpt lat="25.025129" lon="121.322210"><ele>204</ele></trkpt>
+<trkpt lat="25.025303" lon="121.322537"><ele>213</ele></trkpt>
+<trkpt lat="25.025585" lon="121.322931"><ele>229</ele></trkpt>
+<trkpt lat="25.026028" lon="121.323064"><ele>232</ele></trkpt>
+<trkpt lat="25.025877" lon="121.323789"><ele>240</ele></trkpt>
+<trkpt lat="25.026320" lon="121.324387"><ele>251</ele></trkpt>
+<trkpt lat="25.026407" lon="121.324449"><ele>254</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

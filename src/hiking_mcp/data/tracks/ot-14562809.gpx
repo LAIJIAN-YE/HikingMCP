@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>貢丸平台(北藝貢丸)路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14562809"><text>OpenStreetMap relation 14562809</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.084014" lon="121.525654"><name>登山口（低端）</name></wpt>
+<trk><name>貢丸平台(北藝貢丸)路線</name>
+<trkseg>
+<trkpt lat="25.084198" lon="121.528484"><ele>134</ele></trkpt>
+<trkpt lat="25.084192" lon="121.528684"><ele>144</ele></trkpt>
+<trkpt lat="25.084269" lon="121.529298"><ele>148</ele></trkpt>
+<trkpt lat="25.084193" lon="121.528513"><ele>136</ele></trkpt>
+<trkpt lat="25.084200" lon="121.528603"><ele>141</ele></trkpt>
+<trkpt lat="25.084767" lon="121.528604"><ele>123</ele></trkpt>
+<trkpt lat="25.084378" lon="121.528101"><ele>106</ele></trkpt>
+<trkpt lat="25.084332" lon="121.527500"><ele>69</ele></trkpt>
+<trkpt lat="25.084683" lon="121.526936"><ele>47</ele></trkpt>
+<trkpt lat="25.084834" lon="121.526643"><ele>44</ele></trkpt>
+<trkpt lat="25.084275" lon="121.526215"><ele>26</ele></trkpt>
+<trkpt lat="25.084014" lon="121.525654"><ele>12</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

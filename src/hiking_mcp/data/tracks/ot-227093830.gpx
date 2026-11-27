@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/227093830"><text>OpenStreetMap way 227093830</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.174533" lon="120.611987"><name>登山口（低端）</name></wpt>
+<trk><name>健康步道</name>
+<trkseg>
+<trkpt lat="24.176704" lon="120.609105"><ele>125</ele></trkpt>
+<trkpt lat="24.176122" lon="120.609561"><ele>123</ele></trkpt>
+<trkpt lat="24.175648" lon="120.610113"><ele>123</ele></trkpt>
+<trkpt lat="24.175265" lon="120.610772"><ele>113</ele></trkpt>
+<trkpt lat="24.174811" lon="120.611384"><ele>110</ele></trkpt>
+<trkpt lat="24.174533" lon="120.611987"><ele>111</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

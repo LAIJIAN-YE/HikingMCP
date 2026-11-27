@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>學生古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1215768690"><text>OpenStreetMap way 1215768690</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.571931" lon="120.608095"><name>登山口（低端）</name></wpt>
+<trk><name>學生古道</name>
+<trkseg>
+<trkpt lat="23.566583" lon="120.605535"><ele>1068</ele></trkpt>
+<trkpt lat="23.567199" lon="120.605940"><ele>1052</ele></trkpt>
+<trkpt lat="23.567871" lon="120.606201"><ele>1026</ele></trkpt>
+<trkpt lat="23.568549" lon="120.606459"><ele>996</ele></trkpt>
+<trkpt lat="23.569052" lon="120.606943"><ele>987</ele></trkpt>
+<trkpt lat="23.569532" lon="120.607380"><ele>982</ele></trkpt>
+<trkpt lat="23.570221" lon="120.607521"><ele>960</ele></trkpt>
+<trkpt lat="23.570906" lon="120.607750"><ele>935</ele></trkpt>
+<trkpt lat="23.571578" lon="120.608019"><ele>931</ele></trkpt>
+<trkpt lat="23.571931" lon="120.608095"><ele>918</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

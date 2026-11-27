@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>拳頭姆自然步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7796360"><text>OpenStreetMap relation 7796360</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.656075" lon="121.614447"><name>登山口（低端）</name></wpt>
+<trk><name>拳頭姆自然步道</name>
+<trkseg>
+<trkpt lat="24.656075" lon="121.614447"><ele>210</ele></trkpt>
+<trkpt lat="24.656555" lon="121.613955"><ele>221</ele></trkpt>
+<trkpt lat="24.657240" lon="121.613903"><ele>230</ele></trkpt>
+<trkpt lat="24.657927" lon="121.613679"><ele>243</ele></trkpt>
+<trkpt lat="24.658348" lon="121.613217"><ele>255</ele></trkpt>
+<trkpt lat="24.657885" lon="121.612618"><ele>258</ele></trkpt>
+<trkpt lat="24.657519" lon="121.611947"><ele>262</ele></trkpt>
+<trkpt lat="24.657422" lon="121.611177"><ele>271</ele></trkpt>
+<trkpt lat="24.657167" lon="121.610451"><ele>277</ele></trkpt>
+<trkpt lat="24.657334" lon="121.610081"><ele>288</ele></trkpt>
+<trkpt lat="24.657973" lon="121.610204"><ele>294</ele></trkpt>
+<trkpt lat="24.658227" lon="121.610861"><ele>287</ele></trkpt>
+<trkpt lat="24.658409" lon="121.611626"><ele>278</ele></trkpt>
+<trkpt lat="24.658660" lon="121.612254"><ele>272</ele></trkpt>
+<trkpt lat="24.658833" lon="121.612826"><ele>261</ele></trkpt>
+<trkpt lat="24.658674" lon="121.613501"><ele>254</ele></trkpt>
+<trkpt lat="24.658367" lon="121.613418"><ele>253</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

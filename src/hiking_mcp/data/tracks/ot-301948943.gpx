@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雲衫步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/301948943"><text>OpenStreetMap way 301948943</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.072551" lon="120.759299"><name>登山口（低端）</name></wpt>
+<trk><name>雲衫步道</name>
+<trkseg>
+<trkpt lat="23.072551" lon="120.759299"><ele>1570</ele></trkpt>
+<trkpt lat="23.072881" lon="120.759562"><ele>1584</ele></trkpt>
+<trkpt lat="23.073385" lon="120.759758"><ele>1605</ele></trkpt>
+<trkpt lat="23.073515" lon="120.760063"><ele>1619</ele></trkpt>
+<trkpt lat="23.073184" lon="120.760653"><ele>1638</ele></trkpt>
+<trkpt lat="23.073141" lon="120.761411"><ele>1661</ele></trkpt>
+<trkpt lat="23.073452" lon="120.761941"><ele>1681</ele></trkpt>
+<trkpt lat="23.073514" lon="120.762252"><ele>1695</ele></trkpt>
+<trkpt lat="23.073662" lon="120.762762"><ele>1715</ele></trkpt>
+<trkpt lat="23.073778" lon="120.763202"><ele>1733</ele></trkpt>
+<trkpt lat="23.073624" lon="120.763676"><ele>1753</ele></trkpt>
+<trkpt lat="23.074070" lon="120.764225"><ele>1778</ele></trkpt>
+<trkpt lat="23.073619" lon="120.764834"><ele>1792</ele></trkpt>
+<trkpt lat="23.073544" lon="120.764944"><ele>1794</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南興山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1410372262"><text>OpenStreetMap way 1410372262</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.615747" lon="121.773168"><name>登山口（低端）</name></wpt>
+<trk><name>南興山登山路線</name>
+<trkseg>
+<trkpt lat="24.612926" lon="121.771057"><ele>286</ele></trkpt>
+<trkpt lat="24.613592" lon="121.770771"><ele>290</ele></trkpt>
+<trkpt lat="24.613993" lon="121.771249"><ele>305</ele></trkpt>
+<trkpt lat="24.614464" lon="121.771800"><ele>312</ele></trkpt>
+<trkpt lat="24.614959" lon="121.772337"><ele>306</ele></trkpt>
+<trkpt lat="24.615307" lon="121.772989"><ele>291</ele></trkpt>
+<trkpt lat="24.615747" lon="121.773168"><ele>284</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>橫山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/292718749"><text>OpenStreetMap way 292718749</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.967926" lon="121.833755"><name>登山口（低端）</name></wpt>
+<trk><name>橫山登山路線</name>
+<trkseg>
+<trkpt lat="24.959169" lon="121.845287"><ele>696</ele></trkpt>
+<trkpt lat="24.959630" lon="121.844692"><ele>680</ele></trkpt>
+<trkpt lat="24.960081" lon="121.844093"><ele>674</ele></trkpt>
+<trkpt lat="24.960483" lon="121.843451"><ele>669</ele></trkpt>
+<trkpt lat="24.961109" lon="121.843069"><ele>655</ele></trkpt>
+<trkpt lat="24.961613" lon="121.842567"><ele>641</ele></trkpt>
+<trkpt lat="24.962283" lon="121.842348"><ele>632</ele></trkpt>
+<trkpt lat="24.962608" lon="121.841780"><ele>634</ele></trkpt>
+<trkpt lat="24.962966" lon="121.841151"><ele>622</ele></trkpt>
+<trkpt lat="24.963217" lon="121.840426"><ele>603</ele></trkpt>
+<trkpt lat="24.963310" lon="121.839709"><ele>590</ele></trkpt>
+<trkpt lat="24.963830" lon="121.839164"><ele>572</ele></trkpt>
+<trkpt lat="24.964161" lon="121.838569"><ele>553</ele></trkpt>
+<trkpt lat="24.964469" lon="121.837876"><ele>540</ele></trkpt>
+<trkpt lat="24.965107" lon="121.837552"><ele>525</ele></trkpt>
+<trkpt lat="24.965581" lon="121.836973"><ele>501</ele></trkpt>
+<trkpt lat="24.966009" lon="121.836388"><ele>488</ele></trkpt>
+<trkpt lat="24.966521" lon="121.835966"><ele>464</ele></trkpt>
+<trkpt lat="24.967001" lon="121.835423"><ele>446</ele></trkpt>
+<trkpt lat="24.967194" lon="121.834664"><ele>420</ele></trkpt>
+<trkpt lat="24.967676" lon="121.834121"><ele>402</ele></trkpt>
+<trkpt lat="24.967926" lon="121.833755"><ele>395</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

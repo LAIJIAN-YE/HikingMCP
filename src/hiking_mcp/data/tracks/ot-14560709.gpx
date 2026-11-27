@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小東河山與大龍山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14560709"><text>OpenStreetMap relation 14560709</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.567868" lon="121.000592"><name>登山口（低端）</name></wpt>
+<trk><name>小東河山與大龍山登山路線</name>
+<trkseg>
+<trkpt lat="24.567868" lon="121.000592"><ele>474</ele></trkpt>
+<trkpt lat="24.568157" lon="121.000101"><ele>515</ele></trkpt>
+<trkpt lat="24.568128" lon="120.999536"><ele>538</ele></trkpt>
+<trkpt lat="24.567837" lon="120.998994"><ele>557</ele></trkpt>
+<trkpt lat="24.567323" lon="120.998578"><ele>602</ele></trkpt>
+<trkpt lat="24.566961" lon="120.997931"><ele>638</ele></trkpt>
+<trkpt lat="24.566421" lon="120.997445"><ele>647</ele></trkpt>
+<trkpt lat="24.565863" lon="120.996968"><ele>662</ele></trkpt>
+<trkpt lat="24.565332" lon="120.996507"><ele>680</ele></trkpt>
+<trkpt lat="24.564903" lon="120.995922"><ele>693</ele></trkpt>
+<trkpt lat="24.564470" lon="120.995384"><ele>704</ele></trkpt>
+<trkpt lat="24.563798" lon="120.995506"><ele>715</ele></trkpt>
+<trkpt lat="24.563191" lon="120.995834"><ele>723</ele></trkpt>
+<trkpt lat="24.562479" lon="120.995799"><ele>744</ele></trkpt>
+<trkpt lat="24.561788" lon="120.995735"><ele>758</ele></trkpt>
+<trkpt lat="24.561095" lon="120.995547"><ele>794</ele></trkpt>
+<trkpt lat="24.560386" lon="120.995584"><ele>807</ele></trkpt>
+<trkpt lat="24.559791" lon="120.996006"><ele>820</ele></trkpt>
+<trkpt lat="24.559173" lon="120.996128"><ele>829</ele></trkpt>
+<trkpt lat="24.558514" lon="120.996407"><ele>829</ele></trkpt>
+<trkpt lat="24.557862" lon="120.996723"><ele>836</ele></trkpt>
+<trkpt lat="24.557249" lon="120.996891"><ele>851</ele></trkpt>
+<trkpt lat="24.556636" lon="120.997206"><ele>842</ele></trkpt>
+<trkpt lat="24.556228" lon="120.997819"><ele>839</ele></trkpt>
+<trkpt lat="24.555944" lon="120.998505"><ele>860</ele></trkpt>
+<trkpt lat="24.555706" lon="120.999246"><ele>882</ele></trkpt>
+<trkpt lat="24.555168" lon="120.999761"><ele>904</ele></trkpt>
+<trkpt lat="24.554741" lon="121.000387"><ele>936</ele></trkpt>
+<trkpt lat="24.554052" lon="121.000570"><ele>973</ele></trkpt>
+<trkpt lat="24.553563" lon="121.001021"><ele>1010</ele></trkpt>
+<trkpt lat="24.553350" lon="121.001664"><ele>1046</ele></trkpt>
+<trkpt lat="24.553366" lon="121.002423"><ele>1057</ele></trkpt>
+<trkpt lat="24.553451" lon="121.003048"><ele>1069</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

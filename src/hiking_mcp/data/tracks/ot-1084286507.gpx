@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖山至寮水山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1084286507"><text>OpenStreetMap way 1084286507</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.215496" lon="120.751191"><name>登山口（低端）</name></wpt>
+<trk><name>大湖山至寮水山登山路徑</name>
+<trkseg>
+<trkpt lat="24.215496" lon="120.751191"><ele>433</ele></trkpt>
+<trkpt lat="24.215595" lon="120.751953"><ele>460</ele></trkpt>
+<trkpt lat="24.216251" lon="120.752269"><ele>448</ele></trkpt>
+<trkpt lat="24.216928" lon="120.752521"><ele>454</ele></trkpt>
+<trkpt lat="24.217624" lon="120.752716"><ele>447</ele></trkpt>
+<trkpt lat="24.218149" lon="120.753187"><ele>452</ele></trkpt>
+<trkpt lat="24.218821" lon="120.753399"><ele>457</ele></trkpt>
+<trkpt lat="24.219129" lon="120.753931"><ele>461</ele></trkpt>
+<trkpt lat="24.218725" lon="120.754566"><ele>458</ele></trkpt>
+<trkpt lat="24.218381" lon="120.755148"><ele>462</ele></trkpt>
+<trkpt lat="24.218602" lon="120.755881"><ele>453</ele></trkpt>
+<trkpt lat="24.218736" lon="120.756610"><ele>455</ele></trkpt>
+<trkpt lat="24.218582" lon="120.757354"><ele>463</ele></trkpt>
+<trkpt lat="24.218229" lon="120.758022"><ele>460</ele></trkpt>
+<trkpt lat="24.218159" lon="120.758798"><ele>459</ele></trkpt>
+<trkpt lat="24.217971" lon="120.759524"><ele>474</ele></trkpt>
+<trkpt lat="24.218508" lon="120.760049"><ele>464</ele></trkpt>
+<trkpt lat="24.218989" lon="120.760618"><ele>471</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

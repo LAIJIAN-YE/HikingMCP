@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>檜山道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1160386140"><text>OpenStreetMap way 1160386140</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.561325" lon="121.180640"><name>登山口（低端）</name></wpt>
+<trk><name>檜山道路</name>
+<trkseg>
+<trkpt lat="24.561325" lon="121.180640"><ele>1764</ele></trkpt>
+<trkpt lat="24.561556" lon="121.181389"><ele>1767</ele></trkpt>
+<trkpt lat="24.561953" lon="121.182047"><ele>1771</ele></trkpt>
+<trkpt lat="24.562375" lon="121.182687"><ele>1773</ele></trkpt>
+<trkpt lat="24.562786" lon="121.183326"><ele>1771</ele></trkpt>
+<trkpt lat="24.563433" lon="121.183628"><ele>1787</ele></trkpt>
+<trkpt lat="24.563606" lon="121.184374"><ele>1779</ele></trkpt>
+<trkpt lat="24.563856" lon="121.185029"><ele>1783</ele></trkpt>
+<trkpt lat="24.563964" lon="121.185794"><ele>1785</ele></trkpt>
+<trkpt lat="24.563942" lon="121.186522"><ele>1791</ele></trkpt>
+<trkpt lat="24.563923" lon="121.187270"><ele>1813</ele></trkpt>
+<trkpt lat="24.563697" lon="121.187981"><ele>1804</ele></trkpt>
+<trkpt lat="24.563185" lon="121.188500"><ele>1803</ele></trkpt>
+<trkpt lat="24.562616" lon="121.188162"><ele>1794</ele></trkpt>
+<trkpt lat="24.562137" lon="121.187585"><ele>1781</ele></trkpt>
+<trkpt lat="24.561480" lon="121.187265"><ele>1783</ele></trkpt>
+<trkpt lat="24.560781" lon="121.187099"><ele>1783</ele></trkpt>
+<trkpt lat="24.560120" lon="121.186963"><ele>1756</ele></trkpt>
+<trkpt lat="24.560111" lon="121.187707"><ele>1796</ele></trkpt>
+<trkpt lat="24.560176" lon="121.188481"><ele>1802</ele></trkpt>
+<trkpt lat="24.560218" lon="121.189244"><ele>1847</ele></trkpt>
+<trkpt lat="24.559946" lon="121.189568"><ele>1851</ele></trkpt>
+<trkpt lat="24.559784" lon="121.188801"><ele>1795</ele></trkpt>
+<trkpt lat="24.559120" lon="121.188642"><ele>1787</ele></trkpt>
+<trkpt lat="24.558754" lon="121.188613"><ele>1778</ele></trkpt>
+<trkpt lat="24.558313" lon="121.189175"><ele>1799</ele></trkpt>
+<trkpt lat="24.558048" lon="121.188674"><ele>1748</ele></trkpt>
+<trkpt lat="24.557615" lon="121.188048"><ele>1761</ele></trkpt>
+<trkpt lat="24.557186" lon="121.187457"><ele>1769</ele></trkpt>
+<trkpt lat="24.556671" lon="121.186912"><ele>1801</ele></trkpt>
+<trkpt lat="24.556165" lon="121.186360"><ele>1813</ele></trkpt>
+<trkpt lat="24.555661" lon="121.185802"><ele>1833</ele></trkpt>
+<trkpt lat="24.555157" lon="121.185241"><ele>1859</ele></trkpt>
+<trkpt lat="24.554625" lon="121.184708"><ele>1870</ele></trkpt>
+<trkpt lat="24.554222" lon="121.184055"><ele>1886</ele></trkpt>
+<trkpt lat="24.553714" lon="121.183498"><ele>1915</ele></trkpt>
+<trkpt lat="24.553244" lon="121.182902"><ele>1914</ele></trkpt>
+<trkpt lat="24.553053" lon="121.183387"><ele>1932</ele></trkpt>
+<trkpt lat="24.552981" lon="121.184108"><ele>1931</ele></trkpt>
+<trkpt lat="24.552833" lon="121.184817"><ele>1938</ele></trkpt>
+<trkpt lat="24.552694" lon="121.185467"><ele>1939</ele></trkpt>
+<trkpt lat="24.552599" lon="121.186149"><ele>1959</ele></trkpt>
+<trkpt lat="24.552150" lon="121.186746"><ele>1945</ele></trkpt>
+<trkpt lat="24.552402" lon="121.187262"><ele>1958</ele></trkpt>
+<trkpt lat="24.552740" lon="121.187936"><ele>1957</ele></trkpt>
+<trkpt lat="24.553290" lon="121.188224"><ele>1965</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

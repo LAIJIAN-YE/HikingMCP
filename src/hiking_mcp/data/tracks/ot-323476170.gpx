@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳶嘴西稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/323476170"><text>OpenStreetMap way 323476170</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.244080" lon="120.921392"><name>登山口（低端）</name></wpt>
+<trk><name>鳶嘴西稜線</name>
+<trkseg>
+<trkpt lat="24.244080" lon="120.921392"><ele>1338</ele></trkpt>
+<trkpt lat="24.244078" lon="120.922013"><ele>1344</ele></trkpt>
+<trkpt lat="24.244671" lon="120.922403"><ele>1359</ele></trkpt>
+<trkpt lat="24.244635" lon="120.921870"><ele>1374</ele></trkpt>
+<trkpt lat="24.245175" lon="120.921926"><ele>1387</ele></trkpt>
+<trkpt lat="24.245389" lon="120.921850"><ele>1393</ele></trkpt>
+<trkpt lat="24.245872" lon="120.921999"><ele>1417</ele></trkpt>
+<trkpt lat="24.246241" lon="120.922675"><ele>1427</ele></trkpt>
+<trkpt lat="24.246569" lon="120.923373"><ele>1453</ele></trkpt>
+<trkpt lat="24.246810" lon="120.922780"><ele>1466</ele></trkpt>
+<trkpt lat="24.247280" lon="120.922315"><ele>1491</ele></trkpt>
+<trkpt lat="24.247870" lon="120.922762"><ele>1514</ele></trkpt>
+<trkpt lat="24.248289" lon="120.923374"><ele>1530</ele></trkpt>
+<trkpt lat="24.248522" lon="120.924022"><ele>1550</ele></trkpt>
+<trkpt lat="24.248499" lon="120.924725"><ele>1577</ele></trkpt>
+<trkpt lat="24.248812" lon="120.925411"><ele>1604</ele></trkpt>
+<trkpt lat="24.249046" lon="120.926124"><ele>1638</ele></trkpt>
+<trkpt lat="24.249498" lon="120.926719"><ele>1655</ele></trkpt>
+<trkpt lat="24.249937" lon="120.927310"><ele>1664</ele></trkpt>
+<trkpt lat="24.250274" lon="120.927993"><ele>1684</ele></trkpt>
+<trkpt lat="24.250602" lon="120.928686"><ele>1694</ele></trkpt>
+<trkpt lat="24.251074" lon="120.929231"><ele>1704</ele></trkpt>
+<trkpt lat="24.251121" lon="120.929987"><ele>1722</ele></trkpt>
+<trkpt lat="24.251333" lon="120.930719"><ele>1738</ele></trkpt>
+<trkpt lat="24.251630" lon="120.931424"><ele>1770</ele></trkpt>
+<trkpt lat="24.252227" lon="120.931777"><ele>1787</ele></trkpt>
+<trkpt lat="24.252817" lon="120.932166"><ele>1813</ele></trkpt>
+<trkpt lat="24.253229" lon="120.932661"><ele>1824</ele></trkpt>
+<trkpt lat="24.253212" lon="120.933369"><ele>1844</ele></trkpt>
+<trkpt lat="24.253159" lon="120.934080"><ele>1863</ele></trkpt>
+<trkpt lat="24.252982" lon="120.934753"><ele>1858</ele></trkpt>
+<trkpt lat="24.252755" lon="120.935497"><ele>1860</ele></trkpt>
+<trkpt lat="24.252577" lon="120.936239"><ele>1860</ele></trkpt>
+<trkpt lat="24.252384" lon="120.936997"><ele>1866</ele></trkpt>
+<trkpt lat="24.252018" lon="120.937656"><ele>1869</ele></trkpt>
+<trkpt lat="24.251771" lon="120.938340"><ele>1872</ele></trkpt>
+<trkpt lat="24.251730" lon="120.939125"><ele>1853</ele></trkpt>
+<trkpt lat="24.251348" lon="120.939775"><ele>1837</ele></trkpt>
+<trkpt lat="24.250840" lon="120.940327"><ele>1844</ele></trkpt>
+<trkpt lat="24.250440" lon="120.940963"><ele>1862</ele></trkpt>
+<trkpt lat="24.249954" lon="120.941512"><ele>1882</ele></trkpt>
+<trkpt lat="24.249349" lon="120.941862"><ele>1911</ele></trkpt>
+<trkpt lat="24.248826" lon="120.942359"><ele>1932</ele></trkpt>
+<trkpt lat="24.248287" lon="120.942561"><ele>1946</ele></trkpt>
+<trkpt lat="24.247612" lon="120.942722"><ele>1968</ele></trkpt>
+<trkpt lat="24.247004" lon="120.943100"><ele>1980</ele></trkpt>
+<trkpt lat="24.246765" lon="120.943808"><ele>1961</ele></trkpt>
+<trkpt lat="24.246458" lon="120.944476"><ele>1938</ele></trkpt>
+<trkpt lat="24.246189" lon="120.945183"><ele>1931</ele></trkpt>
+<trkpt lat="24.245678" lon="120.945700"><ele>1957</ele></trkpt>
+<trkpt lat="24.245249" lon="120.946322"><ele>2003</ele></trkpt>
+<trkpt lat="24.244906" lon="120.947004"><ele>2000</ele></trkpt>
+<trkpt lat="24.245138" lon="120.947701"><ele>1976</ele></trkpt>
+<trkpt lat="24.245405" lon="120.948405"><ele>1974</ele></trkpt>
+<trkpt lat="24.245551" lon="120.949057"><ele>1982</ele></trkpt>
+<trkpt lat="24.245096" lon="120.949611"><ele>2000</ele></trkpt>
+<trkpt lat="24.244591" lon="120.950158"><ele>2013</ele></trkpt>
+<trkpt lat="24.244214" lon="120.950778"><ele>2022</ele></trkpt>
+<trkpt lat="24.243640" lon="120.951223"><ele>2044</ele></trkpt>
+<trkpt lat="24.243378" lon="120.951850"><ele>2060</ele></trkpt>
+<trkpt lat="24.243230" lon="120.952585"><ele>2059</ele></trkpt>
+<trkpt lat="24.243255" lon="120.953296"><ele>2064</ele></trkpt>
+<trkpt lat="24.243128" lon="120.954037"><ele>2070</ele></trkpt>
+<trkpt lat="24.242429" lon="120.954026"><ele>2065</ele></trkpt>
+<trkpt lat="24.241962" lon="120.954597"><ele>2091</ele></trkpt>
+<trkpt lat="24.241304" lon="120.954801"><ele>2132</ele></trkpt>
+<trkpt lat="24.241074" lon="120.954981"><ele>2153</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

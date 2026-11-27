@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鴛鴦湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/410390805"><text>OpenStreetMap way 410390805</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.577502" lon="121.401740"><name>登山口（低端）</name></wpt>
+<trk><name>鴛鴦湖步道</name>
+<trkseg>
+<trkpt lat="24.577256" lon="121.412018"><ele>1701</ele></trkpt>
+<trkpt lat="24.577076" lon="121.411261"><ele>1707</ele></trkpt>
+<trkpt lat="24.576835" lon="121.410531"><ele>1703</ele></trkpt>
+<trkpt lat="24.576733" lon="121.409784"><ele>1694</ele></trkpt>
+<trkpt lat="24.576925" lon="121.409046"><ele>1695</ele></trkpt>
+<trkpt lat="24.577431" lon="121.408537"><ele>1692</ele></trkpt>
+<trkpt lat="24.577457" lon="121.407760"><ele>1691</ele></trkpt>
+<trkpt lat="24.577283" lon="121.407034"><ele>1688</ele></trkpt>
+<trkpt lat="24.577154" lon="121.406275"><ele>1685</ele></trkpt>
+<trkpt lat="24.577023" lon="121.405502"><ele>1684</ele></trkpt>
+<trkpt lat="24.577061" lon="121.404721"><ele>1684</ele></trkpt>
+<trkpt lat="24.577076" lon="121.403937"><ele>1686</ele></trkpt>
+<trkpt lat="24.577286" lon="121.403202"><ele>1689</ele></trkpt>
+<trkpt lat="24.577712" lon="121.402569"><ele>1696</ele></trkpt>
+<trkpt lat="24.577568" lon="121.401838"><ele>1695</ele></trkpt>
+<trkpt lat="24.577502" lon="121.401740"><ele>1694</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

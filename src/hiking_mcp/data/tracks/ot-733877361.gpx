@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水圳古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/733877361"><text>OpenStreetMap way 733877361</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.788984" lon="121.373812"><name>登山口（低端）</name></wpt>
+<trk><name>水圳古道</name>
+<trkseg>
+<trkpt lat="24.788590" lon="121.372683"><ele>392</ele></trkpt>
+<trkpt lat="24.789028" lon="121.373205"><ele>381</ele></trkpt>
+<trkpt lat="24.789485" lon="121.373756"><ele>358</ele></trkpt>
+<trkpt lat="24.789280" lon="121.374443"><ele>361</ele></trkpt>
+<trkpt lat="24.789241" lon="121.374514"><ele>362</ele></trkpt>
+<trkpt lat="24.788984" lon="121.373812"><ele>386</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巨石園步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/136815849"><text>OpenStreetMap way 136815849</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.029082" lon="121.577683"><name>登山口（低端）</name></wpt>
+<trk><name>巨石園步道</name>
+<trkseg>
+<trkpt lat="25.028973" lon="121.577065"><ele>115</ele></trkpt>
+<trkpt lat="25.028615" lon="121.577688"><ele>111</ele></trkpt>
+<trkpt lat="25.028154" lon="121.578172"><ele>110</ele></trkpt>
+<trkpt lat="25.027758" lon="121.578805"><ele>93</ele></trkpt>
+<trkpt lat="25.028266" lon="121.578542"><ele>87</ele></trkpt>
+<trkpt lat="25.028779" lon="121.578063"><ele>98</ele></trkpt>
+<trkpt lat="25.029082" lon="121.577683"><ele>99</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

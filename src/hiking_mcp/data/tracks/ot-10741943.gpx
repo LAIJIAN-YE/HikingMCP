@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鯉魚山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10741943"><text>OpenStreetMap relation 10741943</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.755718" lon="121.140374"><name>登山口（低端）</name></wpt>
+<trk><name>鯉魚山步道</name>
+<trkseg>
+<trkpt lat="22.755718" lon="121.140374"><ele>22</ele></trkpt>
+<trkpt lat="22.755928" lon="121.141059"><ele>34</ele></trkpt>
+<trkpt lat="22.756046" lon="121.141209"><ele>35</ele></trkpt>
+<trkpt lat="22.755369" lon="121.141365"><ele>37</ele></trkpt>
+<trkpt lat="22.754838" lon="121.141757"><ele>49</ele></trkpt>
+<trkpt lat="22.754383" lon="121.142154"><ele>58</ele></trkpt>
+<trkpt lat="22.753714" lon="121.142180"><ele>50</ele></trkpt>
+<trkpt lat="22.753099" lon="121.142218"><ele>55</ele></trkpt>
+<trkpt lat="22.752541" lon="121.142683"><ele>56</ele></trkpt>
+<trkpt lat="22.752763" lon="121.143403"><ele>31</ele></trkpt>
+<trkpt lat="22.753204" lon="121.143523"><ele>32</ele></trkpt>
+<trkpt lat="22.753883" lon="121.143280"><ele>35</ele></trkpt>
+<trkpt lat="22.753958" lon="121.143926"><ele>25</ele></trkpt>
+<trkpt lat="22.753535" lon="121.144404"><ele>14</ele></trkpt>
+<trkpt lat="22.753148" lon="121.143753"><ele>26</ele></trkpt>
+<trkpt lat="22.752763" lon="121.143094"><ele>39</ele></trkpt>
+<trkpt lat="22.752280" lon="121.142582"><ele>52</ele></trkpt>
+<trkpt lat="22.751681" lon="121.142818"><ele>37</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.754652" lon="121.142176"><ele>54</ele></trkpt>
+<trkpt lat="22.754907" lon="121.142838"><ele>40</ele></trkpt>
+<trkpt lat="22.754575" lon="121.143483"><ele>41</ele></trkpt>
+<trkpt lat="22.754210" lon="121.143358"><ele>38</ele></trkpt>
+<trkpt lat="22.754122" lon="121.143072"><ele>38</ele></trkpt>
+<trkpt lat="22.754633" lon="121.143084"><ele>40</ele></trkpt>
+<trkpt lat="22.754573" lon="121.143851"><ele>35</ele></trkpt>
+<trkpt lat="22.754031" lon="121.144023"><ele>23</ele></trkpt>
+<trkpt lat="22.753995" lon="121.144015"><ele>23</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

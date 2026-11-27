@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>西合歡山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/221217866"><text>OpenStreetMap way 221217866</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.163785" lon="121.253915"><name>登山口（低端）</name></wpt>
+<trk><name>西合歡山步道</name>
+<trkseg>
+<trkpt lat="24.163785" lon="121.253915"><ele>2644</ele></trkpt>
+<trkpt lat="24.163285" lon="121.253484"><ele>2643</ele></trkpt>
+<trkpt lat="24.163218" lon="121.253573"><ele>2643</ele></trkpt>
+<trkpt lat="24.163044" lon="121.254290"><ele>2644</ele></trkpt>
+<trkpt lat="24.163365" lon="121.254668"><ele>2643</ele></trkpt>
+<trkpt lat="24.163709" lon="121.254012"><ele>2643</ele></trkpt>
+<trkpt lat="24.164359" lon="121.253814"><ele>2722</ele></trkpt>
+<trkpt lat="24.165076" lon="121.253793"><ele>2764</ele></trkpt>
+<trkpt lat="24.165754" lon="121.253535"><ele>2821</ele></trkpt>
+<trkpt lat="24.166423" lon="121.253291"><ele>2868</ele></trkpt>
+<trkpt lat="24.166996" lon="121.253671"><ele>2891</ele></trkpt>
+<trkpt lat="24.167626" lon="121.253410"><ele>2942</ele></trkpt>
+<trkpt lat="24.168233" lon="121.253088"><ele>2984</ele></trkpt>
+<trkpt lat="24.168801" lon="121.252676"><ele>3023</ele></trkpt>
+<trkpt lat="24.169268" lon="121.252093"><ele>3065</ele></trkpt>
+<trkpt lat="24.169803" lon="121.251597"><ele>3099</ele></trkpt>
+<trkpt lat="24.170444" lon="121.251541"><ele>3115</ele></trkpt>
+<trkpt lat="24.171132" lon="121.251587"><ele>3126</ele></trkpt>
+<trkpt lat="24.171684" lon="121.251211"><ele>3143</ele></trkpt>
+<trkpt lat="24.172340" lon="121.250963"><ele>3142</ele></trkpt>
+<trkpt lat="24.173027" lon="121.250866"><ele>3149</ele></trkpt>
+<trkpt lat="24.173711" lon="121.250840"><ele>3156</ele></trkpt>
+<trkpt lat="24.174288" lon="121.251280"><ele>3180</ele></trkpt>
+<trkpt lat="24.174921" lon="121.251608"><ele>3199</ele></trkpt>
+<trkpt lat="24.175611" lon="121.251632"><ele>3212</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

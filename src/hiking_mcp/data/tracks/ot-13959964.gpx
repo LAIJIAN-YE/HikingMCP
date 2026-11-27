@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鄭大模紀念植物園生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13959964"><text>OpenStreetMap relation 13959964</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.921734" lon="121.144855"><name>登山口（低端）</name></wpt>
+<trk><name>鄭大模紀念植物園生態步道</name>
+<trkseg>
+<trkpt lat="24.921243" lon="121.145726"><ele>149</ele></trkpt>
+<trkpt lat="24.921957" lon="121.145674"><ele>156</ele></trkpt>
+<trkpt lat="24.922665" lon="121.145766"><ele>163</ele></trkpt>
+<trkpt lat="24.923372" lon="121.145677"><ele>174</ele></trkpt>
+<trkpt lat="24.923660" lon="121.145052"><ele>166</ele></trkpt>
+<trkpt lat="24.923608" lon="121.144305"><ele>160</ele></trkpt>
+<trkpt lat="24.923220" lon="121.143688"><ele>152</ele></trkpt>
+<trkpt lat="24.922845" lon="121.143245"><ele>143</ele></trkpt>
+<trkpt lat="24.922271" lon="121.143598"><ele>135</ele></trkpt>
+<trkpt lat="24.921924" lon="121.144234"><ele>140</ele></trkpt>
+<trkpt lat="24.922166" lon="121.144313"><ele>142</ele></trkpt>
+<trkpt lat="24.922710" lon="121.143793"><ele>142</ele></trkpt>
+<trkpt lat="24.923253" lon="121.143273"><ele>153</ele></trkpt>
+<trkpt lat="24.923731" lon="121.143575"><ele>161</ele></trkpt>
+<trkpt lat="24.923570" lon="121.144125"><ele>158</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.921428" lon="121.145743"><ele>150</ele></trkpt>
+<trkpt lat="24.922048" lon="121.145777"><ele>159</ele></trkpt>
+<trkpt lat="24.922763" lon="121.145685"><ele>164</ele></trkpt>
+<trkpt lat="24.923478" lon="121.145593"><ele>173</ele></trkpt>
+<trkpt lat="24.923166" lon="121.145307"><ele>166</ele></trkpt>
+<trkpt lat="24.922520" lon="121.144958"><ele>147</ele></trkpt>
+<trkpt lat="24.921874" lon="121.144609"><ele>144</ele></trkpt>
+<trkpt lat="24.921734" lon="121.144855"><ele>145</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

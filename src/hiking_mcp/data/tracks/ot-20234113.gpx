@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>卡拉莫基步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/20234113"><text>OpenStreetMap relation 20234113</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.781031" lon="121.503524"><name>登山口（低端）</name></wpt>
+<trk><name>卡拉莫基步道</name>
+<trkseg>
+<trkpt lat="24.781031" lon="121.503524"><ele>362</ele></trkpt>
+<trkpt lat="24.781045" lon="121.504242"><ele>376</ele></trkpt>
+<trkpt lat="24.780394" lon="121.504527"><ele>376</ele></trkpt>
+<trkpt lat="24.779738" lon="121.504767"><ele>381</ele></trkpt>
+<trkpt lat="24.779272" lon="121.504945"><ele>385</ele></trkpt>
+<trkpt lat="24.778633" lon="121.505167"><ele>394</ele></trkpt>
+<trkpt lat="24.778142" lon="121.505171"><ele>397</ele></trkpt>
+<trkpt lat="24.777507" lon="121.505385"><ele>414</ele></trkpt>
+<trkpt lat="24.776804" lon="121.505542"><ele>423</ele></trkpt>
+<trkpt lat="24.776112" lon="121.505748"><ele>432</ele></trkpt>
+<trkpt lat="24.775466" lon="121.506070"><ele>442</ele></trkpt>
+<trkpt lat="24.774851" lon="121.506480"><ele>437</ele></trkpt>
+<trkpt lat="24.774610" lon="121.507157"><ele>436</ele></trkpt>
+<trkpt lat="24.775056" lon="121.507758"><ele>447</ele></trkpt>
+<trkpt lat="24.775338" lon="121.508470"><ele>448</ele></trkpt>
+<trkpt lat="24.775248" lon="121.509239"><ele>453</ele></trkpt>
+<trkpt lat="24.774964" lon="121.509921"><ele>454</ele></trkpt>
+<trkpt lat="24.774730" lon="121.510528"><ele>465</ele></trkpt>
+<trkpt lat="24.774419" lon="121.511214"><ele>470</ele></trkpt>
+<trkpt lat="24.774025" lon="121.511643"><ele>461</ele></trkpt>
+<trkpt lat="24.774639" lon="121.512008"><ele>474</ele></trkpt>
+<trkpt lat="24.774572" lon="121.512703"><ele>478</ele></trkpt>
+<trkpt lat="24.774932" lon="121.513382"><ele>495</ele></trkpt>
+<trkpt lat="24.775103" lon="121.514140"><ele>494</ele></trkpt>
+<trkpt lat="24.775183" lon="121.514654"><ele>493</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

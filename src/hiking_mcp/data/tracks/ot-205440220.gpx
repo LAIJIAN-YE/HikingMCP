@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北坑溪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/205440220"><text>OpenStreetMap way 205440220</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.048278" lon="120.784228"><name>登山口（低端）</name></wpt>
+<trk><name>北坑溪步道</name>
+<trkseg>
+<trkpt lat="24.047762" lon="120.783857"><ele>340</ele></trkpt>
+<trkpt lat="24.047076" lon="120.783803"><ele>340</ele></trkpt>
+<trkpt lat="24.046447" lon="120.783632"><ele>346</ele></trkpt>
+<trkpt lat="24.046292" lon="120.782958"><ele>363</ele></trkpt>
+<trkpt lat="24.046066" lon="120.782281"><ele>378</ele></trkpt>
+<trkpt lat="24.045906" lon="120.781694"><ele>399</ele></trkpt>
+<trkpt lat="24.045982" lon="120.781212"><ele>410</ele></trkpt>
+<trkpt lat="24.045486" lon="120.780804"><ele>421</ele></trkpt>
+<trkpt lat="24.045012" lon="120.781381"><ele>425</ele></trkpt>
+<trkpt lat="24.044558" lon="120.781960"><ele>445</ele></trkpt>
+<trkpt lat="24.044018" lon="120.782379"><ele>437</ele></trkpt>
+<trkpt lat="24.043312" lon="120.782348"><ele>449</ele></trkpt>
+<trkpt lat="24.043329" lon="120.781714"><ele>452</ele></trkpt>
+<trkpt lat="24.043197" lon="120.781241"><ele>472</ele></trkpt>
+<trkpt lat="24.042949" lon="120.780818"><ele>475</ele></trkpt>
+<trkpt lat="24.042470" lon="120.781204"><ele>480</ele></trkpt>
+<trkpt lat="24.041989" lon="120.781716"><ele>489</ele></trkpt>
+<trkpt lat="24.042349" lon="120.782310"><ele>478</ele></trkpt>
+<trkpt lat="24.042669" lon="120.782967"><ele>472</ele></trkpt>
+<trkpt lat="24.043102" lon="120.783587"><ele>456</ele></trkpt>
+<trkpt lat="24.043110" lon="120.784123"><ele>437</ele></trkpt>
+<trkpt lat="24.042994" lon="120.784559"><ele>423</ele></trkpt>
+<trkpt lat="24.042646" lon="120.784649"><ele>415</ele></trkpt>
+<trkpt lat="24.042602" lon="120.785322"><ele>390</ele></trkpt>
+<trkpt lat="24.042906" lon="120.785795"><ele>376</ele></trkpt>
+<trkpt lat="24.043552" lon="120.785620"><ele>371</ele></trkpt>
+<trkpt lat="24.044178" lon="120.785297"><ele>357</ele></trkpt>
+<trkpt lat="24.044837" lon="120.784995"><ele>356</ele></trkpt>
+<trkpt lat="24.045478" lon="120.784672"><ele>348</ele></trkpt>
+<trkpt lat="24.046110" lon="120.784369"><ele>346</ele></trkpt>
+<trkpt lat="24.046779" lon="120.784125"><ele>337</ele></trkpt>
+<trkpt lat="24.047463" lon="120.783931"><ele>338</ele></trkpt>
+<trkpt lat="24.048108" lon="120.784074"><ele>327</ele></trkpt>
+<trkpt lat="24.048278" lon="120.784228"><ele>323</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

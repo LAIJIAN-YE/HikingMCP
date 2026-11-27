@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>魯壁山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/516845792"><text>OpenStreetMap way 516845792</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.666339" lon="121.279280"><name>登山口（低端）</name></wpt>
+<trk><name>魯壁山步道</name>
+<trkseg>
+<trkpt lat="24.666339" lon="121.279280"><ele>1435</ele></trkpt>
+<trkpt lat="24.666371" lon="121.278616"><ele>1439</ele></trkpt>
+<trkpt lat="24.666158" lon="121.277865"><ele>1450</ele></trkpt>
+<trkpt lat="24.665767" lon="121.277220"><ele>1459</ele></trkpt>
+<trkpt lat="24.665373" lon="121.276565"><ele>1478</ele></trkpt>
+<trkpt lat="24.665088" lon="121.275852"><ele>1490</ele></trkpt>
+<trkpt lat="24.664828" lon="121.275123"><ele>1516</ele></trkpt>
+<trkpt lat="24.664795" lon="121.274370"><ele>1554</ele></trkpt>
+<trkpt lat="24.664507" lon="121.273689"><ele>1558</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

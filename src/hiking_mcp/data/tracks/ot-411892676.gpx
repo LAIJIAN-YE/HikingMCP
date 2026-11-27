@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>烏松坑山西北稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411892676"><text>OpenStreetMap way 411892676</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.618018" lon="120.803687"><name>登山口（低端）</name></wpt>
+<trk><name>烏松坑山西北稜線</name>
+<trkseg>
+<trkpt lat="23.618018" lon="120.803687"><ele>1754</ele></trkpt>
+<trkpt lat="23.617446" lon="120.804058"><ele>1761</ele></trkpt>
+<trkpt lat="23.616805" lon="120.804260"><ele>1765</ele></trkpt>
+<trkpt lat="23.616277" lon="120.804777"><ele>1777</ele></trkpt>
+<trkpt lat="23.615676" lon="120.805059"><ele>1782</ele></trkpt>
+<trkpt lat="23.615227" lon="120.805650"><ele>1793</ele></trkpt>
+<trkpt lat="23.614585" lon="120.805797"><ele>1823</ele></trkpt>
+<trkpt lat="23.614237" lon="120.806221"><ele>1836</ele></trkpt>
+<trkpt lat="23.613681" lon="120.806467"><ele>1912</ele></trkpt>
+<trkpt lat="23.613004" lon="120.806601"><ele>1947</ele></trkpt>
+<trkpt lat="23.612471" lon="120.807116"><ele>1980</ele></trkpt>
+<trkpt lat="23.612028" lon="120.807716"><ele>1988</ele></trkpt>
+<trkpt lat="23.611317" lon="120.807832"><ele>1993</ele></trkpt>
+<trkpt lat="23.610620" lon="120.807881"><ele>1997</ele></trkpt>
+<trkpt lat="23.609945" lon="120.807697"><ele>1993</ele></trkpt>
+<trkpt lat="23.609288" lon="120.807921"><ele>2010</ele></trkpt>
+<trkpt lat="23.608598" lon="120.808074"><ele>2040</ele></trkpt>
+<trkpt lat="23.608142" lon="120.808109"><ele>2053</ele></trkpt>
+<trkpt lat="23.607525" lon="120.807860"><ele>2064</ele></trkpt>
+<trkpt lat="23.606957" lon="120.808275"><ele>2075</ele></trkpt>
+<trkpt lat="23.606295" lon="120.808496"><ele>2102</ele></trkpt>
+<trkpt lat="23.605788" lon="120.809020"><ele>2097</ele></trkpt>
+<trkpt lat="23.605241" lon="120.809499"><ele>2109</ele></trkpt>
+<trkpt lat="23.604668" lon="120.809852"><ele>2120</ele></trkpt>
+<trkpt lat="23.604190" lon="120.810412"><ele>2131</ele></trkpt>
+<trkpt lat="23.603964" lon="120.811137"><ele>2150</ele></trkpt>
+<trkpt lat="23.603925" lon="120.811826"><ele>2164</ele></trkpt>
+<trkpt lat="23.603451" lon="120.812057"><ele>2179</ele></trkpt>
+<trkpt lat="23.603297" lon="120.812675"><ele>2196</ele></trkpt>
+<trkpt lat="23.602848" lon="120.813251"><ele>2217</ele></trkpt>
+<trkpt lat="23.602488" lon="120.813898"><ele>2246</ele></trkpt>
+<trkpt lat="23.602282" lon="120.814605"><ele>2267</ele></trkpt>
+<trkpt lat="23.602288" lon="120.814661"><ele>2267</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

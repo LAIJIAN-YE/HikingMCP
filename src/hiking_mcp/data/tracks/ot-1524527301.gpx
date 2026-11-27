@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雲霧步道下線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1524527301"><text>OpenStreetMap way 1524527301</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.609310" lon="121.087785"><name>登山口（低端）</name></wpt>
+<trk><name>雲霧步道下線</name>
+<trkseg>
+<trkpt lat="24.609310" lon="121.087785"><ele>1055</ele></trkpt>
+<trkpt lat="24.609395" lon="121.087017"><ele>1090</ele></trkpt>
+<trkpt lat="24.609634" lon="121.086289"><ele>1126</ele></trkpt>
+<trkpt lat="24.609966" lon="121.085602"><ele>1160</ele></trkpt>
+<trkpt lat="24.610018" lon="121.084891"><ele>1184</ele></trkpt>
+<trkpt lat="24.609947" lon="121.084128"><ele>1218</ele></trkpt>
+<trkpt lat="24.610161" lon="121.083401"><ele>1232</ele></trkpt>
+<trkpt lat="24.610430" lon="121.082730"><ele>1258</ele></trkpt>
+<trkpt lat="24.610960" lon="121.082944"><ele>1263</ele></trkpt>
+<trkpt lat="24.611178" lon="121.083145"><ele>1262</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

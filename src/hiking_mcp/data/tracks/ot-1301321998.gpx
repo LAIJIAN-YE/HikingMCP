@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>燦光寮古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1301321998"><text>OpenStreetMap way 1301321998</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.082391" lon="121.862891"><name>登山口（低端）</name></wpt>
+<trk><name>燦光寮古道</name>
+<trkseg>
+<trkpt lat="25.082391" lon="121.862891"><ele>261</ele></trkpt>
+<trkpt lat="25.082909" lon="121.862483"><ele>272</ele></trkpt>
+<trkpt lat="25.083451" lon="121.862274"><ele>295</ele></trkpt>
+<trkpt lat="25.083926" lon="121.862274"><ele>311</ele></trkpt>
+<trkpt lat="25.084480" lon="121.862176"><ele>317</ele></trkpt>
+<trkpt lat="25.085161" lon="121.862026"><ele>338</ele></trkpt>
+<trkpt lat="25.085777" lon="121.862264"><ele>342</ele></trkpt>
+<trkpt lat="25.086402" lon="121.862605"><ele>350</ele></trkpt>
+<trkpt lat="25.086486" lon="121.862656"><ele>352</ele></trkpt>
+<trkpt lat="25.086465" lon="121.862637"><ele>351</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

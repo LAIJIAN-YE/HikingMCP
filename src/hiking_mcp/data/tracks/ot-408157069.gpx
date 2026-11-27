@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>犀牛嶼踏浪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408157069"><text>OpenStreetMap way 408157069</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.967358" lon="119.973009"><name>登山口（低端）</name></wpt>
+<trk><name>犀牛嶼踏浪步道</name>
+<trkseg>
+<trkpt lat="25.966395" lon="119.972353"><ele>37</ele></trkpt>
+<trkpt lat="25.966989" lon="119.972680"><ele>24</ele></trkpt>
+<trkpt lat="25.967580" lon="119.973097"><ele>11</ele></trkpt>
+<trkpt lat="25.968137" lon="119.973599"><ele>9</ele></trkpt>
+<trkpt lat="25.968785" lon="119.973690"><ele>4</ele></trkpt>
+<trkpt lat="25.969484" lon="119.973668"><ele>3</ele></trkpt>
+<trkpt lat="25.970142" lon="119.973964"><ele>2</ele></trkpt>
+<trkpt lat="25.970788" lon="119.974315"><ele>1</ele></trkpt>
+<trkpt lat="25.971456" lon="119.974599"><ele>2</ele></trkpt>
+<trkpt lat="25.972016" lon="119.974986"><ele>4</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.967123" lon="119.972922"><ele>22</ele></trkpt>
+<trkpt lat="25.967358" lon="119.973009"><ele>16</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

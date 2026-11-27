@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>勞吾勞吾產步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18984937"><text>OpenStreetMap relation 18984937</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.687252" lon="120.642103"><name>登山口（低端）</name></wpt>
+<trk><name>勞吾勞吾產步道</name>
+<trkseg>
+<trkpt lat="22.676089" lon="120.646700"><ele>209</ele></trkpt>
+<trkpt lat="22.676205" lon="120.647427"><ele>221</ele></trkpt>
+<trkpt lat="22.676678" lon="120.647997"><ele>234</ele></trkpt>
+<trkpt lat="22.677267" lon="120.648285"><ele>247</ele></trkpt>
+<trkpt lat="22.677969" lon="120.648332"><ele>236</ele></trkpt>
+<trkpt lat="22.678616" lon="120.648329"><ele>237</ele></trkpt>
+<trkpt lat="22.679192" lon="120.647987"><ele>218</ele></trkpt>
+<trkpt lat="22.679889" lon="120.647855"><ele>249</ele></trkpt>
+<trkpt lat="22.680218" lon="120.647240"><ele>213</ele></trkpt>
+<trkpt lat="22.680802" lon="120.646985"><ele>216</ele></trkpt>
+<trkpt lat="22.681304" lon="120.646586"><ele>214</ele></trkpt>
+<trkpt lat="22.681703" lon="120.646070"><ele>207</ele></trkpt>
+<trkpt lat="22.682374" lon="120.646241"><ele>208</ele></trkpt>
+<trkpt lat="22.682670" lon="120.645782"><ele>200</ele></trkpt>
+<trkpt lat="22.683129" lon="120.645526"><ele>205</ele></trkpt>
+<trkpt lat="22.683738" lon="120.645283"><ele>209</ele></trkpt>
+<trkpt lat="22.684404" lon="120.645234"><ele>223</ele></trkpt>
+<trkpt lat="22.684988" lon="120.644989"><ele>228</ele></trkpt>
+<trkpt lat="22.685495" lon="120.644640"><ele>230</ele></trkpt>
+<trkpt lat="22.685419" lon="120.643952"><ele>207</ele></trkpt>
+<trkpt lat="22.686052" lon="120.643666"><ele>212</ele></trkpt>
+<trkpt lat="22.686446" lon="120.643119"><ele>208</ele></trkpt>
+<trkpt lat="22.686801" lon="120.642531"><ele>204</ele></trkpt>
+<trkpt lat="22.687252" lon="120.642103"><ele>205</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

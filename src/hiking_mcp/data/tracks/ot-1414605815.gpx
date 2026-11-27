@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>柑腳城山-崩山坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1414605815"><text>OpenStreetMap way 1414605815</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.005590" lon="121.805894"><name>登山口（低端）</name></wpt>
+<trk><name>柑腳城山-崩山坑古道</name>
+<trkseg>
+<trkpt lat="25.005590" lon="121.805894"><ele>235</ele></trkpt>
+<trkpt lat="25.005330" lon="121.805234"><ele>250</ele></trkpt>
+<trkpt lat="25.005100" lon="121.804702"><ele>271</ele></trkpt>
+<trkpt lat="25.005262" lon="121.804004"><ele>292</ele></trkpt>
+<trkpt lat="25.005355" lon="121.803343"><ele>321</ele></trkpt>
+<trkpt lat="25.004889" lon="121.802849"><ele>337</ele></trkpt>
+<trkpt lat="25.004822" lon="121.802437"><ele>361</ele></trkpt>
+<trkpt lat="25.004307" lon="121.802020"><ele>374</ele></trkpt>
+<trkpt lat="25.003904" lon="121.801833"><ele>376</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

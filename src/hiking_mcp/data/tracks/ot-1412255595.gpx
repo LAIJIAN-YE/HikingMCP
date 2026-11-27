@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>939峰南稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1412255595"><text>OpenStreetMap way 1412255595</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.863630" lon="121.463932"><name>登山口（低端）</name></wpt>
+<trk><name>939峰南稜線</name>
+<trkseg>
+<trkpt lat="24.863630" lon="121.463932"><ele>662</ele></trkpt>
+<trkpt lat="24.864266" lon="121.464238"><ele>687</ele></trkpt>
+<trkpt lat="24.864329" lon="121.464918"><ele>712</ele></trkpt>
+<trkpt lat="24.864757" lon="121.465527"><ele>735</ele></trkpt>
+<trkpt lat="24.865420" lon="121.465402"><ele>758</ele></trkpt>
+<trkpt lat="24.866111" lon="121.465198"><ele>779</ele></trkpt>
+<trkpt lat="24.866773" lon="121.465038"><ele>817</ele></trkpt>
+<trkpt lat="24.867457" lon="121.465106"><ele>847</ele></trkpt>
+<trkpt lat="24.868093" lon="121.465317"><ele>860</ele></trkpt>
+<trkpt lat="24.868729" lon="121.464960"><ele>879</ele></trkpt>
+<trkpt lat="24.869402" lon="121.464769"><ele>907</ele></trkpt>
+<trkpt lat="24.870009" lon="121.464350"><ele>940</ele></trkpt>
+<trkpt lat="24.870423" lon="121.464137"><ele>930</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

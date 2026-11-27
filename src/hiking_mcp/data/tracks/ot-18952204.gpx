@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>八仙山步道松鶴線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18952204"><text>OpenStreetMap relation 18952204</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.178067" lon="120.984099"><name>登山口（低端）</name></wpt>
+<trk><name>八仙山步道松鶴線</name>
+<trkseg>
+<trkpt lat="24.178067" lon="120.984099"><ele>717</ele></trkpt>
+<trkpt lat="24.178552" lon="120.984678"><ele>721</ele></trkpt>
+<trkpt lat="24.179216" lon="120.984979"><ele>729</ele></trkpt>
+<trkpt lat="24.179907" lon="120.985156"><ele>748</ele></trkpt>
+<trkpt lat="24.180538" lon="120.985528"><ele>751</ele></trkpt>
+<trkpt lat="24.180586" lon="120.985796"><ele>775</ele></trkpt>
+<trkpt lat="24.180304" lon="120.985895"><ele>803</ele></trkpt>
+<trkpt lat="24.180499" lon="120.986131"><ele>802</ele></trkpt>
+<trkpt lat="24.180943" lon="120.986470"><ele>832</ele></trkpt>
+<trkpt lat="24.181137" lon="120.986752"><ele>847</ele></trkpt>
+<trkpt lat="24.181133" lon="120.987210"><ele>865</ele></trkpt>
+<trkpt lat="24.180661" lon="120.987800"><ele>904</ele></trkpt>
+<trkpt lat="24.180064" lon="120.988172"><ele>959</ele></trkpt>
+<trkpt lat="24.179667" lon="120.988757"><ele>997</ele></trkpt>
+<trkpt lat="24.179422" lon="120.989436"><ele>1035</ele></trkpt>
+<trkpt lat="24.179239" lon="120.990124"><ele>1074</ele></trkpt>
+<trkpt lat="24.179267" lon="120.990862"><ele>1107</ele></trkpt>
+<trkpt lat="24.179122" lon="120.991591"><ele>1124</ele></trkpt>
+<trkpt lat="24.178899" lon="120.992298"><ele>1128</ele></trkpt>
+<trkpt lat="24.178326" lon="120.992773"><ele>1142</ele></trkpt>
+<trkpt lat="24.177897" lon="120.993394"><ele>1182</ele></trkpt>
+<trkpt lat="24.177765" lon="120.994163"><ele>1204</ele></trkpt>
+<trkpt lat="24.177573" lon="120.994923"><ele>1238</ele></trkpt>
+<trkpt lat="24.177185" lon="120.995514"><ele>1283</ele></trkpt>
+<trkpt lat="24.176913" lon="120.996223"><ele>1311</ele></trkpt>
+<trkpt lat="24.176588" lon="120.996811"><ele>1378</ele></trkpt>
+<trkpt lat="24.176419" lon="120.997392"><ele>1417</ele></trkpt>
+<trkpt lat="24.176169" lon="120.998052"><ele>1488</ele></trkpt>
+<trkpt lat="24.175903" lon="120.998617"><ele>1505</ele></trkpt>
+<trkpt lat="24.175569" lon="120.999275"><ele>1537</ele></trkpt>
+<trkpt lat="24.175077" lon="120.999836"><ele>1546</ele></trkpt>
+<trkpt lat="24.174649" lon="121.000437"><ele>1565</ele></trkpt>
+<trkpt lat="24.174213" lon="121.001016"><ele>1585</ele></trkpt>
+<trkpt lat="24.173619" lon="121.001398"><ele>1604</ele></trkpt>
+<trkpt lat="24.172989" lon="121.001642"><ele>1614</ele></trkpt>
+<trkpt lat="24.172798" lon="121.002338"><ele>1634</ele></trkpt>
+<trkpt lat="24.173100" lon="121.003033"><ele>1655</ele></trkpt>
+<trkpt lat="24.173009" lon="121.003792"><ele>1689</ele></trkpt>
+<trkpt lat="24.173142" lon="121.004442"><ele>1717</ele></trkpt>
+<trkpt lat="24.173154" lon="121.005048"><ele>1734</ele></trkpt>
+<trkpt lat="24.173201" lon="121.005634"><ele>1746</ele></trkpt>
+<trkpt lat="24.172790" lon="121.006281"><ele>1779</ele></trkpt>
+<trkpt lat="24.172456" lon="121.006972"><ele>1823</ele></trkpt>
+<trkpt lat="24.172353" lon="121.007222"><ele>1834</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

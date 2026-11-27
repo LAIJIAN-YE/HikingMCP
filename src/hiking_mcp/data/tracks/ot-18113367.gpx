@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>寶山新豐宮王爺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18113367"><text>OpenStreetMap relation 18113367</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.728222" lon="120.969048"><name>登山口（低端）</name></wpt>
+<trk><name>寶山新豐宮王爺步道</name>
+<trkseg>
+<trkpt lat="24.728222" lon="120.969048"><ele>41</ele></trkpt>
+<trkpt lat="24.727800" lon="120.969335"><ele>45</ele></trkpt>
+<trkpt lat="24.727558" lon="120.968621"><ele>56</ele></trkpt>
+<trkpt lat="24.726923" lon="120.968331"><ele>64</ele></trkpt>
+<trkpt lat="24.726397" lon="120.967832"><ele>72</ele></trkpt>
+<trkpt lat="24.726248" lon="120.967238"><ele>92</ele></trkpt>
+<trkpt lat="24.725777" lon="120.966691"><ele>100</ele></trkpt>
+<trkpt lat="24.725980" lon="120.965934"><ele>92</ele></trkpt>
+<trkpt lat="24.726311" lon="120.965233"><ele>88</ele></trkpt>
+<trkpt lat="24.726917" lon="120.964832"><ele>78</ele></trkpt>
+<trkpt lat="24.727505" lon="120.965070"><ele>76</ele></trkpt>
+<trkpt lat="24.728041" lon="120.965438"><ele>56</ele></trkpt>
+<trkpt lat="24.728294" lon="120.965695"><ele>56</ele></trkpt>
+<trkpt lat="24.728678" lon="120.966156"><ele>47</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

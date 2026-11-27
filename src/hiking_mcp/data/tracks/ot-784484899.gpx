@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>馬博拉斯步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/784484899"><text>OpenStreetMap way 784484899</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.492518" lon="121.056964"><name>登山口（低端）</name></wpt>
+<trk><name>馬博拉斯步道</name>
+<trkseg>
+<trkpt lat="23.492518" lon="121.056964"><ele>3579</ele></trkpt>
+<trkpt lat="23.492873" lon="121.057576"><ele>3595</ele></trkpt>
+<trkpt lat="23.493478" lon="121.058001"><ele>3602</ele></trkpt>
+<trkpt lat="23.494101" lon="121.058389"><ele>3612</ele></trkpt>
+<trkpt lat="23.494462" lon="121.059031"><ele>3601</ele></trkpt>
+<trkpt lat="23.494929" lon="121.059576"><ele>3612</ele></trkpt>
+<trkpt lat="23.495218" lon="121.060284"><ele>3618</ele></trkpt>
+<trkpt lat="23.495809" lon="121.060729"><ele>3635</ele></trkpt>
+<trkpt lat="23.496469" lon="121.061022"><ele>3646</ele></trkpt>
+<trkpt lat="23.497054" lon="121.061376"><ele>3673</ele></trkpt>
+<trkpt lat="23.497696" lon="121.061643"><ele>3698</ele></trkpt>
+<trkpt lat="23.498370" lon="121.061373"><ele>3740</ele></trkpt>
+<trkpt lat="23.498700" lon="121.061176"><ele>3751</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

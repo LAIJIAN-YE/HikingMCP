@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大天池步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391590"><text>OpenStreetMap relation 12391590</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.010674" lon="121.569607"><name>登山口（低端）</name></wpt>
+<trk><name>大天池步道</name>
+<trkseg>
+<trkpt lat="22.010674" lon="121.569607"><ele>50</ele></trkpt>
+<trkpt lat="22.011307" lon="121.569946"><ele>61</ele></trkpt>
+<trkpt lat="22.011952" lon="121.570285"><ele>79</ele></trkpt>
+<trkpt lat="22.012619" lon="121.570576"><ele>101</ele></trkpt>
+<trkpt lat="22.013299" lon="121.570797"><ele>125</ele></trkpt>
+<trkpt lat="22.013951" lon="121.571048"><ele>156</ele></trkpt>
+<trkpt lat="22.014511" lon="121.571207"><ele>178</ele></trkpt>
+<trkpt lat="22.015062" lon="121.571623"><ele>209</ele></trkpt>
+<trkpt lat="22.015747" lon="121.571612"><ele>230</ele></trkpt>
+<trkpt lat="22.016264" lon="121.572131"><ele>258</ele></trkpt>
+<trkpt lat="22.016668" lon="121.572684"><ele>274</ele></trkpt>
+<trkpt lat="22.017019" lon="121.573279"><ele>282</ele></trkpt>
+<trkpt lat="22.017064" lon="121.573697"><ele>291</ele></trkpt>
+<trkpt lat="22.017601" lon="121.573969"><ele>320</ele></trkpt>
+<trkpt lat="22.018195" lon="121.573531"><ele>333</ele></trkpt>
+<trkpt lat="22.018890" lon="121.573372"><ele>343</ele></trkpt>
+<trkpt lat="22.019596" lon="121.573392"><ele>343</ele></trkpt>
+<trkpt lat="22.020288" lon="121.573316"><ele>344</ele></trkpt>
+<trkpt lat="22.020980" lon="121.573147"><ele>351</ele></trkpt>
+<trkpt lat="22.021545" lon="121.572706"><ele>347</ele></trkpt>
+<trkpt lat="22.021220" lon="121.572266"><ele>346</ele></trkpt>
+<trkpt lat="22.020551" lon="121.572448"><ele>345</ele></trkpt>
+<trkpt lat="22.020042" lon="121.572992"><ele>342</ele></trkpt>
+<trkpt lat="22.019392" lon="121.573309"><ele>342</ele></trkpt>
+<trkpt lat="22.019356" lon="121.573338"><ele>342</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

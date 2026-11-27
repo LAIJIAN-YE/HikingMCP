@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>翠峰湖環山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7437329"><text>OpenStreetMap relation 7437329</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.510752" lon="121.608592"><name>登山口（低端）</name></wpt>
+<trk><name>翠峰湖環山步道</name>
+<trkseg>
+<trkpt lat="24.510752" lon="121.608592"><ele>1883</ele></trkpt>
+<trkpt lat="24.511259" lon="121.608758"><ele>1885</ele></trkpt>
+<trkpt lat="24.511920" lon="121.608470"><ele>1873</ele></trkpt>
+<trkpt lat="24.512508" lon="121.608778"><ele>1874</ele></trkpt>
+<trkpt lat="24.512900" lon="121.609391"><ele>1878</ele></trkpt>
+<trkpt lat="24.512725" lon="121.610147"><ele>1890</ele></trkpt>
+<trkpt lat="24.512455" lon="121.610856"><ele>1891</ele></trkpt>
+<trkpt lat="24.512325" lon="121.611628"><ele>1889</ele></trkpt>
+<trkpt lat="24.512801" lon="121.611448"><ele>1884</ele></trkpt>
+<trkpt lat="24.513423" lon="121.611275"><ele>1884</ele></trkpt>
+<trkpt lat="24.514082" lon="121.611012"><ele>1881</ele></trkpt>
+<trkpt lat="24.514751" lon="121.611086"><ele>1882</ele></trkpt>
+<trkpt lat="24.515324" lon="121.610670"><ele>1880</ele></trkpt>
+<trkpt lat="24.515442" lon="121.609987"><ele>1889</ele></trkpt>
+<trkpt lat="24.515835" lon="121.609356"><ele>1902</ele></trkpt>
+<trkpt lat="24.516142" lon="121.608687"><ele>1902</ele></trkpt>
+<trkpt lat="24.516659" lon="121.608190"><ele>1896</ele></trkpt>
+<trkpt lat="24.517103" lon="121.607601"><ele>1883</ele></trkpt>
+<trkpt lat="24.517684" lon="121.607222"><ele>1889</ele></trkpt>
+<trkpt lat="24.518293" lon="121.606899"><ele>1901</ele></trkpt>
+<trkpt lat="24.518843" lon="121.606396"><ele>1913</ele></trkpt>
+<trkpt lat="24.519514" lon="121.606276"><ele>1919</ele></trkpt>
+<trkpt lat="24.520189" lon="121.606232"><ele>1935</ele></trkpt>
+<trkpt lat="24.520839" lon="121.605984"><ele>1943</ele></trkpt>
+<trkpt lat="24.521343" lon="121.605511"><ele>1952</ele></trkpt>
+<trkpt lat="24.521398" lon="121.604738"><ele>1946</ele></trkpt>
+<trkpt lat="24.521170" lon="121.604056"><ele>1939</ele></trkpt>
+<trkpt lat="24.521048" lon="121.603302"><ele>1920</ele></trkpt>
+<trkpt lat="24.521020" lon="121.602512"><ele>1909</ele></trkpt>
+<trkpt lat="24.520803" lon="121.601793"><ele>1903</ele></trkpt>
+<trkpt lat="24.520820" lon="121.601110"><ele>1917</ele></trkpt>
+<trkpt lat="24.520469" lon="121.600509"><ele>1932</ele></trkpt>
+<trkpt lat="24.520332" lon="121.599876"><ele>1960</ele></trkpt>
+<trkpt lat="24.519798" lon="121.600200"><ele>1960</ele></trkpt>
+<trkpt lat="24.519184" lon="121.600291"><ele>1964</ele></trkpt>
+<trkpt lat="24.518613" lon="121.600336"><ele>1954</ele></trkpt>
+<trkpt lat="24.518215" lon="121.599796"><ele>1969</ele></trkpt>
+<trkpt lat="24.517886" lon="121.600309"><ele>1957</ele></trkpt>
+<trkpt lat="24.517244" lon="121.600555"><ele>1950</ele></trkpt>
+<trkpt lat="24.516749" lon="121.599983"><ele>1962</ele></trkpt>
+<trkpt lat="24.516360" lon="121.599353"><ele>1962</ele></trkpt>
+<trkpt lat="24.515826" lon="121.598999"><ele>1963</ele></trkpt>
+<trkpt lat="24.515569" lon="121.598440"><ele>1973</ele></trkpt>
+<trkpt lat="24.514863" lon="121.598509"><ele>1978</ele></trkpt>
+<trkpt lat="24.514187" lon="121.598761"><ele>1972</ele></trkpt>
+<trkpt lat="24.513492" lon="121.598863"><ele>1974</ele></trkpt>
+<trkpt lat="24.513201" lon="121.599537"><ele>1951</ele></trkpt>
+<trkpt lat="24.513142" lon="121.600226"><ele>1934</ele></trkpt>
+<trkpt lat="24.512760" lon="121.600657"><ele>1929</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.517095" lon="121.600264"><ele>1961</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.519682" lon="121.600232"><ele>1963</ele></trkpt>
+<trkpt lat="24.519769" lon="121.600210"><ele>1961</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

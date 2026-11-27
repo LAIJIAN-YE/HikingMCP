@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>火焰山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13730688"><text>OpenStreetMap relation 13730688</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.955488" lon="121.444320"><name>登山口（低端）</name></wpt>
+<trk><name>火焰山步道</name>
+<trkseg>
+<trkpt lat="24.946433" lon="121.443811"><ele>368</ele></trkpt>
+<trkpt lat="24.947110" lon="121.443731"><ele>344</ele></trkpt>
+<trkpt lat="24.947650" lon="121.443601"><ele>330</ele></trkpt>
+<trkpt lat="24.948264" lon="121.443709"><ele>307</ele></trkpt>
+<trkpt lat="24.948837" lon="121.443257"><ele>301</ele></trkpt>
+<trkpt lat="24.949392" lon="121.443130"><ele>284</ele></trkpt>
+<trkpt lat="24.950096" lon="121.443214"><ele>256</ele></trkpt>
+<trkpt lat="24.950782" lon="121.443326"><ele>249</ele></trkpt>
+<trkpt lat="24.951456" lon="121.443065"><ele>238</ele></trkpt>
+<trkpt lat="24.952086" lon="121.442749"><ele>239</ele></trkpt>
+<trkpt lat="24.952719" lon="121.442591"><ele>224</ele></trkpt>
+<trkpt lat="24.953384" lon="121.442868"><ele>195</ele></trkpt>
+<trkpt lat="24.954082" lon="121.442959"><ele>164</ele></trkpt>
+<trkpt lat="24.954780" lon="121.443013"><ele>143</ele></trkpt>
+<trkpt lat="24.955074" lon="121.443194"><ele>136</ele></trkpt>
+<trkpt lat="24.955614" lon="121.443576"><ele>122</ele></trkpt>
+<trkpt lat="24.955646" lon="121.444212"><ele>98</ele></trkpt>
+<trkpt lat="24.955488" lon="121.444320"><ele>96</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麻荖漏步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391591"><text>OpenStreetMap relation 12391591</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.129512" lon="121.347649"><name>登山口（低端）</name></wpt>
+<trk><name>麻荖漏步道</name>
+<trkseg>
+<trkpt lat="23.129512" lon="121.347649"><ele>370</ele></trkpt>
+<trkpt lat="23.130146" lon="121.347318"><ele>384</ele></trkpt>
+<trkpt lat="23.130731" lon="121.346889"><ele>394</ele></trkpt>
+<trkpt lat="23.131371" lon="121.346582"><ele>402</ele></trkpt>
+<trkpt lat="23.131737" lon="121.345965"><ele>408</ele></trkpt>
+<trkpt lat="23.131482" lon="121.345255"><ele>392</ele></trkpt>
+<trkpt lat="23.131639" lon="121.344541"><ele>404</ele></trkpt>
+<trkpt lat="23.131809" lon="121.343802"><ele>413</ele></trkpt>
+<trkpt lat="23.132075" lon="121.343223"><ele>420</ele></trkpt>
+<trkpt lat="23.131911" lon="121.342632"><ele>430</ele></trkpt>
+<trkpt lat="23.131760" lon="121.341986"><ele>450</ele></trkpt>
+<trkpt lat="23.131836" lon="121.341353"><ele>480</ele></trkpt>
+<trkpt lat="23.132083" lon="121.340726"><ele>549</ele></trkpt>
+<trkpt lat="23.132448" lon="121.340161"><ele>579</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

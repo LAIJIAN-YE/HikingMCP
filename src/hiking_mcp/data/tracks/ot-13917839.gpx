@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍崀頂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13917839"><text>OpenStreetMap relation 13917839</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.664637" lon="120.958546"><name>登山口（低端）</name></wpt>
+<trk><name>龍崀頂步道</name>
+<trkseg>
+<trkpt lat="24.659167" lon="120.948052"><ele>155</ele></trkpt>
+<trkpt lat="24.658634" lon="120.948449"><ele>157</ele></trkpt>
+<trkpt lat="24.658464" lon="120.949135"><ele>164</ele></trkpt>
+<trkpt lat="24.658611" lon="120.949901"><ele>157</ele></trkpt>
+<trkpt lat="24.658922" lon="120.950612"><ele>156</ele></trkpt>
+<trkpt lat="24.659361" lon="120.951231"><ele>159</ele></trkpt>
+<trkpt lat="24.659979" lon="120.951616"><ele>169</ele></trkpt>
+<trkpt lat="24.660578" lon="120.952048"><ele>158</ele></trkpt>
+<trkpt lat="24.661144" lon="120.952503"><ele>149</ele></trkpt>
+<trkpt lat="24.661793" lon="120.952798"><ele>148</ele></trkpt>
+<trkpt lat="24.662179" lon="120.953466"><ele>137</ele></trkpt>
+<trkpt lat="24.662597" lon="120.954110"><ele>131</ele></trkpt>
+<trkpt lat="24.663041" lon="120.954732"><ele>131</ele></trkpt>
+<trkpt lat="24.663584" lon="120.955202"><ele>140</ele></trkpt>
+<trkpt lat="24.663751" lon="120.955949"><ele>128</ele></trkpt>
+<trkpt lat="24.663585" lon="120.956716"><ele>117</ele></trkpt>
+<trkpt lat="24.663607" lon="120.957425"><ele>111</ele></trkpt>
+<trkpt lat="24.663930" lon="120.958073"><ele>96</ele></trkpt>
+<trkpt lat="24.664409" lon="120.958451"><ele>92</ele></trkpt>
+<trkpt lat="24.664637" lon="120.958546"><ele>92</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

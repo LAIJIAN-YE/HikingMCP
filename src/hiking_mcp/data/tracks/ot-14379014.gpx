@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>那羅山煤源山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14379014"><text>OpenStreetMap relation 14379014</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.688701" lon="121.239983"><name>登山口（低端）</name></wpt>
+<trk><name>那羅山煤源山登山路線</name>
+<trkseg>
+<trkpt lat="24.688701" lon="121.239983"><ele>1131</ele></trkpt>
+<trkpt lat="24.689290" lon="121.240437"><ele>1130</ele></trkpt>
+<trkpt lat="24.689781" lon="121.241013"><ele>1123</ele></trkpt>
+<trkpt lat="24.690275" lon="121.241577"><ele>1123</ele></trkpt>
+<trkpt lat="24.690807" lon="121.242100"><ele>1132</ele></trkpt>
+<trkpt lat="24.691278" lon="121.242691"><ele>1149</ele></trkpt>
+<trkpt lat="24.691671" lon="121.243340"><ele>1170</ele></trkpt>
+<trkpt lat="24.692039" lon="121.244016"><ele>1195</ele></trkpt>
+<trkpt lat="24.692440" lon="121.244662"><ele>1203</ele></trkpt>
+<trkpt lat="24.692912" lon="121.245237"><ele>1200</ele></trkpt>
+<trkpt lat="24.693598" lon="121.245454"><ele>1174</ele></trkpt>
+<trkpt lat="24.694051" lon="121.245911"><ele>1155</ele></trkpt>
+<trkpt lat="24.694460" lon="121.246518"><ele>1140</ele></trkpt>
+<trkpt lat="24.694421" lon="121.247227"><ele>1137</ele></trkpt>
+<trkpt lat="24.694703" lon="121.247806"><ele>1130</ele></trkpt>
+<trkpt lat="24.695294" lon="121.248196"><ele>1126</ele></trkpt>
+<trkpt lat="24.695968" lon="121.248433"><ele>1113</ele></trkpt>
+<trkpt lat="24.696621" lon="121.248592"><ele>1120</ele></trkpt>
+<trkpt lat="24.697294" lon="121.248569"><ele>1127</ele></trkpt>
+<trkpt lat="24.697787" lon="121.249114"><ele>1146</ele></trkpt>
+<trkpt lat="24.698399" lon="121.249526"><ele>1173</ele></trkpt>
+<trkpt lat="24.698944" lon="121.249393"><ele>1194</ele></trkpt>
+<trkpt lat="24.699624" lon="121.249577"><ele>1198</ele></trkpt>
+<trkpt lat="24.700265" lon="121.249926"><ele>1201</ele></trkpt>
+<trkpt lat="24.700918" lon="121.250232"><ele>1228</ele></trkpt>
+<trkpt lat="24.701543" lon="121.250541"><ele>1245</ele></trkpt>
+<trkpt lat="24.702250" lon="121.250473"><ele>1257</ele></trkpt>
+<trkpt lat="24.702941" lon="121.250496"><ele>1267</ele></trkpt>
+<trkpt lat="24.703087" lon="121.250523"><ele>1271</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>頭寮生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/657470727"><text>OpenStreetMap way 657470727</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.848713" lon="121.285496"><name>登山口（低端）</name></wpt>
+<trk><name>頭寮生態步道</name>
+<trkseg>
+<trkpt lat="24.842059" lon="121.291305"><ele>236</ele></trkpt>
+<trkpt lat="24.842074" lon="121.290553"><ele>225</ele></trkpt>
+<trkpt lat="24.842339" lon="121.289865"><ele>229</ele></trkpt>
+<trkpt lat="24.842332" lon="121.289074"><ele>234</ele></trkpt>
+<trkpt lat="24.842443" lon="121.288302"><ele>227</ele></trkpt>
+<trkpt lat="24.842860" lon="121.287657"><ele>224</ele></trkpt>
+<trkpt lat="24.843203" lon="121.287021"><ele>235</ele></trkpt>
+<trkpt lat="24.843781" lon="121.286562"><ele>226</ele></trkpt>
+<trkpt lat="24.844480" lon="121.286418"><ele>230</ele></trkpt>
+<trkpt lat="24.845163" lon="121.286584"><ele>228</ele></trkpt>
+<trkpt lat="24.845800" lon="121.286229"><ele>216</ele></trkpt>
+<trkpt lat="24.846451" lon="121.285929"><ele>215</ele></trkpt>
+<trkpt lat="24.847022" lon="121.285503"><ele>215</ele></trkpt>
+<trkpt lat="24.847689" lon="121.285242"><ele>225</ele></trkpt>
+<trkpt lat="24.848337" lon="121.285301"><ele>223</ele></trkpt>
+<trkpt lat="24.848713" lon="121.285496"><ele>225</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巴庫拉斯山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1144274599"><text>OpenStreetMap way 1144274599</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.799199" lon="120.998043"><name>登山口（低端）</name></wpt>
+<trk><name>巴庫拉斯山登山路線</name>
+<trkseg>
+<trkpt lat="23.799199" lon="120.998043"><ele>899</ele></trkpt>
+<trkpt lat="23.798981" lon="120.998673"><ele>904</ele></trkpt>
+<trkpt lat="23.798684" lon="120.999323"><ele>899</ele></trkpt>
+<trkpt lat="23.798436" lon="121.000018"><ele>927</ele></trkpt>
+<trkpt lat="23.798344" lon="121.000743"><ele>970</ele></trkpt>
+<trkpt lat="23.798156" lon="121.001448"><ele>997</ele></trkpt>
+<trkpt lat="23.798065" lon="121.001664"><ele>999</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

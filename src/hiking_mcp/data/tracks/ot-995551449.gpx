@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麥樹仁山六畜山縱走路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/995551449"><text>OpenStreetMap way 995551449</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.740821" lon="121.227390"><name>登山口（低端）</name></wpt>
+<trk><name>麥樹仁山六畜山縱走路徑</name>
+<trkseg>
+<trkpt lat="24.740821" lon="121.227390"><ele>794</ele></trkpt>
+<trkpt lat="24.740936" lon="121.228151"><ele>771</ele></trkpt>
+<trkpt lat="24.740948" lon="121.228912"><ele>746</ele></trkpt>
+<trkpt lat="24.741308" lon="121.229562"><ele>755</ele></trkpt>
+<trkpt lat="24.741626" lon="121.230194"><ele>780</ele></trkpt>
+<trkpt lat="24.741582" lon="121.230950"><ele>792</ele></trkpt>
+<trkpt lat="24.741560" lon="121.231731"><ele>790</ele></trkpt>
+<trkpt lat="24.741772" lon="121.232461"><ele>781</ele></trkpt>
+<trkpt lat="24.742399" lon="121.232773"><ele>788</ele></trkpt>
+<trkpt lat="24.742884" lon="121.233122"><ele>778</ele></trkpt>
+<trkpt lat="24.742602" lon="121.233818"><ele>771</ele></trkpt>
+<trkpt lat="24.742419" lon="121.234565"><ele>788</ele></trkpt>
+<trkpt lat="24.742514" lon="121.235311"><ele>812</ele></trkpt>
+<trkpt lat="24.743001" lon="121.235870"><ele>823</ele></trkpt>
+<trkpt lat="24.743291" lon="121.236536"><ele>839</ele></trkpt>
+<trkpt lat="24.743686" lon="121.237158"><ele>845</ele></trkpt>
+<trkpt lat="24.744092" lon="121.237664"><ele>837</ele></trkpt>
+<trkpt lat="24.744193" lon="121.238411"><ele>819</ele></trkpt>
+<trkpt lat="24.744427" lon="121.239125"><ele>808</ele></trkpt>
+<trkpt lat="24.744710" lon="121.239781"><ele>793</ele></trkpt>
+<trkpt lat="24.745029" lon="121.240467"><ele>793</ele></trkpt>
+<trkpt lat="24.745319" lon="121.241094"><ele>795</ele></trkpt>
+<trkpt lat="24.745624" lon="121.241792"><ele>799</ele></trkpt>
+<trkpt lat="24.745990" lon="121.242438"><ele>806</ele></trkpt>
+<trkpt lat="24.746381" lon="121.243016"><ele>812</ele></trkpt>
+<trkpt lat="24.746944" lon="121.243443"><ele>825</ele></trkpt>
+<trkpt lat="24.747646" lon="121.243452"><ele>829</ele></trkpt>
+<trkpt lat="24.747239" lon="121.243938"><ele>842</ele></trkpt>
+<trkpt lat="24.746998" lon="121.244120"><ele>845</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

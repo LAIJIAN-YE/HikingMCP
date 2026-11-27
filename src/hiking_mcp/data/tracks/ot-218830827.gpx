@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>烏日知高圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/218830827"><text>OpenStreetMap way 218830827</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.118037" lon="120.589585"><name>登山口（低端）</name></wpt>
+<trk><name>烏日知高圳步道</name>
+<trkseg>
+<trkpt lat="24.122484" lon="120.584877"><ele>56</ele></trkpt>
+<trkpt lat="24.122627" lon="120.585382"><ele>57</ele></trkpt>
+<trkpt lat="24.121978" lon="120.585657"><ele>54</ele></trkpt>
+<trkpt lat="24.121667" lon="120.586141"><ele>64</ele></trkpt>
+<trkpt lat="24.121296" lon="120.586328"><ele>58</ele></trkpt>
+<trkpt lat="24.121138" lon="120.586763"><ele>57</ele></trkpt>
+<trkpt lat="24.120434" lon="120.586793"><ele>55</ele></trkpt>
+<trkpt lat="24.120027" lon="120.587371"><ele>53</ele></trkpt>
+<trkpt lat="24.119812" lon="120.588045"><ele>51</ele></trkpt>
+<trkpt lat="24.119328" lon="120.588407"><ele>58</ele></trkpt>
+<trkpt lat="24.118715" lon="120.588733"><ele>62</ele></trkpt>
+<trkpt lat="24.118473" lon="120.589184"><ele>64</ele></trkpt>
+<trkpt lat="24.118137" lon="120.589597"><ele>55</ele></trkpt>
+<trkpt lat="24.118037" lon="120.589585"><ele>53</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

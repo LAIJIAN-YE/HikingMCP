@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>打鐵寮古道捷徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411550793"><text>OpenStreetMap way 411550793</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.847316" lon="121.309000"><name>登山口（低端）</name></wpt>
+<trk><name>打鐵寮古道捷徑</name>
+<trkseg>
+<trkpt lat="24.847316" lon="121.309000"><ele>323</ele></trkpt>
+<trkpt lat="24.847234" lon="121.309761"><ele>335</ele></trkpt>
+<trkpt lat="24.847295" lon="121.310523"><ele>351</ele></trkpt>
+<trkpt lat="24.847934" lon="121.310820"><ele>367</ele></trkpt>
+<trkpt lat="24.848545" lon="121.311210"><ele>376</ele></trkpt>
+<trkpt lat="24.849040" lon="121.311758"><ele>382</ele></trkpt>
+<trkpt lat="24.849050" lon="121.311791"><ele>383</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

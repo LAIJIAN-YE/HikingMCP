@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>太平雲梯回程步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/561007513"><text>OpenStreetMap way 561007513</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.559249" lon="120.599995"><name>登山口（低端）</name></wpt>
+<trk><name>太平雲梯回程步道</name>
+<trkseg>
+<trkpt lat="23.558050" lon="120.597417"><ele>970</ele></trkpt>
+<trkpt lat="23.558223" lon="120.597927"><ele>975</ele></trkpt>
+<trkpt lat="23.558688" lon="120.598433"><ele>950</ele></trkpt>
+<trkpt lat="23.558994" lon="120.599083"><ele>947</ele></trkpt>
+<trkpt lat="23.559204" lon="120.599833"><ele>950</ele></trkpt>
+<trkpt lat="23.559249" lon="120.599995"><ele>952</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

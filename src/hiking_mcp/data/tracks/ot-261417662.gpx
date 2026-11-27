@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>新山夢湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/261417662"><text>OpenStreetMap way 261417662</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.108887" lon="121.639870"><name>登山口（低端）</name></wpt>
+<trk><name>新山夢湖步道</name>
+<trkseg>
+<trkpt lat="25.119477" lon="121.637155"><ele>183</ele></trkpt>
+<trkpt lat="25.118781" lon="121.637252"><ele>172</ele></trkpt>
+<trkpt lat="25.118076" lon="121.637300"><ele>162</ele></trkpt>
+<trkpt lat="25.117776" lon="121.637860"><ele>155</ele></trkpt>
+<trkpt lat="25.117238" lon="121.638335"><ele>155</ele></trkpt>
+<trkpt lat="25.116620" lon="121.638067"><ele>155</ele></trkpt>
+<trkpt lat="25.116048" lon="121.637976"><ele>161</ele></trkpt>
+<trkpt lat="25.115360" lon="121.637967"><ele>169</ele></trkpt>
+<trkpt lat="25.114865" lon="121.637412"><ele>178</ele></trkpt>
+<trkpt lat="25.114399" lon="121.636937"><ele>176</ele></trkpt>
+<trkpt lat="25.114099" lon="121.637369"><ele>180</ele></trkpt>
+<trkpt lat="25.113690" lon="121.636743"><ele>159</ele></trkpt>
+<trkpt lat="25.113180" lon="121.636776"><ele>145</ele></trkpt>
+<trkpt lat="25.112632" lon="121.637220"><ele>132</ele></trkpt>
+<trkpt lat="25.112336" lon="121.637898"><ele>129</ele></trkpt>
+<trkpt lat="25.111716" lon="121.638194"><ele>121</ele></trkpt>
+<trkpt lat="25.111271" lon="121.638777"><ele>121</ele></trkpt>
+<trkpt lat="25.110566" lon="121.638764"><ele>106</ele></trkpt>
+<trkpt lat="25.109940" lon="121.638416"><ele>92</ele></trkpt>
+<trkpt lat="25.109268" lon="121.638546"><ele>77</ele></trkpt>
+<trkpt lat="25.109155" lon="121.639271"><ele>74</ele></trkpt>
+<trkpt lat="25.108887" lon="121.639870"><ele>58</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

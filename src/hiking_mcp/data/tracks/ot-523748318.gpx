@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>苕谷坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/523748318"><text>OpenStreetMap way 523748318</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.024095" lon="121.851143"><name>登山口（低端）</name></wpt>
+<trk><name>苕谷坑古道</name>
+<trkseg>
+<trkpt lat="25.024095" lon="121.851143"><ele>114</ele></trkpt>
+<trkpt lat="25.023516" lon="121.851539"><ele>124</ele></trkpt>
+<trkpt lat="25.022905" lon="121.851769"><ele>126</ele></trkpt>
+<trkpt lat="25.022869" lon="121.852555"><ele>139</ele></trkpt>
+<trkpt lat="25.022360" lon="121.853024"><ele>140</ele></trkpt>
+<trkpt lat="25.022387" lon="121.853713"><ele>157</ele></trkpt>
+<trkpt lat="25.021881" lon="121.853967"><ele>152</ele></trkpt>
+<trkpt lat="25.021297" lon="121.853503"><ele>149</ele></trkpt>
+<trkpt lat="25.020679" lon="121.853177"><ele>163</ele></trkpt>
+<trkpt lat="25.020062" lon="121.853369"><ele>168</ele></trkpt>
+<trkpt lat="25.019547" lon="121.853785"><ele>172</ele></trkpt>
+<trkpt lat="25.018973" lon="121.854193"><ele>177</ele></trkpt>
+<trkpt lat="25.018717" lon="121.854412"><ele>181</ele></trkpt>
+<trkpt lat="25.018127" lon="121.854142"><ele>175</ele></trkpt>
+<trkpt lat="25.017517" lon="121.853831"><ele>176</ele></trkpt>
+<trkpt lat="25.016837" lon="121.853641"><ele>184</ele></trkpt>
+<trkpt lat="25.016158" lon="121.853704"><ele>196</ele></trkpt>
+<trkpt lat="25.015466" lon="121.853701"><ele>202</ele></trkpt>
+<trkpt lat="25.014771" lon="121.853689"><ele>215</ele></trkpt>
+<trkpt lat="25.014078" lon="121.853834"><ele>222</ele></trkpt>
+<trkpt lat="25.013400" lon="121.854085"><ele>234</ele></trkpt>
+<trkpt lat="25.012713" lon="121.854250"><ele>248</ele></trkpt>
+<trkpt lat="25.012062" lon="121.854115"><ele>263</ele></trkpt>
+<trkpt lat="25.011391" lon="121.854401"><ele>295</ele></trkpt>
+<trkpt lat="25.010688" lon="121.854389"><ele>312</ele></trkpt>
+<trkpt lat="25.010067" lon="121.854099"><ele>327</ele></trkpt>
+<trkpt lat="25.009791" lon="121.853630"><ele>345</ele></trkpt>
+<trkpt lat="25.009142" lon="121.853467"><ele>349</ele></trkpt>
+<trkpt lat="25.008538" lon="121.853315"><ele>345</ele></trkpt>
+<trkpt lat="25.008368" lon="121.852997"><ele>346</ele></trkpt>
+<trkpt lat="25.008361" lon="121.852699"><ele>347</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

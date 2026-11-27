@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>祈福步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411215281"><text>OpenStreetMap way 411215281</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.461330" lon="120.598591"><name>登山口（低端）</name></wpt>
+<trk><name>祈福步道</name>
+<trkseg>
+<trkpt lat="23.459621" lon="120.603717"><ele>625</ele></trkpt>
+<trkpt lat="23.459180" lon="120.603245"><ele>625</ele></trkpt>
+<trkpt lat="23.458482" lon="120.603166"><ele>617</ele></trkpt>
+<trkpt lat="23.457784" lon="120.603323"><ele>603</ele></trkpt>
+<trkpt lat="23.457398" lon="120.603098"><ele>590</ele></trkpt>
+<trkpt lat="23.456911" lon="120.603091"><ele>581</ele></trkpt>
+<trkpt lat="23.456624" lon="120.603503"><ele>577</ele></trkpt>
+<trkpt lat="23.457212" lon="120.603947"><ele>585</ele></trkpt>
+<trkpt lat="23.457595" lon="120.604547"><ele>563</ele></trkpt>
+<trkpt lat="23.457099" lon="120.604447"><ele>553</ele></trkpt>
+<trkpt lat="23.456624" lon="120.603898"><ele>567</ele></trkpt>
+<trkpt lat="23.456028" lon="120.603462"><ele>547</ele></trkpt>
+<trkpt lat="23.455977" lon="120.602815"><ele>533</ele></trkpt>
+<trkpt lat="23.456375" lon="120.602218"><ele>524</ele></trkpt>
+<trkpt lat="23.457018" lon="120.602075"><ele>524</ele></trkpt>
+<trkpt lat="23.457670" lon="120.602128"><ele>522</ele></trkpt>
+<trkpt lat="23.458263" lon="120.601959"><ele>520</ele></trkpt>
+<trkpt lat="23.458600" lon="120.601535"><ele>518</ele></trkpt>
+<trkpt lat="23.458419" lon="120.600823"><ele>501</ele></trkpt>
+<trkpt lat="23.458719" lon="120.600123"><ele>486</ele></trkpt>
+<trkpt lat="23.459364" lon="120.599993"><ele>479</ele></trkpt>
+<trkpt lat="23.459892" lon="120.600478"><ele>475</ele></trkpt>
+<trkpt lat="23.460252" lon="120.600006"><ele>466</ele></trkpt>
+<trkpt lat="23.460726" lon="120.599604"><ele>469</ele></trkpt>
+<trkpt lat="23.461089" lon="120.599066"><ele>469</ele></trkpt>
+<trkpt lat="23.461330" lon="120.598591"><ele>469</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

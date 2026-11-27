@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>萬里長城步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408151553"><text>OpenStreetMap way 408151553</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.941831" lon="120.624452"><name>登山口（低端）</name></wpt>
+<trk><name>萬里長城步道</name>
+<trkseg>
+<trkpt lat="23.941831" lon="120.624452"><ele>311</ele></trkpt>
+<trkpt lat="23.941633" lon="120.625136"><ele>314</ele></trkpt>
+<trkpt lat="23.941753" lon="120.625849"><ele>322</ele></trkpt>
+<trkpt lat="23.941587" lon="120.626278"><ele>330</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.941303" lon="120.617060"><ele>174</ele></trkpt>
+<trkpt lat="23.941990" lon="120.617211"><ele>177</ele></trkpt>
+<trkpt lat="23.941736" lon="120.617929"><ele>185</ele></trkpt>
+<trkpt lat="23.941598" lon="120.618670"><ele>196</ele></trkpt>
+<trkpt lat="23.941494" lon="120.619428"><ele>210</ele></trkpt>
+<trkpt lat="23.941479" lon="120.620205"><ele>222</ele></trkpt>
+<trkpt lat="23.941415" lon="120.620988"><ele>237</ele></trkpt>
+<trkpt lat="23.941471" lon="120.621759"><ele>259</ele></trkpt>
+<trkpt lat="23.941583" lon="120.622525"><ele>276</ele></trkpt>
+<trkpt lat="23.941947" lon="120.623141"><ele>286</ele></trkpt>
+<trkpt lat="23.941942" lon="120.623893"><ele>299</ele></trkpt>
+<trkpt lat="23.941831" lon="120.624452"><ele>311</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

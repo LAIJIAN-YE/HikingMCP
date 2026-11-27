@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水漾松山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8050367"><text>OpenStreetMap relation 8050367</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.583281" lon="120.803205"><name>登山口（低端）</name></wpt>
+<trk><name>水漾松山步道</name>
+<trkseg>
+<trkpt lat="23.583281" lon="120.803205"><ele>1826</ele></trkpt>
+<trkpt lat="23.582968" lon="120.803899"><ele>1842</ele></trkpt>
+<trkpt lat="23.582427" lon="120.804417"><ele>1865</ele></trkpt>
+<trkpt lat="23.581915" lon="120.804958"><ele>1884</ele></trkpt>
+<trkpt lat="23.581584" lon="120.805653"><ele>1903</ele></trkpt>
+<trkpt lat="23.580929" lon="120.805917"><ele>1937</ele></trkpt>
+<trkpt lat="23.580519" lon="120.806540"><ele>1944</ele></trkpt>
+<trkpt lat="23.579942" lon="120.806972"><ele>1970</ele></trkpt>
+<trkpt lat="23.579627" lon="120.807668"><ele>1984</ele></trkpt>
+<trkpt lat="23.579068" lon="120.808079"><ele>1985</ele></trkpt>
+<trkpt lat="23.578701" lon="120.808720"><ele>1992</ele></trkpt>
+<trkpt lat="23.578294" lon="120.809198"><ele>1987</ele></trkpt>
+<trkpt lat="23.577776" lon="120.809407"><ele>1995</ele></trkpt>
+<trkpt lat="23.577088" lon="120.809418"><ele>1974</ele></trkpt>
+<trkpt lat="23.576749" lon="120.808863"><ele>1945</ele></trkpt>
+<trkpt lat="23.576201" lon="120.809141"><ele>1943</ele></trkpt>
+<trkpt lat="23.575754" lon="120.809336"><ele>1951</ele></trkpt>
+<trkpt lat="23.575325" lon="120.809320"><ele>1970</ele></trkpt>
+<trkpt lat="23.574653" lon="120.809265"><ele>2010</ele></trkpt>
+<trkpt lat="23.574060" lon="120.809086"><ele>2030</ele></trkpt>
+<trkpt lat="23.573404" lon="120.809036"><ele>2054</ele></trkpt>
+<trkpt lat="23.572841" lon="120.809338"><ele>2075</ele></trkpt>
+<trkpt lat="23.572896" lon="120.809953"><ele>2091</ele></trkpt>
+<trkpt lat="23.572510" lon="120.810578"><ele>2118</ele></trkpt>
+<trkpt lat="23.571881" lon="120.810909"><ele>2147</ele></trkpt>
+<trkpt lat="23.571216" lon="120.811106"><ele>2180</ele></trkpt>
+<trkpt lat="23.570802" lon="120.811732"><ele>2211</ele></trkpt>
+<trkpt lat="23.570476" lon="120.812385"><ele>2255</ele></trkpt>
+<trkpt lat="23.569963" lon="120.812896"><ele>2287</ele></trkpt>
+<trkpt lat="23.569654" lon="120.813488"><ele>2321</ele></trkpt>
+<trkpt lat="23.569323" lon="120.814057"><ele>2341</ele></trkpt>
+<trkpt lat="23.568930" lon="120.814680"><ele>2362</ele></trkpt>
+<trkpt lat="23.568558" lon="120.815289"><ele>2373</ele></trkpt>
+<trkpt lat="23.568407" lon="120.816050"><ele>2391</ele></trkpt>
+<trkpt lat="23.568242" lon="120.816787"><ele>2398</ele></trkpt>
+<trkpt lat="23.568190" lon="120.817564"><ele>2401</ele></trkpt>
+<trkpt lat="23.568140" lon="120.818313"><ele>2398</ele></trkpt>
+<trkpt lat="23.567795" lon="120.818993"><ele>2387</ele></trkpt>
+<trkpt lat="23.567149" lon="120.819288"><ele>2402</ele></trkpt>
+<trkpt lat="23.566509" lon="120.819064"><ele>2408</ele></trkpt>
+<trkpt lat="23.565842" lon="120.818907"><ele>2433</ele></trkpt>
+<trkpt lat="23.565192" lon="120.819081"><ele>2461</ele></trkpt>
+<trkpt lat="23.564507" lon="120.819285"><ele>2481</ele></trkpt>
+<trkpt lat="23.563867" lon="120.819625"><ele>2499</ele></trkpt>
+<trkpt lat="23.563239" lon="120.819931"><ele>2523</ele></trkpt>
+<trkpt lat="23.562758" lon="120.820499"><ele>2536</ele></trkpt>
+<trkpt lat="23.562456" lon="120.820758"><ele>2534</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

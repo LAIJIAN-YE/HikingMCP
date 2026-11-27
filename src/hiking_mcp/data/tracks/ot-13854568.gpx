@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>飛行傘觀光步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13854568"><text>OpenStreetMap relation 13854568</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.269986" lon="120.888703"><name>登山口（低端）</name></wpt>
+<trk><name>飛行傘觀光步道</name>
+<trkseg>
+<trkpt lat="22.269002" lon="120.885799"><ele>188</ele></trkpt>
+<trkpt lat="22.268727" lon="120.886503"><ele>187</ele></trkpt>
+<trkpt lat="22.268848" lon="120.886916"><ele>180</ele></trkpt>
+<trkpt lat="22.269510" lon="120.886822"><ele>166</ele></trkpt>
+<trkpt lat="22.269285" lon="120.887530"><ele>166</ele></trkpt>
+<trkpt lat="22.269522" lon="120.888175"><ele>141</ele></trkpt>
+<trkpt lat="22.269906" lon="120.888685"><ele>117</ele></trkpt>
+<trkpt lat="22.269986" lon="120.888703"><ele>114</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

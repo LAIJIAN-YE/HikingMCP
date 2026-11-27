@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹子山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/426515155"><text>OpenStreetMap way 426515155</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.224452" lon="121.581891"><name>登山口（低端）</name></wpt>
+<trk><name>竹子山古道</name>
+<trkseg>
+<trkpt lat="25.224452" lon="121.581891"><ele>572</ele></trkpt>
+<trkpt lat="25.224632" lon="121.581132"><ele>581</ele></trkpt>
+<trkpt lat="25.224476" lon="121.580420"><ele>585</ele></trkpt>
+<trkpt lat="25.224227" lon="121.579721"><ele>594</ele></trkpt>
+<trkpt lat="25.224420" lon="121.579090"><ele>599</ele></trkpt>
+<trkpt lat="25.224296" lon="121.578308"><ele>612</ele></trkpt>
+<trkpt lat="25.224229" lon="121.577516"><ele>629</ele></trkpt>
+<trkpt lat="25.224043" lon="121.576763"><ele>640</ele></trkpt>
+<trkpt lat="25.223517" lon="121.576221"><ele>653</ele></trkpt>
+<trkpt lat="25.222956" lon="121.575726"><ele>684</ele></trkpt>
+<trkpt lat="25.222673" lon="121.575078"><ele>714</ele></trkpt>
+<trkpt lat="25.222288" lon="121.574408"><ele>743</ele></trkpt>
+<trkpt lat="25.221893" lon="121.573745"><ele>787</ele></trkpt>
+<trkpt lat="25.221748" lon="121.573003"><ele>817</ele></trkpt>
+<trkpt lat="25.221421" lon="121.572351"><ele>836</ele></trkpt>
+<trkpt lat="25.220832" lon="121.571906"><ele>855</ele></trkpt>
+<trkpt lat="25.220250" lon="121.571553"><ele>872</ele></trkpt>
+<trkpt lat="25.219732" lon="121.571032"><ele>891</ele></trkpt>
+<trkpt lat="25.219259" lon="121.570442"><ele>929</ele></trkpt>
+<trkpt lat="25.218876" lon="121.569788"><ele>974</ele></trkpt>
+<trkpt lat="25.218746" lon="121.569086"><ele>1016</ele></trkpt>
+<trkpt lat="25.218482" lon="121.568356"><ele>1036</ele></trkpt>
+<trkpt lat="25.218463" lon="121.568259"><ele>1038</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.234956" lon="121.588193"><ele>285</ele></trkpt>
+<trkpt lat="25.234514" lon="121.587570"><ele>305</ele></trkpt>
+<trkpt lat="25.234099" lon="121.586922"><ele>326</ele></trkpt>
+<trkpt lat="25.233645" lon="121.586305"><ele>338</ele></trkpt>
+<trkpt lat="25.233158" lon="121.585722"><ele>343</ele></trkpt>
+<trkpt lat="25.232589" lon="121.585248"><ele>354</ele></trkpt>
+<trkpt lat="25.231959" lon="121.584872"><ele>380</ele></trkpt>
+<trkpt lat="25.231392" lon="121.584388"><ele>407</ele></trkpt>
+<trkpt lat="25.230755" lon="121.584022"><ele>428</ele></trkpt>
+<trkpt lat="25.230067" lon="121.583890"><ele>441</ele></trkpt>
+<trkpt lat="25.229439" lon="121.583572"><ele>457</ele></trkpt>
+<trkpt lat="25.228777" lon="121.583262"><ele>476</ele></trkpt>
+<trkpt lat="25.228097" lon="121.583017"><ele>488</ele></trkpt>
+<trkpt lat="25.227410" lon="121.583207"><ele>488</ele></trkpt>
+<trkpt lat="25.226712" lon="121.583101"><ele>502</ele></trkpt>
+<trkpt lat="25.226067" lon="121.583381"><ele>516</ele></trkpt>
+<trkpt lat="25.225376" lon="121.583223"><ele>531</ele></trkpt>
+<trkpt lat="25.224833" lon="121.582715"><ele>553</ele></trkpt>
+<trkpt lat="25.224410" lon="121.582080"><ele>571</ele></trkpt>
+<trkpt lat="25.224452" lon="121.581891"><ele>572</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

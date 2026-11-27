@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石門溪隘勇線步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1212029165"><text>OpenStreetMap way 1212029165</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.627654" lon="121.610052"><name>登山口（低端）</name></wpt>
+<trk><name>石門溪隘勇線步道</name>
+<trkseg>
+<trkpt lat="24.627654" lon="121.610052"><ele>325</ele></trkpt>
+<trkpt lat="24.627887" lon="121.609933"><ele>335</ele></trkpt>
+<trkpt lat="24.628195" lon="121.610314"><ele>343</ele></trkpt>
+<trkpt lat="24.628482" lon="121.609591"><ele>347</ele></trkpt>
+<trkpt lat="24.628751" lon="121.608864"><ele>361</ele></trkpt>
+<trkpt lat="24.628984" lon="121.608121"><ele>361</ele></trkpt>
+<trkpt lat="24.628735" lon="121.607393"><ele>358</ele></trkpt>
+<trkpt lat="24.628810" lon="121.606608"><ele>352</ele></trkpt>
+<trkpt lat="24.628987" lon="121.605905"><ele>339</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

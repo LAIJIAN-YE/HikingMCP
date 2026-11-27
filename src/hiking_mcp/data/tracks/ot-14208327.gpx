@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>林口老公崎步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14208327"><text>OpenStreetMap relation 14208327</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.072716" lon="121.395480"><name>登山口（低端）</name></wpt>
+<trk><name>林口老公崎步道</name>
+<trkseg>
+<trkpt lat="25.073452" lon="121.396880"><ele>235</ele></trkpt>
+<trkpt lat="25.073407" lon="121.396090"><ele>232</ele></trkpt>
+<trkpt lat="25.072849" lon="121.395597"><ele>207</ele></trkpt>
+<trkpt lat="25.072695" lon="121.394900"><ele>208</ele></trkpt>
+<trkpt lat="25.073178" lon="121.394376"><ele>210</ele></trkpt>
+<trkpt lat="25.073623" lon="121.393914"><ele>215</ele></trkpt>
+<trkpt lat="25.073841" lon="121.393190"><ele>215</ele></trkpt>
+<trkpt lat="25.073633" lon="121.392502"><ele>220</ele></trkpt>
+<trkpt lat="25.073346" lon="121.392012"><ele>238</ele></trkpt>
+<trkpt lat="25.073152" lon="121.392538"><ele>239</ele></trkpt>
+<trkpt lat="25.073000" lon="121.393301"><ele>239</ele></trkpt>
+<trkpt lat="25.072519" lon="121.393890"><ele>228</ele></trkpt>
+<trkpt lat="25.072143" lon="121.394543"><ele>230</ele></trkpt>
+<trkpt lat="25.071742" lon="121.395090"><ele>204</ele></trkpt>
+<trkpt lat="25.071043" lon="121.394921"><ele>194</ele></trkpt>
+<trkpt lat="25.070591" lon="121.394666"><ele>188</ele></trkpt>
+<trkpt lat="25.070270" lon="121.395228"><ele>180</ele></trkpt>
+<trkpt lat="25.070834" lon="121.395644"><ele>185</ele></trkpt>
+<trkpt lat="25.071538" lon="121.395777"><ele>195</ele></trkpt>
+<trkpt lat="25.072209" lon="121.396013"><ele>206</ele></trkpt>
+<trkpt lat="25.072716" lon="121.395480"><ele>204</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

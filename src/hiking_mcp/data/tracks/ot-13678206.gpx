@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>玉山西峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13678206"><text>OpenStreetMap relation 13678206</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.466558" lon="120.949681"><name>登山口（低端）</name></wpt>
+<trk><name>玉山西峰步道</name>
+<trkseg>
+<trkpt lat="23.466558" lon="120.949681"><ele>3403</ele></trkpt>
+<trkpt lat="23.467058" lon="120.949147"><ele>3419</ele></trkpt>
+<trkpt lat="23.466855" lon="120.948541"><ele>3419</ele></trkpt>
+<trkpt lat="23.466783" lon="120.947898"><ele>3433</ele></trkpt>
+<trkpt lat="23.466912" lon="120.947174"><ele>3451</ele></trkpt>
+<trkpt lat="23.467112" lon="120.946507"><ele>3461</ele></trkpt>
+<trkpt lat="23.467290" lon="120.945839"><ele>3451</ele></trkpt>
+<trkpt lat="23.467340" lon="120.945134"><ele>3456</ele></trkpt>
+<trkpt lat="23.467887" lon="120.944683"><ele>3454</ele></trkpt>
+<trkpt lat="23.468318" lon="120.944122"><ele>3450</ele></trkpt>
+<trkpt lat="23.468672" lon="120.943496"><ele>3447</ele></trkpt>
+<trkpt lat="23.469090" lon="120.942913"><ele>3448</ele></trkpt>
+<trkpt lat="23.469348" lon="120.942216"><ele>3436</ele></trkpt>
+<trkpt lat="23.469889" lon="120.941750"><ele>3418</ele></trkpt>
+<trkpt lat="23.470431" lon="120.941253"><ele>3419</ele></trkpt>
+<trkpt lat="23.470950" lon="120.940734"><ele>3419</ele></trkpt>
+<trkpt lat="23.471533" lon="120.940310"><ele>3418</ele></trkpt>
+<trkpt lat="23.471859" lon="120.939727"><ele>3403</ele></trkpt>
+<trkpt lat="23.472146" lon="120.939034"><ele>3401</ele></trkpt>
+<trkpt lat="23.472666" lon="120.938531"><ele>3411</ele></trkpt>
+<trkpt lat="23.472814" lon="120.937834"><ele>3416</ele></trkpt>
+<trkpt lat="23.472923" lon="120.937101"><ele>3429</ele></trkpt>
+<trkpt lat="23.472906" lon="120.936325"><ele>3444</ele></trkpt>
+<trkpt lat="23.472728" lon="120.935667"><ele>3469</ele></trkpt>
+<trkpt lat="23.472671" lon="120.934907"><ele>3508</ele></trkpt>
+<trkpt lat="23.472320" lon="120.934249"><ele>3515</ele></trkpt>
+<trkpt lat="23.471829" lon="120.933704"><ele>3507</ele></trkpt>
+<trkpt lat="23.471374" lon="120.933132"><ele>3496</ele></trkpt>
+<trkpt lat="23.471189" lon="120.932798"><ele>3482</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

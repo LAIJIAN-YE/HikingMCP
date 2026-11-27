@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石門山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12340708"><text>OpenStreetMap relation 12340708</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.109020" lon="120.761159"><name>登山口（低端）</name></wpt>
+<trk><name>石門山步道</name>
+<trkseg>
+<trkpt lat="22.112598" lon="120.756624"><ele>329</ele></trkpt>
+<trkpt lat="22.112369" lon="120.756023"><ele>326</ele></trkpt>
+<trkpt lat="22.112150" lon="120.755303"><ele>331</ele></trkpt>
+<trkpt lat="22.111587" lon="120.754895"><ele>320</ele></trkpt>
+<trkpt lat="22.110877" lon="120.754815"><ele>280</ele></trkpt>
+<trkpt lat="22.110193" lon="120.754818"><ele>261</ele></trkpt>
+<trkpt lat="22.110419" lon="120.755342"><ele>261</ele></trkpt>
+<trkpt lat="22.111028" lon="120.755537"><ele>266</ele></trkpt>
+<trkpt lat="22.111230" lon="120.756248"><ele>254</ele></trkpt>
+<trkpt lat="22.110704" lon="120.756465"><ele>232</ele></trkpt>
+<trkpt lat="22.110341" lon="120.756005"><ele>237</ele></trkpt>
+<trkpt lat="22.109888" lon="120.756597"><ele>221</ele></trkpt>
+<trkpt lat="22.109260" lon="120.756603"><ele>206</ele></trkpt>
+<trkpt lat="22.108847" lon="120.756864"><ele>191</ele></trkpt>
+<trkpt lat="22.109218" lon="120.757186"><ele>189</ele></trkpt>
+<trkpt lat="22.109087" lon="120.757892"><ele>170</ele></trkpt>
+<trkpt lat="22.109416" lon="120.758539"><ele>155</ele></trkpt>
+<trkpt lat="22.108892" lon="120.758070"><ele>157</ele></trkpt>
+<trkpt lat="22.108549" lon="120.758533"><ele>139</ele></trkpt>
+<trkpt lat="22.108246" lon="120.759166"><ele>120</ele></trkpt>
+<trkpt lat="22.107877" lon="120.759820"><ele>116</ele></trkpt>
+<trkpt lat="22.107363" lon="120.760331"><ele>113</ele></trkpt>
+<trkpt lat="22.107424" lon="120.760538"><ele>103</ele></trkpt>
+<trkpt lat="22.108106" lon="120.760439"><ele>88</ele></trkpt>
+<trkpt lat="22.108572" lon="120.760010"><ele>88</ele></trkpt>
+<trkpt lat="22.108782" lon="120.760723"><ele>80</ele></trkpt>
+<trkpt lat="22.109020" lon="120.761159"><ele>69</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

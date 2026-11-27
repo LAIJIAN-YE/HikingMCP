@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樂山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/259857722"><text>OpenStreetMap way 259857722</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.625130" lon="120.799898"><name>登山口（低端）</name></wpt>
+<trk><name>樂山步道</name>
+<trkseg>
+<trkpt lat="23.625130" lon="120.799898"><ele>1699</ele></trkpt>
+<trkpt lat="23.624457" lon="120.800130"><ele>1709</ele></trkpt>
+<trkpt lat="23.623871" lon="120.800460"><ele>1701</ele></trkpt>
+<trkpt lat="23.623441" lon="120.801086"><ele>1701</ele></trkpt>
+<trkpt lat="23.623390" lon="120.801700"><ele>1715</ele></trkpt>
+<trkpt lat="23.622873" lon="120.801930"><ele>1708</ele></trkpt>
+<trkpt lat="23.622227" lon="120.801818"><ele>1715</ele></trkpt>
+<trkpt lat="23.621512" lon="120.801818"><ele>1728</ele></trkpt>
+<trkpt lat="23.620806" lon="120.801731"><ele>1716</ele></trkpt>
+<trkpt lat="23.620265" lon="120.802242"><ele>1711</ele></trkpt>
+<trkpt lat="23.620069" lon="120.802510"><ele>1710</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.627343" lon="120.798558"><ele>1680</ele></trkpt>
+<trkpt lat="23.627083" lon="120.799254"><ele>1712</ele></trkpt>
+<trkpt lat="23.626440" lon="120.799600"><ele>1703</ele></trkpt>
+<trkpt lat="23.625900" lon="120.800059"><ele>1705</ele></trkpt>
+<trkpt lat="23.625242" lon="120.799910"><ele>1704</ele></trkpt>
+<trkpt lat="23.625222" lon="120.799909"><ele>1703</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>朝陽國家步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/6124645"><text>OpenStreetMap relation 6124645</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.460444" lon="121.815097"><name>登山口（低端）</name></wpt>
+<trk><name>朝陽國家步道</name>
+<trkseg>
+<trkpt lat="24.456052" lon="121.817457"><ele>190</ele></trkpt>
+<trkpt lat="24.455601" lon="121.816879"><ele>185</ele></trkpt>
+<trkpt lat="24.455088" lon="121.816422"><ele>169</ele></trkpt>
+<trkpt lat="24.455091" lon="121.815775"><ele>157</ele></trkpt>
+<trkpt lat="24.455171" lon="121.815140"><ele>150</ele></trkpt>
+<trkpt lat="24.454946" lon="121.814450"><ele>134</ele></trkpt>
+<trkpt lat="24.454809" lon="121.813792"><ele>124</ele></trkpt>
+<trkpt lat="24.454896" lon="121.813071"><ele>124</ele></trkpt>
+<trkpt lat="24.454774" lon="121.812345"><ele>140</ele></trkpt>
+<trkpt lat="24.454566" lon="121.811629"><ele>143</ele></trkpt>
+<trkpt lat="24.454856" lon="121.810981"><ele>151</ele></trkpt>
+<trkpt lat="24.455320" lon="121.810602"><ele>140</ele></trkpt>
+<trkpt lat="24.455921" lon="121.810668"><ele>127</ele></trkpt>
+<trkpt lat="24.456318" lon="121.810311"><ele>121</ele></trkpt>
+<trkpt lat="24.456852" lon="121.809979"><ele>111</ele></trkpt>
+<trkpt lat="24.457305" lon="121.809601"><ele>98</ele></trkpt>
+<trkpt lat="24.457841" lon="121.809283"><ele>73</ele></trkpt>
+<trkpt lat="24.458453" lon="121.809210"><ele>53</ele></trkpt>
+<trkpt lat="24.458967" lon="121.809412"><ele>25</ele></trkpt>
+<trkpt lat="24.459145" lon="121.809764"><ele>17</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.456062" lon="121.818286"><ele>186</ele></trkpt>
+<trkpt lat="24.456059" lon="121.817503"><ele>190</ele></trkpt>
+<trkpt lat="24.456070" lon="121.818201"><ele>187</ele></trkpt>
+<trkpt lat="24.456128" lon="121.818786"><ele>183</ele></trkpt>
+<trkpt lat="24.456658" lon="121.818686"><ele>172</ele></trkpt>
+<trkpt lat="24.457184" lon="121.818844"><ele>155</ele></trkpt>
+<trkpt lat="24.457811" lon="121.818619"><ele>144</ele></trkpt>
+<trkpt lat="24.458525" lon="121.818625"><ele>125</ele></trkpt>
+<trkpt lat="24.459218" lon="121.818765"><ele>103</ele></trkpt>
+<trkpt lat="24.459831" lon="121.818790"><ele>70</ele></trkpt>
+<trkpt lat="24.460509" lon="121.818975"><ele>40</ele></trkpt>
+<trkpt lat="24.461120" lon="121.818901"><ele>15</ele></trkpt>
+<trkpt lat="24.461191" lon="121.819264"><ele>12</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.460444" lon="121.815097"><ele>23</ele></trkpt>
+<trkpt lat="24.459967" lon="121.814949"><ele>40</ele></trkpt>
+<trkpt lat="24.459340" lon="121.814777"><ele>66</ele></trkpt>
+<trkpt lat="24.458859" lon="121.814229"><ele>66</ele></trkpt>
+<trkpt lat="24.458698" lon="121.814792"><ele>93</ele></trkpt>
+<trkpt lat="24.458623" lon="121.815563"><ele>113</ele></trkpt>
+<trkpt lat="24.458010" lon="121.815929"><ele>131</ele></trkpt>
+<trkpt lat="24.457433" lon="121.816364"><ele>149</ele></trkpt>
+<trkpt lat="24.456929" lon="121.816894"><ele>168</ele></trkpt>
+<trkpt lat="24.456384" lon="121.817292"><ele>185</ele></trkpt>
+<trkpt lat="24.456052" lon="121.817457"><ele>190</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.460577" lon="121.815087"><ele>21</ele></trkpt>
+<trkpt lat="24.460444" lon="121.815097"><ele>23</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

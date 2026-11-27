@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>撼龍步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16050524"><text>OpenStreetMap relation 16050524</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.909916" lon="120.670108"><name>登山口（低端）</name></wpt>
+<trk><name>撼龍步道</name>
+<trkseg>
+<trkpt lat="23.909916" lon="120.670108"><ele>156</ele></trkpt>
+<trkpt lat="23.909299" lon="120.669971"><ele>160</ele></trkpt>
+<trkpt lat="23.908878" lon="120.669543"><ele>167</ele></trkpt>
+<trkpt lat="23.908418" lon="120.669017"><ele>170</ele></trkpt>
+<trkpt lat="23.908017" lon="120.668471"><ele>174</ele></trkpt>
+<trkpt lat="23.907688" lon="120.667797"><ele>179</ele></trkpt>
+<trkpt lat="23.907591" lon="120.667049"><ele>192</ele></trkpt>
+<trkpt lat="23.907130" lon="120.666485"><ele>196</ele></trkpt>
+<trkpt lat="23.906871" lon="120.665841"><ele>198</ele></trkpt>
+<trkpt lat="23.906698" lon="120.665094"><ele>205</ele></trkpt>
+<trkpt lat="23.906882" lon="120.664710"><ele>212</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

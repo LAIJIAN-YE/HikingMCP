@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>那羅山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14379015"><text>OpenStreetMap relation 14379015</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.681370" lon="121.243929"><name>登山口（低端）</name></wpt>
+<trk><name>那羅山登山路線</name>
+<trkseg>
+<trkpt lat="24.681370" lon="121.243929"><ele>660</ele></trkpt>
+<trkpt lat="24.682074" lon="121.243911"><ele>689</ele></trkpt>
+<trkpt lat="24.682751" lon="121.243922"><ele>728</ele></trkpt>
+<trkpt lat="24.683389" lon="121.243596"><ele>760</ele></trkpt>
+<trkpt lat="24.684001" lon="121.243180"><ele>786</ele></trkpt>
+<trkpt lat="24.684469" lon="121.242632"><ele>828</ele></trkpt>
+<trkpt lat="24.685173" lon="121.242526"><ele>880</ele></trkpt>
+<trkpt lat="24.685717" lon="121.242413"><ele>908</ele></trkpt>
+<trkpt lat="24.686278" lon="121.242134"><ele>951</ele></trkpt>
+<trkpt lat="24.686929" lon="121.241828"><ele>995</ele></trkpt>
+<trkpt lat="24.687056" lon="121.241106"><ele>1040</ele></trkpt>
+<trkpt lat="24.687552" lon="121.240676"><ele>1072</ele></trkpt>
+<trkpt lat="24.688216" lon="121.240424"><ele>1096</ele></trkpt>
+<trkpt lat="24.688701" lon="121.239983"><ele>1131</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

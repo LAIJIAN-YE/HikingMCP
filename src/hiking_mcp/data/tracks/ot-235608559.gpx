@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大坪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/235608559"><text>OpenStreetMap way 235608559</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.185925" lon="121.614110"><name>登山口（低端）</name></wpt>
+<trk><name>大坪古道</name>
+<trkseg>
+<trkpt lat="25.175796" lon="121.621341"><ele>435</ele></trkpt>
+<trkpt lat="25.175553" lon="121.621981"><ele>437</ele></trkpt>
+<trkpt lat="25.176028" lon="121.622258"><ele>443</ele></trkpt>
+<trkpt lat="25.176711" lon="121.622424"><ele>452</ele></trkpt>
+<trkpt lat="25.177312" lon="121.622614"><ele>459</ele></trkpt>
+<trkpt lat="25.177978" lon="121.622840"><ele>468</ele></trkpt>
+<trkpt lat="25.178320" lon="121.622275"><ele>464</ele></trkpt>
+<trkpt lat="25.178501" lon="121.621530"><ele>459</ele></trkpt>
+<trkpt lat="25.179056" lon="121.621131"><ele>461</ele></trkpt>
+<trkpt lat="25.179155" lon="121.620362"><ele>461</ele></trkpt>
+<trkpt lat="25.178969" lon="121.619659"><ele>460</ele></trkpt>
+<trkpt lat="25.179484" lon="121.619121"><ele>467</ele></trkpt>
+<trkpt lat="25.179921" lon="121.618494"><ele>473</ele></trkpt>
+<trkpt lat="25.180455" lon="121.617976"><ele>479</ele></trkpt>
+<trkpt lat="25.180952" lon="121.617411"><ele>493</ele></trkpt>
+<trkpt lat="25.181493" lon="121.616955"><ele>510</ele></trkpt>
+<trkpt lat="25.182005" lon="121.616480"><ele>528</ele></trkpt>
+<trkpt lat="25.182210" lon="121.615842"><ele>532</ele></trkpt>
+<trkpt lat="25.182691" lon="121.615419"><ele>525</ele></trkpt>
+<trkpt lat="25.183391" lon="121.615497"><ele>510</ele></trkpt>
+<trkpt lat="25.184058" lon="121.615394"><ele>495</ele></trkpt>
+<trkpt lat="25.184592" lon="121.614921"><ele>484</ele></trkpt>
+<trkpt lat="25.185196" lon="121.614585"><ele>455</ele></trkpt>
+<trkpt lat="25.185718" lon="121.614063"><ele>433</ele></trkpt>
+<trkpt lat="25.185925" lon="121.614110"><ele>430</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

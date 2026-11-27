@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>土地公嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/417773716"><text>OpenStreetMap way 417773716</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.238590" lon="121.580896"><name>登山口（低端）</name></wpt>
+<trk><name>土地公嶺古道</name>
+<trkseg>
+<trkpt lat="25.245458" lon="121.569285"><ele>294</ele></trkpt>
+<trkpt lat="25.245199" lon="121.569952"><ele>313</ele></trkpt>
+<trkpt lat="25.244597" lon="121.570326"><ele>327</ele></trkpt>
+<trkpt lat="25.244046" lon="121.570823"><ele>345</ele></trkpt>
+<trkpt lat="25.243470" lon="121.571285"><ele>366</ele></trkpt>
+<trkpt lat="25.242856" lon="121.571635"><ele>391</ele></trkpt>
+<trkpt lat="25.242674" lon="121.572342"><ele>408</ele></trkpt>
+<trkpt lat="25.242621" lon="121.573070"><ele>426</ele></trkpt>
+<trkpt lat="25.242716" lon="121.573808"><ele>432</ele></trkpt>
+<trkpt lat="25.242350" lon="121.574490"><ele>412</ele></trkpt>
+<trkpt lat="25.242215" lon="121.575253"><ele>388</ele></trkpt>
+<trkpt lat="25.242000" lon="121.575965"><ele>362</ele></trkpt>
+<trkpt lat="25.241877" lon="121.576690"><ele>342</ele></trkpt>
+<trkpt lat="25.241496" lon="121.577308"><ele>327</ele></trkpt>
+<trkpt lat="25.241092" lon="121.577962"><ele>322</ele></trkpt>
+<trkpt lat="25.241186" lon="121.578748"><ele>316</ele></trkpt>
+<trkpt lat="25.240919" lon="121.579453"><ele>303</ele></trkpt>
+<trkpt lat="25.240406" lon="121.579710"><ele>295</ele></trkpt>
+<trkpt lat="25.239837" lon="121.579271"><ele>297</ele></trkpt>
+<trkpt lat="25.239360" lon="121.579607"><ele>284</ele></trkpt>
+<trkpt lat="25.239086" lon="121.580333"><ele>267</ele></trkpt>
+<trkpt lat="25.238776" lon="121.580585"><ele>260</ele></trkpt>
+<trkpt lat="25.238590" lon="121.580896"><ele>253</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

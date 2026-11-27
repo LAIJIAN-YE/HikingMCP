@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>富士古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/223053024"><text>OpenStreetMap way 223053024</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.164150" lon="121.598348"><name>登山口（低端）</name></wpt>
+<trk><name>富士古道</name>
+<trkseg>
+<trkpt lat="25.164150" lon="121.598348"><ele>772</ele></trkpt>
+<trkpt lat="25.164302" lon="121.597692"><ele>786</ele></trkpt>
+<trkpt lat="25.164655" lon="121.597187"><ele>795</ele></trkpt>
+<trkpt lat="25.165146" lon="121.596679"><ele>803</ele></trkpt>
+<trkpt lat="25.164894" lon="121.595988"><ele>800</ele></trkpt>
+<trkpt lat="25.165254" lon="121.595412"><ele>800</ele></trkpt>
+<trkpt lat="25.165210" lon="121.594630"><ele>784</ele></trkpt>
+<trkpt lat="25.165092" lon="121.594282"><ele>781</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

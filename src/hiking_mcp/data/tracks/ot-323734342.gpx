@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蓮花寺環山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/323734342"><text>OpenStreetMap way 323734342</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.873308" lon="120.959767"><name>登山口（低端）</name></wpt>
+<trk><name>蓮花寺環山步道</name>
+<trkseg>
+<trkpt lat="24.876388" lon="120.961181"><ele>61</ele></trkpt>
+<trkpt lat="24.875906" lon="120.960630"><ele>44</ele></trkpt>
+<trkpt lat="24.875462" lon="120.960116"><ele>39</ele></trkpt>
+<trkpt lat="24.874899" lon="120.959641"><ele>33</ele></trkpt>
+<trkpt lat="24.874292" lon="120.959317"><ele>27</ele></trkpt>
+<trkpt lat="24.873612" lon="120.959551"><ele>22</ele></trkpt>
+<trkpt lat="24.873308" lon="120.959767"><ele>17</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

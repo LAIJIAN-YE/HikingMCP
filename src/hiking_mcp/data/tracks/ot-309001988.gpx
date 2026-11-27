@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泉源步道(媽祖窟步道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/309001988"><text>OpenStreetMap way 309001988</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.145540" lon="121.530039"><name>登山口（低端）</name></wpt>
+<trk><name>泉源步道(媽祖窟步道)</name>
+<trkseg>
+<trkpt lat="25.145540" lon="121.530039"><ele>207</ele></trkpt>
+<trkpt lat="25.145997" lon="121.530442"><ele>212</ele></trkpt>
+<trkpt lat="25.146241" lon="121.531082"><ele>220</ele></trkpt>
+<trkpt lat="25.146737" lon="121.531603"><ele>239</ele></trkpt>
+<trkpt lat="25.147310" lon="121.531982"><ele>241</ele></trkpt>
+<trkpt lat="25.147133" lon="121.531790"><ele>238</ele></trkpt>
+<trkpt lat="25.146514" lon="121.531384"><ele>231</ele></trkpt>
+<trkpt lat="25.146972" lon="121.531655"><ele>236</ele></trkpt>
+<trkpt lat="25.147604" lon="121.532020"><ele>241</ele></trkpt>
+<trkpt lat="25.148234" lon="121.532097"><ele>244</ele></trkpt>
+<trkpt lat="25.148606" lon="121.532681"><ele>253</ele></trkpt>
+<trkpt lat="25.148616" lon="121.532730"><ele>254</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>山仔頂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10553457"><text>OpenStreetMap relation 10553457</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.186212" lon="121.492460"><name>登山口（低端）</name></wpt>
+<trk><name>山仔頂步道</name>
+<trkseg>
+<trkpt lat="25.186212" lon="121.492460"><ele>288</ele></trkpt>
+<trkpt lat="25.185637" lon="121.492902"><ele>316</ele></trkpt>
+<trkpt lat="25.185059" lon="121.493346"><ele>351</ele></trkpt>
+<trkpt lat="25.184449" lon="121.493740"><ele>403</ele></trkpt>
+<trkpt lat="25.184259" lon="121.494398"><ele>448</ele></trkpt>
+<trkpt lat="25.184422" lon="121.495091"><ele>455</ele></trkpt>
+<trkpt lat="25.183791" lon="121.495125"><ele>503</ele></trkpt>
+<trkpt lat="25.183120" lon="121.495124"><ele>550</ele></trkpt>
+<trkpt lat="25.182604" lon="121.495627"><ele>581</ele></trkpt>
+<trkpt lat="25.182021" lon="121.496069"><ele>596</ele></trkpt>
+<trkpt lat="25.181422" lon="121.496323"><ele>614</ele></trkpt>
+<trkpt lat="25.180812" lon="121.496675"><ele>633</ele></trkpt>
+<trkpt lat="25.180130" lon="121.496857"><ele>650</ele></trkpt>
+<trkpt lat="25.179577" lon="121.497245"><ele>670</ele></trkpt>
+<trkpt lat="25.178982" lon="121.497668"><ele>694</ele></trkpt>
+<trkpt lat="25.178406" lon="121.497990"><ele>712</ele></trkpt>
+<trkpt lat="25.178029" lon="121.498668"><ele>736</ele></trkpt>
+<trkpt lat="25.177653" lon="121.499317"><ele>764</ele></trkpt>
+<trkpt lat="25.177249" lon="121.499946"><ele>782</ele></trkpt>
+<trkpt lat="25.176711" lon="121.500384"><ele>785</ele></trkpt>
+<trkpt lat="25.176199" lon="121.500811"><ele>792</ele></trkpt>
+<trkpt lat="25.175531" lon="121.500620"><ele>823</ele></trkpt>
+<trkpt lat="25.175120" lon="121.499987"><ele>846</ele></trkpt>
+<trkpt lat="25.174632" lon="121.499475"><ele>867</ele></trkpt>
+<trkpt lat="25.174053" lon="121.499912"><ele>864</ele></trkpt>
+<trkpt lat="25.173401" lon="121.500179"><ele>843</ele></trkpt>
+<trkpt lat="25.173178" lon="121.500165"><ele>837</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>湖桶古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1527887739"><text>OpenStreetMap way 1527887739</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.930082" lon="121.761544"><name>登山口（低端）</name></wpt>
+<trk><name>湖桶古道</name>
+<trkseg>
+<trkpt lat="24.930082" lon="121.761544"><ele>662</ele></trkpt>
+<trkpt lat="24.930116" lon="121.762283"><ele>682</ele></trkpt>
+<trkpt lat="24.930076" lon="121.763041"><ele>699</ele></trkpt>
+<trkpt lat="24.929740" lon="121.763736"><ele>710</ele></trkpt>
+<trkpt lat="24.929336" lon="121.764374"><ele>733</ele></trkpt>
+<trkpt lat="24.929282" lon="121.765127"><ele>757</ele></trkpt>
+<trkpt lat="24.929241" lon="121.765915"><ele>773</ele></trkpt>
+<trkpt lat="24.929035" lon="121.766645"><ele>795</ele></trkpt>
+<trkpt lat="24.928531" lon="121.767165"><ele>806</ele></trkpt>
+<trkpt lat="24.928247" lon="121.767867"><ele>817</ele></trkpt>
+<trkpt lat="24.927805" lon="121.768482"><ele>827</ele></trkpt>
+<trkpt lat="24.927737" lon="121.769235"><ele>858</ele></trkpt>
+<trkpt lat="24.927941" lon="121.769641"><ele>863</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

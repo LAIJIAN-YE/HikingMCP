@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>福人登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/422786018"><text>OpenStreetMap way 422786018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.889946" lon="121.153174"><name>登山口（低端）</name></wpt>
+<trk><name>福人登山步道</name>
+<trkseg>
+<trkpt lat="24.889946" lon="121.153174"><ele>317</ele></trkpt>
+<trkpt lat="24.890643" lon="121.153333"><ele>315</ele></trkpt>
+<trkpt lat="24.891149" lon="121.153823"><ele>308</ele></trkpt>
+<trkpt lat="24.891856" lon="121.153684"><ele>300</ele></trkpt>
+<trkpt lat="24.892568" lon="121.153570"><ele>290</ele></trkpt>
+<trkpt lat="24.893284" lon="121.153555"><ele>283</ele></trkpt>
+<trkpt lat="24.893921" lon="121.153206"><ele>275</ele></trkpt>
+<trkpt lat="24.894541" lon="121.152864"><ele>261</ele></trkpt>
+<trkpt lat="24.895139" lon="121.152515"><ele>248</ele></trkpt>
+<trkpt lat="24.895538" lon="121.152744"><ele>239</ele></trkpt>
+<trkpt lat="24.895341" lon="121.153362"><ele>228</ele></trkpt>
+<trkpt lat="24.894729" lon="121.153779"><ele>235</ele></trkpt>
+<trkpt lat="24.894271" lon="121.154373"><ele>231</ele></trkpt>
+<trkpt lat="24.893651" lon="121.154711"><ele>230</ele></trkpt>
+<trkpt lat="24.893021" lon="121.155067"><ele>231</ele></trkpt>
+<trkpt lat="24.892468" lon="121.154897"><ele>241</ele></trkpt>
+<trkpt lat="24.891884" lon="121.154860"><ele>251</ele></trkpt>
+<trkpt lat="24.891508" lon="121.155306"><ele>248</ele></trkpt>
+<trkpt lat="24.891460" lon="121.155758"><ele>243</ele></trkpt>
+<trkpt lat="24.891202" lon="121.155017"><ele>262</ele></trkpt>
+<trkpt lat="24.890573" lon="121.154878"><ele>276</ele></trkpt>
+<trkpt lat="24.890678" lon="121.155558"><ele>256</ele></trkpt>
+<trkpt lat="24.890295" lon="121.155207"><ele>271</ele></trkpt>
+<trkpt lat="24.889645" lon="121.154962"><ele>284</ele></trkpt>
+<trkpt lat="24.888984" lon="121.155061"><ele>299</ele></trkpt>
+<trkpt lat="24.888516" lon="121.155661"><ele>300</ele></trkpt>
+<trkpt lat="24.888103" lon="121.156310"><ele>276</ele></trkpt>
+<trkpt lat="24.887750" lon="121.156761"><ele>279</ele></trkpt>
+<trkpt lat="24.887417" lon="121.157106"><ele>281</ele></trkpt>
+<trkpt lat="24.887096" lon="121.157569"><ele>279</ele></trkpt>
+<trkpt lat="24.886474" lon="121.157794"><ele>280</ele></trkpt>
+<trkpt lat="24.886167" lon="121.158045"><ele>278</ele></trkpt>
+<trkpt lat="24.885554" lon="121.158120"><ele>285</ele></trkpt>
+<trkpt lat="24.885370" lon="121.157570"><ele>298</ele></trkpt>
+<trkpt lat="24.884721" lon="121.157469"><ele>297</ele></trkpt>
+<trkpt lat="24.884169" lon="121.157885"><ele>286</ele></trkpt>
+<trkpt lat="24.883802" lon="121.157356"><ele>303</ele></trkpt>
+<trkpt lat="24.884209" lon="121.156801"><ele>313</ele></trkpt>
+<trkpt lat="24.884852" lon="121.156450"><ele>326</ele></trkpt>
+<trkpt lat="24.885543" lon="121.156322"><ele>330</ele></trkpt>
+<trkpt lat="24.886209" lon="121.156061"><ele>339</ele></trkpt>
+<trkpt lat="24.886873" lon="121.155811"><ele>326</ele></trkpt>
+<trkpt lat="24.887497" lon="121.155514"><ele>330</ele></trkpt>
+<trkpt lat="24.888152" lon="121.155285"><ele>317</ele></trkpt>
+<trkpt lat="24.888593" lon="121.154857"><ele>318</ele></trkpt>
+<trkpt lat="24.888518" lon="121.154263"><ele>327</ele></trkpt>
+<trkpt lat="24.888457" lon="121.154189"><ele>328</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

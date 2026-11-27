@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北萬大山~武令山主峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409782221"><text>OpenStreetMap way 409782221</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.976607" lon="121.165693"><name>登山口（低端）</name></wpt>
+<trk><name>北萬大山~武令山主峰步道</name>
+<trkseg>
+<trkpt lat="23.992446" lon="121.173337"><ele>2254</ele></trkpt>
+<trkpt lat="23.991823" lon="121.173412"><ele>2229</ele></trkpt>
+<trkpt lat="23.991160" lon="121.173168"><ele>2203</ele></trkpt>
+<trkpt lat="23.990451" lon="121.173102"><ele>2178</ele></trkpt>
+<trkpt lat="23.989805" lon="121.172792"><ele>2166</ele></trkpt>
+<trkpt lat="23.989430" lon="121.172125"><ele>2174</ele></trkpt>
+<trkpt lat="23.988778" lon="121.171837"><ele>2160</ele></trkpt>
+<trkpt lat="23.988062" lon="121.171821"><ele>2140</ele></trkpt>
+<trkpt lat="23.987356" lon="121.171677"><ele>2114</ele></trkpt>
+<trkpt lat="23.986643" lon="121.171575"><ele>2085</ele></trkpt>
+<trkpt lat="23.986030" lon="121.171171"><ele>2088</ele></trkpt>
+<trkpt lat="23.985457" lon="121.170703"><ele>2088</ele></trkpt>
+<trkpt lat="23.984940" lon="121.170155"><ele>2089</ele></trkpt>
+<trkpt lat="23.984321" lon="121.169756"><ele>2096</ele></trkpt>
+<trkpt lat="23.983696" lon="121.169365"><ele>2109</ele></trkpt>
+<trkpt lat="23.983043" lon="121.169037"><ele>2134</ele></trkpt>
+<trkpt lat="23.982416" lon="121.168672"><ele>2163</ele></trkpt>
+<trkpt lat="23.981878" lon="121.168163"><ele>2170</ele></trkpt>
+<trkpt lat="23.981470" lon="121.167521"><ele>2166</ele></trkpt>
+<trkpt lat="23.980923" lon="121.167014"><ele>2160</ele></trkpt>
+<trkpt lat="23.980263" lon="121.166720"><ele>2156</ele></trkpt>
+<trkpt lat="23.979585" lon="121.166462"><ele>2141</ele></trkpt>
+<trkpt lat="23.978890" lon="121.166289"><ele>2130</ele></trkpt>
+<trkpt lat="23.978174" lon="121.166209"><ele>2124</ele></trkpt>
+<trkpt lat="23.977474" lon="121.166034"><ele>2105</ele></trkpt>
+<trkpt lat="23.976795" lon="121.165772"><ele>2090</ele></trkpt>
+<trkpt lat="23.976607" lon="121.165693"><ele>2087</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

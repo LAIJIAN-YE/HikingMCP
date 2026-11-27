@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>林美石磐步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10172047"><text>OpenStreetMap relation 10172047</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.827182" lon="121.733610"><name>登山口（低端）</name></wpt>
+<trk><name>林美石磐步道</name>
+<trkseg>
+<trkpt lat="24.827182" lon="121.733610"><ele>264</ele></trkpt>
+<trkpt lat="24.827648" lon="121.733026"><ele>266</ele></trkpt>
+<trkpt lat="24.828146" lon="121.732586"><ele>252</ele></trkpt>
+<trkpt lat="24.827953" lon="121.731871"><ele>267</ele></trkpt>
+<trkpt lat="24.828038" lon="121.731207"><ele>265</ele></trkpt>
+<trkpt lat="24.828292" lon="121.730540"><ele>268</ele></trkpt>
+<trkpt lat="24.828368" lon="121.729786"><ele>275</ele></trkpt>
+<trkpt lat="24.828100" lon="121.729282"><ele>280</ele></trkpt>
+<trkpt lat="24.828225" lon="121.728521"><ele>294</ele></trkpt>
+<trkpt lat="24.827793" lon="121.728271"><ele>302</ele></trkpt>
+<trkpt lat="24.827135" lon="121.728305"><ele>310</ele></trkpt>
+<trkpt lat="24.826724" lon="121.728082"><ele>318</ele></trkpt>
+<trkpt lat="24.827189" lon="121.728551"><ele>315</ele></trkpt>
+<trkpt lat="24.827884" lon="121.728400"><ele>298</ele></trkpt>
+<trkpt lat="24.827712" lon="121.729120"><ele>301</ele></trkpt>
+<trkpt lat="24.827650" lon="121.729773"><ele>306</ele></trkpt>
+<trkpt lat="24.827863" lon="121.730279"><ele>295</ele></trkpt>
+<trkpt lat="24.827884" lon="121.731048"><ele>281</ele></trkpt>
+<trkpt lat="24.827585" lon="121.731661"><ele>300</ele></trkpt>
+<trkpt lat="24.827931" lon="121.732341"><ele>268</ele></trkpt>
+<trkpt lat="24.827466" lon="121.732810"><ele>273</ele></trkpt>
+<trkpt lat="24.827113" lon="121.733274"><ele>265</ele></trkpt>
+<trkpt lat="24.827182" lon="121.733610"><ele>264</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

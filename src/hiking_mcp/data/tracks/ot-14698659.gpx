@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石門北峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14698659"><text>OpenStreetMap relation 14698659</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.153758" lon="121.282983"><name>登山口（低端）</name></wpt>
+<trk><name>石門北峰步道</name>
+<trkseg>
+<trkpt lat="24.153758" lon="121.282983"><ele>3187</ele></trkpt>
+<trkpt lat="24.154248" lon="121.282593"><ele>3201</ele></trkpt>
+<trkpt lat="24.154764" lon="121.282080"><ele>3217</ele></trkpt>
+<trkpt lat="24.155175" lon="121.281476"><ele>3252</ele></trkpt>
+<trkpt lat="24.155749" lon="121.281153"><ele>3266</ele></trkpt>
+<trkpt lat="24.156368" lon="121.280842"><ele>3273</ele></trkpt>
+<trkpt lat="24.157028" lon="121.280595"><ele>3269</ele></trkpt>
+<trkpt lat="24.157655" lon="121.280299"><ele>3271</ele></trkpt>
+<trkpt lat="24.157860" lon="121.279745"><ele>3271</ele></trkpt>
+<trkpt lat="24.157340" lon="121.279729"><ele>3273</ele></trkpt>
+<trkpt lat="24.156846" lon="121.280244"><ele>3270</ele></trkpt>
+<trkpt lat="24.156590" lon="121.280742"><ele>3274</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

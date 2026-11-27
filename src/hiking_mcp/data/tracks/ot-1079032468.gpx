@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>森林知性步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1079032468"><text>OpenStreetMap way 1079032468</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.827422" lon="121.409950"><name>登山口（低端）</name></wpt>
+<trk><name>森林知性步道</name>
+<trkseg>
+<trkpt lat="24.827422" lon="121.409950"><ele>919</ele></trkpt>
+<trkpt lat="24.826883" lon="121.410406"><ele>933</ele></trkpt>
+<trkpt lat="24.826721" lon="121.411135"><ele>961</ele></trkpt>
+<trkpt lat="24.826091" lon="121.411434"><ele>967</ele></trkpt>
+<trkpt lat="24.825500" lon="121.410982"><ele>969</ele></trkpt>
+<trkpt lat="24.824962" lon="121.410492"><ele>975</ele></trkpt>
+<trkpt lat="24.824458" lon="121.410105"><ele>982</ele></trkpt>
+<trkpt lat="24.824307" lon="121.409416"><ele>971</ele></trkpt>
+<trkpt lat="24.823690" lon="121.409070"><ele>982</ele></trkpt>
+<trkpt lat="24.823384" lon="121.408390"><ele>970</ele></trkpt>
+<trkpt lat="24.822860" lon="121.407970"><ele>967</ele></trkpt>
+<trkpt lat="24.822593" lon="121.407352"><ele>965</ele></trkpt>
+<trkpt lat="24.822994" lon="121.407600"><ele>965</ele></trkpt>
+<trkpt lat="24.823020" lon="121.407967"><ele>968</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

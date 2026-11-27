@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>漢卿步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/519002941"><text>OpenStreetMap way 519002941</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.875845" lon="121.058073"><name>登山口（低端）</name></wpt>
+<trk><name>漢卿步道</name>
+<trkseg>
+<trkpt lat="24.873409" lon="121.056877"><ele>154</ele></trkpt>
+<trkpt lat="24.873957" lon="121.057386"><ele>156</ele></trkpt>
+<trkpt lat="24.874514" lon="121.057867"><ele>145</ele></trkpt>
+<trkpt lat="24.875226" lon="121.057976"><ele>127</ele></trkpt>
+<trkpt lat="24.875845" lon="121.058073"><ele>114</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

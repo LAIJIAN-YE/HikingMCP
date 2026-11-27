@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>五分埤生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/341580771"><text>OpenStreetMap way 341580771</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.080914" lon="121.624594"><name>登山口（低端）</name></wpt>
+<trk><name>五分埤生態步道</name>
+<trkseg>
+<trkpt lat="25.080914" lon="121.624594"><ele>13</ele></trkpt>
+<trkpt lat="25.080402" lon="121.624058"><ele>15</ele></trkpt>
+<trkpt lat="25.079707" lon="121.624040"><ele>14</ele></trkpt>
+<trkpt lat="25.079062" lon="121.624219"><ele>14</ele></trkpt>
+<trkpt lat="25.078612" lon="121.623663"><ele>20</ele></trkpt>
+<trkpt lat="25.077965" lon="121.623886"><ele>15</ele></trkpt>
+<trkpt lat="25.077560" lon="121.623385"><ele>15</ele></trkpt>
+<trkpt lat="25.077074" lon="121.622880"><ele>19</ele></trkpt>
+<trkpt lat="25.076402" lon="121.623020"><ele>19</ele></trkpt>
+<trkpt lat="25.075695" lon="121.623032"><ele>16</ele></trkpt>
+<trkpt lat="25.074987" lon="121.622899"><ele>18</ele></trkpt>
+<trkpt lat="25.074710" lon="121.622372"><ele>17</ele></trkpt>
+<trkpt lat="25.074883" lon="121.621642"><ele>16</ele></trkpt>
+<trkpt lat="25.074376" lon="121.621126"><ele>18</ele></trkpt>
+<trkpt lat="25.073762" lon="121.620925"><ele>17</ele></trkpt>
+<trkpt lat="25.073990" lon="121.621299"><ele>16</ele></trkpt>
+<trkpt lat="25.074273" lon="121.622029"><ele>14</ele></trkpt>
+<trkpt lat="25.074565" lon="121.622754"><ele>15</ele></trkpt>
+<trkpt lat="25.075199" lon="121.623089"><ele>15</ele></trkpt>
+<trkpt lat="25.075915" lon="121.623160"><ele>17</ele></trkpt>
+<trkpt lat="25.076614" lon="121.623036"><ele>17</ele></trkpt>
+<trkpt lat="25.076605" lon="121.623064"><ele>17</ele></trkpt>
+<trkpt lat="25.077281" lon="121.623029"><ele>17</ele></trkpt>
+<trkpt lat="25.077577" lon="121.623721"><ele>16</ele></trkpt>
+<trkpt lat="25.077969" lon="121.624060"><ele>16</ele></trkpt>
+<trkpt lat="25.078551" lon="121.623709"><ele>19</ele></trkpt>
+<trkpt lat="25.078980" lon="121.624271"><ele>15</ele></trkpt>
+<trkpt lat="25.079612" lon="121.624171"><ele>14</ele></trkpt>
+<trkpt lat="25.080300" lon="121.624085"><ele>15</ele></trkpt>
+<trkpt lat="25.080825" lon="121.624598"><ele>13</ele></trkpt>
+<trkpt lat="25.080899" lon="121.624651"><ele>13</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

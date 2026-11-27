@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>主步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/49195990"><text>OpenStreetMap way 49195990</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.032779" lon="121.534949"><name>登山口（低端）</name></wpt>
+<trk><name>主步道</name>
+<trkseg>
+<trkpt lat="25.026015" lon="121.536291"><ele>19</ele></trkpt>
+<trkpt lat="25.026731" lon="121.536319"><ele>23</ele></trkpt>
+<trkpt lat="25.027446" lon="121.536239"><ele>16</ele></trkpt>
+<trkpt lat="25.028148" lon="121.536085"><ele>6</ele></trkpt>
+<trkpt lat="25.028845" lon="121.535895"><ele>3</ele></trkpt>
+<trkpt lat="25.029549" lon="121.535874"><ele>11</ele></trkpt>
+<trkpt lat="25.030249" lon="121.536050"><ele>1</ele></trkpt>
+<trkpt lat="25.030948" lon="121.535903"><ele>17</ele></trkpt>
+<trkpt lat="25.031523" lon="121.535431"><ele>14</ele></trkpt>
+<trkpt lat="25.032173" lon="121.535099"><ele>5</ele></trkpt>
+<trkpt lat="25.032779" lon="121.534949"><ele>18</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

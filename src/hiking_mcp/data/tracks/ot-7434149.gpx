@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>菜公坑山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7434149"><text>OpenStreetMap relation 7434149</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.188066" lon="121.521199"><name>登山口（低端）</name></wpt>
+<trk><name>菜公坑山步道</name>
+<trkseg>
+<trkpt lat="25.188066" lon="121.521199"><ele>816</ele></trkpt>
+<trkpt lat="25.188502" lon="121.520667"><ele>832</ele></trkpt>
+<trkpt lat="25.188854" lon="121.520693"><ele>846</ele></trkpt>
+<trkpt lat="25.189250" lon="121.520559"><ele>858</ele></trkpt>
+<trkpt lat="25.189625" lon="121.520186"><ele>862</ele></trkpt>
+<trkpt lat="25.190280" lon="121.520014"><ele>867</ele></trkpt>
+<trkpt lat="25.190641" lon="121.520563"><ele>872</ele></trkpt>
+<trkpt lat="25.191017" lon="121.520847"><ele>877</ele></trkpt>
+<trkpt lat="25.191626" lon="121.520752"><ele>875</ele></trkpt>
+<trkpt lat="25.191475" lon="121.521075"><ele>875</ele></trkpt>
+<trkpt lat="25.190973" lon="121.521610"><ele>870</ele></trkpt>
+<trkpt lat="25.190586" lon="121.522188"><ele>883</ele></trkpt>
+<trkpt lat="25.190454" lon="121.522732"><ele>882</ele></trkpt>
+<trkpt lat="25.190114" lon="121.522804"><ele>890</ele></trkpt>
+<trkpt lat="25.189611" lon="121.523070"><ele>887</ele></trkpt>
+<trkpt lat="25.189444" lon="121.522961"><ele>890</ele></trkpt>
+<trkpt lat="25.189279" lon="121.523423"><ele>872</ele></trkpt>
+<trkpt lat="25.189106" lon="121.523791"><ele>852</ele></trkpt>
+<trkpt lat="25.188692" lon="121.523857"><ele>834</ele></trkpt>
+<trkpt lat="25.188497" lon="121.524214"><ele>824</ele></trkpt>
+<trkpt lat="25.188357" lon="121.524071"><ele>824</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.191504" lon="121.520779"><ele>877</ele></trkpt>
+<trkpt lat="25.191489" lon="121.520846"><ele>878</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紅毛山無名山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/894542147"><text>OpenStreetMap way 894542147</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.535504" lon="120.983407"><name>登山口（低端）</name></wpt>
+<trk><name>紅毛山無名山登山路線</name>
+<trkseg>
+<trkpt lat="24.535504" lon="120.983407"><ele>961</ele></trkpt>
+<trkpt lat="24.534919" lon="120.983712"><ele>968</ele></trkpt>
+<trkpt lat="24.534570" lon="120.984398"><ele>967</ele></trkpt>
+<trkpt lat="24.534669" lon="120.985131"><ele>970</ele></trkpt>
+<trkpt lat="24.534199" lon="120.985698"><ele>969</ele></trkpt>
+<trkpt lat="24.534130" lon="120.986455"><ele>962</ele></trkpt>
+<trkpt lat="24.533834" lon="120.987074"><ele>951</ele></trkpt>
+<trkpt lat="24.534190" lon="120.987671"><ele>952</ele></trkpt>
+<trkpt lat="24.533710" lon="120.988242"><ele>964</ele></trkpt>
+<trkpt lat="24.533294" lon="120.988886"><ele>988</ele></trkpt>
+<trkpt lat="24.532825" lon="120.989467"><ele>1005</ele></trkpt>
+<trkpt lat="24.532452" lon="120.990131"><ele>1028</ele></trkpt>
+<trkpt lat="24.532107" lon="120.990818"><ele>1049</ele></trkpt>
+<trkpt lat="24.531847" lon="120.991555"><ele>1064</ele></trkpt>
+<trkpt lat="24.531948" lon="120.992083"><ele>1079</ele></trkpt>
+<trkpt lat="24.531997" lon="120.992790"><ele>1094</ele></trkpt>
+<trkpt lat="24.532066" lon="120.993576"><ele>1113</ele></trkpt>
+<trkpt lat="24.532194" lon="120.994324"><ele>1129</ele></trkpt>
+<trkpt lat="24.532513" lon="120.994848"><ele>1142</ele></trkpt>
+<trkpt lat="24.532784" lon="120.995556"><ele>1163</ele></trkpt>
+<trkpt lat="24.532809" lon="120.996346"><ele>1192</ele></trkpt>
+<trkpt lat="24.532832" lon="120.997126"><ele>1224</ele></trkpt>
+<trkpt lat="24.532731" lon="120.997894"><ele>1252</ele></trkpt>
+<trkpt lat="24.532602" lon="120.998668"><ele>1285</ele></trkpt>
+<trkpt lat="24.532637" lon="120.999437"><ele>1309</ele></trkpt>
+<trkpt lat="24.532704" lon="121.000211"><ele>1340</ele></trkpt>
+<trkpt lat="24.532829" lon="121.000976"><ele>1370</ele></trkpt>
+<trkpt lat="24.532887" lon="121.001718"><ele>1393</ele></trkpt>
+<trkpt lat="24.532878" lon="121.002143"><ele>1392</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

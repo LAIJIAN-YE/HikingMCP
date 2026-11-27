@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東山林安森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/839329430"><text>OpenStreetMap way 839329430</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.290512" lon="120.429884"><name>登山口（低端）</name></wpt>
+<trk><name>東山林安森林步道</name>
+<trkseg>
+<trkpt lat="23.290806" lon="120.430046"><ele>159</ele></trkpt>
+<trkpt lat="23.291251" lon="120.430647"><ele>170</ele></trkpt>
+<trkpt lat="23.291814" lon="120.431067"><ele>201</ele></trkpt>
+<trkpt lat="23.292028" lon="120.431757"><ele>206</ele></trkpt>
+<trkpt lat="23.292520" lon="120.432174"><ele>194</ele></trkpt>
+<trkpt lat="23.293143" lon="120.432551"><ele>179</ele></trkpt>
+<trkpt lat="23.293174" lon="120.432586"><ele>178</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.291222" lon="120.435432"><ele>128</ele></trkpt>
+<trkpt lat="23.291581" lon="120.435265"><ele>126</ele></trkpt>
+<trkpt lat="23.292221" lon="120.435069"><ele>131</ele></trkpt>
+<trkpt lat="23.291574" lon="120.435411"><ele>124</ele></trkpt>
+<trkpt lat="23.290927" lon="120.435753"><ele>126</ele></trkpt>
+<trkpt lat="23.290481" lon="120.435869"><ele>120</ele></trkpt>
+<trkpt lat="23.291026" lon="120.435469"><ele>128</ele></trkpt>
+<trkpt lat="23.291703" lon="120.435236"><ele>125</ele></trkpt>
+<trkpt lat="23.292389" lon="120.435012"><ele>135</ele></trkpt>
+<trkpt lat="23.293013" lon="120.434906"><ele>153</ele></trkpt>
+<trkpt lat="23.293581" lon="120.435276"><ele>151</ele></trkpt>
+<trkpt lat="23.293870" lon="120.434810"><ele>162</ele></trkpt>
+<trkpt lat="23.294117" lon="120.434120"><ele>160</ele></trkpt>
+<trkpt lat="23.293989" lon="120.433402"><ele>161</ele></trkpt>
+<trkpt lat="23.293513" lon="120.432854"><ele>169</ele></trkpt>
+<trkpt lat="23.293174" lon="120.432586"><ele>178</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.288172" lon="120.428977"><ele>98</ele></trkpt>
+<trkpt lat="23.288765" lon="120.428610"><ele>110</ele></trkpt>
+<trkpt lat="23.289412" lon="120.428650"><ele>124</ele></trkpt>
+<trkpt lat="23.289986" lon="120.428697"><ele>127</ele></trkpt>
+<trkpt lat="23.290395" lon="120.429159"><ele>134</ele></trkpt>
+<trkpt lat="23.290489" lon="120.429842"><ele>153</ele></trkpt>
+<trkpt lat="23.290512" lon="120.429884"><ele>154</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

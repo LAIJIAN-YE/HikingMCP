@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>秋海棠步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/414072415"><text>OpenStreetMap way 414072415</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.071367" lon="120.757737"><name>登山口（低端）</name></wpt>
+<trk><name>秋海棠步道</name>
+<trkseg>
+<trkpt lat="23.071367" lon="120.757737"><ele>1557</ele></trkpt>
+<trkpt lat="23.070747" lon="120.758122"><ele>1587</ele></trkpt>
+<trkpt lat="23.070361" lon="120.758710"><ele>1607</ele></trkpt>
+<trkpt lat="23.070048" lon="120.759411"><ele>1639</ele></trkpt>
+<trkpt lat="23.069861" lon="120.760129"><ele>1650</ele></trkpt>
+<trkpt lat="23.069931" lon="120.760896"><ele>1664</ele></trkpt>
+<trkpt lat="23.070275" lon="120.761538"><ele>1674</ele></trkpt>
+<trkpt lat="23.070370" lon="120.762304"><ele>1684</ele></trkpt>
+<trkpt lat="23.070475" lon="120.763059"><ele>1690</ele></trkpt>
+<trkpt lat="23.070941" lon="120.763571"><ele>1686</ele></trkpt>
+<trkpt lat="23.071622" lon="120.763783"><ele>1698</ele></trkpt>
+<trkpt lat="23.072254" lon="120.764040"><ele>1736</ele></trkpt>
+<trkpt lat="23.072748" lon="120.763824"><ele>1746</ele></trkpt>
+<trkpt lat="23.073215" lon="120.764040"><ele>1764</ele></trkpt>
+<trkpt lat="23.073029" lon="120.764720"><ele>1779</ele></trkpt>
+<trkpt lat="23.073701" lon="120.764958"><ele>1798</ele></trkpt>
+<trkpt lat="23.074409" lon="120.765072"><ele>1801</ele></trkpt>
+<trkpt lat="23.075020" lon="120.765454"><ele>1798</ele></trkpt>
+<trkpt lat="23.075035" lon="120.765467"><ele>1798</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

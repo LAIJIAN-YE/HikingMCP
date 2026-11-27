@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>賞鳥步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/486488911"><text>OpenStreetMap way 486488911</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.666281" lon="120.801356"><name>登山口（低端）</name></wpt>
+<trk><name>賞鳥步道</name>
+<trkseg>
+<trkpt lat="23.666281" lon="120.801356"><ele>1313</ele></trkpt>
+<trkpt lat="23.666035" lon="120.802051"><ele>1339</ele></trkpt>
+<trkpt lat="23.666259" lon="120.802634"><ele>1359</ele></trkpt>
+<trkpt lat="23.666682" lon="120.803176"><ele>1376</ele></trkpt>
+<trkpt lat="23.667337" lon="120.803299"><ele>1386</ele></trkpt>
+<trkpt lat="23.667985" lon="120.803497"><ele>1358</ele></trkpt>
+<trkpt lat="23.668635" lon="120.803670"><ele>1380</ele></trkpt>
+<trkpt lat="23.669347" lon="120.803597"><ele>1369</ele></trkpt>
+<trkpt lat="23.669989" lon="120.803365"><ele>1365</ele></trkpt>
+<trkpt lat="23.670585" lon="120.802931"><ele>1352</ele></trkpt>
+<trkpt lat="23.671236" lon="120.802658"><ele>1333</ele></trkpt>
+<trkpt lat="23.671926" lon="120.802546"><ele>1321</ele></trkpt>
+<trkpt lat="23.672603" lon="120.802466"><ele>1300</ele></trkpt>
+<trkpt lat="23.673057" lon="120.801892"><ele>1272</ele></trkpt>
+<trkpt lat="23.673227" lon="120.801156"><ele>1231</ele></trkpt>
+<trkpt lat="23.673387" lon="120.800440"><ele>1194</ele></trkpt>
+<trkpt lat="23.673396" lon="120.799721"><ele>1171</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.666057" lon="120.802614"><ele>1365</ele></trkpt>
+<trkpt lat="23.665927" lon="120.802161"><ele>1348</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

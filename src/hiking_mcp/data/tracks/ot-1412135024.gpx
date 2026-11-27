@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹頭山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1412135024"><text>OpenStreetMap way 1412135024</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.229990" lon="120.526406"><name>登山口（低端）</name></wpt>
+<trk><name>竹頭山登山路線</name>
+<trkseg>
+<trkpt lat="23.229990" lon="120.526406"><ele>301</ele></trkpt>
+<trkpt lat="23.229811" lon="120.527112"><ele>293</ele></trkpt>
+<trkpt lat="23.229222" lon="120.527561"><ele>310</ele></trkpt>
+<trkpt lat="23.228583" lon="120.527906"><ele>335</ele></trkpt>
+<trkpt lat="23.228838" lon="120.527299"><ele>332</ele></trkpt>
+<trkpt lat="23.228621" lon="120.526602"><ele>358</ele></trkpt>
+<trkpt lat="23.228159" lon="120.526960"><ele>388</ele></trkpt>
+<trkpt lat="23.227529" lon="120.527245"><ele>412</ele></trkpt>
+<trkpt lat="23.227449" lon="120.527902"><ele>395</ele></trkpt>
+<trkpt lat="23.226881" lon="120.528214"><ele>390</ele></trkpt>
+<trkpt lat="23.226692" lon="120.528957"><ele>411</ele></trkpt>
+<trkpt lat="23.227011" lon="120.529632"><ele>422</ele></trkpt>
+<trkpt lat="23.227098" lon="120.530261"><ele>428</ele></trkpt>
+<trkpt lat="23.227747" lon="120.530579"><ele>437</ele></trkpt>
+<trkpt lat="23.228373" lon="120.530785"><ele>447</ele></trkpt>
+<trkpt lat="23.229028" lon="120.531101"><ele>449</ele></trkpt>
+<trkpt lat="23.229531" lon="120.531612"><ele>470</ele></trkpt>
+<trkpt lat="23.230221" lon="120.531699"><ele>468</ele></trkpt>
+<trkpt lat="23.230913" lon="120.531538"><ele>484</ele></trkpt>
+<trkpt lat="23.231429" lon="120.531354"><ele>489</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>新北市茶園周邊步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/417793604"><text>OpenStreetMap way 417793604</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.270005" lon="121.598236"><name>登山口（低端）</name></wpt>
+<trk><name>新北市茶園周邊步道</name>
+<trkseg>
+<trkpt lat="25.270005" lon="121.598236"><ele>111</ele></trkpt>
+<trkpt lat="25.269352" lon="121.598018"><ele>113</ele></trkpt>
+<trkpt lat="25.268729" lon="121.598028"><ele>130</ele></trkpt>
+<trkpt lat="25.268049" lon="121.598008"><ele>127</ele></trkpt>
+<trkpt lat="25.267438" lon="121.598118"><ele>128</ele></trkpt>
+<trkpt lat="25.267133" lon="121.598721"><ele>135</ele></trkpt>
+<trkpt lat="25.266549" lon="121.599109"><ele>136</ele></trkpt>
+<trkpt lat="25.266074" lon="121.599531"><ele>138</ele></trkpt>
+<trkpt lat="25.265478" lon="121.599324"><ele>140</ele></trkpt>
+<trkpt lat="25.264913" lon="121.599694"><ele>140</ele></trkpt>
+<trkpt lat="25.264456" lon="121.599435"><ele>141</ele></trkpt>
+<trkpt lat="25.264514" lon="121.598753"><ele>155</ele></trkpt>
+<trkpt lat="25.264014" lon="121.598830"><ele>149</ele></trkpt>
+<trkpt lat="25.264177" lon="121.599592"><ele>146</ele></trkpt>
+<trkpt lat="25.264275" lon="121.599838"><ele>146</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金子山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1021642713"><text>OpenStreetMap way 1021642713</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.663903" lon="120.955115"><name>登山口（低端）</name></wpt>
+<trk><name>金子山登山路線</name>
+<trkseg>
+<trkpt lat="23.663903" lon="120.955115"><ele>2647</ele></trkpt>
+<trkpt lat="23.664461" lon="120.954907"><ele>2670</ele></trkpt>
+<trkpt lat="23.665028" lon="120.954491"><ele>2708</ele></trkpt>
+<trkpt lat="23.665675" lon="120.954149"><ele>2755</ele></trkpt>
+<trkpt lat="23.666312" lon="120.953788"><ele>2795</ele></trkpt>
+<trkpt lat="23.666903" lon="120.953487"><ele>2828</ele></trkpt>
+<trkpt lat="23.667513" lon="120.953243"><ele>2854</ele></trkpt>
+<trkpt lat="23.668128" lon="120.952889"><ele>2886</ele></trkpt>
+<trkpt lat="23.668840" lon="120.952850"><ele>2917</ele></trkpt>
+<trkpt lat="23.669466" lon="120.952660"><ele>2948</ele></trkpt>
+<trkpt lat="23.670165" lon="120.952614"><ele>2974</ele></trkpt>
+<trkpt lat="23.670829" lon="120.952810"><ele>2981</ele></trkpt>
+<trkpt lat="23.671469" lon="120.952853"><ele>2986</ele></trkpt>
+<trkpt lat="23.671979" lon="120.952922"><ele>2988</ele></trkpt>
+<trkpt lat="23.672482" lon="120.953049"><ele>2983</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

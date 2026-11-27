@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南風隙古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1241019041"><text>OpenStreetMap way 1241019041</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.464045" lon="118.405623"><name>登山口（低端）</name></wpt>
+<trk><name>南風隙古道</name>
+<trkseg>
+<trkpt lat="24.464045" lon="118.405623"><ele>29</ele></trkpt>
+<trkpt lat="24.463355" lon="118.405630"><ele>37</ele></trkpt>
+<trkpt lat="24.462828" lon="118.405439"><ele>45</ele></trkpt>
+<trkpt lat="24.462967" lon="118.406209"><ele>42</ele></trkpt>
+<trkpt lat="24.463158" lon="118.406969"><ele>39</ele></trkpt>
+<trkpt lat="24.462691" lon="118.406947"><ele>46</ele></trkpt>
+<trkpt lat="24.462058" lon="118.406763"><ele>71</ele></trkpt>
+<trkpt lat="24.461398" lon="118.406843"><ele>94</ele></trkpt>
+<trkpt lat="24.461016" lon="118.406487"><ele>99</ele></trkpt>
+<trkpt lat="24.460354" lon="118.406475"><ele>109</ele></trkpt>
+<trkpt lat="24.459816" lon="118.406188"><ele>120</ele></trkpt>
+<trkpt lat="24.459780" lon="118.406130"><ele>121</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

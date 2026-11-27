@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖越嶺保甲路古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17417368"><text>OpenStreetMap relation 17417368</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.167034" lon="121.675463"><name>登山口（低端）</name></wpt>
+<trk><name>大湖越嶺保甲路古道</name>
+<trkseg>
+<trkpt lat="25.171107" lon="121.660583"><ele>192</ele></trkpt>
+<trkpt lat="25.170926" lon="121.659892"><ele>185</ele></trkpt>
+<trkpt lat="25.171075" lon="121.659134"><ele>182</ele></trkpt>
+<trkpt lat="25.171530" lon="121.658591"><ele>182</ele></trkpt>
+<trkpt lat="25.171612" lon="121.657822"><ele>184</ele></trkpt>
+<trkpt lat="25.171599" lon="121.657678"><ele>184</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.168963" lon="121.669763"><ele>171</ele></trkpt>
+<trkpt lat="25.169493" lon="121.669252"><ele>180</ele></trkpt>
+<trkpt lat="25.169715" lon="121.668533"><ele>192</ele></trkpt>
+<trkpt lat="25.169513" lon="121.667781"><ele>201</ele></trkpt>
+<trkpt lat="25.169443" lon="121.667001"><ele>207</ele></trkpt>
+<trkpt lat="25.169413" lon="121.666238"><ele>209</ele></trkpt>
+<trkpt lat="25.169160" lon="121.665524"><ele>208</ele></trkpt>
+<trkpt lat="25.168997" lon="121.664790"><ele>193</ele></trkpt>
+<trkpt lat="25.169049" lon="121.663997"><ele>188</ele></trkpt>
+<trkpt lat="25.169310" lon="121.663493"><ele>194</ele></trkpt>
+<trkpt lat="25.169669" lon="121.662805"><ele>200</ele></trkpt>
+<trkpt lat="25.169974" lon="121.662127"><ele>205</ele></trkpt>
+<trkpt lat="25.170388" lon="121.661527"><ele>207</ele></trkpt>
+<trkpt lat="25.170713" lon="121.660854"><ele>205</ele></trkpt>
+<trkpt lat="25.171107" lon="121.660583"><ele>192</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.168963" lon="121.669763"><ele>171</ele></trkpt>
+<trkpt lat="25.168740" lon="121.670519"><ele>172</ele></trkpt>
+<trkpt lat="25.168517" lon="121.671275"><ele>169</ele></trkpt>
+<trkpt lat="25.168200" lon="121.671965"><ele>168</ele></trkpt>
+<trkpt lat="25.168255" lon="121.672720"><ele>146</ele></trkpt>
+<trkpt lat="25.168223" lon="121.673489"><ele>120</ele></trkpt>
+<trkpt lat="25.167908" lon="121.674078"><ele>86</ele></trkpt>
+<trkpt lat="25.167511" lon="121.674691"><ele>62</ele></trkpt>
+<trkpt lat="25.167393" lon="121.675295"><ele>41</ele></trkpt>
+<trkpt lat="25.167057" lon="121.675481"><ele>29</ele></trkpt>
+<trkpt lat="25.167034" lon="121.675463"><ele>29</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

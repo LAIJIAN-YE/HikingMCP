@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>草楠湖步道(無障礙路段)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/85378070"><text>OpenStreetMap way 85378070</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.827182" lon="121.733610"><name>登山口（低端）</name></wpt>
+<trk><name>草楠湖步道(無障礙路段)</name>
+<trkseg>
+<trkpt lat="24.822600" lon="121.735704"><ele>271</ele></trkpt>
+<trkpt lat="24.823244" lon="121.735906"><ele>259</ele></trkpt>
+<trkpt lat="24.823962" lon="121.735913"><ele>257</ele></trkpt>
+<trkpt lat="24.824668" lon="121.735783"><ele>261</ele></trkpt>
+<trkpt lat="24.825378" lon="121.735681"><ele>260</ele></trkpt>
+<trkpt lat="24.825955" lon="121.735247"><ele>257</ele></trkpt>
+<trkpt lat="24.826101" lon="121.734500"><ele>256</ele></trkpt>
+<trkpt lat="24.826643" lon="121.734045"><ele>259</ele></trkpt>
+<trkpt lat="24.827182" lon="121.733610"><ele>264</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

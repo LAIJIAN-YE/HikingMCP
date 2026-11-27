@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蓮華山飛龍步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/779810393"><text>OpenStreetMap way 779810393</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.833624" lon="121.107757"><name>登山口（低端）</name></wpt>
+<trk><name>蓮華山飛龍步道</name>
+<trkseg>
+<trkpt lat="24.833624" lon="121.107757"><ele>213</ele></trkpt>
+<trkpt lat="24.832986" lon="121.107521"><ele>223</ele></trkpt>
+<trkpt lat="24.832424" lon="121.107863"><ele>222</ele></trkpt>
+<trkpt lat="24.831881" lon="121.107537"><ele>223</ele></trkpt>
+<trkpt lat="24.831363" lon="121.107084"><ele>222</ele></trkpt>
+<trkpt lat="24.831146" lon="121.106462"><ele>218</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>女仍山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14935816"><text>OpenStreetMap relation 14935816</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.211432" lon="120.789436"><name>登山口（低端）</name></wpt>
+<trk><name>女仍山路線</name>
+<trkseg>
+<trkpt lat="22.211432" lon="120.789436"><ele>185</ele></trkpt>
+<trkpt lat="22.211311" lon="120.790150"><ele>213</ele></trkpt>
+<trkpt lat="22.211537" lon="120.790677"><ele>234</ele></trkpt>
+<trkpt lat="22.211769" lon="120.791288"><ele>261</ele></trkpt>
+<trkpt lat="22.211058" lon="120.791212"><ele>268</ele></trkpt>
+<trkpt lat="22.210494" lon="120.790768"><ele>265</ele></trkpt>
+<trkpt lat="22.209848" lon="120.791109"><ele>290</ele></trkpt>
+<trkpt lat="22.209263" lon="120.791557"><ele>311</ele></trkpt>
+<trkpt lat="22.208569" lon="120.791612"><ele>314</ele></trkpt>
+<trkpt lat="22.207880" lon="120.791787"><ele>316</ele></trkpt>
+<trkpt lat="22.207711" lon="120.792487"><ele>333</ele></trkpt>
+<trkpt lat="22.207284" lon="120.793015"><ele>345</ele></trkpt>
+<trkpt lat="22.206666" lon="120.793266"><ele>351</ele></trkpt>
+<trkpt lat="22.206059" lon="120.793639"><ele>362</ele></trkpt>
+<trkpt lat="22.205437" lon="120.793251"><ele>378</ele></trkpt>
+<trkpt lat="22.205016" lon="120.792663"><ele>398</ele></trkpt>
+<trkpt lat="22.204715" lon="120.791958"><ele>408</ele></trkpt>
+<trkpt lat="22.204646" lon="120.791267"><ele>426</ele></trkpt>
+<trkpt lat="22.204401" lon="120.790558"><ele>439</ele></trkpt>
+<trkpt lat="22.204413" lon="120.789793"><ele>440</ele></trkpt>
+<trkpt lat="22.204130" lon="120.789115"><ele>444</ele></trkpt>
+<trkpt lat="22.203731" lon="120.788476"><ele>455</ele></trkpt>
+<trkpt lat="22.203224" lon="120.787926"><ele>476</ele></trkpt>
+<trkpt lat="22.203038" lon="120.787185"><ele>495</ele></trkpt>
+<trkpt lat="22.202523" lon="120.786831"><ele>519</ele></trkpt>
+<trkpt lat="22.202061" lon="120.786353"><ele>563</ele></trkpt>
+<trkpt lat="22.201899" lon="120.785606"><ele>601</ele></trkpt>
+<trkpt lat="22.201589" lon="120.784908"><ele>628</ele></trkpt>
+<trkpt lat="22.201110" lon="120.784355"><ele>667</ele></trkpt>
+<trkpt lat="22.200443" lon="120.784077"><ele>683</ele></trkpt>
+<trkpt lat="22.199738" lon="120.783928"><ele>709</ele></trkpt>
+<trkpt lat="22.199060" lon="120.784132"><ele>730</ele></trkpt>
+<trkpt lat="22.198577" lon="120.784523"><ele>737</ele></trkpt>
+<trkpt lat="22.198239" lon="120.785170"><ele>744</ele></trkpt>
+<trkpt lat="22.197569" lon="120.785286"><ele>752</ele></trkpt>
+<trkpt lat="22.196853" lon="120.785217"><ele>770</ele></trkpt>
+<trkpt lat="22.196146" lon="120.785072"><ele>781</ele></trkpt>
+<trkpt lat="22.195454" lon="120.784874"><ele>791</ele></trkpt>
+<trkpt lat="22.195254" lon="120.784795"><ele>792</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

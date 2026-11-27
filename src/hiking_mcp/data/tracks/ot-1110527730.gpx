@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樂樂山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1110527730"><text>OpenStreetMap way 1110527730</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.863468" lon="121.004762"><name>登山口（低端）</name></wpt>
+<trk><name>樂樂山登山路線</name>
+<trkseg>
+<trkpt lat="23.863468" lon="121.004762"><ele>1476</ele></trkpt>
+<trkpt lat="23.863961" lon="121.005072"><ele>1492</ele></trkpt>
+<trkpt lat="23.864496" lon="121.005564"><ele>1520</ele></trkpt>
+<trkpt lat="23.864965" lon="121.006088"><ele>1541</ele></trkpt>
+<trkpt lat="23.865510" lon="121.006550"><ele>1576</ele></trkpt>
+<trkpt lat="23.865988" lon="121.006925"><ele>1615</ele></trkpt>
+<trkpt lat="23.866400" lon="121.007483"><ele>1659</ele></trkpt>
+<trkpt lat="23.867045" lon="121.007713"><ele>1696</ele></trkpt>
+<trkpt lat="23.867329" lon="121.008283"><ele>1722</ele></trkpt>
+<trkpt lat="23.867845" lon="121.008635"><ele>1745</ele></trkpt>
+<trkpt lat="23.868473" lon="121.008365"><ele>1760</ele></trkpt>
+<trkpt lat="23.868986" lon="121.008653"><ele>1777</ele></trkpt>
+<trkpt lat="23.869627" lon="121.008654"><ele>1796</ele></trkpt>
+<trkpt lat="23.870058" lon="121.009252"><ele>1801</ele></trkpt>
+<trkpt lat="23.870570" lon="121.009770"><ele>1799</ele></trkpt>
+<trkpt lat="23.870615" lon="121.009872"><ele>1796</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

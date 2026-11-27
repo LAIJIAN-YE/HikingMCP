@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>劍山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/406931872"><text>OpenStreetMap way 406931872</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.868000" lon="121.165426"><name>登山口（低端）</name></wpt>
+<trk><name>劍山登山步道</name>
+<trkseg>
+<trkpt lat="22.880655" lon="121.176774"><ele>865</ele></trkpt>
+<trkpt lat="22.880278" lon="121.176137"><ele>851</ele></trkpt>
+<trkpt lat="22.879735" lon="121.175690"><ele>861</ele></trkpt>
+<trkpt lat="22.879183" lon="121.175230"><ele>852</ele></trkpt>
+<trkpt lat="22.878911" lon="121.174700"><ele>850</ele></trkpt>
+<trkpt lat="22.878463" lon="121.174267"><ele>842</ele></trkpt>
+<trkpt lat="22.877820" lon="121.174019"><ele>855</ele></trkpt>
+<trkpt lat="22.877145" lon="121.173789"><ele>872</ele></trkpt>
+<trkpt lat="22.876465" lon="121.173735"><ele>881</ele></trkpt>
+<trkpt lat="22.875933" lon="121.173244"><ele>882</ele></trkpt>
+<trkpt lat="22.875269" lon="121.173056"><ele>894</ele></trkpt>
+<trkpt lat="22.874659" lon="121.172678"><ele>874</ele></trkpt>
+<trkpt lat="22.874144" lon="121.172136"><ele>852</ele></trkpt>
+<trkpt lat="22.873525" lon="121.171809"><ele>828</ele></trkpt>
+<trkpt lat="22.872813" lon="121.171711"><ele>801</ele></trkpt>
+<trkpt lat="22.872127" lon="121.171473"><ele>767</ele></trkpt>
+<trkpt lat="22.871614" lon="121.170978"><ele>751</ele></trkpt>
+<trkpt lat="22.871194" lon="121.170344"><ele>735</ele></trkpt>
+<trkpt lat="22.870760" lon="121.169722"><ele>739</ele></trkpt>
+<trkpt lat="22.870277" lon="121.169144"><ele>767</ele></trkpt>
+<trkpt lat="22.869788" lon="121.168571"><ele>735</ele></trkpt>
+<trkpt lat="22.869340" lon="121.167974"><ele>729</ele></trkpt>
+<trkpt lat="22.869066" lon="121.167277"><ele>713</ele></trkpt>
+<trkpt lat="22.868805" lon="121.166596"><ele>681</ele></trkpt>
+<trkpt lat="22.868526" lon="121.165887"><ele>653</ele></trkpt>
+<trkpt lat="22.868000" lon="121.165426"><ele>646</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

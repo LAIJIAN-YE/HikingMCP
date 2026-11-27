@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>彰師大後山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/179544870"><text>OpenStreetMap way 179544870</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.082259" lon="120.551438"><name>登山口（低端）</name></wpt>
+<trk><name>彰師大後山步道</name>
+<trkseg>
+<trkpt lat="24.082259" lon="120.551438"><ele>33</ele></trkpt>
+<trkpt lat="24.082508" lon="120.551046"><ele>28</ele></trkpt>
+<trkpt lat="24.082200" lon="120.550457"><ele>44</ele></trkpt>
+<trkpt lat="24.082517" lon="120.550138"><ele>38</ele></trkpt>
+<trkpt lat="24.082467" lon="120.549868"><ele>35</ele></trkpt>
+<trkpt lat="24.082283" lon="120.549299"><ele>27</ele></trkpt>
+<trkpt lat="24.081783" lon="120.548966"><ele>33</ele></trkpt>
+<trkpt lat="24.081390" lon="120.548820"><ele>39</ele></trkpt>
+<trkpt lat="24.081124" lon="120.549083"><ele>41</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

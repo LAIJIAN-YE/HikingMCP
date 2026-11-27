@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>杜鵑林步道2號線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13533144"><text>OpenStreetMap relation 13533144</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.637274" lon="120.797433"><name>登山口（低端）</name></wpt>
+<trk><name>杜鵑林步道2號線</name>
+<trkseg>
+<trkpt lat="23.637274" lon="120.797433"><ele>1786</ele></trkpt>
+<trkpt lat="23.637612" lon="120.798069"><ele>1801</ele></trkpt>
+<trkpt lat="23.637910" lon="120.798762"><ele>1826</ele></trkpt>
+<trkpt lat="23.638145" lon="120.799488"><ele>1846</ele></trkpt>
+<trkpt lat="23.638666" lon="120.800013"><ele>1863</ele></trkpt>
+<trkpt lat="23.639036" lon="120.800616"><ele>1869</ele></trkpt>
+<trkpt lat="23.639560" lon="120.801023"><ele>1889</ele></trkpt>
+<trkpt lat="23.639840" lon="120.801722"><ele>1887</ele></trkpt>
+<trkpt lat="23.640040" lon="120.802441"><ele>1891</ele></trkpt>
+<trkpt lat="23.640630" lon="120.802840"><ele>1893</ele></trkpt>
+<trkpt lat="23.641159" lon="120.803239"><ele>1924</ele></trkpt>
+<trkpt lat="23.641366" lon="120.803964"><ele>1936</ele></trkpt>
+<trkpt lat="23.641144" lon="120.804677"><ele>1956</ele></trkpt>
+<trkpt lat="23.641324" lon="120.805389"><ele>1957</ele></trkpt>
+<trkpt lat="23.641731" lon="120.806009"><ele>1971</ele></trkpt>
+<trkpt lat="23.641895" lon="120.806758"><ele>1975</ele></trkpt>
+<trkpt lat="23.641961" lon="120.807494"><ele>1979</ele></trkpt>
+<trkpt lat="23.642289" lon="120.808146"><ele>1995</ele></trkpt>
+<trkpt lat="23.642232" lon="120.808763"><ele>2002</ele></trkpt>
+<trkpt lat="23.642153" lon="120.809515"><ele>2000</ele></trkpt>
+<trkpt lat="23.642223" lon="120.810282"><ele>2009</ele></trkpt>
+<trkpt lat="23.642405" lon="120.811015"><ele>2035</ele></trkpt>
+<trkpt lat="23.642661" lon="120.811424"><ele>2053</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.635788" lon="120.792897"><ele>1681</ele></trkpt>
+<trkpt lat="23.635625" lon="120.793426"><ele>1685</ele></trkpt>
+<trkpt lat="23.635669" lon="120.793615"><ele>1695</ele></trkpt>
+<trkpt lat="23.636329" lon="120.793346"><ele>1713</ele></trkpt>
+<trkpt lat="23.636917" lon="120.793255"><ele>1726</ele></trkpt>
+<trkpt lat="23.636294" lon="120.793581"><ele>1735</ele></trkpt>
+<trkpt lat="23.636101" lon="120.794035"><ele>1751</ele></trkpt>
+<trkpt lat="23.636602" lon="120.793486"><ele>1734</ele></trkpt>
+<trkpt lat="23.636411" lon="120.794064"><ele>1756</ele></trkpt>
+<trkpt lat="23.636158" lon="120.794673"><ele>1762</ele></trkpt>
+<trkpt lat="23.636485" lon="120.795311"><ele>1770</ele></trkpt>
+<trkpt lat="23.636571" lon="120.796064"><ele>1781</ele></trkpt>
+<trkpt lat="23.636969" lon="120.796651"><ele>1783</ele></trkpt>
+<trkpt lat="23.637256" lon="120.797363"><ele>1786</ele></trkpt>
+<trkpt lat="23.637274" lon="120.797433"><ele>1786</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

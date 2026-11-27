@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鯉魚山賞鳥步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/300961171"><text>OpenStreetMap way 300961171</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.922284" lon="121.511215"><name>登山口（低端）</name></wpt>
+<trk><name>鯉魚山賞鳥步道</name>
+<trkseg>
+<trkpt lat="23.922284" lon="121.511215"><ele>160</ele></trkpt>
+<trkpt lat="23.922535" lon="121.511795"><ele>176</ele></trkpt>
+<trkpt lat="23.922243" lon="121.512512"><ele>198</ele></trkpt>
+<trkpt lat="23.921896" lon="121.513190"><ele>229</ele></trkpt>
+<trkpt lat="23.921714" lon="121.513668"><ele>250</ele></trkpt>
+<trkpt lat="23.922019" lon="121.514270"><ele>256</ele></trkpt>
+<trkpt lat="23.921596" lon="121.514907"><ele>283</ele></trkpt>
+<trkpt lat="23.921093" lon="121.515446"><ele>306</ele></trkpt>
+<trkpt lat="23.920599" lon="121.515995"><ele>322</ele></trkpt>
+<trkpt lat="23.920019" lon="121.516449"><ele>347</ele></trkpt>
+<trkpt lat="23.919485" lon="121.516961"><ele>371</ele></trkpt>
+<trkpt lat="23.919093" lon="121.517617"><ele>406</ele></trkpt>
+<trkpt lat="23.919046" lon="121.518402"><ele>441</ele></trkpt>
+<trkpt lat="23.918567" lon="121.518548"><ele>452</ele></trkpt>
+<trkpt lat="23.918278" lon="121.519268"><ele>495</ele></trkpt>
+<trkpt lat="23.918072" lon="121.520014"><ele>536</ele></trkpt>
+<trkpt lat="23.917820" lon="121.520742"><ele>560</ele></trkpt>
+<trkpt lat="23.917744" lon="121.520912"><ele>559</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

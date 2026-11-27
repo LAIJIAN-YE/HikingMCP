@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>虎頭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7794015"><text>OpenStreetMap relation 7794015</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.494791" lon="121.350872"><name>登山口（低端）</name></wpt>
+<trk><name>虎頭山步道</name>
+<trkseg>
+<trkpt lat="23.494791" lon="121.350872"><ele>161</ele></trkpt>
+<trkpt lat="23.495363" lon="121.350408"><ele>177</ele></trkpt>
+<trkpt lat="23.495974" lon="121.350005"><ele>197</ele></trkpt>
+<trkpt lat="23.496032" lon="121.349389"><ele>210</ele></trkpt>
+<trkpt lat="23.496482" lon="121.349496"><ele>220</ele></trkpt>
+<trkpt lat="23.496992" lon="121.348964"><ele>250</ele></trkpt>
+<trkpt lat="23.497651" lon="121.348775"><ele>259</ele></trkpt>
+<trkpt lat="23.498348" lon="121.348865"><ele>270</ele></trkpt>
+<trkpt lat="23.498845" lon="121.348410"><ele>290</ele></trkpt>
+<trkpt lat="23.499250" lon="121.347770"><ele>312</ele></trkpt>
+<trkpt lat="23.499587" lon="121.348064"><ele>315</ele></trkpt>
+<trkpt lat="23.500281" lon="121.347951"><ele>344</ele></trkpt>
+<trkpt lat="23.500871" lon="121.347694"><ele>366</ele></trkpt>
+<trkpt lat="23.500805" lon="121.348345"><ele>360</ele></trkpt>
+<trkpt lat="23.500756" lon="121.349093"><ele>352</ele></trkpt>
+<trkpt lat="23.501327" lon="121.348825"><ele>374</ele></trkpt>
+<trkpt lat="23.501626" lon="121.349169"><ele>376</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.495187" lon="121.345346"><ele>178</ele></trkpt>
+<trkpt lat="23.495671" lon="121.345861"><ele>187</ele></trkpt>
+<trkpt lat="23.496328" lon="121.346088"><ele>207</ele></trkpt>
+<trkpt lat="23.496548" lon="121.346633"><ele>218</ele></trkpt>
+<trkpt lat="23.497004" lon="121.347081"><ele>236</ele></trkpt>
+<trkpt lat="23.497223" lon="121.347785"><ele>255</ele></trkpt>
+<trkpt lat="23.497528" lon="121.348480"><ele>260</ele></trkpt>
+<trkpt lat="23.497335" lon="121.348740"><ele>256</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

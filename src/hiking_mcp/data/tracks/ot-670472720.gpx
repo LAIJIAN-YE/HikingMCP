@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石公厝山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/670472720"><text>OpenStreetMap way 670472720</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.056891" lon="121.224313"><name>登山口（低端）</name></wpt>
+<trk><name>石公厝山徑</name>
+<trkseg>
+<trkpt lat="23.054588" lon="121.224765"><ele>441</ele></trkpt>
+<trkpt lat="23.054910" lon="121.224159"><ele>441</ele></trkpt>
+<trkpt lat="23.055516" lon="121.224107"><ele>431</ele></trkpt>
+<trkpt lat="23.056140" lon="121.223817"><ele>411</ele></trkpt>
+<trkpt lat="23.056606" lon="121.224117"><ele>402</ele></trkpt>
+<trkpt lat="23.056891" lon="121.224313"><ele>392</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

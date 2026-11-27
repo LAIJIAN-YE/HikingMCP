@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紗帽山 步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/6000374"><text>OpenStreetMap relation 6000374</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.149920" lon="121.548010"><name>登山口（低端）</name></wpt>
+<trk><name>紗帽山 步道</name>
+<trkseg>
+<trkpt lat="25.148506" lon="121.543457"><ele>641</ele></trkpt>
+<trkpt lat="25.148047" lon="121.543319"><ele>637</ele></trkpt>
+<trkpt lat="25.147685" lon="121.543401"><ele>618</ele></trkpt>
+<trkpt lat="25.147186" lon="121.543652"><ele>601</ele></trkpt>
+<trkpt lat="25.146644" lon="121.543249"><ele>584</ele></trkpt>
+<trkpt lat="25.146180" lon="121.542859"><ele>547</ele></trkpt>
+<trkpt lat="25.145831" lon="121.542504"><ele>518</ele></trkpt>
+<trkpt lat="25.145378" lon="121.542420"><ele>489</ele></trkpt>
+<trkpt lat="25.145093" lon="121.541922"><ele>453</ele></trkpt>
+<trkpt lat="25.144558" lon="121.541679"><ele>416</ele></trkpt>
+<trkpt lat="25.144078" lon="121.541780"><ele>393</ele></trkpt>
+<trkpt lat="25.143407" lon="121.541523"><ele>358</ele></trkpt>
+<trkpt lat="25.142854" lon="121.541348"><ele>337</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.148250" lon="121.543757"><ele>634</ele></trkpt>
+<trkpt lat="25.148302" lon="121.543738"><ele>636</ele></trkpt>
+<trkpt lat="25.147830" lon="121.543873"><ele>620</ele></trkpt>
+<trkpt lat="25.147723" lon="121.544428"><ele>607</ele></trkpt>
+<trkpt lat="25.147660" lon="121.545124"><ele>595</ele></trkpt>
+<trkpt lat="25.147563" lon="121.545586"><ele>580</ele></trkpt>
+<trkpt lat="25.147113" lon="121.545828"><ele>570</ele></trkpt>
+<trkpt lat="25.147356" lon="121.546160"><ele>554</ele></trkpt>
+<trkpt lat="25.147294" lon="121.546435"><ele>535</ele></trkpt>
+<trkpt lat="25.147041" lon="121.546768"><ele>501</ele></trkpt>
+<trkpt lat="25.147699" lon="121.547053"><ele>488</ele></trkpt>
+<trkpt lat="25.148312" lon="121.547402"><ele>468</ele></trkpt>
+<trkpt lat="25.148875" lon="121.547690"><ele>453</ele></trkpt>
+<trkpt lat="25.149495" lon="121.547831"><ele>430</ele></trkpt>
+<trkpt lat="25.149920" lon="121.548010"><ele>416</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

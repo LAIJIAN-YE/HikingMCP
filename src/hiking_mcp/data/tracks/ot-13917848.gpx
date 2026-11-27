@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>百段崎古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13917848"><text>OpenStreetMap relation 13917848</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.635656" lon="121.018889"><name>登山口（低端）</name></wpt>
+<trk><name>百段崎古道</name>
+<trkseg>
+<trkpt lat="24.635656" lon="121.018889"><ele>205</ele></trkpt>
+<trkpt lat="24.636155" lon="121.019165"><ele>214</ele></trkpt>
+<trkpt lat="24.636537" lon="121.019749"><ele>213</ele></trkpt>
+<trkpt lat="24.636980" lon="121.020325"><ele>223</ele></trkpt>
+<trkpt lat="24.637604" lon="121.020612"><ele>229</ele></trkpt>
+<trkpt lat="24.638239" lon="121.020647"><ele>237</ele></trkpt>
+<trkpt lat="24.638787" lon="121.020612"><ele>252</ele></trkpt>
+<trkpt lat="24.639375" lon="121.020918"><ele>269</ele></trkpt>
+<trkpt lat="24.639922" lon="121.021283"><ele>285</ele></trkpt>
+<trkpt lat="24.640467" lon="121.021743"><ele>311</ele></trkpt>
+<trkpt lat="24.641062" lon="121.022089"><ele>340</ele></trkpt>
+<trkpt lat="24.641559" lon="121.022599"><ele>359</ele></trkpt>
+<trkpt lat="24.641813" lon="121.023296"><ele>360</ele></trkpt>
+<trkpt lat="24.641813" lon="121.023297"><ele>360</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

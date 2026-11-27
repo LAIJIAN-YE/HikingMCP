@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>神桌山東峰登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1361968649"><text>OpenStreetMap way 1361968649</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.583243" lon="120.984187"><name>登山口（低端）</name></wpt>
+<trk><name>神桌山東峰登山路線</name>
+<trkseg>
+<trkpt lat="24.580864" lon="120.978430"><ele>553</ele></trkpt>
+<trkpt lat="24.581260" lon="120.979058"><ele>546</ele></trkpt>
+<trkpt lat="24.581196" lon="120.979804"><ele>551</ele></trkpt>
+<trkpt lat="24.581596" lon="120.980459"><ele>554</ele></trkpt>
+<trkpt lat="24.581550" lon="120.981225"><ele>570</ele></trkpt>
+<trkpt lat="24.581547" lon="120.981995"><ele>582</ele></trkpt>
+<trkpt lat="24.581829" lon="120.982721"><ele>576</ele></trkpt>
+<trkpt lat="24.582327" lon="120.983222"><ele>572</ele></trkpt>
+<trkpt lat="24.582638" lon="120.983861"><ele>554</ele></trkpt>
+<trkpt lat="24.583214" lon="120.984181"><ele>522</ele></trkpt>
+<trkpt lat="24.583243" lon="120.984187"><ele>521</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

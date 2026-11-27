@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雪關山步道(大矢夫山)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/570606512"><text>OpenStreetMap way 570606512</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.271817" lon="121.220961"><name>登山口（低端）</name></wpt>
+<trk><name>雪關山步道(大矢夫山)</name>
+<trkseg>
+<trkpt lat="24.271817" lon="121.220961"><ele>1540</ele></trkpt>
+<trkpt lat="24.272375" lon="121.220464"><ele>1546</ele></trkpt>
+<trkpt lat="24.272980" lon="121.220055"><ele>1558</ele></trkpt>
+<trkpt lat="24.273549" lon="121.219577"><ele>1565</ele></trkpt>
+<trkpt lat="24.274168" lon="121.219506"><ele>1584</ele></trkpt>
+<trkpt lat="24.274811" lon="121.219387"><ele>1607</ele></trkpt>
+<trkpt lat="24.275085" lon="121.218675"><ele>1599</ele></trkpt>
+<trkpt lat="24.275429" lon="121.217995"><ele>1601</ele></trkpt>
+<trkpt lat="24.276143" lon="121.217931"><ele>1599</ele></trkpt>
+<trkpt lat="24.276760" lon="121.218009"><ele>1611</ele></trkpt>
+<trkpt lat="24.277447" lon="121.218207"><ele>1600</ele></trkpt>
+<trkpt lat="24.278098" lon="121.217999"><ele>1573</ele></trkpt>
+<trkpt lat="24.278564" lon="121.218414"><ele>1585</ele></trkpt>
+<trkpt lat="24.278980" lon="121.218395"><ele>1598</ele></trkpt>
+<trkpt lat="24.279259" lon="121.217720"><ele>1619</ele></trkpt>
+<trkpt lat="24.279378" lon="121.216982"><ele>1670</ele></trkpt>
+<trkpt lat="24.279518" lon="121.216214"><ele>1678</ele></trkpt>
+<trkpt lat="24.279913" lon="121.215572"><ele>1687</ele></trkpt>
+<trkpt lat="24.280492" lon="121.215130"><ele>1703</ele></trkpt>
+<trkpt lat="24.280990" lon="121.214583"><ele>1721</ele></trkpt>
+<trkpt lat="24.280651" lon="121.213953"><ele>1761</ele></trkpt>
+<trkpt lat="24.280119" lon="121.213898"><ele>1785</ele></trkpt>
+<trkpt lat="24.279969" lon="121.213158"><ele>1831</ele></trkpt>
+<trkpt lat="24.279694" lon="121.212601"><ele>1876</ele></trkpt>
+<trkpt lat="24.279588" lon="121.211830"><ele>1923</ele></trkpt>
+<trkpt lat="24.279555" lon="121.211084"><ele>1956</ele></trkpt>
+<trkpt lat="24.278941" lon="121.210686"><ele>1982</ele></trkpt>
+<trkpt lat="24.278363" lon="121.210419"><ele>1982</ele></trkpt>
+<trkpt lat="24.277721" lon="121.210424"><ele>1988</ele></trkpt>
+<trkpt lat="24.277283" lon="121.210204"><ele>1989</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

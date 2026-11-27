@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>環潭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19754870"><text>OpenStreetMap relation 19754870</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.963799" lon="120.997895"><name>登山口（低端）</name></wpt>
+<trk><name>環潭步道</name>
+<trkseg>
+<trkpt lat="23.959570" lon="120.994328"><ele>534</ele></trkpt>
+<trkpt lat="23.958912" lon="120.994571"><ele>533</ele></trkpt>
+<trkpt lat="23.958520" lon="120.995199"><ele>526</ele></trkpt>
+<trkpt lat="23.958141" lon="120.995753"><ele>531</ele></trkpt>
+<trkpt lat="23.958519" lon="120.996395"><ele>536</ele></trkpt>
+<trkpt lat="23.958848" lon="120.997026"><ele>526</ele></trkpt>
+<trkpt lat="23.958905" lon="120.997782"><ele>525</ele></trkpt>
+<trkpt lat="23.959368" lon="120.998380"><ele>524</ele></trkpt>
+<trkpt lat="23.959823" lon="120.998983"><ele>526</ele></trkpt>
+<trkpt lat="23.960390" lon="120.999445"><ele>527</ele></trkpt>
+<trkpt lat="23.961073" lon="120.999690"><ele>526</ele></trkpt>
+<trkpt lat="23.961735" lon="120.999991"><ele>523</ele></trkpt>
+<trkpt lat="23.962445" lon="121.000052"><ele>523</ele></trkpt>
+<trkpt lat="23.963012" lon="120.999688"><ele>524</ele></trkpt>
+<trkpt lat="23.963676" lon="120.999594"><ele>524</ele></trkpt>
+<trkpt lat="23.963832" lon="120.999652"><ele>524</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.960169" lon="120.995199"><ele>528</ele></trkpt>
+<trkpt lat="23.959990" lon="120.994463"><ele>536</ele></trkpt>
+<trkpt lat="23.959695" lon="120.994502"><ele>530</ele></trkpt>
+<trkpt lat="23.960138" lon="120.995122"><ele>528</ele></trkpt>
+<trkpt lat="23.960531" lon="120.995736"><ele>539</ele></trkpt>
+<trkpt lat="23.960608" lon="120.996490"><ele>529</ele></trkpt>
+<trkpt lat="23.960870" lon="120.997222"><ele>540</ele></trkpt>
+<trkpt lat="23.961068" lon="120.997934"><ele>527</ele></trkpt>
+<trkpt lat="23.961544" lon="120.997626"><ele>535</ele></trkpt>
+<trkpt lat="23.962166" lon="120.997263"><ele>528</ele></trkpt>
+<trkpt lat="23.962528" lon="120.996643"><ele>526</ele></trkpt>
+<trkpt lat="23.962774" lon="120.996691"><ele>524</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.964227" lon="120.998871"><ele>523</ele></trkpt>
+<trkpt lat="23.963754" lon="120.999455"><ele>524</ele></trkpt>
+<trkpt lat="23.963963" lon="120.999076"><ele>523</ele></trkpt>
+<trkpt lat="23.963781" lon="120.998431"><ele>524</ele></trkpt>
+<trkpt lat="23.963799" lon="120.997895"><ele>526</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

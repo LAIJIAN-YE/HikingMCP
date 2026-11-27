@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石井山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1028081795"><text>OpenStreetMap way 1028081795</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.701394" lon="121.000456"><name>登山口（低端）</name></wpt>
+<trk><name>石井山登山路線</name>
+<trkseg>
+<trkpt lat="24.701394" lon="121.000456"><ele>101</ele></trkpt>
+<trkpt lat="24.701980" lon="120.999998"><ele>118</ele></trkpt>
+<trkpt lat="24.702537" lon="120.999779"><ele>127</ele></trkpt>
+<trkpt lat="24.703189" lon="120.999575"><ele>143</ele></trkpt>
+<trkpt lat="24.703694" lon="120.999372"><ele>151</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

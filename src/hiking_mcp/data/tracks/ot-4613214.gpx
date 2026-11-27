@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>海芋環狀步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4613214"><text>OpenStreetMap relation 4613214</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.172787" lon="121.533200"><name>登山口（低端）</name></wpt>
+<trk><name>海芋環狀步道</name>
+<trkseg>
+<trkpt lat="25.172787" lon="121.533200"><ele>628</ele></trkpt>
+<trkpt lat="25.173323" lon="121.533402"><ele>628</ele></trkpt>
+<trkpt lat="25.173934" lon="121.533575"><ele>631</ele></trkpt>
+<trkpt lat="25.174584" lon="121.533718"><ele>634</ele></trkpt>
+<trkpt lat="25.175173" lon="121.533509"><ele>639</ele></trkpt>
+<trkpt lat="25.175628" lon="121.533149"><ele>644</ele></trkpt>
+<trkpt lat="25.175648" lon="121.533079"><ele>644</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

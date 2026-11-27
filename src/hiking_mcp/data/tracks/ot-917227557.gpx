@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀石步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/917227557"><text>OpenStreetMap way 917227557</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.686290" lon="121.226774"><name>登山口（低端）</name></wpt>
+<trk><name>觀石步道</name>
+<trkseg>
+<trkpt lat="24.686945" lon="121.228476"><ele>493</ele></trkpt>
+<trkpt lat="24.687042" lon="121.227695"><ele>479</ele></trkpt>
+<trkpt lat="24.686947" lon="121.227046"><ele>474</ele></trkpt>
+<trkpt lat="24.686743" lon="121.226736"><ele>466</ele></trkpt>
+<trkpt lat="24.686349" lon="121.226754"><ele>475</ele></trkpt>
+<trkpt lat="24.686290" lon="121.226774"><ele>477</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

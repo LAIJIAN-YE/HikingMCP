@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石壁潭山南稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1144264540"><text>OpenStreetMap way 1144264540</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.750048" lon="121.111651"><name>登山口（低端）</name></wpt>
+<trk><name>石壁潭山南稜線</name>
+<trkseg>
+<trkpt lat="24.756674" lon="121.110078"><ele>399</ele></trkpt>
+<trkpt lat="24.756113" lon="121.110459"><ele>382</ele></trkpt>
+<trkpt lat="24.755418" lon="121.110464"><ele>365</ele></trkpt>
+<trkpt lat="24.754954" lon="121.110242"><ele>352</ele></trkpt>
+<trkpt lat="24.754255" lon="121.110322"><ele>336</ele></trkpt>
+<trkpt lat="24.753796" lon="121.110875"><ele>312</ele></trkpt>
+<trkpt lat="24.753239" lon="121.110661"><ele>312</ele></trkpt>
+<trkpt lat="24.752609" lon="121.110860"><ele>286</ele></trkpt>
+<trkpt lat="24.752110" lon="121.111318"><ele>263</ele></trkpt>
+<trkpt lat="24.751593" lon="121.111308"><ele>266</ele></trkpt>
+<trkpt lat="24.751073" lon="121.111572"><ele>246</ele></trkpt>
+<trkpt lat="24.750782" lon="121.111962"><ele>217</ele></trkpt>
+<trkpt lat="24.750358" lon="121.111390"><ele>217</ele></trkpt>
+<trkpt lat="24.749823" lon="121.110861"><ele>210</ele></trkpt>
+<trkpt lat="24.749622" lon="121.111068"><ele>194</ele></trkpt>
+<trkpt lat="24.750048" lon="121.111651"><ele>196</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大棟尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1097706375"><text>OpenStreetMap way 1097706375</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.991948" lon="121.367444"><name>登山口（低端）</name></wpt>
+<trk><name>大棟尾山步道</name>
+<trkseg>
+<trkpt lat="24.991948" lon="121.367444"><ele>234</ele></trkpt>
+<trkpt lat="24.991687" lon="121.368161"><ele>241</ele></trkpt>
+<trkpt lat="24.991773" lon="121.368869"><ele>242</ele></trkpt>
+<trkpt lat="24.992112" lon="121.369551"><ele>247</ele></trkpt>
+<trkpt lat="24.992362" lon="121.370271"><ele>252</ele></trkpt>
+<trkpt lat="24.992511" lon="121.371028"><ele>258</ele></trkpt>
+<trkpt lat="24.992857" lon="121.371703"><ele>262</ele></trkpt>
+<trkpt lat="24.993116" lon="121.372419"><ele>258</ele></trkpt>
+<trkpt lat="24.993280" lon="121.373175"><ele>270</ele></trkpt>
+<trkpt lat="24.993468" lon="121.373923"><ele>278</ele></trkpt>
+<trkpt lat="24.993625" lon="121.374665"><ele>285</ele></trkpt>
+<trkpt lat="24.993675" lon="121.374942"><ele>289</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

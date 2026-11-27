@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>處女瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411941754"><text>OpenStreetMap way 411941754</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.819602" lon="121.450340"><name>登山口（低端）</name></wpt>
+<trk><name>處女瀑布步道</name>
+<trkseg>
+<trkpt lat="24.819294" lon="121.450732"><ele>536</ele></trkpt>
+<trkpt lat="24.819409" lon="121.451453"><ele>552</ele></trkpt>
+<trkpt lat="24.819310" lon="121.452208"><ele>575</ele></trkpt>
+<trkpt lat="24.819367" lon="121.452955"><ele>581</ele></trkpt>
+<trkpt lat="24.819425" lon="121.453540"><ele>597</ele></trkpt>
+<trkpt lat="24.819352" lon="121.452934"><ele>581</ele></trkpt>
+<trkpt lat="24.819405" lon="121.453600"><ele>599</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.819644" lon="121.450674"><ele>521</ele></trkpt>
+<trkpt lat="24.819492" lon="121.450746"><ele>528</ele></trkpt>
+<trkpt lat="24.819742" lon="121.450480"><ele>513</ele></trkpt>
+<trkpt lat="24.819602" lon="121.450340"><ele>518</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

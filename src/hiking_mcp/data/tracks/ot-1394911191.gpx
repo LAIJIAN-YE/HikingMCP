@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>慶和煤礦捨石山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1394911191"><text>OpenStreetMap way 1394911191</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.017470" lon="121.767201"><name>登山口（低端）</name></wpt>
+<trk><name>慶和煤礦捨石山步道</name>
+<trkseg>
+<trkpt lat="25.017470" lon="121.767201"><ele>268</ele></trkpt>
+<trkpt lat="25.018113" lon="121.766983"><ele>262</ele></trkpt>
+<trkpt lat="25.018536" lon="121.767076"><ele>261</ele></trkpt>
+<trkpt lat="25.019057" lon="121.767590"><ele>276</ele></trkpt>
+<trkpt lat="25.019578" lon="121.767290"><ele>255</ele></trkpt>
+<trkpt lat="25.020102" lon="121.767511"><ele>264</ele></trkpt>
+<trkpt lat="25.020386" lon="121.767940"><ele>269</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.017555" lon="121.767203"><ele>268</ele></trkpt>
+<trkpt lat="25.017625" lon="121.767205"><ele>269</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

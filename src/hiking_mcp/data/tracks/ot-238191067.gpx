@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>旗靈縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/238191067"><text>OpenStreetMap way 238191067</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.896800" lon="120.497050"><name>登山口（低端）</name></wpt>
+<trk><name>旗靈縱走</name>
+<trkseg>
+<trkpt lat="22.896800" lon="120.497050"><ele>271</ele></trkpt>
+<trkpt lat="22.897432" lon="120.497394"><ele>274</ele></trkpt>
+<trkpt lat="22.897996" lon="120.497857"><ele>264</ele></trkpt>
+<trkpt lat="22.898387" lon="120.498509"><ele>265</ele></trkpt>
+<trkpt lat="22.898736" lon="120.499190"><ele>255</ele></trkpt>
+<trkpt lat="22.899202" lon="120.499774"><ele>248</ele></trkpt>
+<trkpt lat="22.899768" lon="120.500244"><ele>238</ele></trkpt>
+<trkpt lat="22.900224" lon="120.500803"><ele>241</ele></trkpt>
+<trkpt lat="22.900560" lon="120.501483"><ele>251</ele></trkpt>
+<trkpt lat="22.900797" lon="120.502150"><ele>272</ele></trkpt>
+<trkpt lat="22.901299" lon="120.502703"><ele>291</ele></trkpt>
+<trkpt lat="22.901356" lon="120.503409"><ele>306</ele></trkpt>
+<trkpt lat="22.901711" lon="120.504082"><ele>300</ele></trkpt>
+<trkpt lat="22.902357" lon="120.504303"><ele>284</ele></trkpt>
+<trkpt lat="22.902887" lon="120.504828"><ele>289</ele></trkpt>
+<trkpt lat="22.903528" lon="120.505111"><ele>270</ele></trkpt>
+<trkpt lat="22.904017" lon="120.505682"><ele>265</ele></trkpt>
+<trkpt lat="22.904525" lon="120.506206"><ele>263</ele></trkpt>
+<trkpt lat="22.905021" lon="120.506736"><ele>282</ele></trkpt>
+<trkpt lat="22.905240" lon="120.507390"><ele>299</ele></trkpt>
+<trkpt lat="22.905147" lon="120.508110"><ele>295</ele></trkpt>
+<trkpt lat="22.904958" lon="120.508814"><ele>313</ele></trkpt>
+<trkpt lat="22.905316" lon="120.509430"><ele>343</ele></trkpt>
+<trkpt lat="22.905772" lon="120.510016"><ele>331</ele></trkpt>
+<trkpt lat="22.906373" lon="120.510439"><ele>318</ele></trkpt>
+<trkpt lat="22.906987" lon="120.510442"><ele>301</ele></trkpt>
+<trkpt lat="22.907442" lon="120.511046"><ele>300</ele></trkpt>
+<trkpt lat="22.907939" lon="120.511611"><ele>282</ele></trkpt>
+<trkpt lat="22.908401" lon="120.512210"><ele>277</ele></trkpt>
+<trkpt lat="22.908908" lon="120.512746"><ele>300</ele></trkpt>
+<trkpt lat="22.909219" lon="120.513450"><ele>314</ele></trkpt>
+<trkpt lat="22.909555" lon="120.514134"><ele>319</ele></trkpt>
+<trkpt lat="22.909205" lon="120.514710"><ele>357</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>番子坑山稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/701265589"><text>OpenStreetMap way 701265589</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.030409" lon="121.780333"><name>登山口（低端）</name></wpt>
+<trk><name>番子坑山稜線</name>
+<trkseg>
+<trkpt lat="25.034423" lon="121.789774"><ele>486</ele></trkpt>
+<trkpt lat="25.034198" lon="121.789072"><ele>473</ele></trkpt>
+<trkpt lat="25.033653" lon="121.788735"><ele>459</ele></trkpt>
+<trkpt lat="25.033205" lon="121.788140"><ele>452</ele></trkpt>
+<trkpt lat="25.032626" lon="121.787671"><ele>456</ele></trkpt>
+<trkpt lat="25.032154" lon="121.787088"><ele>464</ele></trkpt>
+<trkpt lat="25.031671" lon="121.786574"><ele>449</ele></trkpt>
+<trkpt lat="25.031010" lon="121.786289"><ele>441</ele></trkpt>
+<trkpt lat="25.030508" lon="121.785726"><ele>422</ele></trkpt>
+<trkpt lat="25.030346" lon="121.785052"><ele>396</ele></trkpt>
+<trkpt lat="25.030078" lon="121.784428"><ele>375</ele></trkpt>
+<trkpt lat="25.029979" lon="121.783753"><ele>348</ele></trkpt>
+<trkpt lat="25.030087" lon="121.783029"><ele>326</ele></trkpt>
+<trkpt lat="25.029658" lon="121.782424"><ele>316</ele></trkpt>
+<trkpt lat="25.029213" lon="121.781842"><ele>300</ele></trkpt>
+<trkpt lat="25.028998" lon="121.781292"><ele>285</ele></trkpt>
+<trkpt lat="25.029316" lon="121.780841"><ele>285</ele></trkpt>
+<trkpt lat="25.030012" lon="121.780647"><ele>249</ele></trkpt>
+<trkpt lat="25.030409" lon="121.780333"><ele>238</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>橫路古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/355253897"><text>OpenStreetMap way 355253897</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.720200" lon="120.744858"><name>登山口（低端）</name></wpt>
+<trk><name>橫路古道</name>
+<trkseg>
+<trkpt lat="23.724285" lon="120.749415"><ele>571</ele></trkpt>
+<trkpt lat="23.723956" lon="120.748814"><ele>560</ele></trkpt>
+<trkpt lat="23.723754" lon="120.748116"><ele>535</ele></trkpt>
+<trkpt lat="23.723473" lon="120.747515"><ele>506</ele></trkpt>
+<trkpt lat="23.722901" lon="120.747452"><ele>478</ele></trkpt>
+<trkpt lat="23.722572" lon="120.746863"><ele>443</ele></trkpt>
+<trkpt lat="23.722015" lon="120.746379"><ele>431</ele></trkpt>
+<trkpt lat="23.721407" lon="120.746629"><ele>457</ele></trkpt>
+<trkpt lat="23.720928" lon="120.746159"><ele>461</ele></trkpt>
+<trkpt lat="23.720501" lon="120.745634"><ele>471</ele></trkpt>
+<trkpt lat="23.720175" lon="120.745077"><ele>486</ele></trkpt>
+<trkpt lat="23.720200" lon="120.744858"><ele>490</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

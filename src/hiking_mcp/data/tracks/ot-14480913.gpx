@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>四分子古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14480913"><text>OpenStreetMap relation 14480913</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.964777" lon="121.664028"><name>登山口（低端）</name></wpt>
+<trk><name>四分子古道</name>
+<trkseg>
+<trkpt lat="24.964777" lon="121.664028"><ele>342</ele></trkpt>
+<trkpt lat="24.965152" lon="121.663575"><ele>316</ele></trkpt>
+<trkpt lat="24.965698" lon="121.663228"><ele>308</ele></trkpt>
+<trkpt lat="24.966229" lon="121.662697"><ele>290</ele></trkpt>
+<trkpt lat="24.966888" lon="121.662379"><ele>277</ele></trkpt>
+<trkpt lat="24.967561" lon="121.662158"><ele>243</ele></trkpt>
+<trkpt lat="24.968243" lon="121.661984"><ele>237</ele></trkpt>
+<trkpt lat="24.968670" lon="121.661908"><ele>228</ele></trkpt>
+<trkpt lat="24.969095" lon="121.661568"><ele>218</ele></trkpt>
+<trkpt lat="24.969101" lon="121.661558"><ele>218</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.964777" lon="121.664028"><ele>342</ele></trkpt>
+<trkpt lat="24.964073" lon="121.664021"><ele>347</ele></trkpt>
+<trkpt lat="24.963455" lon="121.664127"><ele>350</ele></trkpt>
+<trkpt lat="24.962871" lon="121.664491"><ele>359</ele></trkpt>
+<trkpt lat="24.962560" lon="121.665137"><ele>380</ele></trkpt>
+<trkpt lat="24.961967" lon="121.665491"><ele>404</ele></trkpt>
+<trkpt lat="24.961297" lon="121.665714"><ele>419</ele></trkpt>
+<trkpt lat="24.960591" lon="121.665818"><ele>432</ele></trkpt>
+<trkpt lat="24.960046" lon="121.666025"><ele>443</ele></trkpt>
+<trkpt lat="24.959679" lon="121.666468"><ele>451</ele></trkpt>
+<trkpt lat="24.959177" lon="121.666466"><ele>461</ele></trkpt>
+<trkpt lat="24.958544" lon="121.666691"><ele>465</ele></trkpt>
+<trkpt lat="24.958068" lon="121.667263"><ele>477</ele></trkpt>
+<trkpt lat="24.957876" lon="121.667955"><ele>486</ele></trkpt>
+<trkpt lat="24.958078" lon="121.668705"><ele>494</ele></trkpt>
+<trkpt lat="24.957773" lon="121.669406"><ele>502</ele></trkpt>
+<trkpt lat="24.957102" lon="121.669640"><ele>507</ele></trkpt>
+<trkpt lat="24.956787" lon="121.669769"><ele>509</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

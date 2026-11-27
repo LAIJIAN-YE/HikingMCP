@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北長城步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15966512"><text>OpenStreetMap relation 15966512</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.566569" lon="120.913054"><name>登山口（低端）</name></wpt>
+<trk><name>北長城步道</name>
+<trkseg>
+<trkpt lat="24.566569" lon="120.913054"><ele>367</ele></trkpt>
+<trkpt lat="24.567007" lon="120.913660"><ele>371</ele></trkpt>
+<trkpt lat="24.567638" lon="120.914036"><ele>364</ele></trkpt>
+<trkpt lat="24.566940" lon="120.914161"><ele>382</ele></trkpt>
+<trkpt lat="24.566314" lon="120.914436"><ele>399</ele></trkpt>
+<trkpt lat="24.565766" lon="120.914795"><ele>412</ele></trkpt>
+<trkpt lat="24.565092" lon="120.914587"><ele>406</ele></trkpt>
+<trkpt lat="24.564430" lon="120.914311"><ele>409</ele></trkpt>
+<trkpt lat="24.563760" lon="120.914595"><ele>414</ele></trkpt>
+<trkpt lat="24.563061" lon="120.914614"><ele>417</ele></trkpt>
+<trkpt lat="24.562388" lon="120.914393"><ele>433</ele></trkpt>
+<trkpt lat="24.561704" lon="120.914581"><ele>449</ele></trkpt>
+<trkpt lat="24.561015" lon="120.914682"><ele>461</ele></trkpt>
+<trkpt lat="24.560362" lon="120.914445"><ele>468</ele></trkpt>
+<trkpt lat="24.559648" lon="120.914408"><ele>470</ele></trkpt>
+<trkpt lat="24.559197" lon="120.914309"><ele>474</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.566569" lon="120.913054"><ele>367</ele></trkpt>
+<trkpt lat="24.566987" lon="120.912413"><ele>356</ele></trkpt>
+<trkpt lat="24.567390" lon="120.911812"><ele>349</ele></trkpt>
+<trkpt lat="24.568020" lon="120.911488"><ele>348</ele></trkpt>
+<trkpt lat="24.568421" lon="120.910854"><ele>356</ele></trkpt>
+<trkpt lat="24.568714" lon="120.910140"><ele>395</ele></trkpt>
+<trkpt lat="24.568748" lon="120.910108"><ele>394</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

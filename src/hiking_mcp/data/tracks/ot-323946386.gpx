@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>陽峰古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/323946386"><text>OpenStreetMap way 323946386</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.152006" lon="121.532929"><name>登山口（低端）</name></wpt>
+<trk><name>陽峰古道</name>
+<trkseg>
+<trkpt lat="25.152006" lon="121.532929"><ele>272</ele></trkpt>
+<trkpt lat="25.152560" lon="121.532584"><ele>275</ele></trkpt>
+<trkpt lat="25.153125" lon="121.532900"><ele>285</ele></trkpt>
+<trkpt lat="25.153649" lon="121.533383"><ele>295</ele></trkpt>
+<trkpt lat="25.154280" lon="121.533723"><ele>301</ele></trkpt>
+<trkpt lat="25.154831" lon="121.533930"><ele>304</ele></trkpt>
+<trkpt lat="25.155474" lon="121.534082"><ele>315</ele></trkpt>
+<trkpt lat="25.155553" lon="121.534396"><ele>326</ele></trkpt>
+<trkpt lat="25.155962" lon="121.535029"><ele>340</ele></trkpt>
+<trkpt lat="25.156600" lon="121.535346"><ele>352</ele></trkpt>
+<trkpt lat="25.157251" lon="121.535606"><ele>369</ele></trkpt>
+<trkpt lat="25.157460" lon="121.535758"><ele>370</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

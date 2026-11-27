@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>著家拉山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/589721583"><text>OpenStreetMap way 589721583</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.406797" lon="120.840866"><name>登山口（低端）</name></wpt>
+<trk><name>著家拉山登山路徑</name>
+<trkseg>
+<trkpt lat="22.406797" lon="120.840866"><ele>782</ele></trkpt>
+<trkpt lat="22.406398" lon="120.840220"><ele>785</ele></trkpt>
+<trkpt lat="22.406268" lon="120.839487"><ele>777</ele></trkpt>
+<trkpt lat="22.406114" lon="120.838811"><ele>776</ele></trkpt>
+<trkpt lat="22.405407" lon="120.838844"><ele>783</ele></trkpt>
+<trkpt lat="22.404797" lon="120.839086"><ele>788</ele></trkpt>
+<trkpt lat="22.404229" lon="120.839365"><ele>787</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

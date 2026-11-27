@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖桶山水管路上切稜線路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1229938803"><text>OpenStreetMap way 1229938803</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.642217" lon="121.659084"><name>登山口（低端）</name></wpt>
+<trk><name>大湖桶山水管路上切稜線路</name>
+<trkseg>
+<trkpt lat="24.642217" lon="121.659084"><ele>495</ele></trkpt>
+<trkpt lat="24.641990" lon="121.658414"><ele>520</ele></trkpt>
+<trkpt lat="24.641949" lon="121.657689"><ele>544</ele></trkpt>
+<trkpt lat="24.642171" lon="121.656943"><ele>553</ele></trkpt>
+<trkpt lat="24.642393" lon="121.656213"><ele>579</ele></trkpt>
+<trkpt lat="24.642341" lon="121.655458"><ele>609</ele></trkpt>
+<trkpt lat="24.642001" lon="121.655065"><ele>635</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

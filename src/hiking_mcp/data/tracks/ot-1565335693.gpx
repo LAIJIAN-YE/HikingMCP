@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>桃林鐵路步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1565335693"><text>OpenStreetMap way 1565335693</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.033129" lon="121.305844"><name>登山口（低端）</name></wpt>
+<trk><name>桃林鐵路步道</name>
+<trkseg>
+<trkpt lat="25.022237" lon="121.310556"><ele>89</ele></trkpt>
+<trkpt lat="25.022881" lon="121.310216"><ele>85</ele></trkpt>
+<trkpt lat="25.023529" lon="121.309871"><ele>85</ele></trkpt>
+<trkpt lat="25.024211" lon="121.309618"><ele>87</ele></trkpt>
+<trkpt lat="25.024902" lon="121.309397"><ele>85</ele></trkpt>
+<trkpt lat="25.025595" lon="121.309184"><ele>85</ele></trkpt>
+<trkpt lat="25.026286" lon="121.308964"><ele>83</ele></trkpt>
+<trkpt lat="25.026975" lon="121.308736"><ele>83</ele></trkpt>
+<trkpt lat="25.027664" lon="121.308507"><ele>83</ele></trkpt>
+<trkpt lat="25.028354" lon="121.308281"><ele>80</ele></trkpt>
+<trkpt lat="25.029038" lon="121.308041"><ele>84</ele></trkpt>
+<trkpt lat="25.029687" lon="121.307696"><ele>82</ele></trkpt>
+<trkpt lat="25.030335" lon="121.307352"><ele>83</ele></trkpt>
+<trkpt lat="25.030983" lon="121.307007"><ele>83</ele></trkpt>
+<trkpt lat="25.031629" lon="121.306657"><ele>87</ele></trkpt>
+<trkpt lat="25.032274" lon="121.306307"><ele>82</ele></trkpt>
+<trkpt lat="25.032920" lon="121.305956"><ele>82</ele></trkpt>
+<trkpt lat="25.033068" lon="121.305876"><ele>81</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.022289" lon="121.310540"><ele>89</ele></trkpt>
+<trkpt lat="25.022933" lon="121.310186"><ele>85</ele></trkpt>
+<trkpt lat="25.023410" lon="121.309925"><ele>85</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.033129" lon="121.305844"><ele>81</ele></trkpt>
+<trkpt lat="25.033785" lon="121.305517"><ele>82</ele></trkpt>
+<trkpt lat="25.034437" lon="121.305185"><ele>82</ele></trkpt>
+<trkpt lat="25.035064" lon="121.304794"><ele>80</ele></trkpt>
+<trkpt lat="25.035718" lon="121.304464"><ele>82</ele></trkpt>
+<trkpt lat="25.036364" lon="121.304115"><ele>80</ele></trkpt>
+<trkpt lat="25.036985" lon="121.303715"><ele>78</ele></trkpt>
+<trkpt lat="25.037591" lon="121.303288"><ele>76</ele></trkpt>
+<trkpt lat="25.038199" lon="121.302863"><ele>80</ele></trkpt>
+<trkpt lat="25.038804" lon="121.302434"><ele>80</ele></trkpt>
+<trkpt lat="25.039405" lon="121.301998"><ele>79</ele></trkpt>
+<trkpt lat="25.039575" lon="121.301861"><ele>79</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.033068" lon="121.305876"><ele>81</ele></trkpt>
+<trkpt lat="25.033129" lon="121.305844"><ele>81</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>千兩山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/236947453"><text>OpenStreetMap way 236947453</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.360743" lon="120.950817"><name>登山口（低端）</name></wpt>
+<trk><name>千兩山步道</name>
+<trkseg>
+<trkpt lat="24.378184" lon="120.945428"><ele>1302</ele></trkpt>
+<trkpt lat="24.377897" lon="120.946066"><ele>1298</ele></trkpt>
+<trkpt lat="24.377890" lon="120.946814"><ele>1284</ele></trkpt>
+<trkpt lat="24.377300" lon="120.947161"><ele>1267</ele></trkpt>
+<trkpt lat="24.376645" lon="120.946990"><ele>1255</ele></trkpt>
+<trkpt lat="24.376334" lon="120.947680"><ele>1247</ele></trkpt>
+<trkpt lat="24.375775" lon="120.948093"><ele>1255</ele></trkpt>
+<trkpt lat="24.375092" lon="120.947916"><ele>1261</ele></trkpt>
+<trkpt lat="24.374443" lon="120.947627"><ele>1254</ele></trkpt>
+<trkpt lat="24.373774" lon="120.947831"><ele>1241</ele></trkpt>
+<trkpt lat="24.373155" lon="120.948136"><ele>1232</ele></trkpt>
+<trkpt lat="24.372589" lon="120.948496"><ele>1209</ele></trkpt>
+<trkpt lat="24.371892" lon="120.948380"><ele>1195</ele></trkpt>
+<trkpt lat="24.371205" lon="120.948603"><ele>1182</ele></trkpt>
+<trkpt lat="24.370594" lon="120.948992"><ele>1161</ele></trkpt>
+<trkpt lat="24.369881" lon="120.949044"><ele>1141</ele></trkpt>
+<trkpt lat="24.369207" lon="120.948961"><ele>1131</ele></trkpt>
+<trkpt lat="24.368530" lon="120.948982"><ele>1116</ele></trkpt>
+<trkpt lat="24.367903" lon="120.949322"><ele>1110</ele></trkpt>
+<trkpt lat="24.367349" lon="120.949812"><ele>1099</ele></trkpt>
+<trkpt lat="24.366721" lon="120.950169"><ele>1073</ele></trkpt>
+<trkpt lat="24.366027" lon="120.950053"><ele>1034</ele></trkpt>
+<trkpt lat="24.365471" lon="120.950411"><ele>1000</ele></trkpt>
+<trkpt lat="24.364816" lon="120.950651"><ele>965</ele></trkpt>
+<trkpt lat="24.364133" lon="120.950769"><ele>922</ele></trkpt>
+<trkpt lat="24.363429" lon="120.950895"><ele>881</ele></trkpt>
+<trkpt lat="24.362767" lon="120.950846"><ele>843</ele></trkpt>
+<trkpt lat="24.362083" lon="120.951066"><ele>812</ele></trkpt>
+<trkpt lat="24.361403" lon="120.951321"><ele>778</ele></trkpt>
+<trkpt lat="24.360787" lon="120.951112"><ele>756</ele></trkpt>
+<trkpt lat="24.360743" lon="120.950817"><ele>745</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

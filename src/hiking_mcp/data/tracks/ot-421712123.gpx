@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>健行步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/421712123"><text>OpenStreetMap way 421712123</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.918511" lon="121.681079"><name>登山口（低端）</name></wpt>
+<trk><name>健行步道</name>
+<trkseg>
+<trkpt lat="24.918511" lon="121.681079"><ele>228</ele></trkpt>
+<trkpt lat="24.919023" lon="121.681143"><ele>241</ele></trkpt>
+<trkpt lat="24.919011" lon="121.680365"><ele>269</ele></trkpt>
+<trkpt lat="24.918974" lon="121.679820"><ele>289</ele></trkpt>
+<trkpt lat="24.918332" lon="121.679863"><ele>284</ele></trkpt>
+<trkpt lat="24.917619" lon="121.679852"><ele>272</ele></trkpt>
+<trkpt lat="24.917058" lon="121.680341"><ele>248</ele></trkpt>
+<trkpt lat="24.916810" lon="121.681055"><ele>234</ele></trkpt>
+<trkpt lat="24.917142" lon="121.681073"><ele>228</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

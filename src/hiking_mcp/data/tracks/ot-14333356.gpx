@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大竹林山越嶺道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14333356"><text>OpenStreetMap relation 14333356</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.038951" lon="121.862955"><name>登山口（低端）</name></wpt>
+<trk><name>大竹林山越嶺道</name>
+<trkseg>
+<trkpt lat="25.046443" lon="121.844172"><ele>182</ele></trkpt>
+<trkpt lat="25.046116" lon="121.844865"><ele>196</ele></trkpt>
+<trkpt lat="25.045839" lon="121.845574"><ele>206</ele></trkpt>
+<trkpt lat="25.046012" lon="121.846264"><ele>220</ele></trkpt>
+<trkpt lat="25.045612" lon="121.846917"><ele>231</ele></trkpt>
+<trkpt lat="25.045536" lon="121.847686"><ele>249</ele></trkpt>
+<trkpt lat="25.045286" lon="121.848405"><ele>265</ele></trkpt>
+<trkpt lat="25.045087" lon="121.849032"><ele>295</ele></trkpt>
+<trkpt lat="25.045233" lon="121.849738"><ele>296</ele></trkpt>
+<trkpt lat="25.045354" lon="121.850493"><ele>280</ele></trkpt>
+<trkpt lat="25.045524" lon="121.851226"><ele>282</ele></trkpt>
+<trkpt lat="25.045703" lon="121.851953"><ele>276</ele></trkpt>
+<trkpt lat="25.045474" lon="121.852502"><ele>255</ele></trkpt>
+<trkpt lat="25.045190" lon="121.852254"><ele>250</ele></trkpt>
+<trkpt lat="25.045154" lon="121.853040"><ele>234</ele></trkpt>
+<trkpt lat="25.044795" lon="121.853692"><ele>226</ele></trkpt>
+<trkpt lat="25.044470" lon="121.854380"><ele>217</ele></trkpt>
+<trkpt lat="25.044221" lon="121.855114"><ele>203</ele></trkpt>
+<trkpt lat="25.043911" lon="121.855760"><ele>196</ele></trkpt>
+<trkpt lat="25.043789" lon="121.856512"><ele>192</ele></trkpt>
+<trkpt lat="25.043332" lon="121.857025"><ele>187</ele></trkpt>
+<trkpt lat="25.042663" lon="121.857267"><ele>156</ele></trkpt>
+<trkpt lat="25.041993" lon="121.857527"><ele>123</ele></trkpt>
+<trkpt lat="25.041300" lon="121.857732"><ele>100</ele></trkpt>
+<trkpt lat="25.040999" lon="121.858200"><ele>83</ele></trkpt>
+<trkpt lat="25.041414" lon="121.858725"><ele>83</ele></trkpt>
+<trkpt lat="25.041375" lon="121.859346"><ele>82</ele></trkpt>
+<trkpt lat="25.040856" lon="121.859802"><ele>75</ele></trkpt>
+<trkpt lat="25.041320" lon="121.860221"><ele>79</ele></trkpt>
+<trkpt lat="25.041529" lon="121.860768"><ele>81</ele></trkpt>
+<trkpt lat="25.041021" lon="121.861275"><ele>77</ele></trkpt>
+<trkpt lat="25.040345" lon="121.861510"><ele>81</ele></trkpt>
+<trkpt lat="25.040191" lon="121.862274"><ele>77</ele></trkpt>
+<trkpt lat="25.039960" lon="121.862770"><ele>59</ele></trkpt>
+<trkpt lat="25.039282" lon="121.862863"><ele>50</ele></trkpt>
+<trkpt lat="25.038951" lon="121.862955"><ele>43</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

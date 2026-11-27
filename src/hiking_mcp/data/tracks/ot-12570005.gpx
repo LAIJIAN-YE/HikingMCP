@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>迴龍古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12570005"><text>OpenStreetMap relation 12570005</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.828679" lon="121.098013"><name>登山口（低端）</name></wpt>
+<trk><name>迴龍古道</name>
+<trkseg>
+<trkpt lat="24.828679" lon="121.098013"><ele>188</ele></trkpt>
+<trkpt lat="24.828785" lon="121.098745"><ele>198</ele></trkpt>
+<trkpt lat="24.828692" lon="121.099480"><ele>202</ele></trkpt>
+<trkpt lat="24.829017" lon="121.100171"><ele>202</ele></trkpt>
+<trkpt lat="24.829134" lon="121.100918"><ele>204</ele></trkpt>
+<trkpt lat="24.829481" lon="121.101533"><ele>205</ele></trkpt>
+<trkpt lat="24.829212" lon="121.102257"><ele>209</ele></trkpt>
+<trkpt lat="24.829669" lon="121.102718"><ele>202</ele></trkpt>
+<trkpt lat="24.829587" lon="121.103460"><ele>208</ele></trkpt>
+<trkpt lat="24.829959" lon="121.104112"><ele>204</ele></trkpt>
+<trkpt lat="24.830207" lon="121.104794"><ele>208</ele></trkpt>
+<trkpt lat="24.830568" lon="121.105372"><ele>209</ele></trkpt>
+<trkpt lat="24.830969" lon="121.105793"><ele>209</ele></trkpt>
+<trkpt lat="24.830937" lon="121.106489"><ele>218</ele></trkpt>
+<trkpt lat="24.831459" lon="121.106080"><ele>214</ele></trkpt>
+<trkpt lat="24.831798" lon="121.105412"><ele>209</ele></trkpt>
+<trkpt lat="24.831666" lon="121.104657"><ele>206</ele></trkpt>
+<trkpt lat="24.831394" lon="121.103952"><ele>206</ele></trkpt>
+<trkpt lat="24.831448" lon="121.103241"><ele>197</ele></trkpt>
+<trkpt lat="24.831982" lon="121.103336"><ele>201</ele></trkpt>
+<trkpt lat="24.831887" lon="121.104016"><ele>210</ele></trkpt>
+<trkpt lat="24.832348" lon="121.104425"><ele>207</ele></trkpt>
+<trkpt lat="24.832834" lon="121.104821"><ele>207</ele></trkpt>
+<trkpt lat="24.833100" lon="121.105526"><ele>207</ele></trkpt>
+<trkpt lat="24.832956" lon="121.106171"><ele>218</ele></trkpt>
+<trkpt lat="24.832898" lon="121.106879"><ele>225</ele></trkpt>
+<trkpt lat="24.833512" lon="121.106766"><ele>214</ele></trkpt>
+<trkpt lat="24.833774" lon="121.107159"><ele>214</ele></trkpt>
+<trkpt lat="24.833624" lon="121.107757"><ele>213</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

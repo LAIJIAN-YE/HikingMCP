@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>對關山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1136888891"><text>OpenStreetMap way 1136888891</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.526847" lon="120.983048"><name>登山口（低端）</name></wpt>
+<trk><name>對關山登山路線</name>
+<trkseg>
+<trkpt lat="23.526847" lon="120.983048"><ele>2501</ele></trkpt>
+<trkpt lat="23.526989" lon="120.983815"><ele>2559</ele></trkpt>
+<trkpt lat="23.527256" lon="120.984539"><ele>2605</ele></trkpt>
+<trkpt lat="23.527816" lon="120.984636"><ele>2626</ele></trkpt>
+<trkpt lat="23.528484" lon="120.984756"><ele>2626</ele></trkpt>
+<trkpt lat="23.529187" lon="120.984863"><ele>2624</ele></trkpt>
+<trkpt lat="23.529897" lon="120.984847"><ele>2632</ele></trkpt>
+<trkpt lat="23.530612" lon="120.984825"><ele>2646</ele></trkpt>
+<trkpt lat="23.531327" lon="120.984908"><ele>2657</ele></trkpt>
+<trkpt lat="23.532045" lon="120.984864"><ele>2666</ele></trkpt>
+<trkpt lat="23.532760" lon="120.984924"><ele>2667</ele></trkpt>
+<trkpt lat="23.533471" lon="120.984917"><ele>2668</ele></trkpt>
+<trkpt lat="23.534167" lon="120.984718"><ele>2693</ele></trkpt>
+<trkpt lat="23.534865" lon="120.984526"><ele>2726</ele></trkpt>
+<trkpt lat="23.535556" lon="120.984336"><ele>2740</ele></trkpt>
+<trkpt lat="23.536156" lon="120.983922"><ele>2764</ele></trkpt>
+<trkpt lat="23.536862" lon="120.983956"><ele>2796</ele></trkpt>
+<trkpt lat="23.537571" lon="120.984015"><ele>2818</ele></trkpt>
+<trkpt lat="23.538269" lon="120.983855"><ele>2851</ele></trkpt>
+<trkpt lat="23.538884" lon="120.983461"><ele>2874</ele></trkpt>
+<trkpt lat="23.539428" lon="120.983005"><ele>2886</ele></trkpt>
+<trkpt lat="23.539731" lon="120.982848"><ele>2880</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

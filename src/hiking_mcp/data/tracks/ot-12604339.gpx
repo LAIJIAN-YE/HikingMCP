@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>復興礦坑越嶺</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12604339"><text>OpenStreetMap relation 12604339</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.082928" lon="121.825696"><name>登山口（低端）</name></wpt>
+<trk><name>復興礦坑越嶺</name>
+<trkseg>
+<trkpt lat="25.079113" lon="121.825823"><ele>120</ele></trkpt>
+<trkpt lat="25.078411" lon="121.825801"><ele>113</ele></trkpt>
+<trkpt lat="25.077701" lon="121.825918"><ele>153</ele></trkpt>
+<trkpt lat="25.077121" lon="121.826264"><ele>164</ele></trkpt>
+<trkpt lat="25.077185" lon="121.827053"><ele>180</ele></trkpt>
+<trkpt lat="25.077047" lon="121.827754"><ele>193</ele></trkpt>
+<trkpt lat="25.076701" lon="121.828431"><ele>204</ele></trkpt>
+<trkpt lat="25.076384" lon="121.828855"><ele>208</ele></trkpt>
+<trkpt lat="25.076884" lon="121.829169"><ele>228</ele></trkpt>
+<trkpt lat="25.076640" lon="121.829910"><ele>248</ele></trkpt>
+<trkpt lat="25.076936" lon="121.829825"><ele>254</ele></trkpt>
+<trkpt lat="25.076944" lon="121.830437"><ele>270</ele></trkpt>
+<trkpt lat="25.077523" lon="121.830261"><ele>269</ele></trkpt>
+<trkpt lat="25.077171" lon="121.830763"><ele>279</ele></trkpt>
+<trkpt lat="25.077148" lon="121.831138"><ele>287</ele></trkpt>
+<trkpt lat="25.076561" lon="121.831548"><ele>306</ele></trkpt>
+<trkpt lat="25.076131" lon="121.831781"><ele>333</ele></trkpt>
+<trkpt lat="25.075511" lon="121.831701"><ele>345</ele></trkpt>
+<trkpt lat="25.075228" lon="121.831948"><ele>351</ele></trkpt>
+<trkpt lat="25.075100" lon="121.832211"><ele>361</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.080224" lon="121.825354"><ele>123</ele></trkpt>
+<trkpt lat="25.079643" lon="121.825724"><ele>133</ele></trkpt>
+<trkpt lat="25.079290" lon="121.825781"><ele>124</ele></trkpt>
+<trkpt lat="25.079994" lon="121.825615"><ele>131</ele></trkpt>
+<trkpt lat="25.080689" lon="121.825556"><ele>134</ele></trkpt>
+<trkpt lat="25.081355" lon="121.825829"><ele>114</ele></trkpt>
+<trkpt lat="25.082022" lon="121.825544"><ele>117</ele></trkpt>
+<trkpt lat="25.082732" lon="121.825624"><ele>112</ele></trkpt>
+<trkpt lat="25.082928" lon="121.825696"><ele>112</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

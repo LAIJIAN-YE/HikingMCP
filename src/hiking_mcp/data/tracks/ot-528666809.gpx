@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>忘憂森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/528666809"><text>OpenStreetMap way 528666809</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.649503" lon="120.793560"><name>登山口（低端）</name></wpt>
+<trk><name>忘憂森林步道</name>
+<trkseg>
+<trkpt lat="23.649503" lon="120.793560"><ele>1959</ele></trkpt>
+<trkpt lat="23.649400" lon="120.794100"><ele>1971</ele></trkpt>
+<trkpt lat="23.648794" lon="120.794487"><ele>1969</ele></trkpt>
+<trkpt lat="23.648347" lon="120.795028"><ele>1970</ele></trkpt>
+<trkpt lat="23.648255" lon="120.795711"><ele>1976</ele></trkpt>
+<trkpt lat="23.647812" lon="120.796254"><ele>1972</ele></trkpt>
+<trkpt lat="23.647518" lon="120.796851"><ele>1976</ele></trkpt>
+<trkpt lat="23.647310" lon="120.797573"><ele>1982</ele></trkpt>
+<trkpt lat="23.647657" lon="120.798206"><ele>1987</ele></trkpt>
+<trkpt lat="23.647556" lon="120.798984"><ele>1990</ele></trkpt>
+<trkpt lat="23.647537" lon="120.799768"><ele>2000</ele></trkpt>
+<trkpt lat="23.648043" lon="120.800290"><ele>2005</ele></trkpt>
+<trkpt lat="23.648364" lon="120.800968"><ele>2016</ele></trkpt>
+<trkpt lat="23.648960" lon="120.801359"><ele>2016</ele></trkpt>
+<trkpt lat="23.648998" lon="120.801367"><ele>2016</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

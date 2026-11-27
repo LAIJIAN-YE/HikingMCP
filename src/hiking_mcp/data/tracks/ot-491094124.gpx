@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>二延平步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/491094124"><text>OpenStreetMap way 491094124</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.417402" lon="120.650868"><name>登山口（低端）</name></wpt>
+<trk><name>二延平步道</name>
+<trkseg>
+<trkpt lat="23.417402" lon="120.650868"><ele>1212</ele></trkpt>
+<trkpt lat="23.418096" lon="120.650711"><ele>1229</ele></trkpt>
+<trkpt lat="23.418624" lon="120.650224"><ele>1249</ele></trkpt>
+<trkpt lat="23.419127" lon="120.650218"><ele>1271</ele></trkpt>
+<trkpt lat="23.419753" lon="120.650249"><ele>1284</ele></trkpt>
+<trkpt lat="23.420306" lon="120.649766"><ele>1295</ele></trkpt>
+<trkpt lat="23.420926" lon="120.649956"><ele>1297</ele></trkpt>
+<trkpt lat="23.421582" lon="120.650265"><ele>1306</ele></trkpt>
+<trkpt lat="23.422263" lon="120.650484"><ele>1321</ele></trkpt>
+<trkpt lat="23.422701" lon="120.651086"><ele>1349</ele></trkpt>
+<trkpt lat="23.423160" lon="120.651588"><ele>1369</ele></trkpt>
+<trkpt lat="23.423574" lon="120.652179"><ele>1401</ele></trkpt>
+<trkpt lat="23.424078" lon="120.652579"><ele>1428</ele></trkpt>
+<trkpt lat="23.424226" lon="120.652710"><ele>1436</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

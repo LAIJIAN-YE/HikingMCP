@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>往鬱杉山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1444225570"><text>OpenStreetMap way 1444225570</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.801152" lon="121.105182"><name>登山口（低端）</name></wpt>
+<trk><name>往鬱杉山步道</name>
+<trkseg>
+<trkpt lat="24.805118" lon="121.106320"><ele>202</ele></trkpt>
+<trkpt lat="24.804480" lon="121.106284"><ele>199</ele></trkpt>
+<trkpt lat="24.803981" lon="121.106485"><ele>194</ele></trkpt>
+<trkpt lat="24.803613" lon="121.106122"><ele>195</ele></trkpt>
+<trkpt lat="24.803043" lon="121.105740"><ele>198</ele></trkpt>
+<trkpt lat="24.802433" lon="121.106005"><ele>194</ele></trkpt>
+<trkpt lat="24.801770" lon="121.106188"><ele>199</ele></trkpt>
+<trkpt lat="24.801678" lon="121.105650"><ele>195</ele></trkpt>
+<trkpt lat="24.801203" lon="121.105197"><ele>193</ele></trkpt>
+<trkpt lat="24.801152" lon="121.105182"><ele>194</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

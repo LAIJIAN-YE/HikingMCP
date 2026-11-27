@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北大武新登山口新路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/847536850"><text>OpenStreetMap way 847536850</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.614256" lon="120.701804"><name>登山口（低端）</name></wpt>
+<trk><name>北大武新登山口新路</name>
+<trkseg>
+<trkpt lat="22.616483" lon="120.701020"><ele>1292</ele></trkpt>
+<trkpt lat="22.615948" lon="120.700540"><ele>1285</ele></trkpt>
+<trkpt lat="22.616139" lon="120.701178"><ele>1279</ele></trkpt>
+<trkpt lat="22.615600" lon="120.700795"><ele>1265</ele></trkpt>
+<trkpt lat="22.615167" lon="120.700195"><ele>1258</ele></trkpt>
+<trkpt lat="22.615089" lon="120.700629"><ele>1244</ele></trkpt>
+<trkpt lat="22.615137" lon="120.701395"><ele>1224</ele></trkpt>
+<trkpt lat="22.614883" lon="120.701427"><ele>1207</ele></trkpt>
+<trkpt lat="22.614415" lon="120.700926"><ele>1206</ele></trkpt>
+<trkpt lat="22.614065" lon="120.701111"><ele>1188</ele></trkpt>
+<trkpt lat="22.614256" lon="120.701804"><ele>1189</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

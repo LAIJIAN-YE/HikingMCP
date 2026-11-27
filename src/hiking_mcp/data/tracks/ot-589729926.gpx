@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>峨眉湖環湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/589729926"><text>OpenStreetMap way 589729926</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.683819" lon="120.988933"><name>登山口（低端）</name></wpt>
+<trk><name>峨眉湖環湖步道</name>
+<trkseg>
+<trkpt lat="24.678991" lon="120.980565"><ele>81</ele></trkpt>
+<trkpt lat="24.679413" lon="120.980677"><ele>75</ele></trkpt>
+<trkpt lat="24.680046" lon="120.980542"><ele>71</ele></trkpt>
+<trkpt lat="24.680621" lon="120.980896"><ele>71</ele></trkpt>
+<trkpt lat="24.681124" lon="120.981449"><ele>73</ele></trkpt>
+<trkpt lat="24.681730" lon="120.981875"><ele>78</ele></trkpt>
+<trkpt lat="24.682249" lon="120.982414"><ele>75</ele></trkpt>
+<trkpt lat="24.682823" lon="120.982863"><ele>71</ele></trkpt>
+<trkpt lat="24.683368" lon="120.983376"><ele>73</ele></trkpt>
+<trkpt lat="24.683864" lon="120.983436"><ele>77</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.679410" lon="120.980682"><ele>75</ele></trkpt>
+<trkpt lat="24.678872" lon="120.981160"><ele>77</ele></trkpt>
+<trkpt lat="24.678786" lon="120.981017"><ele>77</ele></trkpt>
+<trkpt lat="24.679062" lon="120.980556"><ele>81</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.683748" lon="120.989325"><ele>73</ele></trkpt>
+<trkpt lat="24.683877" lon="120.988794"><ele>77</ele></trkpt>
+<trkpt lat="24.684284" lon="120.988187"><ele>83</ele></trkpt>
+<trkpt lat="24.684593" lon="120.987616"><ele>84</ele></trkpt>
+<trkpt lat="24.684530" lon="120.986902"><ele>78</ele></trkpt>
+<trkpt lat="24.684335" lon="120.986510"><ele>76</ele></trkpt>
+<trkpt lat="24.684986" lon="120.986824"><ele>80</ele></trkpt>
+<trkpt lat="24.685500" lon="120.987330"><ele>80</ele></trkpt>
+<trkpt lat="24.685723" lon="120.986869"><ele>74</ele></trkpt>
+<trkpt lat="24.685184" lon="120.986350"><ele>75</ele></trkpt>
+<trkpt lat="24.684558" lon="120.985978"><ele>76</ele></trkpt>
+<trkpt lat="24.683964" lon="120.985742"><ele>73</ele></trkpt>
+<trkpt lat="24.683859" lon="120.984975"><ele>74</ele></trkpt>
+<trkpt lat="24.683670" lon="120.984334"><ele>73</ele></trkpt>
+<trkpt lat="24.683519" lon="120.983609"><ele>72</ele></trkpt>
+<trkpt lat="24.683442" lon="120.983423"><ele>73</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.684262" lon="120.988399"><ele>81</ele></trkpt>
+<trkpt lat="24.683819" lon="120.988933"><ele>76</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

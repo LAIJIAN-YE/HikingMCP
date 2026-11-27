@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>台北大縱走南區茶香大縱走(第六段+第七段)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16362473"><text>OpenStreetMap relation 16362473</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.984471" lon="121.580551"><name>登山口（低端）</name></wpt>
+<trk><name>台北大縱走南區茶香大縱走(第六段+第七段)</name>
+<trkseg>
+<trkpt lat="25.007125" lon="121.565538"><ele>85</ele></trkpt>
+<trkpt lat="25.006677" lon="121.566153"><ele>84</ele></trkpt>
+<trkpt lat="25.005972" lon="121.566252"><ele>82</ele></trkpt>
+<trkpt lat="25.005525" lon="121.566702"><ele>70</ele></trkpt>
+<trkpt lat="25.005322" lon="121.567386"><ele>71</ele></trkpt>
+<trkpt lat="25.004915" lon="121.568037"><ele>69</ele></trkpt>
+<trkpt lat="25.004842" lon="121.568811"><ele>68</ele></trkpt>
+<trkpt lat="25.004837" lon="121.569603"><ele>60</ele></trkpt>
+<trkpt lat="25.004647" lon="121.570367"><ele>62</ele></trkpt>
+<trkpt lat="25.004433" lon="121.571125"><ele>60</ele></trkpt>
+<trkpt lat="25.003950" lon="121.571636"><ele>56</ele></trkpt>
+<trkpt lat="25.003249" lon="121.571815"><ele>54</ele></trkpt>
+<trkpt lat="25.002534" lon="121.571857"><ele>47</ele></trkpt>
+<trkpt lat="25.001840" lon="121.571874"><ele>51</ele></trkpt>
+<trkpt lat="25.001332" lon="121.572414"><ele>37</ele></trkpt>
+<trkpt lat="25.000759" lon="121.572893"><ele>36</ele></trkpt>
+<trkpt lat="25.000361" lon="121.573367"><ele>35</ele></trkpt>
+<trkpt lat="24.999767" lon="121.573814"><ele>32</ele></trkpt>
+<trkpt lat="24.999116" lon="121.574151"><ele>31</ele></trkpt>
+<trkpt lat="24.998458" lon="121.574472"><ele>33</ele></trkpt>
+<trkpt lat="24.997997" lon="121.574514"><ele>29</ele></trkpt>
+<trkpt lat="24.997490" lon="121.573950"><ele>27</ele></trkpt>
+<trkpt lat="24.996992" lon="121.573379"><ele>24</ele></trkpt>
+<trkpt lat="24.996490" lon="121.572810"><ele>23</ele></trkpt>
+<trkpt lat="24.995975" lon="121.572256"><ele>22</ele></trkpt>
+<trkpt lat="24.995327" lon="121.571928"><ele>20</ele></trkpt>
+<trkpt lat="24.994756" lon="121.571820"><ele>20</ele></trkpt>
+<trkpt lat="24.994049" lon="121.571677"><ele>25</ele></trkpt>
+<trkpt lat="24.993341" lon="121.571538"><ele>26</ele></trkpt>
+<trkpt lat="24.992632" lon="121.571397"><ele>32</ele></trkpt>
+<trkpt lat="24.991925" lon="121.571255"><ele>28</ele></trkpt>
+<trkpt lat="24.991774" lon="121.571893"><ele>17</ele></trkpt>
+<trkpt lat="24.991759" lon="121.572687"><ele>20</ele></trkpt>
+<trkpt lat="24.991748" lon="121.573481"><ele>28</ele></trkpt>
+<trkpt lat="24.991709" lon="121.574237"><ele>28</ele></trkpt>
+<trkpt lat="24.991884" lon="121.575006"><ele>27</ele></trkpt>
+<trkpt lat="24.991866" lon="121.575789"><ele>26</ele></trkpt>
+<trkpt lat="24.991498" lon="121.576466"><ele>29</ele></trkpt>
+<trkpt lat="24.990870" lon="121.576820"><ele>31</ele></trkpt>
+<trkpt lat="24.990151" lon="121.576838"><ele>20</ele></trkpt>
+<trkpt lat="24.989432" lon="121.576852"><ele>25</ele></trkpt>
+<trkpt lat="24.988724" lon="121.576993"><ele>27</ele></trkpt>
+<trkpt lat="24.988678" lon="121.577602"><ele>29</ele></trkpt>
+<trkpt lat="24.987965" lon="121.577708"><ele>24</ele></trkpt>
+<trkpt lat="24.987417" lon="121.578102"><ele>26</ele></trkpt>
+<trkpt lat="24.986949" lon="121.578545"><ele>29</ele></trkpt>
+<trkpt lat="24.986463" lon="121.579130"><ele>31</ele></trkpt>
+<trkpt lat="24.985986" lon="121.579705"><ele>29</ele></trkpt>
+<trkpt lat="24.985309" lon="121.579967"><ele>28</ele></trkpt>
+<trkpt lat="24.984657" lon="121.580289"><ele>31</ele></trkpt>
+<trkpt lat="24.984471" lon="121.580551"><ele>36</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

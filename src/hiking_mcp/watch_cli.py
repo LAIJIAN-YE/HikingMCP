@@ -20,7 +20,7 @@ from .watch import DEFAULT_INTERVAL, MIN_INTERVAL, WatchStore, check_all, descri
 
 def _print_list(store: WatchStore) -> None:
     if not store.watches:
-        print("目前沒有缺額通知。可以在網頁的山屋缺額點日期後按「有空位時通知我」，或請 Claude 幫你設定。")
+        print("目前沒有缺額通知。可以在網頁的山屋名額點日期後按「有空位時通知我」，或請 Claude 幫你設定。")
         return
     for w in store.watches:
         kind = {"any": "床位或營位", "beds": "床位", "tents": "營位"}[w.kind]
@@ -73,7 +73,7 @@ def main() -> None:
     except (AttributeError, ValueError):
         pass
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    ap = argparse.ArgumentParser(prog="hiking-watch", description="山屋缺額通知")
+    ap = argparse.ArgumentParser(prog="hiking-watch", description="山屋名額通知")
     ap.add_argument("--loop", action="store_true", help="持續檢查")
     ap.add_argument("--interval", type=int, default=DEFAULT_INTERVAL, help="檢查間隔秒數（最少 300）")
     ap.add_argument("--list", action="store_true", help="列出通知設定")

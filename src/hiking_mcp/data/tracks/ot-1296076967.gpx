@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹子山古道東線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1296076967"><text>OpenStreetMap way 1296076967</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.964402" lon="121.832989"><name>登山口（低端）</name></wpt>
+<trk><name>竹子山古道東線</name>
+<trkseg>
+<trkpt lat="24.964402" lon="121.832989"><ele>426</ele></trkpt>
+<trkpt lat="24.963953" lon="121.833570"><ele>439</ele></trkpt>
+<trkpt lat="24.964114" lon="121.834313"><ele>467</ele></trkpt>
+<trkpt lat="24.963842" lon="121.834993"><ele>481</ele></trkpt>
+<trkpt lat="24.963332" lon="121.835543"><ele>499</ele></trkpt>
+<trkpt lat="24.962915" lon="121.836134"><ele>498</ele></trkpt>
+<trkpt lat="24.962612" lon="121.836678"><ele>508</ele></trkpt>
+<trkpt lat="24.962026" lon="121.836875"><ele>516</ele></trkpt>
+<trkpt lat="24.961375" lon="121.836870"><ele>510</ele></trkpt>
+<trkpt lat="24.960744" lon="121.837177"><ele>516</ele></trkpt>
+<trkpt lat="24.960223" lon="121.837711"><ele>528</ele></trkpt>
+<trkpt lat="24.959594" lon="121.837900"><ele>543</ele></trkpt>
+<trkpt lat="24.958930" lon="121.837929"><ele>570</ele></trkpt>
+<trkpt lat="24.958348" lon="121.838238"><ele>590</ele></trkpt>
+<trkpt lat="24.957769" lon="121.838640"><ele>603</ele></trkpt>
+<trkpt lat="24.957282" lon="121.839015"><ele>617</ele></trkpt>
+<trkpt lat="24.956600" lon="121.839152"><ele>640</ele></trkpt>
+<trkpt lat="24.956123" lon="121.839726"><ele>660</ele></trkpt>
+<trkpt lat="24.955594" lon="121.839913"><ele>670</ele></trkpt>
+<trkpt lat="24.954957" lon="121.839922"><ele>679</ele></trkpt>
+<trkpt lat="24.954291" lon="121.840139"><ele>682</ele></trkpt>
+<trkpt lat="24.954109" lon="121.840258"><ele>680</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

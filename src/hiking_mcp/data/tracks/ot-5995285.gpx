@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>御成路古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5995285"><text>OpenStreetMap relation 5995285</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.886061" lon="121.279607"><name>登山口（低端）</name></wpt>
+<trk><name>御成路古道</name>
+<trkseg>
+<trkpt lat="24.886061" lon="121.279607"><ele>92</ele></trkpt>
+<trkpt lat="24.885665" lon="121.278947"><ele>102</ele></trkpt>
+<trkpt lat="24.885126" lon="121.278461"><ele>116</ele></trkpt>
+<trkpt lat="24.884738" lon="121.277886"><ele>131</ele></trkpt>
+<trkpt lat="24.884325" lon="121.277258"><ele>147</ele></trkpt>
+<trkpt lat="24.884508" lon="121.276840"><ele>163</ele></trkpt>
+<trkpt lat="24.883934" lon="121.276389"><ele>175</ele></trkpt>
+<trkpt lat="24.883358" lon="121.275946"><ele>180</ele></trkpt>
+<trkpt lat="24.883285" lon="121.275818"><ele>180</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

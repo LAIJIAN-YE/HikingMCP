@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>基隆山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7530944"><text>OpenStreetMap relation 7530944</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.111754" lon="121.847471"><name>登山口（低端）</name></wpt>
+<trk><name>基隆山登山步道</name>
+<trkseg>
+<trkpt lat="25.111754" lon="121.847471"><ele>327</ele></trkpt>
+<trkpt lat="25.112397" lon="121.847187"><ele>328</ele></trkpt>
+<trkpt lat="25.113104" lon="121.847253"><ele>342</ele></trkpt>
+<trkpt lat="25.113773" lon="121.847438"><ele>351</ele></trkpt>
+<trkpt lat="25.114338" lon="121.847880"><ele>379</ele></trkpt>
+<trkpt lat="25.114962" lon="121.848085"><ele>407</ele></trkpt>
+<trkpt lat="25.115632" lon="121.848081"><ele>442</ele></trkpt>
+<trkpt lat="25.116210" lon="121.848049"><ele>481</ele></trkpt>
+<trkpt lat="25.116923" lon="121.847974"><ele>510</ele></trkpt>
+<trkpt lat="25.117583" lon="121.848192"><ele>537</ele></trkpt>
+<trkpt lat="25.118216" lon="121.848565"><ele>557</ele></trkpt>
+<trkpt lat="25.118737" lon="121.849088"><ele>569</ele></trkpt>
+<trkpt lat="25.118964" lon="121.849234"><ele>571</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茶亭古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15963322"><text>OpenStreetMap relation 15963322</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.706894" lon="121.134017"><name>登山口（低端）</name></wpt>
+<trk><name>茶亭古道</name>
+<trkseg>
+<trkpt lat="24.706894" lon="121.134017"><ele>265</ele></trkpt>
+<trkpt lat="24.707605" lon="121.133899"><ele>244</ele></trkpt>
+<trkpt lat="24.707680" lon="121.133559"><ele>246</ele></trkpt>
+<trkpt lat="24.707015" lon="121.133861"><ele>265</ele></trkpt>
+<trkpt lat="24.706336" lon="121.134105"><ele>276</ele></trkpt>
+<trkpt lat="24.705635" lon="121.134168"><ele>296</ele></trkpt>
+<trkpt lat="24.704929" lon="121.134275"><ele>322</ele></trkpt>
+<trkpt lat="24.704300" lon="121.134636"><ele>338</ele></trkpt>
+<trkpt lat="24.703611" lon="121.134801"><ele>360</ele></trkpt>
+<trkpt lat="24.703069" lon="121.134883"><ele>369</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石碇尖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1456889301"><text>OpenStreetMap way 1456889301</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.990086" lon="121.662295"><name>登山口（低端）</name></wpt>
+<trk><name>石碇尖步道</name>
+<trkseg>
+<trkpt lat="24.990086" lon="121.662295"><ele>123</ele></trkpt>
+<trkpt lat="24.989991" lon="121.661552"><ele>142</ele></trkpt>
+<trkpt lat="24.989897" lon="121.660967"><ele>165</ele></trkpt>
+<trkpt lat="24.989595" lon="121.660866"><ele>183</ele></trkpt>
+<trkpt lat="24.989050" lon="121.661279"><ele>225</ele></trkpt>
+<trkpt lat="24.988609" lon="121.660891"><ele>235</ele></trkpt>
+<trkpt lat="24.988312" lon="121.661088"><ele>246</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

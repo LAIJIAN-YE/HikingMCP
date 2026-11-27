@@ -346,9 +346,13 @@ def get_peak_track(peak: str) -> dict:
     base = files("hiking_mcp").joinpath("data/tracks")
     coords = json.loads(files("hiking_mcp").joinpath("data/peak_coords.json").read_text(encoding="utf-8")) \
         if files("hiking_mcp").joinpath("data/peak_coords.json").is_file() else {}
+    approach = extras.baiyue_approach()
     return {
         "peak": peak,
         "summit": coords.get(peak),
+        # 從登山口到山頂的完整路線（多段 OSM 路線接起來），時間以這個為準
+        "from_trailhead": approach["peaks"].get(peak),
+        "from_trailhead_note": approach["note"],
         "tracks": [h | {"gpx_path": str(base.joinpath(h["file"])),
                         "osm_url": f"https://www.openstreetmap.org/relation/{h['osm_id']}"} for h in hits],
         "source": meta.get("source", ""),

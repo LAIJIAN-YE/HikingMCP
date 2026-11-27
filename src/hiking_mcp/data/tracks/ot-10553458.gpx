@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大屯坪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10553458"><text>OpenStreetMap relation 10553458</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.177766" lon="121.513735"><name>登山口（低端）</name></wpt>
+<trk><name>大屯坪步道</name>
+<trkseg>
+<trkpt lat="25.172026" lon="121.520561"><ele>887</ele></trkpt>
+<trkpt lat="25.171953" lon="121.519780"><ele>876</ele></trkpt>
+<trkpt lat="25.172105" lon="121.519164"><ele>875</ele></trkpt>
+<trkpt lat="25.172663" lon="121.518669"><ele>865</ele></trkpt>
+<trkpt lat="25.173236" lon="121.518195"><ele>870</ele></trkpt>
+<trkpt lat="25.173501" lon="121.517541"><ele>868</ele></trkpt>
+<trkpt lat="25.174017" lon="121.517069"><ele>870</ele></trkpt>
+<trkpt lat="25.174486" lon="121.517153"><ele>878</ele></trkpt>
+<trkpt lat="25.175198" lon="121.517140"><ele>891</ele></trkpt>
+<trkpt lat="25.175882" lon="121.516995"><ele>893</ele></trkpt>
+<trkpt lat="25.176546" lon="121.516783"><ele>895</ele></trkpt>
+<trkpt lat="25.177235" lon="121.516730"><ele>884</ele></trkpt>
+<trkpt lat="25.177092" lon="121.515973"><ele>868</ele></trkpt>
+<trkpt lat="25.176927" lon="121.515214"><ele>859</ele></trkpt>
+<trkpt lat="25.177067" lon="121.514443"><ele>843</ele></trkpt>
+<trkpt lat="25.177541" lon="121.513948"><ele>824</ele></trkpt>
+<trkpt lat="25.177766" lon="121.513735"><ele>823</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

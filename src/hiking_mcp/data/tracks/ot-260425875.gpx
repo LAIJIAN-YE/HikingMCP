@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>仙山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/260425875"><text>OpenStreetMap way 260425875</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.541966" lon="120.950195"><name>登山口（低端）</name></wpt>
+<trk><name>仙山登山步道</name>
+<trkseg>
+<trkpt lat="24.541966" lon="120.950195"><ele>801</ele></trkpt>
+<trkpt lat="24.542330" lon="120.949534"><ele>760</ele></trkpt>
+<trkpt lat="24.542263" lon="120.949021"><ele>726</ele></trkpt>
+<trkpt lat="24.542846" lon="120.949100"><ele>747</ele></trkpt>
+<trkpt lat="24.542829" lon="120.949425"><ele>764</ele></trkpt>
+<trkpt lat="24.542797" lon="120.950048"><ele>813</ele></trkpt>
+<trkpt lat="24.542762" lon="120.950679"><ele>855</ele></trkpt>
+<trkpt lat="24.542575" lon="120.950904"><ele>864</ele></trkpt>
+<trkpt lat="24.542412" lon="120.950134"><ele>810</ele></trkpt>
+<trkpt lat="24.542248" lon="120.949364"><ele>744</ele></trkpt>
+<trkpt lat="24.541710" lon="120.949192"><ele>719</ele></trkpt>
+<trkpt lat="24.541525" lon="120.949536"><ele>743</ele></trkpt>
+<trkpt lat="24.541596" lon="120.950313"><ele>808</ele></trkpt>
+<trkpt lat="24.541415" lon="120.950677"><ele>820</ele></trkpt>
+<trkpt lat="24.541875" lon="120.951228"><ele>850</ele></trkpt>
+<trkpt lat="24.542357" lon="120.951323"><ele>872</ele></trkpt>
+<trkpt lat="24.542490" lon="120.951559"><ele>878</ele></trkpt>
+<trkpt lat="24.542299" lon="120.952294"><ele>917</ele></trkpt>
+<trkpt lat="24.542548" lon="120.952936"><ele>937</ele></trkpt>
+<trkpt lat="24.542555" lon="120.953650"><ele>936</ele></trkpt>
+<trkpt lat="24.542520" lon="120.953730"><ele>941</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.541932" lon="120.950221"><ele>803</ele></trkpt>
+<trkpt lat="24.541966" lon="120.950195"><ele>801</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

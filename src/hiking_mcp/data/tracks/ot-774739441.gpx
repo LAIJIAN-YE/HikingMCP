@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大屯溪古道-小觀音山北峰</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/774739441"><text>OpenStreetMap way 774739441</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.193698" lon="121.537761"><name>登山口（低端）</name></wpt>
+<trk><name>大屯溪古道-小觀音山北峰</name>
+<trkseg>
+<trkpt lat="25.193698" lon="121.537761"><ele>765</ele></trkpt>
+<trkpt lat="25.193649" lon="121.538550"><ele>787</ele></trkpt>
+<trkpt lat="25.193513" lon="121.539327"><ele>817</ele></trkpt>
+<trkpt lat="25.193166" lon="121.540016"><ele>847</ele></trkpt>
+<trkpt lat="25.192540" lon="121.540327"><ele>890</ele></trkpt>
+<trkpt lat="25.192490" lon="121.541053"><ele>932</ele></trkpt>
+<trkpt lat="25.192296" lon="121.541765"><ele>975</ele></trkpt>
+<trkpt lat="25.192010" lon="121.542488"><ele>1023</ele></trkpt>
+<trkpt lat="25.191906" lon="121.542792"><ele>1034</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

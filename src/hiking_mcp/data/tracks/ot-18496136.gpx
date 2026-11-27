@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>野柳里登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18496136"><text>OpenStreetMap relation 18496136</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.202164" lon="121.686611"><name>登山口（低端）</name></wpt>
+<trk><name>野柳里登山步道</name>
+<trkseg>
+<trkpt lat="25.202164" lon="121.686611"><ele>27</ele></trkpt>
+<trkpt lat="25.202435" lon="121.687315"><ele>27</ele></trkpt>
+<trkpt lat="25.202041" lon="121.687196"><ele>36</ele></trkpt>
+<trkpt lat="25.201404" lon="121.686994"><ele>51</ele></trkpt>
+<trkpt lat="25.201317" lon="121.686257"><ele>49</ele></trkpt>
+<trkpt lat="25.200613" lon="121.686278"><ele>57</ele></trkpt>
+<trkpt lat="25.199980" lon="121.686591"><ele>80</ele></trkpt>
+<trkpt lat="25.199612" lon="121.685977"><ele>80</ele></trkpt>
+<trkpt lat="25.199143" lon="121.685685"><ele>88</ele></trkpt>
+<trkpt lat="25.198829" lon="121.685701"><ele>90</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

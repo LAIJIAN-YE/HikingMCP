@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>賞槑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/321653235"><text>OpenStreetMap way 321653235</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.738727" lon="120.856688"><name>登山口（低端）</name></wpt>
+<trk><name>賞槑步道</name>
+<trkseg>
+<trkpt lat="23.738727" lon="120.856688"><ele>431</ele></trkpt>
+<trkpt lat="23.739024" lon="120.857336"><ele>451</ele></trkpt>
+<trkpt lat="23.739635" lon="120.857708"><ele>445</ele></trkpt>
+<trkpt lat="23.739493" lon="120.858135"><ele>460</ele></trkpt>
+<trkpt lat="23.738813" lon="120.858064"><ele>492</ele></trkpt>
+<trkpt lat="23.738311" lon="120.858098"><ele>501</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

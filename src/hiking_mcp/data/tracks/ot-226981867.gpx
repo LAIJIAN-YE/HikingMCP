@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>斗門古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/226981867"><text>OpenStreetMap way 226981867</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.464986" lon="118.408391"><name>登山口（低端）</name></wpt>
+<trk><name>斗門古道</name>
+<trkseg>
+<trkpt lat="24.462373" lon="118.413942"><ele>211</ele></trkpt>
+<trkpt lat="24.462994" lon="118.414246"><ele>217</ele></trkpt>
+<trkpt lat="24.463549" lon="118.414657"><ele>218</ele></trkpt>
+<trkpt lat="24.463579" lon="118.414134"><ele>192</ele></trkpt>
+<trkpt lat="24.463640" lon="118.413463"><ele>160</ele></trkpt>
+<trkpt lat="24.463361" lon="118.412791"><ele>133</ele></trkpt>
+<trkpt lat="24.463286" lon="118.412078"><ele>107</ele></trkpt>
+<trkpt lat="24.463252" lon="118.411415"><ele>76</ele></trkpt>
+<trkpt lat="24.463126" lon="118.410650"><ele>63</ele></trkpt>
+<trkpt lat="24.463571" lon="118.410069"><ele>46</ele></trkpt>
+<trkpt lat="24.464137" lon="118.409583"><ele>40</ele></trkpt>
+<trkpt lat="24.464548" lon="118.408996"><ele>33</ele></trkpt>
+<trkpt lat="24.464780" lon="118.408425"><ele>31</ele></trkpt>
+<trkpt lat="24.464986" lon="118.408391"><ele>27</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

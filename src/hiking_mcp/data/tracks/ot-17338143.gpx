@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>虎子山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17338143"><text>OpenStreetMap relation 17338143</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.014779" lon="121.943433"><name>登山口（低端）</name></wpt>
+<trk><name>虎子山古道</name>
+<trkseg>
+<trkpt lat="25.014779" lon="121.943433"><ele>22</ele></trkpt>
+<trkpt lat="25.014310" lon="121.943878"><ele>40</ele></trkpt>
+<trkpt lat="25.013642" lon="121.944000"><ele>48</ele></trkpt>
+<trkpt lat="25.013439" lon="121.944706"><ele>42</ele></trkpt>
+<trkpt lat="25.012860" lon="121.944688"><ele>49</ele></trkpt>
+<trkpt lat="25.012179" lon="121.944458"><ele>58</ele></trkpt>
+<trkpt lat="25.011660" lon="121.944032"><ele>65</ele></trkpt>
+<trkpt lat="25.011208" lon="121.943425"><ele>70</ele></trkpt>
+<trkpt lat="25.010654" lon="121.943078"><ele>76</ele></trkpt>
+<trkpt lat="25.010021" lon="121.943217"><ele>84</ele></trkpt>
+<trkpt lat="25.009354" lon="121.943279"><ele>94</ele></trkpt>
+<trkpt lat="25.008797" lon="121.943030"><ele>105</ele></trkpt>
+<trkpt lat="25.008201" lon="121.942623"><ele>123</ele></trkpt>
+<trkpt lat="25.007730" lon="121.942167"><ele>131</ele></trkpt>
+<trkpt lat="25.007030" lon="121.941991"><ele>153</ele></trkpt>
+<trkpt lat="25.006492" lon="121.941729"><ele>165</ele></trkpt>
+<trkpt lat="25.006419" lon="121.942316"><ele>161</ele></trkpt>
+<trkpt lat="25.005788" lon="121.942102"><ele>165</ele></trkpt>
+<trkpt lat="25.005109" lon="121.942163"><ele>168</ele></trkpt>
+<trkpt lat="25.004532" lon="121.941735"><ele>191</ele></trkpt>
+<trkpt lat="25.004033" lon="121.941258"><ele>210</ele></trkpt>
+<trkpt lat="25.003410" lon="121.941098"><ele>222</ele></trkpt>
+<trkpt lat="25.002913" lon="121.940659"><ele>244</ele></trkpt>
+<trkpt lat="25.002334" lon="121.940407"><ele>264</ele></trkpt>
+<trkpt lat="25.001638" lon="121.940358"><ele>270</ele></trkpt>
+<trkpt lat="25.001034" lon="121.940758"><ele>279</ele></trkpt>
+<trkpt lat="25.000385" lon="121.941101"><ele>292</ele></trkpt>
+<trkpt lat="25.000164" lon="121.941292"><ele>297</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

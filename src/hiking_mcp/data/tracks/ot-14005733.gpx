@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿寸坑山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14005733"><text>OpenStreetMap relation 14005733</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.158868" lon="120.895089"><name>登山口（低端）</name></wpt>
+<trk><name>阿寸坑山登山路徑</name>
+<trkseg>
+<trkpt lat="24.158868" lon="120.895089"><ele>772</ele></trkpt>
+<trkpt lat="24.158219" lon="120.894805"><ele>790</ele></trkpt>
+<trkpt lat="24.157589" lon="120.894579"><ele>814</ele></trkpt>
+<trkpt lat="24.157424" lon="120.895011"><ele>827</ele></trkpt>
+<trkpt lat="24.156989" lon="120.894746"><ele>859</ele></trkpt>
+<trkpt lat="24.156871" lon="120.894863"><ele>863</ele></trkpt>
+<trkpt lat="24.156701" lon="120.895127"><ele>865</ele></trkpt>
+<trkpt lat="24.156811" lon="120.894348"><ele>863</ele></trkpt>
+<trkpt lat="24.156725" lon="120.894108"><ele>861</ele></trkpt>
+<trkpt lat="24.156331" lon="120.894413"><ele>888</ele></trkpt>
+<trkpt lat="24.155963" lon="120.894655"><ele>906</ele></trkpt>
+<trkpt lat="24.155288" lon="120.894865"><ele>929</ele></trkpt>
+<trkpt lat="24.155216" lon="120.894887"><ele>928</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

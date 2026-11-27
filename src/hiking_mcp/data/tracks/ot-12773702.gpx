@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蘭陽登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12773702"><text>OpenStreetMap relation 12773702</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.106193" lon="121.853679"><name>登山口（低端）</name></wpt>
+<trk><name>蘭陽登山步道</name>
+<trkseg>
+<trkpt lat="25.104087" lon="121.852398"><ele>410</ele></trkpt>
+<trkpt lat="25.104547" lon="121.852983"><ele>382</ele></trkpt>
+<trkpt lat="25.105180" lon="121.853335"><ele>353</ele></trkpt>
+<trkpt lat="25.105705" lon="121.853842"><ele>321</ele></trkpt>
+<trkpt lat="25.106193" lon="121.853679"><ele>317</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

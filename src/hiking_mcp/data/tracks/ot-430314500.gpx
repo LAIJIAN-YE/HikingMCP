@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>過火坪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/430314500"><text>OpenStreetMap way 430314500</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.996237" lon="121.772439"><name>登山口（低端）</name></wpt>
+<trk><name>過火坪古道</name>
+<trkseg>
+<trkpt lat="24.991317" lon="121.764305"><ele>443</ele></trkpt>
+<trkpt lat="24.991548" lon="121.765057"><ele>442</ele></trkpt>
+<trkpt lat="24.991737" lon="121.765803"><ele>449</ele></trkpt>
+<trkpt lat="24.991606" lon="121.766566"><ele>441</ele></trkpt>
+<trkpt lat="24.991768" lon="121.767253"><ele>432</ele></trkpt>
+<trkpt lat="24.992431" lon="121.767438"><ele>435</ele></trkpt>
+<trkpt lat="24.993017" lon="121.767739"><ele>412</ele></trkpt>
+<trkpt lat="24.993261" lon="121.768286"><ele>391</ele></trkpt>
+<trkpt lat="24.993301" lon="121.768784"><ele>373</ele></trkpt>
+<trkpt lat="24.993586" lon="121.769258"><ele>358</ele></trkpt>
+<trkpt lat="24.994155" lon="121.769733"><ele>341</ele></trkpt>
+<trkpt lat="24.994698" lon="121.770203"><ele>322</ele></trkpt>
+<trkpt lat="24.995150" lon="121.770819"><ele>300</ele></trkpt>
+<trkpt lat="24.995607" lon="121.771432"><ele>284</ele></trkpt>
+<trkpt lat="24.995955" lon="121.772116"><ele>268</ele></trkpt>
+<trkpt lat="24.996237" lon="121.772439"><ele>259</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>日湯真山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/265236549"><text>OpenStreetMap way 265236549</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.624511" lon="120.714550"><name>登山口（低端）</name></wpt>
+<trk><name>日湯真山登山步道</name>
+<trkseg>
+<trkpt lat="22.624511" lon="120.714550"><ele>1538</ele></trkpt>
+<trkpt lat="22.624480" lon="120.713845"><ele>1545</ele></trkpt>
+<trkpt lat="22.624246" lon="120.713142"><ele>1549</ele></trkpt>
+<trkpt lat="22.624489" lon="120.712448"><ele>1545</ele></trkpt>
+<trkpt lat="22.625115" lon="120.712215"><ele>1572</ele></trkpt>
+<trkpt lat="22.625460" lon="120.711612"><ele>1592</ele></trkpt>
+<trkpt lat="22.625898" lon="120.711040"><ele>1606</ele></trkpt>
+<trkpt lat="22.626398" lon="120.710543"><ele>1610</ele></trkpt>
+<trkpt lat="22.626994" lon="120.710139"><ele>1617</ele></trkpt>
+<trkpt lat="22.627385" lon="120.709525"><ele>1624</ele></trkpt>
+<trkpt lat="22.627538" lon="120.708776"><ele>1636</ele></trkpt>
+<trkpt lat="22.627765" lon="120.708085"><ele>1645</ele></trkpt>
+<trkpt lat="22.627993" lon="120.707426"><ele>1654</ele></trkpt>
+<trkpt lat="22.627827" lon="120.706676"><ele>1654</ele></trkpt>
+<trkpt lat="22.627530" lon="120.705970"><ele>1656</ele></trkpt>
+<trkpt lat="22.627373" lon="120.705225"><ele>1672</ele></trkpt>
+<trkpt lat="22.627384" lon="120.704468"><ele>1693</ele></trkpt>
+<trkpt lat="22.627716" lon="120.703890"><ele>1692</ele></trkpt>
+<trkpt lat="22.628288" lon="120.703454"><ele>1690</ele></trkpt>
+<trkpt lat="22.628697" lon="120.702870"><ele>1685</ele></trkpt>
+<trkpt lat="22.629193" lon="120.702344"><ele>1693</ele></trkpt>
+<trkpt lat="22.629444" lon="120.702069"><ele>1685</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

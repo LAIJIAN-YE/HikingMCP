@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹子山古道西線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/525141964"><text>OpenStreetMap way 525141964</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.964402" lon="121.832989"><name>登山口（低端）</name></wpt>
+<trk><name>竹子山古道西線</name>
+<trkseg>
+<trkpt lat="24.954192" lon="121.837977"><ele>671</ele></trkpt>
+<trkpt lat="24.954835" lon="121.837753"><ele>663</ele></trkpt>
+<trkpt lat="24.955237" lon="121.837115"><ele>646</ele></trkpt>
+<trkpt lat="24.955866" lon="121.836856"><ele>624</ele></trkpt>
+<trkpt lat="24.955964" lon="121.836096"><ele>609</ele></trkpt>
+<trkpt lat="24.956450" lon="121.835600"><ele>593</ele></trkpt>
+<trkpt lat="24.957075" lon="121.835273"><ele>575</ele></trkpt>
+<trkpt lat="24.957751" lon="121.835026"><ele>563</ele></trkpt>
+<trkpt lat="24.958454" lon="121.834858"><ele>558</ele></trkpt>
+<trkpt lat="24.959090" lon="121.835060"><ele>553</ele></trkpt>
+<trkpt lat="24.959707" lon="121.834902"><ele>534</ele></trkpt>
+<trkpt lat="24.959922" lon="121.834201"><ele>517</ele></trkpt>
+<trkpt lat="24.960513" lon="121.833872"><ele>503</ele></trkpt>
+<trkpt lat="24.961063" lon="121.833409"><ele>482</ele></trkpt>
+<trkpt lat="24.961729" lon="121.833284"><ele>469</ele></trkpt>
+<trkpt lat="24.962235" lon="121.833754"><ele>469</ele></trkpt>
+<trkpt lat="24.962827" lon="121.833801"><ele>452</ele></trkpt>
+<trkpt lat="24.963460" lon="121.833507"><ele>436</ele></trkpt>
+<trkpt lat="24.964084" lon="121.833122"><ele>424</ele></trkpt>
+<trkpt lat="24.964402" lon="121.832989"><ele>426</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

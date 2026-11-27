@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>棚集山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/586433004"><text>OpenStreetMap way 586433004</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.511432" lon="120.635349"><name>登山口（低端）</name></wpt>
+<trk><name>棚集山登山步道</name>
+<trkseg>
+<trkpt lat="22.511432" lon="120.635349"><ele>249</ele></trkpt>
+<trkpt lat="22.511199" lon="120.636064"><ele>264</ele></trkpt>
+<trkpt lat="22.510931" lon="120.636774"><ele>283</ele></trkpt>
+<trkpt lat="22.510858" lon="120.637504"><ele>308</ele></trkpt>
+<trkpt lat="22.510361" lon="120.638034"><ele>313</ele></trkpt>
+<trkpt lat="22.509943" lon="120.638550"><ele>316</ele></trkpt>
+<trkpt lat="22.509535" lon="120.639130"><ele>319</ele></trkpt>
+<trkpt lat="22.509300" lon="120.639713"><ele>318</ele></trkpt>
+<trkpt lat="22.509266" lon="120.640465"><ele>323</ele></trkpt>
+<trkpt lat="22.509306" lon="120.641227"><ele>349</ele></trkpt>
+<trkpt lat="22.508944" lon="120.641883"><ele>357</ele></trkpt>
+<trkpt lat="22.508682" lon="120.642513"><ele>387</ele></trkpt>
+<trkpt lat="22.508044" lon="120.642836"><ele>367</ele></trkpt>
+<trkpt lat="22.508635" lon="120.642860"><ele>391</ele></trkpt>
+<trkpt lat="22.509331" lon="120.642724"><ele>418</ele></trkpt>
+<trkpt lat="22.509807" lon="120.643242"><ele>440</ele></trkpt>
+<trkpt lat="22.509826" lon="120.643256"><ele>441</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

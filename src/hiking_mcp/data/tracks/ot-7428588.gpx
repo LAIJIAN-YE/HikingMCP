@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樟湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7428588"><text>OpenStreetMap relation 7428588</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.965961" lon="121.583194"><name>登山口（低端）</name></wpt>
+<trk><name>樟湖步道</name>
+<trkseg>
+<trkpt lat="24.965961" lon="121.583194"><ele>307</ele></trkpt>
+<trkpt lat="24.965459" lon="121.582998"><ele>321</ele></trkpt>
+<trkpt lat="24.965022" lon="121.583125"><ele>344</ele></trkpt>
+<trkpt lat="24.964903" lon="121.582915"><ele>345</ele></trkpt>
+<trkpt lat="24.965347" lon="121.582918"><ele>328</ele></trkpt>
+<trkpt lat="24.964697" lon="121.582720"><ele>341</ele></trkpt>
+<trkpt lat="24.964983" lon="121.582003"><ele>346</ele></trkpt>
+<trkpt lat="24.965069" lon="121.581220"><ele>352</ele></trkpt>
+<trkpt lat="24.965377" lon="121.580509"><ele>355</ele></trkpt>
+<trkpt lat="24.965714" lon="121.579832"><ele>356</ele></trkpt>
+<trkpt lat="24.966277" lon="121.579384"><ele>349</ele></trkpt>
+<trkpt lat="24.966578" lon="121.578713"><ele>354</ele></trkpt>
+<trkpt lat="24.966457" lon="121.577975"><ele>358</ele></trkpt>
+<trkpt lat="24.966383" lon="121.577219"><ele>349</ele></trkpt>
+<trkpt lat="24.966489" lon="121.576447"><ele>344</ele></trkpt>
+<trkpt lat="24.966736" lon="121.575711"><ele>358</ele></trkpt>
+<trkpt lat="24.966936" lon="121.575051"><ele>369</ele></trkpt>
+<trkpt lat="24.966724" lon="121.574587"><ele>369</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.967202" lon="121.587419"><ele>308</ele></trkpt>
+<trkpt lat="24.966556" lon="121.587333"><ele>318</ele></trkpt>
+<trkpt lat="24.966242" lon="121.587151"><ele>327</ele></trkpt>
+<trkpt lat="24.965793" lon="121.586748"><ele>337</ele></trkpt>
+<trkpt lat="24.965425" lon="121.586120"><ele>349</ele></trkpt>
+<trkpt lat="24.965351" lon="121.585350"><ele>354</ele></trkpt>
+<trkpt lat="24.965067" lon="121.584660"><ele>364</ele></trkpt>
+<trkpt lat="24.964746" lon="121.584022"><ele>358</ele></trkpt>
+<trkpt lat="24.964641" lon="121.583271"><ele>348</ele></trkpt>
+<trkpt lat="24.964686" lon="121.582818"><ele>342</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

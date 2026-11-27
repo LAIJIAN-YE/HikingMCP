@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>仙井瀑布登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/481523471"><text>OpenStreetMap way 481523471</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.409765" lon="120.671476"><name>登山口（低端）</name></wpt>
+<trk><name>仙井瀑布登山路線</name>
+<trkseg>
+<trkpt lat="23.409765" lon="120.671476"><ele>653</ele></trkpt>
+<trkpt lat="23.410207" lon="120.672031"><ele>632</ele></trkpt>
+<trkpt lat="23.410663" lon="120.672595"><ele>688</ele></trkpt>
+<trkpt lat="23.411008" lon="120.672741"><ele>701</ele></trkpt>
+<trkpt lat="23.411626" lon="120.672581"><ele>735</ele></trkpt>
+<trkpt lat="23.412277" lon="120.672798"><ele>754</ele></trkpt>
+<trkpt lat="23.412656" lon="120.672374"><ele>779</ele></trkpt>
+<trkpt lat="23.413020" lon="120.671746"><ele>802</ele></trkpt>
+<trkpt lat="23.413725" lon="120.671759"><ele>815</ele></trkpt>
+<trkpt lat="23.414057" lon="120.671471"><ele>837</ele></trkpt>
+<trkpt lat="23.413751" lon="120.670780"><ele>860</ele></trkpt>
+<trkpt lat="23.413553" lon="120.670277"><ele>871</ele></trkpt>
+<trkpt lat="23.414208" lon="120.670292"><ele>900</ele></trkpt>
+<trkpt lat="23.414732" lon="120.670203"><ele>932</ele></trkpt>
+<trkpt lat="23.414606" lon="120.669734"><ele>952</ele></trkpt>
+<trkpt lat="23.414431" lon="120.669171"><ele>981</ele></trkpt>
+<trkpt lat="23.414322" lon="120.668455"><ele>1006</ele></trkpt>
+<trkpt lat="23.414733" lon="120.668994"><ele>1009</ele></trkpt>
+<trkpt lat="23.415383" lon="120.669072"><ele>1040</ele></trkpt>
+<trkpt lat="23.415101" lon="120.668379"><ele>1056</ele></trkpt>
+<trkpt lat="23.415711" lon="120.668679"><ele>1065</ele></trkpt>
+<trkpt lat="23.415518" lon="120.668051"><ele>1085</ele></trkpt>
+<trkpt lat="23.415924" lon="120.668100"><ele>1102</ele></trkpt>
+<trkpt lat="23.416623" lon="120.667999"><ele>1133</ele></trkpt>
+<trkpt lat="23.417208" lon="120.668403"><ele>1119</ele></trkpt>
+<trkpt lat="23.417738" lon="120.668870"><ele>1119</ele></trkpt>
+<trkpt lat="23.418361" lon="120.669214"><ele>1137</ele></trkpt>
+<trkpt lat="23.419020" lon="120.668965"><ele>1156</ele></trkpt>
+<trkpt lat="23.419324" lon="120.668324"><ele>1164</ele></trkpt>
+<trkpt lat="23.419308" lon="120.668253"><ele>1166</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

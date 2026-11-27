@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>太平雲梯雲之南茶園步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/561007505"><text>OpenStreetMap way 561007505</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.557308" lon="120.597644"><name>登山口（低端）</name></wpt>
+<trk><name>太平雲梯雲之南茶園步道</name>
+<trkseg>
+<trkpt lat="23.557788" lon="120.600134"><ele>1017</ele></trkpt>
+<trkpt lat="23.558145" lon="120.600758"><ele>1000</ele></trkpt>
+<trkpt lat="23.558477" lon="120.601405"><ele>981</ele></trkpt>
+<trkpt lat="23.558864" lon="120.602017"><ele>970</ele></trkpt>
+<trkpt lat="23.558788" lon="120.602472"><ele>971</ele></trkpt>
+<trkpt lat="23.558477" lon="120.602746"><ele>983</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.556081" lon="120.599001"><ele>1018</ele></trkpt>
+<trkpt lat="23.556753" lon="120.599196"><ele>1033</ele></trkpt>
+<trkpt lat="23.557270" lon="120.599725"><ele>1030</ele></trkpt>
+<trkpt lat="23.557753" lon="120.600109"><ele>1018</ele></trkpt>
+<trkpt lat="23.557155" lon="120.599673"><ele>1030</ele></trkpt>
+<trkpt lat="23.556556" lon="120.599237"><ele>1030</ele></trkpt>
+<trkpt lat="23.556187" lon="120.598733"><ele>1016</ele></trkpt>
+<trkpt lat="23.556609" lon="120.598104"><ele>1009</ele></trkpt>
+<trkpt lat="23.557266" lon="120.597804"><ele>1016</ele></trkpt>
+<trkpt lat="23.557308" lon="120.597644"><ele>1009</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

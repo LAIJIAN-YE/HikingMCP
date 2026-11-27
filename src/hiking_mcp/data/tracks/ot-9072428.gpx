@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>灣潭山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/9072428"><text>OpenStreetMap relation 9072428</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.947085" lon="121.536017"><name>登山口（低端）</name></wpt>
+<trk><name>灣潭山登山步道</name>
+<trkseg>
+<trkpt lat="24.947085" lon="121.536017"><ele>69</ele></trkpt>
+<trkpt lat="24.946845" lon="121.536667"><ele>74</ele></trkpt>
+<trkpt lat="24.946351" lon="121.537193"><ele>66</ele></trkpt>
+<trkpt lat="24.945857" lon="121.537754"><ele>78</ele></trkpt>
+<trkpt lat="24.945339" lon="121.538279"><ele>89</ele></trkpt>
+<trkpt lat="24.944925" lon="121.538917"><ele>114</ele></trkpt>
+<trkpt lat="24.944428" lon="121.539410"><ele>130</ele></trkpt>
+<trkpt lat="24.944642" lon="121.539980"><ele>113</ele></trkpt>
+<trkpt lat="24.945079" lon="121.540551"><ele>77</ele></trkpt>
+<trkpt lat="24.945040" lon="121.540940"><ele>73</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

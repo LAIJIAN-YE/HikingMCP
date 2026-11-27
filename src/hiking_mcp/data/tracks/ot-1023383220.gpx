@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雙溪山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1023383220"><text>OpenStreetMap way 1023383220</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.129319" lon="121.589962"><name>登山口（低端）</name></wpt>
+<trk><name>雙溪山步道</name>
+<trkseg>
+<trkpt lat="25.129319" lon="121.589962"><ele>300</ele></trkpt>
+<trkpt lat="25.129078" lon="121.590702"><ele>338</ele></trkpt>
+<trkpt lat="25.129259" lon="121.591282"><ele>368</ele></trkpt>
+<trkpt lat="25.129348" lon="121.592015"><ele>390</ele></trkpt>
+<trkpt lat="25.129741" lon="121.592651"><ele>408</ele></trkpt>
+<trkpt lat="25.129903" lon="121.593415"><ele>430</ele></trkpt>
+<trkpt lat="25.129455" lon="121.593888"><ele>431</ele></trkpt>
+<trkpt lat="25.129127" lon="121.594533"><ele>420</ele></trkpt>
+<trkpt lat="25.128566" lon="121.594643"><ele>422</ele></trkpt>
+<trkpt lat="25.127916" lon="121.594655"><ele>434</ele></trkpt>
+<trkpt lat="25.127364" lon="121.594935"><ele>443</ele></trkpt>
+<trkpt lat="25.127087" lon="121.595470"><ele>463</ele></trkpt>
+<trkpt lat="25.127081" lon="121.596201"><ele>484</ele></trkpt>
+<trkpt lat="25.127292" lon="121.596845"><ele>508</ele></trkpt>
+<trkpt lat="25.127137" lon="121.596969"><ele>507</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

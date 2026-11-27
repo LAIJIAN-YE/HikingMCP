@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蕨類步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/744200401"><text>OpenStreetMap way 744200401</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.844636" lon="121.554142"><name>登山口（低端）</name></wpt>
+<trk><name>蕨類步道</name>
+<trkseg>
+<trkpt lat="24.844636" lon="121.554142"><ele>462</ele></trkpt>
+<trkpt lat="24.843920" lon="121.554064"><ele>495</ele></trkpt>
+<trkpt lat="24.843303" lon="121.554398"><ele>497</ele></trkpt>
+<trkpt lat="24.842667" lon="121.554763"><ele>502</ele></trkpt>
+<trkpt lat="24.842018" lon="121.555085"><ele>516</ele></trkpt>
+<trkpt lat="24.842027" lon="121.555874"><ele>500</ele></trkpt>
+<trkpt lat="24.841628" lon="121.556514"><ele>516</ele></trkpt>
+<trkpt lat="24.841559" lon="121.556610"><ele>518</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

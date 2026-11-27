@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>旗子腳山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14669745"><text>OpenStreetMap relation 14669745</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.974477" lon="121.668654"><name>登山口（低端）</name></wpt>
+<trk><name>旗子腳山路線</name>
+<trkseg>
+<trkpt lat="24.974477" lon="121.668654"><ele>486</ele></trkpt>
+<trkpt lat="24.974316" lon="121.669096"><ele>483</ele></trkpt>
+<trkpt lat="24.973615" lon="121.669206"><ele>470</ele></trkpt>
+<trkpt lat="24.972970" lon="121.669383"><ele>463</ele></trkpt>
+<trkpt lat="24.972276" lon="121.669567"><ele>475</ele></trkpt>
+<trkpt lat="24.971741" lon="121.669949"><ele>478</ele></trkpt>
+<trkpt lat="24.971106" lon="121.670265"><ele>471</ele></trkpt>
+<trkpt lat="24.970503" lon="121.670554"><ele>476</ele></trkpt>
+<trkpt lat="24.969853" lon="121.670809"><ele>483</ele></trkpt>
+<trkpt lat="24.969287" lon="121.671209"><ele>492</ele></trkpt>
+<trkpt lat="24.968777" lon="121.671747"><ele>503</ele></trkpt>
+<trkpt lat="24.968133" lon="121.671791"><ele>500</ele></trkpt>
+<trkpt lat="24.967422" lon="121.671827"><ele>502</ele></trkpt>
+<trkpt lat="24.966781" lon="121.671913"><ele>505</ele></trkpt>
+<trkpt lat="24.966248" lon="121.671519"><ele>513</ele></trkpt>
+<trkpt lat="24.965785" lon="121.671126"><ele>509</ele></trkpt>
+<trkpt lat="24.965146" lon="121.671022"><ele>503</ele></trkpt>
+<trkpt lat="24.964453" lon="121.670967"><ele>514</ele></trkpt>
+<trkpt lat="24.963826" lon="121.670794"><ele>526</ele></trkpt>
+<trkpt lat="24.963205" lon="121.671136"><ele>548</ele></trkpt>
+<trkpt lat="24.962680" lon="121.671606"><ele>547</ele></trkpt>
+<trkpt lat="24.962002" lon="121.671461"><ele>558</ele></trkpt>
+<trkpt lat="24.961421" lon="121.671110"><ele>552</ele></trkpt>
+<trkpt lat="24.961145" lon="121.670578"><ele>550</ele></trkpt>
+<trkpt lat="24.960607" lon="121.670849"><ele>557</ele></trkpt>
+<trkpt lat="24.960152" lon="121.671322"><ele>565</ele></trkpt>
+<trkpt lat="24.959493" lon="121.671095"><ele>574</ele></trkpt>
+<trkpt lat="24.958914" lon="121.670978"><ele>567</ele></trkpt>
+<trkpt lat="24.958259" lon="121.670838"><ele>539</ele></trkpt>
+<trkpt lat="24.958041" lon="121.671131"><ele>530</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

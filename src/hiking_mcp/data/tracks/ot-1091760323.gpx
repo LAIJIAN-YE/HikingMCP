@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東穗山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1091760323"><text>OpenStreetMap way 1091760323</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.656326" lon="121.274365"><name>登山口（低端）</name></wpt>
+<trk><name>東穗山登山路線</name>
+<trkseg>
+<trkpt lat="24.653688" lon="121.266949"><ele>1710</ele></trkpt>
+<trkpt lat="24.654357" lon="121.267177"><ele>1711</ele></trkpt>
+<trkpt lat="24.654905" lon="121.267478"><ele>1691</ele></trkpt>
+<trkpt lat="24.655048" lon="121.268232"><ele>1660</ele></trkpt>
+<trkpt lat="24.655138" lon="121.268995"><ele>1633</ele></trkpt>
+<trkpt lat="24.655420" lon="121.269657"><ele>1606</ele></trkpt>
+<trkpt lat="24.656044" lon="121.269835"><ele>1577</ele></trkpt>
+<trkpt lat="24.656317" lon="121.270379"><ele>1543</ele></trkpt>
+<trkpt lat="24.656267" lon="121.271026"><ele>1522</ele></trkpt>
+<trkpt lat="24.656019" lon="121.271704"><ele>1491</ele></trkpt>
+<trkpt lat="24.655793" lon="121.272418"><ele>1458</ele></trkpt>
+<trkpt lat="24.655928" lon="121.273102"><ele>1405</ele></trkpt>
+<trkpt lat="24.656119" lon="121.273771"><ele>1374</ele></trkpt>
+<trkpt lat="24.656326" lon="121.274365"><ele>1361</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

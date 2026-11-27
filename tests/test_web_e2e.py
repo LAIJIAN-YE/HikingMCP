@@ -1,4 +1,4 @@
-"""山屋缺額網頁的 Playwright 端對端測試。
+"""山屋名額網頁的 Playwright 端對端測試。
 
 - 一般測試：攔截 /api/*，回傳固定假資料，並把瀏覽器時間固定在 2026-11-27（預設顯示 2026 年 12 月）。
 - 線上測試：設定環境變數 HIKING_LIVE=1 才會跑，會真的查詢一站式服務網。
@@ -237,7 +237,7 @@ def row(page: Page, cabin_text: str):
 
 def test_default_park_and_month(mocked: Page):
     page = mocked
-    expect(page).to_have_title("山屋缺額")
+    expect(page).to_have_title("山屋名額")
     expect(page.locator('.park[data-park="玉山"]')).to_have_attribute("aria-pressed", "true")
     # 11/27 已過 20 日，預設顯示下個月
     expect(page.locator("#monthLabel")).to_have_text("2026 年 12 月")
@@ -673,7 +673,7 @@ def test_trails_desktop_table_and_sheet(mocked: Page):
     assert gpx.count() >= 80
     expect(gpx.first).to_have_attribute("href", re.compile(r"^/tracks/small-\d+\.gpx$"))
     expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "海拔", "下切／爬升", "體力", "所需時間", "GPX"])
-    expect(first).to_contain_text(re.compile(r"來回(約 \d+ 小時|1 小時內)"))   # 時間取到小時
+    expect(first).to_contain_text(re.compile(r"來回(\d+～\d+ 小時|\d+ 小時|1 小時內)"))   # 時間取到小時、三個公式的區間
     expect(first.locator(".lv")).to_have_count(1)                                  # 體力等級徽章
     page.locator("#trSearch").fill("鳶山")
     expect(page.locator("#trList tbody tr")).to_have_count(1)
@@ -828,6 +828,25 @@ def test_my_small100_tab(mocked: Page, api_calls: list):
     page.reload()
     page.get_by_role("tab", name="我的百岳").click()
     expect(page.locator("#mineTabs button[data-mtab=baiyue]")).to_have_attribute("aria-selected", "true")
+
+
+def test_more_trails_tab(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="郊山步道").click()
+    page.locator("#trKindSeg button[data-kind=osm]").click()
+    expect(page.locator("#trSummary")).to_contain_text("OpenStreetMap 步道")
+    expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "海拔", "下切／爬升", "體力", "所需時間", "GPX"])
+    assert page.locator("#trList tbody tr").count() >= 500
+    page.locator("#trList button.nm").first.click()
+    sheet = page.locator("#peakSheet")
+    expect(sheet.get_by_role("link", name="在 OpenStreetMap 查看")).to_have_attribute("href", re.compile(r"^https://www\.openstreetmap\.org/(way|relation)/\d+$"))
+    expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/ot-\d+\.gpx$"))
+    expect(sheet.get_by_role("link", name=re.compile("YouTube"))).to_be_visible()
+    page.keyboard.press("Escape")
+    # 林業署表格也有 GPX 與下切／爬升
+    page.locator("#trKindSeg button[data-kind=forest]").click()
+    expect(page.locator("#trList thead th", has_text="下切／爬升")).to_have_count(1)
+    assert page.locator("#trList tbody a[download]").count() >= 75
 
 
 def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):

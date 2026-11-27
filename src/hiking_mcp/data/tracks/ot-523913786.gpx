@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嘉南雲峰步道(北側)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/523913786"><text>OpenStreetMap way 523913786</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.613937" lon="120.733335"><name>登山口（低端）</name></wpt>
+<trk><name>嘉南雲峰步道(北側)</name>
+<trkseg>
+<trkpt lat="23.613937" lon="120.733335"><ele>1594</ele></trkpt>
+<trkpt lat="23.614489" lon="120.732862"><ele>1600</ele></trkpt>
+<trkpt lat="23.615004" lon="120.732336"><ele>1609</ele></trkpt>
+<trkpt lat="23.615588" lon="120.731927"><ele>1616</ele></trkpt>
+<trkpt lat="23.616161" lon="120.731551"><ele>1630</ele></trkpt>
+<trkpt lat="23.615569" lon="120.731261"><ele>1640</ele></trkpt>
+<trkpt lat="23.615077" lon="120.730986"><ele>1667</ele></trkpt>
+<trkpt lat="23.614515" lon="120.730795"><ele>1681</ele></trkpt>
+<trkpt lat="23.613807" lon="120.730815"><ele>1699</ele></trkpt>
+<trkpt lat="23.613104" lon="120.730956"><ele>1713</ele></trkpt>
+<trkpt lat="23.612395" lon="120.730869"><ele>1727</ele></trkpt>
+<trkpt lat="23.611692" lon="120.730896"><ele>1751</ele></trkpt>
+<trkpt lat="23.611423" lon="120.730671"><ele>1765</ele></trkpt>
+<trkpt lat="23.610934" lon="120.730564"><ele>1789</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

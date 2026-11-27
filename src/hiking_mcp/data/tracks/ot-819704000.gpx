@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蚋仔溪生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/819704000"><text>OpenStreetMap way 819704000</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.831394" lon="121.446074"><name>登山口（低端）</name></wpt>
+<trk><name>蚋仔溪生態步道</name>
+<trkseg>
+<trkpt lat="24.831166" lon="121.445528"><ele>368</ele></trkpt>
+<trkpt lat="24.831351" lon="121.446002"><ele>365</ele></trkpt>
+<trkpt lat="24.832033" lon="121.446140"><ele>357</ele></trkpt>
+<trkpt lat="24.832748" lon="121.446203"><ele>356</ele></trkpt>
+<trkpt lat="24.833421" lon="121.445924"><ele>351</ele></trkpt>
+<trkpt lat="24.834131" lon="121.445891"><ele>357</ele></trkpt>
+<trkpt lat="24.834816" lon="121.445825"><ele>351</ele></trkpt>
+<trkpt lat="24.835382" lon="121.445345"><ele>347</ele></trkpt>
+<trkpt lat="24.836036" lon="121.445076"><ele>351</ele></trkpt>
+<trkpt lat="24.836203" lon="121.445147"><ele>349</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.832551" lon="121.446225"><ele>355</ele></trkpt>
+<trkpt lat="24.831832" lon="121.446214"><ele>358</ele></trkpt>
+<trkpt lat="24.831394" lon="121.446074"><ele>364</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

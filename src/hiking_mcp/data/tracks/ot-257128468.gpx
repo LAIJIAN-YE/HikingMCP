@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大同山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/257128468"><text>OpenStreetMap way 257128468</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.990699" lon="121.414511"><name>登山口（低端）</name></wpt>
+<trk><name>大同山登山步道</name>
+<trkseg>
+<trkpt lat="24.990699" lon="121.414511"><ele>52</ele></trkpt>
+<trkpt lat="24.991018" lon="121.414302"><ele>67</ele></trkpt>
+<trkpt lat="24.991277" lon="121.414582"><ele>66</ele></trkpt>
+<trkpt lat="24.991503" lon="121.415305"><ele>65</ele></trkpt>
+<trkpt lat="24.992168" lon="121.415314"><ele>63</ele></trkpt>
+<trkpt lat="24.992859" lon="121.415142"><ele>65</ele></trkpt>
+<trkpt lat="24.993223" lon="121.414619"><ele>66</ele></trkpt>
+<trkpt lat="24.993587" lon="121.413955"><ele>60</ele></trkpt>
+<trkpt lat="24.994203" lon="121.413603"><ele>62</ele></trkpt>
+<trkpt lat="24.994723" lon="121.413082"><ele>65</ele></trkpt>
+<trkpt lat="24.995081" lon="121.412419"><ele>68</ele></trkpt>
+<trkpt lat="24.995483" lon="121.412024"><ele>78</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.992745" lon="121.417401"><ele>20</ele></trkpt>
+<trkpt lat="24.993152" lon="121.416781"><ele>39</ele></trkpt>
+<trkpt lat="24.993296" lon="121.416122"><ele>57</ele></trkpt>
+<trkpt lat="24.993055" lon="121.415423"><ele>63</ele></trkpt>
+<trkpt lat="24.993025" lon="121.415184"><ele>65</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.989770" lon="121.415747"><ele>23</ele></trkpt>
+<trkpt lat="24.990288" lon="121.415269"><ele>35</ele></trkpt>
+<trkpt lat="24.990699" lon="121.414619"><ele>48</ele></trkpt>
+<trkpt lat="24.990699" lon="121.414511"><ele>52</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

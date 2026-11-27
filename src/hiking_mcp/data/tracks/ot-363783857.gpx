@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>摩西分海步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/363783857"><text>OpenStreetMap way 363783857</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.598805" lon="119.674994"><name>登山口（低端）</name></wpt>
+<trk><name>摩西分海步道</name>
+<trkseg>
+<trkpt lat="23.597541" lon="119.671463"><ele>7</ele></trkpt>
+<trkpt lat="23.597676" lon="119.672078"><ele>7</ele></trkpt>
+<trkpt lat="23.597865" lon="119.672811"><ele>3</ele></trkpt>
+<trkpt lat="23.598223" lon="119.673456"><ele>0</ele></trkpt>
+<trkpt lat="23.598344" lon="119.674228"><ele>0</ele></trkpt>
+<trkpt lat="23.598700" lon="119.674895"><ele>0</ele></trkpt>
+<trkpt lat="23.598805" lon="119.674994"><ele>0</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>凱蘭特崑山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12508514"><text>OpenStreetMap relation 12508514</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.393594" lon="121.253339"><name>登山口（低端）</name></wpt>
+<trk><name>凱蘭特崑山步道</name>
+<trkseg>
+<trkpt lat="24.393594" lon="121.253339"><ele>3182</ele></trkpt>
+<trkpt lat="24.394026" lon="121.252708"><ele>3200</ele></trkpt>
+<trkpt lat="24.394372" lon="121.252018"><ele>3208</ele></trkpt>
+<trkpt lat="24.394824" lon="121.251428"><ele>3203</ele></trkpt>
+<trkpt lat="24.394810" lon="121.250693"><ele>3221</ele></trkpt>
+<trkpt lat="24.394820" lon="121.249929"><ele>3231</ele></trkpt>
+<trkpt lat="24.394842" lon="121.249178"><ele>3258</ele></trkpt>
+<trkpt lat="24.395261" lon="121.248585"><ele>3259</ele></trkpt>
+<trkpt lat="24.395323" lon="121.247823"><ele>3275</ele></trkpt>
+<trkpt lat="24.395513" lon="121.247100"><ele>3281</ele></trkpt>
+<trkpt lat="24.395589" lon="121.246328"><ele>3290</ele></trkpt>
+<trkpt lat="24.395536" lon="121.245585"><ele>3288</ele></trkpt>
+<trkpt lat="24.395286" lon="121.244869"><ele>3302</ele></trkpt>
+<trkpt lat="24.395140" lon="121.244261"><ele>3295</ele></trkpt>
+<trkpt lat="24.394590" lon="121.243796"><ele>3308</ele></trkpt>
+<trkpt lat="24.394163" lon="121.243172"><ele>3310</ele></trkpt>
+<trkpt lat="24.394083" lon="121.242517"><ele>3303</ele></trkpt>
+<trkpt lat="24.394138" lon="121.241759"><ele>3315</ele></trkpt>
+<trkpt lat="24.394453" lon="121.241076"><ele>3331</ele></trkpt>
+<trkpt lat="24.395031" lon="121.241019"><ele>3332</ele></trkpt>
+<trkpt lat="24.395645" lon="121.240826"><ele>3352</ele></trkpt>
+<trkpt lat="24.396092" lon="121.240464"><ele>3380</ele></trkpt>
+<trkpt lat="24.395960" lon="121.239774"><ele>3411</ele></trkpt>
+<trkpt lat="24.396046" lon="121.239032"><ele>3436</ele></trkpt>
+<trkpt lat="24.396208" lon="121.238355"><ele>3468</ele></trkpt>
+<trkpt lat="24.396195" lon="121.237602"><ele>3507</ele></trkpt>
+<trkpt lat="24.396254" lon="121.236897"><ele>3540</ele></trkpt>
+<trkpt lat="24.396672" lon="121.236267"><ele>3553</ele></trkpt>
+<trkpt lat="24.397159" lon="121.235714"><ele>3585</ele></trkpt>
+<trkpt lat="24.397103" lon="121.234988"><ele>3627</ele></trkpt>
+<trkpt lat="24.397252" lon="121.234291"><ele>3654</ele></trkpt>
+<trkpt lat="24.397599" lon="121.233925"><ele>3676</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

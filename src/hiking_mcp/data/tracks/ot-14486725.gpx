@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>月扇湖山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14486725"><text>OpenStreetMap relation 14486725</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.972025" lon="121.656503"><name>登山口（低端）</name></wpt>
+<trk><name>月扇湖山登山路線</name>
+<trkseg>
+<trkpt lat="24.972025" lon="121.656503"><ele>163</ele></trkpt>
+<trkpt lat="24.971405" lon="121.656444"><ele>169</ele></trkpt>
+<trkpt lat="24.971355" lon="121.656030"><ele>175</ele></trkpt>
+<trkpt lat="24.971453" lon="121.655408"><ele>171</ele></trkpt>
+<trkpt lat="24.970805" lon="121.655421"><ele>182</ele></trkpt>
+<trkpt lat="24.970109" lon="121.655404"><ele>191</ele></trkpt>
+<trkpt lat="24.969400" lon="121.655312"><ele>204</ele></trkpt>
+<trkpt lat="24.969128" lon="121.654768"><ele>200</ele></trkpt>
+<trkpt lat="24.968639" lon="121.655261"><ele>228</ele></trkpt>
+<trkpt lat="24.968105" lon="121.655375"><ele>251</ele></trkpt>
+<trkpt lat="24.967871" lon="121.654654"><ele>271</ele></trkpt>
+<trkpt lat="24.967389" lon="121.654106"><ele>302</ele></trkpt>
+<trkpt lat="24.966749" lon="121.654431"><ele>326</ele></trkpt>
+<trkpt lat="24.966207" lon="121.654945"><ele>339</ele></trkpt>
+<trkpt lat="24.965647" lon="121.655415"><ele>337</ele></trkpt>
+<trkpt lat="24.965040" lon="121.655823"><ele>342</ele></trkpt>
+<trkpt lat="24.965355" lon="121.656448"><ele>355</ele></trkpt>
+<trkpt lat="24.964962" lon="121.657031"><ele>382</ele></trkpt>
+<trkpt lat="24.965095" lon="121.657313"><ele>388</ele></trkpt>
+<trkpt lat="24.964889" lon="121.657878"><ele>403</ele></trkpt>
+<trkpt lat="24.964202" lon="121.658077"><ele>409</ele></trkpt>
+<trkpt lat="24.963535" lon="121.658366"><ele>418</ele></trkpt>
+<trkpt lat="24.962870" lon="121.658448"><ele>439</ele></trkpt>
+<trkpt lat="24.962155" lon="121.658466"><ele>452</ele></trkpt>
+<trkpt lat="24.961457" lon="121.658608"><ele>464</ele></trkpt>
+<trkpt lat="24.960766" lon="121.658818"><ele>500</ele></trkpt>
+<trkpt lat="24.960059" lon="121.658949"><ele>536</ele></trkpt>
+<trkpt lat="24.959445" lon="121.658910"><ele>557</ele></trkpt>
+<trkpt lat="24.958942" lon="121.658821"><ele>546</ele></trkpt>
+<trkpt lat="24.958479" lon="121.658311"><ele>524</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

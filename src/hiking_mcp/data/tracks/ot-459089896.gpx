@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/459089896"><text>OpenStreetMap way 459089896</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.247107" lon="120.590041"><name>登山口（低端）</name></wpt>
+<trk><name>北稜線</name>
+<trkseg>
+<trkpt lat="23.240619" lon="120.592439"><ele>1161</ele></trkpt>
+<trkpt lat="23.241211" lon="120.592829"><ele>1138</ele></trkpt>
+<trkpt lat="23.241641" lon="120.592540"><ele>1100</ele></trkpt>
+<trkpt lat="23.242307" lon="120.592525"><ele>1065</ele></trkpt>
+<trkpt lat="23.242908" lon="120.592120"><ele>1024</ele></trkpt>
+<trkpt lat="23.243376" lon="120.591537"><ele>987</ele></trkpt>
+<trkpt lat="23.243884" lon="120.591045"><ele>958</ele></trkpt>
+<trkpt lat="23.244463" lon="120.590645"><ele>945</ele></trkpt>
+<trkpt lat="23.245003" lon="120.590447"><ele>931</ele></trkpt>
+<trkpt lat="23.245570" lon="120.590031"><ele>904</ele></trkpt>
+<trkpt lat="23.246236" lon="120.589900"><ele>879</ele></trkpt>
+<trkpt lat="23.246916" lon="120.589828"><ele>860</ele></trkpt>
+<trkpt lat="23.247107" lon="120.590041"><ele>852</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

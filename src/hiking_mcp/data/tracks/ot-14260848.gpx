@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>塔曼山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14260848"><text>OpenStreetMap relation 14260848</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.699642" lon="121.427616"><name>登山口（低端）</name></wpt>
+<trk><name>塔曼山步道</name>
+<trkseg>
+<trkpt lat="24.699642" lon="121.427616"><ele>1680</ele></trkpt>
+<trkpt lat="24.700023" lon="121.428272"><ele>1695</ele></trkpt>
+<trkpt lat="24.699857" lon="121.429033"><ele>1706</ele></trkpt>
+<trkpt lat="24.699816" lon="121.429819"><ele>1732</ele></trkpt>
+<trkpt lat="24.699770" lon="121.430589"><ele>1764</ele></trkpt>
+<trkpt lat="24.699679" lon="121.431358"><ele>1777</ele></trkpt>
+<trkpt lat="24.699946" lon="121.432082"><ele>1801</ele></trkpt>
+<trkpt lat="24.700073" lon="121.432855"><ele>1825</ele></trkpt>
+<trkpt lat="24.699985" lon="121.433639"><ele>1862</ele></trkpt>
+<trkpt lat="24.700126" lon="121.434337"><ele>1883</ele></trkpt>
+<trkpt lat="24.700637" lon="121.434892"><ele>1891</ele></trkpt>
+<trkpt lat="24.700974" lon="121.435564"><ele>1900</ele></trkpt>
+<trkpt lat="24.701404" lon="121.436197"><ele>1918</ele></trkpt>
+<trkpt lat="24.701899" lon="121.436763"><ele>1925</ele></trkpt>
+<trkpt lat="24.702408" lon="121.437323"><ele>1937</ele></trkpt>
+<trkpt lat="24.702982" lon="121.437790"><ele>1960</ele></trkpt>
+<trkpt lat="24.703593" lon="121.438173"><ele>1973</ele></trkpt>
+<trkpt lat="24.703801" lon="121.438930"><ele>1978</ele></trkpt>
+<trkpt lat="24.704043" lon="121.439675"><ele>1992</ele></trkpt>
+<trkpt lat="24.704105" lon="121.440454"><ele>2020</ele></trkpt>
+<trkpt lat="24.704066" lon="121.441205"><ele>2028</ele></trkpt>
+<trkpt lat="24.703819" lon="121.441931"><ele>2036</ele></trkpt>
+<trkpt lat="24.703298" lon="121.442428"><ele>2048</ele></trkpt>
+<trkpt lat="24.702958" lon="121.443119"><ele>2048</ele></trkpt>
+<trkpt lat="24.702486" lon="121.443708"><ele>2058</ele></trkpt>
+<trkpt lat="24.701954" lon="121.444241"><ele>2068</ele></trkpt>
+<trkpt lat="24.702006" lon="121.444988"><ele>2078</ele></trkpt>
+<trkpt lat="24.702462" lon="121.445590"><ele>2080</ele></trkpt>
+<trkpt lat="24.703095" lon="121.445965"><ele>2082</ele></trkpt>
+<trkpt lat="24.703527" lon="121.446578"><ele>2090</ele></trkpt>
+<trkpt lat="24.704088" lon="121.447006"><ele>2094</ele></trkpt>
+<trkpt lat="24.704391" lon="121.447704"><ele>2118</ele></trkpt>
+<trkpt lat="24.704459" lon="121.448492"><ele>2124</ele></trkpt>
+<trkpt lat="24.704589" lon="121.449269"><ele>2123</ele></trkpt>
+<trkpt lat="24.705017" lon="121.449853"><ele>2131</ele></trkpt>
+<trkpt lat="24.705544" lon="121.450345"><ele>2137</ele></trkpt>
+<trkpt lat="24.706027" lon="121.450515"><ele>2127</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

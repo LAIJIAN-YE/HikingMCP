@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茄冬步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026391619"><text>OpenStreetMap way 1026391619</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.579857" lon="120.696788"><name>登山口（低端）</name></wpt>
+<trk><name>茄冬步道</name>
+<trkseg>
+<trkpt lat="23.580801" lon="120.694406"><ele>730</ele></trkpt>
+<trkpt lat="23.580712" lon="120.694628"><ele>723</ele></trkpt>
+<trkpt lat="23.580142" lon="120.694213"><ele>725</ele></trkpt>
+<trkpt lat="23.580274" lon="120.694776"><ele>712</ele></trkpt>
+<trkpt lat="23.580789" lon="120.695249"><ele>705</ele></trkpt>
+<trkpt lat="23.580101" lon="120.695208"><ele>684</ele></trkpt>
+<trkpt lat="23.580142" lon="120.695577"><ele>673</ele></trkpt>
+<trkpt lat="23.579744" lon="120.696183"><ele>652</ele></trkpt>
+<trkpt lat="23.579857" lon="120.696788"><ele>665</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

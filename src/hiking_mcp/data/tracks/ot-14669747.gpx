@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>粗坑崙登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14669747"><text>OpenStreetMap relation 14669747</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.956050" lon="121.660890"><name>登山口（低端）</name></wpt>
+<trk><name>粗坑崙登山路線</name>
+<trkseg>
+<trkpt lat="24.956787" lon="121.669769"><ele>509</ele></trkpt>
+<trkpt lat="24.956244" lon="121.670186"><ele>519</ele></trkpt>
+<trkpt lat="24.955642" lon="121.670514"><ele>534</ele></trkpt>
+<trkpt lat="24.955151" lon="121.671082"><ele>566</ele></trkpt>
+<trkpt lat="24.954593" lon="121.671417"><ele>588</ele></trkpt>
+<trkpt lat="24.954252" lon="121.672038"><ele>607</ele></trkpt>
+<trkpt lat="24.953613" lon="121.672268"><ele>621</ele></trkpt>
+<trkpt lat="24.953210" lon="121.671775"><ele>615</ele></trkpt>
+<trkpt lat="24.952954" lon="121.671037"><ele>614</ele></trkpt>
+<trkpt lat="24.952676" lon="121.670305"><ele>614</ele></trkpt>
+<trkpt lat="24.952416" lon="121.669566"><ele>605</ele></trkpt>
+<trkpt lat="24.952217" lon="121.668806"><ele>605</ele></trkpt>
+<trkpt lat="24.952236" lon="121.668033"><ele>603</ele></trkpt>
+<trkpt lat="24.952466" lon="121.667291"><ele>604</ele></trkpt>
+<trkpt lat="24.952542" lon="121.666509"><ele>601</ele></trkpt>
+<trkpt lat="24.953146" lon="121.666191"><ele>609</ele></trkpt>
+<trkpt lat="24.953656" lon="121.665647"><ele>620</ele></trkpt>
+<trkpt lat="24.953921" lon="121.664948"><ele>633</ele></trkpt>
+<trkpt lat="24.953860" lon="121.664162"><ele>634</ele></trkpt>
+<trkpt lat="24.953695" lon="121.663390"><ele>643</ele></trkpt>
+<trkpt lat="24.953196" lon="121.662826"><ele>646</ele></trkpt>
+<trkpt lat="24.952715" lon="121.662241"><ele>640</ele></trkpt>
+<trkpt lat="24.952404" lon="121.661527"><ele>645</ele></trkpt>
+<trkpt lat="24.952158" lon="121.660811"><ele>655</ele></trkpt>
+<trkpt lat="24.951930" lon="121.660076"><ele>643</ele></trkpt>
+<trkpt lat="24.951889" lon="121.659302"><ele>644</ele></trkpt>
+<trkpt lat="24.951937" lon="121.658514"><ele>652</ele></trkpt>
+<trkpt lat="24.951829" lon="121.657765"><ele>657</ele></trkpt>
+<trkpt lat="24.951805" lon="121.656975"><ele>659</ele></trkpt>
+<trkpt lat="24.951486" lon="121.656294"><ele>654</ele></trkpt>
+<trkpt lat="24.951199" lon="121.655596"><ele>651</ele></trkpt>
+<trkpt lat="24.950673" lon="121.655097"><ele>668</ele></trkpt>
+<trkpt lat="24.950522" lon="121.654436"><ele>670</ele></trkpt>
+<trkpt lat="24.950811" lon="121.653778"><ele>675</ele></trkpt>
+<trkpt lat="24.951053" lon="121.654072"><ele>674</ele></trkpt>
+<trkpt lat="24.951553" lon="121.654081"><ele>660</ele></trkpt>
+<trkpt lat="24.952206" lon="121.654390"><ele>632</ele></trkpt>
+<trkpt lat="24.952147" lon="121.655089"><ele>624</ele></trkpt>
+<trkpt lat="24.952159" lon="121.655677"><ele>621</ele></trkpt>
+<trkpt lat="24.952793" lon="121.655992"><ele>608</ele></trkpt>
+<trkpt lat="24.952977" lon="121.656697"><ele>603</ele></trkpt>
+<trkpt lat="24.953361" lon="121.657317"><ele>603</ele></trkpt>
+<trkpt lat="24.953866" lon="121.657857"><ele>596</ele></trkpt>
+<trkpt lat="24.954412" lon="121.658353"><ele>586</ele></trkpt>
+<trkpt lat="24.954278" lon="121.659085"><ele>587</ele></trkpt>
+<trkpt lat="24.953740" lon="121.659464"><ele>591</ele></trkpt>
+<trkpt lat="24.953540" lon="121.660224"><ele>586</ele></trkpt>
+<trkpt lat="24.953920" lon="121.660814"><ele>574</ele></trkpt>
+<trkpt lat="24.954383" lon="121.661390"><ele>567</ele></trkpt>
+<trkpt lat="24.954915" lon="121.661570"><ele>550</ele></trkpt>
+<trkpt lat="24.955231" lon="121.660867"><ele>540</ele></trkpt>
+<trkpt lat="24.955857" lon="121.661088"><ele>510</ele></trkpt>
+<trkpt lat="24.956050" lon="121.660890"><ele>505</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

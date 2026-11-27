@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>菜刀崙古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408849673"><text>OpenStreetMap way 408849673</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.200082" lon="121.516170"><name>登山口（低端）</name></wpt>
+<trk><name>菜刀崙古道</name>
+<trkseg>
+<trkpt lat="25.200082" lon="121.516170"><ele>432</ele></trkpt>
+<trkpt lat="25.200014" lon="121.516827"><ele>460</ele></trkpt>
+<trkpt lat="25.199584" lon="121.517396"><ele>486</ele></trkpt>
+<trkpt lat="25.199865" lon="121.517970"><ele>506</ele></trkpt>
+<trkpt lat="25.199983" lon="121.518676"><ele>522</ele></trkpt>
+<trkpt lat="25.199686" lon="121.519360"><ele>538</ele></trkpt>
+<trkpt lat="25.199097" lon="121.519797"><ele>556</ele></trkpt>
+<trkpt lat="25.198486" lon="121.520195"><ele>566</ele></trkpt>
+<trkpt lat="25.197797" lon="121.520288"><ele>585</ele></trkpt>
+<trkpt lat="25.197127" lon="121.520568"><ele>606</ele></trkpt>
+<trkpt lat="25.196435" lon="121.520739"><ele>625</ele></trkpt>
+<trkpt lat="25.195721" lon="121.520794"><ele>648</ele></trkpt>
+<trkpt lat="25.195014" lon="121.520853"><ele>696</ele></trkpt>
+<trkpt lat="25.194353" lon="121.520586"><ele>739</ele></trkpt>
+<trkpt lat="25.193669" lon="121.520453"><ele>774</ele></trkpt>
+<trkpt lat="25.192964" lon="121.520478"><ele>817</ele></trkpt>
+<trkpt lat="25.192258" lon="121.520619"><ele>857</ele></trkpt>
+<trkpt lat="25.191806" lon="121.520720"><ele>870</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

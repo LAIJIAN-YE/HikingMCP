@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>都蘭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11144252"><text>OpenStreetMap relation 11144252</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.872594" lon="121.179445"><name>登山口（低端）</name></wpt>
+<trk><name>都蘭山步道</name>
+<trkseg>
+<trkpt lat="22.872594" lon="121.179445"><ele>567</ele></trkpt>
+<trkpt lat="22.872976" lon="121.178807"><ele>566</ele></trkpt>
+<trkpt lat="22.873396" lon="121.178190"><ele>603</ele></trkpt>
+<trkpt lat="22.873772" lon="121.177568"><ele>633</ele></trkpt>
+<trkpt lat="22.874412" lon="121.177463"><ele>651</ele></trkpt>
+<trkpt lat="22.874192" lon="121.176822"><ele>669</ele></trkpt>
+<trkpt lat="22.874699" lon="121.176817"><ele>689</ele></trkpt>
+<trkpt lat="22.875275" lon="121.177218"><ele>684</ele></trkpt>
+<trkpt lat="22.875779" lon="121.176763"><ele>708</ele></trkpt>
+<trkpt lat="22.876385" lon="121.176429"><ele>722</ele></trkpt>
+<trkpt lat="22.877040" lon="121.176554"><ele>730</ele></trkpt>
+<trkpt lat="22.877729" lon="121.176589"><ele>743</ele></trkpt>
+<trkpt lat="22.878374" lon="121.176928"><ele>760</ele></trkpt>
+<trkpt lat="22.879009" lon="121.177282"><ele>776</ele></trkpt>
+<trkpt lat="22.879674" lon="121.177259"><ele>804</ele></trkpt>
+<trkpt lat="22.880293" lon="121.176932"><ele>861</ele></trkpt>
+<trkpt lat="22.880842" lon="121.177053"><ele>865</ele></trkpt>
+<trkpt lat="22.881462" lon="121.177437"><ele>895</ele></trkpt>
+<trkpt lat="22.882099" lon="121.177772"><ele>903</ele></trkpt>
+<trkpt lat="22.882586" lon="121.178330"><ele>909</ele></trkpt>
+<trkpt lat="22.883088" lon="121.178859"><ele>945</ele></trkpt>
+<trkpt lat="22.883351" lon="121.179550"><ele>984</ele></trkpt>
+<trkpt lat="22.883772" lon="121.180129"><ele>1016</ele></trkpt>
+<trkpt lat="22.884470" lon="121.180293"><ele>1026</ele></trkpt>
+<trkpt lat="22.885171" lon="121.180425"><ele>1027</ele></trkpt>
+<trkpt lat="22.885839" lon="121.180670"><ele>1017</ele></trkpt>
+<trkpt lat="22.886490" lon="121.180971"><ele>1019</ele></trkpt>
+<trkpt lat="22.887190" lon="121.181024"><ele>1034</ele></trkpt>
+<trkpt lat="22.887879" lon="121.181164"><ele>1070</ele></trkpt>
+<trkpt lat="22.888573" lon="121.181179"><ele>1094</ele></trkpt>
+<trkpt lat="22.889164" lon="121.181487"><ele>1092</ele></trkpt>
+<trkpt lat="22.889634" lon="121.181996"><ele>1087</ele></trkpt>
+<trkpt lat="22.890190" lon="121.182479"><ele>1073</ele></trkpt>
+<trkpt lat="22.890830" lon="121.182825"><ele>1068</ele></trkpt>
+<trkpt lat="22.891460" lon="121.183160"><ele>1073</ele></trkpt>
+<trkpt lat="22.892014" lon="121.183635"><ele>1086</ele></trkpt>
+<trkpt lat="22.892666" lon="121.183962"><ele>1087</ele></trkpt>
+<trkpt lat="22.892846" lon="121.184698"><ele>1089</ele></trkpt>
+<trkpt lat="22.893383" lon="121.185202"><ele>1106</ele></trkpt>
+<trkpt lat="22.893789" lon="121.185826"><ele>1109</ele></trkpt>
+<trkpt lat="22.893945" lon="121.186508"><ele>1119</ele></trkpt>
+<trkpt lat="22.894281" lon="121.187183"><ele>1146</ele></trkpt>
+<trkpt lat="22.894771" lon="121.187729"><ele>1163</ele></trkpt>
+<trkpt lat="22.895108" lon="121.188289"><ele>1183</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

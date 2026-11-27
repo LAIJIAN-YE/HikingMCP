@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>角板山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/998404461"><text>OpenStreetMap way 998404461</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.828521" lon="121.349367"><name>登山口（低端）</name></wpt>
+<trk><name>角板山登山路徑</name>
+<trkseg>
+<trkpt lat="24.828521" lon="121.349367"><ele>568</ele></trkpt>
+<trkpt lat="24.828600" lon="121.349875"><ele>578</ele></trkpt>
+<trkpt lat="24.828500" lon="121.350460"><ele>585</ele></trkpt>
+<trkpt lat="24.828625" lon="121.351138"><ele>581</ele></trkpt>
+<trkpt lat="24.829203" lon="121.350990"><ele>596</ele></trkpt>
+<trkpt lat="24.829299" lon="121.350604"><ele>605</ele></trkpt>
+<trkpt lat="24.829653" lon="121.350455"><ele>612</ele></trkpt>
+<trkpt lat="24.830177" lon="121.349921"><ele>626</ele></trkpt>
+<trkpt lat="24.830284" lon="121.349819"><ele>628</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

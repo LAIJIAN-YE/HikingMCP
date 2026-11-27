@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嘎色鬧登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/989057507"><text>OpenStreetMap way 989057507</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.766776" lon="121.348625"><name>登山口（低端）</name></wpt>
+<trk><name>嘎色鬧登山路線</name>
+<trkseg>
+<trkpt lat="24.776574" lon="121.342994"><ele>1006</ele></trkpt>
+<trkpt lat="24.775939" lon="121.343305"><ele>990</ele></trkpt>
+<trkpt lat="24.775222" lon="121.343331"><ele>973</ele></trkpt>
+<trkpt lat="24.774994" lon="121.344006"><ele>946</ele></trkpt>
+<trkpt lat="24.774437" lon="121.344310"><ele>918</ele></trkpt>
+<trkpt lat="24.773744" lon="121.344497"><ele>886</ele></trkpt>
+<trkpt lat="24.773044" lon="121.344662"><ele>856</ele></trkpt>
+<trkpt lat="24.772414" lon="121.345020"><ele>821</ele></trkpt>
+<trkpt lat="24.771884" lon="121.345549"><ele>792</ele></trkpt>
+<trkpt lat="24.771246" lon="121.345910"><ele>759</ele></trkpt>
+<trkpt lat="24.770766" lon="121.346460"><ele>741</ele></trkpt>
+<trkpt lat="24.770231" lon="121.346937"><ele>726</ele></trkpt>
+<trkpt lat="24.769517" lon="121.347005"><ele>696</ele></trkpt>
+<trkpt lat="24.769388" lon="121.347638"><ele>676</ele></trkpt>
+<trkpt lat="24.768870" lon="121.348094"><ele>670</ele></trkpt>
+<trkpt lat="24.768155" lon="121.348118"><ele>652</ele></trkpt>
+<trkpt lat="24.767441" lon="121.348139"><ele>607</ele></trkpt>
+<trkpt lat="24.766878" lon="121.348586"><ele>543</ele></trkpt>
+<trkpt lat="24.766776" lon="121.348625"><ele>540</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

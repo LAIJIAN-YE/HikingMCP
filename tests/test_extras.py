@@ -1,6 +1,7 @@
 """小百岳與林業署步道（離線資料，不連網）。"""
 
 import importlib.util
+import re
 from pathlib import Path
 
 from starlette.testclient import TestClient
@@ -281,3 +282,49 @@ def test_api_extras_is_cacheable(monkeypatch, tmp_path):
     assert len(j["small100"]) == 100 and len(j["trails"]) >= 100
     assert r.headers["cache-control"] == "public, max-age=86400"   # 靜態資料可快取，不被 no-store 蓋掉
     assert r.headers["x-content-type-options"] == "nosniff"
+
+
+def test_osm_trails(monkeypatch, tmp_path):
+    data = extras.osm_trails()
+    trails = data["trails"]
+    assert len(trails) >= 500 and "OpenStreetMap" in data["source"]
+    assert not any(t.get("forest_id") for t in trails)            # 林業署同名步道的軌跡不重複列在「更多步道」
+    forest_names = {re.sub(r"(登山步道|自然步道|國家步道|步道|古道|山徑)$", "", x["name"].replace("臺", "台"))
+                    for x in extras.forest_trails()["trails"]}
+    for t in trails:
+        assert t["distance_km"] >= 0.3 and t["file"].startswith("ot-") and t["county"]
+        assert t["track"]["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/")
+        assert t["osm_url"].startswith("https://www.openstreetmap.org/")
+        assert re.sub(r"(登山步道|自然步道|國家步道|步道|古道|山徑)$", "", t["name"].replace("臺", "台")) not in forest_names
+    r = server.search_more_trails(county="新北", max_level=2, limit=5)
+    assert r["total_matches"] >= 1 and len(r["trails"]) <= 5
+    # 林業署沒有官方軌跡的，至少有一部分補上 OSM 同名步道的 GPX
+    ft = extras.forest_trails()["trails"]
+    assert sum(1 for x in ft if x["gpx"] and x["gpx"]["source"] == "osm") >= 5
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        assert c.get(f"/tracks/{trails[0]['file']}").status_code == 200
+    names = extras.en_names()["names"]
+    assert sum(1 for t in trails if t["name"] in names) / len(trails) > 0.95
+
+
+def test_baiyue_approach_from_trailhead():
+    a = extras.baiyue_approach()["peaks"]
+    assert len(a) >= 30
+    north = a["玉山北峰"]
+    # 玉山北峰要從塔塔加（約 2600 公尺）算起，不是只有排雲到北峰那 2.5 公里
+    assert 2500 <= north["trailhead"]["ele"] <= 2700 and north["distance_km"] >= 9 and north["time_up_h"] >= 6
+    assert a["雪山"]["trailhead"]["ele"] < 2300
+    for v in a.values():
+        assert v["trailhead"]["ele"] <= 3280 and v["file"].startswith("ap-")
+        assert v["round_trip_h"] > v["time_up_h"] > 0 and v["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/")
+    r = server.get_peak_track("玉山北峰")
+    assert r["from_trailhead"]["distance_km"] == north["distance_km"]
+
+
+def test_large_json_is_gzipped(monkeypatch, tmp_path):
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        r = c.get("/api/poi", headers={"Accept-Encoding": "gzip"})
+    assert r.headers.get("content-encoding") == "gzip"
+    assert r.headers["cache-control"] == "public, max-age=86400" and r.headers["x-content-type-options"] == "nosniff"

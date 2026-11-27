@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>峨眉湖環湖步道口-至真段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1050477282"><text>OpenStreetMap way 1050477282</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.679822" lon="120.988166"><name>登山口（低端）</name></wpt>
+<trk><name>峨眉湖環湖步道口-至真段</name>
+<trkseg>
+<trkpt lat="24.679822" lon="120.988166"><ele>81</ele></trkpt>
+<trkpt lat="24.679581" lon="120.987519"><ele>75</ele></trkpt>
+<trkpt lat="24.680091" lon="120.987311"><ele>78</ele></trkpt>
+<trkpt lat="24.680549" lon="120.987310"><ele>79</ele></trkpt>
+<trkpt lat="24.680278" lon="120.986623"><ele>75</ele></trkpt>
+<trkpt lat="24.679992" lon="120.985957"><ele>74</ele></trkpt>
+<trkpt lat="24.680042" lon="120.985343"><ele>72</ele></trkpt>
+<trkpt lat="24.680355" lon="120.984663"><ele>76</ele></trkpt>
+<trkpt lat="24.680433" lon="120.983896"><ele>77</ele></trkpt>
+<trkpt lat="24.680695" lon="120.983450"><ele>81</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

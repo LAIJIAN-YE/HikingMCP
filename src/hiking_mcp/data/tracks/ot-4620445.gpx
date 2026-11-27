@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水尾巴拉卡步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4620445"><text>OpenStreetMap relation 4620445</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.177877" lon="121.534428"><name>登山口（低端）</name></wpt>
+<trk><name>水尾巴拉卡步道</name>
+<trkseg>
+<trkpt lat="25.181807" lon="121.532915"><ele>829</ele></trkpt>
+<trkpt lat="25.181404" lon="121.532674"><ele>800</ele></trkpt>
+<trkpt lat="25.180968" lon="121.532792"><ele>780</ele></trkpt>
+<trkpt lat="25.180534" lon="121.532528"><ele>763</ele></trkpt>
+<trkpt lat="25.179980" lon="121.532962"><ele>754</ele></trkpt>
+<trkpt lat="25.179427" lon="121.533411"><ele>738</ele></trkpt>
+<trkpt lat="25.179026" lon="121.533584"><ele>729</ele></trkpt>
+<trkpt lat="25.178620" lon="121.534066"><ele>703</ele></trkpt>
+<trkpt lat="25.178121" lon="121.534535"><ele>688</ele></trkpt>
+<trkpt lat="25.177868" lon="121.534595"><ele>683</ele></trkpt>
+<trkpt lat="25.177877" lon="121.534428"><ele>681</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

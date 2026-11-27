@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水流東桐花步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/290562095"><text>OpenStreetMap way 290562095</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.325426" lon="120.674729"><name>登山口（低端）</name></wpt>
+<trk><name>水流東桐花步道</name>
+<trkseg>
+<trkpt lat="24.325426" lon="120.674729"><ele>203</ele></trkpt>
+<trkpt lat="24.325712" lon="120.675439"><ele>204</ele></trkpt>
+<trkpt lat="24.325726" lon="120.676228"><ele>206</ele></trkpt>
+<trkpt lat="24.325916" lon="120.676981"><ele>204</ele></trkpt>
+<trkpt lat="24.326193" lon="120.677710"><ele>206</ele></trkpt>
+<trkpt lat="24.326385" lon="120.678465"><ele>204</ele></trkpt>
+<trkpt lat="24.326736" lon="120.679154"><ele>206</ele></trkpt>
+<trkpt lat="24.326965" lon="120.679901"><ele>207</ele></trkpt>
+<trkpt lat="24.327173" lon="120.680649"><ele>211</ele></trkpt>
+<trkpt lat="24.327462" lon="120.681370"><ele>208</ele></trkpt>
+<trkpt lat="24.327665" lon="120.682125"><ele>207</ele></trkpt>
+<trkpt lat="24.327807" lon="120.682896"><ele>209</ele></trkpt>
+<trkpt lat="24.328040" lon="120.683643"><ele>209</ele></trkpt>
+<trkpt lat="24.328182" lon="120.684417"><ele>211</ele></trkpt>
+<trkpt lat="24.328327" lon="120.685190"><ele>211</ele></trkpt>
+<trkpt lat="24.328652" lon="120.685894"><ele>212</ele></trkpt>
+<trkpt lat="24.328993" lon="120.686589"><ele>211</ele></trkpt>
+<trkpt lat="24.329356" lon="120.687271"><ele>207</ele></trkpt>
+<trkpt lat="24.329712" lon="120.687957"><ele>207</ele></trkpt>
+<trkpt lat="24.329996" lon="120.688682"><ele>208</ele></trkpt>
+<trkpt lat="24.330211" lon="120.689042"><ele>207</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

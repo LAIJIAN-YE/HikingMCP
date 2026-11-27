@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>園區串連步道C線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1212137352"><text>OpenStreetMap way 1212137352</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.882728" lon="120.616389"><name>登山口（低端）</name></wpt>
+<trk><name>園區串連步道C線</name>
+<trkseg>
+<trkpt lat="23.880135" lon="120.617113"><ele>213</ele></trkpt>
+<trkpt lat="23.879602" lon="120.617253"><ele>227</ele></trkpt>
+<trkpt lat="23.880280" lon="120.617242"><ele>209</ele></trkpt>
+<trkpt lat="23.880935" lon="120.617322"><ele>191</ele></trkpt>
+<trkpt lat="23.881647" lon="120.617396"><ele>172</ele></trkpt>
+<trkpt lat="23.882065" lon="120.617429"><ele>163</ele></trkpt>
+<trkpt lat="23.881345" lon="120.617414"><ele>178</ele></trkpt>
+<trkpt lat="23.881128" lon="120.617339"><ele>186</ele></trkpt>
+<trkpt lat="23.881847" lon="120.617374"><ele>169</ele></trkpt>
+<trkpt lat="23.882325" lon="120.617119"><ele>157</ele></trkpt>
+<trkpt lat="23.882690" lon="120.616514"><ele>145</ele></trkpt>
+<trkpt lat="23.882728" lon="120.616389"><ele>144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

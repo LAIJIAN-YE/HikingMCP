@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>糶米古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/190276603"><text>OpenStreetMap way 190276603</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.015703" lon="121.573020"><name>登山口（低端）</name></wpt>
+<trk><name>糶米古道</name>
+<trkseg>
+<trkpt lat="25.015703" lon="121.573020"><ele>70</ele></trkpt>
+<trkpt lat="25.015096" lon="121.573213"><ele>84</ele></trkpt>
+<trkpt lat="25.014547" lon="121.573661"><ele>106</ele></trkpt>
+<trkpt lat="25.014238" lon="121.574361"><ele>139</ele></trkpt>
+<trkpt lat="25.013855" lon="121.574327"><ele>147</ele></trkpt>
+<trkpt lat="25.014409" lon="121.573821"><ele>117</ele></trkpt>
+<trkpt lat="25.014963" lon="121.573314"><ele>88</ele></trkpt>
+<trkpt lat="25.015378" lon="121.573125"><ele>76</ele></trkpt>
+<trkpt lat="25.014888" lon="121.573433"><ele>91</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

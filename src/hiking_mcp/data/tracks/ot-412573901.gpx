@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>露門山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/412573901"><text>OpenStreetMap way 412573901</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.819495" lon="121.577317"><name>登山口（低端）</name></wpt>
+<trk><name>露門山登山路線</name>
+<trkseg>
+<trkpt lat="24.819495" lon="121.577317"><ele>727</ele></trkpt>
+<trkpt lat="24.818931" lon="121.576824"><ele>775</ele></trkpt>
+<trkpt lat="24.818470" lon="121.576231"><ele>833</ele></trkpt>
+<trkpt lat="24.817822" lon="121.575996"><ele>895</ele></trkpt>
+<trkpt lat="24.817204" lon="121.575595"><ele>949</ele></trkpt>
+<trkpt lat="24.816549" lon="121.575383"><ele>978</ele></trkpt>
+<trkpt lat="24.815877" lon="121.575106"><ele>1007</ele></trkpt>
+<trkpt lat="24.815209" lon="121.574943"><ele>1062</ele></trkpt>
+<trkpt lat="24.814512" lon="121.575036"><ele>1108</ele></trkpt>
+<trkpt lat="24.813914" lon="121.574655"><ele>1145</ele></trkpt>
+<trkpt lat="24.813247" lon="121.574416"><ele>1176</ele></trkpt>
+<trkpt lat="24.812883" lon="121.573755"><ele>1186</ele></trkpt>
+<trkpt lat="24.812762" lon="121.572995"><ele>1195</ele></trkpt>
+<trkpt lat="24.812372" lon="121.572329"><ele>1209</ele></trkpt>
+<trkpt lat="24.812023" lon="121.571640"><ele>1229</ele></trkpt>
+<trkpt lat="24.811722" lon="121.570923"><ele>1252</ele></trkpt>
+<trkpt lat="24.811371" lon="121.570280"><ele>1261</ele></trkpt>
+<trkpt lat="24.810914" lon="121.570584"><ele>1256</ele></trkpt>
+<trkpt lat="24.810338" lon="121.570650"><ele>1259</ele></trkpt>
+<trkpt lat="24.809743" lon="121.570313"><ele>1258</ele></trkpt>
+<trkpt lat="24.809146" lon="121.570528"><ele>1250</ele></trkpt>
+<trkpt lat="24.808623" lon="121.570864"><ele>1257</ele></trkpt>
+<trkpt lat="24.807931" lon="121.570647"><ele>1257</ele></trkpt>
+<trkpt lat="24.807267" lon="121.570376"><ele>1260</ele></trkpt>
+<trkpt lat="24.806686" lon="121.569929"><ele>1272</ele></trkpt>
+<trkpt lat="24.806648" lon="121.569150"><ele>1282</ele></trkpt>
+<trkpt lat="24.806163" lon="121.568664"><ele>1296</ele></trkpt>
+<trkpt lat="24.805589" lon="121.568233"><ele>1301</ele></trkpt>
+<trkpt lat="24.805038" lon="121.567724"><ele>1313</ele></trkpt>
+<trkpt lat="24.804451" lon="121.567283"><ele>1333</ele></trkpt>
+<trkpt lat="24.803753" lon="121.567137"><ele>1339</ele></trkpt>
+<trkpt lat="24.803048" lon="121.567286"><ele>1351</ele></trkpt>
+<trkpt lat="24.802349" lon="121.567373"><ele>1367</ele></trkpt>
+<trkpt lat="24.801872" lon="121.566837"><ele>1376</ele></trkpt>
+<trkpt lat="24.801551" lon="121.566129"><ele>1375</ele></trkpt>
+<trkpt lat="24.800965" lon="121.565766"><ele>1402</ele></trkpt>
+<trkpt lat="24.800302" lon="121.565657"><ele>1417</ele></trkpt>
+<trkpt lat="24.799713" lon="121.565763"><ele>1418</ele></trkpt>
+<trkpt lat="24.799491" lon="121.566494"><ele>1416</ele></trkpt>
+<trkpt lat="24.799023" lon="121.567087"><ele>1412</ele></trkpt>
+<trkpt lat="24.798412" lon="121.567386"><ele>1428</ele></trkpt>
+<trkpt lat="24.797841" lon="121.567812"><ele>1449</ele></trkpt>
+<trkpt lat="24.797373" lon="121.567493"><ele>1455</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.823294" lon="121.580043"><ele>476</ele></trkpt>
+<trkpt lat="24.822643" lon="121.579851"><ele>506</ele></trkpt>
+<trkpt lat="24.822006" lon="121.579529"><ele>560</ele></trkpt>
+<trkpt lat="24.821468" lon="121.579007"><ele>601</ele></trkpt>
+<trkpt lat="24.820890" lon="121.578562"><ele>645</ele></trkpt>
+<trkpt lat="24.820274" lon="121.578158"><ele>686</ele></trkpt>
+<trkpt lat="24.819731" lon="121.577647"><ele>710</ele></trkpt>
+<trkpt lat="24.819495" lon="121.577317"><ele>727</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>燒炭窩步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/416551082"><text>OpenStreetMap way 416551082</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.745535" lon="121.118062"><name>登山口（低端）</name></wpt>
+<trk><name>燒炭窩步道</name>
+<trkseg>
+<trkpt lat="24.745535" lon="121.118062"><ele>245</ele></trkpt>
+<trkpt lat="24.746249" lon="121.118069"><ele>262</ele></trkpt>
+<trkpt lat="24.746917" lon="121.118342"><ele>268</ele></trkpt>
+<trkpt lat="24.747476" lon="121.118837"><ele>277</ele></trkpt>
+<trkpt lat="24.748158" lon="121.118911"><ele>291</ele></trkpt>
+<trkpt lat="24.748167" lon="121.118915"><ele>291</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

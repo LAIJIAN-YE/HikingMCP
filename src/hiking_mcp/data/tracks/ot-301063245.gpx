@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>田中森林登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/301063245"><text>OpenStreetMap way 301063245</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.853650" lon="120.611240"><name>登山口（低端）</name></wpt>
+<trk><name>田中森林登山步道</name>
+<trkseg>
+<trkpt lat="23.853650" lon="120.611240"><ele>117</ele></trkpt>
+<trkpt lat="23.853144" lon="120.611766"><ele>131</ele></trkpt>
+<trkpt lat="23.853046" lon="120.612237"><ele>148</ele></trkpt>
+<trkpt lat="23.852486" lon="120.611751"><ele>150</ele></trkpt>
+<trkpt lat="23.851904" lon="120.611336"><ele>156</ele></trkpt>
+<trkpt lat="23.852005" lon="120.610820"><ele>147</ele></trkpt>
+<trkpt lat="23.852259" lon="120.611394"><ele>144</ele></trkpt>
+<trkpt lat="23.852910" lon="120.611726"><ele>138</ele></trkpt>
+<trkpt lat="23.853111" lon="120.611798"><ele>133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

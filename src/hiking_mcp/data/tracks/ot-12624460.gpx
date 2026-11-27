@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鹿角坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12624460"><text>OpenStreetMap relation 12624460</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.189911" lon="121.559222"><name>登山口（低端）</name></wpt>
+<trk><name>鹿角坑古道</name>
+<trkseg>
+<trkpt lat="25.189911" lon="121.559222"><ele>420</ele></trkpt>
+<trkpt lat="25.189938" lon="121.558637"><ele>424</ele></trkpt>
+<trkpt lat="25.190082" lon="121.557937"><ele>439</ele></trkpt>
+<trkpt lat="25.190076" lon="121.557158"><ele>451</ele></trkpt>
+<trkpt lat="25.189867" lon="121.556423"><ele>466</ele></trkpt>
+<trkpt lat="25.189772" lon="121.555672"><ele>480</ele></trkpt>
+<trkpt lat="25.189596" lon="121.554990"><ele>494</ele></trkpt>
+<trkpt lat="25.189755" lon="121.554247"><ele>513</ele></trkpt>
+<trkpt lat="25.189808" lon="121.553472"><ele>536</ele></trkpt>
+<trkpt lat="25.190317" lon="121.553107"><ele>557</ele></trkpt>
+<trkpt lat="25.190902" lon="121.552657"><ele>582</ele></trkpt>
+<trkpt lat="25.191266" lon="121.552051"><ele>604</ele></trkpt>
+<trkpt lat="25.191272" lon="121.551435"><ele>646</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

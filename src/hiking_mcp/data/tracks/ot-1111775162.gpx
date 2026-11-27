@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>碧雲火泉步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1111775162"><text>OpenStreetMap way 1111775162</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.325100" lon="120.481300"><name>登山口（低端）</name></wpt>
+<trk><name>碧雲火泉步道</name>
+<trkseg>
+<trkpt lat="23.322239" lon="120.485426"><ele>485</ele></trkpt>
+<trkpt lat="23.322704" lon="120.485498"><ele>499</ele></trkpt>
+<trkpt lat="23.323187" lon="120.485491"><ele>515</ele></trkpt>
+<trkpt lat="23.323591" lon="120.485745"><ele>526</ele></trkpt>
+<trkpt lat="23.323820" lon="120.486108"><ele>536</ele></trkpt>
+<trkpt lat="23.324162" lon="120.486373"><ele>546</ele></trkpt>
+<trkpt lat="23.324559" lon="120.486437"><ele>555</ele></trkpt>
+<trkpt lat="23.324410" lon="120.487154"><ele>553</ele></trkpt>
+<trkpt lat="23.324628" lon="120.487829"><ele>559</ele></trkpt>
+<trkpt lat="23.324910" lon="120.488207"><ele>566</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.323206" lon="120.485512"><ele>515</ele></trkpt>
+<trkpt lat="23.323313" lon="120.484899"><ele>515</ele></trkpt>
+<trkpt lat="23.323643" lon="120.484308"><ele>500</ele></trkpt>
+<trkpt lat="23.323855" lon="120.483616"><ele>479</ele></trkpt>
+<trkpt lat="23.323347" lon="120.483297"><ele>467</ele></trkpt>
+<trkpt lat="23.324045" lon="120.483199"><ele>466</ele></trkpt>
+<trkpt lat="23.324203" lon="120.482841"><ele>457</ele></trkpt>
+<trkpt lat="23.324109" lon="120.482342"><ele>440</ele></trkpt>
+<trkpt lat="23.324615" lon="120.481921"><ele>424</ele></trkpt>
+<trkpt lat="23.325033" lon="120.481774"><ele>412</ele></trkpt>
+<trkpt lat="23.325100" lon="120.481300"><ele>393</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

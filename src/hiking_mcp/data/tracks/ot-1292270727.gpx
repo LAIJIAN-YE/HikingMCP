@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>後花園步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1292270727"><text>OpenStreetMap way 1292270727</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.478455" lon="120.465706"><name>登山口（低端）</name></wpt>
+<trk><name>後花園步道</name>
+<trkseg>
+<trkpt lat="23.478455" lon="120.465706"><ele>58</ele></trkpt>
+<trkpt lat="23.479146" lon="120.465666"><ele>57</ele></trkpt>
+<trkpt lat="23.478797" lon="120.465710"><ele>58</ele></trkpt>
+<trkpt lat="23.479411" lon="120.465630"><ele>60</ele></trkpt>
+<trkpt lat="23.479062" lon="120.465658"><ele>57</ele></trkpt>
+<trkpt lat="23.478850" lon="120.465639"><ele>57</ele></trkpt>
+<trkpt lat="23.479228" lon="120.465656"><ele>58</ele></trkpt>
+<trkpt lat="23.479409" lon="120.465632"><ele>60</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

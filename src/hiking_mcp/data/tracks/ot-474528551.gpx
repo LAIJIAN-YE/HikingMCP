@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北臨步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/474528551"><text>OpenStreetMap way 474528551</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.964433" lon="121.355567"><name>登山口（低端）</name></wpt>
+<trk><name>北臨步道</name>
+<trkseg>
+<trkpt lat="24.964276" lon="121.359305"><ele>202</ele></trkpt>
+<trkpt lat="24.964924" lon="121.359007"><ele>176</ele></trkpt>
+<trkpt lat="24.965535" lon="121.358658"><ele>168</ele></trkpt>
+<trkpt lat="24.965873" lon="121.358006"><ele>165</ele></trkpt>
+<trkpt lat="24.965999" lon="121.357248"><ele>155</ele></trkpt>
+<trkpt lat="24.966000" lon="121.356633"><ele>166</ele></trkpt>
+<trkpt lat="24.965572" lon="121.356022"><ele>172</ele></trkpt>
+<trkpt lat="24.965027" lon="121.355575"><ele>166</ele></trkpt>
+<trkpt lat="24.964433" lon="121.355567"><ele>184</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

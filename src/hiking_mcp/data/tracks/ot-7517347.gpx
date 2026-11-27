@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>暗影山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7517347"><text>OpenStreetMap relation 7517347</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.139332" lon="120.821192"><name>登山口（低端）</name></wpt>
+<trk><name>暗影山步道</name>
+<trkseg>
+<trkpt lat="24.139332" lon="120.821192"><ele>887</ele></trkpt>
+<trkpt lat="24.139028" lon="120.820508"><ele>892</ele></trkpt>
+<trkpt lat="24.138915" lon="120.819850"><ele>920</ele></trkpt>
+<trkpt lat="24.138815" lon="120.819114"><ele>943</ele></trkpt>
+<trkpt lat="24.138472" lon="120.818452"><ele>963</ele></trkpt>
+<trkpt lat="24.138043" lon="120.817848"><ele>971</ele></trkpt>
+<trkpt lat="24.138012" lon="120.817825"><ele>971</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

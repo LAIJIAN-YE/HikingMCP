@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>猴崁圳古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10553459"><text>OpenStreetMap relation 10553459</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.164781" lon="121.535140"><name>登山口（低端）</name></wpt>
+<trk><name>猴崁圳古道</name>
+<trkseg>
+<trkpt lat="25.170974" lon="121.531565"><ele>612</ele></trkpt>
+<trkpt lat="25.170411" lon="121.531568"><ele>618</ele></trkpt>
+<trkpt lat="25.169763" lon="121.531551"><ele>619</ele></trkpt>
+<trkpt lat="25.169281" lon="121.531905"><ele>616</ele></trkpt>
+<trkpt lat="25.168697" lon="121.532330"><ele>612</ele></trkpt>
+<trkpt lat="25.168150" lon="121.532810"><ele>597</ele></trkpt>
+<trkpt lat="25.168054" lon="121.533273"><ele>606</ele></trkpt>
+<trkpt lat="25.167363" lon="121.533295"><ele>605</ele></trkpt>
+<trkpt lat="25.166677" lon="121.533435"><ele>591</ele></trkpt>
+<trkpt lat="25.166095" lon="121.533751"><ele>586</ele></trkpt>
+<trkpt lat="25.165444" lon="121.534078"><ele>575</ele></trkpt>
+<trkpt lat="25.165154" lon="121.534752"><ele>566</ele></trkpt>
+<trkpt lat="25.164781" lon="121.535140"><ele>561</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

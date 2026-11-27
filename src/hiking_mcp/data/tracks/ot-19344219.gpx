@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>西阿里關山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19344219"><text>OpenStreetMap relation 19344219</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.170374" lon="120.645900"><name>登山口（低端）</name></wpt>
+<trk><name>西阿里關山登山路線</name>
+<trkseg>
+<trkpt lat="23.170374" lon="120.645900"><ele>395</ele></trkpt>
+<trkpt lat="23.170566" lon="120.645238"><ele>423</ele></trkpt>
+<trkpt lat="23.170990" lon="120.644881"><ele>428</ele></trkpt>
+<trkpt lat="23.170886" lon="120.644273"><ele>431</ele></trkpt>
+<trkpt lat="23.171594" lon="120.644289"><ele>447</ele></trkpt>
+<trkpt lat="23.172310" lon="120.644234"><ele>462</ele></trkpt>
+<trkpt lat="23.173021" lon="120.644345"><ele>481</ele></trkpt>
+<trkpt lat="23.173683" lon="120.644398"><ele>505</ele></trkpt>
+<trkpt lat="23.174010" lon="120.645053"><ele>500</ele></trkpt>
+<trkpt lat="23.174293" lon="120.645082"><ele>507</ele></trkpt>
+<trkpt lat="23.174272" lon="120.644764"><ele>518</ele></trkpt>
+<trkpt lat="23.174520" lon="120.644386"><ele>535</ele></trkpt>
+<trkpt lat="23.174859" lon="120.643744"><ele>562</ele></trkpt>
+<trkpt lat="23.175143" lon="120.643579"><ele>568</ele></trkpt>
+<trkpt lat="23.175378" lon="120.642881"><ele>590</ele></trkpt>
+<trkpt lat="23.175862" lon="120.642348"><ele>604</ele></trkpt>
+<trkpt lat="23.176366" lon="120.641824"><ele>616</ele></trkpt>
+<trkpt lat="23.176998" lon="120.641762"><ele>618</ele></trkpt>
+<trkpt lat="23.177059" lon="120.641521"><ele>632</ele></trkpt>
+<trkpt lat="23.176848" lon="120.640982"><ele>664</ele></trkpt>
+<trkpt lat="23.177192" lon="120.640950"><ele>669</ele></trkpt>
+<trkpt lat="23.176707" lon="120.640417"><ele>689</ele></trkpt>
+<trkpt lat="23.177263" lon="120.640439"><ele>698</ele></trkpt>
+<trkpt lat="23.177816" lon="120.640068"><ele>714</ele></trkpt>
+<trkpt lat="23.178157" lon="120.639570"><ele>729</ele></trkpt>
+<trkpt lat="23.178807" lon="120.639537"><ele>737</ele></trkpt>
+<trkpt lat="23.178936" lon="120.639423"><ele>745</ele></trkpt>
+<trkpt lat="23.178556" lon="120.638886"><ele>779</ele></trkpt>
+<trkpt lat="23.179233" lon="120.638884"><ele>778</ele></trkpt>
+<trkpt lat="23.179803" lon="120.638546"><ele>792</ele></trkpt>
+<trkpt lat="23.180461" lon="120.638341"><ele>804</ele></trkpt>
+<trkpt lat="23.180986" lon="120.638715"><ele>809</ele></trkpt>
+<trkpt lat="23.181006" lon="120.639478"><ele>817</ele></trkpt>
+<trkpt lat="23.181270" lon="120.638925"><ele>822</ele></trkpt>
+<trkpt lat="23.181651" lon="120.638318"><ele>823</ele></trkpt>
+<trkpt lat="23.182313" lon="120.638536"><ele>838</ele></trkpt>
+<trkpt lat="23.182874" lon="120.639006"><ele>860</ele></trkpt>
+<trkpt lat="23.183561" lon="120.638904"><ele>869</ele></trkpt>
+<trkpt lat="23.183598" lon="120.639199"><ele>882</ele></trkpt>
+<trkpt lat="23.183838" lon="120.639376"><ele>896</ele></trkpt>
+<trkpt lat="23.184310" lon="120.639541"><ele>899</ele></trkpt>
+<trkpt lat="23.183752" lon="120.639970"><ele>911</ele></trkpt>
+<trkpt lat="23.183524" lon="120.640683"><ele>929</ele></trkpt>
+<trkpt lat="23.183052" lon="120.640415"><ele>944</ele></trkpt>
+<trkpt lat="23.183004" lon="120.640848"><ele>958</ele></trkpt>
+<trkpt lat="23.182904" lon="120.641518"><ele>957</ele></trkpt>
+<trkpt lat="23.183027" lon="120.641027"><ele>958</ele></trkpt>
+<trkpt lat="23.183004" lon="120.640964"><ele>958</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中南山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10553454"><text>OpenStreetMap relation 10553454</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.051337" lon="121.615551"><name>登山口（低端）</name></wpt>
+<trk><name>中南山登山步道</name>
+<trkseg>
+<trkpt lat="25.050996" lon="121.614744"><ele>29</ele></trkpt>
+<trkpt lat="25.050573" lon="121.614298"><ele>43</ele></trkpt>
+<trkpt lat="25.050520" lon="121.613510"><ele>54</ele></trkpt>
+<trkpt lat="25.050603" lon="121.613369"><ele>53</ele></trkpt>
+<trkpt lat="25.050842" lon="121.614118"><ele>35</ele></trkpt>
+<trkpt lat="25.051077" lon="121.614868"><ele>25</ele></trkpt>
+<trkpt lat="25.051337" lon="121.615551"><ele>16</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

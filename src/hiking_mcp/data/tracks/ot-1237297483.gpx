@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>五溪縱走線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1237297483"><text>OpenStreetMap way 1237297483</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.845329" lon="121.312968"><name>登山口（低端）</name></wpt>
+<trk><name>五溪縱走線</name>
+<trkseg>
+<trkpt lat="24.845329" lon="121.312968"><ele>387</ele></trkpt>
+<trkpt lat="24.845826" lon="121.312396"><ele>376</ele></trkpt>
+<trkpt lat="24.846430" lon="121.311982"><ele>381</ele></trkpt>
+<trkpt lat="24.847065" lon="121.311651"><ele>374</ele></trkpt>
+<trkpt lat="24.847625" lon="121.311335"><ele>371</ele></trkpt>
+<trkpt lat="24.848196" lon="121.311694"><ele>372</ele></trkpt>
+<trkpt lat="24.848856" lon="121.311657"><ele>377</ele></trkpt>
+<trkpt lat="24.849443" lon="121.312037"><ele>390</ele></trkpt>
+<trkpt lat="24.849816" lon="121.312355"><ele>399</ele></trkpt>
+<trkpt lat="24.849772" lon="121.312931"><ele>423</ele></trkpt>
+<trkpt lat="24.850086" lon="121.313206"><ele>434</ele></trkpt>
+<trkpt lat="24.850073" lon="121.313988"><ele>466</ele></trkpt>
+<trkpt lat="24.850069" lon="121.314656"><ele>493</ele></trkpt>
+<trkpt lat="24.849573" lon="121.314714"><ele>505</ele></trkpt>
+<trkpt lat="24.849173" lon="121.315010"><ele>534</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

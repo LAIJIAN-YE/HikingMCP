@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>堵開埔北登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/663522407"><text>OpenStreetMap way 663522407</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.136851" lon="121.271114"><name>登山口（低端）</name></wpt>
+<trk><name>堵開埔北登山路徑</name>
+<trkseg>
+<trkpt lat="23.136851" lon="121.271114"><ele>360</ele></trkpt>
+<trkpt lat="23.136172" lon="121.271370"><ele>373</ele></trkpt>
+<trkpt lat="23.135748" lon="121.271926"><ele>410</ele></trkpt>
+<trkpt lat="23.135630" lon="121.272686"><ele>481</ele></trkpt>
+<trkpt lat="23.135457" lon="121.273413"><ele>534</ele></trkpt>
+<trkpt lat="23.135355" lon="121.274180"><ele>596</ele></trkpt>
+<trkpt lat="23.135023" lon="121.274826"><ele>626</ele></trkpt>
+<trkpt lat="23.134503" lon="121.275107"><ele>616</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

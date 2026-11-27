@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>出水坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/465546927"><text>OpenStreetMap way 465546927</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.521003" lon="120.631268"><name>登山口（低端）</name></wpt>
+<trk><name>出水坑步道</name>
+<trkseg>
+<trkpt lat="23.521003" lon="120.631268"><ele>958</ele></trkpt>
+<trkpt lat="23.521255" lon="120.631875"><ele>972</ele></trkpt>
+<trkpt lat="23.521209" lon="120.632601"><ele>997</ele></trkpt>
+<trkpt lat="23.521701" lon="120.633154"><ele>1012</ele></trkpt>
+<trkpt lat="23.522270" lon="120.633607"><ele>1029</ele></trkpt>
+<trkpt lat="23.521839" lon="120.634171"><ele>1058</ele></trkpt>
+<trkpt lat="23.521886" lon="120.634945"><ele>1087</ele></trkpt>
+<trkpt lat="23.521790" lon="120.635717"><ele>1119</ele></trkpt>
+<trkpt lat="23.521656" lon="120.636474"><ele>1142</ele></trkpt>
+<trkpt lat="23.521755" lon="120.637183"><ele>1175</ele></trkpt>
+<trkpt lat="23.522257" lon="120.637695"><ele>1202</ele></trkpt>
+<trkpt lat="23.522818" lon="120.638148"><ele>1208</ele></trkpt>
+<trkpt lat="23.523309" lon="120.638705"><ele>1231</ele></trkpt>
+<trkpt lat="23.523942" lon="120.639014"><ele>1247</ele></trkpt>
+<trkpt lat="23.524619" lon="120.638874"><ele>1261</ele></trkpt>
+<trkpt lat="23.525101" lon="120.638963"><ele>1276</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.521766" lon="120.634224"><ele>1062</ele></trkpt>
+<trkpt lat="23.521929" lon="120.634703"><ele>1076</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.525101" lon="120.638963"><ele>1276</ele></trkpt>
+<trkpt lat="23.525178" lon="120.639344"><ele>1283</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

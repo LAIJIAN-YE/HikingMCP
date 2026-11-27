@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>內湖親水步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/62080961"><text>OpenStreetMap way 62080961</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.073504" lon="121.619545"><name>登山口（低端）</name></wpt>
+<trk><name>內湖親水步道</name>
+<trkseg>
+<trkpt lat="25.073504" lon="121.619545"><ele>18</ele></trkpt>
+<trkpt lat="25.073867" lon="121.619002"><ele>20</ele></trkpt>
+<trkpt lat="25.074479" lon="121.618738"><ele>20</ele></trkpt>
+<trkpt lat="25.074807" lon="121.618062"><ele>19</ele></trkpt>
+<trkpt lat="25.075305" lon="121.617539"><ele>20</ele></trkpt>
+<trkpt lat="25.075937" lon="121.617463"><ele>23</ele></trkpt>
+<trkpt lat="25.076539" lon="121.617524"><ele>29</ele></trkpt>
+<trkpt lat="25.076888" lon="121.617068"><ele>27</ele></trkpt>
+<trkpt lat="25.077549" lon="121.617138"><ele>34</ele></trkpt>
+<trkpt lat="25.077763" lon="121.616998"><ele>30</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

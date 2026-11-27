@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>羅屋窩步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/991642754"><text>OpenStreetMap way 991642754</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.754129" lon="121.119520"><name>登山口（低端）</name></wpt>
+<trk><name>羅屋窩步道</name>
+<trkseg>
+<trkpt lat="24.757940" lon="121.115163"><ele>387</ele></trkpt>
+<trkpt lat="24.757293" lon="121.115262"><ele>371</ele></trkpt>
+<trkpt lat="24.756657" lon="121.115625"><ele>341</ele></trkpt>
+<trkpt lat="24.756058" lon="121.116014"><ele>320</ele></trkpt>
+<trkpt lat="24.756538" lon="121.116438"><ele>307</ele></trkpt>
+<trkpt lat="24.757179" lon="121.116516"><ele>319</ele></trkpt>
+<trkpt lat="24.756561" lon="121.116839"><ele>295</ele></trkpt>
+<trkpt lat="24.755938" lon="121.117209"><ele>276</ele></trkpt>
+<trkpt lat="24.755355" lon="121.117648"><ele>261</ele></trkpt>
+<trkpt lat="24.754793" lon="121.118115"><ele>239</ele></trkpt>
+<trkpt lat="24.754472" lon="121.118758"><ele>224</ele></trkpt>
+<trkpt lat="24.754063" lon="121.119370"><ele>199</ele></trkpt>
+<trkpt lat="24.754129" lon="121.119520"><ele>198</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

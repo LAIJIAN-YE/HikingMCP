@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>谷燕瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/452383162"><text>OpenStreetMap way 452383162</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.624468" lon="121.119640"><name>登山口（低端）</name></wpt>
+<trk><name>谷燕瀑布步道</name>
+<trkseg>
+<trkpt lat="24.624468" lon="121.119640"><ele>320</ele></trkpt>
+<trkpt lat="24.624449" lon="121.120423"><ele>322</ele></trkpt>
+<trkpt lat="24.624562" lon="121.121205"><ele>327</ele></trkpt>
+<trkpt lat="24.624724" lon="121.121971"><ele>387</ele></trkpt>
+<trkpt lat="24.624888" lon="121.122731"><ele>424</ele></trkpt>
+<trkpt lat="24.625178" lon="121.122575"><ele>400</ele></trkpt>
+<trkpt lat="24.625244" lon="121.123279"><ele>409</ele></trkpt>
+<trkpt lat="24.624979" lon="121.123421"><ele>426</ele></trkpt>
+<trkpt lat="24.624876" lon="121.122731"><ele>425</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

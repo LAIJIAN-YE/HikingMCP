@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>栗松溫泉步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391593"><text>OpenStreetMap relation 12391593</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.197373" lon="121.034995"><name>登山口（低端）</name></wpt>
+<trk><name>栗松溫泉步道</name>
+<trkseg>
+<trkpt lat="23.197373" lon="121.034995"><ele>1076</ele></trkpt>
+<trkpt lat="23.196917" lon="121.034455"><ele>1052</ele></trkpt>
+<trkpt lat="23.196704" lon="121.035064"><ele>1041</ele></trkpt>
+<trkpt lat="23.196734" lon="121.035587"><ele>1062</ele></trkpt>
+<trkpt lat="23.197312" lon="121.035120"><ele>1069</ele></trkpt>
+<trkpt lat="23.197765" lon="121.035397"><ele>1097</ele></trkpt>
+<trkpt lat="23.198428" lon="121.035194"><ele>1162</ele></trkpt>
+<trkpt lat="23.198986" lon="121.035040"><ele>1221</ele></trkpt>
+<trkpt lat="23.199625" lon="121.035360"><ele>1251</ele></trkpt>
+<trkpt lat="23.200249" lon="121.035430"><ele>1275</ele></trkpt>
+<trkpt lat="23.200548" lon="121.034749"><ele>1306</ele></trkpt>
+<trkpt lat="23.200864" lon="121.034150"><ele>1353</ele></trkpt>
+<trkpt lat="23.200897" lon="121.034051"><ele>1359</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

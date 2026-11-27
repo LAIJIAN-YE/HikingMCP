@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>夫婦山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13964323"><text>OpenStreetMap relation 13964323</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.724424" lon="121.386188"><name>登山口（低端）</name></wpt>
+<trk><name>夫婦山登山步道</name>
+<trkseg>
+<trkpt lat="24.722938" lon="121.402724"><ele>1861</ele></trkpt>
+<trkpt lat="24.723114" lon="121.402042"><ele>1810</ele></trkpt>
+<trkpt lat="24.723182" lon="121.401390"><ele>1757</ele></trkpt>
+<trkpt lat="24.723193" lon="121.400746"><ele>1723</ele></trkpt>
+<trkpt lat="24.723392" lon="121.400129"><ele>1721</ele></trkpt>
+<trkpt lat="24.723853" lon="121.399541"><ele>1735</ele></trkpt>
+<trkpt lat="24.724057" lon="121.398801"><ele>1748</ele></trkpt>
+<trkpt lat="24.724174" lon="121.398039"><ele>1738</ele></trkpt>
+<trkpt lat="24.724063" lon="121.397278"><ele>1730</ele></trkpt>
+<trkpt lat="24.724186" lon="121.396500"><ele>1721</ele></trkpt>
+<trkpt lat="24.724473" lon="121.395773"><ele>1686</ele></trkpt>
+<trkpt lat="24.724538" lon="121.395050"><ele>1640</ele></trkpt>
+<trkpt lat="24.724585" lon="121.394262"><ele>1605</ele></trkpt>
+<trkpt lat="24.724647" lon="121.393491"><ele>1599</ele></trkpt>
+<trkpt lat="24.725028" lon="121.392820"><ele>1579</ele></trkpt>
+<trkpt lat="24.725320" lon="121.392096"><ele>1585</ele></trkpt>
+<trkpt lat="24.725663" lon="121.391420"><ele>1583</ele></trkpt>
+<trkpt lat="24.725851" lon="121.390729"><ele>1554</ele></trkpt>
+<trkpt lat="24.725821" lon="121.389959"><ele>1516</ele></trkpt>
+<trkpt lat="24.725725" lon="121.389189"><ele>1493</ele></trkpt>
+<trkpt lat="24.725316" lon="121.388555"><ele>1479</ele></trkpt>
+<trkpt lat="24.725037" lon="121.387863"><ele>1455</ele></trkpt>
+<trkpt lat="24.725069" lon="121.387218"><ele>1435</ele></trkpt>
+<trkpt lat="24.724806" lon="121.386482"><ele>1434</ele></trkpt>
+<trkpt lat="24.724424" lon="121.386188"><ele>1434</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

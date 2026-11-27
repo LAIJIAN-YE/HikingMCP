@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蕨山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14702050"><text>OpenStreetMap relation 14702050</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.195609" lon="121.420619"><name>登山口（低端）</name></wpt>
+<trk><name>蕨山登山路線</name>
+<trkseg>
+<trkpt lat="24.195609" lon="121.420619"><ele>1724</ele></trkpt>
+<trkpt lat="24.195894" lon="121.420751"><ele>1749</ele></trkpt>
+<trkpt lat="24.196413" lon="121.421081"><ele>1807</ele></trkpt>
+<trkpt lat="24.197102" lon="121.421167"><ele>1864</ele></trkpt>
+<trkpt lat="24.197495" lon="121.421164"><ele>1898</ele></trkpt>
+<trkpt lat="24.197960" lon="121.420729"><ele>1939</ele></trkpt>
+<trkpt lat="24.198525" lon="121.420613"><ele>1980</ele></trkpt>
+<trkpt lat="24.198755" lon="121.419893"><ele>2000</ele></trkpt>
+<trkpt lat="24.199181" lon="121.419277"><ele>2021</ele></trkpt>
+<trkpt lat="24.199225" lon="121.418496"><ele>2056</ele></trkpt>
+<trkpt lat="24.199677" lon="121.418288"><ele>2048</ele></trkpt>
+<trkpt lat="24.200350" lon="121.418257"><ele>2016</ele></trkpt>
+<trkpt lat="24.200790" lon="121.418003"><ele>2007</ele></trkpt>
+<trkpt lat="24.200700" lon="121.417292"><ele>2057</ele></trkpt>
+<trkpt lat="24.200619" lon="121.416889"><ele>2079</ele></trkpt>
+<trkpt lat="24.200003" lon="121.416927"><ele>2091</ele></trkpt>
+<trkpt lat="24.199899" lon="121.416253"><ele>2120</ele></trkpt>
+<trkpt lat="24.199987" lon="121.415531"><ele>2168</ele></trkpt>
+<trkpt lat="24.199918" lon="121.414757"><ele>2178</ele></trkpt>
+<trkpt lat="24.199952" lon="121.413970"><ele>2180</ele></trkpt>
+<trkpt lat="24.199840" lon="121.413196"><ele>2200</ele></trkpt>
+<trkpt lat="24.199969" lon="121.412424"><ele>2231</ele></trkpt>
+<trkpt lat="24.199882" lon="121.411657"><ele>2239</ele></trkpt>
+<trkpt lat="24.199854" lon="121.410885"><ele>2232</ele></trkpt>
+<trkpt lat="24.199679" lon="121.410121"><ele>2229</ele></trkpt>
+<trkpt lat="24.199788" lon="121.409363"><ele>2255</ele></trkpt>
+<trkpt lat="24.199649" lon="121.408611"><ele>2278</ele></trkpt>
+<trkpt lat="24.199050" lon="121.408567"><ele>2258</ele></trkpt>
+<trkpt lat="24.198362" lon="121.408793"><ele>2225</ele></trkpt>
+<trkpt lat="24.197740" lon="121.409175"><ele>2200</ele></trkpt>
+<trkpt lat="24.197075" lon="121.409476"><ele>2183</ele></trkpt>
+<trkpt lat="24.196419" lon="121.409800"><ele>2173</ele></trkpt>
+<trkpt lat="24.195798" lon="121.410198"><ele>2154</ele></trkpt>
+<trkpt lat="24.195222" lon="121.410664"><ele>2150</ele></trkpt>
+<trkpt lat="24.194885" lon="121.411348"><ele>2121</ele></trkpt>
+<trkpt lat="24.194305" lon="121.411700"><ele>2103</ele></trkpt>
+<trkpt lat="24.193824" lon="121.412286"><ele>2079</ele></trkpt>
+<trkpt lat="24.193607" lon="121.413000"><ele>2029</ele></trkpt>
+<trkpt lat="24.193813" lon="121.413569"><ele>1995</ele></trkpt>
+<trkpt lat="24.194028" lon="121.414294"><ele>1948</ele></trkpt>
+<trkpt lat="24.193866" lon="121.415054"><ele>1883</ele></trkpt>
+<trkpt lat="24.193944" lon="121.415825"><ele>1816</ele></trkpt>
+<trkpt lat="24.193657" lon="121.416547"><ele>1784</ele></trkpt>
+<trkpt lat="24.193550" lon="121.417107"><ele>1750</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

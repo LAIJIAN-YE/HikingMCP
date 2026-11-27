@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>苗冷古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5695435"><text>OpenStreetMap relation 5695435</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.163350" lon="121.563354"><name>登山口（低端）</name></wpt>
+<trk><name>苗冷古道</name>
+<trkseg>
+<trkpt lat="25.163350" lon="121.563354"><ele>743</ele></trkpt>
+<trkpt lat="25.162907" lon="121.562829"><ele>762</ele></trkpt>
+<trkpt lat="25.162326" lon="121.562409"><ele>770</ele></trkpt>
+<trkpt lat="25.161800" lon="121.562051"><ele>773</ele></trkpt>
+<trkpt lat="25.161237" lon="121.561698"><ele>767</ele></trkpt>
+<trkpt lat="25.160810" lon="121.561088"><ele>765</ele></trkpt>
+<trkpt lat="25.160731" lon="121.560490"><ele>759</ele></trkpt>
+<trkpt lat="25.161094" lon="121.559819"><ele>755</ele></trkpt>
+<trkpt lat="25.161434" lon="121.559182"><ele>759</ele></trkpt>
+<trkpt lat="25.161812" lon="121.558560"><ele>775</ele></trkpt>
+<trkpt lat="25.161737" lon="121.557813"><ele>769</ele></trkpt>
+<trkpt lat="25.161962" lon="121.557075"><ele>777</ele></trkpt>
+<trkpt lat="25.162188" lon="121.556454"><ele>782</ele></trkpt>
+<trkpt lat="25.162720" lon="121.555994"><ele>796</ele></trkpt>
+<trkpt lat="25.162844" lon="121.555301"><ele>800</ele></trkpt>
+<trkpt lat="25.163043" lon="121.554589"><ele>808</ele></trkpt>
+<trkpt lat="25.163220" lon="121.554311"><ele>809</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

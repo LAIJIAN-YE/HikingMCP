@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>萬壽山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7644306"><text>OpenStreetMap relation 7644306</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.106638" lon="121.800338"><name>登山口（低端）</name></wpt>
+<trk><name>萬壽山步道</name>
+<trkseg>
+<trkpt lat="25.106638" lon="121.800338"><ele>57</ele></trkpt>
+<trkpt lat="25.106071" lon="121.799988"><ele>71</ele></trkpt>
+<trkpt lat="25.106023" lon="121.799241"><ele>97</ele></trkpt>
+<trkpt lat="25.106497" lon="121.798737"><ele>128</ele></trkpt>
+<trkpt lat="25.106535" lon="121.797952"><ele>151</ele></trkpt>
+<trkpt lat="25.106271" lon="121.797355"><ele>158</ele></trkpt>
+<trkpt lat="25.106422" lon="121.796658"><ele>135</ele></trkpt>
+<trkpt lat="25.106268" lon="121.796202"><ele>123</ele></trkpt>
+<trkpt lat="25.105806" lon="121.796151"><ele>112</ele></trkpt>
+<trkpt lat="25.105447" lon="121.795484"><ele>75</ele></trkpt>
+<trkpt lat="25.105369" lon="121.795279"><ele>68</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

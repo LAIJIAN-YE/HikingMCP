@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>七里香步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1189290382"><text>OpenStreetMap way 1189290382</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.684412" lon="120.988718"><name>登山口（低端）</name></wpt>
+<trk><name>七里香步道</name>
+<trkseg>
+<trkpt lat="22.684412" lon="120.988718"><ele>233</ele></trkpt>
+<trkpt lat="22.683711" lon="120.988705"><ele>229</ele></trkpt>
+<trkpt lat="22.683041" lon="120.988474"><ele>233</ele></trkpt>
+<trkpt lat="22.682883" lon="120.988158"><ele>240</ele></trkpt>
+<trkpt lat="22.682901" lon="120.987691"><ele>263</ele></trkpt>
+<trkpt lat="22.682614" lon="120.987149"><ele>268</ele></trkpt>
+<trkpt lat="22.682602" lon="120.986462"><ele>244</ele></trkpt>
+<trkpt lat="22.682799" lon="120.986604"><ele>263</ele></trkpt>
+<trkpt lat="22.683292" lon="120.986551"><ele>299</ele></trkpt>
+<trkpt lat="22.683938" lon="120.986633"><ele>319</ele></trkpt>
+<trkpt lat="22.684596" lon="120.986368"><ele>322</ele></trkpt>
+<trkpt lat="22.685205" lon="120.986487"><ele>338</ele></trkpt>
+<trkpt lat="22.685465" lon="120.986236"><ele>353</ele></trkpt>
+<trkpt lat="22.686047" lon="120.986155"><ele>372</ele></trkpt>
+<trkpt lat="22.686718" lon="120.986082"><ele>385</ele></trkpt>
+<trkpt lat="22.686786" lon="120.986150"><ele>384</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

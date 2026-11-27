@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>番仔田健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/312363929"><text>OpenStreetMap way 312363929</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.181478" lon="120.723740"><name>登山口（低端）</name></wpt>
+<trk><name>番仔田健康步道</name>
+<trkseg>
+<trkpt lat="24.181478" lon="120.723740"><ele>155</ele></trkpt>
+<trkpt lat="24.182185" lon="120.723882"><ele>159</ele></trkpt>
+<trkpt lat="24.182871" lon="120.723983"><ele>159</ele></trkpt>
+<trkpt lat="24.183559" lon="120.723949"><ele>159</ele></trkpt>
+<trkpt lat="24.184215" lon="120.723668"><ele>160</ele></trkpt>
+<trkpt lat="24.184879" lon="120.723581"><ele>158</ele></trkpt>
+<trkpt lat="24.185543" lon="120.723498"><ele>161</ele></trkpt>
+<trkpt lat="24.186179" lon="120.723178"><ele>161</ele></trkpt>
+<trkpt lat="24.186855" lon="120.723031"><ele>161</ele></trkpt>
+<trkpt lat="24.187241" lon="120.722609"><ele>160</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

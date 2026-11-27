@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>溪瀧步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/205943600"><text>OpenStreetMap way 205943600</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.774789" lon="121.497856"><name>登山口（低端）</name></wpt>
+<trk><name>溪瀧步道</name>
+<trkseg>
+<trkpt lat="24.774789" lon="121.497856"><ele>405</ele></trkpt>
+<trkpt lat="24.775023" lon="121.497140"><ele>415</ele></trkpt>
+<trkpt lat="24.774774" lon="121.496408"><ele>413</ele></trkpt>
+<trkpt lat="24.774366" lon="121.495759"><ele>428</ele></trkpt>
+<trkpt lat="24.774202" lon="121.495058"><ele>434</ele></trkpt>
+<trkpt lat="24.774379" lon="121.494298"><ele>423</ele></trkpt>
+<trkpt lat="24.774286" lon="121.493514"><ele>429</ele></trkpt>
+<trkpt lat="24.774495" lon="121.492800"><ele>429</ele></trkpt>
+<trkpt lat="24.775006" lon="121.492529"><ele>424</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

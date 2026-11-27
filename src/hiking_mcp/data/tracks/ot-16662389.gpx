@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中正山環狀步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16662389"><text>OpenStreetMap relation 16662389</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.149232" lon="121.514982"><name>登山口（低端）</name></wpt>
+<trk><name>中正山環狀步道</name>
+<trkseg>
+<trkpt lat="25.153065" lon="121.512781"><ele>377</ele></trkpt>
+<trkpt lat="25.153185" lon="121.512535"><ele>390</ele></trkpt>
+<trkpt lat="25.153666" lon="121.511944"><ele>424</ele></trkpt>
+<trkpt lat="25.154014" lon="121.511843"><ele>440</ele></trkpt>
+<trkpt lat="25.154315" lon="121.511618"><ele>461</ele></trkpt>
+<trkpt lat="25.154402" lon="121.511282"><ele>464</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.150037" lon="121.520023"><ele>262</ele></trkpt>
+<trkpt lat="25.149470" lon="121.519693"><ele>255</ele></trkpt>
+<trkpt lat="25.148755" lon="121.519609"><ele>248</ele></trkpt>
+<trkpt lat="25.148150" lon="121.519202"><ele>245</ele></trkpt>
+<trkpt lat="25.147521" lon="121.518834"><ele>238</ele></trkpt>
+<trkpt lat="25.147173" lon="121.518167"><ele>228</ele></trkpt>
+<trkpt lat="25.147092" lon="121.517420"><ele>225</ele></trkpt>
+<trkpt lat="25.146932" lon="121.517258"><ele>219</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.145285" lon="121.514062"><ele>173</ele></trkpt>
+<trkpt lat="25.145420" lon="121.513418"><ele>155</ele></trkpt>
+<trkpt lat="25.145767" lon="121.513215"><ele>153</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.149671" lon="121.514281"><ele>254</ele></trkpt>
+<trkpt lat="25.149209" lon="121.514776"><ele>250</ele></trkpt>
+<trkpt lat="25.149516" lon="121.514487"><ele>250</ele></trkpt>
+<trkpt lat="25.149594" lon="121.514010"><ele>251</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.146153" lon="121.513477"><ele>162</ele></trkpt>
+<trkpt lat="25.146774" lon="121.513787"><ele>183</ele></trkpt>
+<trkpt lat="25.146294" lon="121.513563"><ele>166</ele></trkpt>
+<trkpt lat="25.145796" lon="121.513228"><ele>153</ele></trkpt>
+<trkpt lat="25.146462" lon="121.513529"><ele>173</ele></trkpt>
+<trkpt lat="25.147131" lon="121.513785"><ele>206</ele></trkpt>
+<trkpt lat="25.147818" lon="121.513966"><ele>228</ele></trkpt>
+<trkpt lat="25.148290" lon="121.514500"><ele>236</ele></trkpt>
+<trkpt lat="25.148884" lon="121.514841"><ele>246</ele></trkpt>
+<trkpt lat="25.149232" lon="121.514982"><ele>253</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

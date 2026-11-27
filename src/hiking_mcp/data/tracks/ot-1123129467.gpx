@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>橫屏背生態賞魚步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1123129467"><text>OpenStreetMap way 1123129467</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.600922" lon="121.037400"><name>登山口（低端）</name></wpt>
+<trk><name>橫屏背生態賞魚步道</name>
+<trkseg>
+<trkpt lat="24.600922" lon="121.037400"><ele>318</ele></trkpt>
+<trkpt lat="24.601382" lon="121.038008"><ele>326</ele></trkpt>
+<trkpt lat="24.602036" lon="121.038222"><ele>350</ele></trkpt>
+<trkpt lat="24.602750" lon="121.038164"><ele>353</ele></trkpt>
+<trkpt lat="24.603396" lon="121.038495"><ele>359</ele></trkpt>
+<trkpt lat="24.603902" lon="121.038994"><ele>373</ele></trkpt>
+<trkpt lat="24.604580" lon="121.039145"><ele>371</ele></trkpt>
+<trkpt lat="24.605282" lon="121.039187"><ele>374</ele></trkpt>
+<trkpt lat="24.605742" lon="121.039625"><ele>377</ele></trkpt>
+<trkpt lat="24.606262" lon="121.040154"><ele>381</ele></trkpt>
+<trkpt lat="24.606946" lon="121.040230"><ele>389</ele></trkpt>
+<trkpt lat="24.607563" lon="121.040603"><ele>404</ele></trkpt>
+<trkpt lat="24.608240" lon="121.040699"><ele>401</ele></trkpt>
+<trkpt lat="24.608866" lon="121.040983"><ele>422</ele></trkpt>
+<trkpt lat="24.609393" lon="121.040821"><ele>423</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

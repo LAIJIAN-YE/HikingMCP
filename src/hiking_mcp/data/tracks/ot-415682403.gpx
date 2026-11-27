@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蝙蝠山登山步道東線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/415682403"><text>OpenStreetMap way 415682403</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.031524" lon="121.865481"><name>登山口（低端）</name></wpt>
+<trk><name>蝙蝠山登山步道東線</name>
+<trkseg>
+<trkpt lat="25.031524" lon="121.865481"><ele>34</ele></trkpt>
+<trkpt lat="25.030835" lon="121.865582"><ele>49</ele></trkpt>
+<trkpt lat="25.030155" lon="121.865679"><ele>82</ele></trkpt>
+<trkpt lat="25.029460" lon="121.865823"><ele>121</ele></trkpt>
+<trkpt lat="25.028811" lon="121.865813"><ele>146</ele></trkpt>
+<trkpt lat="25.028217" lon="121.865682"><ele>176</ele></trkpt>
+<trkpt lat="25.027572" lon="121.866002"><ele>174</ele></trkpt>
+<trkpt lat="25.026950" lon="121.865845"><ele>195</ele></trkpt>
+<trkpt lat="25.026834" lon="121.865098"><ele>236</ele></trkpt>
+<trkpt lat="25.027307" lon="121.865041"><ele>236</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

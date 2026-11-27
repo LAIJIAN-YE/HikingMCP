@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>開高山南稜</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8025329"><text>OpenStreetMap relation 8025329</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.564086" lon="120.924389"><name>登山口（低端）</name></wpt>
+<trk><name>開高山南稜</name>
+<trkseg>
+<trkpt lat="23.564086" lon="120.924389"><ele>1261</ele></trkpt>
+<trkpt lat="23.564315" lon="120.925022"><ele>1266</ele></trkpt>
+<trkpt lat="23.564416" lon="120.925779"><ele>1280</ele></trkpt>
+<trkpt lat="23.564708" lon="120.926483"><ele>1299</ele></trkpt>
+<trkpt lat="23.565081" lon="120.927113"><ele>1317</ele></trkpt>
+<trkpt lat="23.565723" lon="120.927453"><ele>1315</ele></trkpt>
+<trkpt lat="23.566394" lon="120.927721"><ele>1333</ele></trkpt>
+<trkpt lat="23.567097" lon="120.927794"><ele>1346</ele></trkpt>
+<trkpt lat="23.566649" lon="120.928075"><ele>1356</ele></trkpt>
+<trkpt lat="23.565969" lon="120.928302"><ele>1374</ele></trkpt>
+<trkpt lat="23.565895" lon="120.928764"><ele>1383</ele></trkpt>
+<trkpt lat="23.566084" lon="120.929129"><ele>1391</ele></trkpt>
+<trkpt lat="23.566770" lon="120.928910"><ele>1418</ele></trkpt>
+<trkpt lat="23.567478" lon="120.928813"><ele>1421</ele></trkpt>
+<trkpt lat="23.567122" lon="120.929113"><ele>1435</ele></trkpt>
+<trkpt lat="23.567248" lon="120.929557"><ele>1458</ele></trkpt>
+<trkpt lat="23.567918" lon="120.929670"><ele>1488</ele></trkpt>
+<trkpt lat="23.568499" lon="120.930098"><ele>1532</ele></trkpt>
+<trkpt lat="23.569061" lon="120.930547"><ele>1582</ele></trkpt>
+<trkpt lat="23.569680" lon="120.930913"><ele>1623</ele></trkpt>
+<trkpt lat="23.570244" lon="120.931270"><ele>1668</ele></trkpt>
+<trkpt lat="23.570934" lon="120.931394"><ele>1699</ele></trkpt>
+<trkpt lat="23.571602" lon="120.931643"><ele>1754</ele></trkpt>
+<trkpt lat="23.572156" lon="120.932076"><ele>1804</ele></trkpt>
+<trkpt lat="23.572721" lon="120.932501"><ele>1836</ele></trkpt>
+<trkpt lat="23.573171" lon="120.933088"><ele>1914</ele></trkpt>
+<trkpt lat="23.573781" lon="120.933349"><ele>1956</ele></trkpt>
+<trkpt lat="23.574291" lon="120.933832"><ele>2012</ele></trkpt>
+<trkpt lat="23.574912" lon="120.934195"><ele>2047</ele></trkpt>
+<trkpt lat="23.575444" lon="120.934682"><ele>2062</ele></trkpt>
+<trkpt lat="23.576116" lon="120.934719"><ele>2089</ele></trkpt>
+<trkpt lat="23.576724" lon="120.934905"><ele>2103</ele></trkpt>
+<trkpt lat="23.577429" lon="120.934851"><ele>2133</ele></trkpt>
+<trkpt lat="23.577961" lon="120.934436"><ele>2160</ele></trkpt>
+<trkpt lat="23.577968" lon="120.934404"><ele>2160</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.561451" lon="120.926644"><ele>1142</ele></trkpt>
+<trkpt lat="23.561902" lon="120.926405"><ele>1161</ele></trkpt>
+<trkpt lat="23.562085" lon="120.925656"><ele>1159</ele></trkpt>
+<trkpt lat="23.562264" lon="120.924897"><ele>1167</ele></trkpt>
+<trkpt lat="23.562434" lon="120.924136"><ele>1167</ele></trkpt>
+<trkpt lat="23.562540" lon="120.924735"><ele>1189</ele></trkpt>
+<trkpt lat="23.562561" lon="120.925513"><ele>1191</ele></trkpt>
+<trkpt lat="23.562712" lon="120.926276"><ele>1209</ele></trkpt>
+<trkpt lat="23.563118" lon="120.926854"><ele>1224</ele></trkpt>
+<trkpt lat="23.563495" lon="120.926867"><ele>1249</ele></trkpt>
+<trkpt lat="23.563232" lon="120.926138"><ele>1244</ele></trkpt>
+<trkpt lat="23.563283" lon="120.925372"><ele>1254</ele></trkpt>
+<trkpt lat="23.563535" lon="120.924646"><ele>1258</ele></trkpt>
+<trkpt lat="23.564086" lon="120.924389"><ele>1261</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>緣溪友善步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/761608715"><text>OpenStreetMap way 761608715</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.904469" lon="121.848662"><name>登山口（低端）</name></wpt>
+<trk><name>緣溪友善步道</name>
+<trkseg>
+<trkpt lat="24.902119" lon="121.849117"><ele>106</ele></trkpt>
+<trkpt lat="24.902798" lon="121.849197"><ele>106</ele></trkpt>
+<trkpt lat="24.903390" lon="121.848891"><ele>100</ele></trkpt>
+<trkpt lat="24.904035" lon="121.848618"><ele>83</ele></trkpt>
+<trkpt lat="24.904702" lon="121.848848"><ele>91</ele></trkpt>
+<trkpt lat="24.905353" lon="121.849184"><ele>82</ele></trkpt>
+<trkpt lat="24.905831" lon="121.849741"><ele>75</ele></trkpt>
+<trkpt lat="24.905634" lon="121.849493"><ele>80</ele></trkpt>
+<trkpt lat="24.905013" lon="121.849092"><ele>85</ele></trkpt>
+<trkpt lat="24.904469" lon="121.848662"><ele>88</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

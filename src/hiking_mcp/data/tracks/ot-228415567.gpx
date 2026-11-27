@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>橫屏山步道(武界線)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/228415567"><text>OpenStreetMap way 228415567</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.931692" lon="121.030077"><name>登山口（低端）</name></wpt>
+<trk><name>橫屏山步道(武界線)</name>
+<trkseg>
+<trkpt lat="23.931692" lon="121.030077"><ele>1463</ele></trkpt>
+<trkpt lat="23.931933" lon="121.029398"><ele>1478</ele></trkpt>
+<trkpt lat="23.932456" lon="121.028965"><ele>1495</ele></trkpt>
+<trkpt lat="23.933027" lon="121.028907"><ele>1494</ele></trkpt>
+<trkpt lat="23.933728" lon="121.028947"><ele>1492</ele></trkpt>
+<trkpt lat="23.934331" lon="121.028530"><ele>1492</ele></trkpt>
+<trkpt lat="23.934914" lon="121.028123"><ele>1491</ele></trkpt>
+<trkpt lat="23.935435" lon="121.027697"><ele>1495</ele></trkpt>
+<trkpt lat="23.936130" lon="121.027848"><ele>1505</ele></trkpt>
+<trkpt lat="23.936842" lon="121.027794"><ele>1504</ele></trkpt>
+<trkpt lat="23.937549" lon="121.027858"><ele>1504</ele></trkpt>
+<trkpt lat="23.938223" lon="121.028101"><ele>1524</ele></trkpt>
+<trkpt lat="23.938913" lon="121.028207"><ele>1534</ele></trkpt>
+<trkpt lat="23.939591" lon="121.028373"><ele>1556</ele></trkpt>
+<trkpt lat="23.940210" lon="121.028760"><ele>1571</ele></trkpt>
+<trkpt lat="23.940734" lon="121.028391"><ele>1569</ele></trkpt>
+<trkpt lat="23.941200" lon="121.027855"><ele>1553</ele></trkpt>
+<trkpt lat="23.941748" lon="121.027375"><ele>1539</ele></trkpt>
+<trkpt lat="23.942250" lon="121.026819"><ele>1535</ele></trkpt>
+<trkpt lat="23.942589" lon="121.026125"><ele>1522</ele></trkpt>
+<trkpt lat="23.942670" lon="121.025373"><ele>1509</ele></trkpt>
+<trkpt lat="23.943014" lon="121.024724"><ele>1507</ele></trkpt>
+<trkpt lat="23.943326" lon="121.024064"><ele>1515</ele></trkpt>
+<trkpt lat="23.943526" lon="121.023359"><ele>1532</ele></trkpt>
+<trkpt lat="23.944058" lon="121.022837"><ele>1530</ele></trkpt>
+<trkpt lat="23.944347" lon="121.022116"><ele>1512</ele></trkpt>
+<trkpt lat="23.944716" lon="121.021455"><ele>1500</ele></trkpt>
+<trkpt lat="23.944888" lon="121.020718"><ele>1488</ele></trkpt>
+<trkpt lat="23.945042" lon="121.019962"><ele>1468</ele></trkpt>
+<trkpt lat="23.945401" lon="121.019311"><ele>1481</ele></trkpt>
+<trkpt lat="23.945761" lon="121.018676"><ele>1491</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

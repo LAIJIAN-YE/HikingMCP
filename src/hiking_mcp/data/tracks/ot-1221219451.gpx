@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍銀山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1221219451"><text>OpenStreetMap way 1221219451</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.455948" lon="120.683063"><name>登山口（低端）</name></wpt>
+<trk><name>龍銀山步道</name>
+<trkseg>
+<trkpt lat="23.455948" lon="120.683063"><ele>1182</ele></trkpt>
+<trkpt lat="23.455827" lon="120.682329"><ele>1203</ele></trkpt>
+<trkpt lat="23.455538" lon="120.681662"><ele>1229</ele></trkpt>
+<trkpt lat="23.455512" lon="120.680920"><ele>1251</ele></trkpt>
+<trkpt lat="23.455186" lon="120.680236"><ele>1266</ele></trkpt>
+<trkpt lat="23.454979" lon="120.679520"><ele>1276</ele></trkpt>
+<trkpt lat="23.454972" lon="120.678764"><ele>1288</ele></trkpt>
+<trkpt lat="23.455092" lon="120.678039"><ele>1289</ele></trkpt>
+<trkpt lat="23.454816" lon="120.677420"><ele>1312</ele></trkpt>
+<trkpt lat="23.454627" lon="120.676708"><ele>1337</ele></trkpt>
+<trkpt lat="23.454112" lon="120.676225"><ele>1331</ele></trkpt>
+<trkpt lat="23.453433" lon="120.676056"><ele>1323</ele></trkpt>
+<trkpt lat="23.452986" lon="120.675486"><ele>1337</ele></trkpt>
+<trkpt lat="23.452416" lon="120.675056"><ele>1366</ele></trkpt>
+<trkpt lat="23.451897" lon="120.674613"><ele>1400</ele></trkpt>
+<trkpt lat="23.451228" lon="120.674458"><ele>1412</ele></trkpt>
+<trkpt lat="23.450606" lon="120.674157"><ele>1417</ele></trkpt>
+<trkpt lat="23.449938" lon="120.674000"><ele>1417</ele></trkpt>
+<trkpt lat="23.449747" lon="120.673985"><ele>1413</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

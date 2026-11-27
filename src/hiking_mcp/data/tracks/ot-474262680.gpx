@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖頂山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/474262680"><text>OpenStreetMap way 474262680</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.996012" lon="121.374700"><name>登山口（低端）</name></wpt>
+<trk><name>大湖頂山步道</name>
+<trkseg>
+<trkpt lat="24.995279" lon="121.379649"><ele>344</ele></trkpt>
+<trkpt lat="24.994964" lon="121.378980"><ele>332</ele></trkpt>
+<trkpt lat="24.994856" lon="121.378208"><ele>327</ele></trkpt>
+<trkpt lat="24.994813" lon="121.377432"><ele>325</ele></trkpt>
+<trkpt lat="24.994903" lon="121.376710"><ele>330</ele></trkpt>
+<trkpt lat="24.995317" lon="121.376099"><ele>317</ele></trkpt>
+<trkpt lat="24.995646" lon="121.375402"><ele>309</ele></trkpt>
+<trkpt lat="24.996003" lon="121.374715"><ele>282</ele></trkpt>
+<trkpt lat="24.996012" lon="121.374700"><ele>282</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

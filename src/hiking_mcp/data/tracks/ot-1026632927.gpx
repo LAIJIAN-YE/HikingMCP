@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龜舌子山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026632927"><text>OpenStreetMap way 1026632927</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.118665" lon="120.763013"><name>登山口（低端）</name></wpt>
+<trk><name>龜舌子山登山路徑</name>
+<trkseg>
+<trkpt lat="24.118665" lon="120.763013"><ele>215</ele></trkpt>
+<trkpt lat="24.119000" lon="120.762439"><ele>239</ele></trkpt>
+<trkpt lat="24.119599" lon="120.762478"><ele>245</ele></trkpt>
+<trkpt lat="24.119662" lon="120.761858"><ele>266</ele></trkpt>
+<trkpt lat="24.120340" lon="120.761863"><ele>285</ele></trkpt>
+<trkpt lat="24.120704" lon="120.761599"><ele>300</ele></trkpt>
+<trkpt lat="24.120467" lon="120.760934"><ele>300</ele></trkpt>
+<trkpt lat="24.120635" lon="120.761020"><ele>306</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

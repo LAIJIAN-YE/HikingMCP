@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巃仔尾步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1260589737"><text>OpenStreetMap way 1260589737</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.520613" lon="120.711293"><name>登山口（低端）</name></wpt>
+<trk><name>巃仔尾步道</name>
+<trkseg>
+<trkpt lat="23.521133" lon="120.710629"><ele>1389</ele></trkpt>
+<trkpt lat="23.521442" lon="120.710183"><ele>1384</ele></trkpt>
+<trkpt lat="23.521031" lon="120.710232"><ele>1387</ele></trkpt>
+<trkpt lat="23.520471" lon="120.710461"><ele>1367</ele></trkpt>
+<trkpt lat="23.520228" lon="120.711112"><ele>1362</ele></trkpt>
+<trkpt lat="23.520613" lon="120.711293"><ele>1378</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

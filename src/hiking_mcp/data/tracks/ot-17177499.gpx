@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巴蘭遺址路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17177499"><text>OpenStreetMap relation 17177499</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.847276" lon="121.066924"><name>登山口（低端）</name></wpt>
+<trk><name>巴蘭遺址路徑</name>
+<trkseg>
+<trkpt lat="22.847276" lon="121.066924"><ele>407</ele></trkpt>
+<trkpt lat="22.847635" lon="121.066293"><ele>429</ele></trkpt>
+<trkpt lat="22.848264" lon="121.065917"><ele>462</ele></trkpt>
+<trkpt lat="22.847721" lon="121.065722"><ele>459</ele></trkpt>
+<trkpt lat="22.847160" lon="121.065236"><ele>474</ele></trkpt>
+<trkpt lat="22.846531" lon="121.064863"><ele>482</ele></trkpt>
+<trkpt lat="22.846370" lon="121.064265"><ele>506</ele></trkpt>
+<trkpt lat="22.846748" lon="121.064127"><ele>523</ele></trkpt>
+<trkpt lat="22.846434" lon="121.063433"><ele>528</ele></trkpt>
+<trkpt lat="22.846432" lon="121.062659"><ele>546</ele></trkpt>
+<trkpt lat="22.846216" lon="121.061990"><ele>566</ele></trkpt>
+<trkpt lat="22.846787" lon="121.062448"><ele>578</ele></trkpt>
+<trkpt lat="22.847339" lon="121.062899"><ele>581</ele></trkpt>
+<trkpt lat="22.847717" lon="121.062790"><ele>600</ele></trkpt>
+<trkpt lat="22.847279" lon="121.062217"><ele>606</ele></trkpt>
+<trkpt lat="22.847701" lon="121.062354"><ele>618</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

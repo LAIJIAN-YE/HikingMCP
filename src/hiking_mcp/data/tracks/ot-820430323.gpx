@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>瑞水步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/820430323"><text>OpenStreetMap way 820430323</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.515744" lon="120.662950"><name>登山口（低端）</name></wpt>
+<trk><name>瑞水步道</name>
+<trkseg>
+<trkpt lat="23.515744" lon="120.662950"><ele>1016</ele></trkpt>
+<trkpt lat="23.516266" lon="120.662483"><ele>1027</ele></trkpt>
+<trkpt lat="23.516384" lon="120.661921"><ele>1026</ele></trkpt>
+<trkpt lat="23.516980" lon="120.662190"><ele>1040</ele></trkpt>
+<trkpt lat="23.517262" lon="120.662838"><ele>1059</ele></trkpt>
+<trkpt lat="23.517822" lon="120.663133"><ele>1058</ele></trkpt>
+<trkpt lat="23.518305" lon="120.663224"><ele>1051</ele></trkpt>
+<trkpt lat="23.518903" lon="120.663432"><ele>1056</ele></trkpt>
+<trkpt lat="23.519022" lon="120.664072"><ele>1081</ele></trkpt>
+<trkpt lat="23.519488" lon="120.664140"><ele>1090</ele></trkpt>
+<trkpt lat="23.520090" lon="120.663832"><ele>1110</ele></trkpt>
+<trkpt lat="23.520528" lon="120.663340"><ele>1110</ele></trkpt>
+<trkpt lat="23.521117" lon="120.663112"><ele>1116</ele></trkpt>
+<trkpt lat="23.521726" lon="120.663072"><ele>1127</ele></trkpt>
+<trkpt lat="23.521919" lon="120.662390"><ele>1113</ele></trkpt>
+<trkpt lat="23.522485" lon="120.662795"><ele>1135</ele></trkpt>
+<trkpt lat="23.523029" lon="120.662428"><ele>1130</ele></trkpt>
+<trkpt lat="23.523107" lon="120.662441"><ele>1129</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

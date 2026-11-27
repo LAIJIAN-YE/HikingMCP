@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>富岡海堤步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/327221632"><text>OpenStreetMap way 327221632</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.781729" lon="121.179694"><name>登山口（低端）</name></wpt>
+<trk><name>富岡海堤步道</name>
+<trkseg>
+<trkpt lat="22.788986" lon="121.183882"><ele>9</ele></trkpt>
+<trkpt lat="22.788499" lon="121.183317"><ele>11</ele></trkpt>
+<trkpt lat="22.787910" lon="121.182873"><ele>9</ele></trkpt>
+<trkpt lat="22.787285" lon="121.182488"><ele>6</ele></trkpt>
+<trkpt lat="22.786678" lon="121.182070"><ele>6</ele></trkpt>
+<trkpt lat="22.786062" lon="121.181666"><ele>8</ele></trkpt>
+<trkpt lat="22.785425" lon="121.181306"><ele>6</ele></trkpt>
+<trkpt lat="22.784768" lon="121.180986"><ele>4</ele></trkpt>
+<trkpt lat="22.784106" lon="121.180682"><ele>7</ele></trkpt>
+<trkpt lat="22.783438" lon="121.180393"><ele>7</ele></trkpt>
+<trkpt lat="22.782760" lon="121.180131"><ele>5</ele></trkpt>
+<trkpt lat="22.782092" lon="121.179843"><ele>7</ele></trkpt>
+<trkpt lat="22.781729" lon="121.179694"><ele>8</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

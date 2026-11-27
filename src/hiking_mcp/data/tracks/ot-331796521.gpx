@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大肚山旗開得勝步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/331796521"><text>OpenStreetMap way 331796521</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.146077" lon="120.556460"><name>登山口（低端）</name></wpt>
+<trk><name>大肚山旗開得勝步道</name>
+<trkseg>
+<trkpt lat="24.146077" lon="120.556460"><ele>91</ele></trkpt>
+<trkpt lat="24.146720" lon="120.556792"><ele>92</ele></trkpt>
+<trkpt lat="24.147305" lon="120.557244"><ele>93</ele></trkpt>
+<trkpt lat="24.147907" lon="120.557615"><ele>96</ele></trkpt>
+<trkpt lat="24.148182" lon="120.558330"><ele>93</ele></trkpt>
+<trkpt lat="24.148258" lon="120.559104"><ele>106</ele></trkpt>
+<trkpt lat="24.148499" lon="120.559832"><ele>107</ele></trkpt>
+<trkpt lat="24.148356" lon="120.559184"><ele>105</ele></trkpt>
+<trkpt lat="24.148193" lon="120.558417"><ele>93</ele></trkpt>
+<trkpt lat="24.148410" lon="120.559116"><ele>101</ele></trkpt>
+<trkpt lat="24.148639" lon="120.559863"><ele>103</ele></trkpt>
+<trkpt lat="24.149132" lon="120.560183"><ele>108</ele></trkpt>
+<trkpt lat="24.149545" lon="120.560821"><ele>117</ele></trkpt>
+<trkpt lat="24.150063" lon="120.561356"><ele>120</ele></trkpt>
+<trkpt lat="24.150626" lon="120.561833"><ele>131</ele></trkpt>
+<trkpt lat="24.151045" lon="120.562467"><ele>143</ele></trkpt>
+<trkpt lat="24.151255" lon="120.562671"><ele>146</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

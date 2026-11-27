@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>山屋缺額</title>
+<title>山屋名額</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
@@ -369,6 +369,7 @@
   .profile text { font-size: 11px; fill: var(--muted); }
   .pace { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; margin: 12px 0; }
   .pace input[type=number] { width: 5em; }
+  .calib .fine { width: 100%; margin: 0; font-size: 12.5px; color: var(--muted); }
   .pace b { font-size: 18px; }
   .routecards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .routecards li { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; }
@@ -451,7 +452,7 @@
   </svg>
   <div class="head-row">
     <div class="views" role="tablist" data-i18n-aria="viewsLabel">
-      <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋缺額</button>
+      <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋名額</button>
       <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="viewBaiyue">百岳路線</button>
       <button role="tab" id="tabTrails" data-view="trails" aria-selected="false" aria-controls="viewTrails" data-i18n="viewTrails">郊山步道</button>
       <button role="tab" id="tabGpx" data-view="gpx" aria-selected="false" aria-controls="viewGpx" data-i18n="viewGpx">GPX 估時</button>
@@ -485,7 +486,7 @@
 </header>
 
 <main>
-  <!-- 山屋缺額 -->
+  <!-- 山屋名額 -->
   <section id="viewCabins" role="tabpanel" aria-labelledby="tabCabins">
     <div class="toolbar">
       <div class="month">
@@ -585,6 +586,16 @@
       <b id="paceText"></b>
       <button class="text-btn" id="paceReset" data-i18n="paceReset">恢復標準</button>
     </div>
+    <form class="pace calib" id="calibForm">
+      <b data-i18n="calibTitle">用參考時間校正我的速度</b>
+      <label><span data-i18n="calibKm">距離（公里）</span> <input type="number" id="calibKm" min="0.1" max="200" step="0.1" required></label>
+      <label><span data-i18n="calibUp">上升（公尺）</span> <input type="number" id="calibUp" min="0" max="10000" step="10" value="0"></label>
+      <label><span data-i18n="calibDown">下降（公尺）</span> <input type="number" id="calibDown" min="0" max="10000" step="10" value="0"></label>
+      <label><span data-i18n="calibRef">參考時間（小時）</span> <input type="number" id="calibRef" min="0.1" max="100" step="0.1" required></label>
+      <button type="submit" class="text-btn" data-i18n="calibBtn">算出係數並套用</button>
+      <span class="status" id="calibMsg" aria-live="polite"></span>
+      <p class="fine" data-i18n="calibHint">填一條你知道參考時間的路線（例如自己地圖上的時間）：會用 DIN 公式算出你的速度係數並套用到全站。數字只存在你的瀏覽器，不會上傳。</p>
+    </form>
     <p class="note" data-i18n="gpxNote">時間用公開的 DIN 33466 健行時間公式：水平每小時 4 公里、上升每小時 300 公尺、下降每小時 500 公尺，總時間 = 較大者 ＋ 較小者的一半，不含休息。另附 Tobler 健行函數的結果對照。GPX 有時間戳記時，會算出實際移動時間（扣掉停留），實際 ÷ 公式 就是速度係數；設成你的係數後，百岳、小百岳每條路線的時間都會依你的速度換算。上河時間是上河文化的實測著作，這裡不使用也不推算。</p>
   </section>
 
@@ -634,7 +645,7 @@
     <div id="watchList"></div>
     <h2 class="sec" data-i18n="watchLog">通知紀錄</h2>
     <ul class="log" id="watchLog"></ul>
-    <p class="note" data-i18n="watchNote">在「山屋缺額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。</p>
+    <p class="note" data-i18n="watchNote">在「山屋名額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。</p>
   </section>
 </main>
 
@@ -687,7 +698,7 @@
   // ---------------------------------------------------------------- 文字（中／英）
   const STR = {
     zh: {
-      title: "山屋缺額", viewsLabel: "切換頁面", viewCabins: "山屋缺額", viewBaiyue: "百岳路線",
+      title: "山屋名額", viewsLabel: "切換頁面", viewCabins: "山屋名額", viewBaiyue: "百岳路線",
       source: "資料來源：", sourceName: "臺灣登山申請一站式服務網", parksLabel: "選擇管理單位",
       prevMonth: "上個月", nextMonth: "下個月", metricLabel: "顯示的名額", mTotal: "床位＋營位", mBeds: "床位", mTents: "營位",
       onlyOpen: "只看這個月還有缺額的", infoBtn: "申請須知與費用",
@@ -799,9 +810,9 @@
     codeUse: "在這台裝置改用另一組代碼", codeSwitch: "切換", codeSwitched: "已切換", codeNew: "已為你建立新代碼，請記下來",
     codeMissing: "這組代碼在伺服器上找不到了（可能伺服器資料被清除）。可以輸入其他代碼，或重新整理建立新代碼。",
     viewWatch: "缺額通知", watchCheck: "立刻檢查", watchPerm: "開啟瀏覽器通知", watchPermOn: "瀏覽器通知已開啟",
-    watchLog: "通知紀錄", watchNote: "在「山屋缺額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。",
+    watchLog: "通知紀錄", watchNote: "在「山屋名額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。",
     dNeed: "人數", dWatchBtn: "有空位時通知我", dWatchOk: "已設定，有空位會通知你", dWatchFail: (m) => `沒設定成功：${m}`,
-    watchEmpty: "還沒有缺額通知。到「山屋缺額」點一個日期，按「有空位時通知我」。", logEmpty: "還沒有通知過。",
+    watchEmpty: "還沒有缺額通知。到「山屋名額」點一個日期，按「有空位時通知我」。", logEmpty: "還沒有通知過。",
     wMeta: (n, k, last, next) => `需要 ${n} 個${k}` + (last ? `・上次檢查 ${last.slice(11)}` : "・等待第一次檢查") + (next ? `・下次 ${next}` : ""),
     kinds: { any: "床位或營位", beds: "床位", tents: "營位" },
     wDay: (d, r) => r == null ? `${d} 未開放` : `${d} 可用 ${r}`, wDel: "刪除",
@@ -925,7 +936,7 @@
     routesN: (n) => `${n} 條路線`, routeNo: (i) => `路線 ${i}`, colTimeEst: "預估時間",
     trOsm: "更多步道", trCountOsm: (a, n) => `OpenStreetMap 步道 ${a} 條，列出 ${n} 條`,
     osmNote: "步道來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）具名的步道、古道與登山路線，同名相連路段自動合併；長度、上升為估算，登山口取兩端中海拔較低的一端。部分步道可能已封閉或改道，出發前請查當地公告。",
-    estShort: "估",
+    estShort: "估", ascentCompare: "上升比對", src_official: "官方軌跡", src_osm: "OSM", src_estimate: "海拔估計",
     osmGpx: "GPX（OpenStreetMap 同名步道）", ascentFromOsm: "這條沒有林業署官方軌跡，GPX 與上升取自 OpenStreetMap 上同名、位置相近的步道，可能和官方路線不完全相同",
     osmLink: "在 OpenStreetMap 查看", realAscent: "軌跡實測上升", officialGpx: "林業署官方軌跡 GPX", ascentFromTrack: "上升依林業署官方軌跡計算",
     trHot: "野溪溫泉", trCountHot: (n) => `野溪溫泉，列出 ${n} 處`, colUpDown: "下切／爬升", hotNoRoute: "OpenStreetMap 在溫泉附近找不到可步行的路，暫無路線，常需溯溪或涉水。",
@@ -938,6 +949,13 @@
     foodReview: "Google 評價", foodNav: "導航", back: "返回", mapLoading: "地圖載入中…", mapFail: "地圖載入失敗，請直接用下面的清單。",
     foodNote: "店家來自 OpenStreetMap（ODbL），取登山口往最近便利商店（下山往鄉鎮）方向 1.5 公里走廊內，以直線近似，不是實際行車路線；沒有評分，評價與營業時間請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
     lgTrailhead: "登山口", lgStore: "便利商店", lgFood: "美食",
+    apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `${a.distance_km} 公里，上升約 ${a.ascent_m} 公尺、下降約 ${a.descent_m} 公尺`,
+    apVia: (v) => `經 ${v}`, apSegments: "沿途路段（OpenStreetMap 路線）",
+    apNote: "把 OSM 上的百岳路線接起來，從道路旁的登山口算到山頂；多日行程為總步行時間，不含休息與住宿。實際常用登山口可能不同。",
+    hoursN: (n) => `${n} 小時`, hoursRange: (a, b) => `${a}～${b} 小時`,
+    calibTitle: "用參考時間校正我的速度", calibKm: "距離（公里）", calibUp: "上升（公尺）", calibDown: "下降（公尺）", calibRef: "參考時間（小時）",
+    calibBtn: "算出係數並套用", calibHint: "填一條你知道參考時間的路線（例如自己地圖上的時間）：會用 DIN 公式算出你的速度係數並套用到全站。數字只存在你的瀏覽器，不會上傳。",
+    calibBad: "請填距離與參考時間（大於 0）", calibDone: (f) => `已套用：速度係數 ${f}`,
     hours: (n) => `約 ${n} 小時`, underHour: "1 小時內", rtHours: (s) => `來回${s}`, secSmallTracks: (n) => `登頂路線（${n} 條，最近車道 → 山頂）`,
     srcTitle: "資料來源與參考網站", srcNote: "本站只整理公開與開放資料，申請、規定與路況請以各官方網站最新公告為準。",
   });
@@ -958,7 +976,7 @@
     routesN: (n) => `${n} routes`, routeNo: (i) => `Route ${i}`, colTimeEst: "Est. time",
     trOsm: "More trails", trCountOsm: (a, n) => `${a} OpenStreetMap trails, showing ${n}`,
     osmNote: "Trails come from named paths, historic trails and hiking routes on OpenStreetMap (© OpenStreetMap contributors, ODbL); connected segments with the same name are merged automatically. Length and climb are estimates, and the trailhead is the lower end. Some trails may be closed or rerouted; check local notices before you go.",
-    estShort: "est.",
+    estShort: "est.", ascentCompare: "Climb by source", src_official: "Official track", src_osm: "OSM", src_estimate: "Elevation estimate",
     osmGpx: "GPX (same-named OpenStreetMap trail)", ascentFromOsm: "No official track for this trail; the GPX and climb come from a same-named trail nearby on OpenStreetMap and may differ from the official route",
     osmLink: "View on OpenStreetMap", realAscent: "Climb from track", officialGpx: "Official Forestry Agency GPX", ascentFromTrack: "Climb computed from the Forestry Agency's official track",
     trHot: "Wild hot springs", trCountHot: (n) => `Wild hot springs: showing ${n}`, colUpDown: "Down / up", hotNoRoute: "No walkable path near this spring on OpenStreetMap yet; reaching it often means river tracing or wading.",
@@ -971,6 +989,13 @@
     foodReview: "Google reviews", foodNav: "Navigate", back: "Back", mapLoading: "Loading map…", mapFail: "The map couldn't load; use the list below.",
     foodNote: "Places come from OpenStreetMap (ODbL): within a 1.5 km corridor from the trailhead toward the nearest convenience store (the way down to town), as a straight-line approximation, not the actual driving route. There are no ratings; check reviews and opening hours with \"Google reviews\". Map © OpenFreeMap, © OpenStreetMap contributors.",
     lgTrailhead: "Trailhead", lgStore: "Convenience store", lgFood: "Food",
+    apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `${a.distance_km} km, about ${a.ascent_m} m up and ${a.descent_m} m down`,
+    apVia: (v) => `Via ${v}`, apSegments: "Route segments (OpenStreetMap)",
+    apNote: "OSM routes for the Top 100 are joined together and measured from a roadside trailhead to the summit. Multi-day routes show total walking time without breaks or overnight stops. The trailhead most people use may differ.",
+    hoursN: (n) => `${n} h`, hoursRange: (a, b) => `${a}–${b} h`,
+    calibTitle: "Calibrate my pace with a reference time", calibKm: "Distance (km)", calibUp: "Climb (m)", calibDown: "Descent (m)", calibRef: "Reference time (h)",
+    calibBtn: "Calculate and apply", calibHint: "Enter a route whose reference time you know (for example from your own map). Your pace factor is computed with the DIN formula and applied across the site. The numbers stay in your browser and are never uploaded.",
+    calibBad: "Enter a distance and a reference time greater than 0", calibDone: (f) => `Applied: pace factor ${f}`,
     hours: (n) => `about ${n} h`, underHour: "under 1 h", rtHours: (s) => `round trip ${s}`, secSmallTracks: (n) => `Summit routes (${n}, nearest road → summit)`,
     srcTitle: "Data sources and references", srcNote: "This site only compiles public and open data. Check each official site for the latest rules, applications and trail conditions.",
   });
@@ -1113,7 +1138,7 @@
     document.title = t(VIEW_TITLE[state.view]);
   }
 
-  // ---------------------------------------------------------------- 山屋缺額
+  // ---------------------------------------------------------------- 山屋名額
   function capacityFor(cabin) {
     const w = (cabin.weekday_capacity || []).map(Number);
     if (w.length < 2) return null;
@@ -1564,7 +1589,7 @@
           : p.coverage === "未找到" ? [`<span class="badge miss">${esc(t("notFound"))}</span>`]
           : p.required_permits.map((x) => `<span class="badge">${esc(permitShort(x))}</span>`);
         // 手機只給數量摘要；電腦畫面寬，直接把第一條軌跡的距離爬升與山屋名稱列出來
-        const tr0 = (p.tracks || [])[0];
+        const tr0 = p.approach || (p.tracks || [])[0];
         const hint = (device() === "desktop" ? [
           p.routes.length ? t("hintRoutes", p.routes.length) : "",
           tr0 ? t("trackShort", tr0.distance_km, tr0.ascent_m) : "",
@@ -1605,8 +1630,15 @@
     const tr = p.tracks || [];
     // 登山口：這座山所有路線端點中海拔最低的（OSM 路線端點不一定是登山口，取最低的最接近實際入口）
     const lowTh = tr.flatMap((x) => x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
+    const ap = p.approach;
+    const apCard = ap ? `<ul class="routecards"><li><span class="rt">${effBadge(ap)}${altBadge({ high_altitude: (ap.summit_ele_m || 0) >= 3000 })} ${esc(t("apTitle", ap.trailhead.ele))}</span>` +
+      `<span class="rm">${esc(t("apLine", ap))}</span><span class="timeline">${esc(timeText(ap, true))}</span>` +
+      `<span class="rm">${esc(t("apVia", ap.via.slice(0, 3).join("、") + (ap.via.length > 3 ? "…" : "")))}</span>` +
+      `<span class="linkrow">${thLinks(ap.trailhead.lat, ap.trailhead.lon, t("navAt", ap.trailhead.ele), p.name)}` +
+      `<a href="/tracks/${encodeURIComponent(ap.file)}" download>GPX</a></span></li></ul>` +
+      `<p class="pnote">${esc(t("apNote"))}</p><h3>${esc(t("apSegments"))}</h3>` : "";
     const tracks = tr.length
-      ? (lowTh ? `<div class="linkrow navrow">${thLinks(lowTh.lat, lowTh.lon, lowTh.ele != null ? t("navAt", lowTh.ele) : t("nav"), p.name)}</div>` : "") +
+      ? apCard + (lowTh && !ap ? `<div class="linkrow navrow">${thLinks(lowTh.lat, lowTh.lon, lowTh.ele != null ? t("navAt", lowTh.ele) : t("nav"), p.name)}</div>` : "") +
         `<ul class="routecards">${tr.map((x) => {
           const th = (x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
           return `<li><span class="rt">${effBadge(x)}${altBadge(x)} ${esc(x.name)}</span><span class="rm">${esc(t("trackLine", x))}</span>` +
@@ -1750,7 +1782,7 @@
           `<td class="num">${p.height_m != null ? esc(`${num(p.height_m)} m`) : "—"}</td>` +
           `<td class="nowrap">${upDown(b)}</td>` +
           `<td class="nowrap">${b ? (b.road_to_summit ? esc(t("roadSummit")) : effBadge(b)) : "—"}</td>` +
-          `<td class="nowrap">${b && b.round_trip_h != null ? esc(t("rtHours", hrs(b.round_trip_h))) : "—"}</td>` +
+          `<td class="nowrap">${b && b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h))) : "—"}</td>` +
           `<td class="nowrap gpxlinks">${gpxLinks(p)}</td></tr>`;
       }).join("") + `</tbody></table></div>`;
   }
@@ -1818,6 +1850,7 @@
     const facts = fact("colLen", esc(x.length_km != null ? t("km", x.length_km) : x.length_text)) + fact("colAlt", esc(x.altitude_m)) +
       fact("effortFact", effBadge(x) + (x.effort_km != null ? ` <small>${esc(t("effortKm", x.effort_km))}</small>` : "") + altBadge(x)) +
       (x.gpx ? fact("realAscent", esc(`↑${x.gpx.ascent_m} m ↓${x.gpx.descent_m} m`)) : fact("estAscent", x.est_ascent_m != null ? esc(`${x.est_ascent_m} m`) : "")) +
+      (x.ascent_sources && Object.keys(x.ascent_sources).length > 1 ? fact("ascentCompare", esc(Object.entries(x.ascent_sources).map(([k, v]) => `${t("src_" + k) ?? k} ${v} m`).join("、"))) : "") +
       (x.time_h != null ? fact("colTimeEst", esc(timeText(x, true))) : "") +
       fact("officialLevel", lvBadge(x.difficulty)) + fact("colTime", esc(nm(x.tour))) + fact("colSeason", esc(nm(x.season))) +
       fact("factPave", esc(x.pavement)) + fact("factSystem", esc([nm(x.system), x.sub_system].filter(Boolean).join("／")));
@@ -1843,11 +1876,21 @@
   };
   const din = (km, up, down) => { const h = km / 4, v = up / 300 + down / 500; return Math.max(h, v) + Math.min(h, v) / 2; };
   // 一條路線的時間文字：單程（來回），換成個人速度
+  // 時間區間：三個公開公式（DIN 33466、Naismith、體力公里）的最小～最大值，乘上個人速度，取到半小時
+  const half = (h) => Math.max(0.5, Math.round(h * 2) / 2);
+  const fmtRange = (r, whole = false) => {
+    if (!r) return "";
+    let [lo, hi] = [r[0] * pace, r[1] * pace];
+    if (hi < 1) return t("underHour");
+    const q = whole ? (v) => Math.max(1, Math.round(v)) : half;
+    lo = q(lo); hi = q(hi);
+    return lo === hi ? t("hoursN", lo) : t("hoursRange", lo, hi);
+  };
   function timeText(x, both = false) {
     if (x == null || x.time_h == null) return "";
-    const f = (h) => t("hm", h * pace);
-    let s = `${t("oneWay")} ${f(x.time_h)}`;
-    if (both && x.round_trip_h != null) s += `・${t("roundTrip")} ${f(x.round_trip_h)}`;
+    const r1 = x.time_range_h || [x.time_h, x.time_h];
+    let s = `${t("oneWay")} ${fmtRange(r1)}`;
+    if (both && x.round_trip_h != null) s += `・${t("roundTrip")} ${fmtRange(x.round_trip_range_h || [x.round_trip_h, x.round_trip_h])}`;
     return pace === 1 ? t("aboutTime", s) : t("yourPace", s);
   }
   function renderPace() {
@@ -1966,7 +2009,7 @@
         return `<tr><td><button class="nm" data-osm="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button>${altBadge(x)}</td>` +
           `<td class="nowrap">${esc(nm(x.county))}</td><td class="num">${esc(t("km", b.distance_km))}</td>` +
           `<td class="num">${x.max_ele_m != null ? esc(`${num(x.max_ele_m)} m`) : "—"}</td><td class="nowrap">${upDown(b)}</td><td class="nowrap">${effBadge(b)}</td>` +
-          `<td class="nowrap">${b.round_trip_h != null ? esc(t("rtHours", hrs(b.round_trip_h))) : "—"}</td>` +
+          `<td class="nowrap">${b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h))) : "—"}</td>` +
           `<td class="nowrap gpxlinks">${gpxLinks(x)}</td></tr>`;
       }).join("") + `</tbody></table></div>`;
   }
@@ -1991,7 +2034,12 @@
   const hotWarnBadge = (x) => x.access_no ? ` <span class="badge alt">${esc(t("hotAccessNo"))}</span>` : "";
   const upDown = (b) => b ? esc(`↓${b.descent_m} m／↑${b.ascent_m} m`) : "—";
   // 林業署：有軌跡用軌跡的上升下降；沒有就只顯示估計上升（最高海拔－登山口），標「估」
-  const forestUpDown = (x) => x.gpx ? upDown(x.gpx) : x.est_ascent_m != null ? esc(`↑${x.est_ascent_m} m（${t("estShort")}）`) : "—";
+  const forestUpDown = (x) => {
+    const r = x.ascent_range_m;
+    if (x.gpx) return r && r[1] - r[0] >= 50 && Object.keys(x.ascent_sources || {}).length > 1
+      ? esc(`↓${x.gpx.descent_m} m／↑${r[0]}–${r[1]} m`) : upDown(x.gpx);
+    return x.est_ascent_m != null ? esc(`↑${x.est_ascent_m} m（${t("estShort")}）`) : "—";
+  };
   function hotTable(items) {
     const cols = ["colName", "colLoc", "colLen", "colUpDown", "colEffort", "colTime", "colGpx"];
     return `<div class="lwrap"><table class="ltable"><thead><tr>${cols.map((c) => `<th>${esc(t(c))}</th>`).join("")}</tr></thead><tbody>` +
@@ -2000,7 +2048,7 @@
         return `<tr><td><button class="nm" data-hot="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button>${hotWarnBadge(x)}</td>` +
           `<td class="nowrap">${esc(nm(x.county))}</td><td class="num">${b ? esc(t("km", b.distance_km)) : "—"}</td>` +
           `<td class="nowrap">${upDown(b)}</td><td class="nowrap">${b && !b.road_to_summit ? effBadge(b) : "—"}</td>` +
-          `<td class="nowrap">${b && b.round_trip_h != null ? esc(t("rtHours", hrs(b.round_trip_h))) : "—"}</td>` +
+          `<td class="nowrap">${b && b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h))) : "—"}</td>` +
           `<td class="nowrap gpxlinks">${gpxLinks(x)}</td></tr>`;
       }).join("") + `</tbody></table></div>`;
   }
@@ -2564,6 +2612,15 @@
   });
   $("#paceInput").addEventListener("change", (e) => { setPace(e.target.value); renderGpx(); });
   $("#paceReset").addEventListener("click", () => { setPace(1); renderGpx(); });
+  $("#calibForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const km = Number($("#calibKm").value), up = Number($("#calibUp").value) || 0, down = Number($("#calibDown").value) || 0;
+    const ref = Number($("#calibRef").value);
+    if (!(km > 0 && ref > 0)) { $("#calibMsg").textContent = t("calibBad"); return; }
+    setPace(ref / din(km, up, down));
+    renderGpx();
+    $("#calibMsg").textContent = t("calibDone", pace);
+  });
 
   $("#mineSuggest").addEventListener("click", (e) => {
     const chip = e.target.closest("button.chip");

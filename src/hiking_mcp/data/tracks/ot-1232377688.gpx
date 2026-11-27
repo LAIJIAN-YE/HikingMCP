@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三星山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1232377688"><text>OpenStreetMap way 1232377688</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.495663" lon="121.537862"><name>登山口（低端）</name></wpt>
+<trk><name>三星山步道</name>
+<trkseg>
+<trkpt lat="24.495663" lon="121.537862"><ele>1911</ele></trkpt>
+<trkpt lat="24.495383" lon="121.538566"><ele>1929</ele></trkpt>
+<trkpt lat="24.495254" lon="121.539338"><ele>1952</ele></trkpt>
+<trkpt lat="24.495026" lon="121.540070"><ele>1978</ele></trkpt>
+<trkpt lat="24.495031" lon="121.540820"><ele>1996</ele></trkpt>
+<trkpt lat="24.494956" lon="121.541469"><ele>2012</ele></trkpt>
+<trkpt lat="24.494714" lon="121.542169"><ele>2050</ele></trkpt>
+<trkpt lat="24.494940" lon="121.542889"><ele>2070</ele></trkpt>
+<trkpt lat="24.495167" lon="121.543628"><ele>2088</ele></trkpt>
+<trkpt lat="24.495534" lon="121.544297"><ele>2097</ele></trkpt>
+<trkpt lat="24.495732" lon="121.545029"><ele>2103</ele></trkpt>
+<trkpt lat="24.495768" lon="121.545737"><ele>2125</ele></trkpt>
+<trkpt lat="24.495872" lon="121.546484"><ele>2151</ele></trkpt>
+<trkpt lat="24.496372" lon="121.546914"><ele>2162</ele></trkpt>
+<trkpt lat="24.496485" lon="121.546960"><ele>2162</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

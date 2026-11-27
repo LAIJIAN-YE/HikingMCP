@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>下坑古道西線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1416969375"><text>OpenStreetMap way 1416969375</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.988854" lon="121.800212"><name>登山口（低端）</name></wpt>
+<trk><name>下坑古道西線</name>
+<trkseg>
+<trkpt lat="24.988854" lon="121.800212"><ele>345</ele></trkpt>
+<trkpt lat="24.988428" lon="121.799590"><ele>344</ele></trkpt>
+<trkpt lat="24.987708" lon="121.799598"><ele>362</ele></trkpt>
+<trkpt lat="24.987031" lon="121.799780"><ele>364</ele></trkpt>
+<trkpt lat="24.986394" lon="121.799642"><ele>382</ele></trkpt>
+<trkpt lat="24.985746" lon="121.799373"><ele>402</ele></trkpt>
+<trkpt lat="24.985255" lon="121.799011"><ele>409</ele></trkpt>
+<trkpt lat="24.984740" lon="121.798485"><ele>436</ele></trkpt>
+<trkpt lat="24.984505" lon="121.797739"><ele>451</ele></trkpt>
+<trkpt lat="24.984169" lon="121.797056"><ele>475</ele></trkpt>
+<trkpt lat="24.983908" lon="121.796441"><ele>495</ele></trkpt>
+<trkpt lat="24.983555" lon="121.795752"><ele>516</ele></trkpt>
+<trkpt lat="24.983545" lon="121.794963"><ele>535</ele></trkpt>
+<trkpt lat="24.983561" lon="121.794799"><ele>542</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

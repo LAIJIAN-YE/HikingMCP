@@ -1,4 +1,4 @@
-"""山屋缺額網頁：本機執行的小型網站，後端代查一站式服務網（瀏覽器無法直接跨站讀取官網）。
+"""山屋名額網頁：本機執行的小型網站，後端代查一站式服務網（瀏覽器無法直接跨站讀取官網）。
 
 執行：hiking-web（預設 http://127.0.0.1:8765）
 """
@@ -24,6 +24,7 @@ from pathlib import Path
 
 from starlette.applications import Starlette
 from starlette.middleware import Middleware
+from starlette.middleware.gzip import GZipMiddleware
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
@@ -88,7 +89,7 @@ def data_version() -> str:
     global _DATA_VERSION
     if _DATA_VERSION is None:
         h = hashlib.sha256()
-        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json"):
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
@@ -359,7 +360,8 @@ async def api_baiyue(_: Request) -> JSONResponse:
     meta = load_tracks()
     return JSONResponse({
         "queried_at": stamp(),
-        "peaks": [p.to_dict() for p in plans],
+        "peaks": [p.to_dict() | {"approach": extras.baiyue_approach()["peaks"].get(p.name)} for p in plans],
+        "approach_note": extras.baiyue_approach()["note"],
         "tracks_source": meta.get("source", ""),
         "tracks_note": meta.get("note", ""),
     })
@@ -609,7 +611,7 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft)-\d{1,12}(?:-\d)?\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft|ap)-\d{1,12}(?:-\d)?\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:
@@ -647,13 +649,15 @@ if not PUBLIC:
         Route("/api/watches/{watch_id}", api_watch_delete, methods=["DELETE"]),
     ]
 
-app = Starlette(routes=_routes, lifespan=lifespan, middleware=[Middleware(SecurityHeaders)])
+# GZip：步道、周邊資料等大型 JSON 壓縮後約剩 1/10，省免費方案的流量；回應裡沒有密鑰，不受 BREACH 類攻擊影響
+app = Starlette(routes=_routes, lifespan=lifespan,
+                middleware=[Middleware(SecurityHeaders), Middleware(GZipMiddleware, minimum_size=1024)])
 
 
 def main() -> None:
     import uvicorn
 
-    ap = argparse.ArgumentParser(description="山屋缺額網頁")
+    ap = argparse.ArgumentParser(description="山屋名額網頁")
     # 雲端平台（Render 等）會給 PORT；本機預設 127.0.0.1:8765
     ap.add_argument("--host", default=os.environ.get("HOST", "0.0.0.0" if os.environ.get("PORT") else "127.0.0.1"))
     ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8765)))
@@ -663,7 +667,7 @@ def main() -> None:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, ValueError):
         pass
-    print(f"山屋缺額網頁：http://{args.host}:{args.port}", flush=True)
+    print(f"山屋名額網頁：http://{args.host}:{args.port}", flush=True)
     uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
 
 

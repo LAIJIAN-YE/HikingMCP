@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>高雄文學步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/81161409"><text>OpenStreetMap way 81161409</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.683124" lon="120.293420"><name>登山口（低端）</name></wpt>
+<trk><name>高雄文學步道</name>
+<trkseg>
+<trkpt lat="22.683124" lon="120.293420"><ele>11</ele></trkpt>
+<trkpt lat="22.682737" lon="120.293000"><ele>11</ele></trkpt>
+<trkpt lat="22.683164" lon="120.293455"><ele>12</ele></trkpt>
+<trkpt lat="22.683654" lon="120.293974"><ele>11</ele></trkpt>
+<trkpt lat="22.684159" lon="120.294498"><ele>11</ele></trkpt>
+<trkpt lat="22.684158" lon="120.294651"><ele>12</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

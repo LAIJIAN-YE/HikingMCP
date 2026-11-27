@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>黃麻園山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1023372974"><text>OpenStreetMap way 1023372974</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.413523" lon="120.836387"><name>登山口（低端）</name></wpt>
+<trk><name>黃麻園山登山路線</name>
+<trkseg>
+<trkpt lat="24.414214" lon="120.832969"><ele>649</ele></trkpt>
+<trkpt lat="24.414065" lon="120.833704"><ele>644</ele></trkpt>
+<trkpt lat="24.414244" lon="120.834291"><ele>637</ele></trkpt>
+<trkpt lat="24.414265" lon="120.834890"><ele>634</ele></trkpt>
+<trkpt lat="24.414208" lon="120.835578"><ele>636</ele></trkpt>
+<trkpt lat="24.413749" lon="120.836171"><ele>633</ele></trkpt>
+<trkpt lat="24.413523" lon="120.836387"><ele>627</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

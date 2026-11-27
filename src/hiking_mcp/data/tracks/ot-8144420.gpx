@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>藤坪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8144420"><text>OpenStreetMap relation 8144420</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.652927" lon="121.025367"><name>登山口（低端）</name></wpt>
+<trk><name>藤坪步道</name>
+<trkseg>
+<trkpt lat="24.649157" lon="121.027414"><ele>279</ele></trkpt>
+<trkpt lat="24.648945" lon="121.026736"><ele>276</ele></trkpt>
+<trkpt lat="24.649621" lon="121.026682"><ele>253</ele></trkpt>
+<trkpt lat="24.650216" lon="121.026260"><ele>237</ele></trkpt>
+<trkpt lat="24.650796" lon="121.025802"><ele>214</ele></trkpt>
+<trkpt lat="24.651164" lon="121.025143"><ele>194</ele></trkpt>
+<trkpt lat="24.651679" lon="121.025032"><ele>194</ele></trkpt>
+<trkpt lat="24.652374" lon="121.025235"><ele>223</ele></trkpt>
+<trkpt lat="24.652697" lon="121.025424"><ele>229</ele></trkpt>
+<trkpt lat="24.652110" lon="121.025855"><ele>246</ele></trkpt>
+<trkpt lat="24.651603" lon="121.026368"><ele>255</ele></trkpt>
+<trkpt lat="24.650987" lon="121.026773"><ele>261</ele></trkpt>
+<trkpt lat="24.650322" lon="121.027016"><ele>261</ele></trkpt>
+<trkpt lat="24.649646" lon="121.027264"><ele>270</ele></trkpt>
+<trkpt lat="24.649157" lon="121.027414"><ele>279</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.655288" lon="121.024832"><ele>152</ele></trkpt>
+<trkpt lat="24.654615" lon="121.024935"><ele>173</ele></trkpt>
+<trkpt lat="24.653966" lon="121.025081"><ele>194</ele></trkpt>
+<trkpt lat="24.653320" lon="121.025353"><ele>218</ele></trkpt>
+<trkpt lat="24.652927" lon="121.025367"><ele>224</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

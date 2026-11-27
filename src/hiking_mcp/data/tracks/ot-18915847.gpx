@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大成殿步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18915847"><text>OpenStreetMap relation 18915847</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.975607" lon="121.590210"><name>登山口（低端）</name></wpt>
+<trk><name>大成殿步道</name>
+<trkseg>
+<trkpt lat="24.976752" lon="121.592282"><ele>286</ele></trkpt>
+<trkpt lat="24.976633" lon="121.591830"><ele>256</ele></trkpt>
+<trkpt lat="24.976451" lon="121.591236"><ele>228</ele></trkpt>
+<trkpt lat="24.976545" lon="121.590901"><ele>216</ele></trkpt>
+<trkpt lat="24.976324" lon="121.590191"><ele>191</ele></trkpt>
+<trkpt lat="24.975927" lon="121.590173"><ele>170</ele></trkpt>
+<trkpt lat="24.975607" lon="121.590210"><ele>156</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

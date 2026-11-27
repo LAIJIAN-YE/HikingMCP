@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三貂嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7530925"><text>OpenStreetMap relation 7530925</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.059372" lon="121.819944"><name>登山口（低端）</name></wpt>
+<trk><name>三貂嶺步道</name>
+<trkseg>
+<trkpt lat="25.059372" lon="121.819944"><ele>135</ele></trkpt>
+<trkpt lat="25.059894" lon="121.819476"><ele>162</ele></trkpt>
+<trkpt lat="25.060263" lon="121.818895"><ele>179</ele></trkpt>
+<trkpt lat="25.060737" lon="121.818341"><ele>179</ele></trkpt>
+<trkpt lat="25.061161" lon="121.817793"><ele>190</ele></trkpt>
+<trkpt lat="25.061524" lon="121.817241"><ele>193</ele></trkpt>
+<trkpt lat="25.061698" lon="121.816532"><ele>192</ele></trkpt>
+<trkpt lat="25.061823" lon="121.815760"><ele>190</ele></trkpt>
+<trkpt lat="25.061932" lon="121.815034"><ele>186</ele></trkpt>
+<trkpt lat="25.062037" lon="121.814377"><ele>194</ele></trkpt>
+<trkpt lat="25.061513" lon="121.814235"><ele>178</ele></trkpt>
+<trkpt lat="25.061273" lon="121.813589"><ele>181</ele></trkpt>
+<trkpt lat="25.061258" lon="121.812990"><ele>184</ele></trkpt>
+<trkpt lat="25.061598" lon="121.812423"><ele>191</ele></trkpt>
+<trkpt lat="25.061819" lon="121.811790"><ele>183</ele></trkpt>
+<trkpt lat="25.062180" lon="121.811125"><ele>176</ele></trkpt>
+<trkpt lat="25.061989" lon="121.810752"><ele>171</ele></trkpt>
+<trkpt lat="25.061556" lon="121.810259"><ele>182</ele></trkpt>
+<trkpt lat="25.061481" lon="121.809500"><ele>185</ele></trkpt>
+<trkpt lat="25.061312" lon="121.808757"><ele>192</ele></trkpt>
+<trkpt lat="25.061244" lon="121.808039"><ele>200</ele></trkpt>
+<trkpt lat="25.061527" lon="121.807350"><ele>202</ele></trkpt>
+<trkpt lat="25.061962" lon="121.806727"><ele>203</ele></trkpt>
+<trkpt lat="25.062509" lon="121.806270"><ele>215</ele></trkpt>
+<trkpt lat="25.063085" lon="121.805827"><ele>221</ele></trkpt>
+<trkpt lat="25.063043" lon="121.805329"><ele>245</ele></trkpt>
+<trkpt lat="25.062870" lon="121.805229"><ele>254</ele></trkpt>
+<trkpt lat="25.063232" lon="121.804698"><ele>272</ele></trkpt>
+<trkpt lat="25.063370" lon="121.804170"><ele>283</ele></trkpt>
+<trkpt lat="25.063396" lon="121.803407"><ele>295</ele></trkpt>
+<trkpt lat="25.063729" lon="121.802729"><ele>305</ele></trkpt>
+<trkpt lat="25.063558" lon="121.802048"><ele>308</ele></trkpt>
+<trkpt lat="25.062904" lon="121.802238"><ele>303</ele></trkpt>
+<trkpt lat="25.063068" lon="121.801700"><ele>305</ele></trkpt>
+<trkpt lat="25.063595" lon="121.801209"><ele>306</ele></trkpt>
+<trkpt lat="25.063972" lon="121.801267"><ele>311</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

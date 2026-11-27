@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雲嘉五連峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18632281"><text>OpenStreetMap relation 18632281</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.576945" lon="120.616693"><name>登山口（低端）</name></wpt>
+<trk><name>雲嘉五連峰步道</name>
+<trkseg>
+<trkpt lat="23.576945" lon="120.616693"><ele>1140</ele></trkpt>
+<trkpt lat="23.576269" lon="120.616883"><ele>1153</ele></trkpt>
+<trkpt lat="23.575583" lon="120.616983"><ele>1169</ele></trkpt>
+<trkpt lat="23.574981" lon="120.617359"><ele>1201</ele></trkpt>
+<trkpt lat="23.574332" lon="120.617130"><ele>1229</ele></trkpt>
+<trkpt lat="23.573806" lon="120.616637"><ele>1241</ele></trkpt>
+<trkpt lat="23.573425" lon="120.615984"><ele>1249</ele></trkpt>
+<trkpt lat="23.573155" lon="120.615279"><ele>1237</ele></trkpt>
+<trkpt lat="23.572553" lon="120.614931"><ele>1215</ele></trkpt>
+<trkpt lat="23.572099" lon="120.614430"><ele>1205</ele></trkpt>
+<trkpt lat="23.571630" lon="120.613891"><ele>1182</ele></trkpt>
+<trkpt lat="23.571205" lon="120.613277"><ele>1161</ele></trkpt>
+<trkpt lat="23.570702" lon="120.612793"><ele>1166</ele></trkpt>
+<trkpt lat="23.570164" lon="120.612296"><ele>1170</ele></trkpt>
+<trkpt lat="23.569510" lon="120.612004"><ele>1163</ele></trkpt>
+<trkpt lat="23.568978" lon="120.611508"><ele>1158</ele></trkpt>
+<trkpt lat="23.568486" lon="120.610952"><ele>1161</ele></trkpt>
+<trkpt lat="23.568016" lon="120.610368"><ele>1167</ele></trkpt>
+<trkpt lat="23.567765" lon="120.609639"><ele>1173</ele></trkpt>
+<trkpt lat="23.567511" lon="120.608909"><ele>1173</ele></trkpt>
+<trkpt lat="23.567206" lon="120.608200"><ele>1163</ele></trkpt>
+<trkpt lat="23.566855" lon="120.607537"><ele>1154</ele></trkpt>
+<trkpt lat="23.566520" lon="120.606855"><ele>1120</ele></trkpt>
+<trkpt lat="23.566612" lon="120.606480"><ele>1104</ele></trkpt>
+<trkpt lat="23.566562" lon="120.605780"><ele>1077</ele></trkpt>
+<trkpt lat="23.566279" lon="120.605195"><ele>1068</ele></trkpt>
+<trkpt lat="23.565819" lon="120.604655"><ele>1077</ele></trkpt>
+<trkpt lat="23.565324" lon="120.604192"><ele>1085</ele></trkpt>
+<trkpt lat="23.564824" lon="120.603628"><ele>1092</ele></trkpt>
+<trkpt lat="23.564324" lon="120.603064"><ele>1089</ele></trkpt>
+<trkpt lat="23.563909" lon="120.602437"><ele>1094</ele></trkpt>
+<trkpt lat="23.564159" lon="120.602981"><ele>1091</ele></trkpt>
+<trkpt lat="23.564600" lon="120.603566"><ele>1092</ele></trkpt>
+<trkpt lat="23.565153" lon="120.604032"><ele>1088</ele></trkpt>
+<trkpt lat="23.565416" lon="120.604295"><ele>1083</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.578466" lon="120.616975"><ele>1180</ele></trkpt>
+<trkpt lat="23.577777" lon="120.616929"><ele>1162</ele></trkpt>
+<trkpt lat="23.577116" lon="120.616691"><ele>1139</ele></trkpt>
+<trkpt lat="23.577767" lon="120.616798"><ele>1158</ele></trkpt>
+<trkpt lat="23.578479" lon="120.616911"><ele>1181</ele></trkpt>
+<trkpt lat="23.579169" lon="120.616895"><ele>1192</ele></trkpt>
+<trkpt lat="23.579758" lon="120.617229"><ele>1194</ele></trkpt>
+<trkpt lat="23.580098" lon="120.617899"><ele>1191</ele></trkpt>
+<trkpt lat="23.580658" lon="120.618333"><ele>1211</ele></trkpt>
+<trkpt lat="23.580960" lon="120.618491"><ele>1223</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

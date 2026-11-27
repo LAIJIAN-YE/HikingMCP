@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>四社山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14081369"><text>OpenStreetMap relation 14081369</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.127936" lon="120.696716"><name>登山口（低端）</name></wpt>
+<trk><name>四社山登山路線</name>
+<trkseg>
+<trkpt lat="23.127936" lon="120.696716"><ele>995</ele></trkpt>
+<trkpt lat="23.128223" lon="120.696059"><ele>1011</ele></trkpt>
+<trkpt lat="23.128156" lon="120.695426"><ele>1027</ele></trkpt>
+<trkpt lat="23.128539" lon="120.694775"><ele>1046</ele></trkpt>
+<trkpt lat="23.128723" lon="120.694050"><ele>1072</ele></trkpt>
+<trkpt lat="23.128759" lon="120.693366"><ele>1089</ele></trkpt>
+<trkpt lat="23.128975" lon="120.692642"><ele>1101</ele></trkpt>
+<trkpt lat="23.129379" lon="120.692099"><ele>1101</ele></trkpt>
+<trkpt lat="23.129915" lon="120.691591"><ele>1119</ele></trkpt>
+<trkpt lat="23.130138" lon="120.690903"><ele>1137</ele></trkpt>
+<trkpt lat="23.129819" lon="120.690203"><ele>1161</ele></trkpt>
+<trkpt lat="23.129871" lon="120.689491"><ele>1184</ele></trkpt>
+<trkpt lat="23.129580" lon="120.688820"><ele>1206</ele></trkpt>
+<trkpt lat="23.129589" lon="120.688046"><ele>1227</ele></trkpt>
+<trkpt lat="23.129426" lon="120.687412"><ele>1244</ele></trkpt>
+<trkpt lat="23.129128" lon="120.686831"><ele>1254</ele></trkpt>
+<trkpt lat="23.128786" lon="120.686260"><ele>1275</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

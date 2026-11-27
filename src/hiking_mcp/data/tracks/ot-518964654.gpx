@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大縱走路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/518964654"><text>OpenStreetMap way 518964654</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.460177" lon="118.399967"><name>登山口（低端）</name></wpt>
+<trk><name>大縱走路線</name>
+<trkseg>
+<trkpt lat="24.460177" lon="118.399967"><ele>116</ele></trkpt>
+<trkpt lat="24.460791" lon="118.400194"><ele>130</ele></trkpt>
+<trkpt lat="24.461332" lon="118.400601"><ele>123</ele></trkpt>
+<trkpt lat="24.461347" lon="118.401288"><ele>121</ele></trkpt>
+<trkpt lat="24.461091" lon="118.401668"><ele>135</ele></trkpt>
+<trkpt lat="24.460551" lon="118.401304"><ele>150</ele></trkpt>
+<trkpt lat="24.460362" lon="118.401761"><ele>147</ele></trkpt>
+<trkpt lat="24.460141" lon="118.402139"><ele>149</ele></trkpt>
+<trkpt lat="24.460049" lon="118.402794"><ele>157</ele></trkpt>
+<trkpt lat="24.460160" lon="118.403405"><ele>158</ele></trkpt>
+<trkpt lat="24.460024" lon="118.404051"><ele>150</ele></trkpt>
+<trkpt lat="24.459890" lon="118.404589"><ele>139</ele></trkpt>
+<trkpt lat="24.460000" lon="118.405268"><ele>136</ele></trkpt>
+<trkpt lat="24.459898" lon="118.405831"><ele>126</ele></trkpt>
+<trkpt lat="24.459723" lon="118.406449"><ele>121</ele></trkpt>
+<trkpt lat="24.459677" lon="118.407145"><ele>137</ele></trkpt>
+<trkpt lat="24.459826" lon="118.407775"><ele>154</ele></trkpt>
+<trkpt lat="24.460196" lon="118.408230"><ele>169</ele></trkpt>
+<trkpt lat="24.460553" lon="118.408758"><ele>192</ele></trkpt>
+<trkpt lat="24.461031" lon="118.409192"><ele>175</ele></trkpt>
+<trkpt lat="24.460692" lon="118.409519"><ele>204</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

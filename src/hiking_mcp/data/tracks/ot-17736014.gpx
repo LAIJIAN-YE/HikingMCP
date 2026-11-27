@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芉蓁坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17736014"><text>OpenStreetMap relation 17736014</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.979789" lon="121.857805"><name>登山口（低端）</name></wpt>
+<trk><name>芉蓁坑古道</name>
+<trkseg>
+<trkpt lat="24.973336" lon="121.860841"><ele>584</ele></trkpt>
+<trkpt lat="24.973952" lon="121.860645"><ele>584</ele></trkpt>
+<trkpt lat="24.974572" lon="121.860702"><ele>580</ele></trkpt>
+<trkpt lat="24.975020" lon="121.860126"><ele>564</ele></trkpt>
+<trkpt lat="24.975525" lon="121.859560"><ele>546</ele></trkpt>
+<trkpt lat="24.976202" lon="121.859781"><ele>537</ele></trkpt>
+<trkpt lat="24.976900" lon="121.859690"><ele>519</ele></trkpt>
+<trkpt lat="24.977441" lon="121.859305"><ele>506</ele></trkpt>
+<trkpt lat="24.977967" lon="121.858902"><ele>508</ele></trkpt>
+<trkpt lat="24.978667" lon="121.858718"><ele>506</ele></trkpt>
+<trkpt lat="24.979232" lon="121.858255"><ele>491</ele></trkpt>
+<trkpt lat="24.979789" lon="121.857805"><ele>494</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

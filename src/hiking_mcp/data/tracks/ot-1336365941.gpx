@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>藤寮坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1336365941"><text>OpenStreetMap way 1336365941</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.954982" lon="121.804743"><name>登山口（低端）</name></wpt>
+<trk><name>藤寮坑古道</name>
+<trkseg>
+<trkpt lat="24.958978" lon="121.811886"><ele>558</ele></trkpt>
+<trkpt lat="24.958281" lon="121.811724"><ele>561</ele></trkpt>
+<trkpt lat="24.957629" lon="121.811734"><ele>563</ele></trkpt>
+<trkpt lat="24.957024" lon="121.811885"><ele>563</ele></trkpt>
+<trkpt lat="24.956907" lon="121.811134"><ele>551</ele></trkpt>
+<trkpt lat="24.956382" lon="121.811159"><ele>549</ele></trkpt>
+<trkpt lat="24.955821" lon="121.811079"><ele>542</ele></trkpt>
+<trkpt lat="24.955259" lon="121.811456"><ele>549</ele></trkpt>
+<trkpt lat="24.954751" lon="121.811521"><ele>537</ele></trkpt>
+<trkpt lat="24.954519" lon="121.810806"><ele>537</ele></trkpt>
+<trkpt lat="24.953881" lon="121.810568"><ele>554</ele></trkpt>
+<trkpt lat="24.954182" lon="121.809937"><ele>560</ele></trkpt>
+<trkpt lat="24.954701" lon="121.809490"><ele>555</ele></trkpt>
+<trkpt lat="24.954724" lon="121.808859"><ele>556</ele></trkpt>
+<trkpt lat="24.954079" lon="121.808772"><ele>583</ele></trkpt>
+<trkpt lat="24.953763" lon="121.808257"><ele>581</ele></trkpt>
+<trkpt lat="24.953195" lon="121.808485"><ele>596</ele></trkpt>
+<trkpt lat="24.952606" lon="121.808365"><ele>599</ele></trkpt>
+<trkpt lat="24.951955" lon="121.808186"><ele>615</ele></trkpt>
+<trkpt lat="24.951485" lon="121.807943"><ele>623</ele></trkpt>
+<trkpt lat="24.951887" lon="121.807320"><ele>616</ele></trkpt>
+<trkpt lat="24.952436" lon="121.806831"><ele>621</ele></trkpt>
+<trkpt lat="24.953019" lon="121.806754"><ele>616</ele></trkpt>
+<trkpt lat="24.953673" lon="121.806645"><ele>607</ele></trkpt>
+<trkpt lat="24.954102" lon="121.806277"><ele>588</ele></trkpt>
+<trkpt lat="24.954152" lon="121.805961"><ele>585</ele></trkpt>
+<trkpt lat="24.954342" lon="121.805355"><ele>575</ele></trkpt>
+<trkpt lat="24.954719" lon="121.804782"><ele>552</ele></trkpt>
+<trkpt lat="24.954982" lon="121.804743"><ele>541</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

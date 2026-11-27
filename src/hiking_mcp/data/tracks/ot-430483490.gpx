@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大東坑山與石光古道間登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/430483490"><text>OpenStreetMap way 430483490</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.821559" lon="121.126182"><name>登山口（低端）</name></wpt>
+<trk><name>大東坑山與石光古道間登山路線</name>
+<trkseg>
+<trkpt lat="24.821559" lon="121.126182"><ele>216</ele></trkpt>
+<trkpt lat="24.821054" lon="121.126721"><ele>225</ele></trkpt>
+<trkpt lat="24.820728" lon="121.127357"><ele>230</ele></trkpt>
+<trkpt lat="24.820852" lon="121.128108"><ele>224</ele></trkpt>
+<trkpt lat="24.820735" lon="121.128816"><ele>220</ele></trkpt>
+<trkpt lat="24.820394" lon="121.129501"><ele>223</ele></trkpt>
+<trkpt lat="24.820098" lon="121.130197"><ele>230</ele></trkpt>
+<trkpt lat="24.820118" lon="121.130916"><ele>236</ele></trkpt>
+<trkpt lat="24.820007" lon="121.131663"><ele>230</ele></trkpt>
+<trkpt lat="24.819779" lon="121.132382"><ele>232</ele></trkpt>
+<trkpt lat="24.819542" lon="121.133082"><ele>239</ele></trkpt>
+<trkpt lat="24.819280" lon="121.133783"><ele>245</ele></trkpt>
+<trkpt lat="24.818974" lon="121.134430"><ele>248</ele></trkpt>
+<trkpt lat="24.818384" lon="121.134776"><ele>242</ele></trkpt>
+<trkpt lat="24.818308" lon="121.135002"><ele>244</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

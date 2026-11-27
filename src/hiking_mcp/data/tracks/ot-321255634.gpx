@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龜媽西稜線段(中線)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/321255634"><text>OpenStreetMap way 321255634</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.996065" lon="121.942219"><name>登山口（低端）</name></wpt>
+<trk><name>龜媽西稜線段(中線)</name>
+<trkseg>
+<trkpt lat="24.996065" lon="121.942219"><ele>350</ele></trkpt>
+<trkpt lat="24.995491" lon="121.942437"><ele>355</ele></trkpt>
+<trkpt lat="24.994826" lon="121.942486"><ele>363</ele></trkpt>
+<trkpt lat="24.994253" lon="121.942915"><ele>374</ele></trkpt>
+<trkpt lat="24.993552" lon="121.943033"><ele>391</ele></trkpt>
+<trkpt lat="24.992848" lon="121.942981"><ele>404</ele></trkpt>
+<trkpt lat="24.992210" lon="121.942714"><ele>415</ele></trkpt>
+<trkpt lat="24.991544" lon="121.942528"><ele>434</ele></trkpt>
+<trkpt lat="24.990841" lon="121.942380"><ele>445</ele></trkpt>
+<trkpt lat="24.990172" lon="121.942348"><ele>455</ele></trkpt>
+<trkpt lat="24.989533" lon="121.942391"><ele>468</ele></trkpt>
+<trkpt lat="24.988860" lon="121.942581"><ele>476</ele></trkpt>
+<trkpt lat="24.988456" lon="121.943209"><ele>477</ele></trkpt>
+<trkpt lat="24.987931" lon="121.943721"><ele>481</ele></trkpt>
+<trkpt lat="24.987883" lon="121.943778"><ele>481</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

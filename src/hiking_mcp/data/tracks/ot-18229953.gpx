@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>玉山北峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18229953"><text>OpenStreetMap relation 18229953</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.491108" lon="120.959021"><name>登山口（低端）</name></wpt>
+<trk><name>玉山北峰步道</name>
+<trkseg>
+<trkpt lat="23.470430" lon="120.956053"><ele>3856</ele></trkpt>
+<trkpt lat="23.471061" lon="120.955972"><ele>3836</ele></trkpt>
+<trkpt lat="23.471740" lon="120.956189"><ele>3787</ele></trkpt>
+<trkpt lat="23.472458" lon="120.956149"><ele>3730</ele></trkpt>
+<trkpt lat="23.473155" lon="120.956124"><ele>3698</ele></trkpt>
+<trkpt lat="23.473857" lon="120.956269"><ele>3678</ele></trkpt>
+<trkpt lat="23.474412" lon="120.956644"><ele>3669</ele></trkpt>
+<trkpt lat="23.475091" lon="120.956837"><ele>3672</ele></trkpt>
+<trkpt lat="23.475798" lon="120.956962"><ele>3682</ele></trkpt>
+<trkpt lat="23.476374" lon="120.957387"><ele>3680</ele></trkpt>
+<trkpt lat="23.477029" lon="120.957659"><ele>3685</ele></trkpt>
+<trkpt lat="23.477505" lon="120.958203"><ele>3685</ele></trkpt>
+<trkpt lat="23.478019" lon="120.958723"><ele>3670</ele></trkpt>
+<trkpt lat="23.478683" lon="120.958883"><ele>3657</ele></trkpt>
+<trkpt lat="23.479360" lon="120.959098"><ele>3658</ele></trkpt>
+<trkpt lat="23.480055" lon="120.959001"><ele>3663</ele></trkpt>
+<trkpt lat="23.480747" lon="120.959119"><ele>3669</ele></trkpt>
+<trkpt lat="23.481426" lon="120.959366"><ele>3684</ele></trkpt>
+<trkpt lat="23.482135" lon="120.959413"><ele>3700</ele></trkpt>
+<trkpt lat="23.482771" lon="120.959701"><ele>3709</ele></trkpt>
+<trkpt lat="23.483470" lon="120.959789"><ele>3721</ele></trkpt>
+<trkpt lat="23.484157" lon="120.959647"><ele>3731</ele></trkpt>
+<trkpt lat="23.484781" lon="120.959328"><ele>3750</ele></trkpt>
+<trkpt lat="23.485475" lon="120.959298"><ele>3774</ele></trkpt>
+<trkpt lat="23.486169" lon="120.959202"><ele>3798</ele></trkpt>
+<trkpt lat="23.486814" lon="120.959252"><ele>3826</ele></trkpt>
+<trkpt lat="23.487331" lon="120.959480"><ele>3847</ele></trkpt>
+<trkpt lat="23.488034" lon="120.959388"><ele>3805</ele></trkpt>
+<trkpt lat="23.488716" lon="120.959446"><ele>3785</ele></trkpt>
+<trkpt lat="23.489360" lon="120.959178"><ele>3775</ele></trkpt>
+<trkpt lat="23.490063" lon="120.959150"><ele>3777</ele></trkpt>
+<trkpt lat="23.490777" lon="120.959078"><ele>3794</ele></trkpt>
+<trkpt lat="23.491108" lon="120.959021"><ele>3801</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

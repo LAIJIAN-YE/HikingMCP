@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紅壇古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17736018"><text>OpenStreetMap relation 17736018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.981513" lon="121.843034"><name>登山口（低端）</name></wpt>
+<trk><name>紅壇古道</name>
+<trkseg>
+<trkpt lat="24.971913" lon="121.847707"><ele>450</ele></trkpt>
+<trkpt lat="24.971303" lon="121.848104"><ele>466</ele></trkpt>
+<trkpt lat="24.971413" lon="121.848557"><ele>472</ele></trkpt>
+<trkpt lat="24.971782" lon="121.848976"><ele>475</ele></trkpt>
+<trkpt lat="24.972147" lon="121.849468"><ele>489</ele></trkpt>
+<trkpt lat="24.972353" lon="121.850190"><ele>495</ele></trkpt>
+<trkpt lat="24.972359" lon="121.850956"><ele>479</ele></trkpt>
+<trkpt lat="24.971802" lon="121.851383"><ele>488</ele></trkpt>
+<trkpt lat="24.971434" lon="121.851984"><ele>485</ele></trkpt>
+<trkpt lat="24.971435" lon="121.852389"><ele>480</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.974697" lon="121.845424"><ele>514</ele></trkpt>
+<trkpt lat="24.974113" lon="121.845876"><ele>504</ele></trkpt>
+<trkpt lat="24.974018" lon="121.846638"><ele>487</ele></trkpt>
+<trkpt lat="24.973715" lon="121.847266"><ele>478</ele></trkpt>
+<trkpt lat="24.973107" lon="121.847689"><ele>468</ele></trkpt>
+<trkpt lat="24.972420" lon="121.847512"><ele>458</ele></trkpt>
+<trkpt lat="24.971913" lon="121.847707"><ele>450</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.974697" lon="121.845424"><ele>514</ele></trkpt>
+<trkpt lat="24.974660" lon="121.844653"><ele>507</ele></trkpt>
+<trkpt lat="24.975027" lon="121.843974"><ele>497</ele></trkpt>
+<trkpt lat="24.975308" lon="121.843268"><ele>482</ele></trkpt>
+<trkpt lat="24.975787" lon="121.843583"><ele>471</ele></trkpt>
+<trkpt lat="24.976011" lon="121.842943"><ele>459</ele></trkpt>
+<trkpt lat="24.976086" lon="121.842212"><ele>448</ele></trkpt>
+<trkpt lat="24.976161" lon="121.841698"><ele>441</ele></trkpt>
+<trkpt lat="24.975687" lon="121.841701"><ele>442</ele></trkpt>
+<trkpt lat="24.975830" lon="121.840944"><ele>433</ele></trkpt>
+<trkpt lat="24.975570" lon="121.840277"><ele>427</ele></trkpt>
+<trkpt lat="24.976194" lon="121.840197"><ele>418</ele></trkpt>
+<trkpt lat="24.976808" lon="121.840503"><ele>419</ele></trkpt>
+<trkpt lat="24.977342" lon="121.841021"><ele>420</ele></trkpt>
+<trkpt lat="24.977842" lon="121.841295"><ele>424</ele></trkpt>
+<trkpt lat="24.978543" lon="121.841162"><ele>418</ele></trkpt>
+<trkpt lat="24.979182" lon="121.841345"><ele>417</ele></trkpt>
+<trkpt lat="24.979629" lon="121.841967"><ele>424</ele></trkpt>
+<trkpt lat="24.980280" lon="121.842191"><ele>420</ele></trkpt>
+<trkpt lat="24.980827" lon="121.842666"><ele>418</ele></trkpt>
+<trkpt lat="24.981428" lon="121.843042"><ele>418</ele></trkpt>
+<trkpt lat="24.981513" lon="121.843034"><ele>419</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

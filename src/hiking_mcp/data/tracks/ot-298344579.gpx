@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紅淡山步道A1路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/298344579"><text>OpenStreetMap way 298344579</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.119232" lon="121.752085"><name>登山口（低端）</name></wpt>
+<trk><name>紅淡山步道A1路線</name>
+<trkseg>
+<trkpt lat="25.119232" lon="121.752085"><ele>173</ele></trkpt>
+<trkpt lat="25.118796" lon="121.751538"><ele>194</ele></trkpt>
+<trkpt lat="25.119389" lon="121.751088"><ele>175</ele></trkpt>
+<trkpt lat="25.119982" lon="121.750637"><ele>173</ele></trkpt>
+<trkpt lat="25.120639" lon="121.750646"><ele>161</ele></trkpt>
+<trkpt lat="25.121314" lon="121.750868"><ele>131</ele></trkpt>
+<trkpt lat="25.122006" lon="121.750978"><ele>101</ele></trkpt>
+<trkpt lat="25.122688" lon="121.751177"><ele>86</ele></trkpt>
+<trkpt lat="25.123302" lon="121.751283"><ele>67</ele></trkpt>
+<trkpt lat="25.123709" lon="121.751091"><ele>62</ele></trkpt>
+<trkpt lat="25.123916" lon="121.750920"><ele>52</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.119077" lon="121.751475"><ele>182</ele></trkpt>
+<trkpt lat="25.119405" lon="121.750817"><ele>181</ele></trkpt>
+<trkpt lat="25.119896" lon="121.750697"><ele>173</ele></trkpt>
+<trkpt lat="25.119421" lon="121.751293"><ele>167</ele></trkpt>
+<trkpt lat="25.119178" lon="121.751975"><ele>177</ele></trkpt>
+<trkpt lat="25.119232" lon="121.752085"><ele>173</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

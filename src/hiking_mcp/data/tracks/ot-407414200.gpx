@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鹿鳴吊橋步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/407414200"><text>OpenStreetMap way 407414200</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.317885" lon="121.254064"><name>登山口（低端）</name></wpt>
+<trk><name>鹿鳴吊橋步道</name>
+<trkseg>
+<trkpt lat="23.320697" lon="121.250610"><ele>331</ele></trkpt>
+<trkpt lat="23.320421" lon="121.251251"><ele>318</ele></trkpt>
+<trkpt lat="23.320053" lon="121.251823"><ele>302</ele></trkpt>
+<trkpt lat="23.319364" lon="121.251941"><ele>293</ele></trkpt>
+<trkpt lat="23.318773" lon="121.252327"><ele>284</ele></trkpt>
+<trkpt lat="23.318294" lon="121.252866"><ele>277</ele></trkpt>
+<trkpt lat="23.318031" lon="121.253592"><ele>272</ele></trkpt>
+<trkpt lat="23.317885" lon="121.254064"><ele>261</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

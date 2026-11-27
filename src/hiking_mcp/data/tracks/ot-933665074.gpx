@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>暗影山南稜步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/933665074"><text>OpenStreetMap way 933665074</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.125692" lon="120.815830"><name>登山口（低端）</name></wpt>
+<trk><name>暗影山南稜步道</name>
+<trkseg>
+<trkpt lat="24.137772" lon="120.817298"><ele>964</ele></trkpt>
+<trkpt lat="24.137204" lon="120.816871"><ele>941</ele></trkpt>
+<trkpt lat="24.136580" lon="120.816639"><ele>938</ele></trkpt>
+<trkpt lat="24.135909" lon="120.816633"><ele>918</ele></trkpt>
+<trkpt lat="24.135221" lon="120.816480"><ele>887</ele></trkpt>
+<trkpt lat="24.134538" lon="120.816276"><ele>879</ele></trkpt>
+<trkpt lat="24.133866" lon="120.816137"><ele>871</ele></trkpt>
+<trkpt lat="24.133249" lon="120.815790"><ele>876</ele></trkpt>
+<trkpt lat="24.132562" lon="120.815952"><ele>844</ele></trkpt>
+<trkpt lat="24.131862" lon="120.816113"><ele>816</ele></trkpt>
+<trkpt lat="24.131178" lon="120.816200"><ele>805</ele></trkpt>
+<trkpt lat="24.130486" lon="120.816320"><ele>806</ele></trkpt>
+<trkpt lat="24.129980" lon="120.815913"><ele>773</ele></trkpt>
+<trkpt lat="24.129377" lon="120.815505"><ele>731</ele></trkpt>
+<trkpt lat="24.128708" lon="120.815287"><ele>711</ele></trkpt>
+<trkpt lat="24.128023" lon="120.815429"><ele>701</ele></trkpt>
+<trkpt lat="24.127390" lon="120.815712"><ele>687</ele></trkpt>
+<trkpt lat="24.126798" lon="120.816130"><ele>663</ele></trkpt>
+<trkpt lat="24.126289" lon="120.816510"><ele>639</ele></trkpt>
+<trkpt lat="24.125928" lon="120.816370"><ele>614</ele></trkpt>
+<trkpt lat="24.126285" lon="120.815809"><ele>628</ele></trkpt>
+<trkpt lat="24.126060" lon="120.815339"><ele>598</ele></trkpt>
+<trkpt lat="24.125692" lon="120.815830"><ele>591</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

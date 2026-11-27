@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>藤寮坑越嶺路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1441628877"><text>OpenStreetMap way 1441628877</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.953298" lon="121.808422"><name>登山口（低端）</name></wpt>
+<trk><name>藤寮坑越嶺路</name>
+<trkseg>
+<trkpt lat="24.953298" lon="121.808422"><ele>593</ele></trkpt>
+<trkpt lat="24.953252" lon="121.808848"><ele>611</ele></trkpt>
+<trkpt lat="24.952893" lon="121.809172"><ele>628</ele></trkpt>
+<trkpt lat="24.952187" lon="121.809060"><ele>644</ele></trkpt>
+<trkpt lat="24.951576" lon="121.809378"><ele>666</ele></trkpt>
+<trkpt lat="24.950964" lon="121.809750"><ele>695</ele></trkpt>
+<trkpt lat="24.950644" lon="121.810327"><ele>707</ele></trkpt>
+<trkpt lat="24.950859" lon="121.811048"><ele>701</ele></trkpt>
+<trkpt lat="24.951100" lon="121.811705"><ele>699</ele></trkpt>
+<trkpt lat="24.951310" lon="121.812095"><ele>704</ele></trkpt>
+<trkpt lat="24.951948" lon="121.812311"><ele>695</ele></trkpt>
+<trkpt lat="24.952180" lon="121.812900"><ele>691</ele></trkpt>
+<trkpt lat="24.952226" lon="121.813668"><ele>680</ele></trkpt>
+<trkpt lat="24.952445" lon="121.814401"><ele>678</ele></trkpt>
+<trkpt lat="24.952107" lon="121.814940"><ele>693</ele></trkpt>
+<trkpt lat="24.951834" lon="121.815306"><ele>699</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>秀才步道茶園段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1112669072"><text>OpenStreetMap way 1112669072</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.885684" lon="121.140938"><name>登山口（低端）</name></wpt>
+<trk><name>秀才步道茶園段</name>
+<trkseg>
+<trkpt lat="24.886846" lon="121.142661"><ele>293</ele></trkpt>
+<trkpt lat="24.886282" lon="121.142898"><ele>298</ele></trkpt>
+<trkpt lat="24.885812" lon="121.143458"><ele>293</ele></trkpt>
+<trkpt lat="24.885989" lon="121.142818"><ele>290</ele></trkpt>
+<trkpt lat="24.885948" lon="121.142086"><ele>274</ele></trkpt>
+<trkpt lat="24.886031" lon="121.141423"><ele>259</ele></trkpt>
+<trkpt lat="24.885684" lon="121.140938"><ele>246</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

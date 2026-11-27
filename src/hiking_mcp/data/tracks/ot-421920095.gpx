@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巨木步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/421920095"><text>OpenStreetMap way 421920095</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.711220" lon="121.439418"><name>登山口（低端）</name></wpt>
+<trk><name>巨木步道</name>
+<trkseg>
+<trkpt lat="24.711220" lon="121.439418"><ele>1642</ele></trkpt>
+<trkpt lat="24.711824" lon="121.439629"><ele>1669</ele></trkpt>
+<trkpt lat="24.711806" lon="121.440138"><ele>1669</ele></trkpt>
+<trkpt lat="24.711866" lon="121.440906"><ele>1698</ele></trkpt>
+<trkpt lat="24.711344" lon="121.440725"><ele>1685</ele></trkpt>
+<trkpt lat="24.710662" lon="121.440895"><ele>1694</ele></trkpt>
+<trkpt lat="24.710423" lon="121.440549"><ele>1666</ele></trkpt>
+<trkpt lat="24.709733" lon="121.440638"><ele>1662</ele></trkpt>
+<trkpt lat="24.709278" lon="121.440977"><ele>1674</ele></trkpt>
+<trkpt lat="24.709254" lon="121.440669"><ele>1673</ele></trkpt>
+<trkpt lat="24.709104" lon="121.440265"><ele>1680</ele></trkpt>
+<trkpt lat="24.708544" lon="121.439856"><ele>1704</ele></trkpt>
+<trkpt lat="24.708476" lon="121.439410"><ele>1700</ele></trkpt>
+<trkpt lat="24.709074" lon="121.439721"><ele>1679</ele></trkpt>
+<trkpt lat="24.709648" lon="121.440133"><ele>1658</ele></trkpt>
+<trkpt lat="24.710362" lon="121.440164"><ele>1645</ele></trkpt>
+<trkpt lat="24.711082" lon="121.440167"><ele>1656</ele></trkpt>
+<trkpt lat="24.711778" lon="121.440065"><ele>1666</ele></trkpt>
+<trkpt lat="24.711781" lon="121.440063"><ele>1666</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

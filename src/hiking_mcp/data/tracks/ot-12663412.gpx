@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>光明山稜線步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12663412"><text>OpenStreetMap relation 12663412</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.967516" lon="121.365942"><name>登山口（低端）</name></wpt>
+<trk><name>光明山稜線步道</name>
+<trkseg>
+<trkpt lat="24.976160" lon="121.368631"><ele>342</ele></trkpt>
+<trkpt lat="24.975524" lon="121.368978"><ele>321</ele></trkpt>
+<trkpt lat="24.974817" lon="121.369116"><ele>309</ele></trkpt>
+<trkpt lat="24.974109" lon="121.369025"><ele>302</ele></trkpt>
+<trkpt lat="24.973466" lon="121.368695"><ele>281</ele></trkpt>
+<trkpt lat="24.972847" lon="121.368955"><ele>268</ele></trkpt>
+<trkpt lat="24.972159" lon="121.369056"><ele>259</ele></trkpt>
+<trkpt lat="24.971613" lon="121.368601"><ele>263</ele></trkpt>
+<trkpt lat="24.970930" lon="121.368527"><ele>255</ele></trkpt>
+<trkpt lat="24.970321" lon="121.368332"><ele>256</ele></trkpt>
+<trkpt lat="24.969701" lon="121.368003"><ele>266</ele></trkpt>
+<trkpt lat="24.969350" lon="121.367314"><ele>260</ele></trkpt>
+<trkpt lat="24.968670" lon="121.367181"><ele>253</ele></trkpt>
+<trkpt lat="24.968085" lon="121.366769"><ele>252</ele></trkpt>
+<trkpt lat="24.967709" lon="121.366137"><ele>236</ele></trkpt>
+<trkpt lat="24.967516" lon="121.365942"><ele>230</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

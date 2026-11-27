@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蛇山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18773534"><text>OpenStreetMap relation 18773534</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.520442" lon="121.831483"><name>登山口（低端）</name></wpt>
+<trk><name>蛇山步道</name>
+<trkseg>
+<trkpt lat="24.520442" lon="121.831483"><ele>22</ele></trkpt>
+<trkpt lat="24.521090" lon="121.831215"><ele>32</ele></trkpt>
+<trkpt lat="24.521497" lon="121.830673"><ele>49</ele></trkpt>
+<trkpt lat="24.521695" lon="121.830116"><ele>60</ele></trkpt>
+<trkpt lat="24.522023" lon="121.829438"><ele>79</ele></trkpt>
+<trkpt lat="24.522373" lon="121.828784"><ele>85</ele></trkpt>
+<trkpt lat="24.521820" lon="121.828444"><ele>84</ele></trkpt>
+<trkpt lat="24.521558" lon="121.828359"><ele>82</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

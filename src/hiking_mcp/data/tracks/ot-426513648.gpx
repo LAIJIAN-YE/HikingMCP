@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>一坑越嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/426513648"><text>OpenStreetMap way 426513648</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.038428" lon="121.710466"><name>登山口（低端）</name></wpt>
+<trk><name>一坑越嶺古道</name>
+<trkseg>
+<trkpt lat="25.028392" lon="121.708533"><ele>389</ele></trkpt>
+<trkpt lat="25.028960" lon="121.708857"><ele>398</ele></trkpt>
+<trkpt lat="25.029432" lon="121.709218"><ele>407</ele></trkpt>
+<trkpt lat="25.029955" lon="121.709582"><ele>422</ele></trkpt>
+<trkpt lat="25.030662" lon="121.709687"><ele>445</ele></trkpt>
+<trkpt lat="25.031354" lon="121.709720"><ele>473</ele></trkpt>
+<trkpt lat="25.032070" lon="121.709637"><ele>498</ele></trkpt>
+<trkpt lat="25.032736" lon="121.709818"><ele>523</ele></trkpt>
+<trkpt lat="25.033347" lon="121.709986"><ele>548</ele></trkpt>
+<trkpt lat="25.033926" lon="121.710436"><ele>548</ele></trkpt>
+<trkpt lat="25.034590" lon="121.710635"><ele>520</ele></trkpt>
+<trkpt lat="25.035255" lon="121.710333"><ele>481</ele></trkpt>
+<trkpt lat="25.035959" lon="121.710193"><ele>458</ele></trkpt>
+<trkpt lat="25.036459" lon="121.710665"><ele>432</ele></trkpt>
+<trkpt lat="25.037139" lon="121.710907"><ele>418</ele></trkpt>
+<trkpt lat="25.037731" lon="121.710609"><ele>400</ele></trkpt>
+<trkpt lat="25.038418" lon="121.710464"><ele>375</ele></trkpt>
+<trkpt lat="25.038428" lon="121.710466"><ele>375</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

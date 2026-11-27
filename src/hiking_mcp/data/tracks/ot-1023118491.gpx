@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>枕頭山西南峰登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1023118491"><text>OpenStreetMap way 1023118491</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.806571" lon="121.329316"><name>登山口（低端）</name></wpt>
+<trk><name>枕頭山西南峰登山路線</name>
+<trkseg>
+<trkpt lat="24.810950" lon="121.329845"><ele>579</ele></trkpt>
+<trkpt lat="24.810271" lon="121.329996"><ele>554</ele></trkpt>
+<trkpt lat="24.809581" lon="121.330041"><ele>533</ele></trkpt>
+<trkpt lat="24.808909" lon="121.330230"><ele>519</ele></trkpt>
+<trkpt lat="24.808195" lon="121.330272"><ele>506</ele></trkpt>
+<trkpt lat="24.807511" lon="121.330265"><ele>492</ele></trkpt>
+<trkpt lat="24.807030" lon="121.329687"><ele>445</ele></trkpt>
+<trkpt lat="24.806571" lon="121.329316"><ele>417</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

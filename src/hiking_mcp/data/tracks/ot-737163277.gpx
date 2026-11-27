@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>生態解說專用步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/737163277"><text>OpenStreetMap way 737163277</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.048486" lon="121.610598"><name>登山口（低端）</name></wpt>
+<trk><name>生態解說專用步道</name>
+<trkseg>
+<trkpt lat="25.048486" lon="121.610598"><ele>18</ele></trkpt>
+<trkpt lat="25.048277" lon="121.609839"><ele>23</ele></trkpt>
+<trkpt lat="25.047902" lon="121.609180"><ele>21</ele></trkpt>
+<trkpt lat="25.047519" lon="121.608530"><ele>26</ele></trkpt>
+<trkpt lat="25.046973" lon="121.608315"><ele>18</ele></trkpt>
+<trkpt lat="25.046474" lon="121.608850"><ele>15</ele></trkpt>
+<trkpt lat="25.046435" lon="121.609242"><ele>21</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

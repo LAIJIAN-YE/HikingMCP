@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿畢崎古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/523754566"><text>OpenStreetMap way 523754566</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.518560" lon="120.876631"><name>登山口（低端）</name></wpt>
+<trk><name>阿畢崎古道</name>
+<trkseg>
+<trkpt lat="24.518560" lon="120.876631"><ele>364</ele></trkpt>
+<trkpt lat="24.518796" lon="120.876821"><ele>367</ele></trkpt>
+<trkpt lat="24.519227" lon="120.876932"><ele>385</ele></trkpt>
+<trkpt lat="24.519550" lon="120.877381"><ele>406</ele></trkpt>
+<trkpt lat="24.520044" lon="120.877932"><ele>433</ele></trkpt>
+<trkpt lat="24.519727" lon="120.878424"><ele>438</ele></trkpt>
+<trkpt lat="24.519501" lon="120.878537"><ele>442</ele></trkpt>
+<trkpt lat="24.519568" lon="120.879139"><ele>476</ele></trkpt>
+<trkpt lat="24.520125" lon="120.878866"><ele>468</ele></trkpt>
+<trkpt lat="24.520551" lon="120.878290"><ele>471</ele></trkpt>
+<trkpt lat="24.520584" lon="120.878796"><ele>496</ele></trkpt>
+<trkpt lat="24.520211" lon="120.879438"><ele>499</ele></trkpt>
+<trkpt lat="24.520601" lon="120.879312"><ele>514</ele></trkpt>
+<trkpt lat="24.521124" lon="120.879623"><ele>516</ele></trkpt>
+<trkpt lat="24.521147" lon="120.880386"><ele>526</ele></trkpt>
+<trkpt lat="24.521247" lon="120.881067"><ele>526</ele></trkpt>
+<trkpt lat="24.521212" lon="120.881771"><ele>518</ele></trkpt>
+<trkpt lat="24.520775" lon="120.882353"><ele>523</ele></trkpt>
+<trkpt lat="24.520305" lon="120.882944"><ele>532</ele></trkpt>
+<trkpt lat="24.520455" lon="120.883678"><ele>536</ele></trkpt>
+<trkpt lat="24.520603" lon="120.884449"><ele>545</ele></trkpt>
+<trkpt lat="24.520905" lon="120.885099"><ele>536</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

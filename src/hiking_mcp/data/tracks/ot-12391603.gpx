@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>情人洞步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391603"><text>OpenStreetMap relation 12391603</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.061797" lon="121.572199"><name>登山口（低端）</name></wpt>
+<trk><name>情人洞步道</name>
+<trkseg>
+<trkpt lat="22.062708" lon="121.568138"><ele>43</ele></trkpt>
+<trkpt lat="22.062498" lon="121.568881"><ele>33</ele></trkpt>
+<trkpt lat="22.062231" lon="121.569597"><ele>25</ele></trkpt>
+<trkpt lat="22.061766" lon="121.570176"><ele>22</ele></trkpt>
+<trkpt lat="22.061581" lon="121.570880"><ele>18</ele></trkpt>
+<trkpt lat="22.061706" lon="121.571645"><ele>22</ele></trkpt>
+<trkpt lat="22.061797" lon="121.572199"><ele>21</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石笋公媽古道南路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1299285759"><text>OpenStreetMap way 1299285759</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.070084" lon="121.860491"><name>登山口（低端）</name></wpt>
+<trk><name>石笋公媽古道南路</name>
+<trkseg>
+<trkpt lat="25.070587" lon="121.865596"><ele>246</ele></trkpt>
+<trkpt lat="25.070218" lon="121.865194"><ele>233</ele></trkpt>
+<trkpt lat="25.069556" lon="121.864942"><ele>212</ele></trkpt>
+<trkpt lat="25.069628" lon="121.864223"><ele>211</ele></trkpt>
+<trkpt lat="25.069290" lon="121.863549"><ele>214</ele></trkpt>
+<trkpt lat="25.069188" lon="121.862791"><ele>218</ele></trkpt>
+<trkpt lat="25.069668" lon="121.862290"><ele>220</ele></trkpt>
+<trkpt lat="25.070253" lon="121.861910"><ele>211</ele></trkpt>
+<trkpt lat="25.070542" lon="121.861442"><ele>199</ele></trkpt>
+<trkpt lat="25.070342" lon="121.860729"><ele>189</ele></trkpt>
+<trkpt lat="25.070084" lon="121.860491"><ele>196</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

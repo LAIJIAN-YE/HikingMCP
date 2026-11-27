@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>下坑古道東線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1416969373"><text>OpenStreetMap way 1416969373</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.995113" lon="121.801373"><name>登山口（低端）</name></wpt>
+<trk><name>下坑古道東線</name>
+<trkseg>
+<trkpt lat="24.995113" lon="121.801373"><ele>267</ele></trkpt>
+<trkpt lat="24.994535" lon="121.801044"><ele>261</ele></trkpt>
+<trkpt lat="24.993861" lon="121.800817"><ele>268</ele></trkpt>
+<trkpt lat="24.993186" lon="121.800653"><ele>269</ele></trkpt>
+<trkpt lat="24.992485" lon="121.800524"><ele>274</ele></trkpt>
+<trkpt lat="24.991925" lon="121.800118"><ele>289</ele></trkpt>
+<trkpt lat="24.991224" lon="121.800129"><ele>291</ele></trkpt>
+<trkpt lat="24.990538" lon="121.800324"><ele>311</ele></trkpt>
+<trkpt lat="24.989880" lon="121.800071"><ele>320</ele></trkpt>
+<trkpt lat="24.989168" lon="121.800074"><ele>338</ele></trkpt>
+<trkpt lat="24.988538" lon="121.800379"><ele>361</ele></trkpt>
+<trkpt lat="24.988093" lon="121.800688"><ele>392</ele></trkpt>
+<trkpt lat="24.987770" lon="121.801037"><ele>407</ele></trkpt>
+<trkpt lat="24.987187" lon="121.800742"><ele>402</ele></trkpt>
+<trkpt lat="24.986801" lon="121.801238"><ele>427</ele></trkpt>
+<trkpt lat="24.986439" lon="121.801838"><ele>461</ele></trkpt>
+<trkpt lat="24.986182" lon="121.802466"><ele>478</ele></trkpt>
+<trkpt lat="24.986740" lon="121.802683"><ele>497</ele></trkpt>
+<trkpt lat="24.987300" lon="121.803128"><ele>520</ele></trkpt>
+<trkpt lat="24.987917" lon="121.803515"><ele>541</ele></trkpt>
+<trkpt lat="24.988415" lon="121.804080"><ele>551</ele></trkpt>
+<trkpt lat="24.988991" lon="121.804197"><ele>580</ele></trkpt>
+<trkpt lat="24.989522" lon="121.804487"><ele>592</ele></trkpt>
+<trkpt lat="24.989329" lon="121.805213"><ele>593</ele></trkpt>
+<trkpt lat="24.988985" lon="121.805722"><ele>608</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

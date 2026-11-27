@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>十甲山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1576510695"><text>OpenStreetMap way 1576510695</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.695314" lon="120.885017"><name>登山口（低端）</name></wpt>
+<trk><name>十甲山登山路線</name>
+<trkseg>
+<trkpt lat="23.695258" lon="120.886244"><ele>1082</ele></trkpt>
+<trkpt lat="23.695709" lon="120.886341"><ele>1073</ele></trkpt>
+<trkpt lat="23.695600" lon="120.885686"><ele>1054</ele></trkpt>
+<trkpt lat="23.695907" lon="120.885005"><ele>1033</ele></trkpt>
+<trkpt lat="23.695985" lon="120.884522"><ele>1016</ele></trkpt>
+<trkpt lat="23.695774" lon="120.884254"><ele>1007</ele></trkpt>
+<trkpt lat="23.695490" lon="120.884942"><ele>1022</ele></trkpt>
+<trkpt lat="23.695314" lon="120.885017"><ele>1018</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

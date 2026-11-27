@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>朗吾呂山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/581887053"><text>OpenStreetMap way 581887053</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.763331" lon="120.814629"><name>登山口（低端）</name></wpt>
+<trk><name>朗吾呂山步道</name>
+<trkseg>
+<trkpt lat="22.763331" lon="120.814629"><ele>1047</ele></trkpt>
+<trkpt lat="22.763377" lon="120.815329"><ele>1042</ele></trkpt>
+<trkpt lat="22.763146" lon="120.816016"><ele>1051</ele></trkpt>
+<trkpt lat="22.763658" lon="120.816555"><ele>1059</ele></trkpt>
+<trkpt lat="22.763929" lon="120.817239"><ele>1081</ele></trkpt>
+<trkpt lat="22.764130" lon="120.817979"><ele>1112</ele></trkpt>
+<trkpt lat="22.764413" lon="120.818684"><ele>1133</ele></trkpt>
+<trkpt lat="22.764830" lon="120.819254"><ele>1157</ele></trkpt>
+<trkpt lat="22.764942" lon="120.819936"><ele>1174</ele></trkpt>
+<trkpt lat="22.765222" lon="120.820635"><ele>1193</ele></trkpt>
+<trkpt lat="22.765749" lon="120.821143"><ele>1216</ele></trkpt>
+<trkpt lat="22.766065" lon="120.821816"><ele>1247</ele></trkpt>
+<trkpt lat="22.766505" lon="120.822391"><ele>1263</ele></trkpt>
+<trkpt lat="22.767051" lon="120.822888"><ele>1268</ele></trkpt>
+<trkpt lat="22.767510" lon="120.823467"><ele>1299</ele></trkpt>
+<trkpt lat="22.767799" lon="120.824149"><ele>1325</ele></trkpt>
+<trkpt lat="22.767945" lon="120.824803"><ele>1352</ele></trkpt>
+<trkpt lat="22.767671" lon="120.825441"><ele>1377</ele></trkpt>
+<trkpt lat="22.767663" lon="120.826172"><ele>1397</ele></trkpt>
+<trkpt lat="22.767767" lon="120.826875"><ele>1400</ele></trkpt>
+<trkpt lat="22.767653" lon="120.827625"><ele>1414</ele></trkpt>
+<trkpt lat="22.767854" lon="120.828234"><ele>1427</ele></trkpt>
+<trkpt lat="22.768103" lon="120.828836"><ele>1436</ele></trkpt>
+<trkpt lat="22.768492" lon="120.829453"><ele>1448</ele></trkpt>
+<trkpt lat="22.768955" lon="120.829965"><ele>1469</ele></trkpt>
+<trkpt lat="22.769114" lon="120.830721"><ele>1467</ele></trkpt>
+<trkpt lat="22.768872" lon="120.831444"><ele>1443</ele></trkpt>
+<trkpt lat="22.768713" lon="120.832179"><ele>1443</ele></trkpt>
+<trkpt lat="22.768434" lon="120.832810"><ele>1483</ele></trkpt>
+<trkpt lat="22.768244" lon="120.833549"><ele>1518</ele></trkpt>
+<trkpt lat="22.767923" lon="120.834242"><ele>1536</ele></trkpt>
+<trkpt lat="22.768011" lon="120.834876"><ele>1565</ele></trkpt>
+<trkpt lat="22.767857" lon="120.835508"><ele>1587</ele></trkpt>
+<trkpt lat="22.767813" lon="120.835694"><ele>1588</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

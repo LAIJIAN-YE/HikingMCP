@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>台北市政府四獸山步道總長4公里</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/21602134"><text>OpenStreetMap relation 21602134</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.025801" lon="121.577433"><name>登山口（低端）</name></wpt>
+<trk><name>台北市政府四獸山步道總長4公里</name>
+<trkseg>
+<trkpt lat="25.025801" lon="121.577433"><ele>145</ele></trkpt>
+<trkpt lat="25.025953" lon="121.576679"><ele>151</ele></trkpt>
+<trkpt lat="25.026438" lon="121.576104"><ele>163</ele></trkpt>
+<trkpt lat="25.026397" lon="121.576276"><ele>163</ele></trkpt>
+<trkpt lat="25.026043" lon="121.576967"><ele>151</ele></trkpt>
+<trkpt lat="25.025704" lon="121.577666"><ele>137</ele></trkpt>
+<trkpt lat="25.025327" lon="121.578320"><ele>146</ele></trkpt>
+<trkpt lat="25.025288" lon="121.579101"><ele>155</ele></trkpt>
+<trkpt lat="25.025215" lon="121.579888"><ele>143</ele></trkpt>
+<trkpt lat="25.025107" lon="121.580660"><ele>161</ele></trkpt>
+<trkpt lat="25.024853" lon="121.581260"><ele>168</ele></trkpt>
+<trkpt lat="25.024329" lon="121.581693"><ele>165</ele></trkpt>
+<trkpt lat="25.023726" lon="121.581899"><ele>171</ele></trkpt>
+<trkpt lat="25.023149" lon="121.582325"><ele>175</ele></trkpt>
+<trkpt lat="25.022539" lon="121.582618"><ele>177</ele></trkpt>
+<trkpt lat="25.021981" lon="121.583031"><ele>190</ele></trkpt>
+<trkpt lat="25.021388" lon="121.583171"><ele>205</ele></trkpt>
+<trkpt lat="25.020826" lon="121.582987"><ele>208</ele></trkpt>
+<trkpt lat="25.020604" lon="121.583313"><ele>231</ele></trkpt>
+<trkpt lat="25.020286" lon="121.583857"><ele>272</ele></trkpt>
+<trkpt lat="25.020532" lon="121.584226"><ele>284</ele></trkpt>
+<trkpt lat="25.021146" lon="121.584576"><ele>280</ele></trkpt>
+<trkpt lat="25.021702" lon="121.585029"><ele>315</ele></trkpt>
+<trkpt lat="25.021584" lon="121.585696"><ele>313</ele></trkpt>
+<trkpt lat="25.022220" lon="121.585425"><ele>337</ele></trkpt>
+<trkpt lat="25.022770" lon="121.585058"><ele>336</ele></trkpt>
+<trkpt lat="25.023420" lon="121.585051"><ele>319</ele></trkpt>
+<trkpt lat="25.024090" lon="121.585218"><ele>313</ele></trkpt>
+<trkpt lat="25.024721" lon="121.585527"><ele>337</ele></trkpt>
+<trkpt lat="25.025247" lon="121.585963"><ele>352</ele></trkpt>
+<trkpt lat="25.025825" lon="121.586343"><ele>348</ele></trkpt>
+<trkpt lat="25.026475" lon="121.586491"><ele>334</ele></trkpt>
+<trkpt lat="25.027070" lon="121.586878"><ele>327</ele></trkpt>
+<trkpt lat="25.027447" lon="121.587520"><ele>329</ele></trkpt>
+<trkpt lat="25.027982" lon="121.588021"><ele>324</ele></trkpt>
+<trkpt lat="25.028600" lon="121.588385"><ele>285</ele></trkpt>
+<trkpt lat="25.028830" lon="121.589076"><ele>296</ele></trkpt>
+<trkpt lat="25.029308" lon="121.589582"><ele>274</ele></trkpt>
+<trkpt lat="25.029658" lon="121.590238"><ele>273</ele></trkpt>
+<trkpt lat="25.029882" lon="121.590864"><ele>269</ele></trkpt>
+<trkpt lat="25.030155" lon="121.591411"><ele>256</ele></trkpt>
+<trkpt lat="25.030746" lon="121.591767"><ele>242</ele></trkpt>
+<trkpt lat="25.031289" lon="121.592263"><ele>219</ele></trkpt>
+<trkpt lat="25.031518" lon="121.592558"><ele>217</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.020567" lon="121.584242"><ele>283</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.032165" lon="121.590953"><ele>138</ele></trkpt>
+<trkpt lat="25.032121" lon="121.591576"><ele>163</ele></trkpt>
+<trkpt lat="25.031830" lon="121.591820"><ele>186</ele></trkpt>
+<trkpt lat="25.031537" lon="121.592377"><ele>213</ele></trkpt>
+<trkpt lat="25.031575" lon="121.592614"><ele>215</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

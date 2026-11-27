@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳩之澤自然步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10172032"><text>OpenStreetMap relation 10172032</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.546635" lon="121.507445"><name>登山口（低端）</name></wpt>
+<trk><name>鳩之澤自然步道</name>
+<trkseg>
+<trkpt lat="24.546635" lon="121.507445"><ele>524</ele></trkpt>
+<trkpt lat="24.546633" lon="121.506782"><ele>534</ele></trkpt>
+<trkpt lat="24.546760" lon="121.506228"><ele>550</ele></trkpt>
+<trkpt lat="24.546961" lon="121.506141"><ele>561</ele></trkpt>
+<trkpt lat="24.547288" lon="121.506708"><ele>566</ele></trkpt>
+<trkpt lat="24.547658" lon="121.506299"><ele>585</ele></trkpt>
+<trkpt lat="24.547333" lon="121.505954"><ele>586</ele></trkpt>
+<trkpt lat="24.547907" lon="121.505582"><ele>598</ele></trkpt>
+<trkpt lat="24.548007" lon="121.504938"><ele>620</ele></trkpt>
+<trkpt lat="24.548375" lon="121.504475"><ele>638</ele></trkpt>
+<trkpt lat="24.548944" lon="121.504838"><ele>624</ele></trkpt>
+<trkpt lat="24.549178" lon="121.505550"><ele>606</ele></trkpt>
+<trkpt lat="24.548580" lon="121.505714"><ele>607</ele></trkpt>
+<trkpt lat="24.547997" lon="121.506033"><ele>595</ele></trkpt>
+<trkpt lat="24.547975" lon="121.506277"><ele>590</ele></trkpt>
+<trkpt lat="24.548580" lon="121.506081"><ele>606</ele></trkpt>
+<trkpt lat="24.548780" lon="121.505835"><ele>605</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

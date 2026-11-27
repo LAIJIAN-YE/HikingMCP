@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>日湯真山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/392278311"><text>OpenStreetMap way 392278311</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.621960" lon="120.703629"><name>登山口（低端）</name></wpt>
+<trk><name>日湯真山登山步道</name>
+<trkseg>
+<trkpt lat="22.621960" lon="120.703629"><ele>1464</ele></trkpt>
+<trkpt lat="22.622578" lon="120.703862"><ele>1494</ele></trkpt>
+<trkpt lat="22.623136" lon="120.704000"><ele>1522</ele></trkpt>
+<trkpt lat="22.623735" lon="120.703633"><ele>1544</ele></trkpt>
+<trkpt lat="22.624384" lon="120.703707"><ele>1557</ele></trkpt>
+<trkpt lat="22.625047" lon="120.703821"><ele>1572</ele></trkpt>
+<trkpt lat="22.625597" lon="120.704136"><ele>1598</ele></trkpt>
+<trkpt lat="22.626176" lon="120.704219"><ele>1631</ele></trkpt>
+<trkpt lat="22.626800" lon="120.704222"><ele>1664</ele></trkpt>
+<trkpt lat="22.627395" lon="120.704086"><ele>1695</ele></trkpt>
+<trkpt lat="22.627458" lon="120.704057"><ele>1694</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

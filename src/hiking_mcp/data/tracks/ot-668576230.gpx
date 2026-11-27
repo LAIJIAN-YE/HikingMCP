@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>多福步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/668576230"><text>OpenStreetMap way 668576230</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.014401" lon="121.407526"><name>登山口（低端）</name></wpt>
+<trk><name>多福步道</name>
+<trkseg>
+<trkpt lat="25.014401" lon="121.407526"><ele>24</ele></trkpt>
+<trkpt lat="25.013771" lon="121.407822"><ele>38</ele></trkpt>
+<trkpt lat="25.013148" lon="121.408143"><ele>52</ele></trkpt>
+<trkpt lat="25.012717" lon="121.408774"><ele>56</ele></trkpt>
+<trkpt lat="25.012110" lon="121.409190"><ele>68</ele></trkpt>
+<trkpt lat="25.011770" lon="121.409554"><ele>68</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

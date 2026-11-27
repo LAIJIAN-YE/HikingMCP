@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水濂洞步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026391618"><text>OpenStreetMap way 1026391618</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.576503" lon="120.690829"><name>登山口（低端）</name></wpt>
+<trk><name>水濂洞步道</name>
+<trkseg>
+<trkpt lat="23.576503" lon="120.690829"><ele>566</ele></trkpt>
+<trkpt lat="23.576840" lon="120.691323"><ele>580</ele></trkpt>
+<trkpt lat="23.576540" lon="120.691715"><ele>549</ele></trkpt>
+<trkpt lat="23.577030" lon="120.691695"><ele>583</ele></trkpt>
+<trkpt lat="23.577164" lon="120.691553"><ele>605</ele></trkpt>
+<trkpt lat="23.577627" lon="120.691687"><ele>637</ele></trkpt>
+<trkpt lat="23.578122" lon="120.692080"><ele>646</ele></trkpt>
+<trkpt lat="23.578263" lon="120.692780"><ele>664</ele></trkpt>
+<trkpt lat="23.578821" lon="120.693232"><ele>682</ele></trkpt>
+<trkpt lat="23.579474" lon="120.693403"><ele>695</ele></trkpt>
+<trkpt lat="23.580023" lon="120.693655"><ele>722</ele></trkpt>
+<trkpt lat="23.580416" lon="120.694155"><ele>731</ele></trkpt>
+<trkpt lat="23.580458" lon="120.694127"><ele>732</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

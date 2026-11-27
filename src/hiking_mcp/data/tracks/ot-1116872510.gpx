@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>風露嘴產業道路（桐花步道）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1116872510"><text>OpenStreetMap way 1116872510</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.952015" lon="121.647008"><name>登山口（低端）</name></wpt>
+<trk><name>風露嘴產業道路（桐花步道）</name>
+<trkseg>
+<trkpt lat="24.952015" lon="121.647008"><ele>547</ele></trkpt>
+<trkpt lat="24.951999" lon="121.647596"><ele>564</ele></trkpt>
+<trkpt lat="24.952389" lon="121.648249"><ele>567</ele></trkpt>
+<trkpt lat="24.952014" lon="121.648802"><ele>584</ele></trkpt>
+<trkpt lat="24.951555" lon="121.649364"><ele>593</ele></trkpt>
+<trkpt lat="24.951098" lon="121.649957"><ele>605</ele></trkpt>
+<trkpt lat="24.951047" lon="121.650213"><ele>603</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

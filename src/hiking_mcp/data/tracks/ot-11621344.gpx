@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石門山景春步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11621344"><text>OpenStreetMap relation 11621344</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.816271" lon="121.234574"><name>登山口（低端）</name></wpt>
+<trk><name>石門山景春步道</name>
+<trkseg>
+<trkpt lat="24.816271" lon="121.234574"><ele>320</ele></trkpt>
+<trkpt lat="24.815565" lon="121.234616"><ele>346</ele></trkpt>
+<trkpt lat="24.814863" lon="121.234550"><ele>360</ele></trkpt>
+<trkpt lat="24.814179" lon="121.234551"><ele>377</ele></trkpt>
+<trkpt lat="24.813532" lon="121.234342"><ele>405</ele></trkpt>
+<trkpt lat="24.812988" lon="121.233951"><ele>431</ele></trkpt>
+<trkpt lat="24.812387" lon="121.233761"><ele>458</ele></trkpt>
+<trkpt lat="24.811880" lon="121.233314"><ele>485</ele></trkpt>
+<trkpt lat="24.811379" lon="121.233257"><ele>506</ele></trkpt>
+<trkpt lat="24.811287" lon="121.232591"><ele>506</ele></trkpt>
+<trkpt lat="24.811130" lon="121.231850"><ele>501</ele></trkpt>
+<trkpt lat="24.810980" lon="121.231085"><ele>496</ele></trkpt>
+<trkpt lat="24.810459" lon="121.230824"><ele>500</ele></trkpt>
+<trkpt lat="24.810020" lon="121.231070"><ele>490</ele></trkpt>
+<trkpt lat="24.809741" lon="121.231461"><ele>470</ele></trkpt>
+<trkpt lat="24.809458" lon="121.231503"><ele>465</ele></trkpt>
+<trkpt lat="24.809287" lon="121.231526"><ele>463</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.811745" lon="121.233409"><ele>489</ele></trkpt>
+<trkpt lat="24.811882" lon="121.234083"><ele>488</ele></trkpt>
+<trkpt lat="24.812201" lon="121.234528"><ele>481</ele></trkpt>
+<trkpt lat="24.812470" lon="121.235037"><ele>472</ele></trkpt>
+<trkpt lat="24.812639" lon="121.235748"><ele>469</ele></trkpt>
+<trkpt lat="24.813037" lon="121.235535"><ele>445</ele></trkpt>
+<trkpt lat="24.813485" lon="121.235316"><ele>413</ele></trkpt>
+<trkpt lat="24.813499" lon="121.234898"><ele>406</ele></trkpt>
+<trkpt lat="24.813603" lon="121.234450"><ele>401</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

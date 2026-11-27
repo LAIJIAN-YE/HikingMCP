@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>滴水崁溪口峽谷路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17831861"><text>OpenStreetMap relation 17831861</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.066365" lon="120.584158"><name>登山口（低端）</name></wpt>
+<trk><name>滴水崁溪口峽谷路線</name>
+<trkseg>
+<trkpt lat="23.068699" lon="120.587135"><ele>267</ele></trkpt>
+<trkpt lat="23.068165" lon="120.586974"><ele>262</ele></trkpt>
+<trkpt lat="23.067685" lon="120.586431"><ele>249</ele></trkpt>
+<trkpt lat="23.067277" lon="120.585829"><ele>241</ele></trkpt>
+<trkpt lat="23.066978" lon="120.585154"><ele>236</ele></trkpt>
+<trkpt lat="23.066520" lon="120.584593"><ele>230</ele></trkpt>
+<trkpt lat="23.066365" lon="120.584158"><ele>227</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

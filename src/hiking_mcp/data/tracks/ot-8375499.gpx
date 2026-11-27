@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大坑8號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8375499"><text>OpenStreetMap relation 8375499</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.191215" lon="120.728108"><name>登山口（低端）</name></wpt>
+<trk><name>大坑8號步道</name>
+<trkseg>
+<trkpt lat="24.193502" lon="120.732727"><ele>286</ele></trkpt>
+<trkpt lat="24.192950" lon="120.733091"><ele>296</ele></trkpt>
+<trkpt lat="24.193430" lon="120.733522"><ele>327</ele></trkpt>
+<trkpt lat="24.193553" lon="120.733967"><ele>344</ele></trkpt>
+<trkpt lat="24.194104" lon="120.734298"><ele>350</ele></trkpt>
+<trkpt lat="24.193972" lon="120.734253"><ele>352</ele></trkpt>
+<trkpt lat="24.193750" lon="120.733503"><ele>330</ele></trkpt>
+<trkpt lat="24.193529" lon="120.732753"><ele>287</ele></trkpt>
+<trkpt lat="24.193517" lon="120.732000"><ele>277</ele></trkpt>
+<trkpt lat="24.193632" lon="120.731590"><ele>276</ele></trkpt>
+<trkpt lat="24.192976" lon="120.731645"><ele>257</ele></trkpt>
+<trkpt lat="24.192625" lon="120.731099"><ele>250</ele></trkpt>
+<trkpt lat="24.192324" lon="120.730554"><ele>241</ele></trkpt>
+<trkpt lat="24.191993" lon="120.729980"><ele>238</ele></trkpt>
+<trkpt lat="24.191507" lon="120.729444"><ele>229</ele></trkpt>
+<trkpt lat="24.191196" lon="120.728889"><ele>214</ele></trkpt>
+<trkpt lat="24.191211" lon="120.728130"><ele>206</ele></trkpt>
+<trkpt lat="24.191215" lon="120.728108"><ele>206</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

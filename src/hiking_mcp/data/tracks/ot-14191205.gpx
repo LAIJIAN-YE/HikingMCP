@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>六畜古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14191205"><text>OpenStreetMap relation 14191205</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.759510" lon="121.231984"><name>登山口（低端）</name></wpt>
+<trk><name>六畜古道</name>
+<trkseg>
+<trkpt lat="24.759510" lon="121.231984"><ele>287</ele></trkpt>
+<trkpt lat="24.759350" lon="121.232748"><ele>297</ele></trkpt>
+<trkpt lat="24.759371" lon="121.233538"><ele>317</ele></trkpt>
+<trkpt lat="24.759077" lon="121.234258"><ele>346</ele></trkpt>
+<trkpt lat="24.758561" lon="121.234329"><ele>363</ele></trkpt>
+<trkpt lat="24.758136" lon="121.233690"><ele>386</ele></trkpt>
+<trkpt lat="24.757649" lon="121.233109"><ele>404</ele></trkpt>
+<trkpt lat="24.757069" lon="121.232854"><ele>410</ele></trkpt>
+<trkpt lat="24.756578" lon="121.233415"><ele>422</ele></trkpt>
+<trkpt lat="24.756222" lon="121.234076"><ele>440</ele></trkpt>
+<trkpt lat="24.755651" lon="121.234492"><ele>441</ele></trkpt>
+<trkpt lat="24.755118" lon="121.235009"><ele>450</ele></trkpt>
+<trkpt lat="24.754548" lon="121.235484"><ele>450</ele></trkpt>
+<trkpt lat="24.754274" lon="121.236184"><ele>461</ele></trkpt>
+<trkpt lat="24.753964" lon="121.236066"><ele>456</ele></trkpt>
+<trkpt lat="24.753475" lon="121.236178"><ele>465</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

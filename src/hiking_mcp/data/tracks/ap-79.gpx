@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中雪山（登山口 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.336481" lon="121.078061"><ele>3172.4</ele><name>中雪山</name></wpt>
+<wpt lat="24.348383" lon="121.081479"><name>登山口（路線最低端）</name></wpt>
+<trk><name>中雪山（登山口 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.348383" lon="121.081479"><ele>2473</ele></trkpt>
+<trkpt lat="24.348253" lon="121.081035"><ele>2500</ele></trkpt>
+<trkpt lat="24.347967" lon="121.080660"><ele>2516</ele></trkpt>
+<trkpt lat="24.347749" lon="121.080228"><ele>2543</ele></trkpt>
+<trkpt lat="24.347503" lon="121.079816"><ele>2580</ele></trkpt>
+<trkpt lat="24.347252" lon="121.079406"><ele>2612</ele></trkpt>
+<trkpt lat="24.347021" lon="121.078984"><ele>2634</ele></trkpt>
+<trkpt lat="24.346778" lon="121.078617"><ele>2655</ele></trkpt>
+<trkpt lat="24.346482" lon="121.078311"><ele>2677</ele></trkpt>
+<trkpt lat="24.346251" lon="121.077935"><ele>2693</ele></trkpt>
+<trkpt lat="24.345865" lon="121.077972"><ele>2712</ele></trkpt>
+<trkpt lat="24.345519" lon="121.078274"><ele>2743</ele></trkpt>
+<trkpt lat="24.345139" lon="121.078161"><ele>2755</ele></trkpt>
+<trkpt lat="24.344741" lon="121.077937"><ele>2771</ele></trkpt>
+<trkpt lat="24.344375" lon="121.077972"><ele>2795</ele></trkpt>
+<trkpt lat="24.344049" lon="121.077718"><ele>2808</ele></trkpt>
+<trkpt lat="24.343659" lon="121.077531"><ele>2817</ele></trkpt>
+<trkpt lat="24.343264" lon="121.077343"><ele>2826</ele></trkpt>
+<trkpt lat="24.342983" lon="121.077026"><ele>2842</ele></trkpt>
+<trkpt lat="24.342590" lon="121.077157"><ele>2855</ele></trkpt>
+<trkpt lat="24.342169" lon="121.077194"><ele>2871</ele></trkpt>
+<trkpt lat="24.341760" lon="121.077391"><ele>2891</ele></trkpt>
+<trkpt lat="24.341397" lon="121.077560"><ele>2905</ele></trkpt>
+<trkpt lat="24.341092" lon="121.077779"><ele>2917</ele></trkpt>
+<trkpt lat="24.340675" lon="121.077811"><ele>2934</ele></trkpt>
+<trkpt lat="24.340246" lon="121.077673"><ele>2948</ele></trkpt>
+<trkpt lat="24.339824" lon="121.077503"><ele>2973</ele></trkpt>
+<trkpt lat="24.339431" lon="121.077314"><ele>2993</ele></trkpt>
+<trkpt lat="24.338987" lon="121.077384"><ele>3014</ele></trkpt>
+<trkpt lat="24.338540" lon="121.077436"><ele>3042</ele></trkpt>
+<trkpt lat="24.338110" lon="121.077553"><ele>3069</ele></trkpt>
+<trkpt lat="24.337691" lon="121.077570"><ele>3102</ele></trkpt>
+<trkpt lat="24.337245" lon="121.077631"><ele>3126</ele></trkpt>
+<trkpt lat="24.336813" lon="121.077747"><ele>3150</ele></trkpt>
+<trkpt lat="24.336480" lon="121.078063"><ele>3161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

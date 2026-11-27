@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>翠山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7417054"><text>OpenStreetMap relation 7417054</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.107887" lon="121.571282"><name>登山口（低端）</name></wpt>
+<trk><name>翠山步道</name>
+<trkseg>
+<trkpt lat="25.107887" lon="121.571282"><ele>318</ele></trkpt>
+<trkpt lat="25.108303" lon="121.571887"><ele>320</ele></trkpt>
+<trkpt lat="25.108408" lon="121.572632"><ele>332</ele></trkpt>
+<trkpt lat="25.108847" lon="121.573227"><ele>322</ele></trkpt>
+<trkpt lat="25.109424" lon="121.573668"><ele>321</ele></trkpt>
+<trkpt lat="25.109630" lon="121.574331"><ele>320</ele></trkpt>
+<trkpt lat="25.109237" lon="121.574988"><ele>332</ele></trkpt>
+<trkpt lat="25.109197" lon="121.575733"><ele>325</ele></trkpt>
+<trkpt lat="25.109072" lon="121.576505"><ele>328</ele></trkpt>
+<trkpt lat="25.108624" lon="121.577082"><ele>324</ele></trkpt>
+<trkpt lat="25.108376" lon="121.577794"><ele>336</ele></trkpt>
+<trkpt lat="25.108502" lon="121.578573"><ele>339</ele></trkpt>
+<trkpt lat="25.108763" lon="121.579272"><ele>340</ele></trkpt>
+<trkpt lat="25.108811" lon="121.579696"><ele>341</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

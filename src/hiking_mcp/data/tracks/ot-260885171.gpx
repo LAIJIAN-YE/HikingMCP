@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>松風山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/260885171"><text>OpenStreetMap way 260885171</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.089532" lon="121.029579"><name>登山口（低端）</name></wpt>
+<trk><name>松風山步道</name>
+<trkseg>
+<trkpt lat="24.089532" lon="121.029579"><ele>681</ele></trkpt>
+<trkpt lat="24.089758" lon="121.029443"><ele>692</ele></trkpt>
+<trkpt lat="24.089895" lon="121.029439"><ele>699</ele></trkpt>
+<trkpt lat="24.089940" lon="121.029081"><ele>696</ele></trkpt>
+<trkpt lat="24.090071" lon="121.029320"><ele>708</ele></trkpt>
+<trkpt lat="24.090587" lon="121.029869"><ele>720</ele></trkpt>
+<trkpt lat="24.091104" lon="121.030417"><ele>730</ele></trkpt>
+<trkpt lat="24.091619" lon="121.030967"><ele>735</ele></trkpt>
+<trkpt lat="24.091953" lon="121.031337"><ele>741</ele></trkpt>
+<trkpt lat="24.091654" lon="121.030621"><ele>757</ele></trkpt>
+<trkpt lat="24.091314" lon="121.029927"><ele>762</ele></trkpt>
+<trkpt lat="24.090911" lon="121.029276"><ele>753</ele></trkpt>
+<trkpt lat="24.090929" lon="121.029172"><ele>758</ele></trkpt>
+<trkpt lat="24.091483" lon="121.029670"><ele>778</ele></trkpt>
+<trkpt lat="24.091494" lon="121.029495"><ele>784</ele></trkpt>
+<trkpt lat="24.091549" lon="121.029213"><ele>782</ele></trkpt>
+<trkpt lat="24.092077" lon="121.029727"><ele>808</ele></trkpt>
+<trkpt lat="24.092245" lon="121.029492"><ele>811</ele></trkpt>
+<trkpt lat="24.092755" lon="121.029948"><ele>819</ele></trkpt>
+<trkpt lat="24.092371" lon="121.030193"><ele>804</ele></trkpt>
+<trkpt lat="24.092420" lon="121.030677"><ele>786</ele></trkpt>
+<trkpt lat="24.092274" lon="121.030846"><ele>776</ele></trkpt>
+<trkpt lat="24.092241" lon="121.031182"><ele>764</ele></trkpt>
+<trkpt lat="24.092397" lon="121.031825"><ele>739</ele></trkpt>
+<trkpt lat="24.092326" lon="121.032418"><ele>727</ele></trkpt>
+<trkpt lat="24.092301" lon="121.032887"><ele>714</ele></trkpt>
+<trkpt lat="24.091851" lon="121.033454"><ele>705</ele></trkpt>
+<trkpt lat="24.091601" lon="121.034178"><ele>700</ele></trkpt>
+<trkpt lat="24.091569" lon="121.034298"><ele>699</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

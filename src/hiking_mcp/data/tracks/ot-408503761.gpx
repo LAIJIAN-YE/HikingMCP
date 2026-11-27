@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>比雅安山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408503761"><text>OpenStreetMap way 408503761</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.807266" lon="121.001198"><name>登山口（低端）</name></wpt>
+<trk><name>比雅安山登山路線</name>
+<trkseg>
+<trkpt lat="23.807266" lon="121.001198"><ele>553</ele></trkpt>
+<trkpt lat="23.807695" lon="121.000735"><ele>582</ele></trkpt>
+<trkpt lat="23.808253" lon="121.000403"><ele>633</ele></trkpt>
+<trkpt lat="23.808916" lon="121.000230"><ele>681</ele></trkpt>
+<trkpt lat="23.809583" lon="121.000122"><ele>723</ele></trkpt>
+<trkpt lat="23.810147" lon="120.999964"><ele>767</ele></trkpt>
+<trkpt lat="23.810774" lon="120.999647"><ele>818</ele></trkpt>
+<trkpt lat="23.811313" lon="120.999138"><ele>840</ele></trkpt>
+<trkpt lat="23.811807" lon="120.998585"><ele>859</ele></trkpt>
+<trkpt lat="23.812274" lon="120.998020"><ele>897</ele></trkpt>
+<trkpt lat="23.812739" lon="120.997543"><ele>934</ele></trkpt>
+<trkpt lat="23.812918" lon="120.997152"><ele>947</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

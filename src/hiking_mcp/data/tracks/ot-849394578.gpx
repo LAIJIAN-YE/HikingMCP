@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>挑鹽古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/849394578"><text>OpenStreetMap way 849394578</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.444369" lon="120.749378"><name>登山口（低端）</name></wpt>
+<trk><name>挑鹽古道</name>
+<trkseg>
+<trkpt lat="24.444369" lon="120.749378"><ele>234</ele></trkpt>
+<trkpt lat="24.444423" lon="120.750162"><ele>254</ele></trkpt>
+<trkpt lat="24.443995" lon="120.750787"><ele>273</ele></trkpt>
+<trkpt lat="24.443688" lon="120.751398"><ele>287</ele></trkpt>
+<trkpt lat="24.443528" lon="120.752159"><ele>318</ele></trkpt>
+<trkpt lat="24.443336" lon="120.752897"><ele>340</ele></trkpt>
+<trkpt lat="24.443160" lon="120.753645"><ele>358</ele></trkpt>
+<trkpt lat="24.443177" lon="120.754185"><ele>375</ele></trkpt>
+<trkpt lat="24.442917" lon="120.754466"><ele>390</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

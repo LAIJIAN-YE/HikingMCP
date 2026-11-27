@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>粗坑崙山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/655591543"><text>OpenStreetMap way 655591543</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.951766" lon="121.646503"><name>登山口（低端）</name></wpt>
+<trk><name>粗坑崙山登山路線</name>
+<trkseg>
+<trkpt lat="24.951766" lon="121.646503"><ele>552</ele></trkpt>
+<trkpt lat="24.951501" lon="121.647090"><ele>565</ele></trkpt>
+<trkpt lat="24.951254" lon="121.647789"><ele>596</ele></trkpt>
+<trkpt lat="24.951068" lon="121.648540"><ele>615</ele></trkpt>
+<trkpt lat="24.950605" lon="121.649110"><ele>621</ele></trkpt>
+<trkpt lat="24.950221" lon="121.649778"><ele>631</ele></trkpt>
+<trkpt lat="24.949963" lon="121.650492"><ele>634</ele></trkpt>
+<trkpt lat="24.949517" lon="121.651069"><ele>655</ele></trkpt>
+<trkpt lat="24.949568" lon="121.651692"><ele>658</ele></trkpt>
+<trkpt lat="24.949974" lon="121.652318"><ele>650</ele></trkpt>
+<trkpt lat="24.950382" lon="121.652869"><ele>660</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

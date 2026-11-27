@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>單槓亭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12606830"><text>OpenStreetMap relation 12606830</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.086937" lon="120.738763"><name>登山口（低端）</name></wpt>
+<trk><name>單槓亭步道</name>
+<trkseg>
+<trkpt lat="24.086937" lon="120.738763"><ele>148</ele></trkpt>
+<trkpt lat="24.086223" lon="120.738778"><ele>156</ele></trkpt>
+<trkpt lat="24.086210" lon="120.739094"><ele>167</ele></trkpt>
+<trkpt lat="24.085908" lon="120.739575"><ele>181</ele></trkpt>
+<trkpt lat="24.086195" lon="120.739500"><ele>185</ele></trkpt>
+<trkpt lat="24.086522" lon="120.740158"><ele>211</ele></trkpt>
+<trkpt lat="24.086449" lon="120.740806"><ele>224</ele></trkpt>
+<trkpt lat="24.087140" lon="120.741001"><ele>235</ele></trkpt>
+<trkpt lat="24.087837" lon="120.740940"><ele>244</ele></trkpt>
+<trkpt lat="24.087774" lon="120.741474"><ele>248</ele></trkpt>
+<trkpt lat="24.087901" lon="120.741647"><ele>254</ele></trkpt>
+<trkpt lat="24.088560" lon="120.741357"><ele>267</ele></trkpt>
+<trkpt lat="24.089169" lon="120.741318"><ele>285</ele></trkpt>
+<trkpt lat="24.089712" lon="120.741797"><ele>285</ele></trkpt>
+<trkpt lat="24.089815" lon="120.741482"><ele>294</ele></trkpt>
+<trkpt lat="24.090213" lon="120.741400"><ele>314</ele></trkpt>
+<trkpt lat="24.090846" lon="120.741593"><ele>327</ele></trkpt>
+<trkpt lat="24.091375" lon="120.741631"><ele>344</ele></trkpt>
+<trkpt lat="24.091395" lon="120.741634"><ele>345</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

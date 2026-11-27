@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖尾古道鹿空段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1415101214"><text>OpenStreetMap way 1415101214</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.940552" lon="121.805851"><name>登山口（低端）</name></wpt>
+<trk><name>大湖尾古道鹿空段</name>
+<trkseg>
+<trkpt lat="24.940552" lon="121.805851"><ele>423</ele></trkpt>
+<trkpt lat="24.941039" lon="121.805938"><ele>420</ele></trkpt>
+<trkpt lat="24.941428" lon="121.806538"><ele>428</ele></trkpt>
+<trkpt lat="24.941685" lon="121.806517"><ele>431</ele></trkpt>
+<trkpt lat="24.941705" lon="121.805743"><ele>421</ele></trkpt>
+<trkpt lat="24.942053" lon="121.805510"><ele>428</ele></trkpt>
+<trkpt lat="24.942647" lon="121.805324"><ele>445</ele></trkpt>
+<trkpt lat="24.943044" lon="121.804892"><ele>446</ele></trkpt>
+<trkpt lat="24.943378" lon="121.804234"><ele>434</ele></trkpt>
+<trkpt lat="24.943914" lon="121.803714"><ele>435</ele></trkpt>
+<trkpt lat="24.944523" lon="121.803308"><ele>429</ele></trkpt>
+<trkpt lat="24.944790" lon="121.802627"><ele>438</ele></trkpt>
+<trkpt lat="24.944665" lon="121.801895"><ele>423</ele></trkpt>
+<trkpt lat="24.944761" lon="121.801470"><ele>426</ele></trkpt>
+<trkpt lat="24.945383" lon="121.801099"><ele>437</ele></trkpt>
+<trkpt lat="24.946088" lon="121.801071"><ele>446</ele></trkpt>
+<trkpt lat="24.946720" lon="121.801400"><ele>442</ele></trkpt>
+<trkpt lat="24.947291" lon="121.801822"><ele>464</ele></trkpt>
+<trkpt lat="24.947759" lon="121.802174"><ele>484</ele></trkpt>
+<trkpt lat="24.948371" lon="121.802522"><ele>487</ele></trkpt>
+<trkpt lat="24.948829" lon="121.802405"><ele>485</ele></trkpt>
+<trkpt lat="24.949530" lon="121.802580"><ele>502</ele></trkpt>
+<trkpt lat="24.949797" lon="121.802519"><ele>512</ele></trkpt>
+<trkpt lat="24.950096" lon="121.801880"><ele>520</ele></trkpt>
+<trkpt lat="24.950608" lon="121.801342"><ele>506</ele></trkpt>
+<trkpt lat="24.951283" lon="121.801444"><ele>500</ele></trkpt>
+<trkpt lat="24.951977" lon="121.801242"><ele>479</ele></trkpt>
+<trkpt lat="24.952163" lon="121.800688"><ele>463</ele></trkpt>
+<trkpt lat="24.952205" lon="121.800131"><ele>448</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

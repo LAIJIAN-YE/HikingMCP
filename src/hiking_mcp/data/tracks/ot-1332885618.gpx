@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>銅文山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1332885618"><text>OpenStreetMap way 1332885618</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.929484" lon="121.529425"><name>登山口（低端）</name></wpt>
+<trk><name>銅文山步道</name>
+<trkseg>
+<trkpt lat="23.929484" lon="121.529425"><ele>214</ele></trkpt>
+<trkpt lat="23.928865" lon="121.529407"><ele>225</ele></trkpt>
+<trkpt lat="23.928307" lon="121.529803"><ele>241</ele></trkpt>
+<trkpt lat="23.927820" lon="121.530252"><ele>247</ele></trkpt>
+<trkpt lat="23.927159" lon="121.530440"><ele>252</ele></trkpt>
+<trkpt lat="23.926988" lon="121.530662"><ele>244</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

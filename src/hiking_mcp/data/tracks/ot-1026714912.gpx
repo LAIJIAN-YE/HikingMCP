@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>昌榮巷山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026714912"><text>OpenStreetMap way 1026714912</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.993003" lon="120.845413"><name>登山口（低端）</name></wpt>
+<trk><name>昌榮巷山登山路徑</name>
+<trkseg>
+<trkpt lat="23.993003" lon="120.845413"><ele>428</ele></trkpt>
+<trkpt lat="23.993379" lon="120.845854"><ele>431</ele></trkpt>
+<trkpt lat="23.993861" lon="120.846323"><ele>437</ele></trkpt>
+<trkpt lat="23.994347" lon="120.846896"><ele>450</ele></trkpt>
+<trkpt lat="23.994895" lon="120.847338"><ele>449</ele></trkpt>
+<trkpt lat="23.994308" lon="120.847728"><ele>469</ele></trkpt>
+<trkpt lat="23.993673" lon="120.847414"><ele>496</ele></trkpt>
+<trkpt lat="23.993591" lon="120.847689"><ele>496</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

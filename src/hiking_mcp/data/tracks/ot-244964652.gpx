@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>親民步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/244964652"><text>OpenStreetMap way 244964652</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="26.157491" lon="119.941601"><name>登山口（低端）</name></wpt>
+<trk><name>親民步道</name>
+<trkseg>
+<trkpt lat="26.157491" lon="119.941601"><ele>2</ele></trkpt>
+<trkpt lat="26.157483" lon="119.940810"><ele>0</ele></trkpt>
+<trkpt lat="26.157432" lon="119.940015"><ele>8</ele></trkpt>
+<trkpt lat="26.157102" lon="119.939338"><ele>6</ele></trkpt>
+<trkpt lat="26.156419" lon="119.939181"><ele>10</ele></trkpt>
+<trkpt lat="26.155955" lon="119.938680"><ele>6</ele></trkpt>
+<trkpt lat="26.155549" lon="119.938074"><ele>11</ele></trkpt>
+<trkpt lat="26.155060" lon="119.937491"><ele>0</ele></trkpt>
+<trkpt lat="26.154374" lon="119.937400"><ele>0</ele></trkpt>
+<trkpt lat="26.154186" lon="119.936735"><ele>0</ele></trkpt>
+<trkpt lat="26.154165" lon="119.935933"><ele>0</ele></trkpt>
+<trkpt lat="26.154599" lon="119.935559"><ele>0</ele></trkpt>
+<trkpt lat="26.155318" lon="119.935568"><ele>0</ele></trkpt>
+<trkpt lat="26.156038" lon="119.935580"><ele>0</ele></trkpt>
+<trkpt lat="26.156757" lon="119.935596"><ele>0</ele></trkpt>
+<trkpt lat="26.157476" lon="119.935613"><ele>0</ele></trkpt>
+<trkpt lat="26.158193" lon="119.935606"><ele>0</ele></trkpt>
+<trkpt lat="26.158516" lon="119.934966"><ele>0</ele></trkpt>
+<trkpt lat="26.158544" lon="119.934165"><ele>9</ele></trkpt>
+<trkpt lat="26.158553" lon="119.933365"><ele>16</ele></trkpt>
+<trkpt lat="26.158273" lon="119.932636"><ele>16</ele></trkpt>
+<trkpt lat="26.157919" lon="119.931939"><ele>14</ele></trkpt>
+<trkpt lat="26.157885" lon="119.931238"><ele>9</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

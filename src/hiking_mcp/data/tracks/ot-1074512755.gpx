@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樟樹林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1074512755"><text>OpenStreetMap way 1074512755</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.757151" lon="120.670170"><name>登山口（低端）</name></wpt>
+<trk><name>樟樹林步道</name>
+<trkseg>
+<trkpt lat="23.757151" lon="120.670170"><ele>147</ele></trkpt>
+<trkpt lat="23.757025" lon="120.670943"><ele>151</ele></trkpt>
+<trkpt lat="23.756855" lon="120.671705"><ele>154</ele></trkpt>
+<trkpt lat="23.756497" lon="120.672381"><ele>157</ele></trkpt>
+<trkpt lat="23.756013" lon="120.672956"><ele>158</ele></trkpt>
+<trkpt lat="23.755376" lon="120.673320"><ele>162</ele></trkpt>
+<trkpt lat="23.754860" lon="120.673837"><ele>162</ele></trkpt>
+<trkpt lat="23.754672" lon="120.674593"><ele>165</ele></trkpt>
+<trkpt lat="23.754654" lon="120.674881"><ele>166</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>田子山林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12928132"><text>OpenStreetMap relation 12928132</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.699531" lon="120.713317"><name>登山口（低端）</name></wpt>
+<trk><name>田子山林道</name>
+<trkseg>
+<trkpt lat="23.687564" lon="120.715409"><ele>1091</ele></trkpt>
+<trkpt lat="23.687193" lon="120.715933"><ele>1066</ele></trkpt>
+<trkpt lat="23.687121" lon="120.716711"><ele>1057</ele></trkpt>
+<trkpt lat="23.687023" lon="120.717486"><ele>1059</ele></trkpt>
+<trkpt lat="23.687225" lon="120.717841"><ele>1063</ele></trkpt>
+<trkpt lat="23.687674" lon="120.717229"><ele>1056</ele></trkpt>
+<trkpt lat="23.688152" lon="120.716655"><ele>1046</ele></trkpt>
+<trkpt lat="23.688488" lon="120.716027"><ele>1045</ele></trkpt>
+<trkpt lat="23.688218" lon="120.715367"><ele>1060</ele></trkpt>
+<trkpt lat="23.688408" lon="120.714623"><ele>1034</ele></trkpt>
+<trkpt lat="23.688652" lon="120.714819"><ele>1025</ele></trkpt>
+<trkpt lat="23.688780" lon="120.715116"><ele>1020</ele></trkpt>
+<trkpt lat="23.688967" lon="120.715350"><ele>1009</ele></trkpt>
+<trkpt lat="23.689652" lon="120.715108"><ele>995</ele></trkpt>
+<trkpt lat="23.690334" lon="120.714860"><ele>978</ele></trkpt>
+<trkpt lat="23.691026" lon="120.714681"><ele>969</ele></trkpt>
+<trkpt lat="23.691709" lon="120.714484"><ele>961</ele></trkpt>
+<trkpt lat="23.692415" lon="120.714523"><ele>940</ele></trkpt>
+<trkpt lat="23.693119" lon="120.714376"><ele>928</ele></trkpt>
+<trkpt lat="23.693675" lon="120.713902"><ele>929</ele></trkpt>
+<trkpt lat="23.694328" lon="120.713777"><ele>926</ele></trkpt>
+<trkpt lat="23.695023" lon="120.713949"><ele>916</ele></trkpt>
+<trkpt lat="23.695740" lon="120.713937"><ele>911</ele></trkpt>
+<trkpt lat="23.696441" lon="120.714061"><ele>894</ele></trkpt>
+<trkpt lat="23.697140" lon="120.713982"><ele>895</ele></trkpt>
+<trkpt lat="23.697853" lon="120.713899"><ele>877</ele></trkpt>
+<trkpt lat="23.698569" lon="120.713937"><ele>864</ele></trkpt>
+<trkpt lat="23.699246" lon="120.713894"><ele>854</ele></trkpt>
+<trkpt lat="23.699531" lon="120.713317"><ele>842</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

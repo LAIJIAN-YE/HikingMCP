@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水母丁溪溪谷步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16309947"><text>OpenStreetMap relation 16309947</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.410006" lon="121.444944"><name>登山口（低端）</name></wpt>
+<trk><name>水母丁溪溪谷步道</name>
+<trkseg>
+<trkpt lat="23.410006" lon="121.444944"><ele>154</ele></trkpt>
+<trkpt lat="23.410301" lon="121.444237"><ele>153</ele></trkpt>
+<trkpt lat="23.410462" lon="121.443477"><ele>158</ele></trkpt>
+<trkpt lat="23.410763" lon="121.442767"><ele>156</ele></trkpt>
+<trkpt lat="23.410981" lon="121.442032"><ele>166</ele></trkpt>
+<trkpt lat="23.410950" lon="121.441280"><ele>195</ele></trkpt>
+<trkpt lat="23.410724" lon="121.440577"><ele>218</ele></trkpt>
+<trkpt lat="23.410871" lon="121.439817"><ele>210</ele></trkpt>
+<trkpt lat="23.410852" lon="121.439081"><ele>220</ele></trkpt>
+<trkpt lat="23.410861" lon="121.438333"><ele>196</ele></trkpt>
+<trkpt lat="23.410485" lon="121.437687"><ele>220</ele></trkpt>
+<trkpt lat="23.409910" lon="121.437244"><ele>242</ele></trkpt>
+<trkpt lat="23.409513" lon="121.436654"><ele>251</ele></trkpt>
+<trkpt lat="23.409475" lon="121.436165"><ele>230</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

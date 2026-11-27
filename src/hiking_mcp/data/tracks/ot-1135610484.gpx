@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茄苳窩山東稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1135610484"><text>OpenStreetMap way 1135610484</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.753170" lon="121.135635"><name>登山口（低端）</name></wpt>
+<trk><name>茄苳窩山東稜線</name>
+<trkseg>
+<trkpt lat="24.753170" lon="121.135635"><ele>358</ele></trkpt>
+<trkpt lat="24.752624" lon="121.135190"><ele>369</ele></trkpt>
+<trkpt lat="24.752507" lon="121.134488"><ele>376</ele></trkpt>
+<trkpt lat="24.752087" lon="121.133958"><ele>377</ele></trkpt>
+<trkpt lat="24.752036" lon="121.133257"><ele>383</ele></trkpt>
+<trkpt lat="24.751853" lon="121.132996"><ele>380</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

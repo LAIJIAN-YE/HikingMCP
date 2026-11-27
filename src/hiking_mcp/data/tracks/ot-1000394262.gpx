@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>寶山水庫稜線小徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1000394262"><text>OpenStreetMap way 1000394262</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.746914" lon="121.046691"><name>登山口（低端）</name></wpt>
+<trk><name>寶山水庫稜線小徑</name>
+<trkseg>
+<trkpt lat="24.745691" lon="121.051318"><ele>182</ele></trkpt>
+<trkpt lat="24.745621" lon="121.050722"><ele>184</ele></trkpt>
+<trkpt lat="24.745871" lon="121.050161"><ele>198</ele></trkpt>
+<trkpt lat="24.745855" lon="121.049424"><ele>198</ele></trkpt>
+<trkpt lat="24.745615" lon="121.048729"><ele>198</ele></trkpt>
+<trkpt lat="24.745766" lon="121.047991"><ele>202</ele></trkpt>
+<trkpt lat="24.746200" lon="121.047376"><ele>195</ele></trkpt>
+<trkpt lat="24.746846" lon="121.047129"><ele>170</ele></trkpt>
+<trkpt lat="24.746950" lon="121.046723"><ele>164</ele></trkpt>
+<trkpt lat="24.746914" lon="121.046691"><ele>163</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

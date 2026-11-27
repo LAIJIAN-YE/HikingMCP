@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蘭潭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/301047182"><text>OpenStreetMap way 301047182</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.478373" lon="120.491319"><name>登山口（低端）</name></wpt>
+<trk><name>蘭潭步道</name>
+<trkseg>
+<trkpt lat="23.478373" lon="120.491319"><ele>115</ele></trkpt>
+<trkpt lat="23.479032" lon="120.491254"><ele>124</ele></trkpt>
+<trkpt lat="23.479697" lon="120.491402"><ele>140</ele></trkpt>
+<trkpt lat="23.480052" lon="120.490920"><ele>146</ele></trkpt>
+<trkpt lat="23.480118" lon="120.490158"><ele>142</ele></trkpt>
+<trkpt lat="23.480411" lon="120.489998"><ele>144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>加里山山徑(中線)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/623335390"><text>OpenStreetMap way 623335390</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.522131" lon="121.007445"><name>登山口（低端）</name></wpt>
+<trk><name>加里山山徑(中線)</name>
+<trkseg>
+<trkpt lat="24.522131" lon="121.007445"><ele>1645</ele></trkpt>
+<trkpt lat="24.521431" lon="121.007363"><ele>1657</ele></trkpt>
+<trkpt lat="24.520727" lon="121.007419"><ele>1652</ele></trkpt>
+<trkpt lat="24.520076" lon="121.007121"><ele>1668</ele></trkpt>
+<trkpt lat="24.519393" lon="121.006929"><ele>1683</ele></trkpt>
+<trkpt lat="24.518744" lon="121.007066"><ele>1692</ele></trkpt>
+<trkpt lat="24.518205" lon="121.007589"><ele>1714</ele></trkpt>
+<trkpt lat="24.517538" lon="121.007821"><ele>1739</ele></trkpt>
+<trkpt lat="24.516831" lon="121.007785"><ele>1769</ele></trkpt>
+<trkpt lat="24.516192" lon="121.007442"><ele>1793</ele></trkpt>
+<trkpt lat="24.515582" lon="121.007582"><ele>1804</ele></trkpt>
+<trkpt lat="24.515059" lon="121.008050"><ele>1833</ele></trkpt>
+<trkpt lat="24.514666" lon="121.008612"><ele>1883</ele></trkpt>
+<trkpt lat="24.514320" lon="121.009232"><ele>1925</ele></trkpt>
+<trkpt lat="24.514528" lon="121.009989"><ele>1952</ele></trkpt>
+<trkpt lat="24.514667" lon="121.010760"><ele>1978</ele></trkpt>
+<trkpt lat="24.514723" lon="121.011545"><ele>1997</ele></trkpt>
+<trkpt lat="24.514754" lon="121.012297"><ele>2015</ele></trkpt>
+<trkpt lat="24.514910" lon="121.012851"><ele>2022</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

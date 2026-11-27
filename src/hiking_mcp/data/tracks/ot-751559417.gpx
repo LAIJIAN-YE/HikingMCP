@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>車埕步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/751559417"><text>OpenStreetMap way 751559417</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.858377" lon="120.846733"><name>登山口（低端）</name></wpt>
+<trk><name>車埕步道</name>
+<trkseg>
+<trkpt lat="23.858377" lon="120.846733"><ele>1142</ele></trkpt>
+<trkpt lat="23.857888" lon="120.846158"><ele>1134</ele></trkpt>
+<trkpt lat="23.857814" lon="120.845389"><ele>1140</ele></trkpt>
+<trkpt lat="23.857826" lon="120.844603"><ele>1174</ele></trkpt>
+<trkpt lat="23.857583" lon="120.843885"><ele>1217</ele></trkpt>
+<trkpt lat="23.857062" lon="120.843490"><ele>1235</ele></trkpt>
+<trkpt lat="23.856372" lon="120.843348"><ele>1256</ele></trkpt>
+<trkpt lat="23.856165" lon="120.842620"><ele>1275</ele></trkpt>
+<trkpt lat="23.855908" lon="120.841911"><ele>1292</ele></trkpt>
+<trkpt lat="23.856096" lon="120.841165"><ele>1284</ele></trkpt>
+<trkpt lat="23.856276" lon="120.840776"><ele>1288</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

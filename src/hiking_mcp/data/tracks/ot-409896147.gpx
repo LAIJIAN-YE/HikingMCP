@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>壺穴步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409896147"><text>OpenStreetMap way 409896147</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.969800" lon="121.596743"><name>登山口（低端）</name></wpt>
+<trk><name>壺穴步道</name>
+<trkseg>
+<trkpt lat="24.968657" lon="121.597062"><ele>268</ele></trkpt>
+<trkpt lat="24.968071" lon="121.597462"><ele>274</ele></trkpt>
+<trkpt lat="24.967440" lon="121.597756"><ele>282</ele></trkpt>
+<trkpt lat="24.966890" lon="121.597322"><ele>297</ele></trkpt>
+<trkpt lat="24.966309" lon="121.597221"><ele>307</ele></trkpt>
+<trkpt lat="24.965808" lon="121.597297"><ele>327</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.968696" lon="121.597031"><ele>268</ele></trkpt>
+<trkpt lat="24.969248" lon="121.596892"><ele>257</ele></trkpt>
+<trkpt lat="24.969800" lon="121.596743"><ele>257</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

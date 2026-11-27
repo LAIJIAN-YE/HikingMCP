@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>松仔嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/430288743"><text>OpenStreetMap way 430288743</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.062153" lon="121.864695"><name>登山口（低端）</name></wpt>
+<trk><name>松仔嶺古道</name>
+<trkseg>
+<trkpt lat="25.062564" lon="121.856091"><ele>137</ele></trkpt>
+<trkpt lat="25.062740" lon="121.856811"><ele>156</ele></trkpt>
+<trkpt lat="25.062635" lon="121.857567"><ele>165</ele></trkpt>
+<trkpt lat="25.062467" lon="121.858281"><ele>179</ele></trkpt>
+<trkpt lat="25.061974" lon="121.858771"><ele>184</ele></trkpt>
+<trkpt lat="25.061341" lon="121.859034"><ele>201</ele></trkpt>
+<trkpt lat="25.061567" lon="121.859720"><ele>181</ele></trkpt>
+<trkpt lat="25.061600" lon="121.860453"><ele>164</ele></trkpt>
+<trkpt lat="25.061582" lon="121.861013"><ele>153</ele></trkpt>
+<trkpt lat="25.061572" lon="121.861709"><ele>155</ele></trkpt>
+<trkpt lat="25.061355" lon="121.862408"><ele>152</ele></trkpt>
+<trkpt lat="25.061624" lon="121.863060"><ele>153</ele></trkpt>
+<trkpt lat="25.061911" lon="121.863755"><ele>134</ele></trkpt>
+<trkpt lat="25.062027" lon="121.864468"><ele>111</ele></trkpt>
+<trkpt lat="25.062153" lon="121.864695"><ele>111</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

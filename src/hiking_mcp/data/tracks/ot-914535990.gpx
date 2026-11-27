@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>番社森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/914535990"><text>OpenStreetMap way 914535990</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.942309" lon="120.394867"><name>登山口（低端）</name></wpt>
+<trk><name>番社森林步道</name>
+<trkseg>
+<trkpt lat="22.942309" lon="120.394867"><ele>80</ele></trkpt>
+<trkpt lat="22.942900" lon="120.394827"><ele>81</ele></trkpt>
+<trkpt lat="22.943345" lon="120.395319"><ele>86</ele></trkpt>
+<trkpt lat="22.943756" lon="120.395490"><ele>97</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.946407" lon="120.393056"><ele>73</ele></trkpt>
+<trkpt lat="22.946527" lon="120.393796"><ele>87</ele></trkpt>
+<trkpt lat="22.946569" lon="120.394400"><ele>93</ele></trkpt>
+<trkpt lat="22.946031" lon="120.394124"><ele>90</ele></trkpt>
+<trkpt lat="22.946346" lon="120.394683"><ele>93</ele></trkpt>
+<trkpt lat="22.947041" lon="120.394522"><ele>88</ele></trkpt>
+<trkpt lat="22.947633" lon="120.394268"><ele>77</ele></trkpt>
+<trkpt lat="22.947909" lon="120.393547"><ele>69</ele></trkpt>
+<trkpt lat="22.947476" lon="120.393771"><ele>79</ele></trkpt>
+<trkpt lat="22.946899" lon="120.394237"><ele>89</ele></trkpt>
+<trkpt lat="22.946321" lon="120.394702"><ele>93</ele></trkpt>
+<trkpt lat="22.946329" lon="120.395380"><ele>94</ele></trkpt>
+<trkpt lat="22.945867" lon="120.395727"><ele>93</ele></trkpt>
+<trkpt lat="22.945275" lon="120.395516"><ele>79</ele></trkpt>
+<trkpt lat="22.944999" lon="120.394889"><ele>74</ele></trkpt>
+<trkpt lat="22.944530" lon="120.394875"><ele>81</ele></trkpt>
+<trkpt lat="22.944041" lon="120.394982"><ele>85</ele></trkpt>
+<trkpt lat="22.943562" lon="120.394706"><ele>78</ele></trkpt>
+<trkpt lat="22.943222" lon="120.394946"><ele>81</ele></trkpt>
+<trkpt lat="22.942921" lon="120.394344"><ele>72</ele></trkpt>
+<trkpt lat="22.942471" lon="120.394696"><ele>76</ele></trkpt>
+<trkpt lat="22.942295" lon="120.394142"><ele>75</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.946815" lon="120.394278"><ele>90</ele></trkpt>
+<trkpt lat="22.946613" lon="120.394648"><ele>94</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.942874" lon="120.394846"><ele>81</ele></trkpt>
+<trkpt lat="22.943078" lon="120.395075"><ele>83</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.946383" lon="120.395320"><ele>95</ele></trkpt>
+<trkpt lat="22.946573" lon="120.395801"><ele>103</ele></trkpt>
+<trkpt lat="22.946034" lon="120.396122"><ele>100</ele></trkpt>
+<trkpt lat="22.945391" lon="120.395873"><ele>87</ele></trkpt>
+<trkpt lat="22.944727" lon="120.395622"><ele>92</ele></trkpt>
+<trkpt lat="22.944092" lon="120.395558"><ele>100</ele></trkpt>
+<trkpt lat="22.943743" lon="120.395730"><ele>100</ele></trkpt>
+<trkpt lat="22.943483" lon="120.396272"><ele>98</ele></trkpt>
+<trkpt lat="22.942969" lon="120.396539"><ele>100</ele></trkpt>
+<trkpt lat="22.942833" lon="120.396868"><ele>96</ele></trkpt>
+<trkpt lat="22.942694" lon="120.397282"><ele>80</ele></trkpt>
+<trkpt lat="22.942068" lon="120.397249"><ele>74</ele></trkpt>
+<trkpt lat="22.941384" lon="120.397296"><ele>67</ele></trkpt>
+<trkpt lat="22.941139" lon="120.397393"><ele>65</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.944321" lon="120.395636"><ele>98</ele></trkpt>
+<trkpt lat="22.945020" lon="120.395814"><ele>89</ele></trkpt>
+<trkpt lat="22.945677" lon="120.395957"><ele>91</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.942469" lon="120.394689"><ele>76</ele></trkpt>
+<trkpt lat="22.942309" lon="120.394867"><ele>80</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.946018" lon="120.396079"><ele>99</ele></trkpt>
+<trkpt lat="22.946202" lon="120.395548"><ele>95</ele></trkpt>
+<trkpt lat="22.946215" lon="120.395496"><ele>94</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

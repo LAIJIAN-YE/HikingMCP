@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>井步山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/511674087"><text>OpenStreetMap way 511674087</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.738890" lon="120.740724"><name>登山口（低端）</name></wpt>
+<trk><name>井步山古道</name>
+<trkseg>
+<trkpt lat="22.738890" lon="120.740724"><ele>1063</ele></trkpt>
+<trkpt lat="22.739264" lon="120.741337"><ele>1072</ele></trkpt>
+<trkpt lat="22.738583" lon="120.741222"><ele>1100</ele></trkpt>
+<trkpt lat="22.738775" lon="120.741718"><ele>1109</ele></trkpt>
+<trkpt lat="22.738269" lon="120.741485"><ele>1128</ele></trkpt>
+<trkpt lat="22.738019" lon="120.741720"><ele>1149</ele></trkpt>
+<trkpt lat="22.737684" lon="120.741761"><ele>1163</ele></trkpt>
+<trkpt lat="22.737172" lon="120.742084"><ele>1194</ele></trkpt>
+<trkpt lat="22.736659" lon="120.742517"><ele>1233</ele></trkpt>
+<trkpt lat="22.735978" lon="120.742557"><ele>1276</ele></trkpt>
+<trkpt lat="22.736155" lon="120.742772"><ele>1277</ele></trkpt>
+<trkpt lat="22.735820" lon="120.743396"><ele>1289</ele></trkpt>
+<trkpt lat="22.735588" lon="120.743957"><ele>1322</ele></trkpt>
+<trkpt lat="22.735340" lon="120.744397"><ele>1347</ele></trkpt>
+<trkpt lat="22.735051" lon="120.744957"><ele>1374</ele></trkpt>
+<trkpt lat="22.734488" lon="120.745295"><ele>1403</ele></trkpt>
+<trkpt lat="22.734245" lon="120.745954"><ele>1437</ele></trkpt>
+<trkpt lat="22.733704" lon="120.746244"><ele>1467</ele></trkpt>
+<trkpt lat="22.733311" lon="120.746882"><ele>1497</ele></trkpt>
+<trkpt lat="22.732794" lon="120.747350"><ele>1533</ele></trkpt>
+<trkpt lat="22.732274" lon="120.747732"><ele>1572</ele></trkpt>
+<trkpt lat="22.732290" lon="120.748058"><ele>1588</ele></trkpt>
+<trkpt lat="22.731646" lon="120.748238"><ele>1589</ele></trkpt>
+<trkpt lat="22.730975" lon="120.748367"><ele>1606</ele></trkpt>
+<trkpt lat="22.730350" lon="120.748067"><ele>1630</ele></trkpt>
+<trkpt lat="22.729695" lon="120.747784"><ele>1659</ele></trkpt>
+<trkpt lat="22.729087" lon="120.747462"><ele>1693</ele></trkpt>
+<trkpt lat="22.728516" lon="120.747192"><ele>1713</ele></trkpt>
+<trkpt lat="22.727970" lon="120.746819"><ele>1743</ele></trkpt>
+<trkpt lat="22.727375" lon="120.746438"><ele>1781</ele></trkpt>
+<trkpt lat="22.726769" lon="120.746152"><ele>1814</ele></trkpt>
+<trkpt lat="22.726205" lon="120.745740"><ele>1836</ele></trkpt>
+<trkpt lat="22.725615" lon="120.745320"><ele>1863</ele></trkpt>
+<trkpt lat="22.725175" lon="120.744766"><ele>1874</ele></trkpt>
+<trkpt lat="22.724759" lon="120.744190"><ele>1879</ele></trkpt>
+<trkpt lat="22.724181" lon="120.743853"><ele>1905</ele></trkpt>
+<trkpt lat="22.723657" lon="120.743429"><ele>1916</ele></trkpt>
+<trkpt lat="22.723208" lon="120.742855"><ele>1933</ele></trkpt>
+<trkpt lat="22.722849" lon="120.742217"><ele>1958</ele></trkpt>
+<trkpt lat="22.722322" lon="120.741710"><ele>1988</ele></trkpt>
+<trkpt lat="22.721905" lon="120.741286"><ele>2006</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

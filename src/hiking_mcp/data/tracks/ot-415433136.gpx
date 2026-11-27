@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>猴探井登山步道(星夜天空入)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/415433136"><text>OpenStreetMap way 415433136</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.911894" lon="120.621545"><name>登山口（低端）</name></wpt>
+<trk><name>猴探井登山步道(星夜天空入)</name>
+<trkseg>
+<trkpt lat="23.911894" lon="120.621545"><ele>188</ele></trkpt>
+<trkpt lat="23.911828" lon="120.622214"><ele>206</ele></trkpt>
+<trkpt lat="23.911149" lon="120.622438"><ele>213</ele></trkpt>
+<trkpt lat="23.910542" lon="120.622176"><ele>212</ele></trkpt>
+<trkpt lat="23.909903" lon="120.622024"><ele>210</ele></trkpt>
+<trkpt lat="23.909823" lon="120.622324"><ele>225</ele></trkpt>
+<trkpt lat="23.909774" lon="120.622530"><ele>233</ele></trkpt>
+<trkpt lat="23.910109" lon="120.622973"><ele>251</ele></trkpt>
+<trkpt lat="23.909945" lon="120.623066"><ele>253</ele></trkpt>
+<trkpt lat="23.910238" lon="120.623719"><ele>271</ele></trkpt>
+<trkpt lat="23.910055" lon="120.623849"><ele>276</ele></trkpt>
+<trkpt lat="23.910045" lon="120.624235"><ele>290</ele></trkpt>
+<trkpt lat="23.910037" lon="120.624654"><ele>296</ele></trkpt>
+<trkpt lat="23.910340" lon="120.625367"><ele>315</ele></trkpt>
+<trkpt lat="23.910384" lon="120.626148"><ele>332</ele></trkpt>
+<trkpt lat="23.910607" lon="120.626895"><ele>343</ele></trkpt>
+<trkpt lat="23.910643" lon="120.627655"><ele>346</ele></trkpt>
+<trkpt lat="23.910796" lon="120.628408"><ele>360</ele></trkpt>
+<trkpt lat="23.910774" lon="120.629181"><ele>386</ele></trkpt>
+<trkpt lat="23.910816" lon="120.629397"><ele>391</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>毋忘在莒步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13178184"><text>OpenStreetMap relation 13178184</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.087626" lon="121.528485"><name>登山口（低端）</name></wpt>
+<trk><name>毋忘在莒步道</name>
+<trkseg>
+<trkpt lat="25.087626" lon="121.528485"><ele>23</ele></trkpt>
+<trkpt lat="25.087730" lon="121.527722"><ele>13</ele></trkpt>
+<trkpt lat="25.087733" lon="121.527112"><ele>12</ele></trkpt>
+<trkpt lat="25.087642" lon="121.527900"><ele>16</ele></trkpt>
+<trkpt lat="25.087512" lon="121.528672"><ele>26</ele></trkpt>
+<trkpt lat="25.086987" lon="121.529130"><ele>46</ele></trkpt>
+<trkpt lat="25.086779" lon="121.529795"><ele>66</ele></trkpt>
+<trkpt lat="25.086396" lon="121.530439"><ele>88</ele></trkpt>
+<trkpt lat="25.085741" lon="121.530480"><ele>106</ele></trkpt>
+<trkpt lat="25.085257" lon="121.529973"><ele>119</ele></trkpt>
+<trkpt lat="25.084800" lon="121.529366"><ele>138</ele></trkpt>
+<trkpt lat="25.084433" lon="121.529000"><ele>148</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

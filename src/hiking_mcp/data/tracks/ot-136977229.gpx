@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>虎山自然步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/136977229"><text>OpenStreetMap way 136977229</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.036356" lon="121.587463"><name>登山口（低端）</name></wpt>
+<trk><name>虎山自然步道</name>
+<trkseg>
+<trkpt lat="25.036356" lon="121.587463"><ele>35</ele></trkpt>
+<trkpt lat="25.035980" lon="121.587985"><ele>41</ele></trkpt>
+<trkpt lat="25.035333" lon="121.588328"><ele>52</ele></trkpt>
+<trkpt lat="25.034717" lon="121.588730"><ele>71</ele></trkpt>
+<trkpt lat="25.034221" lon="121.589276"><ele>82</ele></trkpt>
+<trkpt lat="25.033776" lon="121.589854"><ele>86</ele></trkpt>
+<trkpt lat="25.033237" lon="121.590369"><ele>97</ele></trkpt>
+<trkpt lat="25.032636" lon="121.590734"><ele>112</ele></trkpt>
+<trkpt lat="25.031987" lon="121.590906"><ele>143</ele></trkpt>
+<trkpt lat="25.031604" lon="121.590279"><ele>135</ele></trkpt>
+<trkpt lat="25.031201" lon="121.589713"><ele>141</ele></trkpt>
+<trkpt lat="25.030927" lon="121.589016"><ele>142</ele></trkpt>
+<trkpt lat="25.030713" lon="121.588300"><ele>144</ele></trkpt>
+<trkpt lat="25.030684" lon="121.587551"><ele>139</ele></trkpt>
+<trkpt lat="25.031014" lon="121.586867"><ele>133</ele></trkpt>
+<trkpt lat="25.031031" lon="121.586852"><ele>133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

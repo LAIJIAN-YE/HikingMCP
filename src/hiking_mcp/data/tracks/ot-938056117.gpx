@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>山坑庄上步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/938056117"><text>OpenStreetMap way 938056117</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.549357" lon="120.499810"><name>登山口（低端）</name></wpt>
+<trk><name>山坑庄上步道</name>
+<trkseg>
+<trkpt lat="23.550875" lon="120.499746"><ele>165</ele></trkpt>
+<trkpt lat="23.550808" lon="120.500376"><ele>163</ele></trkpt>
+<trkpt lat="23.550320" lon="120.500027"><ele>166</ele></trkpt>
+<trkpt lat="23.549621" lon="120.499928"><ele>162</ele></trkpt>
+<trkpt lat="23.549315" lon="120.499769"><ele>161</ele></trkpt>
+<trkpt lat="23.549357" lon="120.499810"><ele>161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

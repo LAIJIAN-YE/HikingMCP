@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麥巴來登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15693814"><text>OpenStreetMap relation 15693814</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.612207" lon="121.158868"><name>登山口（低端）</name></wpt>
+<trk><name>麥巴來登山路線</name>
+<trkseg>
+<trkpt lat="24.612207" lon="121.158868"><ele>1106</ele></trkpt>
+<trkpt lat="24.611931" lon="121.159539"><ele>1133</ele></trkpt>
+<trkpt lat="24.611398" lon="121.160064"><ele>1172</ele></trkpt>
+<trkpt lat="24.610761" lon="121.160417"><ele>1215</ele></trkpt>
+<trkpt lat="24.610085" lon="121.160555"><ele>1265</ele></trkpt>
+<trkpt lat="24.609516" lon="121.161018"><ele>1293</ele></trkpt>
+<trkpt lat="24.609235" lon="121.161672"><ele>1335</ele></trkpt>
+<trkpt lat="24.609081" lon="121.162408"><ele>1354</ele></trkpt>
+<trkpt lat="24.608674" lon="121.163052"><ele>1376</ele></trkpt>
+<trkpt lat="24.608325" lon="121.163741"><ele>1411</ele></trkpt>
+<trkpt lat="24.608219" lon="121.164421"><ele>1436</ele></trkpt>
+<trkpt lat="24.608315" lon="121.165044"><ele>1446</ele></trkpt>
+<trkpt lat="24.608073" lon="121.165788"><ele>1462</ele></trkpt>
+<trkpt lat="24.607976" lon="121.166289"><ele>1460</ele></trkpt>
+<trkpt lat="24.607343" lon="121.166650"><ele>1483</ele></trkpt>
+<trkpt lat="24.606643" lon="121.166738"><ele>1509</ele></trkpt>
+<trkpt lat="24.606358" lon="121.167388"><ele>1515</ele></trkpt>
+<trkpt lat="24.606011" lon="121.168068"><ele>1517</ele></trkpt>
+<trkpt lat="24.605700" lon="121.168778"><ele>1519</ele></trkpt>
+<trkpt lat="24.605226" lon="121.169355"><ele>1538</ele></trkpt>
+<trkpt lat="24.604649" lon="121.169790"><ele>1557</ele></trkpt>
+<trkpt lat="24.604145" lon="121.170348"><ele>1568</ele></trkpt>
+<trkpt lat="24.603961" lon="121.171101"><ele>1560</ele></trkpt>
+<trkpt lat="24.604054" lon="121.171876"><ele>1571</ele></trkpt>
+<trkpt lat="24.604085" lon="121.172659"><ele>1572</ele></trkpt>
+<trkpt lat="24.604058" lon="121.173425"><ele>1577</ele></trkpt>
+<trkpt lat="24.603734" lon="121.174082"><ele>1582</ele></trkpt>
+<trkpt lat="24.603825" lon="121.174815"><ele>1598</ele></trkpt>
+<trkpt lat="24.603502" lon="121.175521"><ele>1623</ele></trkpt>
+<trkpt lat="24.602996" lon="121.176034"><ele>1673</ele></trkpt>
+<trkpt lat="24.602911" lon="121.176795"><ele>1695</ele></trkpt>
+<trkpt lat="24.602543" lon="121.177474"><ele>1715</ele></trkpt>
+<trkpt lat="24.601961" lon="121.177815"><ele>1731</ele></trkpt>
+<trkpt lat="24.601453" lon="121.178335"><ele>1735</ele></trkpt>
+<trkpt lat="24.600812" lon="121.178618"><ele>1743</ele></trkpt>
+<trkpt lat="24.600123" lon="121.178779"><ele>1789</ele></trkpt>
+<trkpt lat="24.599591" lon="121.179163"><ele>1828</ele></trkpt>
+<trkpt lat="24.598967" lon="121.179492"><ele>1878</ele></trkpt>
+<trkpt lat="24.598403" lon="121.179954"><ele>1912</ele></trkpt>
+<trkpt lat="24.597925" lon="121.180459"><ele>1944</ele></trkpt>
+<trkpt lat="24.597724" lon="121.181206"><ele>1957</ele></trkpt>
+<trkpt lat="24.597258" lon="121.181786"><ele>1983</ele></trkpt>
+<trkpt lat="24.596612" lon="121.181870"><ele>2012</ele></trkpt>
+<trkpt lat="24.595941" lon="121.181683"><ele>2029</ele></trkpt>
+<trkpt lat="24.595290" lon="121.181438"><ele>2049</ele></trkpt>
+<trkpt lat="24.594604" lon="121.181459"><ele>2064</ele></trkpt>
+<trkpt lat="24.593990" lon="121.181250"><ele>2076</ele></trkpt>
+<trkpt lat="24.593436" lon="121.180779"><ele>2093</ele></trkpt>
+<trkpt lat="24.592721" lon="121.180726"><ele>2109</ele></trkpt>
+<trkpt lat="24.592077" lon="121.180548"><ele>2109</ele></trkpt>
+<trkpt lat="24.591575" lon="121.180047"><ele>2094</ele></trkpt>
+<trkpt lat="24.591053" lon="121.179530"><ele>2096</ele></trkpt>
+<trkpt lat="24.590774" lon="121.178883"><ele>2104</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

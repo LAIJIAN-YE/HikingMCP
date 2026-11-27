@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>康樂山親山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7411350"><text>OpenStreetMap relation 7411350</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.077548" lon="121.607118"><name>登山口（低端）</name></wpt>
+<trk><name>康樂山親山步道</name>
+<trkseg>
+<trkpt lat="25.077548" lon="121.607118"><ele>27</ele></trkpt>
+<trkpt lat="25.077702" lon="121.607846"><ele>52</ele></trkpt>
+<trkpt lat="25.078179" lon="121.608389"><ele>69</ele></trkpt>
+<trkpt lat="25.078810" lon="121.608662"><ele>77</ele></trkpt>
+<trkpt lat="25.079104" lon="121.609319"><ele>89</ele></trkpt>
+<trkpt lat="25.079540" lon="121.609842"><ele>102</ele></trkpt>
+<trkpt lat="25.080028" lon="121.610393"><ele>95</ele></trkpt>
+<trkpt lat="25.080617" lon="121.610823"><ele>95</ele></trkpt>
+<trkpt lat="25.081191" lon="121.611299"><ele>114</ele></trkpt>
+<trkpt lat="25.081633" lon="121.611588"><ele>105</ele></trkpt>
+<trkpt lat="25.082312" lon="121.611404"><ele>91</ele></trkpt>
+<trkpt lat="25.082991" lon="121.611281"><ele>86</ele></trkpt>
+<trkpt lat="25.083666" lon="121.611370"><ele>77</ele></trkpt>
+<trkpt lat="25.084260" lon="121.611670"><ele>76</ele></trkpt>
+<trkpt lat="25.084728" lon="121.612228"><ele>79</ele></trkpt>
+<trkpt lat="25.085063" lon="121.612843"><ele>79</ele></trkpt>
+<trkpt lat="25.085095" lon="121.613543"><ele>66</ele></trkpt>
+<trkpt lat="25.085324" lon="121.613674"><ele>55</ele></trkpt>
+<trkpt lat="25.085794" lon="121.613606"><ele>51</ele></trkpt>
+<trkpt lat="25.085870" lon="121.613566"><ele>52</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.081326" lon="121.611690"><ele>114</ele></trkpt>
+<trkpt lat="25.080997" lon="121.612367"><ele>110</ele></trkpt>
+<trkpt lat="25.080617" lon="121.612966"><ele>116</ele></trkpt>
+<trkpt lat="25.080236" lon="121.613571"><ele>114</ele></trkpt>
+<trkpt lat="25.079956" lon="121.614263"><ele>105</ele></trkpt>
+<trkpt lat="25.079588" lon="121.614911"><ele>92</ele></trkpt>
+<trkpt lat="25.079078" lon="121.615456"><ele>67</ele></trkpt>
+<trkpt lat="25.078583" lon="121.615829"><ele>48</ele></trkpt>
+<trkpt lat="25.078130" lon="121.615490"><ele>33</ele></trkpt>
+<trkpt lat="25.078117" lon="121.615494"><ele>33</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.083503" lon="121.611320"><ele>79</ele></trkpt>
+<trkpt lat="25.083146" lon="121.611296"><ele>85</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

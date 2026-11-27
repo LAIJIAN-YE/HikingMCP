@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小關山神池步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1057180923"><text>OpenStreetMap way 1057180923</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.159576" lon="120.847684"><name>登山口（低端）</name></wpt>
+<trk><name>小關山神池步道</name>
+<trkseg>
+<trkpt lat="23.159576" lon="120.847684"><ele>2299</ele></trkpt>
+<trkpt lat="23.159178" lon="120.847864"><ele>2273</ele></trkpt>
+<trkpt lat="23.159575" lon="120.848067"><ele>2292</ele></trkpt>
+<trkpt lat="23.160112" lon="120.848121"><ele>2326</ele></trkpt>
+<trkpt lat="23.160675" lon="120.848045"><ele>2364</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>隘勇古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/680569213"><text>OpenStreetMap way 680569213</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.323715" lon="120.756527"><name>登山口（低端）</name></wpt>
+<trk><name>隘勇古道</name>
+<trkseg>
+<trkpt lat="24.320630" lon="120.750377"><ele>349</ele></trkpt>
+<trkpt lat="24.321029" lon="120.750511"><ele>331</ele></trkpt>
+<trkpt lat="24.321484" lon="120.750713"><ele>298</ele></trkpt>
+<trkpt lat="24.321831" lon="120.751352"><ele>290</ele></trkpt>
+<trkpt lat="24.322313" lon="120.751840"><ele>279</ele></trkpt>
+<trkpt lat="24.322571" lon="120.752553"><ele>282</ele></trkpt>
+<trkpt lat="24.322963" lon="120.753197"><ele>280</ele></trkpt>
+<trkpt lat="24.323279" lon="120.753831"><ele>272</ele></trkpt>
+<trkpt lat="24.323800" lon="120.754366"><ele>254</ele></trkpt>
+<trkpt lat="24.324141" lon="120.755044"><ele>252</ele></trkpt>
+<trkpt lat="24.323760" lon="120.755624"><ele>266</ele></trkpt>
+<trkpt lat="24.323618" lon="120.756295"><ele>260</ele></trkpt>
+<trkpt lat="24.323715" lon="120.756527"><ele>255</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

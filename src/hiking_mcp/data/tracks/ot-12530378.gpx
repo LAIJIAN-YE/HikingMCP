@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>霽月步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12530378"><text>OpenStreetMap relation 12530378</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.854267" lon="121.105662"><name>登山口（低端）</name></wpt>
+<trk><name>霽月步道</name>
+<trkseg>
+<trkpt lat="24.861928" lon="121.105712"><ele>190</ele></trkpt>
+<trkpt lat="24.861438" lon="121.105912"><ele>205</ele></trkpt>
+<trkpt lat="24.860947" lon="121.106491"><ele>213</ele></trkpt>
+<trkpt lat="24.860393" lon="121.106987"><ele>206</ele></trkpt>
+<trkpt lat="24.860152" lon="121.107572"><ele>212</ele></trkpt>
+<trkpt lat="24.859471" lon="121.107752"><ele>219</ele></trkpt>
+<trkpt lat="24.858799" lon="121.107480"><ele>206</ele></trkpt>
+<trkpt lat="24.858088" lon="121.107602"><ele>191</ele></trkpt>
+<trkpt lat="24.857380" lon="121.107576"><ele>193</ele></trkpt>
+<trkpt lat="24.856716" lon="121.107293"><ele>189</ele></trkpt>
+<trkpt lat="24.856039" lon="121.107079"><ele>178</ele></trkpt>
+<trkpt lat="24.855430" lon="121.106855"><ele>175</ele></trkpt>
+<trkpt lat="24.854975" lon="121.106346"><ele>160</ele></trkpt>
+<trkpt lat="24.854428" lon="121.105872"><ele>132</ele></trkpt>
+<trkpt lat="24.854267" lon="121.105662"><ele>129</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>川文山環走路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14168010"><text>OpenStreetMap relation 14168010</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.177035" lon="120.323262"><name>登山口（低端）</name></wpt>
+<trk><name>川文山環走路線</name>
+<trkseg>
+<trkpt lat="23.177035" lon="120.323262"><ele>33</ele></trkpt>
+<trkpt lat="23.177488" lon="120.323040"><ele>31</ele></trkpt>
+<trkpt lat="23.178099" lon="120.323420"><ele>38</ele></trkpt>
+<trkpt lat="23.178164" lon="120.324194"><ele>34</ele></trkpt>
+<trkpt lat="23.178413" lon="120.324241"><ele>34</ele></trkpt>
+<trkpt lat="23.178954" lon="120.323993"><ele>33</ele></trkpt>
+<trkpt lat="23.179434" lon="120.324563"><ele>30</ele></trkpt>
+<trkpt lat="23.180100" lon="120.324594"><ele>26</ele></trkpt>
+<trkpt lat="23.180273" lon="120.324756"><ele>25</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.180646" lon="120.328823"><ele>34</ele></trkpt>
+<trkpt lat="23.180043" lon="120.328830"><ele>30</ele></trkpt>
+<trkpt lat="23.180021" lon="120.329000"><ele>30</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.180036" lon="120.322990"><ele>33</ele></trkpt>
+<trkpt lat="23.180424" lon="120.322613"><ele>36</ele></trkpt>
+<trkpt lat="23.180609" lon="120.323343"><ele>31</ele></trkpt>
+<trkpt lat="23.180333" lon="120.323899"><ele>32</ele></trkpt>
+<trkpt lat="23.179738" lon="120.324100"><ele>32</ele></trkpt>
+<trkpt lat="23.179535" lon="120.323414"><ele>38</ele></trkpt>
+<trkpt lat="23.180030" lon="120.322991"><ele>33</ele></trkpt>
+<trkpt lat="23.179319" lon="120.323113"><ele>38</ele></trkpt>
+<trkpt lat="23.178605" lon="120.323041"><ele>39</ele></trkpt>
+<trkpt lat="23.177886" lon="120.323019"><ele>33</ele></trkpt>
+<trkpt lat="23.177167" lon="120.322995"><ele>32</ele></trkpt>
+<trkpt lat="23.176528" lon="120.322667"><ele>29</ele></trkpt>
+<trkpt lat="23.176869" lon="120.322250"><ele>30</ele></trkpt>
+<trkpt lat="23.177480" lon="120.322491"><ele>25</ele></trkpt>
+<trkpt lat="23.177720" lon="120.323129"><ele>33</ele></trkpt>
+<trkpt lat="23.178433" lon="120.323037"><ele>38</ele></trkpt>
+<trkpt lat="23.178441" lon="120.323037"><ele>38</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

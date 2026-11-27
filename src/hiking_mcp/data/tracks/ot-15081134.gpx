@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鈺鼎步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15081134"><text>OpenStreetMap relation 15081134</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.082848" lon="120.509446"><name>登山口（低端）</name></wpt>
+<trk><name>鈺鼎步道</name>
+<trkseg>
+<trkpt lat="23.082848" lon="120.509446"><ele>164</ele></trkpt>
+<trkpt lat="23.083545" lon="120.509394"><ele>172</ele></trkpt>
+<trkpt lat="23.084182" lon="120.509631"><ele>178</ele></trkpt>
+<trkpt lat="23.084780" lon="120.509836"><ele>179</ele></trkpt>
+<trkpt lat="23.085106" lon="120.510493"><ele>195</ele></trkpt>
+<trkpt lat="23.085713" lon="120.510626"><ele>201</ele></trkpt>
+<trkpt lat="23.086277" lon="120.510848"><ele>202</ele></trkpt>
+<trkpt lat="23.086759" lon="120.510710"><ele>201</ele></trkpt>
+<trkpt lat="23.087274" lon="120.510996"><ele>204</ele></trkpt>
+<trkpt lat="23.087818" lon="120.511128"><ele>208</ele></trkpt>
+<trkpt lat="23.088342" lon="120.511502"><ele>215</ele></trkpt>
+<trkpt lat="23.088875" lon="120.512001"><ele>234</ele></trkpt>
+<trkpt lat="23.089558" lon="120.511926"><ele>259</ele></trkpt>
+<trkpt lat="23.089812" lon="120.512062"><ele>268</ele></trkpt>
+<trkpt lat="23.090272" lon="120.512018"><ele>281</ele></trkpt>
+<trkpt lat="23.090875" lon="120.511810"><ele>306</ele></trkpt>
+<trkpt lat="23.091498" lon="120.511623"><ele>325</ele></trkpt>
+<trkpt lat="23.092100" lon="120.511962"><ele>329</ele></trkpt>
+<trkpt lat="23.092722" lon="120.512292"><ele>336</ele></trkpt>
+<trkpt lat="23.093322" lon="120.512664"><ele>340</ele></trkpt>
+<trkpt lat="23.093904" lon="120.513040"><ele>350</ele></trkpt>
+<trkpt lat="23.094433" lon="120.513535"><ele>350</ele></trkpt>
+<trkpt lat="23.094946" lon="120.514036"><ele>352</ele></trkpt>
+<trkpt lat="23.095141" lon="120.514568"><ele>375</ele></trkpt>
+<trkpt lat="23.095102" lon="120.515296"><ele>408</ele></trkpt>
+<trkpt lat="23.095101" lon="120.515345"><ele>410</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

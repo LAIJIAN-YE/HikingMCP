@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>幽靜步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/528009839"><text>OpenStreetMap way 528009839</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.670491" lon="120.794158"><name>登山口（低端）</name></wpt>
+<trk><name>幽靜步道</name>
+<trkseg>
+<trkpt lat="23.670491" lon="120.794158"><ele>1180</ele></trkpt>
+<trkpt lat="23.669828" lon="120.793866"><ele>1194</ele></trkpt>
+<trkpt lat="23.669168" lon="120.793568"><ele>1203</ele></trkpt>
+<trkpt lat="23.668557" lon="120.793242"><ele>1214</ele></trkpt>
+<trkpt lat="23.667863" lon="120.793165"><ele>1223</ele></trkpt>
+<trkpt lat="23.667335" lon="120.792689"><ele>1238</ele></trkpt>
+<trkpt lat="23.667050" lon="120.792651"><ele>1238</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

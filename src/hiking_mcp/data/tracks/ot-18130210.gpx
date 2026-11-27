@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>狗殷勤古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18130210"><text>OpenStreetMap relation 18130210</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.103396" lon="121.551887"><name>登山口（低端）</name></wpt>
+<trk><name>狗殷勤古道</name>
+<trkseg>
+<trkpt lat="25.103396" lon="121.551887"><ele>48</ele></trkpt>
+<trkpt lat="25.104038" lon="121.551690"><ele>78</ele></trkpt>
+<trkpt lat="25.104647" lon="121.551455"><ele>110</ele></trkpt>
+<trkpt lat="25.104954" lon="121.551701"><ele>126</ele></trkpt>
+<trkpt lat="25.105491" lon="121.552203"><ele>151</ele></trkpt>
+<trkpt lat="25.106040" lon="121.552692"><ele>178</ele></trkpt>
+<trkpt lat="25.106464" lon="121.552831"><ele>194</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

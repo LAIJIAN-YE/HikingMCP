@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>前山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14358020"><text>OpenStreetMap relation 14358020</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.256669" lon="119.512859"><name>登山口（低端）</name></wpt>
+<trk><name>前山步道</name>
+<trkseg>
+<trkpt lat="23.256669" lon="119.512859"><ele>10</ele></trkpt>
+<trkpt lat="23.257082" lon="119.513361"><ele>19</ele></trkpt>
+<trkpt lat="23.257247" lon="119.513807"><ele>34</ele></trkpt>
+<trkpt lat="23.257642" lon="119.514342"><ele>49</ele></trkpt>
+<trkpt lat="23.258000" lon="119.515001"><ele>62</ele></trkpt>
+<trkpt lat="23.258391" lon="119.515599"><ele>54</ele></trkpt>
+<trkpt lat="23.258934" lon="119.516051"><ele>47</ele></trkpt>
+<trkpt lat="23.259340" lon="119.516550"><ele>42</ele></trkpt>
+<trkpt lat="23.260001" lon="119.516849"><ele>46</ele></trkpt>
+<trkpt lat="23.260231" lon="119.517452"><ele>39</ele></trkpt>
+<trkpt lat="23.260853" lon="119.517821"><ele>31</ele></trkpt>
+<trkpt lat="23.261184" lon="119.517726"><ele>26</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

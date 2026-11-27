@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石觀音山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14560732"><text>OpenStreetMap relation 14560732</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.542929" lon="120.890943"><name>登山口（低端）</name></wpt>
+<trk><name>石觀音山路徑</name>
+<trkseg>
+<trkpt lat="24.542929" lon="120.890943"><ele>414</ele></trkpt>
+<trkpt lat="24.543175" lon="120.890339"><ele>382</ele></trkpt>
+<trkpt lat="24.543727" lon="120.890089"><ele>369</ele></trkpt>
+<trkpt lat="24.543679" lon="120.889596"><ele>379</ele></trkpt>
+<trkpt lat="24.543812" lon="120.889117"><ele>414</ele></trkpt>
+<trkpt lat="24.544341" lon="120.888653"><ele>430</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大鼓亭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14191202"><text>OpenStreetMap relation 14191202</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.791256" lon="121.209358"><name>登山口（低端）</name></wpt>
+<trk><name>大鼓亭步道</name>
+<trkseg>
+<trkpt lat="24.790986" lon="121.211493"><ele>324</ele></trkpt>
+<trkpt lat="24.790866" lon="121.211001"><ele>309</ele></trkpt>
+<trkpt lat="24.791276" lon="121.210421"><ele>306</ele></trkpt>
+<trkpt lat="24.790898" lon="121.209836"><ele>274</ele></trkpt>
+<trkpt lat="24.791256" lon="121.209358"><ele>272</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

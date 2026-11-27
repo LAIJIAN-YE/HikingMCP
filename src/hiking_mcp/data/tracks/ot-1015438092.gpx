@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>櫻花步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1015438092"><text>OpenStreetMap way 1015438092</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.918433" lon="121.145890"><name>登山口（低端）</name></wpt>
+<trk><name>櫻花步道</name>
+<trkseg>
+<trkpt lat="24.916891" lon="121.147856"><ele>144</ele></trkpt>
+<trkpt lat="24.917567" lon="121.147893"><ele>145</ele></trkpt>
+<trkpt lat="24.918234" lon="121.147639"><ele>147</ele></trkpt>
+<trkpt lat="24.918542" lon="121.146951"><ele>148</ele></trkpt>
+<trkpt lat="24.918447" lon="121.146169"><ele>143</ele></trkpt>
+<trkpt lat="24.918433" lon="121.145890"><ele>143</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

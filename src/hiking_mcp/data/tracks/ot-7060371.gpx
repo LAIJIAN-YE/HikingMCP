@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>白鷺鷥山親山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7060371"><text>OpenStreetMap relation 7060371</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.078289" lon="121.606419"><name>登山口（低端）</name></wpt>
+<trk><name>白鷺鷥山親山步道</name>
+<trkseg>
+<trkpt lat="25.078289" lon="121.606419"><ele>30</ele></trkpt>
+<trkpt lat="25.078757" lon="121.605951"><ele>34</ele></trkpt>
+<trkpt lat="25.079236" lon="121.605631"><ele>39</ele></trkpt>
+<trkpt lat="25.078895" lon="121.605539"><ele>51</ele></trkpt>
+<trkpt lat="25.079093" lon="121.605288"><ele>55</ele></trkpt>
+<trkpt lat="25.079021" lon="121.605127"><ele>62</ele></trkpt>
+<trkpt lat="25.078896" lon="121.604866"><ele>75</ele></trkpt>
+<trkpt lat="25.078926" lon="121.604641"><ele>85</ele></trkpt>
+<trkpt lat="25.078731" lon="121.604524"><ele>103</ele></trkpt>
+<trkpt lat="25.078752" lon="121.604368"><ele>105</ele></trkpt>
+<trkpt lat="25.078619" lon="121.604199"><ele>117</ele></trkpt>
+<trkpt lat="25.078461" lon="121.604296"><ele>123</ele></trkpt>
+<trkpt lat="25.078138" lon="121.604436"><ele>126</ele></trkpt>
+<trkpt lat="25.077855" lon="121.603958"><ele>120</ele></trkpt>
+<trkpt lat="25.077653" lon="121.603653"><ele>109</ele></trkpt>
+<trkpt lat="25.077498" lon="121.603895"><ele>114</ele></trkpt>
+<trkpt lat="25.077109" lon="121.603429"><ele>91</ele></trkpt>
+<trkpt lat="25.076777" lon="121.603506"><ele>79</ele></trkpt>
+<trkpt lat="25.076824" lon="121.603007"><ele>66</ele></trkpt>
+<trkpt lat="25.076131" lon="121.602926"><ele>57</ele></trkpt>
+<trkpt lat="25.076376" lon="121.602593"><ele>47</ele></trkpt>
+<trkpt lat="25.075716" lon="121.602527"><ele>46</ele></trkpt>
+<trkpt lat="25.075359" lon="121.601962"><ele>39</ele></trkpt>
+<trkpt lat="25.075344" lon="121.601781"><ele>38</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

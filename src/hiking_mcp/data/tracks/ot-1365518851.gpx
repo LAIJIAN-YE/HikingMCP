@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蓬萊山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1365518851"><text>OpenStreetMap way 1365518851</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.543106" lon="120.980743"><name>登山口（低端）</name></wpt>
+<trk><name>蓬萊山登山路線</name>
+<trkseg>
+<trkpt lat="24.543106" lon="120.980743"><ele>651</ele></trkpt>
+<trkpt lat="24.543614" lon="120.981243"><ele>667</ele></trkpt>
+<trkpt lat="24.544047" lon="120.981807"><ele>685</ele></trkpt>
+<trkpt lat="24.544256" lon="120.982520"><ele>708</ele></trkpt>
+<trkpt lat="24.544514" lon="120.983235"><ele>736</ele></trkpt>
+<trkpt lat="24.544819" lon="120.983943"><ele>777</ele></trkpt>
+<trkpt lat="24.544569" lon="120.984652"><ele>801</ele></trkpt>
+<trkpt lat="24.544261" lon="120.985345"><ele>836</ele></trkpt>
+<trkpt lat="24.543970" lon="120.986060"><ele>871</ele></trkpt>
+<trkpt lat="24.543623" lon="120.986687"><ele>890</ele></trkpt>
+<trkpt lat="24.543724" lon="120.987331"><ele>888</ele></trkpt>
+<trkpt lat="24.544033" lon="120.988038"><ele>878</ele></trkpt>
+<trkpt lat="24.544304" lon="120.988752"><ele>876</ele></trkpt>
+<trkpt lat="24.544342" lon="120.989502"><ele>885</ele></trkpt>
+<trkpt lat="24.544189" lon="120.990252"><ele>901</ele></trkpt>
+<trkpt lat="24.544458" lon="120.990979"><ele>920</ele></trkpt>
+<trkpt lat="24.544529" lon="120.991074"><ele>919</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>島俱子山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/568233488"><text>OpenStreetMap way 568233488</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.533078" lon="121.394253"><name>登山口（低端）</name></wpt>
+<trk><name>島俱子山步道</name>
+<trkseg>
+<trkpt lat="24.540047" lon="121.389967"><ele>2334</ele></trkpt>
+<trkpt lat="24.539475" lon="121.390316"><ele>2310</ele></trkpt>
+<trkpt lat="24.538802" lon="121.390340"><ele>2285</ele></trkpt>
+<trkpt lat="24.538182" lon="121.390046"><ele>2295</ele></trkpt>
+<trkpt lat="24.537554" lon="121.389800"><ele>2306</ele></trkpt>
+<trkpt lat="24.536900" lon="121.389639"><ele>2287</ele></trkpt>
+<trkpt lat="24.536214" lon="121.389531"><ele>2260</ele></trkpt>
+<trkpt lat="24.535639" lon="121.389662"><ele>2236</ele></trkpt>
+<trkpt lat="24.535271" lon="121.390203"><ele>2197</ele></trkpt>
+<trkpt lat="24.535003" lon="121.390815"><ele>2147</ele></trkpt>
+<trkpt lat="24.534620" lon="121.391449"><ele>2106</ele></trkpt>
+<trkpt lat="24.534354" lon="121.392171"><ele>2068</ele></trkpt>
+<trkpt lat="24.534122" lon="121.392888"><ele>2041</ele></trkpt>
+<trkpt lat="24.533548" lon="121.393260"><ele>2002</ele></trkpt>
+<trkpt lat="24.533136" lon="121.393799"><ele>1967</ele></trkpt>
+<trkpt lat="24.533078" lon="121.394253"><ele>1941</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

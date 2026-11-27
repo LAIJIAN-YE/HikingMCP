@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>劍潭山親山步道通北街支線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/184423470"><text>OpenStreetMap way 184423470</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.085844" lon="121.537443"><name>登山口（低端）</name></wpt>
+<trk><name>劍潭山親山步道通北街支線</name>
+<trkseg>
+<trkpt lat="25.088087" lon="121.537446"><ele>80</ele></trkpt>
+<trkpt lat="25.088753" lon="121.537409"><ele>99</ele></trkpt>
+<trkpt lat="25.089333" lon="121.537621"><ele>125</ele></trkpt>
+<trkpt lat="25.090048" lon="121.537546"><ele>155</ele></trkpt>
+<trkpt lat="25.090530" lon="121.538104"><ele>173</ele></trkpt>
+<trkpt lat="25.090906" lon="121.538496"><ele>186</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.087300" lon="121.537386"><ele>63</ele></trkpt>
+<trkpt lat="25.087108" lon="121.537216"><ele>56</ele></trkpt>
+<trkpt lat="25.087722" lon="121.537437"><ele>73</ele></trkpt>
+<trkpt lat="25.087766" lon="121.537325"><ele>75</ele></trkpt>
+<trkpt lat="25.087085" lon="121.537067"><ele>55</ele></trkpt>
+<trkpt lat="25.086626" lon="121.537236"><ele>44</ele></trkpt>
+<trkpt lat="25.085951" lon="121.537394"><ele>25</ele></trkpt>
+<trkpt lat="25.085844" lon="121.537443"><ele>23</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

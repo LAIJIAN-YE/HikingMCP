@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東埔大草原步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/225379150"><text>OpenStreetMap way 225379150</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.487670" lon="120.890398"><name>登山口（低端）</name></wpt>
+<trk><name>東埔大草原步道</name>
+<trkseg>
+<trkpt lat="23.487670" lon="120.890398"><ele>2613</ele></trkpt>
+<trkpt lat="23.486988" lon="120.890595"><ele>2626</ele></trkpt>
+<trkpt lat="23.486293" lon="120.890424"><ele>2656</ele></trkpt>
+<trkpt lat="23.485580" lon="120.890353"><ele>2671</ele></trkpt>
+<trkpt lat="23.484882" lon="120.890185"><ele>2691</ele></trkpt>
+<trkpt lat="23.484200" lon="120.889959"><ele>2702</ele></trkpt>
+<trkpt lat="23.483577" lon="120.889579"><ele>2711</ele></trkpt>
+<trkpt lat="23.482956" lon="120.889271"><ele>2702</ele></trkpt>
+<trkpt lat="23.482279" lon="120.889052"><ele>2700</ele></trkpt>
+<trkpt lat="23.481640" lon="120.888904"><ele>2699</ele></trkpt>
+<trkpt lat="23.480931" lon="120.888928"><ele>2697</ele></trkpt>
+<trkpt lat="23.480297" lon="120.888779"><ele>2695</ele></trkpt>
+<trkpt lat="23.479586" lon="120.888764"><ele>2684</ele></trkpt>
+<trkpt lat="23.478963" lon="120.888491"><ele>2684</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

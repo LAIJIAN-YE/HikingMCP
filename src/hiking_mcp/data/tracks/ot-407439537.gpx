@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>羅山瀑布環形木棧步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/407439537"><text>OpenStreetMap way 407439537</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.183165" lon="121.291915"><name>登山口（低端）</name></wpt>
+<trk><name>羅山瀑布環形木棧步道</name>
+<trkseg>
+<trkpt lat="23.183165" lon="121.291915"><ele>398</ele></trkpt>
+<trkpt lat="23.183194" lon="121.292474"><ele>414</ele></trkpt>
+<trkpt lat="23.183326" lon="121.293038"><ele>440</ele></trkpt>
+<trkpt lat="23.183666" lon="121.292931"><ele>450</ele></trkpt>
+<trkpt lat="23.184177" lon="121.293019"><ele>469</ele></trkpt>
+<trkpt lat="23.183754" lon="121.293519"><ele>476</ele></trkpt>
+<trkpt lat="23.183191" lon="121.293996"><ele>473</ele></trkpt>
+<trkpt lat="23.182948" lon="121.293777"><ele>448</ele></trkpt>
+<trkpt lat="23.182850" lon="121.293211"><ele>426</ele></trkpt>
+<trkpt lat="23.182988" lon="121.292449"><ele>404</ele></trkpt>
+<trkpt lat="23.183016" lon="121.292193"><ele>398</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

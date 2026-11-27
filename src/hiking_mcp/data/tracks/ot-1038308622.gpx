@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大南澳嶺登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1038308622"><text>OpenStreetMap way 1038308622</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.456971" lon="121.722803"><name>登山口（低端）</name></wpt>
+<trk><name>大南澳嶺登山路線</name>
+<trkseg>
+<trkpt lat="24.456971" lon="121.722803"><ele>989</ele></trkpt>
+<trkpt lat="24.456540" lon="121.723142"><ele>1025</ele></trkpt>
+<trkpt lat="24.456108" lon="121.723693"><ele>1067</ele></trkpt>
+<trkpt lat="24.455531" lon="121.723930"><ele>1080</ele></trkpt>
+<trkpt lat="24.454839" lon="121.723923"><ele>1095</ele></trkpt>
+<trkpt lat="24.454346" lon="121.724161"><ele>1116</ele></trkpt>
+<trkpt lat="24.453958" lon="121.724815"><ele>1119</ele></trkpt>
+<trkpt lat="24.453788" lon="121.725467"><ele>1121</ele></trkpt>
+<trkpt lat="24.453681" lon="121.726199"><ele>1125</ele></trkpt>
+<trkpt lat="24.453318" lon="121.726804"><ele>1117</ele></trkpt>
+<trkpt lat="24.453452" lon="121.727558"><ele>1118</ele></trkpt>
+<trkpt lat="24.452940" lon="121.728030"><ele>1102</ele></trkpt>
+<trkpt lat="24.452909" lon="121.728754"><ele>1101</ele></trkpt>
+<trkpt lat="24.452684" lon="121.729452"><ele>1116</ele></trkpt>
+<trkpt lat="24.452414" lon="121.730008"><ele>1129</ele></trkpt>
+<trkpt lat="24.451737" lon="121.730049"><ele>1138</ele></trkpt>
+<trkpt lat="24.451048" lon="121.729993"><ele>1145</ele></trkpt>
+<trkpt lat="24.450364" lon="121.729753"><ele>1148</ele></trkpt>
+<trkpt lat="24.449721" lon="121.729412"><ele>1140</ele></trkpt>
+<trkpt lat="24.449075" lon="121.729068"><ele>1145</ele></trkpt>
+<trkpt lat="24.448430" lon="121.728770"><ele>1142</ele></trkpt>
+<trkpt lat="24.447766" lon="121.728598"><ele>1148</ele></trkpt>
+<trkpt lat="24.447234" lon="121.728346"><ele>1140</ele></trkpt>
+<trkpt lat="24.446592" lon="121.728612"><ele>1139</ele></trkpt>
+<trkpt lat="24.445932" lon="121.728878"><ele>1118</ele></trkpt>
+<trkpt lat="24.445243" lon="121.728838"><ele>1133</ele></trkpt>
+<trkpt lat="24.444589" lon="121.728852"><ele>1140</ele></trkpt>
+<trkpt lat="24.443931" lon="121.728987"><ele>1145</ele></trkpt>
+<trkpt lat="24.443239" lon="121.728784"><ele>1152</ele></trkpt>
+<trkpt lat="24.442589" lon="121.728521"><ele>1165</ele></trkpt>
+<trkpt lat="24.442083" lon="121.728396"><ele>1166</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿桑來戛山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409004451"><text>OpenStreetMap way 409004451</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.370411" lon="121.225154"><name>登山口（低端）</name></wpt>
+<trk><name>阿桑來戛山登山路線</name>
+<trkseg>
+<trkpt lat="23.364918" lon="121.242890"><ele>1639</ele></trkpt>
+<trkpt lat="23.365267" lon="121.242308"><ele>1627</ele></trkpt>
+<trkpt lat="23.365748" lon="121.241793"><ele>1614</ele></trkpt>
+<trkpt lat="23.366020" lon="121.241106"><ele>1606</ele></trkpt>
+<trkpt lat="23.366418" lon="121.240499"><ele>1609</ele></trkpt>
+<trkpt lat="23.366762" lon="121.239860"><ele>1620</ele></trkpt>
+<trkpt lat="23.367101" lon="121.239207"><ele>1623</ele></trkpt>
+<trkpt lat="23.367782" lon="121.238966"><ele>1639</ele></trkpt>
+<trkpt lat="23.368105" lon="121.238305"><ele>1638</ele></trkpt>
+<trkpt lat="23.368075" lon="121.237576"><ele>1627</ele></trkpt>
+<trkpt lat="23.368428" lon="121.236949"><ele>1644</ele></trkpt>
+<trkpt lat="23.368231" lon="121.236243"><ele>1640</ele></trkpt>
+<trkpt lat="23.367851" lon="121.235610"><ele>1643</ele></trkpt>
+<trkpt lat="23.367711" lon="121.234845"><ele>1654</ele></trkpt>
+<trkpt lat="23.367592" lon="121.234085"><ele>1654</ele></trkpt>
+<trkpt lat="23.367651" lon="121.233304"><ele>1632</ele></trkpt>
+<trkpt lat="23.367932" lon="121.232746"><ele>1614</ele></trkpt>
+<trkpt lat="23.368584" lon="121.232485"><ele>1609</ele></trkpt>
+<trkpt lat="23.368718" lon="121.231751"><ele>1584</ele></trkpt>
+<trkpt lat="23.368994" lon="121.231089"><ele>1572</ele></trkpt>
+<trkpt lat="23.369575" lon="121.230651"><ele>1577</ele></trkpt>
+<trkpt lat="23.369985" lon="121.230230"><ele>1572</ele></trkpt>
+<trkpt lat="23.370134" lon="121.229731"><ele>1572</ele></trkpt>
+<trkpt lat="23.369977" lon="121.229149"><ele>1577</ele></trkpt>
+<trkpt lat="23.370132" lon="121.228450"><ele>1599</ele></trkpt>
+<trkpt lat="23.369989" lon="121.227766"><ele>1611</ele></trkpt>
+<trkpt lat="23.370349" lon="121.227287"><ele>1644</ele></trkpt>
+<trkpt lat="23.370278" lon="121.226587"><ele>1646</ele></trkpt>
+<trkpt lat="23.370720" lon="121.225973"><ele>1662</ele></trkpt>
+<trkpt lat="23.370556" lon="121.225275"><ele>1645</ele></trkpt>
+<trkpt lat="23.370411" lon="121.225154"><ele>1637</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

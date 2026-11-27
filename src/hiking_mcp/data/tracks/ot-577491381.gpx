@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>慈濟山茶園賞桐步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/577491381"><text>OpenStreetMap way 577491381</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.405948" lon="120.760115"><name>登山口（低端）</name></wpt>
+<trk><name>慈濟山茶園賞桐步道</name>
+<trkseg>
+<trkpt lat="24.405948" lon="120.760115"><ele>391</ele></trkpt>
+<trkpt lat="24.405965" lon="120.759373"><ele>410</ele></trkpt>
+<trkpt lat="24.406535" lon="120.759067"><ele>425</ele></trkpt>
+<trkpt lat="24.406989" lon="120.758469"><ele>442</ele></trkpt>
+<trkpt lat="24.407532" lon="120.757960"><ele>453</ele></trkpt>
+<trkpt lat="24.407912" lon="120.757293"><ele>468</ele></trkpt>
+<trkpt lat="24.407996" lon="120.757087"><ele>472</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

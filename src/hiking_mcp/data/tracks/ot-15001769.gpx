@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>燕子口步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15001769"><text>OpenStreetMap relation 15001769</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.172804" lon="121.566585"><name>登山口（低端）</name></wpt>
+<trk><name>燕子口步道</name>
+<trkseg>
+<trkpt lat="24.172804" lon="121.566585"><ele>282</ele></trkpt>
+<trkpt lat="24.173176" lon="121.565972"><ele>300</ele></trkpt>
+<trkpt lat="24.173400" lon="121.565224"><ele>348</ele></trkpt>
+<trkpt lat="24.173456" lon="121.564443"><ele>380</ele></trkpt>
+<trkpt lat="24.173435" lon="121.563658"><ele>375</ele></trkpt>
+<trkpt lat="24.173168" lon="121.562933"><ele>375</ele></trkpt>
+<trkpt lat="24.172872" lon="121.562215"><ele>344</ele></trkpt>
+<trkpt lat="24.172407" lon="121.561634"><ele>332</ele></trkpt>
+<trkpt lat="24.171808" lon="121.561198"><ele>342</ele></trkpt>
+<trkpt lat="24.171893" lon="121.560588"><ele>293</ele></trkpt>
+<trkpt lat="24.172398" lon="121.560027"><ele>320</ele></trkpt>
+<trkpt lat="24.172622" lon="121.559303"><ele>366</ele></trkpt>
+<trkpt lat="24.172934" lon="121.558604"><ele>375</ele></trkpt>
+<trkpt lat="24.173554" lon="121.558213"><ele>377</ele></trkpt>
+<trkpt lat="24.174085" lon="121.557725"><ele>388</ele></trkpt>
+<trkpt lat="24.174057" lon="121.556943"><ele>370</ele></trkpt>
+<trkpt lat="24.173596" lon="121.556401"><ele>350</ele></trkpt>
+<trkpt lat="24.172995" lon="121.555969"><ele>387</ele></trkpt>
+<trkpt lat="24.172871" lon="121.555898"><ele>392</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

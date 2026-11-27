@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>猴洞步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/284558221"><text>OpenStreetMap way 284558221</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.648004" lon="121.093414"><name>登山口（低端）</name></wpt>
+<trk><name>猴洞步道</name>
+<trkseg>
+<trkpt lat="24.642933" lon="121.092350"><ele>733</ele></trkpt>
+<trkpt lat="24.642711" lon="121.093003"><ele>758</ele></trkpt>
+<trkpt lat="24.642428" lon="121.093594"><ele>777</ele></trkpt>
+<trkpt lat="24.642855" lon="121.094187"><ele>782</ele></trkpt>
+<trkpt lat="24.643395" lon="121.094706"><ele>770</ele></trkpt>
+<trkpt lat="24.643937" lon="121.095158"><ele>779</ele></trkpt>
+<trkpt lat="24.644200" lon="121.095879"><ele>795</ele></trkpt>
+<trkpt lat="24.644879" lon="121.095685"><ele>765</ele></trkpt>
+<trkpt lat="24.645513" lon="121.095322"><ele>735</ele></trkpt>
+<trkpt lat="24.645951" lon="121.094708"><ele>725</ele></trkpt>
+<trkpt lat="24.646144" lon="121.095277"><ele>720</ele></trkpt>
+<trkpt lat="24.646086" lon="121.096010"><ele>698</ele></trkpt>
+<trkpt lat="24.646452" lon="121.096210"><ele>670</ele></trkpt>
+<trkpt lat="24.646831" lon="121.095866"><ele>641</ele></trkpt>
+<trkpt lat="24.647276" lon="121.095431"><ele>601</ele></trkpt>
+<trkpt lat="24.647588" lon="121.094732"><ele>583</ele></trkpt>
+<trkpt lat="24.647694" lon="121.093960"><ele>577</ele></trkpt>
+<trkpt lat="24.647965" lon="121.093458"><ele>572</ele></trkpt>
+<trkpt lat="24.648004" lon="121.093414"><ele>571</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

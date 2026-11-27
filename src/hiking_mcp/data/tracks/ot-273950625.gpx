@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>惡地步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/273950625"><text>OpenStreetMap way 273950625</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.887691" lon="120.386535"><name>登山口（低端）</name></wpt>
+<trk><name>惡地步道</name>
+<trkseg>
+<trkpt lat="22.887691" lon="120.386535"><ele>35</ele></trkpt>
+<trkpt lat="22.888352" lon="120.386241"><ele>39</ele></trkpt>
+<trkpt lat="22.889050" lon="120.386135"><ele>42</ele></trkpt>
+<trkpt lat="22.889685" lon="120.386319"><ele>49</ele></trkpt>
+<trkpt lat="22.890047" lon="120.386981"><ele>57</ele></trkpt>
+<trkpt lat="22.890382" lon="120.387667"><ele>61</ele></trkpt>
+<trkpt lat="22.890191" lon="120.388339"><ele>61</ele></trkpt>
+<trkpt lat="22.889945" lon="120.388582"><ele>67</ele></trkpt>
+<trkpt lat="22.890045" lon="120.387808"><ele>67</ele></trkpt>
+<trkpt lat="22.890054" lon="120.387066"><ele>58</ele></trkpt>
+<trkpt lat="22.889856" lon="120.386500"><ele>51</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

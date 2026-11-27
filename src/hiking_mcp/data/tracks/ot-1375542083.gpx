@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>後坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1375542083"><text>OpenStreetMap way 1375542083</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.075936" lon="120.398002"><name>登山口（低端）</name></wpt>
+<trk><name>後坑古道</name>
+<trkseg>
+<trkpt lat="23.075936" lon="120.398002"><ele>100</ele></trkpt>
+<trkpt lat="23.076203" lon="120.398619"><ele>105</ele></trkpt>
+<trkpt lat="23.076579" lon="120.399210"><ele>108</ele></trkpt>
+<trkpt lat="23.076667" lon="120.399953"><ele>105</ele></trkpt>
+<trkpt lat="23.076650" lon="120.400710"><ele>107</ele></trkpt>
+<trkpt lat="23.076047" lon="120.401009"><ele>112</ele></trkpt>
+<trkpt lat="23.075624" lon="120.401456"><ele>126</ele></trkpt>
+<trkpt lat="23.075217" lon="120.401816"><ele>135</ele></trkpt>
+<trkpt lat="23.075060" lon="120.402271"><ele>147</ele></trkpt>
+<trkpt lat="23.074939" lon="120.402334"><ele>149</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

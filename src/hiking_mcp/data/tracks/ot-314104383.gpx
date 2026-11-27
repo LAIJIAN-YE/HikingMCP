@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/314104383"><text>OpenStreetMap way 314104383</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.770561" lon="121.280139"><name>登山口（低端）</name></wpt>
+<trk><name>竹林步道</name>
+<trkseg>
+<trkpt lat="24.770561" lon="121.280139"><ele>767</ele></trkpt>
+<trkpt lat="24.770281" lon="121.280804"><ele>788</ele></trkpt>
+<trkpt lat="24.769712" lon="121.281218"><ele>780</ele></trkpt>
+<trkpt lat="24.769786" lon="121.281949"><ele>801</ele></trkpt>
+<trkpt lat="24.769554" lon="121.282652"><ele>808</ele></trkpt>
+<trkpt lat="24.769090" lon="121.283255"><ele>815</ele></trkpt>
+<trkpt lat="24.768464" lon="121.283621"><ele>825</ele></trkpt>
+<trkpt lat="24.767884" lon="121.284080"><ele>845</ele></trkpt>
+<trkpt lat="24.767177" lon="121.284133"><ele>848</ele></trkpt>
+<trkpt lat="24.766604" lon="121.283803"><ele>844</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

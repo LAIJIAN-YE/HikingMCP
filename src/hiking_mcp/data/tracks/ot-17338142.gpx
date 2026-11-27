@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>遠望坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17338142"><text>OpenStreetMap relation 17338142</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.002049" lon="121.939840"><name>登山口（低端）</name></wpt>
+<trk><name>遠望坑古道</name>
+<trkseg>
+<trkpt lat="25.002049" lon="121.939840"><ele>274</ele></trkpt>
+<trkpt lat="25.002107" lon="121.939159"><ele>257</ele></trkpt>
+<trkpt lat="25.001833" lon="121.938516"><ele>234</ele></trkpt>
+<trkpt lat="25.001633" lon="121.937888"><ele>216</ele></trkpt>
+<trkpt lat="25.001353" lon="121.937159"><ele>203</ele></trkpt>
+<trkpt lat="25.000920" lon="121.936657"><ele>190</ele></trkpt>
+<trkpt lat="25.000692" lon="121.936308"><ele>185</ele></trkpt>
+<trkpt lat="25.000462" lon="121.935625"><ele>180</ele></trkpt>
+<trkpt lat="25.000129" lon="121.935109"><ele>173</ele></trkpt>
+<trkpt lat="25.000364" lon="121.934362"><ele>155</ele></trkpt>
+<trkpt lat="25.000450" lon="121.933780"><ele>141</ele></trkpt>
+<trkpt lat="25.001079" lon="121.933393"><ele>125</ele></trkpt>
+<trkpt lat="25.001638" lon="121.932904"><ele>111</ele></trkpt>
+<trkpt lat="25.001945" lon="121.932191"><ele>98</ele></trkpt>
+<trkpt lat="25.002313" lon="121.931513"><ele>79</ele></trkpt>
+<trkpt lat="25.002573" lon="121.930775"><ele>64</ele></trkpt>
+<trkpt lat="25.002672" lon="121.930345"><ele>55</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.000126" lon="121.941266"><ele>297</ele></trkpt>
+<trkpt lat="25.000234" lon="121.940521"><ele>290</ele></trkpt>
+<trkpt lat="25.000655" lon="121.939895"><ele>299</ele></trkpt>
+<trkpt lat="25.001300" lon="121.939628"><ele>290</ele></trkpt>
+<trkpt lat="25.001987" lon="121.939800"><ele>273</ele></trkpt>
+<trkpt lat="25.002049" lon="121.939840"><ele>274</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.000372" lon="121.934069"><ele>148</ele></trkpt>
+<trkpt lat="24.999948" lon="121.934676"><ele>161</ele></trkpt>
+<trkpt lat="24.999735" lon="121.934644"><ele>160</ele></trkpt>
+<trkpt lat="24.999161" lon="121.934709"><ele>159</ele></trkpt>
+<trkpt lat="24.998532" lon="121.934708"><ele>160</ele></trkpt>
+<trkpt lat="24.998160" lon="121.934132"><ele>166</ele></trkpt>
+<trkpt lat="24.997550" lon="121.933746"><ele>170</ele></trkpt>
+<trkpt lat="24.997131" lon="121.933112"><ele>168</ele></trkpt>
+<trkpt lat="24.996663" lon="121.932663"><ele>175</ele></trkpt>
+<trkpt lat="24.995954" lon="121.932741"><ele>182</ele></trkpt>
+<trkpt lat="24.995243" lon="121.932775"><ele>182</ele></trkpt>
+<trkpt lat="24.994566" lon="121.932809"><ele>184</ele></trkpt>
+<trkpt lat="24.993892" lon="121.933064"><ele>184</ele></trkpt>
+<trkpt lat="24.993255" lon="121.933091"><ele>180</ele></trkpt>
+<trkpt lat="24.992672" lon="121.933448"><ele>177</ele></trkpt>
+<trkpt lat="24.992478" lon="121.934185"><ele>187</ele></trkpt>
+<trkpt lat="24.991953" lon="121.934103"><ele>184</ele></trkpt>
+<trkpt lat="24.991291" lon="121.934215"><ele>182</ele></trkpt>
+<trkpt lat="24.990744" lon="121.934562"><ele>190</ele></trkpt>
+<trkpt lat="24.990262" lon="121.935129"><ele>203</ele></trkpt>
+<trkpt lat="24.989592" lon="121.935097"><ele>214</ele></trkpt>
+<trkpt lat="24.989033" lon="121.934812"><ele>227</ele></trkpt>
+<trkpt lat="24.988633" lon="121.935267"><ele>244</ele></trkpt>
+<trkpt lat="24.988322" lon="121.935848"><ele>253</ele></trkpt>
+<trkpt lat="24.987751" lon="121.936301"><ele>282</ele></trkpt>
+<trkpt lat="24.987242" lon="121.936726"><ele>302</ele></trkpt>
+<trkpt lat="24.986774" lon="121.937184"><ele>320</ele></trkpt>
+<trkpt lat="24.986624" lon="121.937954"><ele>333</ele></trkpt>
+<trkpt lat="24.986491" lon="121.938720"><ele>351</ele></trkpt>
+<trkpt lat="24.986421" lon="121.939440"><ele>353</ele></trkpt>
+<trkpt lat="24.986136" lon="121.939899"><ele>360</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

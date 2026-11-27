@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茶香步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18400792"><text>OpenStreetMap relation 18400792</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.874887" lon="121.073281"><name>登山口（低端）</name></wpt>
+<trk><name>茶香步道</name>
+<trkseg>
+<trkpt lat="24.872530" lon="121.081393"><ele>271</ele></trkpt>
+<trkpt lat="24.872732" lon="121.080631"><ele>268</ele></trkpt>
+<trkpt lat="24.872932" lon="121.079870"><ele>263</ele></trkpt>
+<trkpt lat="24.873061" lon="121.079092"><ele>258</ele></trkpt>
+<trkpt lat="24.873375" lon="121.078395"><ele>260</ele></trkpt>
+<trkpt lat="24.873668" lon="121.077905"><ele>257</ele></trkpt>
+<trkpt lat="24.874167" lon="121.077545"><ele>253</ele></trkpt>
+<trkpt lat="24.874247" lon="121.076874"><ele>248</ele></trkpt>
+<trkpt lat="24.874082" lon="121.076481"><ele>250</ele></trkpt>
+<trkpt lat="24.874533" lon="121.075887"><ele>245</ele></trkpt>
+<trkpt lat="24.874645" lon="121.075106"><ele>246</ele></trkpt>
+<trkpt lat="24.874505" lon="121.074482"><ele>252</ele></trkpt>
+<trkpt lat="24.874791" lon="121.073809"><ele>243</ele></trkpt>
+<trkpt lat="24.874887" lon="121.073281"><ele>247</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

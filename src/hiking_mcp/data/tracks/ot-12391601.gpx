@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小天池步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391601"><text>OpenStreetMap relation 12391601</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.077507" lon="121.507952"><name>登山口（低端）</name></wpt>
+<trk><name>小天池步道</name>
+<trkseg>
+<trkpt lat="22.077507" lon="121.507952"><ele>177</ele></trkpt>
+<trkpt lat="22.077404" lon="121.508705"><ele>177</ele></trkpt>
+<trkpt lat="22.076841" lon="121.509187"><ele>176</ele></trkpt>
+<trkpt lat="22.076901" lon="121.509748"><ele>169</ele></trkpt>
+<trkpt lat="22.077375" lon="121.510330"><ele>155</ele></trkpt>
+<trkpt lat="22.077622" lon="121.510399"><ele>147</ele></trkpt>
+<trkpt lat="22.077397" lon="121.510050"><ele>160</ele></trkpt>
+<trkpt lat="22.077732" lon="121.510022"><ele>160</ele></trkpt>
+<trkpt lat="22.077589" lon="121.509341"><ele>165</ele></trkpt>
+<trkpt lat="22.077297" lon="121.508816"><ele>177</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>休憩步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/277625847"><text>OpenStreetMap way 277625847</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.507324" lon="120.147862"><name>登山口（低端）</name></wpt>
+<trk><name>休憩步道</name>
+<trkseg>
+<trkpt lat="23.507324" lon="120.147862"><ele>1</ele></trkpt>
+<trkpt lat="23.506605" lon="120.147896"><ele>3</ele></trkpt>
+<trkpt lat="23.505936" lon="120.148140"><ele>2</ele></trkpt>
+<trkpt lat="23.505441" lon="120.148674"><ele>2</ele></trkpt>
+<trkpt lat="23.504734" lon="120.148634"><ele>4</ele></trkpt>
+<trkpt lat="23.504071" lon="120.148760"><ele>4</ele></trkpt>
+<trkpt lat="23.503395" lon="120.148560"><ele>3</ele></trkpt>
+<trkpt lat="23.502753" lon="120.148785"><ele>2</ele></trkpt>
+<trkpt lat="23.502319" lon="120.148303"><ele>4</ele></trkpt>
+<trkpt lat="23.502084" lon="120.148910"><ele>1</ele></trkpt>
+<trkpt lat="23.501557" lon="120.148885"><ele>-1</ele></trkpt>
+<trkpt lat="23.501401" lon="120.148158"><ele>1</ele></trkpt>
+<trkpt lat="23.500832" lon="120.148276"><ele>0</ele></trkpt>
+<trkpt lat="23.500302" lon="120.148574"><ele>-1</ele></trkpt>
+<trkpt lat="23.499647" lon="120.148658"><ele>-1</ele></trkpt>
+<trkpt lat="23.499460" lon="120.149397"><ele>3</ele></trkpt>
+<trkpt lat="23.499113" lon="120.149977"><ele>2</ele></trkpt>
+<trkpt lat="23.498411" lon="120.149897"><ele>1</ele></trkpt>
+<trkpt lat="23.497763" lon="120.149601"><ele>3</ele></trkpt>
+<trkpt lat="23.497134" lon="120.149231"><ele>4</ele></trkpt>
+<trkpt lat="23.496886" lon="120.148518"><ele>3</ele></trkpt>
+<trkpt lat="23.496871" lon="120.147897"><ele>4</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

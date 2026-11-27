@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>青龍嶺登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/257128473"><text>OpenStreetMap way 257128473</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.999247" lon="121.410843"><name>登山口（低端）</name></wpt>
+<trk><name>青龍嶺登山步道</name>
+<trkseg>
+<trkpt lat="24.999247" lon="121.410843"><ele>100</ele></trkpt>
+<trkpt lat="24.999042" lon="121.410261"><ele>112</ele></trkpt>
+<trkpt lat="24.998774" lon="121.409561"><ele>116</ele></trkpt>
+<trkpt lat="24.998393" lon="121.409018"><ele>133</ele></trkpt>
+<trkpt lat="24.998182" lon="121.408264"><ele>147</ele></trkpt>
+<trkpt lat="24.997934" lon="121.407711"><ele>163</ele></trkpt>
+<trkpt lat="24.997787" lon="121.406971"><ele>155</ele></trkpt>
+<trkpt lat="24.997661" lon="121.406345"><ele>163</ele></trkpt>
+<trkpt lat="24.998079" lon="121.405763"><ele>184</ele></trkpt>
+<trkpt lat="24.998285" lon="121.405019"><ele>216</ele></trkpt>
+<trkpt lat="24.998746" lon="121.404707"><ele>223</ele></trkpt>
+<trkpt lat="24.999269" lon="121.404522"><ele>233</ele></trkpt>
+<trkpt lat="24.999370" lon="121.403745"><ele>254</ele></trkpt>
+<trkpt lat="24.999321" lon="121.403366"><ele>257</ele></trkpt>
+<trkpt lat="24.998698" lon="121.403338"><ele>253</ele></trkpt>
+<trkpt lat="24.998063" lon="121.403645"><ele>250</ele></trkpt>
+<trkpt lat="24.997437" lon="121.403933"><ele>239</ele></trkpt>
+<trkpt lat="24.997104" lon="121.404577"><ele>226</ele></trkpt>
+<trkpt lat="24.996595" lon="121.405123"><ele>204</ele></trkpt>
+<trkpt lat="24.996250" lon="121.405786"><ele>224</ele></trkpt>
+<trkpt lat="24.996200" lon="121.406559"><ele>222</ele></trkpt>
+<trkpt lat="24.996244" lon="121.406696"><ele>220</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.998652" lon="121.404564"><ele>224</ele></trkpt>
+<trkpt lat="24.999031" lon="121.403966"><ele>247</ele></trkpt>
+<trkpt lat="24.999385" lon="121.403637"><ele>255</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.998852" lon="121.410859"><ele>110</ele></trkpt>
+<trkpt lat="24.999247" lon="121.410843"><ele>100</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

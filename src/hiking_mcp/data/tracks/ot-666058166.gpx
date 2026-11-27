@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>櫻花林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/666058166"><text>OpenStreetMap way 666058166</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.994601" lon="121.408605"><name>登山口（低端）</name></wpt>
+<trk><name>櫻花林步道</name>
+<trkseg>
+<trkpt lat="24.995290" lon="121.407325"><ele>172</ele></trkpt>
+<trkpt lat="24.995667" lon="121.406902"><ele>199</ele></trkpt>
+<trkpt lat="24.996144" lon="121.406719"><ele>219</ele></trkpt>
+<trkpt lat="24.995576" lon="121.407207"><ele>186</ele></trkpt>
+<trkpt lat="24.995254" lon="121.407680"><ele>158</ele></trkpt>
+<trkpt lat="24.994807" lon="121.408065"><ele>146</ele></trkpt>
+<trkpt lat="24.994601" lon="121.408605"><ele>139</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

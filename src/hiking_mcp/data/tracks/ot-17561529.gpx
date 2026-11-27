@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>後寮仔嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17561529"><text>OpenStreetMap relation 17561529</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.998437" lon="121.830327"><name>登山口（低端）</name></wpt>
+<trk><name>後寮仔嶺古道</name>
+<trkseg>
+<trkpt lat="24.984324" lon="121.830320"><ele>414</ele></trkpt>
+<trkpt lat="24.985040" lon="121.830249"><ele>416</ele></trkpt>
+<trkpt lat="24.985409" lon="121.829721"><ele>419</ele></trkpt>
+<trkpt lat="24.985976" lon="121.829321"><ele>420</ele></trkpt>
+<trkpt lat="24.986500" lon="121.828929"><ele>424</ele></trkpt>
+<trkpt lat="24.986947" lon="121.828336"><ele>431</ele></trkpt>
+<trkpt lat="24.987451" lon="121.827985"><ele>438</ele></trkpt>
+<trkpt lat="24.988012" lon="121.827497"><ele>445</ele></trkpt>
+<trkpt lat="24.988609" lon="121.827138"><ele>452</ele></trkpt>
+<trkpt lat="24.989139" lon="121.826635"><ele>450</ele></trkpt>
+<trkpt lat="24.989704" lon="121.826224"><ele>455</ele></trkpt>
+<trkpt lat="24.990316" lon="121.825899"><ele>455</ele></trkpt>
+<trkpt lat="24.990932" lon="121.825538"><ele>439</ele></trkpt>
+<trkpt lat="24.991563" lon="121.825771"><ele>412</ele></trkpt>
+<trkpt lat="24.992031" lon="121.826360"><ele>383</ele></trkpt>
+<trkpt lat="24.992724" lon="121.826462"><ele>363</ele></trkpt>
+<trkpt lat="24.993161" lon="121.826129"><ele>344</ele></trkpt>
+<trkpt lat="24.993777" lon="121.826538"><ele>312</ele></trkpt>
+<trkpt lat="24.994397" lon="121.826939"><ele>282</ele></trkpt>
+<trkpt lat="24.994999" lon="121.827374"><ele>254</ele></trkpt>
+<trkpt lat="24.995247" lon="121.828101"><ele>243</ele></trkpt>
+<trkpt lat="24.995654" lon="121.828713"><ele>232</ele></trkpt>
+<trkpt lat="24.996267" lon="121.828988"><ele>215</ele></trkpt>
+<trkpt lat="24.996781" lon="121.829531"><ele>209</ele></trkpt>
+<trkpt lat="24.997316" lon="121.830033"><ele>200</ele></trkpt>
+<trkpt lat="24.997992" lon="121.830298"><ele>175</ele></trkpt>
+<trkpt lat="24.998437" lon="121.830327"><ele>166</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

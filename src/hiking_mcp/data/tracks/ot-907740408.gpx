@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>牛蘭窩山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/907740408"><text>OpenStreetMap way 907740408</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.542787" lon="120.734918"><name>登山口（低端）</name></wpt>
+<trk><name>牛蘭窩山步道</name>
+<trkseg>
+<trkpt lat="24.544011" lon="120.738404"><ele>128</ele></trkpt>
+<trkpt lat="24.543620" lon="120.737790"><ele>126</ele></trkpt>
+<trkpt lat="24.543493" lon="120.737054"><ele>126</ele></trkpt>
+<trkpt lat="24.542920" lon="120.736582"><ele>132</ele></trkpt>
+<trkpt lat="24.542992" lon="120.735931"><ele>136</ele></trkpt>
+<trkpt lat="24.542706" lon="120.735254"><ele>127</ele></trkpt>
+<trkpt lat="24.542787" lon="120.734918"><ele>126</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

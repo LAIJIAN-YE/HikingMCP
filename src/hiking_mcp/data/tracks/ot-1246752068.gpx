@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南阿郡步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1246752068"><text>OpenStreetMap way 1246752068</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.398109" lon="120.647940"><name>登山口（低端）</name></wpt>
+<trk><name>南阿郡步道</name>
+<trkseg>
+<trkpt lat="23.398109" lon="120.647940"><ele>1124</ele></trkpt>
+<trkpt lat="23.397531" lon="120.647628"><ele>1129</ele></trkpt>
+<trkpt lat="23.396873" lon="120.647406"><ele>1134</ele></trkpt>
+<trkpt lat="23.396175" lon="120.647364"><ele>1127</ele></trkpt>
+<trkpt lat="23.395468" lon="120.647475"><ele>1133</ele></trkpt>
+<trkpt lat="23.394848" lon="120.647793"><ele>1139</ele></trkpt>
+<trkpt lat="23.394495" lon="120.647895"><ele>1144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>保成坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18380624"><text>OpenStreetMap relation 18380624</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.976111" lon="121.811233"><name>登山口（低端）</name></wpt>
+<trk><name>保成坑古道</name>
+<trkseg>
+<trkpt lat="24.978028" lon="121.810466"><ele>387</ele></trkpt>
+<trkpt lat="24.978666" lon="121.810497"><ele>390</ele></trkpt>
+<trkpt lat="24.979267" lon="121.810923"><ele>415</ele></trkpt>
+<trkpt lat="24.979917" lon="121.810622"><ele>410</ele></trkpt>
+<trkpt lat="24.980477" lon="121.811057"><ele>425</ele></trkpt>
+<trkpt lat="24.981128" lon="121.811185"><ele>426</ele></trkpt>
+<trkpt lat="24.981830" lon="121.811167"><ele>428</ele></trkpt>
+<trkpt lat="24.982380" lon="121.810981"><ele>434</ele></trkpt>
+<trkpt lat="24.983053" lon="121.811214"><ele>450</ele></trkpt>
+<trkpt lat="24.983758" lon="121.811317"><ele>470</ele></trkpt>
+<trkpt lat="24.984385" lon="121.811627"><ele>482</ele></trkpt>
+<trkpt lat="24.984935" lon="121.812053"><ele>486</ele></trkpt>
+<trkpt lat="24.985569" lon="121.812238"><ele>495</ele></trkpt>
+<trkpt lat="24.986154" lon="121.812557"><ele>497</ele></trkpt>
+<trkpt lat="24.986655" lon="121.812070"><ele>518</ele></trkpt>
+<trkpt lat="24.987228" lon="121.811798"><ele>526</ele></trkpt>
+<trkpt lat="24.987626" lon="121.811885"><ele>533</ele></trkpt>
+<trkpt lat="24.988121" lon="121.812267"><ele>544</ele></trkpt>
+<trkpt lat="24.988350" lon="121.812264"><ele>549</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.977935" lon="121.810431"><ele>387</ele></trkpt>
+<trkpt lat="24.977478" lon="121.810582"><ele>387</ele></trkpt>
+<trkpt lat="24.976796" lon="121.810804"><ele>382</ele></trkpt>
+<trkpt lat="24.976332" lon="121.811255"><ele>382</ele></trkpt>
+<trkpt lat="24.976111" lon="121.811233"><ele>382</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

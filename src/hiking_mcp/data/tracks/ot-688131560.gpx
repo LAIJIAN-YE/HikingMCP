@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>梨山賓館生態環保步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/688131560"><text>OpenStreetMap way 688131560</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.254793" lon="121.249784"><name>登山口（低端）</name></wpt>
+<trk><name>梨山賓館生態環保步道</name>
+<trkseg>
+<trkpt lat="24.249180" lon="121.248726"><ele>2202</ele></trkpt>
+<trkpt lat="24.249819" lon="121.248899"><ele>2184</ele></trkpt>
+<trkpt lat="24.250501" lon="121.248764"><ele>2172</ele></trkpt>
+<trkpt lat="24.251207" lon="121.248632"><ele>2159</ele></trkpt>
+<trkpt lat="24.251881" lon="121.248405"><ele>2148</ele></trkpt>
+<trkpt lat="24.252107" lon="121.248818"><ele>2131</ele></trkpt>
+<trkpt lat="24.252215" lon="121.249342"><ele>2125</ele></trkpt>
+<trkpt lat="24.252756" lon="121.249837"><ele>2102</ele></trkpt>
+<trkpt lat="24.253404" lon="121.249878"><ele>2033</ele></trkpt>
+<trkpt lat="24.254112" lon="121.249908"><ele>1982</ele></trkpt>
+<trkpt lat="24.254773" lon="121.249800"><ele>1960</ele></trkpt>
+<trkpt lat="24.254793" lon="121.249784"><ele>1959</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

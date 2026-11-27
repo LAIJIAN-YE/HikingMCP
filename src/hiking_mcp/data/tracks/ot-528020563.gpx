@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>銀杏步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/528020563"><text>OpenStreetMap way 528020563</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.665309" lon="120.794043"><name>登山口（低端）</name></wpt>
+<trk><name>銀杏步道</name>
+<trkseg>
+<trkpt lat="23.665309" lon="120.794043"><ele>1252</ele></trkpt>
+<trkpt lat="23.665198" lon="120.794778"><ele>1251</ele></trkpt>
+<trkpt lat="23.665124" lon="120.795550"><ele>1251</ele></trkpt>
+<trkpt lat="23.665443" lon="120.796245"><ele>1245</ele></trkpt>
+<trkpt lat="23.665272" lon="120.796961"><ele>1250</ele></trkpt>
+<trkpt lat="23.665206" lon="120.797374"><ele>1245</ele></trkpt>
+<trkpt lat="23.665306" lon="120.797271"><ele>1244</ele></trkpt>
+<trkpt lat="23.665454" lon="120.797533"><ele>1235</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.665780" lon="120.793231"><ele>1253</ele></trkpt>
+<trkpt lat="23.665451" lon="120.793904"><ele>1250</ele></trkpt>
+<trkpt lat="23.665309" lon="120.794043"><ele>1252</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>老坑溪河堤步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1015438093"><text>OpenStreetMap way 1015438093</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.914402" lon="121.147776"><name>登山口（低端）</name></wpt>
+<trk><name>老坑溪河堤步道</name>
+<trkseg>
+<trkpt lat="24.913124" lon="121.147966"><ele>159</ele></trkpt>
+<trkpt lat="24.913828" lon="121.147838"><ele>157</ele></trkpt>
+<trkpt lat="24.914540" lon="121.147803"><ele>151</ele></trkpt>
+<trkpt lat="24.915249" lon="121.147937"><ele>146</ele></trkpt>
+<trkpt lat="24.915963" lon="121.147975"><ele>141</ele></trkpt>
+<trkpt lat="24.916681" lon="121.148023"><ele>145</ele></trkpt>
+<trkpt lat="24.917400" lon="121.147998"><ele>144</ele></trkpt>
+<trkpt lat="24.918095" lon="121.147830"><ele>146</ele></trkpt>
+<trkpt lat="24.918570" lon="121.147251"><ele>145</ele></trkpt>
+<trkpt lat="24.918602" lon="121.146472"><ele>149</ele></trkpt>
+<trkpt lat="24.918473" lon="121.145903"><ele>143</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.914033" lon="121.147759"><ele>155</ele></trkpt>
+<trkpt lat="24.914402" lon="121.147776"><ele>152</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

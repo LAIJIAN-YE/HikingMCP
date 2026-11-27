@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>九芎坑山稜線路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1041056755"><text>OpenStreetMap way 1041056755</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.988428" lon="121.706590"><name>登山口（低端）</name></wpt>
+<trk><name>九芎坑山稜線路</name>
+<trkseg>
+<trkpt lat="24.988428" lon="121.706590"><ele>305</ele></trkpt>
+<trkpt lat="24.988854" lon="121.706828"><ele>322</ele></trkpt>
+<trkpt lat="24.989005" lon="121.707409"><ele>350</ele></trkpt>
+<trkpt lat="24.988910" lon="121.708094"><ele>372</ele></trkpt>
+<trkpt lat="24.989064" lon="121.708755"><ele>402</ele></trkpt>
+<trkpt lat="24.989287" lon="121.709503"><ele>423</ele></trkpt>
+<trkpt lat="24.989077" lon="121.710115"><ele>454</ele></trkpt>
+<trkpt lat="24.989585" lon="121.710453"><ele>456</ele></trkpt>
+<trkpt lat="24.989426" lon="121.710929"><ele>477</ele></trkpt>
+<trkpt lat="24.988959" lon="121.711338"><ele>506</ele></trkpt>
+<trkpt lat="24.988656" lon="121.711832"><ele>531</ele></trkpt>
+<trkpt lat="24.988009" lon="121.712019"><ele>545</ele></trkpt>
+<trkpt lat="24.987392" lon="121.711844"><ele>568</ele></trkpt>
+<trkpt lat="24.986737" lon="121.711833"><ele>595</ele></trkpt>
+<trkpt lat="24.986656" lon="121.711670"><ele>598</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

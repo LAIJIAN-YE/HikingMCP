@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>五窯坑山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026639308"><text>OpenStreetMap way 1026639308</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.194409" lon="120.870242"><name>登山口（低端）</name></wpt>
+<trk><name>五窯坑山登山路徑</name>
+<trkseg>
+<trkpt lat="24.194409" lon="120.870242"><ele>797</ele></trkpt>
+<trkpt lat="24.195108" lon="120.870069"><ele>818</ele></trkpt>
+<trkpt lat="24.195733" lon="120.869849"><ele>830</ele></trkpt>
+<trkpt lat="24.196311" lon="120.869800"><ele>845</ele></trkpt>
+<trkpt lat="24.196640" lon="120.869648"><ele>864</ele></trkpt>
+<trkpt lat="24.196491" lon="120.869018"><ele>872</ele></trkpt>
+<trkpt lat="24.195844" lon="120.868778"><ele>874</ele></trkpt>
+<trkpt lat="24.195197" lon="120.868465"><ele>874</ele></trkpt>
+<trkpt lat="24.194764" lon="120.867844"><ele>850</ele></trkpt>
+<trkpt lat="24.194190" lon="120.867646"><ele>833</ele></trkpt>
+<trkpt lat="24.194222" lon="120.867758"><ele>838</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

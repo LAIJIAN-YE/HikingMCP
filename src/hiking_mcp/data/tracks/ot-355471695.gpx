@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>長源圳生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/355471695"><text>OpenStreetMap way 355471695</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.718528" lon="120.770968"><name>登山口（低端）</name></wpt>
+<trk><name>長源圳生態步道</name>
+<trkseg>
+<trkpt lat="23.715630" lon="120.773619"><ele>681</ele></trkpt>
+<trkpt lat="23.716149" lon="120.774012"><ele>666</ele></trkpt>
+<trkpt lat="23.716651" lon="120.774114"><ele>648</ele></trkpt>
+<trkpt lat="23.717266" lon="120.773712"><ele>644</ele></trkpt>
+<trkpt lat="23.717660" lon="120.773130"><ele>636</ele></trkpt>
+<trkpt lat="23.717731" lon="120.772364"><ele>644</ele></trkpt>
+<trkpt lat="23.718070" lon="120.771770"><ele>641</ele></trkpt>
+<trkpt lat="23.718319" lon="120.771229"><ele>644</ele></trkpt>
+<trkpt lat="23.718528" lon="120.770968"><ele>640</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

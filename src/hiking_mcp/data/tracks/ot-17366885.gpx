@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>獵鷹尖一線天步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17366885"><text>OpenStreetMap relation 17366885</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.192602" lon="120.580551"><name>登山口（低端）</name></wpt>
+<trk><name>獵鷹尖一線天步道</name>
+<trkseg>
+<trkpt lat="23.191829" lon="120.580017"><ele>884</ele></trkpt>
+<trkpt lat="23.192277" lon="120.580135"><ele>883</ele></trkpt>
+<trkpt lat="23.192132" lon="120.580446"><ele>864</ele></trkpt>
+<trkpt lat="23.191590" lon="120.580023"><ele>871</ele></trkpt>
+<trkpt lat="23.190896" lon="120.579999"><ele>832</ele></trkpt>
+<trkpt lat="23.190567" lon="120.579669"><ele>839</ele></trkpt>
+<trkpt lat="23.190350" lon="120.579110"><ele>856</ele></trkpt>
+<trkpt lat="23.189796" lon="120.579329"><ele>851</ele></trkpt>
+<trkpt lat="23.189783" lon="120.578956"><ele>858</ele></trkpt>
+<trkpt lat="23.189667" lon="120.578657"><ele>870</ele></trkpt>
+<trkpt lat="23.189832" lon="120.578115"><ele>890</ele></trkpt>
+<trkpt lat="23.190164" lon="120.577445"><ele>895</ele></trkpt>
+<trkpt lat="23.190657" lon="120.577874"><ele>908</ele></trkpt>
+<trkpt lat="23.190900" lon="120.578138"><ele>922</ele></trkpt>
+<trkpt lat="23.191231" lon="120.578711"><ele>922</ele></trkpt>
+<trkpt lat="23.191804" lon="120.579010"><ele>941</ele></trkpt>
+<trkpt lat="23.192072" lon="120.579470"><ele>926</ele></trkpt>
+<trkpt lat="23.192125" lon="120.579821"><ele>901</ele></trkpt>
+<trkpt lat="23.192433" lon="120.580375"><ele>870</ele></trkpt>
+<trkpt lat="23.192602" lon="120.580551"><ele>860</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>向天湖山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/412583451"><text>OpenStreetMap way 412583451</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.891584" lon="121.535433"><name>登山口（低端）</name></wpt>
+<trk><name>向天湖山登山路線</name>
+<trkseg>
+<trkpt lat="24.891584" lon="121.535433"><ele>424</ele></trkpt>
+<trkpt lat="24.890927" lon="121.535111"><ele>428</ele></trkpt>
+<trkpt lat="24.890298" lon="121.534730"><ele>439</ele></trkpt>
+<trkpt lat="24.889650" lon="121.534467"><ele>452</ele></trkpt>
+<trkpt lat="24.889179" lon="121.533904"><ele>460</ele></trkpt>
+<trkpt lat="24.888592" lon="121.533452"><ele>469</ele></trkpt>
+<trkpt lat="24.887945" lon="121.533111"><ele>490</ele></trkpt>
+<trkpt lat="24.887505" lon="121.532513"><ele>493</ele></trkpt>
+<trkpt lat="24.887052" lon="121.531898"><ele>492</ele></trkpt>
+<trkpt lat="24.886510" lon="121.531391"><ele>499</ele></trkpt>
+<trkpt lat="24.885880" lon="121.531009"><ele>517</ele></trkpt>
+<trkpt lat="24.885309" lon="121.530536"><ele>535</ele></trkpt>
+<trkpt lat="24.885066" lon="121.529808"><ele>553</ele></trkpt>
+<trkpt lat="24.884813" lon="121.529088"><ele>566</ele></trkpt>
+<trkpt lat="24.884260" lon="121.528587"><ele>581</ele></trkpt>
+<trkpt lat="24.883790" lon="121.527986"><ele>587</ele></trkpt>
+<trkpt lat="24.883857" lon="121.527213"><ele>587</ele></trkpt>
+<trkpt lat="24.883457" lon="121.526567"><ele>604</ele></trkpt>
+<trkpt lat="24.883694" lon="121.525874"><ele>605</ele></trkpt>
+<trkpt lat="24.883812" lon="121.525093"><ele>635</ele></trkpt>
+<trkpt lat="24.883774" lon="121.524340"><ele>639</ele></trkpt>
+<trkpt lat="24.883454" lon="121.523638"><ele>623</ele></trkpt>
+<trkpt lat="24.883462" lon="121.522855"><ele>605</ele></trkpt>
+<trkpt lat="24.883224" lon="121.522107"><ele>592</ele></trkpt>
+<trkpt lat="24.883096" lon="121.521339"><ele>606</ele></trkpt>
+<trkpt lat="24.883038" lon="121.520587"><ele>609</ele></trkpt>
+<trkpt lat="24.882453" lon="121.520136"><ele>598</ele></trkpt>
+<trkpt lat="24.882068" lon="121.519466"><ele>586</ele></trkpt>
+<trkpt lat="24.881577" lon="121.518888"><ele>586</ele></trkpt>
+<trkpt lat="24.881134" lon="121.518275"><ele>590</ele></trkpt>
+<trkpt lat="24.880781" lon="121.517590"><ele>587</ele></trkpt>
+<trkpt lat="24.880409" lon="121.516936"><ele>593</ele></trkpt>
+<trkpt lat="24.880163" lon="121.516196"><ele>608</ele></trkpt>
+<trkpt lat="24.879973" lon="121.515454"><ele>600</ele></trkpt>
+<trkpt lat="24.879679" lon="121.514792"><ele>581</ele></trkpt>
+<trkpt lat="24.879343" lon="121.514127"><ele>572</ele></trkpt>
+<trkpt lat="24.879170" lon="121.513360"><ele>576</ele></trkpt>
+<trkpt lat="24.878996" lon="121.512598"><ele>568</ele></trkpt>
+<trkpt lat="24.878734" lon="121.511863"><ele>580</ele></trkpt>
+<trkpt lat="24.878728" lon="121.511848"><ele>581</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.885474" lon="121.537706"><ele>119</ele></trkpt>
+<trkpt lat="24.886191" lon="121.537681"><ele>130</ele></trkpt>
+<trkpt lat="24.886887" lon="121.537882"><ele>126</ele></trkpt>
+<trkpt lat="24.887464" lon="121.537952"><ele>167</ele></trkpt>
+<trkpt lat="24.887756" lon="121.537301"><ele>215</ele></trkpt>
+<trkpt lat="24.888372" lon="121.536917"><ele>242</ele></trkpt>
+<trkpt lat="24.888718" lon="121.537349"><ele>267</ele></trkpt>
+<trkpt lat="24.889133" lon="121.537265"><ele>297</ele></trkpt>
+<trkpt lat="24.889642" lon="121.536704"><ele>317</ele></trkpt>
+<trkpt lat="24.890196" lon="121.536199"><ele>361</ele></trkpt>
+<trkpt lat="24.890793" lon="121.535863"><ele>397</ele></trkpt>
+<trkpt lat="24.891377" lon="121.535610"><ele>425</ele></trkpt>
+<trkpt lat="24.891584" lon="121.535433"><ele>424</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

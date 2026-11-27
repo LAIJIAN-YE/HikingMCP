@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>食水坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13960136"><text>OpenStreetMap relation 13960136</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.892171" lon="121.174246"><name>登山口（低端）</name></wpt>
+<trk><name>食水坑步道</name>
+<trkseg>
+<trkpt lat="24.892171" lon="121.174246"><ele>278</ele></trkpt>
+<trkpt lat="24.892067" lon="121.173485"><ele>293</ele></trkpt>
+<trkpt lat="24.891500" lon="121.173007"><ele>298</ele></trkpt>
+<trkpt lat="24.890830" lon="121.172721"><ele>310</ele></trkpt>
+<trkpt lat="24.890119" lon="121.172737"><ele>312</ele></trkpt>
+<trkpt lat="24.889435" lon="121.172614"><ele>324</ele></trkpt>
+<trkpt lat="24.888721" lon="121.172649"><ele>326</ele></trkpt>
+<trkpt lat="24.888379" lon="121.173026"><ele>331</ele></trkpt>
+<trkpt lat="24.888593" lon="121.173744"><ele>328</ele></trkpt>
+<trkpt lat="24.888071" lon="121.174263"><ele>326</ele></trkpt>
+<trkpt lat="24.887782" lon="121.174986"><ele>319</ele></trkpt>
+<trkpt lat="24.888079" lon="121.175173"><ele>312</ele></trkpt>
+<trkpt lat="24.888716" lon="121.175307"><ele>296</ele></trkpt>
+<trkpt lat="24.889383" lon="121.175264"><ele>287</ele></trkpt>
+<trkpt lat="24.889799" lon="121.175251"><ele>280</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

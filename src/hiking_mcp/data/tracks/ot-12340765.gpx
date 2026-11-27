@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍頭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12340765"><text>OpenStreetMap relation 12340765</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.909837" lon="120.687520"><name>登山口（低端）</name></wpt>
+<trk><name>龍頭步道</name>
+<trkseg>
+<trkpt lat="22.909837" lon="120.687520"><ele>295</ele></trkpt>
+<trkpt lat="22.909395" lon="120.688104"><ele>311</ele></trkpt>
+<trkpt lat="22.909325" lon="120.688860"><ele>318</ele></trkpt>
+<trkpt lat="22.909484" lon="120.689617"><ele>316</ele></trkpt>
+<trkpt lat="22.909388" lon="120.690335"><ele>331</ele></trkpt>
+<trkpt lat="22.909611" lon="120.691075"><ele>333</ele></trkpt>
+<trkpt lat="22.909943" lon="120.691731"><ele>345</ele></trkpt>
+<trkpt lat="22.910394" lon="120.691827"><ele>338</ele></trkpt>
+<trkpt lat="22.911030" lon="120.691696"><ele>325</ele></trkpt>
+<trkpt lat="22.911700" lon="120.691862"><ele>328</ele></trkpt>
+<trkpt lat="22.912356" lon="120.692171"><ele>352</ele></trkpt>
+<trkpt lat="22.912637" lon="120.692128"><ele>359</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

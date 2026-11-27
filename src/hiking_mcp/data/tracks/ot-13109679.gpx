@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>綠色隧道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13109679"><text>OpenStreetMap relation 13109679</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.543081" lon="120.911148"><name>登山口（低端）</name></wpt>
+<trk><name>綠色隧道</name>
+<trkseg>
+<trkpt lat="24.543251" lon="120.903912"><ele>519</ele></trkpt>
+<trkpt lat="24.542648" lon="120.904166"><ele>514</ele></trkpt>
+<trkpt lat="24.542374" lon="120.904785"><ele>494</ele></trkpt>
+<trkpt lat="24.541830" lon="120.905223"><ele>501</ele></trkpt>
+<trkpt lat="24.541377" lon="120.905830"><ele>501</ele></trkpt>
+<trkpt lat="24.541252" lon="120.906305"><ele>482</ele></trkpt>
+<trkpt lat="24.540732" lon="120.906707"><ele>466</ele></trkpt>
+<trkpt lat="24.540108" lon="120.906792"><ele>458</ele></trkpt>
+<trkpt lat="24.539961" lon="120.907421"><ele>432</ele></trkpt>
+<trkpt lat="24.539744" lon="120.908059"><ele>408</ele></trkpt>
+<trkpt lat="24.540188" lon="120.908524"><ele>396</ele></trkpt>
+<trkpt lat="24.540847" lon="120.908614"><ele>378</ele></trkpt>
+<trkpt lat="24.541490" lon="120.908946"><ele>370</ele></trkpt>
+<trkpt lat="24.542119" lon="120.909076"><ele>360</ele></trkpt>
+<trkpt lat="24.542606" lon="120.909623"><ele>345</ele></trkpt>
+<trkpt lat="24.542916" lon="120.910249"><ele>337</ele></trkpt>
+<trkpt lat="24.543154" lon="120.910959"><ele>320</ele></trkpt>
+<trkpt lat="24.543081" lon="120.911148"><ele>319</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

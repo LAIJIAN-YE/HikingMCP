@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>四寮溪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/157900433"><text>OpenStreetMap way 157900433</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.791568" lon="121.203087"><name>登山口（低端）</name></wpt>
+<trk><name>四寮溪古道</name>
+<trkseg>
+<trkpt lat="24.791568" lon="121.203087"><ele>179</ele></trkpt>
+<trkpt lat="24.791134" lon="121.202473"><ele>185</ele></trkpt>
+<trkpt lat="24.790620" lon="121.201918"><ele>177</ele></trkpt>
+<trkpt lat="24.790393" lon="121.201329"><ele>191</ele></trkpt>
+<trkpt lat="24.790582" lon="121.200951"><ele>191</ele></trkpt>
+<trkpt lat="24.791056" lon="121.200786"><ele>177</ele></trkpt>
+<trkpt lat="24.791259" lon="121.200092"><ele>174</ele></trkpt>
+<trkpt lat="24.790991" lon="121.199357"><ele>175</ele></trkpt>
+<trkpt lat="24.790880" lon="121.199179"><ele>178</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.790645" lon="121.201998"><ele>177</ele></trkpt>
+<trkpt lat="24.790831" lon="121.202736"><ele>178</ele></trkpt>
+<trkpt lat="24.791426" lon="121.203084"><ele>175</ele></trkpt>
+<trkpt lat="24.792036" lon="121.203357"><ele>189</ele></trkpt>
+<trkpt lat="24.791637" lon="121.202910"><ele>189</ele></trkpt>
+<trkpt lat="24.791098" lon="121.202385"><ele>185</ele></trkpt>
+<trkpt lat="24.790560" lon="121.201859"><ele>178</ele></trkpt>
+<trkpt lat="24.790417" lon="121.201720"><ele>184</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

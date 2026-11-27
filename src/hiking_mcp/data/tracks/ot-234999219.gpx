@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蓮花池步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/234999219"><text>OpenStreetMap way 234999219</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.219636" lon="121.485405"><name>登山口（低端）</name></wpt>
+<trk><name>蓮花池步道</name>
+<trkseg>
+<trkpt lat="24.219636" lon="121.485405"><ele>785</ele></trkpt>
+<trkpt lat="24.219213" lon="121.484955"><ele>804</ele></trkpt>
+<trkpt lat="24.219038" lon="121.485628"><ele>827</ele></trkpt>
+<trkpt lat="24.218725" lon="121.486196"><ele>880</ele></trkpt>
+<trkpt lat="24.218458" lon="121.486314"><ele>905</ele></trkpt>
+<trkpt lat="24.218129" lon="121.486509"><ele>927</ele></trkpt>
+<trkpt lat="24.218007" lon="121.486995"><ele>953</ele></trkpt>
+<trkpt lat="24.218097" lon="121.487506"><ele>974</ele></trkpt>
+<trkpt lat="24.217988" lon="121.488085"><ele>996</ele></trkpt>
+<trkpt lat="24.217677" lon="121.488486"><ele>1028</ele></trkpt>
+<trkpt lat="24.217169" lon="121.488240"><ele>1040</ele></trkpt>
+<trkpt lat="24.216794" lon="121.488119"><ele>1048</ele></trkpt>
+<trkpt lat="24.216805" lon="121.488265"><ele>1056</ele></trkpt>
+<trkpt lat="24.217067" lon="121.488853"><ele>1071</ele></trkpt>
+<trkpt lat="24.216575" lon="121.488450"><ele>1077</ele></trkpt>
+<trkpt lat="24.216715" lon="121.489207"><ele>1094</ele></trkpt>
+<trkpt lat="24.216857" lon="121.489928"><ele>1107</ele></trkpt>
+<trkpt lat="24.217263" lon="121.490552"><ele>1116</ele></trkpt>
+<trkpt lat="24.217107" lon="121.490702"><ele>1129</ele></trkpt>
+<trkpt lat="24.216541" lon="121.490365"><ele>1132</ele></trkpt>
+<trkpt lat="24.216297" lon="121.491017"><ele>1145</ele></trkpt>
+<trkpt lat="24.216186" lon="121.491754"><ele>1141</ele></trkpt>
+<trkpt lat="24.215931" lon="121.492491"><ele>1146</ele></trkpt>
+<trkpt lat="24.215830" lon="121.493251"><ele>1155</ele></trkpt>
+<trkpt lat="24.215536" lon="121.493940"><ele>1141</ele></trkpt>
+<trkpt lat="24.215543" lon="121.494297"><ele>1123</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

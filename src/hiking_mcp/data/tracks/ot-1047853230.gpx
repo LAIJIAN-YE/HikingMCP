@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>埋伏坪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1047853230"><text>OpenStreetMap way 1047853230</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.286618" lon="120.912773"><name>登山口（低端）</name></wpt>
+<trk><name>埋伏坪步道</name>
+<trkseg>
+<trkpt lat="24.286618" lon="120.912773"><ele>733</ele></trkpt>
+<trkpt lat="24.286617" lon="120.913539"><ele>737</ele></trkpt>
+<trkpt lat="24.286735" lon="120.914270"><ele>747</ele></trkpt>
+<trkpt lat="24.286559" lon="120.914961"><ele>764</ele></trkpt>
+<trkpt lat="24.286549" lon="120.915659"><ele>794</ele></trkpt>
+<trkpt lat="24.286820" lon="120.916299"><ele>846</ele></trkpt>
+<trkpt lat="24.286815" lon="120.916313"><ele>847</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>慈光步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14035617"><text>OpenStreetMap relation 14035617</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.142349" lon="120.735648"><name>登山口（低端）</name></wpt>
+<trk><name>慈光步道</name>
+<trkseg>
+<trkpt lat="24.142901" lon="120.738793"><ele>147</ele></trkpt>
+<trkpt lat="24.143361" lon="120.739311"><ele>146</ele></trkpt>
+<trkpt lat="24.143757" lon="120.739553"><ele>147</ele></trkpt>
+<trkpt lat="24.143592" lon="120.740169"><ele>166</ele></trkpt>
+<trkpt lat="24.144000" lon="120.740177"><ele>166</ele></trkpt>
+<trkpt lat="24.144195" lon="120.740850"><ele>185</ele></trkpt>
+<trkpt lat="24.144177" lon="120.741155"><ele>197</ele></trkpt>
+<trkpt lat="24.144127" lon="120.741511"><ele>213</ele></trkpt>
+<trkpt lat="24.144752" lon="120.741677"><ele>209</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.141945" lon="120.735960"><ele>120</ele></trkpt>
+<trkpt lat="24.141777" lon="120.736717"><ele>130</ele></trkpt>
+<trkpt lat="24.141890" lon="120.737168"><ele>136</ele></trkpt>
+<trkpt lat="24.142185" lon="120.737853"><ele>138</ele></trkpt>
+<trkpt lat="24.142672" lon="120.738347"><ele>139</ele></trkpt>
+<trkpt lat="24.142901" lon="120.738793"><ele>147</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.142043" lon="120.735959"><ele>120</ele></trkpt>
+<trkpt lat="24.142343" lon="120.735650"><ele>119</ele></trkpt>
+<trkpt lat="24.142349" lon="120.735648"><ele>119</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

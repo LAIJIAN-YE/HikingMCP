@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>出雲古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15538867"><text>OpenStreetMap relation 15538867</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.457321" lon="120.862841"><name>登山口（低端）</name></wpt>
+<trk><name>出雲古道</name>
+<trkseg>
+<trkpt lat="24.452046" lon="120.869415"><ele>410</ele></trkpt>
+<trkpt lat="24.452502" lon="120.868847"><ele>411</ele></trkpt>
+<trkpt lat="24.452988" lon="120.868275"><ele>410</ele></trkpt>
+<trkpt lat="24.453440" lon="120.867929"><ele>425</ele></trkpt>
+<trkpt lat="24.454074" lon="120.867829"><ele>420</ele></trkpt>
+<trkpt lat="24.454471" lon="120.867268"><ele>448</ele></trkpt>
+<trkpt lat="24.454984" lon="120.866777"><ele>453</ele></trkpt>
+<trkpt lat="24.454582" lon="120.866196"><ele>463</ele></trkpt>
+<trkpt lat="24.454764" lon="120.865480"><ele>428</ele></trkpt>
+<trkpt lat="24.454416" lon="120.865144"><ele>432</ele></trkpt>
+<trkpt lat="24.454543" lon="120.864450"><ele>418</ele></trkpt>
+<trkpt lat="24.454845" lon="120.863914"><ele>401</ele></trkpt>
+<trkpt lat="24.455549" lon="120.863927"><ele>381</ele></trkpt>
+<trkpt lat="24.456126" lon="120.863574"><ele>364</ele></trkpt>
+<trkpt lat="24.456795" lon="120.863394"><ele>333</ele></trkpt>
+<trkpt lat="24.457317" lon="120.862918"><ele>310</ele></trkpt>
+<trkpt lat="24.457321" lon="120.862841"><ele>309</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

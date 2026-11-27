@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>秀才步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8170647"><text>OpenStreetMap relation 8170647</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.885741" lon="121.137734"><name>登山口（低端）</name></wpt>
+<trk><name>秀才步道</name>
+<trkseg>
+<trkpt lat="24.885741" lon="121.137734"><ele>239</ele></trkpt>
+<trkpt lat="24.886138" lon="121.138336"><ele>233</ele></trkpt>
+<trkpt lat="24.886830" lon="121.138545"><ele>242</ele></trkpt>
+<trkpt lat="24.887171" lon="121.139175"><ele>262</ele></trkpt>
+<trkpt lat="24.887761" lon="121.139607"><ele>291</ele></trkpt>
+<trkpt lat="24.888341" lon="121.139846"><ele>312</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>華山4-2號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14592114"><text>OpenStreetMap relation 14592114</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.583150" lon="120.608447"><name>登山口（低端）</name></wpt>
+<trk><name>華山4-2號步道</name>
+<trkseg>
+<trkpt lat="23.583150" lon="120.608447"><ele>796</ele></trkpt>
+<trkpt lat="23.582910" lon="120.609176"><ele>817</ele></trkpt>
+<trkpt lat="23.582720" lon="120.609897"><ele>840</ele></trkpt>
+<trkpt lat="23.582822" lon="120.610664"><ele>876</ele></trkpt>
+<trkpt lat="23.583246" lon="120.611278"><ele>889</ele></trkpt>
+<trkpt lat="23.583690" lon="120.611834"><ele>913</ele></trkpt>
+<trkpt lat="23.584020" lon="120.612449"><ele>948</ele></trkpt>
+<trkpt lat="23.584572" lon="120.612901"><ele>969</ele></trkpt>
+<trkpt lat="23.584467" lon="120.613629"><ele>1010</ele></trkpt>
+<trkpt lat="23.584203" lon="120.614331"><ele>1025</ele></trkpt>
+<trkpt lat="23.584532" lon="120.614358"><ele>1048</ele></trkpt>
+<trkpt lat="23.585067" lon="120.614454"><ele>1084</ele></trkpt>
+<trkpt lat="23.585644" lon="120.614892"><ele>1123</ele></trkpt>
+<trkpt lat="23.585473" lon="120.615391"><ele>1144</ele></trkpt>
+<trkpt lat="23.585075" lon="120.616005"><ele>1170</ele></trkpt>
+<trkpt lat="23.584769" lon="120.616692"><ele>1201</ele></trkpt>
+<trkpt lat="23.584577" lon="120.617406"><ele>1213</ele></trkpt>
+<trkpt lat="23.584517" lon="120.618179"><ele>1238</ele></trkpt>
+<trkpt lat="23.584138" lon="120.618543"><ele>1266</ele></trkpt>
+<trkpt lat="23.583978" lon="120.618504"><ele>1265</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

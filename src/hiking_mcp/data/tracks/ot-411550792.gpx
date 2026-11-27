@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>草嶺山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411550792"><text>OpenStreetMap way 411550792</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.841846" lon="121.293043"><name>登山口（低端）</name></wpt>
+<trk><name>草嶺山步道</name>
+<trkseg>
+<trkpt lat="24.841846" lon="121.293043"><ele>241</ele></trkpt>
+<trkpt lat="24.842519" lon="121.293241"><ele>253</ele></trkpt>
+<trkpt lat="24.843074" lon="121.293731"><ele>284</ele></trkpt>
+<trkpt lat="24.843687" lon="121.294144"><ele>310</ele></trkpt>
+<trkpt lat="24.844172" lon="121.294727"><ele>339</ele></trkpt>
+<trkpt lat="24.844772" lon="121.294718"><ele>343</ele></trkpt>
+<trkpt lat="24.844813" lon="121.295421"><ele>351</ele></trkpt>
+<trkpt lat="24.844893" lon="121.296204"><ele>339</ele></trkpt>
+<trkpt lat="24.844784" lon="121.296976"><ele>317</ele></trkpt>
+<trkpt lat="24.845072" lon="121.297669"><ele>295</ele></trkpt>
+<trkpt lat="24.845126" lon="121.298460"><ele>289</ele></trkpt>
+<trkpt lat="24.845089" lon="121.299240"><ele>294</ele></trkpt>
+<trkpt lat="24.845259" lon="121.299956"><ele>303</ele></trkpt>
+<trkpt lat="24.845634" lon="121.300477"><ele>309</ele></trkpt>
+<trkpt lat="24.846003" lon="121.301079"><ele>314</ele></trkpt>
+<trkpt lat="24.846365" lon="121.301729"><ele>309</ele></trkpt>
+<trkpt lat="24.846813" lon="121.302167"><ele>312</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

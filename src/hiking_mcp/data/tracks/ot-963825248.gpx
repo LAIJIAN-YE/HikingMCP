@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>光明嶺登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/963825248"><text>OpenStreetMap way 963825248</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.139344" lon="120.821182"><name>登山口（低端）</name></wpt>
+<trk><name>光明嶺登山路線</name>
+<trkseg>
+<trkpt lat="24.139344" lon="120.821182"><ele>887</ele></trkpt>
+<trkpt lat="24.139968" lon="120.821439"><ele>918</ele></trkpt>
+<trkpt lat="24.140552" lon="120.821776"><ele>940</ele></trkpt>
+<trkpt lat="24.140682" lon="120.822503"><ele>945</ele></trkpt>
+<trkpt lat="24.141204" lon="120.823013"><ele>971</ele></trkpt>
+<trkpt lat="24.141818" lon="120.823296"><ele>989</ele></trkpt>
+<trkpt lat="24.142190" lon="120.823946"><ele>991</ele></trkpt>
+<trkpt lat="24.142380" lon="120.824701"><ele>999</ele></trkpt>
+<trkpt lat="24.142617" lon="120.825429"><ele>1014</ele></trkpt>
+<trkpt lat="24.142962" lon="120.826111"><ele>1030</ele></trkpt>
+<trkpt lat="24.143108" lon="120.826294"><ele>1029</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

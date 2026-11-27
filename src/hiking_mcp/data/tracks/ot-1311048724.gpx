@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>丁蘭古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1311048724"><text>OpenStreetMap way 1311048724</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.987267" lon="121.861859"><name>登山口（低端）</name></wpt>
+<trk><name>丁蘭古道</name>
+<trkseg>
+<trkpt lat="24.987267" lon="121.861859"><ele>317</ele></trkpt>
+<trkpt lat="24.986841" lon="121.862332"><ele>328</ele></trkpt>
+<trkpt lat="24.987246" lon="121.862872"><ele>343</ele></trkpt>
+<trkpt lat="24.987503" lon="121.863612"><ele>368</ele></trkpt>
+<trkpt lat="24.987830" lon="121.864303"><ele>382</ele></trkpt>
+<trkpt lat="24.987984" lon="121.865062"><ele>395</ele></trkpt>
+<trkpt lat="24.988023" lon="121.865295"><ele>394</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

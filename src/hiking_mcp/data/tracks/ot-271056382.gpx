@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>香楠步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/271056382"><text>OpenStreetMap way 271056382</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.950982" lon="120.934363"><name>登山口（低端）</name></wpt>
+<trk><name>香楠步道</name>
+<trkseg>
+<trkpt lat="23.951797" lon="120.931199"><ele>560</ele></trkpt>
+<trkpt lat="23.952361" lon="120.931675"><ele>562</ele></trkpt>
+<trkpt lat="23.952797" lon="120.932276"><ele>559</ele></trkpt>
+<trkpt lat="23.952693" lon="120.932999"><ele>557</ele></trkpt>
+<trkpt lat="23.952284" lon="120.933629"><ele>553</ele></trkpt>
+<trkpt lat="23.951685" lon="120.934053"><ele>562</ele></trkpt>
+<trkpt lat="23.951034" lon="120.934350"><ele>558</ele></trkpt>
+<trkpt lat="23.950982" lon="120.934363"><ele>558</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

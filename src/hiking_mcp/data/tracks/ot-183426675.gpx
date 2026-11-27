@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>碧湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/183426675"><text>OpenStreetMap way 183426675</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.087959" lon="121.592324"><name>登山口（低端）</name></wpt>
+<trk><name>碧湖步道</name>
+<trkseg>
+<trkpt lat="25.087959" lon="121.592324"><ele>30</ele></trkpt>
+<trkpt lat="25.088082" lon="121.593100"><ele>34</ele></trkpt>
+<trkpt lat="25.088229" lon="121.593824"><ele>47</ele></trkpt>
+<trkpt lat="25.088714" lon="121.593304"><ele>40</ele></trkpt>
+<trkpt lat="25.089333" lon="121.593328"><ele>48</ele></trkpt>
+<trkpt lat="25.089298" lon="121.592599"><ele>41</ele></trkpt>
+<trkpt lat="25.089610" lon="121.592326"><ele>53</ele></trkpt>
+<trkpt lat="25.089893" lon="121.593010"><ele>65</ele></trkpt>
+<trkpt lat="25.089751" lon="121.593770"><ele>68</ele></trkpt>
+<trkpt lat="25.089164" lon="121.593976"><ele>60</ele></trkpt>
+<trkpt lat="25.088688" lon="121.594439"><ele>69</ele></trkpt>
+<trkpt lat="25.088859" lon="121.595149"><ele>71</ele></trkpt>
+<trkpt lat="25.089552" lon="121.595286"><ele>69</ele></trkpt>
+<trkpt lat="25.090234" lon="121.595181"><ele>62</ele></trkpt>
+<trkpt lat="25.090912" lon="121.595022"><ele>53</ele></trkpt>
+<trkpt lat="25.091462" lon="121.595084"><ele>45</ele></trkpt>
+<trkpt lat="25.091086" lon="121.595755"><ele>37</ele></trkpt>
+<trkpt lat="25.090844" lon="121.596176"><ele>34</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

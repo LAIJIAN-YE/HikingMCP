@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南觀音山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5816855"><text>OpenStreetMap relation 5816855</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.176641" lon="120.741911"><name>登山口（低端）</name></wpt>
+<trk><name>南觀音山登山步道</name>
+<trkseg>
+<trkpt lat="24.176350" lon="120.747287"><ele>238</ele></trkpt>
+<trkpt lat="24.176337" lon="120.747576"><ele>246</ele></trkpt>
+<trkpt lat="24.175824" lon="120.747839"><ele>262</ele></trkpt>
+<trkpt lat="24.175210" lon="120.748181"><ele>264</ele></trkpt>
+<trkpt lat="24.174686" lon="120.748261"><ele>276</ele></trkpt>
+<trkpt lat="24.174156" lon="120.747752"><ele>290</ele></trkpt>
+<trkpt lat="24.174201" lon="120.746990"><ele>284</ele></trkpt>
+<trkpt lat="24.173827" lon="120.746376"><ele>276</ele></trkpt>
+<trkpt lat="24.173741" lon="120.745671"><ele>288</ele></trkpt>
+<trkpt lat="24.173742" lon="120.744966"><ele>287</ele></trkpt>
+<trkpt lat="24.173837" lon="120.744234"><ele>277</ele></trkpt>
+<trkpt lat="24.173938" lon="120.743500"><ele>271</ele></trkpt>
+<trkpt lat="24.173820" lon="120.742749"><ele>271</ele></trkpt>
+<trkpt lat="24.173789" lon="120.741984"><ele>286</ele></trkpt>
+<trkpt lat="24.173304" lon="120.741452"><ele>299</ele></trkpt>
+<trkpt lat="24.173147" lon="120.740953"><ele>302</ele></trkpt>
+<trkpt lat="24.173733" lon="120.740671"><ele>278</ele></trkpt>
+<trkpt lat="24.174385" lon="120.740509"><ele>263</ele></trkpt>
+<trkpt lat="24.174772" lon="120.739965"><ele>249</ele></trkpt>
+<trkpt lat="24.175478" lon="120.740089"><ele>248</ele></trkpt>
+<trkpt lat="24.176157" lon="120.739880"><ele>240</ele></trkpt>
+<trkpt lat="24.176648" lon="120.739561"><ele>215</ele></trkpt>
+<trkpt lat="24.177282" lon="120.739522"><ele>195</ele></trkpt>
+<trkpt lat="24.177727" lon="120.739739"><ele>176</ele></trkpt>
+<trkpt lat="24.177789" lon="120.739801"><ele>175</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.173799" lon="120.742705"><ele>272</ele></trkpt>
+<trkpt lat="24.173319" lon="120.742339"><ele>273</ele></trkpt>
+<trkpt lat="24.173618" lon="120.742558"><ele>274</ele></trkpt>
+<trkpt lat="24.174299" lon="120.742709"><ele>262</ele></trkpt>
+<trkpt lat="24.174861" lon="120.742864"><ele>237</ele></trkpt>
+<trkpt lat="24.175522" lon="120.742919"><ele>209</ele></trkpt>
+<trkpt lat="24.175806" lon="120.742364"><ele>195</ele></trkpt>
+<trkpt lat="24.176096" lon="120.741739"><ele>193</ele></trkpt>
+<trkpt lat="24.176641" lon="120.741911"><ele>191</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>打石場步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/402819803"><text>OpenStreetMap way 402819803</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.121966" lon="121.509926"><name>登山口（低端）</name></wpt>
+<trk><name>打石場步道</name>
+<trkseg>
+<trkpt lat="25.121966" lon="121.509926"><ele>13</ele></trkpt>
+<trkpt lat="25.122256" lon="121.510465"><ele>20</ele></trkpt>
+<trkpt lat="25.122095" lon="121.511149"><ele>23</ele></trkpt>
+<trkpt lat="25.121777" lon="121.511833"><ele>20</ele></trkpt>
+<trkpt lat="25.121579" lon="121.512536"><ele>22</ele></trkpt>
+<trkpt lat="25.121526" lon="121.512795"><ele>24</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

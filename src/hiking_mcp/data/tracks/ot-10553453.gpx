@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小南港山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10553453"><text>OpenStreetMap relation 10553453</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.050127" lon="121.620332"><name>登山口（低端）</name></wpt>
+<trk><name>小南港山登山步道</name>
+<trkseg>
+<trkpt lat="25.054570" lon="121.622078"><ele>19</ele></trkpt>
+<trkpt lat="25.054040" lon="121.621811"><ele>33</ele></trkpt>
+<trkpt lat="25.053655" lon="121.622260"><ele>53</ele></trkpt>
+<trkpt lat="25.053715" lon="121.622911"><ele>63</ele></trkpt>
+<trkpt lat="25.053308" lon="121.623408"><ele>76</ele></trkpt>
+<trkpt lat="25.052981" lon="121.624058"><ele>71</ele></trkpt>
+<trkpt lat="25.053173" lon="121.624732"><ele>66</ele></trkpt>
+<trkpt lat="25.052856" lon="121.625351"><ele>56</ele></trkpt>
+<trkpt lat="25.052239" lon="121.625150"><ele>62</ele></trkpt>
+<trkpt lat="25.051641" lon="121.624893"><ele>59</ele></trkpt>
+<trkpt lat="25.050953" lon="121.624752"><ele>56</ele></trkpt>
+<trkpt lat="25.050303" lon="121.625044"><ele>60</ele></trkpt>
+<trkpt lat="25.049969" lon="121.624679"><ele>64</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.050176" lon="121.620360"><ele>12</ele></trkpt>
+<trkpt lat="25.050587" lon="121.619748"><ele>16</ele></trkpt>
+<trkpt lat="25.051302" lon="121.619723"><ele>21</ele></trkpt>
+<trkpt lat="25.051900" lon="121.620129"><ele>21</ele></trkpt>
+<trkpt lat="25.052294" lon="121.620793"><ele>28</ele></trkpt>
+<trkpt lat="25.052900" lon="121.621170"><ele>25</ele></trkpt>
+<trkpt lat="25.053602" lon="121.621345"><ele>23</ele></trkpt>
+<trkpt lat="25.054301" lon="121.621516"><ele>19</ele></trkpt>
+<trkpt lat="25.054237" lon="121.621504"><ele>20</ele></trkpt>
+<trkpt lat="25.053952" lon="121.621327"><ele>21</ele></trkpt>
+<trkpt lat="25.054026" lon="121.621416"><ele>22</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.050398" lon="121.621771"><ele>19</ele></trkpt>
+<trkpt lat="25.050390" lon="121.622519"><ele>28</ele></trkpt>
+<trkpt lat="25.050082" lon="121.623151"><ele>41</ele></trkpt>
+<trkpt lat="25.050026" lon="121.623894"><ele>49</ele></trkpt>
+<trkpt lat="25.049905" lon="121.624601"><ele>63</ele></trkpt>
+<trkpt lat="25.050506" lon="121.624888"><ele>54</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.050637" lon="121.621705"><ele>17</ele></trkpt>
+<trkpt lat="25.050544" lon="121.621337"><ele>15</ele></trkpt>
+<trkpt lat="25.050355" lon="121.620571"><ele>14</ele></trkpt>
+<trkpt lat="25.050127" lon="121.620332"><ele>12</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

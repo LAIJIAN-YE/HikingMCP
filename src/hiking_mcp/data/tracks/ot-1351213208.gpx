@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竿蓁坑越嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1351213208"><text>OpenStreetMap way 1351213208</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.983778" lon="121.736731"><name>登山口（低端）</name></wpt>
+<trk><name>竿蓁坑越嶺古道</name>
+<trkseg>
+<trkpt lat="24.983778" lon="121.736731"><ele>386</ele></trkpt>
+<trkpt lat="24.983902" lon="121.737476"><ele>393</ele></trkpt>
+<trkpt lat="24.983641" lon="121.738084"><ele>409</ele></trkpt>
+<trkpt lat="24.983815" lon="121.738832"><ele>426</ele></trkpt>
+<trkpt lat="24.983255" lon="121.738793"><ele>438</ele></trkpt>
+<trkpt lat="24.982952" lon="121.739481"><ele>459</ele></trkpt>
+<trkpt lat="24.982529" lon="121.739874"><ele>472</ele></trkpt>
+<trkpt lat="24.982350" lon="121.740113"><ele>489</ele></trkpt>
+<trkpt lat="24.981952" lon="121.740666"><ele>512</ele></trkpt>
+<trkpt lat="24.982304" lon="121.741088"><ele>537</ele></trkpt>
+<trkpt lat="24.982636" lon="121.741743"><ele>574</ele></trkpt>
+<trkpt lat="24.982878" lon="121.742264"><ele>592</ele></trkpt>
+<trkpt lat="24.982752" lon="121.742865"><ele>619</ele></trkpt>
+<trkpt lat="24.982604" lon="121.743069"><ele>625</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

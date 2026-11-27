@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三玄宮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7428590"><text>OpenStreetMap relation 7428590</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.976427" lon="121.583588"><name>登山口（低端）</name></wpt>
+<trk><name>三玄宮步道</name>
+<trkseg>
+<trkpt lat="24.976427" lon="121.583588"><ele>81</ele></trkpt>
+<trkpt lat="24.975795" lon="121.583824"><ele>84</ele></trkpt>
+<trkpt lat="24.975135" lon="121.584122"><ele>117</ele></trkpt>
+<trkpt lat="24.974592" lon="121.584596"><ele>139</ele></trkpt>
+<trkpt lat="24.974072" lon="121.585107"><ele>171</ele></trkpt>
+<trkpt lat="24.973633" lon="121.585680"><ele>187</ele></trkpt>
+<trkpt lat="24.973283" lon="121.586338"><ele>199</ele></trkpt>
+<trkpt lat="24.972675" lon="121.586735"><ele>212</ele></trkpt>
+<trkpt lat="24.972052" lon="121.587077"><ele>229</ele></trkpt>
+<trkpt lat="24.971516" lon="121.587300"><ele>243</ele></trkpt>
+<trkpt lat="24.971006" lon="121.587490"><ele>256</ele></trkpt>
+<trkpt lat="24.970307" lon="121.587639"><ele>267</ele></trkpt>
+<trkpt lat="24.969695" lon="121.587917"><ele>288</ele></trkpt>
+<trkpt lat="24.969108" lon="121.588344"><ele>288</ele></trkpt>
+<trkpt lat="24.968452" lon="121.588321"><ele>299</ele></trkpt>
+<trkpt lat="24.968366" lon="121.588189"><ele>300</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

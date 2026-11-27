@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿玉山山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/266761456"><text>OpenStreetMap way 266761456</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.773318" lon="121.614889"><name>登山口（低端）</name></wpt>
+<trk><name>阿玉山山徑</name>
+<trkseg>
+<trkpt lat="24.773318" lon="121.614889"><ele>849</ele></trkpt>
+<trkpt lat="24.773427" lon="121.614193"><ele>876</ele></trkpt>
+<trkpt lat="24.773619" lon="121.613433"><ele>897</ele></trkpt>
+<trkpt lat="24.773435" lon="121.612735"><ele>908</ele></trkpt>
+<trkpt lat="24.773194" lon="121.612053"><ele>922</ele></trkpt>
+<trkpt lat="24.773296" lon="121.611339"><ele>939</ele></trkpt>
+<trkpt lat="24.773907" lon="121.610947"><ele>959</ele></trkpt>
+<trkpt lat="24.774393" lon="121.610424"><ele>971</ele></trkpt>
+<trkpt lat="24.774726" lon="121.609784"><ele>991</ele></trkpt>
+<trkpt lat="24.774993" lon="121.609084"><ele>1010</ele></trkpt>
+<trkpt lat="24.775632" lon="121.608734"><ele>1031</ele></trkpt>
+<trkpt lat="24.776324" lon="121.608526"><ele>1037</ele></trkpt>
+<trkpt lat="24.776824" lon="121.608035"><ele>1058</ele></trkpt>
+<trkpt lat="24.777349" lon="121.607753"><ele>1070</ele></trkpt>
+<trkpt lat="24.777933" lon="121.607817"><ele>1090</ele></trkpt>
+<trkpt lat="24.778503" lon="121.607458"><ele>1106</ele></trkpt>
+<trkpt lat="24.779201" lon="121.607583"><ele>1125</ele></trkpt>
+<trkpt lat="24.779819" lon="121.607943"><ele>1137</ele></trkpt>
+<trkpt lat="24.780401" lon="121.608016"><ele>1138</ele></trkpt>
+<trkpt lat="24.780882" lon="121.607534"><ele>1155</ele></trkpt>
+<trkpt lat="24.781542" lon="121.607310"><ele>1176</ele></trkpt>
+<trkpt lat="24.782251" lon="121.607187"><ele>1185</ele></trkpt>
+<trkpt lat="24.782913" lon="121.606927"><ele>1190</ele></trkpt>
+<trkpt lat="24.783542" lon="121.606924"><ele>1198</ele></trkpt>
+<trkpt lat="24.784177" lon="121.607169"><ele>1195</ele></trkpt>
+<trkpt lat="24.784870" lon="121.607059"><ele>1194</ele></trkpt>
+<trkpt lat="24.785583" lon="121.607059"><ele>1200</ele></trkpt>
+<trkpt lat="24.786277" lon="121.607237"><ele>1218</ele></trkpt>
+<trkpt lat="24.786870" lon="121.606806"><ele>1250</ele></trkpt>
+<trkpt lat="24.787538" lon="121.606630"><ele>1280</ele></trkpt>
+<trkpt lat="24.788165" lon="121.606279"><ele>1313</ele></trkpt>
+<trkpt lat="24.788844" lon="121.606051"><ele>1331</ele></trkpt>
+<trkpt lat="24.789490" lon="121.605716"><ele>1338</ele></trkpt>
+<trkpt lat="24.789642" lon="121.605017"><ele>1348</ele></trkpt>
+<trkpt lat="24.789714" lon="121.604240"><ele>1370</ele></trkpt>
+<trkpt lat="24.789923" lon="121.603485"><ele>1400</ele></trkpt>
+<trkpt lat="24.789555" lon="121.602873"><ele>1413</ele></trkpt>
+<trkpt lat="24.789436" lon="121.602795"><ele>1413</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

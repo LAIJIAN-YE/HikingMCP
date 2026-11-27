@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>瑞泉古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408871567"><text>OpenStreetMap way 408871567</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.155773" lon="121.599562"><name>登山口（低端）</name></wpt>
+<trk><name>瑞泉古道</name>
+<trkseg>
+<trkpt lat="25.155773" lon="121.599562"><ele>499</ele></trkpt>
+<trkpt lat="25.155831" lon="121.600339"><ele>497</ele></trkpt>
+<trkpt lat="25.155569" lon="121.601032"><ele>524</ele></trkpt>
+<trkpt lat="25.155834" lon="121.601745"><ele>542</ele></trkpt>
+<trkpt lat="25.155872" lon="121.602511"><ele>548</ele></trkpt>
+<trkpt lat="25.155480" lon="121.603050"><ele>560</ele></trkpt>
+<trkpt lat="25.155784" lon="121.603511"><ele>560</ele></trkpt>
+<trkpt lat="25.156395" lon="121.603858"><ele>561</ele></trkpt>
+<trkpt lat="25.156592" lon="121.604499"><ele>563</ele></trkpt>
+<trkpt lat="25.156633" lon="121.605233"><ele>577</ele></trkpt>
+<trkpt lat="25.156677" lon="121.605961"><ele>598</ele></trkpt>
+<trkpt lat="25.156409" lon="121.606699"><ele>598</ele></trkpt>
+<trkpt lat="25.156288" lon="121.607475"><ele>603</ele></trkpt>
+<trkpt lat="25.156355" lon="121.608252"><ele>606</ele></trkpt>
+<trkpt lat="25.156496" lon="121.609005"><ele>595</ele></trkpt>
+<trkpt lat="25.157163" lon="121.609241"><ele>576</ele></trkpt>
+<trkpt lat="25.157719" lon="121.609691"><ele>560</ele></trkpt>
+<trkpt lat="25.158009" lon="121.610206"><ele>553</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

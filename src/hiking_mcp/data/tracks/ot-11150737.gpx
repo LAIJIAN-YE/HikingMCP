@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>青龍山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11150737"><text>OpenStreetMap relation 11150737</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.850763" lon="120.913867"><name>登山口（低端）</name></wpt>
+<trk><name>青龍山步道</name>
+<trkseg>
+<trkpt lat="23.850763" lon="120.913867"><ele>779</ele></trkpt>
+<trkpt lat="23.850058" lon="120.913893"><ele>779</ele></trkpt>
+<trkpt lat="23.849357" lon="120.913742"><ele>786</ele></trkpt>
+<trkpt lat="23.848680" lon="120.913689"><ele>801</ele></trkpt>
+<trkpt lat="23.848251" lon="120.914284"><ele>794</ele></trkpt>
+<trkpt lat="23.848574" lon="120.914965"><ele>800</ele></trkpt>
+<trkpt lat="23.848157" lon="120.915413"><ele>821</ele></trkpt>
+<trkpt lat="23.847970" lon="120.915947"><ele>839</ele></trkpt>
+<trkpt lat="23.847300" lon="120.916176"><ele>853</ele></trkpt>
+<trkpt lat="23.847033" lon="120.916754"><ele>862</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

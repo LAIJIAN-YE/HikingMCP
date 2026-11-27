@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北合歡山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14698660"><text>OpenStreetMap relation 14698660</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.165674" lon="121.289383"><name>登山口（低端）</name></wpt>
+<trk><name>北合歡山步道</name>
+<trkseg>
+<trkpt lat="24.165674" lon="121.289383"><ele>2946</ele></trkpt>
+<trkpt lat="24.166333" lon="121.289202"><ele>2967</ele></trkpt>
+<trkpt lat="24.166992" lon="121.289153"><ele>2990</ele></trkpt>
+<trkpt lat="24.167557" lon="121.288724"><ele>3021</ele></trkpt>
+<trkpt lat="24.168258" lon="121.288564"><ele>3038</ele></trkpt>
+<trkpt lat="24.168804" lon="121.288211"><ele>3060</ele></trkpt>
+<trkpt lat="24.169214" lon="121.287966"><ele>3072</ele></trkpt>
+<trkpt lat="24.169925" lon="121.287895"><ele>3097</ele></trkpt>
+<trkpt lat="24.170627" lon="121.287820"><ele>3129</ele></trkpt>
+<trkpt lat="24.171287" lon="121.287715"><ele>3162</ele></trkpt>
+<trkpt lat="24.171966" lon="121.287503"><ele>3194</ele></trkpt>
+<trkpt lat="24.172668" lon="121.287588"><ele>3212</ele></trkpt>
+<trkpt lat="24.173350" lon="121.287397"><ele>3237</ele></trkpt>
+<trkpt lat="24.173981" lon="121.287064"><ele>3258</ele></trkpt>
+<trkpt lat="24.174605" lon="121.286795"><ele>3280</ele></trkpt>
+<trkpt lat="24.175249" lon="121.286502"><ele>3295</ele></trkpt>
+<trkpt lat="24.175820" lon="121.286044"><ele>3301</ele></trkpt>
+<trkpt lat="24.176503" lon="121.285884"><ele>3319</ele></trkpt>
+<trkpt lat="24.177117" lon="121.285585"><ele>3320</ele></trkpt>
+<trkpt lat="24.177770" lon="121.285328"><ele>3326</ele></trkpt>
+<trkpt lat="24.178461" lon="121.285136"><ele>3332</ele></trkpt>
+<trkpt lat="24.179102" lon="121.284784"><ele>3343</ele></trkpt>
+<trkpt lat="24.179774" lon="121.284513"><ele>3344</ele></trkpt>
+<trkpt lat="24.180274" lon="121.283957"><ele>3365</ele></trkpt>
+<trkpt lat="24.180830" lon="121.283469"><ele>3377</ele></trkpt>
+<trkpt lat="24.181366" lon="121.282951"><ele>3388</ele></trkpt>
+<trkpt lat="24.181623" lon="121.282334"><ele>3401</ele></trkpt>
+<trkpt lat="24.181510" lon="121.281677"><ele>3409</ele></trkpt>
+<trkpt lat="24.181488" lon="121.281573"><ele>3409</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大粗坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12773700"><text>OpenStreetMap relation 12773700</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.097355" lon="121.847480"><name>登山口（低端）</name></wpt>
+<trk><name>大粗坑古道</name>
+<trkseg>
+<trkpt lat="25.097355" lon="121.847480"><ele>425</ele></trkpt>
+<trkpt lat="25.096901" lon="121.847305"><ele>409</ele></trkpt>
+<trkpt lat="25.096350" lon="121.846877"><ele>403</ele></trkpt>
+<trkpt lat="25.095713" lon="121.846837"><ele>384</ele></trkpt>
+<trkpt lat="25.095304" lon="121.846973"><ele>367</ele></trkpt>
+<trkpt lat="25.094796" lon="121.846703"><ele>353</ele></trkpt>
+<trkpt lat="25.094482" lon="121.846154"><ele>336</ele></trkpt>
+<trkpt lat="25.093982" lon="121.845681"><ele>324</ele></trkpt>
+<trkpt lat="25.093529" lon="121.845082"><ele>310</ele></trkpt>
+<trkpt lat="25.093013" lon="121.844587"><ele>292</ele></trkpt>
+<trkpt lat="25.092567" lon="121.843992"><ele>286</ele></trkpt>
+<trkpt lat="25.092020" lon="121.843553"><ele>277</ele></trkpt>
+<trkpt lat="25.091520" lon="121.843007"><ele>260</ele></trkpt>
+<trkpt lat="25.091032" lon="121.842435"><ele>232</ele></trkpt>
+<trkpt lat="25.091007" lon="121.842347"><ele>230</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.097648" lon="121.847989"><ele>451</ele></trkpt>
+<trkpt lat="25.097523" lon="121.847522"><ele>430</ele></trkpt>
+<trkpt lat="25.098224" lon="121.847701"><ele>462</ele></trkpt>
+<trkpt lat="25.098579" lon="121.847060"><ele>472</ele></trkpt>
+<trkpt lat="25.098581" lon="121.846293"><ele>480</ele></trkpt>
+<trkpt lat="25.098367" lon="121.845555"><ele>488</ele></trkpt>
+<trkpt lat="25.098883" lon="121.846012"><ele>499</ele></trkpt>
+<trkpt lat="25.099042" lon="121.846767"><ele>507</ele></trkpt>
+<trkpt lat="25.099319" lon="121.847474"><ele>518</ele></trkpt>
+<trkpt lat="25.099353" lon="121.848003"><ele>526</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

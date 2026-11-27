@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>梅龍步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19344221"><text>OpenStreetMap relation 19344221</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.176481" lon="120.563163"><name>登山口（低端）</name></wpt>
+<trk><name>梅龍步道</name>
+<trkseg>
+<trkpt lat="23.176481" lon="120.563163"><ele>919</ele></trkpt>
+<trkpt lat="23.176659" lon="120.563028"><ele>904</ele></trkpt>
+<trkpt lat="23.176846" lon="120.562830"><ele>882</ele></trkpt>
+<trkpt lat="23.176951" lon="120.562202"><ele>859</ele></trkpt>
+<trkpt lat="23.177433" lon="120.562749"><ele>842</ele></trkpt>
+<trkpt lat="23.177639" lon="120.562509"><ele>824</ele></trkpt>
+<trkpt lat="23.177953" lon="120.562615"><ele>809</ele></trkpt>
+<trkpt lat="23.177674" lon="120.561905"><ele>794</ele></trkpt>
+<trkpt lat="23.178228" lon="120.562188"><ele>774</ele></trkpt>
+<trkpt lat="23.178360" lon="120.561881"><ele>751</ele></trkpt>
+<trkpt lat="23.178639" lon="120.561927"><ele>739</ele></trkpt>
+<trkpt lat="23.178909" lon="120.561797"><ele>724</ele></trkpt>
+<trkpt lat="23.178871" lon="120.561398"><ele>714</ele></trkpt>
+<trkpt lat="23.179303" lon="120.561335"><ele>695</ele></trkpt>
+<trkpt lat="23.179752" lon="120.561529"><ele>688</ele></trkpt>
+<trkpt lat="23.179821" lon="120.561426"><ele>685</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.176276" lon="120.563258"><ele>936</ele></trkpt>
+<trkpt lat="23.176431" lon="120.563177"><ele>922</ele></trkpt>
+<trkpt lat="23.176322" lon="120.563630"><ele>968</ele></trkpt>
+<trkpt lat="23.175887" lon="120.563081"><ele>951</ele></trkpt>
+<trkpt lat="23.175735" lon="120.563553"><ele>991</ele></trkpt>
+<trkpt lat="23.175528" lon="120.563949"><ele>1030</ele></trkpt>
+<trkpt lat="23.175840" lon="120.564564"><ele>1056</ele></trkpt>
+<trkpt lat="23.175671" lon="120.564998"><ele>1085</ele></trkpt>
+<trkpt lat="23.175632" lon="120.564975"><ele>1085</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

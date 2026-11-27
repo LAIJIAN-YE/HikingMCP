@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>溪西股溪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1269083469"><text>OpenStreetMap way 1269083469</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.103551" lon="121.745956"><name>登山口（低端）</name></wpt>
+<trk><name>溪西股溪步道</name>
+<trkseg>
+<trkpt lat="25.103551" lon="121.745956"><ele>50</ele></trkpt>
+<trkpt lat="25.104238" lon="121.745991"><ele>73</ele></trkpt>
+<trkpt lat="25.104907" lon="121.746246"><ele>83</ele></trkpt>
+<trkpt lat="25.105459" lon="121.746575"><ele>98</ele></trkpt>
+<trkpt lat="25.105908" lon="121.747064"><ele>113</ele></trkpt>
+<trkpt lat="25.106195" lon="121.747285"><ele>125</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

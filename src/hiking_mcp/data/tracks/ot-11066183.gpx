@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>岐山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11066183"><text>OpenStreetMap relation 11066183</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.975184" lon="121.595145"><name>登山口（低端）</name></wpt>
+<trk><name>岐山古道</name>
+<trkseg>
+<trkpt lat="24.970362" lon="121.606420"><ele>336</ele></trkpt>
+<trkpt lat="24.970696" lon="121.605733"><ele>335</ele></trkpt>
+<trkpt lat="24.970996" lon="121.605035"><ele>341</ele></trkpt>
+<trkpt lat="24.971340" lon="121.604419"><ele>337</ele></trkpt>
+<trkpt lat="24.971725" lon="121.603861"><ele>344</ele></trkpt>
+<trkpt lat="24.971969" lon="121.603171"><ele>325</ele></trkpt>
+<trkpt lat="24.972493" lon="121.602687"><ele>331</ele></trkpt>
+<trkpt lat="24.972896" lon="121.602356"><ele>340</ele></trkpt>
+<trkpt lat="24.972853" lon="121.601585"><ele>324</ele></trkpt>
+<trkpt lat="24.973341" lon="121.601096"><ele>330</ele></trkpt>
+<trkpt lat="24.973657" lon="121.600416"><ele>321</ele></trkpt>
+<trkpt lat="24.973538" lon="121.599700"><ele>313</ele></trkpt>
+<trkpt lat="24.973863" lon="121.599116"><ele>317</ele></trkpt>
+<trkpt lat="24.974035" lon="121.598426"><ele>306</ele></trkpt>
+<trkpt lat="24.974234" lon="121.597777"><ele>299</ele></trkpt>
+<trkpt lat="24.974584" lon="121.597115"><ele>305</ele></trkpt>
+<trkpt lat="24.974449" lon="121.596376"><ele>299</ele></trkpt>
+<trkpt lat="24.974699" lon="121.595705"><ele>295</ele></trkpt>
+<trkpt lat="24.975183" lon="121.595147"><ele>310</ele></trkpt>
+<trkpt lat="24.975184" lon="121.595145"><ele>310</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

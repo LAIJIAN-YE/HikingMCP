@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>肚兜角步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/978651351"><text>OpenStreetMap way 978651351</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.655554" lon="120.953386"><name>登山口（低端）</name></wpt>
+<trk><name>肚兜角步道</name>
+<trkseg>
+<trkpt lat="24.652068" lon="120.950948"><ele>81</ele></trkpt>
+<trkpt lat="24.652687" lon="120.950593"><ele>77</ele></trkpt>
+<trkpt lat="24.653400" lon="120.950579"><ele>80</ele></trkpt>
+<trkpt lat="24.654067" lon="120.950864"><ele>79</ele></trkpt>
+<trkpt lat="24.654582" lon="120.951397"><ele>78</ele></trkpt>
+<trkpt lat="24.654925" lon="120.952093"><ele>79</ele></trkpt>
+<trkpt lat="24.655264" lon="120.952791"><ele>72</ele></trkpt>
+<trkpt lat="24.655554" lon="120.953386"><ele>71</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

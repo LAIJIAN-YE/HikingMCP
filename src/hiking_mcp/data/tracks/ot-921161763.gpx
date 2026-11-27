@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>堤上步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/921161763"><text>OpenStreetMap way 921161763</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.611781" lon="121.526545"><name>登山口（低端）</name></wpt>
+<trk><name>堤上步道</name>
+<trkseg>
+<trkpt lat="24.611781" lon="121.526545"><ele>295</ele></trkpt>
+<trkpt lat="24.612005" lon="121.525902"><ele>292</ele></trkpt>
+<trkpt lat="24.612338" lon="121.525200"><ele>298</ele></trkpt>
+<trkpt lat="24.612746" lon="121.524555"><ele>304</ele></trkpt>
+<trkpt lat="24.613284" lon="121.524248"><ele>314</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

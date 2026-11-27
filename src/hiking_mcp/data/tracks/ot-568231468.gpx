@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>眉有岩山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/568231468"><text>OpenStreetMap way 568231468</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.517438" lon="121.378926"><name>登山口（低端）</name></wpt>
+<trk><name>眉有岩山步道</name>
+<trkseg>
+<trkpt lat="24.517438" lon="121.378926"><ele>1874</ele></trkpt>
+<trkpt lat="24.517164" lon="121.379465"><ele>1924</ele></trkpt>
+<trkpt lat="24.517016" lon="121.379926"><ele>1966</ele></trkpt>
+<trkpt lat="24.516591" lon="121.380422"><ele>2015</ele></trkpt>
+<trkpt lat="24.516352" lon="121.381009"><ele>2060</ele></trkpt>
+<trkpt lat="24.515787" lon="121.381316"><ele>2101</ele></trkpt>
+<trkpt lat="24.515516" lon="121.382008"><ele>2139</ele></trkpt>
+<trkpt lat="24.515069" lon="121.382488"><ele>2156</ele></trkpt>
+<trkpt lat="24.514507" lon="121.382892"><ele>2188</ele></trkpt>
+<trkpt lat="24.514055" lon="121.382708"><ele>2211</ele></trkpt>
+<trkpt lat="24.513548" lon="121.382687"><ele>2287</ele></trkpt>
+<trkpt lat="24.512976" lon="121.383055"><ele>2283</ele></trkpt>
+<trkpt lat="24.512448" lon="121.383560"><ele>2288</ele></trkpt>
+<trkpt lat="24.511989" lon="121.384128"><ele>2290</ele></trkpt>
+<trkpt lat="24.511502" lon="121.383806"><ele>2266</ele></trkpt>
+<trkpt lat="24.510952" lon="121.383734"><ele>2230</ele></trkpt>
+<trkpt lat="24.510362" lon="121.383498"><ele>2193</ele></trkpt>
+<trkpt lat="24.510238" lon="121.382726"><ele>2171</ele></trkpt>
+<trkpt lat="24.510318" lon="121.382003"><ele>2140</ele></trkpt>
+<trkpt lat="24.510489" lon="121.381251"><ele>2116</ele></trkpt>
+<trkpt lat="24.510777" lon="121.380531"><ele>2096</ele></trkpt>
+<trkpt lat="24.510892" lon="121.379767"><ele>2089</ele></trkpt>
+<trkpt lat="24.510365" lon="121.379371"><ele>2088</ele></trkpt>
+<trkpt lat="24.510868" lon="121.379176"><ele>2071</ele></trkpt>
+<trkpt lat="24.511587" lon="121.379156"><ele>2038</ele></trkpt>
+<trkpt lat="24.512303" lon="121.379085"><ele>2010</ele></trkpt>
+<trkpt lat="24.512901" lon="121.379174"><ele>1998</ele></trkpt>
+<trkpt lat="24.513448" lon="121.378807"><ele>1974</ele></trkpt>
+<trkpt lat="24.513980" lon="121.378754"><ele>1971</ele></trkpt>
+<trkpt lat="24.514636" lon="121.378731"><ele>1971</ele></trkpt>
+<trkpt lat="24.515243" lon="121.378398"><ele>1957</ele></trkpt>
+<trkpt lat="24.515855" lon="121.378261"><ele>1934</ele></trkpt>
+<trkpt lat="24.516562" lon="121.378374"><ele>1913</ele></trkpt>
+<trkpt lat="24.516796" lon="121.378334"><ele>1913</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

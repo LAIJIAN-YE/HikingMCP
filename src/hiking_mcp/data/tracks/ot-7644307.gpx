@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>秀崎山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7644307"><text>OpenStreetMap relation 7644307</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.108815" lon="121.821509"><name>登山口（低端）</name></wpt>
+<trk><name>秀崎山登山步道</name>
+<trkseg>
+<trkpt lat="25.112553" lon="121.813518"><ele>145</ele></trkpt>
+<trkpt lat="25.112250" lon="121.814063"><ele>152</ele></trkpt>
+<trkpt lat="25.111889" lon="121.814497"><ele>163</ele></trkpt>
+<trkpt lat="25.111677" lon="121.814423"><ele>161</ele></trkpt>
+<trkpt lat="25.112121" lon="121.813980"><ele>152</ele></trkpt>
+<trkpt lat="25.111782" lon="121.814387"><ele>161</ele></trkpt>
+<trkpt lat="25.111452" lon="121.814887"><ele>170</ele></trkpt>
+<trkpt lat="25.111149" lon="121.814917"><ele>173</ele></trkpt>
+<trkpt lat="25.111458" lon="121.815594"><ele>167</ele></trkpt>
+<trkpt lat="25.111226" lon="121.816301"><ele>163</ele></trkpt>
+<trkpt lat="25.110958" lon="121.816952"><ele>152</ele></trkpt>
+<trkpt lat="25.111073" lon="121.817736"><ele>143</ele></trkpt>
+<trkpt lat="25.111262" lon="121.818501"><ele>137</ele></trkpt>
+<trkpt lat="25.111240" lon="121.819270"><ele>138</ele></trkpt>
+<trkpt lat="25.111374" lon="121.819936"><ele>143</ele></trkpt>
+<trkpt lat="25.111498" lon="121.820718"><ele>155</ele></trkpt>
+<trkpt lat="25.111693" lon="121.821436"><ele>172</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.111249" lon="121.816479"><ele>162</ele></trkpt>
+<trkpt lat="25.111734" lon="121.816715"><ele>158</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.110213" lon="121.821011"><ele>116</ele></trkpt>
+<trkpt lat="25.110723" lon="121.820505"><ele>132</ele></trkpt>
+<trkpt lat="25.111129" lon="121.819852"><ele>138</ele></trkpt>
+<trkpt lat="25.110783" lon="121.820253"><ele>131</ele></trkpt>
+<trkpt lat="25.110290" lon="121.820831"><ele>118</ele></trkpt>
+<trkpt lat="25.109647" lon="121.821050"><ele>112</ele></trkpt>
+<trkpt lat="25.108966" lon="121.821241"><ele>105</ele></trkpt>
+<trkpt lat="25.108815" lon="121.821509"><ele>99</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

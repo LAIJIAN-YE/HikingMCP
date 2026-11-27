@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>長春祠步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17462377"><text>OpenStreetMap relation 17462377</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.160955" lon="121.604399"><name>登山口（低端）</name></wpt>
+<trk><name>長春祠步道</name>
+<trkseg>
+<trkpt lat="24.160214" lon="121.605913"><ele>127</ele></trkpt>
+<trkpt lat="24.159651" lon="121.605436"><ele>127</ele></trkpt>
+<trkpt lat="24.159030" lon="121.605221"><ele>161</ele></trkpt>
+<trkpt lat="24.158546" lon="121.605416"><ele>172</ele></trkpt>
+<trkpt lat="24.159252" lon="121.605508"><ele>148</ele></trkpt>
+<trkpt lat="24.159673" lon="121.605093"><ele>130</ele></trkpt>
+<trkpt lat="24.159868" lon="121.604990"><ele>128</ele></trkpt>
+<trkpt lat="24.159955" lon="121.604765"><ele>130</ele></trkpt>
+<trkpt lat="24.160099" lon="121.604412"><ele>147</ele></trkpt>
+<trkpt lat="24.160179" lon="121.603644"><ele>180</ele></trkpt>
+<trkpt lat="24.160309" lon="121.602918"><ele>234</ele></trkpt>
+<trkpt lat="24.160846" lon="121.602915"><ele>179</ele></trkpt>
+<trkpt lat="24.160872" lon="121.603159"><ele>163</ele></trkpt>
+<trkpt lat="24.160600" lon="121.603837"><ele>147</ele></trkpt>
+<trkpt lat="24.160955" lon="121.604399"><ele>125</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

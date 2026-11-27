@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>105線林道 (四圍仙山步道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1116547773"><text>OpenStreetMap way 1116547773</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.566537" lon="121.424556"><name>登山口（低端）</name></wpt>
+<trk><name>105線林道 (四圍仙山步道)</name>
+<trkseg>
+<trkpt lat="24.566537" lon="121.424556"><ele>1742</ele></trkpt>
+<trkpt lat="24.566236" lon="121.423867"><ele>1733</ele></trkpt>
+<trkpt lat="24.566433" lon="121.423129"><ele>1739</ele></trkpt>
+<trkpt lat="24.566863" lon="121.422495"><ele>1741</ele></trkpt>
+<trkpt lat="24.567520" lon="121.422185"><ele>1747</ele></trkpt>
+<trkpt lat="24.568156" lon="121.421831"><ele>1751</ele></trkpt>
+<trkpt lat="24.568734" lon="121.421448"><ele>1749</ele></trkpt>
+<trkpt lat="24.569022" lon="121.420738"><ele>1754</ele></trkpt>
+<trkpt lat="24.569412" lon="121.420087"><ele>1757</ele></trkpt>
+<trkpt lat="24.569790" lon="121.419419"><ele>1757</ele></trkpt>
+<trkpt lat="24.569901" lon="121.419258"><ele>1755</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

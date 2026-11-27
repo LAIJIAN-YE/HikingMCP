@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>薯榔尖登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7530780"><text>OpenStreetMap relation 7530780</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.024506" lon="121.720700"><name>登山口（低端）</name></wpt>
+<trk><name>薯榔尖登山步道</name>
+<trkseg>
+<trkpt lat="25.024506" lon="121.720700"><ele>257</ele></trkpt>
+<trkpt lat="25.025130" lon="121.720305"><ele>271</ele></trkpt>
+<trkpt lat="25.025755" lon="121.719912"><ele>301</ele></trkpt>
+<trkpt lat="25.026381" lon="121.719520"><ele>308</ele></trkpt>
+<trkpt lat="25.026853" lon="121.719184"><ele>317</ele></trkpt>
+<trkpt lat="25.026981" lon="121.718761"><ele>332</ele></trkpt>
+<trkpt lat="25.027046" lon="121.718065"><ele>366</ele></trkpt>
+<trkpt lat="25.027532" lon="121.717818"><ele>399</ele></trkpt>
+<trkpt lat="25.028063" lon="121.717930"><ele>422</ele></trkpt>
+<trkpt lat="25.027750" lon="121.717222"><ele>440</ele></trkpt>
+<trkpt lat="25.028142" lon="121.716890"><ele>460</ele></trkpt>
+<trkpt lat="25.028171" lon="121.716123"><ele>491</ele></trkpt>
+<trkpt lat="25.028157" lon="121.715331"><ele>512</ele></trkpt>
+<trkpt lat="25.028130" lon="121.714540"><ele>535</ele></trkpt>
+<trkpt lat="25.028208" lon="121.713903"><ele>571</ele></trkpt>
+<trkpt lat="25.028416" lon="121.713547"><ele>582</ele></trkpt>
+<trkpt lat="25.028439" lon="121.713306"><ele>579</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

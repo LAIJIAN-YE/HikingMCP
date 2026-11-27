@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紫微保甲路步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/288188996"><text>OpenStreetMap way 288188996</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.905551" lon="121.402005"><name>登山口（低端）</name></wpt>
+<trk><name>紫微保甲路步道</name>
+<trkseg>
+<trkpt lat="24.905551" lon="121.402005"><ele>228</ele></trkpt>
+<trkpt lat="24.905649" lon="121.402723"><ele>248</ele></trkpt>
+<trkpt lat="24.905812" lon="121.403389"><ele>248</ele></trkpt>
+<trkpt lat="24.905886" lon="121.403982"><ele>266</ele></trkpt>
+<trkpt lat="24.906519" lon="121.404194"><ele>240</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

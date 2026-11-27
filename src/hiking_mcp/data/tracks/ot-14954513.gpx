@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>靈山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14954513"><text>OpenStreetMap relation 14954513</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.909296" lon="120.519901"><name>登山口（低端）</name></wpt>
+<trk><name>靈山步道</name>
+<trkseg>
+<trkpt lat="22.909296" lon="120.519901"><ele>159</ele></trkpt>
+<trkpt lat="22.909358" lon="120.519162"><ele>175</ele></trkpt>
+<trkpt lat="22.909807" lon="120.519445"><ele>185</ele></trkpt>
+<trkpt lat="22.910367" lon="120.519367"><ele>202</ele></trkpt>
+<trkpt lat="22.910859" lon="120.518954"><ele>230</ele></trkpt>
+<trkpt lat="22.911113" lon="120.519531"><ele>226</ele></trkpt>
+<trkpt lat="22.911652" lon="120.519297"><ele>254</ele></trkpt>
+<trkpt lat="22.911752" lon="120.518576"><ele>267</ele></trkpt>
+<trkpt lat="22.912061" lon="120.518359"><ele>284</ele></trkpt>
+<trkpt lat="22.912495" lon="120.518489"><ele>282</ele></trkpt>
+<trkpt lat="22.912107" lon="120.517857"><ele>293</ele></trkpt>
+<trkpt lat="22.911680" lon="120.517229"><ele>310</ele></trkpt>
+<trkpt lat="22.911286" lon="120.516584"><ele>321</ele></trkpt>
+<trkpt lat="22.910805" lon="120.516083"><ele>335</ele></trkpt>
+<trkpt lat="22.910257" lon="120.515727"><ele>352</ele></trkpt>
+<trkpt lat="22.909887" lon="120.515427"><ele>352</ele></trkpt>
+<trkpt lat="22.909333" lon="120.514957"><ele>362</ele></trkpt>
+<trkpt lat="22.909229" lon="120.514694"><ele>357</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

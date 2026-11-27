@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紅淡山步道A4路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/21423230"><text>OpenStreetMap relation 21423230</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.121824" lon="121.743573"><name>登山口（低端）</name></wpt>
+<trk><name>紅淡山步道A4路線</name>
+<trkseg>
+<trkpt lat="25.121287" lon="121.749194"><ele>156</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.122403" lon="121.744780"><ele>77</ele></trkpt>
+<trkpt lat="25.122556" lon="121.744388"><ele>60</ele></trkpt>
+<trkpt lat="25.122841" lon="121.743658"><ele>33</ele></trkpt>
+<trkpt lat="25.123126" lon="121.742929"><ele>17</ele></trkpt>
+<trkpt lat="25.123045" lon="121.742142"><ele>10</ele></trkpt>
+<trkpt lat="25.123002" lon="121.741892"><ele>12</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.122030" lon="121.744194"><ele>62</ele></trkpt>
+<trkpt lat="25.121793" lon="121.744476"><ele>64</ele></trkpt>
+<trkpt lat="25.122072" lon="121.744468"><ele>70</ele></trkpt>
+<trkpt lat="25.122359" lon="121.744569"><ele>73</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.119900" lon="121.750582"><ele>175</ele></trkpt>
+<trkpt lat="25.120434" lon="121.750217"><ele>169</ele></trkpt>
+<trkpt lat="25.120631" lon="121.749492"><ele>154</ele></trkpt>
+<trkpt lat="25.121213" lon="121.749189"><ele>156</ele></trkpt>
+<trkpt lat="25.121861" lon="121.748874"><ele>139</ele></trkpt>
+<trkpt lat="25.122510" lon="121.748559"><ele>128</ele></trkpt>
+<trkpt lat="25.122658" lon="121.747789"><ele>119</ele></trkpt>
+<trkpt lat="25.122581" lon="121.747001"><ele>109</ele></trkpt>
+<trkpt lat="25.122380" lon="121.746254"><ele>94</ele></trkpt>
+<trkpt lat="25.121824" lon="121.745804"><ele>96</ele></trkpt>
+<trkpt lat="25.121913" lon="121.745089"><ele>86</ele></trkpt>
+<trkpt lat="25.122377" lon="121.744694"><ele>76</ele></trkpt>
+<trkpt lat="25.122087" lon="121.744021"><ele>56</ele></trkpt>
+<trkpt lat="25.121888" lon="121.744127"><ele>59</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.119472" lon="121.750758"><ele>180</ele></trkpt>
+<trkpt lat="25.119786" lon="121.750571"><ele>176</ele></trkpt>
+<trkpt lat="25.119087" lon="121.750404"><ele>190</ele></trkpt>
+<trkpt lat="25.118959" lon="121.749876"><ele>189</ele></trkpt>
+<trkpt lat="25.118878" lon="121.750632"><ele>199</ele></trkpt>
+<trkpt lat="25.118792" lon="121.751365"><ele>193</ele></trkpt>
+<trkpt lat="25.118884" lon="121.752088"><ele>193</ele></trkpt>
+<trkpt lat="25.118765" lon="121.752011"><ele>196</ele></trkpt>
+<trkpt lat="25.118778" lon="121.751882"><ele>196</ele></trkpt>
+<trkpt lat="25.118739" lon="121.752323"><ele>193</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.121904" lon="121.743946"><ele>54</ele></trkpt>
+<trkpt lat="25.122216" lon="121.743752"><ele>41</ele></trkpt>
+<trkpt lat="25.121950" lon="121.743340"><ele>24</ele></trkpt>
+<trkpt lat="25.122056" lon="121.742913"><ele>19</ele></trkpt>
+<trkpt lat="25.122773" lon="121.742854"><ele>19</ele></trkpt>
+<trkpt lat="25.122901" lon="121.743137"><ele>24</ele></trkpt>
+<trkpt lat="25.122362" lon="121.743664"><ele>36</ele></trkpt>
+<trkpt lat="25.121821" lon="121.744076"><ele>55</ele></trkpt>
+<trkpt lat="25.121824" lon="121.743573"><ele>36</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

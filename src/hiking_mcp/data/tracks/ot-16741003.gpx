@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>百拉卡公路人車分道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16741003"><text>OpenStreetMap relation 16741003</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.180010" lon="121.542509"><name>登山口（低端）</name></wpt>
+<trk><name>百拉卡公路人車分道</name>
+<trkseg>
+<trkpt lat="25.180010" lon="121.542509"><ele>772</ele></trkpt>
+<trkpt lat="25.180242" lon="121.541821"><ele>763</ele></trkpt>
+<trkpt lat="25.180790" lon="121.541415"><ele>783</ele></trkpt>
+<trkpt lat="25.180717" lon="121.540702"><ele>770</ele></trkpt>
+<trkpt lat="25.181151" lon="121.540116"><ele>794</ele></trkpt>
+<trkpt lat="25.181164" lon="121.539492"><ele>797</ele></trkpt>
+<trkpt lat="25.180594" lon="121.539048"><ele>792</ele></trkpt>
+<trkpt lat="25.180256" lon="121.538350"><ele>806</ele></trkpt>
+<trkpt lat="25.179867" lon="121.537764"><ele>797</ele></trkpt>
+<trkpt lat="25.179805" lon="121.537113"><ele>797</ele></trkpt>
+<trkpt lat="25.180195" lon="121.536459"><ele>809</ele></trkpt>
+<trkpt lat="25.180637" lon="121.535833"><ele>805</ele></trkpt>
+<trkpt lat="25.181166" lon="121.535320"><ele>811</ele></trkpt>
+<trkpt lat="25.181466" lon="121.534608"><ele>812</ele></trkpt>
+<trkpt lat="25.181653" lon="121.533861"><ele>817</ele></trkpt>
+<trkpt lat="25.181671" lon="121.533075"><ele>816</ele></trkpt>
+<trkpt lat="25.181648" lon="121.532347"><ele>823</ele></trkpt>
+<trkpt lat="25.181795" lon="121.531644"><ele>823</ele></trkpt>
+<trkpt lat="25.182048" lon="121.530931"><ele>830</ele></trkpt>
+<trkpt lat="25.182297" lon="121.530268"><ele>832</ele></trkpt>
+<trkpt lat="25.182885" lon="121.529826"><ele>836</ele></trkpt>
+<trkpt lat="25.183185" lon="121.529215"><ele>835</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

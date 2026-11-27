@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>咬人狗坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12938018"><text>OpenStreetMap relation 12938018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.141736" lon="120.746565"><name>登山口（低端）</name></wpt>
+<trk><name>咬人狗坑步道</name>
+<trkseg>
+<trkpt lat="24.139642" lon="120.751139"><ele>406</ele></trkpt>
+<trkpt lat="24.139581" lon="120.751918"><ele>420</ele></trkpt>
+<trkpt lat="24.139850" lon="120.752623"><ele>460</ele></trkpt>
+<trkpt lat="24.140117" lon="120.753128"><ele>455</ele></trkpt>
+<trkpt lat="24.139450" lon="120.752842"><ele>476</ele></trkpt>
+<trkpt lat="24.139163" lon="120.752310"><ele>473</ele></trkpt>
+<trkpt lat="24.139450" lon="120.751587"><ele>417</ele></trkpt>
+<trkpt lat="24.139702" lon="120.750852"><ele>401</ele></trkpt>
+<trkpt lat="24.140016" lon="120.750166"><ele>388</ele></trkpt>
+<trkpt lat="24.140001" lon="120.749420"><ele>371</ele></trkpt>
+<trkpt lat="24.139828" lon="120.748726"><ele>353</ele></trkpt>
+<trkpt lat="24.139466" lon="120.748084"><ele>347</ele></trkpt>
+<trkpt lat="24.139873" lon="120.747562"><ele>345</ele></trkpt>
+<trkpt lat="24.140550" lon="120.747353"><ele>328</ele></trkpt>
+<trkpt lat="24.141207" lon="120.747037"><ele>319</ele></trkpt>
+<trkpt lat="24.141736" lon="120.746565"><ele>308</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

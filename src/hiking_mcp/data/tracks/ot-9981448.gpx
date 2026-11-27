@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>黃金水道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/9981448"><text>OpenStreetMap relation 9981448</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.114617" lon="121.861699"><name>登山口（低端）</name></wpt>
+<trk><name>黃金水道</name>
+<trkseg>
+<trkpt lat="25.111676" lon="121.853295"><ele>190</ele></trkpt>
+<trkpt lat="25.112163" lon="121.853725"><ele>187</ele></trkpt>
+<trkpt lat="25.112202" lon="121.853684"><ele>186</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.115675" lon="121.857422"><ele>152</ele></trkpt>
+<trkpt lat="25.115838" lon="121.857956"><ele>158</ele></trkpt>
+<trkpt lat="25.115444" lon="121.858597"><ele>182</ele></trkpt>
+<trkpt lat="25.115364" lon="121.859382"><ele>184</ele></trkpt>
+<trkpt lat="25.115703" lon="121.859962"><ele>176</ele></trkpt>
+<trkpt lat="25.115924" lon="121.860653"><ele>171</ele></trkpt>
+<trkpt lat="25.115723" lon="121.861267"><ele>170</ele></trkpt>
+<trkpt lat="25.115182" lon="121.861519"><ele>173</ele></trkpt>
+<trkpt lat="25.114719" lon="121.861554"><ele>168</ele></trkpt>
+<trkpt lat="25.114617" lon="121.861699"><ele>167</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

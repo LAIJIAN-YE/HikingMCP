@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>口山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/314589999"><text>OpenStreetMap way 314589999</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.639943" lon="120.864313"><name>登山口（低端）</name></wpt>
+<trk><name>口山古道</name>
+<trkseg>
+<trkpt lat="24.639943" lon="120.864313"><ele>20</ele></trkpt>
+<trkpt lat="24.640595" lon="120.864566"><ele>32</ele></trkpt>
+<trkpt lat="24.641242" lon="120.864548"><ele>42</ele></trkpt>
+<trkpt lat="24.641865" lon="120.864630"><ele>51</ele></trkpt>
+<trkpt lat="24.642460" lon="120.864210"><ele>55</ele></trkpt>
+<trkpt lat="24.643070" lon="120.863836"><ele>73</ele></trkpt>
+<trkpt lat="24.643405" lon="120.864481"><ele>62</ele></trkpt>
+<trkpt lat="24.643984" lon="120.864941"><ele>62</ele></trkpt>
+<trkpt lat="24.644617" lon="120.865246"><ele>63</ele></trkpt>
+<trkpt lat="24.645293" lon="120.865483"><ele>63</ele></trkpt>
+<trkpt lat="24.645894" lon="120.865907"><ele>67</ele></trkpt>
+<trkpt lat="24.646489" lon="120.866347"><ele>63</ele></trkpt>
+<trkpt lat="24.646924" lon="120.866971"><ele>56</ele></trkpt>
+<trkpt lat="24.647246" lon="120.867629"><ele>54</ele></trkpt>
+<trkpt lat="24.647547" lon="120.868289"><ele>59</ele></trkpt>
+<trkpt lat="24.647239" lon="120.868974"><ele>55</ele></trkpt>
+<trkpt lat="24.647168" lon="120.869657"><ele>52</ele></trkpt>
+<trkpt lat="24.647450" lon="120.870381"><ele>49</ele></trkpt>
+<trkpt lat="24.647849" lon="120.870988"><ele>46</ele></trkpt>
+<trkpt lat="24.648007" lon="120.871555"><ele>44</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

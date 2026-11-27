@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>坪頂新圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/521116553"><text>OpenStreetMap way 521116553</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.135249" lon="121.583924"><name>登山口（低端）</name></wpt>
+<trk><name>坪頂新圳步道</name>
+<trkseg>
+<trkpt lat="25.141269" lon="121.582325"><ele>460</ele></trkpt>
+<trkpt lat="25.140696" lon="121.582463"><ele>452</ele></trkpt>
+<trkpt lat="25.140038" lon="121.582344"><ele>462</ele></trkpt>
+<trkpt lat="25.139539" lon="121.582649"><ele>449</ele></trkpt>
+<trkpt lat="25.138967" lon="121.583030"><ele>446</ele></trkpt>
+<trkpt lat="25.138406" lon="121.583416"><ele>441</ele></trkpt>
+<trkpt lat="25.137847" lon="121.583642"><ele>442</ele></trkpt>
+<trkpt lat="25.137216" lon="121.583617"><ele>441</ele></trkpt>
+<trkpt lat="25.136673" lon="121.583906"><ele>438</ele></trkpt>
+<trkpt lat="25.136078" lon="121.583795"><ele>441</ele></trkpt>
+<trkpt lat="25.135501" lon="121.583935"><ele>433</ele></trkpt>
+<trkpt lat="25.135249" lon="121.583924"><ele>431</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

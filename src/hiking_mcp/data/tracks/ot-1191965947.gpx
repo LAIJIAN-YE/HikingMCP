@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>咸豐嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1191965947"><text>OpenStreetMap way 1191965947</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.002930" lon="121.735216"><name>登山口（低端）</name></wpt>
+<trk><name>咸豐嶺古道</name>
+<trkseg>
+<trkpt lat="25.008532" lon="121.733118"><ele>419</ele></trkpt>
+<trkpt lat="25.008057" lon="121.733612"><ele>427</ele></trkpt>
+<trkpt lat="25.007513" lon="121.734056"><ele>422</ele></trkpt>
+<trkpt lat="25.007322" lon="121.733714"><ele>412</ele></trkpt>
+<trkpt lat="25.006819" lon="121.733816"><ele>374</ele></trkpt>
+<trkpt lat="25.006252" lon="121.733671"><ele>344</ele></trkpt>
+<trkpt lat="25.005636" lon="121.733848"><ele>325</ele></trkpt>
+<trkpt lat="25.005052" lon="121.733934"><ele>306</ele></trkpt>
+<trkpt lat="25.004475" lon="121.734360"><ele>298</ele></trkpt>
+<trkpt lat="25.003816" lon="121.734638"><ele>288</ele></trkpt>
+<trkpt lat="25.003145" lon="121.734520"><ele>287</ele></trkpt>
+<trkpt lat="25.002930" lon="121.735216"><ele>274</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

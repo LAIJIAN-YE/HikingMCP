@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>軍艦岩親山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13178191"><text>OpenStreetMap relation 13178191</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.123695" lon="121.517268"><name>登山口（低端）</name></wpt>
+<trk><name>軍艦岩親山步道</name>
+<trkseg>
+<trkpt lat="25.123695" lon="121.517268"><ele>82</ele></trkpt>
+<trkpt lat="25.124315" lon="121.517034"><ele>97</ele></trkpt>
+<trkpt lat="25.124995" lon="121.517209"><ele>115</ele></trkpt>
+<trkpt lat="25.125674" lon="121.517093"><ele>135</ele></trkpt>
+<trkpt lat="25.126201" lon="121.517293"><ele>146</ele></trkpt>
+<trkpt lat="25.126753" lon="121.517745"><ele>155</ele></trkpt>
+<trkpt lat="25.127124" lon="121.518386"><ele>173</ele></trkpt>
+<trkpt lat="25.127530" lon="121.518794"><ele>172</ele></trkpt>
+<trkpt lat="25.128187" lon="121.519062"><ele>174</ele></trkpt>
+<trkpt lat="25.128861" lon="121.519229"><ele>186</ele></trkpt>
+<trkpt lat="25.129533" lon="121.519492"><ele>195</ele></trkpt>
+<trkpt lat="25.130177" lon="121.519193"><ele>207</ele></trkpt>
+<trkpt lat="25.130838" lon="121.519097"><ele>215</ele></trkpt>
+<trkpt lat="25.131551" lon="121.519071"><ele>217</ele></trkpt>
+<trkpt lat="25.131725" lon="121.518391"><ele>216</ele></trkpt>
+<trkpt lat="25.131786" lon="121.517642"><ele>210</ele></trkpt>
+<trkpt lat="25.131521" lon="121.517010"><ele>198</ele></trkpt>
+<trkpt lat="25.130851" lon="121.516784"><ele>188</ele></trkpt>
+<trkpt lat="25.130388" lon="121.516364"><ele>179</ele></trkpt>
+<trkpt lat="25.131058" lon="121.516149"><ele>175</ele></trkpt>
+<trkpt lat="25.131449" lon="121.515499"><ele>169</ele></trkpt>
+<trkpt lat="25.131715" lon="121.514766"><ele>155</ele></trkpt>
+<trkpt lat="25.131474" lon="121.515020"><ele>154</ele></trkpt>
+<trkpt lat="25.131016" lon="121.515633"><ele>161</ele></trkpt>
+<trkpt lat="25.130557" lon="121.516245"><ele>178</ele></trkpt>
+<trkpt lat="25.130468" lon="121.516509"><ele>180</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

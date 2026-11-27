@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>圓明寺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8799346"><text>OpenStreetMap relation 8799346</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.099348" lon="121.555904"><name>登山口（低端）</name></wpt>
+<trk><name>圓明寺步道</name>
+<trkseg>
+<trkpt lat="25.099348" lon="121.555904"><ele>108</ele></trkpt>
+<trkpt lat="25.098907" lon="121.556515"><ele>133</ele></trkpt>
+<trkpt lat="25.098483" lon="121.556841"><ele>158</ele></trkpt>
+<trkpt lat="25.097810" lon="121.557003"><ele>171</ele></trkpt>
+<trkpt lat="25.097758" lon="121.557524"><ele>185</ele></trkpt>
+<trkpt lat="25.098044" lon="121.558244"><ele>193</ele></trkpt>
+<trkpt lat="25.098104" lon="121.559015"><ele>198</ele></trkpt>
+<trkpt lat="25.098176" lon="121.559775"><ele>197</ele></trkpt>
+<trkpt lat="25.098109" lon="121.560544"><ele>197</ele></trkpt>
+<trkpt lat="25.097945" lon="121.561292"><ele>194</ele></trkpt>
+<trkpt lat="25.097779" lon="121.562047"><ele>199</ele></trkpt>
+<trkpt lat="25.098073" lon="121.562748"><ele>211</ele></trkpt>
+<trkpt lat="25.097845" lon="121.563284"><ele>221</ele></trkpt>
+<trkpt lat="25.097454" lon="121.563889"><ele>224</ele></trkpt>
+<trkpt lat="25.097553" lon="121.564657"><ele>228</ele></trkpt>
+<trkpt lat="25.098152" lon="121.565008"><ele>232</ele></trkpt>
+<trkpt lat="25.098313" lon="121.565740"><ele>231</ele></trkpt>
+<trkpt lat="25.098208" lon="121.566512"><ele>237</ele></trkpt>
+<trkpt lat="25.098442" lon="121.567188"><ele>251</ele></trkpt>
+<trkpt lat="25.098427" lon="121.567769"><ele>251</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

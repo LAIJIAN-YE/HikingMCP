@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水柳腳登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14697257"><text>OpenStreetMap relation 14697257</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.938122" lon="121.709837"><name>登山口（低端）</name></wpt>
+<trk><name>水柳腳登山步道</name>
+<trkseg>
+<trkpt lat="24.942686" lon="121.704791"><ele>378</ele></trkpt>
+<trkpt lat="24.942454" lon="121.705531"><ele>394</ele></trkpt>
+<trkpt lat="24.942570" lon="121.706294"><ele>380</ele></trkpt>
+<trkpt lat="24.942851" lon="121.706931"><ele>351</ele></trkpt>
+<trkpt lat="24.942447" lon="121.707581"><ele>325</ele></trkpt>
+<trkpt lat="24.942174" lon="121.708262"><ele>306</ele></trkpt>
+<trkpt lat="24.941496" lon="121.708506"><ele>302</ele></trkpt>
+<trkpt lat="24.940966" lon="121.708908"><ele>287</ele></trkpt>
+<trkpt lat="24.940652" lon="121.709417"><ele>273</ele></trkpt>
+<trkpt lat="24.939953" lon="121.709538"><ele>265</ele></trkpt>
+<trkpt lat="24.939313" lon="121.709813"><ele>266</ele></trkpt>
+<trkpt lat="24.938694" lon="121.710153"><ele>278</ele></trkpt>
+<trkpt lat="24.938122" lon="121.709837"><ele>284</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

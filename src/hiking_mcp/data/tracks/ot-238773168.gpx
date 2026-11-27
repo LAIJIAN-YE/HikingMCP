@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖尖山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/238773168"><text>OpenStreetMap way 238773168</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.487252" lon="120.632052"><name>登山口（低端）</name></wpt>
+<trk><name>大湖尖山步道</name>
+<trkseg>
+<trkpt lat="23.487252" lon="120.632052"><ele>963</ele></trkpt>
+<trkpt lat="23.487360" lon="120.632791"><ele>997</ele></trkpt>
+<trkpt lat="23.487309" lon="120.633562"><ele>1026</ele></trkpt>
+<trkpt lat="23.487533" lon="120.634214"><ele>1071</ele></trkpt>
+<trkpt lat="23.487001" lon="120.634677"><ele>1097</ele></trkpt>
+<trkpt lat="23.487584" lon="120.634942"><ele>1119</ele></trkpt>
+<trkpt lat="23.488026" lon="120.635478"><ele>1151</ele></trkpt>
+<trkpt lat="23.487808" lon="120.636203"><ele>1196</ele></trkpt>
+<trkpt lat="23.487434" lon="120.636818"><ele>1239</ele></trkpt>
+<trkpt lat="23.487146" lon="120.637261"><ele>1284</ele></trkpt>
+<trkpt lat="23.487314" lon="120.637247"><ele>1283</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

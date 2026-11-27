@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳳凰瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408141620"><text>OpenStreetMap way 408141620</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.468260" lon="120.620520"><name>登山口（低端）</name></wpt>
+<trk><name>鳳凰瀑布步道</name>
+<trkseg>
+<trkpt lat="23.472461" lon="120.618478"><ele>697</ele></trkpt>
+<trkpt lat="23.471868" lon="120.618782"><ele>668</ele></trkpt>
+<trkpt lat="23.471281" lon="120.619156"><ele>649</ele></trkpt>
+<trkpt lat="23.470661" lon="120.619369"><ele>615</ele></trkpt>
+<trkpt lat="23.470106" lon="120.619800"><ele>591</ele></trkpt>
+<trkpt lat="23.469428" lon="120.619876"><ele>558</ele></trkpt>
+<trkpt lat="23.468993" lon="120.620114"><ele>537</ele></trkpt>
+<trkpt lat="23.468655" lon="120.619997"><ele>516</ele></trkpt>
+<trkpt lat="23.468061" lon="120.620344"><ele>525</ele></trkpt>
+<trkpt lat="23.468260" lon="120.620520"><ele>527</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>綠線親山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/337209252"><text>OpenStreetMap way 337209252</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.955609" lon="121.534831"><name>登山口（低端）</name></wpt>
+<trk><name>綠線親山步道</name>
+<trkseg>
+<trkpt lat="24.955609" lon="121.534831"><ele>37</ele></trkpt>
+<trkpt lat="24.955018" lon="121.534547"><ele>59</ele></trkpt>
+<trkpt lat="24.954496" lon="121.534095"><ele>75</ele></trkpt>
+<trkpt lat="24.953834" lon="121.533897"><ele>88</ele></trkpt>
+<trkpt lat="24.953139" lon="121.533920"><ele>98</ele></trkpt>
+<trkpt lat="24.952699" lon="121.533767"><ele>99</ele></trkpt>
+<trkpt lat="24.952092" lon="121.533381"><ele>101</ele></trkpt>
+<trkpt lat="24.951707" lon="121.533194"><ele>99</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

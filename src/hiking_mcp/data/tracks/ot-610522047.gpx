@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水岸光廊步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/610522047"><text>OpenStreetMap way 610522047</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.953008" lon="121.229334"><name>登山口（低端）</name></wpt>
+<trk><name>水岸光廊步道</name>
+<trkseg>
+<trkpt lat="24.951495" lon="121.227315"><ele>139</ele></trkpt>
+<trkpt lat="24.951272" lon="121.227986"><ele>141</ele></trkpt>
+<trkpt lat="24.951890" lon="121.228277"><ele>139</ele></trkpt>
+<trkpt lat="24.952417" lon="121.228813"><ele>136</ele></trkpt>
+<trkpt lat="24.952912" lon="121.229388"><ele>133</ele></trkpt>
+<trkpt lat="24.953008" lon="121.229334"><ele>133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

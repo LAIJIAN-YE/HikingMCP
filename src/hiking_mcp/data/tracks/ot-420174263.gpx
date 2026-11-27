@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水柳腳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/420174263"><text>OpenStreetMap way 420174263</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.937726" lon="121.707191"><name>登山口（低端）</name></wpt>
+<trk><name>水柳腳步道</name>
+<trkseg>
+<trkpt lat="24.937726" lon="121.707191"><ele>235</ele></trkpt>
+<trkpt lat="24.937252" lon="121.706690"><ele>234</ele></trkpt>
+<trkpt lat="24.936966" lon="121.706904"><ele>242</ele></trkpt>
+<trkpt lat="24.936882" lon="121.707587"><ele>253</ele></trkpt>
+<trkpt lat="24.937334" lon="121.708146"><ele>263</ele></trkpt>
+<trkpt lat="24.937950" lon="121.708535"><ele>268</ele></trkpt>
+<trkpt lat="24.938435" lon="121.709050"><ele>280</ele></trkpt>
+<trkpt lat="24.938120" lon="121.709677"><ele>286</ele></trkpt>
+<trkpt lat="24.938122" lon="121.709837"><ele>284</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

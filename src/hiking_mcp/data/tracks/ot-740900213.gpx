@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>挑炭古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/740900213"><text>OpenStreetMap way 740900213</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.421816" lon="120.757696"><name>登山口（低端）</name></wpt>
+<trk><name>挑炭古道</name>
+<trkseg>
+<trkpt lat="24.414214" lon="120.748622"><ele>455</ele></trkpt>
+<trkpt lat="24.414727" lon="120.748140"><ele>462</ele></trkpt>
+<trkpt lat="24.415399" lon="120.748130"><ele>461</ele></trkpt>
+<trkpt lat="24.416100" lon="120.748103"><ele>445</ele></trkpt>
+<trkpt lat="24.416794" lon="120.748130"><ele>448</ele></trkpt>
+<trkpt lat="24.417390" lon="120.748441"><ele>450</ele></trkpt>
+<trkpt lat="24.418064" lon="120.748558"><ele>446</ele></trkpt>
+<trkpt lat="24.418486" lon="120.748086"><ele>440</ele></trkpt>
+<trkpt lat="24.418995" lon="120.747747"><ele>437</ele></trkpt>
+<trkpt lat="24.419511" lon="120.748172"><ele>444</ele></trkpt>
+<trkpt lat="24.420011" lon="120.748687"><ele>456</ele></trkpt>
+<trkpt lat="24.420638" lon="120.748992"><ele>451</ele></trkpt>
+<trkpt lat="24.420709" lon="120.749700"><ele>459</ele></trkpt>
+<trkpt lat="24.421140" lon="120.750282"><ele>459</ele></trkpt>
+<trkpt lat="24.421619" lon="120.750669"><ele>473</ele></trkpt>
+<trkpt lat="24.422071" lon="120.750497"><ele>475</ele></trkpt>
+<trkpt lat="24.422160" lon="120.751255"><ele>470</ele></trkpt>
+<trkpt lat="24.421809" lon="120.751897"><ele>463</ele></trkpt>
+<trkpt lat="24.421521" lon="120.752607"><ele>448</ele></trkpt>
+<trkpt lat="24.421443" lon="120.753322"><ele>437</ele></trkpt>
+<trkpt lat="24.421371" lon="120.754093"><ele>418</ele></trkpt>
+<trkpt lat="24.421149" lon="120.754835"><ele>405</ele></trkpt>
+<trkpt lat="24.421220" lon="120.755585"><ele>388</ele></trkpt>
+<trkpt lat="24.421302" lon="120.756344"><ele>376</ele></trkpt>
+<trkpt lat="24.421411" lon="120.757103"><ele>364</ele></trkpt>
+<trkpt lat="24.421556" lon="120.757833"><ele>343</ele></trkpt>
+<trkpt lat="24.421816" lon="120.757696"><ele>345</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

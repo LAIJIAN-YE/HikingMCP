@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>成廣澳山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11106266"><text>OpenStreetMap relation 11106266</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.207459" lon="121.327237"><name>登山口（低端）</name></wpt>
+<trk><name>成廣澳山步道</name>
+<trkseg>
+<trkpt lat="23.207459" lon="121.327237"><ele>608</ele></trkpt>
+<trkpt lat="23.207237" lon="121.327973"><ele>620</ele></trkpt>
+<trkpt lat="23.206700" lon="121.328483"><ele>640</ele></trkpt>
+<trkpt lat="23.206395" lon="121.329148"><ele>652</ele></trkpt>
+<trkpt lat="23.206127" lon="121.329857"><ele>675</ele></trkpt>
+<trkpt lat="23.206064" lon="121.330629"><ele>680</ele></trkpt>
+<trkpt lat="23.205982" lon="121.331400"><ele>702</ele></trkpt>
+<trkpt lat="23.205865" lon="121.332160"><ele>721</ele></trkpt>
+<trkpt lat="23.205494" lon="121.332824"><ele>737</ele></trkpt>
+<trkpt lat="23.205031" lon="121.333423"><ele>749</ele></trkpt>
+<trkpt lat="23.204584" lon="121.334035"><ele>771</ele></trkpt>
+<trkpt lat="23.204055" lon="121.334562"><ele>792</ele></trkpt>
+<trkpt lat="23.203414" lon="121.334915"><ele>820</ele></trkpt>
+<trkpt lat="23.202783" lon="121.335290"><ele>850</ele></trkpt>
+<trkpt lat="23.202096" lon="121.335506"><ele>872</ele></trkpt>
+<trkpt lat="23.201483" lon="121.335681"><ele>916</ele></trkpt>
+<trkpt lat="23.201047" lon="121.336240"><ele>954</ele></trkpt>
+<trkpt lat="23.200899" lon="121.336911"><ele>983</ele></trkpt>
+<trkpt lat="23.200442" lon="121.336770"><ele>1001</ele></trkpt>
+<trkpt lat="23.199754" lon="121.336601"><ele>1042</ele></trkpt>
+<trkpt lat="23.199101" lon="121.336313"><ele>1082</ele></trkpt>
+<trkpt lat="23.198502" lon="121.335899"><ele>1107</ele></trkpt>
+<trkpt lat="23.197864" lon="121.335708"><ele>1145</ele></trkpt>
+<trkpt lat="23.197166" lon="121.335565"><ele>1193</ele></trkpt>
+<trkpt lat="23.196614" lon="121.335720"><ele>1242</ele></trkpt>
+<trkpt lat="23.196085" lon="121.335694"><ele>1286</ele></trkpt>
+<trkpt lat="23.195621" lon="121.335989"><ele>1316</ele></trkpt>
+<trkpt lat="23.194905" lon="121.336045"><ele>1362</ele></trkpt>
+<trkpt lat="23.194763" lon="121.335400"><ele>1365</ele></trkpt>
+<trkpt lat="23.194206" lon="121.335689"><ele>1401</ele></trkpt>
+<trkpt lat="23.193930" lon="121.336280"><ele>1423</ele></trkpt>
+<trkpt lat="23.193910" lon="121.336996"><ele>1445</ele></trkpt>
+<trkpt lat="23.193677" lon="121.337678"><ele>1499</ele></trkpt>
+<trkpt lat="23.193439" lon="121.338355"><ele>1522</ele></trkpt>
+<trkpt lat="23.193063" lon="121.338983"><ele>1551</ele></trkpt>
+<trkpt lat="23.192433" lon="121.339040"><ele>1580</ele></trkpt>
+<trkpt lat="23.191760" lon="121.339213"><ele>1578</ele></trkpt>
+<trkpt lat="23.191151" lon="121.338824"><ele>1565</ele></trkpt>
+<trkpt lat="23.190733" lon="121.338208"><ele>1556</ele></trkpt>
+<trkpt lat="23.190478" lon="121.338216"><ele>1556</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

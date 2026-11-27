@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>六福步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/426269792"><text>OpenStreetMap way 426269792</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.066574" lon="121.296397"><name>登山口（低端）</name></wpt>
+<trk><name>六福步道</name>
+<trkseg>
+<trkpt lat="25.066574" lon="121.296397"><ele>140</ele></trkpt>
+<trkpt lat="25.066815" lon="121.296901"><ele>134</ele></trkpt>
+<trkpt lat="25.067083" lon="121.297517"><ele>136</ele></trkpt>
+<trkpt lat="25.067228" lon="121.298189"><ele>140</ele></trkpt>
+<trkpt lat="25.066962" lon="121.298893"><ele>145</ele></trkpt>
+<trkpt lat="25.067067" lon="121.299446"><ele>152</ele></trkpt>
+<trkpt lat="25.067404" lon="121.300020"><ele>144</ele></trkpt>
+<trkpt lat="25.067607" lon="121.300653"><ele>139</ele></trkpt>
+<trkpt lat="25.067667" lon="121.301413"><ele>140</ele></trkpt>
+<trkpt lat="25.067758" lon="121.302174"><ele>150</ele></trkpt>
+<trkpt lat="25.067902" lon="121.302859"><ele>154</ele></trkpt>
+<trkpt lat="25.067569" lon="121.302979"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>烏帽子登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411887095"><text>OpenStreetMap way 411887095</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.894680" lon="121.219193"><name>登山口（低端）</name></wpt>
+<trk><name>烏帽子登山路線</name>
+<trkseg>
+<trkpt lat="23.894680" lon="121.219193"><ele>1566</ele></trkpt>
+<trkpt lat="23.893973" lon="121.219047"><ele>1561</ele></trkpt>
+<trkpt lat="23.893266" lon="121.218901"><ele>1569</ele></trkpt>
+<trkpt lat="23.892552" lon="121.218828"><ele>1578</ele></trkpt>
+<trkpt lat="23.891833" lon="121.218805"><ele>1581</ele></trkpt>
+<trkpt lat="23.891224" lon="121.219154"><ele>1582</ele></trkpt>
+<trkpt lat="23.890686" lon="121.219667"><ele>1582</ele></trkpt>
+<trkpt lat="23.890274" lon="121.220312"><ele>1589</ele></trkpt>
+<trkpt lat="23.889861" lon="121.220957"><ele>1596</ele></trkpt>
+<trkpt lat="23.889449" lon="121.221602"><ele>1598</ele></trkpt>
+<trkpt lat="23.889037" lon="121.222247"><ele>1594</ele></trkpt>
+<trkpt lat="23.888347" lon="121.222468"><ele>1601</ele></trkpt>
+<trkpt lat="23.887656" lon="121.222645"><ele>1609</ele></trkpt>
+<trkpt lat="23.886963" lon="121.222435"><ele>1630</ele></trkpt>
+<trkpt lat="23.886272" lon="121.222219"><ele>1644</ele></trkpt>
+<trkpt lat="23.885603" lon="121.221929"><ele>1662</ele></trkpt>
+<trkpt lat="23.885033" lon="121.221493"><ele>1672</ele></trkpt>
+<trkpt lat="23.884631" lon="121.220857"><ele>1677</ele></trkpt>
+<trkpt lat="23.884124" lon="121.220298"><ele>1700</ele></trkpt>
+<trkpt lat="23.883787" lon="121.219605"><ele>1707</ele></trkpt>
+<trkpt lat="23.883505" lon="121.218883"><ele>1714</ele></trkpt>
+<trkpt lat="23.883268" lon="121.218141"><ele>1728</ele></trkpt>
+<trkpt lat="23.882911" lon="121.217461"><ele>1752</ele></trkpt>
+<trkpt lat="23.882469" lon="121.216862"><ele>1766</ele></trkpt>
+<trkpt lat="23.881807" lon="121.216887"><ele>1795</ele></trkpt>
+<trkpt lat="23.881365" lon="121.217297"><ele>1829</ele></trkpt>
+<trkpt lat="23.880683" lon="121.217138"><ele>1847</ele></trkpt>
+<trkpt lat="23.880057" lon="121.216773"><ele>1861</ele></trkpt>
+<trkpt lat="23.879458" lon="121.216761"><ele>1886</ele></trkpt>
+<trkpt lat="23.878764" lon="121.216575"><ele>1913</ele></trkpt>
+<trkpt lat="23.878154" lon="121.216181"><ele>1939</ele></trkpt>
+<trkpt lat="23.877523" lon="121.216417"><ele>1968</ele></trkpt>
+<trkpt lat="23.876814" lon="121.216405"><ele>1993</ele></trkpt>
+<trkpt lat="23.876095" lon="121.216394"><ele>2029</ele></trkpt>
+<trkpt lat="23.875375" lon="121.216417"><ele>2060</ele></trkpt>
+<trkpt lat="23.874671" lon="121.216516"><ele>2085</ele></trkpt>
+<trkpt lat="23.873993" lon="121.216618"><ele>2107</ele></trkpt>
+<trkpt lat="23.873450" lon="121.217059"><ele>2130</ele></trkpt>
+<trkpt lat="23.872858" lon="121.217501"><ele>2127</ele></trkpt>
+<trkpt lat="23.872889" lon="121.218194"><ele>2121</ele></trkpt>
+<trkpt lat="23.872975" lon="121.218936"><ele>2144</ele></trkpt>
+<trkpt lat="23.873487" lon="121.219449"><ele>2150</ele></trkpt>
+<trkpt lat="23.873482" lon="121.220140"><ele>2153</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>關公嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/281308049"><text>OpenStreetMap way 281308049</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.003377" lon="121.389512"><name>登山口（低端）</name></wpt>
+<trk><name>關公嶺步道</name>
+<trkseg>
+<trkpt lat="25.003377" lon="121.389512"><ele>226</ele></trkpt>
+<trkpt lat="25.003336" lon="121.390222"><ele>242</ele></trkpt>
+<trkpt lat="25.002635" lon="121.390368"><ele>267</ele></trkpt>
+<trkpt lat="25.002077" lon="121.390109"><ele>290</ele></trkpt>
+<trkpt lat="25.001897" lon="121.389354"><ele>291</ele></trkpt>
+<trkpt lat="25.001689" lon="121.388602"><ele>282</ele></trkpt>
+<trkpt lat="25.001125" lon="121.388252"><ele>306</ele></trkpt>
+<trkpt lat="25.000898" lon="121.387972"><ele>312</ele></trkpt>
+<trkpt lat="25.000821" lon="121.388757"><ele>322</ele></trkpt>
+<trkpt lat="25.001040" lon="121.389511"><ele>336</ele></trkpt>
+<trkpt lat="25.000800" lon="121.390052"><ele>338</ele></trkpt>
+<trkpt lat="25.000150" lon="121.389886"><ele>338</ele></trkpt>
+<trkpt lat="24.999755" lon="121.389226"><ele>333</ele></trkpt>
+<trkpt lat="24.999481" lon="121.388523"><ele>332</ele></trkpt>
+<trkpt lat="24.998818" lon="121.388228"><ele>329</ele></trkpt>
+<trkpt lat="24.998185" lon="121.387923"><ele>329</ele></trkpt>
+<trkpt lat="24.997504" lon="121.388006"><ele>332</ele></trkpt>
+<trkpt lat="24.996825" lon="121.387914"><ele>352</ele></trkpt>
+<trkpt lat="24.996656" lon="121.387816"><ele>356</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金包里大路(魚路古道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7412790"><text>OpenStreetMap relation 7412790</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.199571" lon="121.597787"><name>登山口（低端）</name></wpt>
+<trk><name>金包里大路(魚路古道)</name>
+<trkseg>
+<trkpt lat="25.177995" lon="121.583225"><ele>388</ele></trkpt>
+<trkpt lat="25.177436" lon="121.583653"><ele>404</ele></trkpt>
+<trkpt lat="25.176717" lon="121.583659"><ele>418</ele></trkpt>
+<trkpt lat="25.176212" lon="121.584181"><ele>428</ele></trkpt>
+<trkpt lat="25.176667" lon="121.584421"><ele>435</ele></trkpt>
+<trkpt lat="25.176463" lon="121.585118"><ele>463</ele></trkpt>
+<trkpt lat="25.175853" lon="121.585389"><ele>477</ele></trkpt>
+<trkpt lat="25.175406" lon="121.585524"><ele>481</ele></trkpt>
+<trkpt lat="25.174945" lon="121.585091"><ele>473</ele></trkpt>
+<trkpt lat="25.174258" lon="121.585015"><ele>481</ele></trkpt>
+<trkpt lat="25.173618" lon="121.585211"><ele>489</ele></trkpt>
+<trkpt lat="25.172992" lon="121.585229"><ele>509</ele></trkpt>
+<trkpt lat="25.172328" lon="121.585195"><ele>511</ele></trkpt>
+<trkpt lat="25.171921" lon="121.584763"><ele>518</ele></trkpt>
+<trkpt lat="25.171509" lon="121.584166"><ele>533</ele></trkpt>
+<trkpt lat="25.171333" lon="121.583423"><ele>540</ele></trkpt>
+<trkpt lat="25.170854" lon="121.582866"><ele>551</ele></trkpt>
+<trkpt lat="25.170335" lon="121.582351"><ele>558</ele></trkpt>
+<trkpt lat="25.169760" lon="121.581918"><ele>568</ele></trkpt>
+<trkpt lat="25.169329" lon="121.581325"><ele>585</ele></trkpt>
+<trkpt lat="25.168853" lon="121.580786"><ele>624</ele></trkpt>
+<trkpt lat="25.168367" lon="121.580296"><ele>648</ele></trkpt>
+<trkpt lat="25.167971" lon="121.579677"><ele>667</ele></trkpt>
+<trkpt lat="25.167517" lon="121.579106"><ele>698</ele></trkpt>
+<trkpt lat="25.166838" lon="121.578928"><ele>716</ele></trkpt>
+<trkpt lat="25.166731" lon="121.578467"><ele>728</ele></trkpt>
+<trkpt lat="25.166462" lon="121.578219"><ele>744</ele></trkpt>
+<trkpt lat="25.166393" lon="121.577917"><ele>753</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.189047" lon="121.589973"><ele>308</ele></trkpt>
+<trkpt lat="25.188691" lon="121.590515"><ele>305</ele></trkpt>
+<trkpt lat="25.188819" lon="121.591290"><ele>310</ele></trkpt>
+<trkpt lat="25.189129" lon="121.591978"><ele>326</ele></trkpt>
+<trkpt lat="25.189784" lon="121.592018"><ele>310</ele></trkpt>
+<trkpt lat="25.190258" lon="121.592392"><ele>299</ele></trkpt>
+<trkpt lat="25.190609" lon="121.592501"><ele>303</ele></trkpt>
+<trkpt lat="25.191182" lon="121.592237"><ele>292</ele></trkpt>
+<trkpt lat="25.191787" lon="121.592565"><ele>288</ele></trkpt>
+<trkpt lat="25.192252" lon="121.593138"><ele>296</ele></trkpt>
+<trkpt lat="25.192832" lon="121.593481"><ele>287</ele></trkpt>
+<trkpt lat="25.193522" lon="121.593624"><ele>277</ele></trkpt>
+<trkpt lat="25.194229" lon="121.593638"><ele>272</ele></trkpt>
+<trkpt lat="25.194874" lon="121.593959"><ele>270</ele></trkpt>
+<trkpt lat="25.195539" lon="121.594131"><ele>251</ele></trkpt>
+<trkpt lat="25.196026" lon="121.594662"><ele>241</ele></trkpt>
+<trkpt lat="25.196535" lon="121.595117"><ele>241</ele></trkpt>
+<trkpt lat="25.197076" lon="121.595594"><ele>246</ele></trkpt>
+<trkpt lat="25.197403" lon="121.596201"><ele>263</ele></trkpt>
+<trkpt lat="25.197816" lon="121.596394"><ele>277</ele></trkpt>
+<trkpt lat="25.198462" lon="121.596391"><ele>291</ele></trkpt>
+<trkpt lat="25.198700" lon="121.597075"><ele>302</ele></trkpt>
+<trkpt lat="25.199313" lon="121.597107"><ele>301</ele></trkpt>
+<trkpt lat="25.199571" lon="121.597787"><ele>305</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

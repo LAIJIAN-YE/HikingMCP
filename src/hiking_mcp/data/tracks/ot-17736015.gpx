@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芉蓁坑溪畔古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17736015"><text>OpenStreetMap relation 17736015</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.971836" lon="121.847746"><name>登山口（低端）</name></wpt>
+<trk><name>芉蓁坑溪畔古道</name>
+<trkseg>
+<trkpt lat="24.971836" lon="121.847746"><ele>450</ele></trkpt>
+<trkpt lat="24.972319" lon="121.848236"><ele>459</ele></trkpt>
+<trkpt lat="24.972875" lon="121.848733"><ele>460</ele></trkpt>
+<trkpt lat="24.973464" lon="121.849180"><ele>459</ele></trkpt>
+<trkpt lat="24.972949" lon="121.849546"><ele>469</ele></trkpt>
+<trkpt lat="24.973301" lon="121.850007"><ele>463</ele></trkpt>
+<trkpt lat="24.973576" lon="121.850619"><ele>464</ele></trkpt>
+<trkpt lat="24.974164" lon="121.851061"><ele>472</ele></trkpt>
+<trkpt lat="24.974643" lon="121.851631"><ele>472</ele></trkpt>
+<trkpt lat="24.975222" lon="121.852007"><ele>468</ele></trkpt>
+<trkpt lat="24.975869" lon="121.852135"><ele>472</ele></trkpt>
+<trkpt lat="24.976233" lon="121.852558"><ele>472</ele></trkpt>
+<trkpt lat="24.976734" lon="121.852994"><ele>470</ele></trkpt>
+<trkpt lat="24.977334" lon="121.853001"><ele>474</ele></trkpt>
+<trkpt lat="24.977763" lon="121.853634"><ele>469</ele></trkpt>
+<trkpt lat="24.977978" lon="121.854253"><ele>470</ele></trkpt>
+<trkpt lat="24.978172" lon="121.854879"><ele>474</ele></trkpt>
+<trkpt lat="24.978507" lon="121.855223"><ele>476</ele></trkpt>
+<trkpt lat="24.978681" lon="121.855411"><ele>479</ele></trkpt>
+<trkpt lat="24.978983" lon="121.855876"><ele>485</ele></trkpt>
+<trkpt lat="24.979095" lon="121.856634"><ele>485</ele></trkpt>
+<trkpt lat="24.979094" lon="121.856698"><ele>485</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>知性古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/428700777"><text>OpenStreetMap way 428700777</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.070829" lon="121.305238"><name>登山口（低端）</name></wpt>
+<trk><name>知性古道</name>
+<trkseg>
+<trkpt lat="25.071428" lon="121.302995"><ele>160</ele></trkpt>
+<trkpt lat="25.071936" lon="121.303516"><ele>157</ele></trkpt>
+<trkpt lat="25.072636" lon="121.303600"><ele>149</ele></trkpt>
+<trkpt lat="25.073219" lon="121.303176"><ele>137</ele></trkpt>
+<trkpt lat="25.073927" lon="121.303161"><ele>127</ele></trkpt>
+<trkpt lat="25.074520" lon="121.303418"><ele>118</ele></trkpt>
+<trkpt lat="25.074044" lon="121.303827"><ele>121</ele></trkpt>
+<trkpt lat="25.073570" lon="121.304355"><ele>128</ele></trkpt>
+<trkpt lat="25.073505" lon="121.305007"><ele>121</ele></trkpt>
+<trkpt lat="25.072836" lon="121.305113"><ele>119</ele></trkpt>
+<trkpt lat="25.072283" lon="121.305038"><ele>121</ele></trkpt>
+<trkpt lat="25.071610" lon="121.304942"><ele>127</ele></trkpt>
+<trkpt lat="25.070931" lon="121.305186"><ele>121</ele></trkpt>
+<trkpt lat="25.070829" lon="121.305238"><ele>121</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

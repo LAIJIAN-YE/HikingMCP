@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍母拜山南峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1256610302"><text>OpenStreetMap way 1256610302</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.827635" lon="120.646173"><name>登山口（低端）</name></wpt>
+<trk><name>龍母拜山南峰步道</name>
+<trkseg>
+<trkpt lat="22.827635" lon="120.646173"><ele>382</ele></trkpt>
+<trkpt lat="22.827526" lon="120.645525"><ele>394</ele></trkpt>
+<trkpt lat="22.828007" lon="120.645717"><ele>398</ele></trkpt>
+<trkpt lat="22.828155" lon="120.645096"><ele>422</ele></trkpt>
+<trkpt lat="22.827649" lon="120.644666"><ele>421</ele></trkpt>
+<trkpt lat="22.827082" lon="120.644817"><ele>415</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>枋野具山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408504673"><text>OpenStreetMap way 408504673</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.279345" lon="120.691139"><name>登山口（低端）</name></wpt>
+<trk><name>枋野具山登山路線</name>
+<trkseg>
+<trkpt lat="22.279345" lon="120.691139"><ele>126</ele></trkpt>
+<trkpt lat="22.279717" lon="120.691652"><ele>135</ele></trkpt>
+<trkpt lat="22.279614" lon="120.692265"><ele>147</ele></trkpt>
+<trkpt lat="22.279151" lon="120.692783"><ele>159</ele></trkpt>
+<trkpt lat="22.279177" lon="120.692232"><ele>165</ele></trkpt>
+<trkpt lat="22.278581" lon="120.691838"><ele>184</ele></trkpt>
+<trkpt lat="22.277954" lon="120.691541"><ele>194</ele></trkpt>
+<trkpt lat="22.277470" lon="120.691880"><ele>209</ele></trkpt>
+<trkpt lat="22.276774" lon="120.692014"><ele>221</ele></trkpt>
+<trkpt lat="22.276987" lon="120.692319"><ele>233</ele></trkpt>
+<trkpt lat="22.277271" lon="120.692946"><ele>247</ele></trkpt>
+<trkpt lat="22.277124" lon="120.693695"><ele>264</ele></trkpt>
+<trkpt lat="22.276754" lon="120.694027"><ele>279</ele></trkpt>
+<trkpt lat="22.276484" lon="120.693403"><ele>283</ele></trkpt>
+<trkpt lat="22.276479" lon="120.694124"><ele>296</ele></trkpt>
+<trkpt lat="22.276230" lon="120.694115"><ele>310</ele></trkpt>
+<trkpt lat="22.275629" lon="120.694122"><ele>320</ele></trkpt>
+<trkpt lat="22.275119" lon="120.694600"><ele>330</ele></trkpt>
+<trkpt lat="22.275134" lon="120.695263"><ele>340</ele></trkpt>
+<trkpt lat="22.275535" lon="120.695733"><ele>352</ele></trkpt>
+<trkpt lat="22.275841" lon="120.695965"><ele>361</ele></trkpt>
+<trkpt lat="22.276018" lon="120.696174"><ele>367</ele></trkpt>
+<trkpt lat="22.276181" lon="120.696751"><ele>380</ele></trkpt>
+<trkpt lat="22.276264" lon="120.697520"><ele>385</ele></trkpt>
+<trkpt lat="22.276369" lon="120.698284"><ele>396</ele></trkpt>
+<trkpt lat="22.276892" lon="120.698648"><ele>404</ele></trkpt>
+<trkpt lat="22.277445" lon="120.699013"><ele>410</ele></trkpt>
+<trkpt lat="22.276870" lon="120.699476"><ele>425</ele></trkpt>
+<trkpt lat="22.277400" lon="120.699514"><ele>426</ele></trkpt>
+<trkpt lat="22.277634" lon="120.699861"><ele>430</ele></trkpt>
+<trkpt lat="22.277268" lon="120.700398"><ele>444</ele></trkpt>
+<trkpt lat="22.277562" lon="120.700982"><ele>456</ele></trkpt>
+<trkpt lat="22.277224" lon="120.701647"><ele>467</ele></trkpt>
+<trkpt lat="22.277104" lon="120.701728"><ele>466</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

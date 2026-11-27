@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>新寮瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10172037"><text>OpenStreetMap relation 10172037</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.606546" lon="121.747060"><name>登山口（低端）</name></wpt>
+<trk><name>新寮瀑布步道</name>
+<trkseg>
+<trkpt lat="24.606546" lon="121.747060"><ele>107</ele></trkpt>
+<trkpt lat="24.605875" lon="121.746809"><ele>110</ele></trkpt>
+<trkpt lat="24.605463" lon="121.746200"><ele>121</ele></trkpt>
+<trkpt lat="24.605237" lon="121.745468"><ele>121</ele></trkpt>
+<trkpt lat="24.605019" lon="121.745043"><ele>118</ele></trkpt>
+<trkpt lat="24.604848" lon="121.744566"><ele>123</ele></trkpt>
+<trkpt lat="24.604506" lon="121.743925"><ele>126</ele></trkpt>
+<trkpt lat="24.603826" lon="121.743903"><ele>147</ele></trkpt>
+<trkpt lat="24.603253" lon="121.743470"><ele>157</ele></trkpt>
+<trkpt lat="24.602832" lon="121.744025"><ele>159</ele></trkpt>
+<trkpt lat="24.602781" lon="121.744758"><ele>170</ele></trkpt>
+<trkpt lat="24.602158" lon="121.745112"><ele>179</ele></trkpt>
+<trkpt lat="24.601713" lon="121.744797"><ele>195</ele></trkpt>
+<trkpt lat="24.601561" lon="121.744357"><ele>208</ele></trkpt>
+<trkpt lat="24.600914" lon="121.744276"><ele>230</ele></trkpt>
+<trkpt lat="24.600351" lon="121.744401"><ele>238</ele></trkpt>
+<trkpt lat="24.600311" lon="121.744422"><ele>238</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

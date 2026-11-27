@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>景尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16034359"><text>OpenStreetMap relation 16034359</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.860568" lon="120.642281"><name>登山口（低端）</name></wpt>
+<trk><name>景尾山步道</name>
+<trkseg>
+<trkpt lat="22.870845" lon="120.650620"><ele>503</ele></trkpt>
+<trkpt lat="22.870187" lon="120.650870"><ele>503</ele></trkpt>
+<trkpt lat="22.869589" lon="120.651136"><ele>532</ele></trkpt>
+<trkpt lat="22.868902" lon="120.650993"><ele>508</ele></trkpt>
+<trkpt lat="22.868336" lon="120.651421"><ele>517</ele></trkpt>
+<trkpt lat="22.867760" lon="120.651867"><ele>509</ele></trkpt>
+<trkpt lat="22.867179" lon="120.652257"><ele>505</ele></trkpt>
+<trkpt lat="22.866531" lon="120.652553"><ele>508</ele></trkpt>
+<trkpt lat="22.865949" lon="120.653002"><ele>531</ele></trkpt>
+<trkpt lat="22.865377" lon="120.652658"><ele>531</ele></trkpt>
+<trkpt lat="22.864872" lon="120.652124"><ele>491</ele></trkpt>
+<trkpt lat="22.864400" lon="120.651996"><ele>477</ele></trkpt>
+<trkpt lat="22.864262" lon="120.651393"><ele>440</ele></trkpt>
+<trkpt lat="22.864315" lon="120.650650"><ele>409</ele></trkpt>
+<trkpt lat="22.864104" lon="120.650001"><ele>403</ele></trkpt>
+<trkpt lat="22.863520" lon="120.649661"><ele>436</ele></trkpt>
+<trkpt lat="22.863153" lon="120.649174"><ele>435</ele></trkpt>
+<trkpt lat="22.862507" lon="120.648893"><ele>436</ele></trkpt>
+<trkpt lat="22.861849" lon="120.648581"><ele>428</ele></trkpt>
+<trkpt lat="22.862476" lon="120.648464"><ele>404</ele></trkpt>
+<trkpt lat="22.863181" lon="120.648503"><ele>405</ele></trkpt>
+<trkpt lat="22.863223" lon="120.648070"><ele>384</ele></trkpt>
+<trkpt lat="22.863482" lon="120.647853"><ele>374</ele></trkpt>
+<trkpt lat="22.863594" lon="120.647485"><ele>361</ele></trkpt>
+<trkpt lat="22.862959" lon="120.647127"><ele>344</ele></trkpt>
+<trkpt lat="22.862303" lon="120.647176"><ele>338</ele></trkpt>
+<trkpt lat="22.861686" lon="120.647027"><ele>328</ele></trkpt>
+<trkpt lat="22.861237" lon="120.646817"><ele>334</ele></trkpt>
+<trkpt lat="22.861039" lon="120.646127"><ele>325</ele></trkpt>
+<trkpt lat="22.861230" lon="120.645412"><ele>288</ele></trkpt>
+<trkpt lat="22.861018" lon="120.644731"><ele>264</ele></trkpt>
+<trkpt lat="22.861324" lon="120.644679"><ele>260</ele></trkpt>
+<trkpt lat="22.860921" lon="120.644202"><ele>241</ele></trkpt>
+<trkpt lat="22.861584" lon="120.644099"><ele>225</ele></trkpt>
+<trkpt lat="22.861089" lon="120.643840"><ele>222</ele></trkpt>
+<trkpt lat="22.860537" lon="120.643741"><ele>211</ele></trkpt>
+<trkpt lat="22.860040" lon="120.643727"><ele>199</ele></trkpt>
+<trkpt lat="22.860376" lon="120.643246"><ele>184</ele></trkpt>
+<trkpt lat="22.860668" lon="120.642710"><ele>164</ele></trkpt>
+<trkpt lat="22.860568" lon="120.642281"><ele>159</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

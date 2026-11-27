@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>啦卡步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/318835061"><text>OpenStreetMap way 318835061</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.860498" lon="121.553707"><name>登山口（低端）</name></wpt>
+<trk><name>啦卡步道</name>
+<trkseg>
+<trkpt lat="24.860498" lon="121.553707"><ele>185</ele></trkpt>
+<trkpt lat="24.859939" lon="121.553293"><ele>178</ele></trkpt>
+<trkpt lat="24.859256" lon="121.553084"><ele>171</ele></trkpt>
+<trkpt lat="24.858566" lon="121.553073"><ele>184</ele></trkpt>
+<trkpt lat="24.857862" lon="121.553099"><ele>194</ele></trkpt>
+<trkpt lat="24.857278" lon="121.553366"><ele>224</ele></trkpt>
+<trkpt lat="24.856978" lon="121.553681"><ele>260</ele></trkpt>
+<trkpt lat="24.856766" lon="121.553745"><ele>270</ele></trkpt>
+<trkpt lat="24.857101" lon="121.553954"><ele>273</ele></trkpt>
+<trkpt lat="24.856491" lon="121.553614"><ele>273</ele></trkpt>
+<trkpt lat="24.856001" lon="121.553334"><ele>288</ele></trkpt>
+<trkpt lat="24.856500" lon="121.553893"><ele>291</ele></trkpt>
+<trkpt lat="24.857077" lon="121.554335"><ele>284</ele></trkpt>
+<trkpt lat="24.856605" lon="121.554583"><ele>309</ele></trkpt>
+<trkpt lat="24.855952" lon="121.554748"><ele>370</ele></trkpt>
+<trkpt lat="24.855355" lon="121.555146"><ele>422</ele></trkpt>
+<trkpt lat="24.855132" lon="121.555890"><ele>445</ele></trkpt>
+<trkpt lat="24.854631" lon="121.556387"><ele>492</ele></trkpt>
+<trkpt lat="24.853924" lon="121.556473"><ele>516</ele></trkpt>
+<trkpt lat="24.853900" lon="121.556469"><ele>516</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

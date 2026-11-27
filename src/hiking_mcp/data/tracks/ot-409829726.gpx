@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小竹坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409829726"><text>OpenStreetMap way 409829726</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.811044" lon="121.239836"><name>登山口（低端）</name></wpt>
+<trk><name>小竹坑古道</name>
+<trkseg>
+<trkpt lat="24.811044" lon="121.239836"><ele>272</ele></trkpt>
+<trkpt lat="24.810822" lon="121.239130"><ele>315</ele></trkpt>
+<trkpt lat="24.810157" lon="121.239346"><ele>312</ele></trkpt>
+<trkpt lat="24.809538" lon="121.238989"><ele>315</ele></trkpt>
+<trkpt lat="24.809064" lon="121.238398"><ele>322</ele></trkpt>
+<trkpt lat="24.808476" lon="121.237957"><ele>300</ele></trkpt>
+<trkpt lat="24.808691" lon="121.237251"><ele>317</ele></trkpt>
+<trkpt lat="24.808096" lon="121.236906"><ele>294</ele></trkpt>
+<trkpt lat="24.807698" lon="121.237401"><ele>271</ele></trkpt>
+<trkpt lat="24.807448" lon="121.236664"><ele>286</ele></trkpt>
+<trkpt lat="24.806979" lon="121.236097"><ele>286</ele></trkpt>
+<trkpt lat="24.806574" lon="121.235442"><ele>306</ele></trkpt>
+<trkpt lat="24.806483" lon="121.234676"><ele>318</ele></trkpt>
+<trkpt lat="24.806361" lon="121.233902"><ele>333</ele></trkpt>
+<trkpt lat="24.806746" lon="121.233257"><ele>346</ele></trkpt>
+<trkpt lat="24.807014" lon="121.232549"><ele>362</ele></trkpt>
+<trkpt lat="24.807009" lon="121.231769"><ele>368</ele></trkpt>
+<trkpt lat="24.806820" lon="121.231014"><ele>372</ele></trkpt>
+<trkpt lat="24.806436" lon="121.230386"><ele>384</ele></trkpt>
+<trkpt lat="24.806371" lon="121.229614"><ele>389</ele></trkpt>
+<trkpt lat="24.806180" lon="121.228850"><ele>404</ele></trkpt>
+<trkpt lat="24.805872" lon="121.228190"><ele>412</ele></trkpt>
+<trkpt lat="24.805490" lon="121.227766"><ele>428</ele></trkpt>
+<trkpt lat="24.806058" lon="121.227369"><ele>439</ele></trkpt>
+<trkpt lat="24.805695" lon="121.227058"><ele>456</ele></trkpt>
+<trkpt lat="24.805142" lon="121.226918"><ele>460</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

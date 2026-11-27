@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龜山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12340475"><text>OpenStreetMap relation 12340475</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.049692" lon="120.704148"><name>登山口（低端）</name></wpt>
+<trk><name>龜山步道</name>
+<trkseg>
+<trkpt lat="22.049692" lon="120.704148"><ele>14</ele></trkpt>
+<trkpt lat="22.050071" lon="120.703503"><ele>23</ele></trkpt>
+<trkpt lat="22.050249" lon="120.702825"><ele>33</ele></trkpt>
+<trkpt lat="22.050155" lon="120.702255"><ele>46</ele></trkpt>
+<trkpt lat="22.050304" lon="120.701665"><ele>60</ele></trkpt>
+<trkpt lat="22.050894" lon="120.701345"><ele>68</ele></trkpt>
+<trkpt lat="22.051584" lon="120.701156"><ele>69</ele></trkpt>
+<trkpt lat="22.051477" lon="120.701155"><ele>69</ele></trkpt>
+<trkpt lat="22.050773" lon="120.701317"><ele>67</ele></trkpt>
+<trkpt lat="22.050076" lon="120.701401"><ele>64</ele></trkpt>
+<trkpt lat="22.050361" lon="120.701022"><ele>69</ele></trkpt>
+<trkpt lat="22.051047" lon="120.701021"><ele>69</ele></trkpt>
+<trkpt lat="22.051678" lon="120.701040"><ele>68</ele></trkpt>
+<trkpt lat="22.051093" lon="120.701189"><ele>70</ele></trkpt>
+<trkpt lat="22.050377" lon="120.701274"><ele>67</ele></trkpt>
+<trkpt lat="22.049951" lon="120.701250"><ele>63</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

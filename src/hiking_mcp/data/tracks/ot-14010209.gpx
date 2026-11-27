@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>壽山森林步道 - 悠然密林</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14010209"><text>OpenStreetMap relation 14010209</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.654199" lon="120.260478"><name>登山口（低端）</name></wpt>
+<trk><name>壽山森林步道 - 悠然密林</name>
+<trkseg>
+<trkpt lat="22.653884" lon="120.259999"><ele>238</ele></trkpt>
+<trkpt lat="22.653271" lon="120.260008"><ele>245</ele></trkpt>
+<trkpt lat="22.652932" lon="120.259864"><ele>252</ele></trkpt>
+<trkpt lat="22.653639" lon="120.260010"><ele>238</ele></trkpt>
+<trkpt lat="22.654176" lon="120.260445"><ele>238</ele></trkpt>
+<trkpt lat="22.654154" lon="120.259823"><ele>240</ele></trkpt>
+<trkpt lat="22.654223" lon="120.259820"><ele>240</ele></trkpt>
+<trkpt lat="22.654705" lon="120.259373"><ele>234</ele></trkpt>
+<trkpt lat="22.655385" lon="120.259504"><ele>237</ele></trkpt>
+<trkpt lat="22.656009" lon="120.259683"><ele>242</ele></trkpt>
+<trkpt lat="22.656450" lon="120.259339"><ele>245</ele></trkpt>
+<trkpt lat="22.657144" lon="120.259456"><ele>241</ele></trkpt>
+<trkpt lat="22.657706" lon="120.259846"><ele>240</ele></trkpt>
+<trkpt lat="22.657894" lon="120.260523"><ele>230</ele></trkpt>
+<trkpt lat="22.657807" lon="120.261111"><ele>221</ele></trkpt>
+<trkpt lat="22.657881" lon="120.261870"><ele>206</ele></trkpt>
+<trkpt lat="22.657944" lon="120.262555"><ele>183</ele></trkpt>
+<trkpt lat="22.657769" lon="120.263134"><ele>162</ele></trkpt>
+<trkpt lat="22.657168" lon="120.263526"><ele>163</ele></trkpt>
+<trkpt lat="22.656887" lon="120.264106"><ele>146</ele></trkpt>
+<trkpt lat="22.657321" lon="120.264696"><ele>124</ele></trkpt>
+<trkpt lat="22.657371" lon="120.265445"><ele>111</ele></trkpt>
+<trkpt lat="22.656992" lon="120.266053"><ele>102</ele></trkpt>
+<trkpt lat="22.656485" lon="120.266572"><ele>93</ele></trkpt>
+<trkpt lat="22.655909" lon="120.267021"><ele>88</ele></trkpt>
+<trkpt lat="22.655583" lon="120.267652"><ele>86</ele></trkpt>
+<trkpt lat="22.655446" lon="120.268400"><ele>80</ele></trkpt>
+<trkpt lat="22.655379" lon="120.269075"><ele>70</ele></trkpt>
+<trkpt lat="22.655736" lon="120.269663"><ele>69</ele></trkpt>
+<trkpt lat="22.656095" lon="120.270321"><ele>63</ele></trkpt>
+<trkpt lat="22.656293" lon="120.271027"><ele>58</ele></trkpt>
+<trkpt lat="22.656330" lon="120.271771"><ele>58</ele></trkpt>
+<trkpt lat="22.656014" lon="120.272278"><ele>55</ele></trkpt>
+<trkpt lat="22.655453" lon="120.272604"><ele>36</ele></trkpt>
+<trkpt lat="22.655398" lon="120.273221"><ele>14</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.656063" lon="120.266881"><ele>90</ele></trkpt>
+<trkpt lat="22.655935" lon="120.266147"><ele>106</ele></trkpt>
+<trkpt lat="22.656032" lon="120.265408"><ele>110</ele></trkpt>
+<trkpt lat="22.655969" lon="120.264664"><ele>131</ele></trkpt>
+<trkpt lat="22.655676" lon="120.264049"><ele>154</ele></trkpt>
+<trkpt lat="22.655123" lon="120.263718"><ele>175</ele></trkpt>
+<trkpt lat="22.654626" lon="120.263241"><ele>193</ele></trkpt>
+<trkpt lat="22.654504" lon="120.262508"><ele>208</ele></trkpt>
+<trkpt lat="22.654479" lon="120.261743"><ele>222</ele></trkpt>
+<trkpt lat="22.654383" lon="120.261016"><ele>231</ele></trkpt>
+<trkpt lat="22.654199" lon="120.260478"><ele>237</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

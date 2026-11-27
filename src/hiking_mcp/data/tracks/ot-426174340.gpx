@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>馬太林池步道(南赤古道 - 南溪往赤柯山)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/426174340"><text>OpenStreetMap way 426174340</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.401678" lon="121.421171"><name>登山口（低端）</name></wpt>
+<trk><name>馬太林池步道(南赤古道 - 南溪往赤柯山)</name>
+<trkseg>
+<trkpt lat="23.401678" lon="121.421171"><ele>663</ele></trkpt>
+<trkpt lat="23.402367" lon="121.421141"><ele>664</ele></trkpt>
+<trkpt lat="23.402752" lon="121.420678"><ele>679</ele></trkpt>
+<trkpt lat="23.403294" lon="121.420805"><ele>676</ele></trkpt>
+<trkpt lat="23.403559" lon="121.420168"><ele>692</ele></trkpt>
+<trkpt lat="23.403608" lon="121.419385"><ele>710</ele></trkpt>
+<trkpt lat="23.403756" lon="121.418631"><ele>746</ele></trkpt>
+<trkpt lat="23.404107" lon="121.417950"><ele>768</ele></trkpt>
+<trkpt lat="23.404517" lon="121.417306"><ele>796</ele></trkpt>
+<trkpt lat="23.405165" lon="121.417000"><ele>854</ele></trkpt>
+<trkpt lat="23.405734" lon="121.417184"><ele>887</ele></trkpt>
+<trkpt lat="23.406206" lon="121.417774"><ele>896</ele></trkpt>
+<trkpt lat="23.406809" lon="121.418202"><ele>922</ele></trkpt>
+<trkpt lat="23.407496" lon="121.417983"><ele>972</ele></trkpt>
+<trkpt lat="23.408159" lon="121.417682"><ele>1014</ele></trkpt>
+<trkpt lat="23.408594" lon="121.417181"><ele>1055</ele></trkpt>
+<trkpt lat="23.408724" lon="121.416411"><ele>1085</ele></trkpt>
+<trkpt lat="23.408880" lon="121.415646"><ele>1076</ele></trkpt>
+<trkpt lat="23.409159" lon="121.414927"><ele>1050</ele></trkpt>
+<trkpt lat="23.409160" lon="121.414923"><ele>1049</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

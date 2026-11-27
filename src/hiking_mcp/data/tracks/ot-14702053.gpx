@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金馬路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14702053"><text>OpenStreetMap relation 14702053</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.177468" lon="121.372919"><name>登山口（低端）</name></wpt>
+<trk><name>金馬路線</name>
+<trkseg>
+<trkpt lat="24.177468" lon="121.372919"><ele>2452</ele></trkpt>
+<trkpt lat="24.177673" lon="121.372163"><ele>2483</ele></trkpt>
+<trkpt lat="24.177954" lon="121.371467"><ele>2520</ele></trkpt>
+<trkpt lat="24.178504" lon="121.370962"><ele>2582</ele></trkpt>
+<trkpt lat="24.179033" lon="121.370658"><ele>2619</ele></trkpt>
+<trkpt lat="24.179619" lon="121.370478"><ele>2658</ele></trkpt>
+<trkpt lat="24.180219" lon="121.370066"><ele>2701</ele></trkpt>
+<trkpt lat="24.180854" lon="121.369951"><ele>2765</ele></trkpt>
+<trkpt lat="24.181153" lon="121.370148"><ele>2786</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

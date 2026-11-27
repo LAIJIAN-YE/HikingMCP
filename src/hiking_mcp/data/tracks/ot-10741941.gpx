@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>浸水營古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10741941"><text>OpenStreetMap relation 10741941</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.410746" lon="120.631775"><name>登山口（低端）</name></wpt>
+<trk><name>浸水營古道</name>
+<trkseg>
+<trkpt lat="22.410746" lon="120.631775"><ele>77</ele></trkpt>
+<trkpt lat="22.410479" lon="120.632479"><ele>85</ele></trkpt>
+<trkpt lat="22.410201" lon="120.633181"><ele>92</ele></trkpt>
+<trkpt lat="22.409724" lon="120.633764"><ele>106</ele></trkpt>
+<trkpt lat="22.409412" lon="120.634436"><ele>127</ele></trkpt>
+<trkpt lat="22.409154" lon="120.635128"><ele>143</ele></trkpt>
+<trkpt lat="22.408762" lon="120.635711"><ele>170</ele></trkpt>
+<trkpt lat="22.408810" lon="120.636434"><ele>173</ele></trkpt>
+<trkpt lat="22.408715" lon="120.637150"><ele>198</ele></trkpt>
+<trkpt lat="22.408524" lon="120.637710"><ele>216</ele></trkpt>
+<trkpt lat="22.408633" lon="120.638402"><ele>225</ele></trkpt>
+<trkpt lat="22.408391" lon="120.639054"><ele>239</ele></trkpt>
+<trkpt lat="22.408048" lon="120.639719"><ele>252</ele></trkpt>
+<trkpt lat="22.408381" lon="120.640373"><ele>274</ele></trkpt>
+<trkpt lat="22.408025" lon="120.641025"><ele>288</ele></trkpt>
+<trkpt lat="22.408083" lon="120.641790"><ele>308</ele></trkpt>
+<trkpt lat="22.408232" lon="120.642548"><ele>329</ele></trkpt>
+<trkpt lat="22.408406" lon="120.643301"><ele>344</ele></trkpt>
+<trkpt lat="22.408323" lon="120.644062"><ele>367</ele></trkpt>
+<trkpt lat="22.408135" lon="120.644667"><ele>393</ele></trkpt>
+<trkpt lat="22.407655" lon="120.644805"><ele>396</ele></trkpt>
+<trkpt lat="22.407548" lon="120.645573"><ele>414</ele></trkpt>
+<trkpt lat="22.407727" lon="120.646101"><ele>434</ele></trkpt>
+<trkpt lat="22.408101" lon="120.645641"><ele>439</ele></trkpt>
+<trkpt lat="22.408255" lon="120.646253"><ele>455</ele></trkpt>
+<trkpt lat="22.408207" lon="120.647011"><ele>480</ele></trkpt>
+<trkpt lat="22.408592" lon="120.647641"><ele>505</ele></trkpt>
+<trkpt lat="22.408119" lon="120.647824"><ele>515</ele></trkpt>
+<trkpt lat="22.408185" lon="120.648105"><ele>517</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

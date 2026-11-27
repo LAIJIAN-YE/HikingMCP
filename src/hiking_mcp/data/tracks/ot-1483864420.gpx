@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>老梅溪畔步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1483864420"><text>OpenStreetMap way 1483864420</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.236375" lon="121.551474"><name>登山口（低端）</name></wpt>
+<trk><name>老梅溪畔步道</name>
+<trkseg>
+<trkpt lat="25.236375" lon="121.551474"><ele>308</ele></trkpt>
+<trkpt lat="25.235709" lon="121.551198"><ele>313</ele></trkpt>
+<trkpt lat="25.235061" lon="121.550919"><ele>317</ele></trkpt>
+<trkpt lat="25.234358" lon="121.550801"><ele>328</ele></trkpt>
+<trkpt lat="25.233741" lon="121.550484"><ele>341</ele></trkpt>
+<trkpt lat="25.233052" lon="121.550282"><ele>359</ele></trkpt>
+<trkpt lat="25.232358" lon="121.550072"><ele>372</ele></trkpt>
+<trkpt lat="25.231698" lon="121.549802"><ele>383</ele></trkpt>
+<trkpt lat="25.231062" lon="121.549546"><ele>390</ele></trkpt>
+<trkpt lat="25.230455" lon="121.549657"><ele>404</ele></trkpt>
+<trkpt lat="25.229811" lon="121.549801"><ele>421</ele></trkpt>
+<trkpt lat="25.229228" lon="121.549373"><ele>426</ele></trkpt>
+<trkpt lat="25.228559" lon="121.549156"><ele>437</ele></trkpt>
+<trkpt lat="25.227880" lon="121.549018"><ele>450</ele></trkpt>
+<trkpt lat="25.227179" lon="121.549166"><ele>467</ele></trkpt>
+<trkpt lat="25.226622" lon="121.549605"><ele>489</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

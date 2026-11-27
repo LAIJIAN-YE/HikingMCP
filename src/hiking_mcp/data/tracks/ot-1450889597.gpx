@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>戇仔坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1450889597"><text>OpenStreetMap way 1450889597</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.976322" lon="121.804049"><name>登山口（低端）</name></wpt>
+<trk><name>戇仔坑古道</name>
+<trkseg>
+<trkpt lat="24.974191" lon="121.805581"><ele>433</ele></trkpt>
+<trkpt lat="24.974278" lon="121.804907"><ele>433</ele></trkpt>
+<trkpt lat="24.974932" lon="121.804578"><ele>440</ele></trkpt>
+<trkpt lat="24.975542" lon="121.804399"><ele>437</ele></trkpt>
+<trkpt lat="24.975836" lon="121.803939"><ele>427</ele></trkpt>
+<trkpt lat="24.976322" lon="121.804049"><ele>428</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

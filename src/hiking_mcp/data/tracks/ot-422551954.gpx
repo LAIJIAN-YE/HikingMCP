@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>仁山山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/422551954"><text>OpenStreetMap way 422551954</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.617555" lon="121.760651"><name>登山口（低端）</name></wpt>
+<trk><name>仁山山徑</name>
+<trkseg>
+<trkpt lat="24.606655" lon="121.764153"><ele>551</ele></trkpt>
+<trkpt lat="24.607116" lon="121.763568"><ele>552</ele></trkpt>
+<trkpt lat="24.607692" lon="121.763342"><ele>555</ele></trkpt>
+<trkpt lat="24.608097" lon="121.762905"><ele>556</ele></trkpt>
+<trkpt lat="24.608519" lon="121.762704"><ele>536</ele></trkpt>
+<trkpt lat="24.609082" lon="121.762338"><ele>512</ele></trkpt>
+<trkpt lat="24.609526" lon="121.761740"><ele>505</ele></trkpt>
+<trkpt lat="24.609911" lon="121.761114"><ele>503</ele></trkpt>
+<trkpt lat="24.610510" lon="121.760896"><ele>503</ele></trkpt>
+<trkpt lat="24.610925" lon="121.760427"><ele>505</ele></trkpt>
+<trkpt lat="24.611589" lon="121.760170"><ele>495</ele></trkpt>
+<trkpt lat="24.612025" lon="121.759637"><ele>478</ele></trkpt>
+<trkpt lat="24.612329" lon="121.759217"><ele>460</ele></trkpt>
+<trkpt lat="24.612916" lon="121.759666"><ele>438</ele></trkpt>
+<trkpt lat="24.613439" lon="121.759561"><ele>415</ele></trkpt>
+<trkpt lat="24.614010" lon="121.759751"><ele>374</ele></trkpt>
+<trkpt lat="24.614711" lon="121.759822"><ele>336</ele></trkpt>
+<trkpt lat="24.615227" lon="121.759879"><ele>298</ele></trkpt>
+<trkpt lat="24.615907" lon="121.760069"><ele>272</ele></trkpt>
+<trkpt lat="24.616578" lon="121.760315"><ele>276</ele></trkpt>
+<trkpt lat="24.617243" lon="121.760608"><ele>276</ele></trkpt>
+<trkpt lat="24.617555" lon="121.760651"><ele>275</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

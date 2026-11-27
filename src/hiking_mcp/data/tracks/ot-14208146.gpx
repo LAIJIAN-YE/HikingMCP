@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石光古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14208146"><text>OpenStreetMap relation 14208146</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.814958" lon="121.130596"><name>登山口（低端）</name></wpt>
+<trk><name>石光古道</name>
+<trkseg>
+<trkpt lat="24.814958" lon="121.130596"><ele>114</ele></trkpt>
+<trkpt lat="24.815335" lon="121.131133"><ele>127</ele></trkpt>
+<trkpt lat="24.814873" lon="121.131374"><ele>138</ele></trkpt>
+<trkpt lat="24.815075" lon="121.132038"><ele>159</ele></trkpt>
+<trkpt lat="24.815311" lon="121.132785"><ele>173</ele></trkpt>
+<trkpt lat="24.815602" lon="121.133481"><ele>187</ele></trkpt>
+<trkpt lat="24.816144" lon="121.133931"><ele>207</ele></trkpt>
+<trkpt lat="24.816781" lon="121.134259"><ele>216</ele></trkpt>
+<trkpt lat="24.817430" lon="121.134582"><ele>226</ele></trkpt>
+<trkpt lat="24.818062" lon="121.134871"><ele>233</ele></trkpt>
+<trkpt lat="24.818546" lon="121.135312"><ele>245</ele></trkpt>
+<trkpt lat="24.818550" lon="121.136069"><ele>241</ele></trkpt>
+<trkpt lat="24.818248" lon="121.136749"><ele>254</ele></trkpt>
+<trkpt lat="24.817911" lon="121.137429"><ele>253</ele></trkpt>
+<trkpt lat="24.817704" lon="121.138188"><ele>257</ele></trkpt>
+<trkpt lat="24.817588" lon="121.138958"><ele>261</ele></trkpt>
+<trkpt lat="24.817477" lon="121.139741"><ele>263</ele></trkpt>
+<trkpt lat="24.817220" lon="121.140480"><ele>265</ele></trkpt>
+<trkpt lat="24.817032" lon="121.141233"><ele>269</ele></trkpt>
+<trkpt lat="24.817280" lon="121.141975"><ele>269</ele></trkpt>
+<trkpt lat="24.817620" lon="121.142638"><ele>280</ele></trkpt>
+<trkpt lat="24.817889" lon="121.143361"><ele>292</ele></trkpt>
+<trkpt lat="24.818008" lon="121.144127"><ele>303</ele></trkpt>
+<trkpt lat="24.818315" lon="121.144820"><ele>303</ele></trkpt>
+<trkpt lat="24.818217" lon="121.145603"><ele>300</ele></trkpt>
+<trkpt lat="24.818188" lon="121.145999"><ele>300</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>撒固兒步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11292688"><text>OpenStreetMap relation 11292688</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.019187" lon="121.577059"><name>登山口（低端）</name></wpt>
+<trk><name>撒固兒步道</name>
+<trkseg>
+<trkpt lat="24.019187" lon="121.577059"><ele>72</ele></trkpt>
+<trkpt lat="24.019515" lon="121.577673"><ele>80</ele></trkpt>
+<trkpt lat="24.020023" lon="121.578124"><ele>84</ele></trkpt>
+<trkpt lat="24.020687" lon="121.578391"><ele>89</ele></trkpt>
+<trkpt lat="24.021289" lon="121.578810"><ele>92</ele></trkpt>
+<trkpt lat="24.021963" lon="121.578668"><ele>94</ele></trkpt>
+<trkpt lat="24.022657" lon="121.578571"><ele>115</ele></trkpt>
+<trkpt lat="24.022902" lon="121.578391"><ele>140</ele></trkpt>
+<trkpt lat="24.022281" lon="121.578132"><ele>112</ele></trkpt>
+<trkpt lat="24.022000" lon="121.577939"><ele>135</ele></trkpt>
+<trkpt lat="24.021740" lon="121.577854"><ele>143</ele></trkpt>
+<trkpt lat="24.021128" lon="121.577704"><ele>140</ele></trkpt>
+<trkpt lat="24.020537" lon="121.577523"><ele>131</ele></trkpt>
+<trkpt lat="24.020211" lon="121.576877"><ele>144</ele></trkpt>
+<trkpt lat="24.020135" lon="121.577137"><ele>130</ele></trkpt>
+<trkpt lat="24.019724" lon="121.576595"><ele>115</ele></trkpt>
+<trkpt lat="24.019462" lon="121.576706"><ele>97</ele></trkpt>
+<trkpt lat="24.019187" lon="121.577059"><ele>72</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

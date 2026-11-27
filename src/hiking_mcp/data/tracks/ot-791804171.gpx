@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>濫坑相思步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/791804171"><text>OpenStreetMap way 791804171</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.651746" lon="120.908702"><name>登山口（低端）</name></wpt>
+<trk><name>濫坑相思步道</name>
+<trkseg>
+<trkpt lat="24.651746" lon="120.908702"><ele>109</ele></trkpt>
+<trkpt lat="24.652116" lon="120.909362"><ele>123</ele></trkpt>
+<trkpt lat="24.652545" lon="120.909997"><ele>121</ele></trkpt>
+<trkpt lat="24.652941" lon="120.910655"><ele>133</ele></trkpt>
+<trkpt lat="24.652830" lon="120.911376"><ele>136</ele></trkpt>
+<trkpt lat="24.652242" lon="120.911794"><ele>118</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

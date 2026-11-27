@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>烏石坑山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/506178899"><text>OpenStreetMap way 506178899</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.275371" lon="120.985318"><name>登山口（低端）</name></wpt>
+<trk><name>烏石坑山步道</name>
+<trkseg>
+<trkpt lat="24.275769" lon="120.984717"><ele>2136</ele></trkpt>
+<trkpt lat="24.275246" lon="120.984917"><ele>2138</ele></trkpt>
+<trkpt lat="24.275605" lon="120.985220"><ele>2132</ele></trkpt>
+<trkpt lat="24.275860" lon="120.984539"><ele>2131</ele></trkpt>
+<trkpt lat="24.276271" lon="120.983899"><ele>2134</ele></trkpt>
+<trkpt lat="24.276822" lon="120.983398"><ele>2148</ele></trkpt>
+<trkpt lat="24.277213" lon="120.982769"><ele>2161</ele></trkpt>
+<trkpt lat="24.277760" lon="120.982321"><ele>2172</ele></trkpt>
+<trkpt lat="24.278384" lon="120.981946"><ele>2180</ele></trkpt>
+<trkpt lat="24.278895" lon="120.981398"><ele>2167</ele></trkpt>
+<trkpt lat="24.279462" lon="120.980951"><ele>2163</ele></trkpt>
+<trkpt lat="24.279899" lon="120.980324"><ele>2178</ele></trkpt>
+<trkpt lat="24.280242" lon="120.980190"><ele>2170</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.275495" lon="120.985303"><ele>2132</ele></trkpt>
+<trkpt lat="24.275371" lon="120.985318"><ele>2133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

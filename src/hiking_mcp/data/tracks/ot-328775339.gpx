@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>堤頂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/328775339"><text>OpenStreetMap way 328775339</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.704650" lon="121.177392"><name>登山口（低端）</name></wpt>
+<trk><name>堤頂步道</name>
+<trkseg>
+<trkpt lat="24.704650" lon="121.177392"><ele>231</ele></trkpt>
+<trkpt lat="24.704632" lon="121.178184"><ele>229</ele></trkpt>
+<trkpt lat="24.704610" lon="121.178975"><ele>233</ele></trkpt>
+<trkpt lat="24.704528" lon="121.179760"><ele>235</ele></trkpt>
+<trkpt lat="24.704330" lon="121.180518"><ele>234</ele></trkpt>
+<trkpt lat="24.704064" lon="121.181254"><ele>239</ele></trkpt>
+<trkpt lat="24.703794" lon="121.181988"><ele>242</ele></trkpt>
+<trkpt lat="24.703572" lon="121.182738"><ele>245</ele></trkpt>
+<trkpt lat="24.703546" lon="121.182888"><ele>247</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

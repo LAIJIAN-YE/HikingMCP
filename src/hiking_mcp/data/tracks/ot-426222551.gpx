@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>修慧步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/426222551"><text>OpenStreetMap way 426222551</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.459002" lon="120.596227"><name>登山口（低端）</name></wpt>
+<trk><name>修慧步道</name>
+<trkseg>
+<trkpt lat="23.459002" lon="120.596227"><ele>437</ele></trkpt>
+<trkpt lat="23.459686" lon="120.596446"><ele>436</ele></trkpt>
+<trkpt lat="23.459990" lon="120.597091"><ele>445</ele></trkpt>
+<trkpt lat="23.460361" lon="120.597732"><ele>451</ele></trkpt>
+<trkpt lat="23.460849" lon="120.598260"><ele>458</ele></trkpt>
+<trkpt lat="23.461330" lon="120.598591"><ele>469</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

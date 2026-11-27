@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>狂風嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411953996"><text>OpenStreetMap way 411953996</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.750418" lon="121.287881"><name>登山口（低端）</name></wpt>
+<trk><name>狂風嶺步道</name>
+<trkseg>
+<trkpt lat="24.737694" lon="121.291842"><ele>1499</ele></trkpt>
+<trkpt lat="24.738250" lon="121.291361"><ele>1464</ele></trkpt>
+<trkpt lat="24.738771" lon="121.290866"><ele>1447</ele></trkpt>
+<trkpt lat="24.739486" lon="121.290832"><ele>1433</ele></trkpt>
+<trkpt lat="24.740167" lon="121.291059"><ele>1405</ele></trkpt>
+<trkpt lat="24.740778" lon="121.291364"><ele>1386</ele></trkpt>
+<trkpt lat="24.741458" lon="121.291595"><ele>1368</ele></trkpt>
+<trkpt lat="24.741919" lon="121.291184"><ele>1334</ele></trkpt>
+<trkpt lat="24.742605" lon="121.291047"><ele>1286</ele></trkpt>
+<trkpt lat="24.743310" lon="121.290914"><ele>1224</ele></trkpt>
+<trkpt lat="24.744012" lon="121.290936"><ele>1202</ele></trkpt>
+<trkpt lat="24.744505" lon="121.290449"><ele>1177</ele></trkpt>
+<trkpt lat="24.745078" lon="121.290039"><ele>1124</ele></trkpt>
+<trkpt lat="24.745795" lon="121.289995"><ele>1079</ele></trkpt>
+<trkpt lat="24.746385" lon="121.289619"><ele>1044</ele></trkpt>
+<trkpt lat="24.746744" lon="121.288967"><ele>1016</ele></trkpt>
+<trkpt lat="24.747323" lon="121.288607"><ele>993</ele></trkpt>
+<trkpt lat="24.747930" lon="121.288271"><ele>960</ele></trkpt>
+<trkpt lat="24.748197" lon="121.288222"><ele>942</ele></trkpt>
+<trkpt lat="24.748859" lon="121.288133"><ele>929</ele></trkpt>
+<trkpt lat="24.749469" lon="121.288035"><ele>917</ele></trkpt>
+<trkpt lat="24.750072" lon="121.287737"><ele>905</ele></trkpt>
+<trkpt lat="24.750418" lon="121.287881"><ele>916</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

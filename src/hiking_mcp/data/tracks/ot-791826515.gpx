@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>日新茶園見學場域步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/791826515"><text>OpenStreetMap way 791826515</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.694495" lon="120.949281"><name>登山口（低端）</name></wpt>
+<trk><name>日新茶園見學場域步道</name>
+<trkseg>
+<trkpt lat="24.694495" lon="120.949281"><ele>146</ele></trkpt>
+<trkpt lat="24.694913" lon="120.948759"><ele>150</ele></trkpt>
+<trkpt lat="24.695036" lon="120.947996"><ele>144</ele></trkpt>
+<trkpt lat="24.694677" lon="120.948231"><ele>148</ele></trkpt>
+<trkpt lat="24.694387" lon="120.948894"><ele>149</ele></trkpt>
+<trkpt lat="24.694304" lon="120.949313"><ele>147</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

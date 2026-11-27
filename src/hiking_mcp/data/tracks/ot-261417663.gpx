@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>友蚋山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/261417663"><text>OpenStreetMap way 261417663</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.134613" lon="121.628955"><name>登山口（低端）</name></wpt>
+<trk><name>友蚋山步道</name>
+<trkseg>
+<trkpt lat="25.134613" lon="121.628955"><ele>475</ele></trkpt>
+<trkpt lat="25.135237" lon="121.628900"><ele>490</ele></trkpt>
+<trkpt lat="25.135602" lon="121.628235"><ele>511</ele></trkpt>
+<trkpt lat="25.136217" lon="121.627944"><ele>526</ele></trkpt>
+<trkpt lat="25.136894" lon="121.627890"><ele>549</ele></trkpt>
+<trkpt lat="25.137586" lon="121.627933"><ele>569</ele></trkpt>
+<trkpt lat="25.138072" lon="121.627485"><ele>586</ele></trkpt>
+<trkpt lat="25.138744" lon="121.627224"><ele>601</ele></trkpt>
+<trkpt lat="25.139435" lon="121.627021"><ele>622</ele></trkpt>
+<trkpt lat="25.139979" lon="121.626908"><ele>626</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

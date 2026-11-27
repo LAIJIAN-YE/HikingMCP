@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>咬人狗坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/229041568"><text>OpenStreetMap way 229041568</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.138839" lon="120.742221"><name>登山口（低端）</name></wpt>
+<trk><name>咬人狗坑步道</name>
+<trkseg>
+<trkpt lat="24.138839" lon="120.742221"><ele>176</ele></trkpt>
+<trkpt lat="24.139326" lon="120.742333"><ele>190</ele></trkpt>
+<trkpt lat="24.138765" lon="120.742712"><ele>193</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.140480" lon="120.744991"><ele>246</ele></trkpt>
+<trkpt lat="24.140320" lon="120.744936"><ele>249</ele></trkpt>
+<trkpt lat="24.139728" lon="120.745094"><ele>253</ele></trkpt>
+<trkpt lat="24.139222" lon="120.745603"><ele>265</ele></trkpt>
+<trkpt lat="24.138513" lon="120.745658"><ele>262</ele></trkpt>
+<trkpt lat="24.138979" lon="120.745649"><ele>265</ele></trkpt>
+<trkpt lat="24.139691" lon="120.745534"><ele>266</ele></trkpt>
+<trkpt lat="24.140400" lon="120.745422"><ele>254</ele></trkpt>
+<trkpt lat="24.140170" lon="120.746164"><ele>279</ele></trkpt>
+<trkpt lat="24.140722" lon="120.746199"><ele>275</ele></trkpt>
+<trkpt lat="24.141095" lon="120.746188"><ele>281</ele></trkpt>
+<trkpt lat="24.140933" lon="120.746432"><ele>294</ele></trkpt>
+<trkpt lat="24.141544" lon="120.746580"><ele>308</ele></trkpt>
+<trkpt lat="24.141683" lon="120.746599"><ele>309</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.139302" lon="120.740926"><ele>141</ele></trkpt>
+<trkpt lat="24.139048" lon="120.741619"><ele>161</ele></trkpt>
+<trkpt lat="24.138791" lon="120.742354"><ele>179</ele></trkpt>
+<trkpt lat="24.138749" lon="120.743029"><ele>201</ele></trkpt>
+<trkpt lat="24.138715" lon="120.743796"><ele>210</ele></trkpt>
+<trkpt lat="24.138818" lon="120.744475"><ele>229</ele></trkpt>
+<trkpt lat="24.138707" lon="120.744936"><ele>236</ele></trkpt>
+<trkpt lat="24.138461" lon="120.744513"><ele>225</ele></trkpt>
+<trkpt lat="24.138592" lon="120.743738"><ele>203</ele></trkpt>
+<trkpt lat="24.138722" lon="120.742963"><ele>198</ele></trkpt>
+<trkpt lat="24.138662" lon="120.743232"><ele>199</ele></trkpt>
+<trkpt lat="24.138509" lon="120.744003"><ele>208</ele></trkpt>
+<trkpt lat="24.138356" lon="120.744773"><ele>229</ele></trkpt>
+<trkpt lat="24.138304" lon="120.745278"><ele>248</ele></trkpt>
+<trkpt lat="24.138333" lon="120.745720"><ele>265</ele></trkpt>
+<trkpt lat="24.138897" lon="120.745872"><ele>275</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

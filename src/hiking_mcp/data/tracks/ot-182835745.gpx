@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>糖蜜步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/182835745"><text>OpenStreetMap way 182835745</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.760237" lon="120.315922"><name>登山口（低端）</name></wpt>
+<trk><name>糖蜜步道</name>
+<trkseg>
+<trkpt lat="22.760237" lon="120.315922"><ele>12</ele></trkpt>
+<trkpt lat="22.759592" lon="120.316265"><ele>18</ele></trkpt>
+<trkpt lat="22.759020" lon="120.316538"><ele>14</ele></trkpt>
+<trkpt lat="22.758437" lon="120.316092"><ele>12</ele></trkpt>
+<trkpt lat="22.757829" lon="120.315675"><ele>15</ele></trkpt>
+<trkpt lat="22.757149" lon="120.315513"><ele>11</ele></trkpt>
+<trkpt lat="22.756499" lon="120.315826"><ele>12</ele></trkpt>
+<trkpt lat="22.755831" lon="120.315912"><ele>17</ele></trkpt>
+<trkpt lat="22.755343" lon="120.315343"><ele>16</ele></trkpt>
+<trkpt lat="22.754703" lon="120.314999"><ele>21</ele></trkpt>
+<trkpt lat="22.754591" lon="120.314876"><ele>22</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

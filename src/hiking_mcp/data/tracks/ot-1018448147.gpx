@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>梧南水岸景觀步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1018448147"><text>OpenStreetMap way 1018448147</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.242990" lon="120.533094"><name>登山口（低端）</name></wpt>
+<trk><name>梧南水岸景觀步道</name>
+<trkseg>
+<trkpt lat="24.244024" lon="120.527867"><ele>8</ele></trkpt>
+<trkpt lat="24.243921" lon="120.528647"><ele>3</ele></trkpt>
+<trkpt lat="24.243805" lon="120.529425"><ele>2</ele></trkpt>
+<trkpt lat="24.243676" lon="120.530201"><ele>10</ele></trkpt>
+<trkpt lat="24.243512" lon="120.530969"><ele>7</ele></trkpt>
+<trkpt lat="24.243330" lon="120.531732"><ele>10</ele></trkpt>
+<trkpt lat="24.243147" lon="120.532495"><ele>10</ele></trkpt>
+<trkpt lat="24.242990" lon="120.533094"><ele>7</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大石鼻山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/667694615"><text>OpenStreetMap way 667694615</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.696769" lon="121.550737"><name>登山口（低端）</name></wpt>
+<trk><name>大石鼻山步道</name>
+<trkseg>
+<trkpt lat="23.696806" lon="121.550895"><ele>31</ele></trkpt>
+<trkpt lat="23.696799" lon="121.551307"><ele>42</ele></trkpt>
+<trkpt lat="23.696555" lon="121.551796"><ele>34</ele></trkpt>
+<trkpt lat="23.697099" lon="121.551470"><ele>52</ele></trkpt>
+<trkpt lat="23.697745" lon="121.551535"><ele>62</ele></trkpt>
+<trkpt lat="23.698127" lon="121.552099"><ele>69</ele></trkpt>
+<trkpt lat="23.698447" lon="121.551664"><ele>43</ele></trkpt>
+<trkpt lat="23.698810" lon="121.551357"><ele>18</ele></trkpt>
+<trkpt lat="23.698544" lon="121.551154"><ele>26</ele></trkpt>
+<trkpt lat="23.697841" lon="121.550989"><ele>39</ele></trkpt>
+<trkpt lat="23.697137" lon="121.550824"><ele>35</ele></trkpt>
+<trkpt lat="23.696769" lon="121.550737"><ele>26</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

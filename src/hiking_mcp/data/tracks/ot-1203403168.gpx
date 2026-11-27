@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>605峰南稜線(左)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1203403168"><text>OpenStreetMap way 1203403168</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.143651" lon="121.541815"><name>登山口（低端）</name></wpt>
+<trk><name>605峰南稜線(左)</name>
+<trkseg>
+<trkpt lat="25.143651" lon="121.541815"><ele>369</ele></trkpt>
+<trkpt lat="25.143797" lon="121.542498"><ele>392</ele></trkpt>
+<trkpt lat="25.143421" lon="121.543015"><ele>361</ele></trkpt>
+<trkpt lat="25.143573" lon="121.543585"><ele>394</ele></trkpt>
+<trkpt lat="25.144208" lon="121.543913"><ele>456</ele></trkpt>
+<trkpt lat="25.144777" lon="121.544274"><ele>513</ele></trkpt>
+<trkpt lat="25.145339" lon="121.544662"><ele>563</ele></trkpt>
+<trkpt lat="25.145463" lon="121.544587"><ele>568</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>同心瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18632280"><text>OpenStreetMap relation 18632280</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.605186" lon="120.683889"><name>登山口（低端）</name></wpt>
+<trk><name>同心瀑布步道</name>
+<trkseg>
+<trkpt lat="23.605643" lon="120.681580"><ele>713</ele></trkpt>
+<trkpt lat="23.605390" lon="120.681924"><ele>693</ele></trkpt>
+<trkpt lat="23.605219" lon="120.682356"><ele>679</ele></trkpt>
+<trkpt lat="23.605475" lon="120.683058"><ele>685</ele></trkpt>
+<trkpt lat="23.605308" lon="120.683748"><ele>684</ele></trkpt>
+<trkpt lat="23.605186" lon="120.683889"><ele>688</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

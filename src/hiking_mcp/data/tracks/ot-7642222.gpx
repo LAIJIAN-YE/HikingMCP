@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>福州山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7642222"><text>OpenStreetMap relation 7642222</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.017817" lon="121.552449"><name>登山口（低端）</name></wpt>
+<trk><name>福州山步道</name>
+<trkseg>
+<trkpt lat="25.016567" lon="121.555064"><ele>91</ele></trkpt>
+<trkpt lat="25.016394" lon="121.555253"><ele>87</ele></trkpt>
+<trkpt lat="25.016052" lon="121.555856"><ele>67</ele></trkpt>
+<trkpt lat="25.015894" lon="121.556477"><ele>56</ele></trkpt>
+<trkpt lat="25.015634" lon="121.556825"><ele>45</ele></trkpt>
+<trkpt lat="25.015992" lon="121.556137"><ele>59</ele></trkpt>
+<trkpt lat="25.016351" lon="121.555448"><ele>82</ele></trkpt>
+<trkpt lat="25.016741" lon="121.554805"><ele>92</ele></trkpt>
+<trkpt lat="25.017211" lon="121.554377"><ele>84</ele></trkpt>
+<trkpt lat="25.017522" lon="121.553661"><ele>26</ele></trkpt>
+<trkpt lat="25.017833" lon="121.552945"><ele>18</ele></trkpt>
+<trkpt lat="25.017876" lon="121.553400"><ele>23</ele></trkpt>
+<trkpt lat="25.017666" lon="121.553771"><ele>26</ele></trkpt>
+<trkpt lat="25.017415" lon="121.553028"><ele>27</ele></trkpt>
+<trkpt lat="25.017379" lon="121.552262"><ele>28</ele></trkpt>
+<trkpt lat="25.017067" lon="121.551686"><ele>29</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.016695" lon="121.554671"><ele>91</ele></trkpt>
+<trkpt lat="25.016859" lon="121.554302"><ele>91</ele></trkpt>
+<trkpt lat="25.016747" lon="121.553717"><ele>85</ele></trkpt>
+<trkpt lat="25.016726" lon="121.552930"><ele>66</ele></trkpt>
+<trkpt lat="25.016980" lon="121.552229"><ele>46</ele></trkpt>
+<trkpt lat="25.017035" lon="121.551676"><ele>29</ele></trkpt>
+<trkpt lat="25.017494" lon="121.551553"><ele>20</ele></trkpt>
+<trkpt lat="25.017704" lon="121.552303"><ele>19</ele></trkpt>
+<trkpt lat="25.017817" lon="121.552449"><ele>14</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

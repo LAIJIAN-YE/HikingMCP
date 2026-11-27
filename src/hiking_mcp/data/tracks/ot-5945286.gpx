@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小油坑箭竹林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5945286"><text>OpenStreetMap relation 5945286</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.176277" lon="121.546827"><name>登山口（低端）</name></wpt>
+<trk><name>小油坑箭竹林步道</name>
+<trkseg>
+<trkpt lat="25.177379" lon="121.546214"><ele>826</ele></trkpt>
+<trkpt lat="25.177957" lon="121.546540"><ele>822</ele></trkpt>
+<trkpt lat="25.178590" lon="121.546779"><ele>823</ele></trkpt>
+<trkpt lat="25.177945" lon="121.546924"><ele>818</ele></trkpt>
+<trkpt lat="25.177231" lon="121.546872"><ele>819</ele></trkpt>
+<trkpt lat="25.176533" lon="121.546996"><ele>815</ele></trkpt>
+<trkpt lat="25.176940" lon="121.546469"><ele>824</ele></trkpt>
+<trkpt lat="25.177272" lon="121.546150"><ele>827</ele></trkpt>
+<trkpt lat="25.176681" lon="121.546297"><ele>815</ele></trkpt>
+<trkpt lat="25.176321" lon="121.546798"><ele>809</ele></trkpt>
+<trkpt lat="25.176277" lon="121.546827"><ele>808</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>獵狸尖山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14669746"><text>OpenStreetMap relation 14669746</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.956775" lon="121.683004"><name>登山口（低端）</name></wpt>
+<trk><name>獵狸尖山路線</name>
+<trkseg>
+<trkpt lat="24.953342" lon="121.672247"><ele>621</ele></trkpt>
+<trkpt lat="24.953302" lon="121.673013"><ele>648</ele></trkpt>
+<trkpt lat="24.953637" lon="121.673697"><ele>656</ele></trkpt>
+<trkpt lat="24.953884" lon="121.674427"><ele>654</ele></trkpt>
+<trkpt lat="24.953994" lon="121.675210"><ele>640</ele></trkpt>
+<trkpt lat="24.953960" lon="121.675978"><ele>629</ele></trkpt>
+<trkpt lat="24.953992" lon="121.676758"><ele>628</ele></trkpt>
+<trkpt lat="24.953986" lon="121.677516"><ele>628</ele></trkpt>
+<trkpt lat="24.954061" lon="121.678279"><ele>639</ele></trkpt>
+<trkpt lat="24.953628" lon="121.678897"><ele>658</ele></trkpt>
+<trkpt lat="24.953720" lon="121.679634"><ele>686</ele></trkpt>
+<trkpt lat="24.953988" lon="121.680313"><ele>687</ele></trkpt>
+<trkpt lat="24.954511" lon="121.680793"><ele>675</ele></trkpt>
+<trkpt lat="24.955213" lon="121.680797"><ele>659</ele></trkpt>
+<trkpt lat="24.955653" lon="121.681380"><ele>645</ele></trkpt>
+<trkpt lat="24.955906" lon="121.682123"><ele>621</ele></trkpt>
+<trkpt lat="24.956182" lon="121.682823"><ele>599</ele></trkpt>
+<trkpt lat="24.956775" lon="121.683004"><ele>594</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

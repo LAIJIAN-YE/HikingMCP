@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>頭汴坑溪健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1249382820"><text>OpenStreetMap way 1249382820</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.133342" lon="120.740058"><name>登山口（低端）</name></wpt>
+<trk><name>頭汴坑溪健康步道</name>
+<trkseg>
+<trkpt lat="24.126995" lon="120.747483"><ele>134</ele></trkpt>
+<trkpt lat="24.127565" lon="120.747289"><ele>130</ele></trkpt>
+<trkpt lat="24.128150" lon="120.746830"><ele>129</ele></trkpt>
+<trkpt lat="24.128693" lon="120.746317"><ele>127</ele></trkpt>
+<trkpt lat="24.129194" lon="120.745753"><ele>128</ele></trkpt>
+<trkpt lat="24.129817" lon="120.745367"><ele>129</ele></trkpt>
+<trkpt lat="24.130504" lon="120.745140"><ele>128</ele></trkpt>
+<trkpt lat="24.131192" lon="120.744914"><ele>123</ele></trkpt>
+<trkpt lat="24.131829" lon="120.744552"><ele>123</ele></trkpt>
+<trkpt lat="24.132436" lon="120.744128"><ele>120</ele></trkpt>
+<trkpt lat="24.132981" lon="120.743622"><ele>121</ele></trkpt>
+<trkpt lat="24.133466" lon="120.743041"><ele>115</ele></trkpt>
+<trkpt lat="24.133838" lon="120.742377"><ele>118</ele></trkpt>
+<trkpt lat="24.133915" lon="120.741597"><ele>113</ele></trkpt>
+<trkpt lat="24.133725" lon="120.740840"><ele>111</ele></trkpt>
+<trkpt lat="24.133393" lon="120.740142"><ele>107</ele></trkpt>
+<trkpt lat="24.133342" lon="120.740058"><ele>107</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

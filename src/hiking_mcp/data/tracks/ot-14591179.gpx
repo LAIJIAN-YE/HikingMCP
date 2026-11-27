@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鐵杉林自然步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14591179"><text>OpenStreetMap relation 14591179</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.495393" lon="121.533341"><name>登山口（低端）</name></wpt>
+<trk><name>鐵杉林自然步道</name>
+<trkseg>
+<trkpt lat="24.495393" lon="121.533341"><ele>2012</ele></trkpt>
+<trkpt lat="24.495818" lon="121.532893"><ele>2031</ele></trkpt>
+<trkpt lat="24.496163" lon="121.532428"><ele>2048</ele></trkpt>
+<trkpt lat="24.496396" lon="121.531764"><ele>2066</ele></trkpt>
+<trkpt lat="24.496280" lon="121.531010"><ele>2086</ele></trkpt>
+<trkpt lat="24.496210" lon="121.530458"><ele>2106</ele></trkpt>
+<trkpt lat="24.496090" lon="121.529789"><ele>2125</ele></trkpt>
+<trkpt lat="24.495737" lon="121.529365"><ele>2139</ele></trkpt>
+<trkpt lat="24.495124" lon="121.529203"><ele>2140</ele></trkpt>
+<trkpt lat="24.495392" lon="121.528522"><ele>2150</ele></trkpt>
+<trkpt lat="24.495445" lon="121.527841"><ele>2165</ele></trkpt>
+<trkpt lat="24.495672" lon="121.527166"><ele>2188</ele></trkpt>
+<trkpt lat="24.496069" lon="121.526620"><ele>2197</ele></trkpt>
+<trkpt lat="24.496657" lon="121.526264"><ele>2193</ele></trkpt>
+<trkpt lat="24.496837" lon="121.526122"><ele>2184</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

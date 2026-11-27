@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>加羅湖山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/264131241"><text>OpenStreetMap way 264131241</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.477776" lon="121.464906"><name>登山口（低端）</name></wpt>
+<trk><name>加羅湖山徑</name>
+<trkseg>
+<trkpt lat="24.477776" lon="121.464906"><ele>1711</ele></trkpt>
+<trkpt lat="24.478234" lon="121.465379"><ele>1748</ele></trkpt>
+<trkpt lat="24.478847" lon="121.465775"><ele>1770</ele></trkpt>
+<trkpt lat="24.479274" lon="121.465954"><ele>1785</ele></trkpt>
+<trkpt lat="24.479542" lon="121.466664"><ele>1821</ele></trkpt>
+<trkpt lat="24.479714" lon="121.467296"><ele>1860</ele></trkpt>
+<trkpt lat="24.480389" lon="121.467429"><ele>1875</ele></trkpt>
+<trkpt lat="24.480600" lon="121.467738"><ele>1895</ele></trkpt>
+<trkpt lat="24.480849" lon="121.468338"><ele>1933</ele></trkpt>
+<trkpt lat="24.480592" lon="121.468835"><ele>1963</ele></trkpt>
+<trkpt lat="24.480505" lon="121.469168"><ele>1980</ele></trkpt>
+<trkpt lat="24.480152" lon="121.469756"><ele>2001</ele></trkpt>
+<trkpt lat="24.479723" lon="121.470381"><ele>2032</ele></trkpt>
+<trkpt lat="24.479223" lon="121.470942"><ele>2057</ele></trkpt>
+<trkpt lat="24.478851" lon="121.471552"><ele>2067</ele></trkpt>
+<trkpt lat="24.478488" lon="121.472085"><ele>2101</ele></trkpt>
+<trkpt lat="24.478158" lon="121.472737"><ele>2117</ele></trkpt>
+<trkpt lat="24.477889" lon="121.473392"><ele>2152</ele></trkpt>
+<trkpt lat="24.477639" lon="121.474122"><ele>2179</ele></trkpt>
+<trkpt lat="24.477513" lon="121.474893"><ele>2216</ele></trkpt>
+<trkpt lat="24.477471" lon="121.475673"><ele>2233</ele></trkpt>
+<trkpt lat="24.477711" lon="121.476326"><ele>2243</ele></trkpt>
+<trkpt lat="24.477951" lon="121.476997"><ele>2243</ele></trkpt>
+<trkpt lat="24.477884" lon="121.477701"><ele>2241</ele></trkpt>
+<trkpt lat="24.477953" lon="121.478444"><ele>2251</ele></trkpt>
+<trkpt lat="24.478163" lon="121.479192"><ele>2256</ele></trkpt>
+<trkpt lat="24.478329" lon="121.479960"><ele>2262</ele></trkpt>
+<trkpt lat="24.477855" lon="121.480278"><ele>2257</ele></trkpt>
+<trkpt lat="24.477240" lon="121.480030"><ele>2251</ele></trkpt>
+<trkpt lat="24.476809" lon="121.479428"><ele>2254</ele></trkpt>
+<trkpt lat="24.476280" lon="121.478990"><ele>2249</ele></trkpt>
+<trkpt lat="24.475642" lon="121.478692"><ele>2250</ele></trkpt>
+<trkpt lat="24.474997" lon="121.478481"><ele>2250</ele></trkpt>
+<trkpt lat="24.474914" lon="121.478444"><ele>2249</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

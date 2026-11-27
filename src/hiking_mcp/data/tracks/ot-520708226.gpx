@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東眼山志繼山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/520708226"><text>OpenStreetMap way 520708226</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.840835" lon="121.405943"><name>登山口（低端）</name></wpt>
+<trk><name>東眼山志繼山步道</name>
+<trkseg>
+<trkpt lat="24.840835" lon="121.405943"><ele>838</ele></trkpt>
+<trkpt lat="24.841509" lon="121.405975"><ele>857</ele></trkpt>
+<trkpt lat="24.841987" lon="121.405570"><ele>863</ele></trkpt>
+<trkpt lat="24.841840" lon="121.406317"><ele>874</ele></trkpt>
+<trkpt lat="24.841612" lon="121.407041"><ele>901</ele></trkpt>
+<trkpt lat="24.841199" lon="121.407684"><ele>924</ele></trkpt>
+<trkpt lat="24.840827" lon="121.408357"><ele>946</ele></trkpt>
+<trkpt lat="24.840477" lon="121.408970"><ele>962</ele></trkpt>
+<trkpt lat="24.839855" lon="121.409366"><ele>941</ele></trkpt>
+<trkpt lat="24.839241" lon="121.409692"><ele>927</ele></trkpt>
+<trkpt lat="24.838794" lon="121.410314"><ele>921</ele></trkpt>
+<trkpt lat="24.838283" lon="121.410843"><ele>943</ele></trkpt>
+<trkpt lat="24.838223" lon="121.411631"><ele>953</ele></trkpt>
+<trkpt lat="24.837819" lon="121.412251"><ele>961</ele></trkpt>
+<trkpt lat="24.837219" lon="121.412632"><ele>972</ele></trkpt>
+<trkpt lat="24.836742" lon="121.413177"><ele>990</ele></trkpt>
+<trkpt lat="24.836286" lon="121.413714"><ele>1014</ele></trkpt>
+<trkpt lat="24.836059" lon="121.414385"><ele>1032</ele></trkpt>
+<trkpt lat="24.836117" lon="121.415142"><ele>1041</ele></trkpt>
+<trkpt lat="24.835668" lon="121.415706"><ele>1049</ele></trkpt>
+<trkpt lat="24.834968" lon="121.415719"><ele>1058</ele></trkpt>
+<trkpt lat="24.834321" lon="121.415389"><ele>1055</ele></trkpt>
+<trkpt lat="24.833720" lon="121.414966"><ele>1049</ele></trkpt>
+<trkpt lat="24.833147" lon="121.414503"><ele>1041</ele></trkpt>
+<trkpt lat="24.832602" lon="121.414028"><ele>1051</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

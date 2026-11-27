@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>犁頭山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13116155"><text>OpenStreetMap relation 13116155</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.826501" lon="121.047562"><name>登山口（低端）</name></wpt>
+<trk><name>犁頭山登山路線</name>
+<trkseg>
+<trkpt lat="24.823695" lon="121.040930"><ele>115</ele></trkpt>
+<trkpt lat="24.823360" lon="121.041522"><ele>108</ele></trkpt>
+<trkpt lat="24.822963" lon="121.041897"><ele>113</ele></trkpt>
+<trkpt lat="24.822526" lon="121.042483"><ele>111</ele></trkpt>
+<trkpt lat="24.822099" lon="121.043099"><ele>118</ele></trkpt>
+<trkpt lat="24.821760" lon="121.043704"><ele>119</ele></trkpt>
+<trkpt lat="24.821358" lon="121.044328"><ele>116</ele></trkpt>
+<trkpt lat="24.821261" lon="121.045050"><ele>127</ele></trkpt>
+<trkpt lat="24.821484" lon="121.045567"><ele>141</ele></trkpt>
+<trkpt lat="24.822122" lon="121.045862"><ele>138</ele></trkpt>
+<trkpt lat="24.822710" lon="121.046280"><ele>124</ele></trkpt>
+<trkpt lat="24.823378" lon="121.046519"><ele>114</ele></trkpt>
+<trkpt lat="24.823982" lon="121.046945"><ele>102</ele></trkpt>
+<trkpt lat="24.824637" lon="121.047218"><ele>94</ele></trkpt>
+<trkpt lat="24.825283" lon="121.047527"><ele>75</ele></trkpt>
+<trkpt lat="24.825911" lon="121.047629"><ele>70</ele></trkpt>
+<trkpt lat="24.826388" lon="121.047421"><ele>48</ele></trkpt>
+<trkpt lat="24.826501" lon="121.047562"><ele>45</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

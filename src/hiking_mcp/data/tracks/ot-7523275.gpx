@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>姜子寮山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7523275"><text>OpenStreetMap relation 7523275</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.062829" lon="121.723055"><name>登山口（低端）</name></wpt>
+<trk><name>姜子寮山登山步道</name>
+<trkseg>
+<trkpt lat="25.062829" lon="121.723055"><ele>451</ele></trkpt>
+<trkpt lat="25.062293" lon="121.722898"><ele>461</ele></trkpt>
+<trkpt lat="25.061734" lon="121.723175"><ele>481</ele></trkpt>
+<trkpt lat="25.061247" lon="121.723713"><ele>499</ele></trkpt>
+<trkpt lat="25.060676" lon="121.724108"><ele>511</ele></trkpt>
+<trkpt lat="25.060099" lon="121.724361"><ele>525</ele></trkpt>
+<trkpt lat="25.059523" lon="121.724331"><ele>544</ele></trkpt>
+<trkpt lat="25.059058" lon="121.724600"><ele>555</ele></trkpt>
+<trkpt lat="25.058545" lon="121.725087"><ele>558</ele></trkpt>
+<trkpt lat="25.058225" lon="121.725769"><ele>562</ele></trkpt>
+<trkpt lat="25.057694" lon="121.726296"><ele>566</ele></trkpt>
+<trkpt lat="25.057031" lon="121.726568"><ele>575</ele></trkpt>
+<trkpt lat="25.056461" lon="121.726979"><ele>595</ele></trkpt>
+<trkpt lat="25.055892" lon="121.727397"><ele>615</ele></trkpt>
+<trkpt lat="25.055314" lon="121.727870"><ele>634</ele></trkpt>
+<trkpt lat="25.054783" lon="121.728395"><ele>650</ele></trkpt>
+<trkpt lat="25.054350" lon="121.728900"><ele>673</ele></trkpt>
+<trkpt lat="25.053932" lon="121.729507"><ele>698</ele></trkpt>
+<trkpt lat="25.053420" lon="121.729936"><ele>714</ele></trkpt>
+<trkpt lat="25.053274" lon="121.730072"><ele>711</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>老佛山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19059346"><text>OpenStreetMap relation 19059346</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.025342" lon="120.801194"><name>登山口（低端）</name></wpt>
+<trk><name>老佛山步道</name>
+<trkseg>
+<trkpt lat="22.025342" lon="120.801194"><ele>135</ele></trkpt>
+<trkpt lat="22.025912" lon="120.801128"><ele>142</ele></trkpt>
+<trkpt lat="22.026490" lon="120.800822"><ele>170</ele></trkpt>
+<trkpt lat="22.027095" lon="120.800446"><ele>198</ele></trkpt>
+<trkpt lat="22.027712" lon="120.800095"><ele>223</ele></trkpt>
+<trkpt lat="22.028256" lon="120.799706"><ele>237</ele></trkpt>
+<trkpt lat="22.028955" lon="120.799815"><ele>259</ele></trkpt>
+<trkpt lat="22.029651" lon="120.799915"><ele>275</ele></trkpt>
+<trkpt lat="22.030355" lon="120.800044"><ele>301</ele></trkpt>
+<trkpt lat="22.031057" lon="120.800194"><ele>324</ele></trkpt>
+<trkpt lat="22.031737" lon="120.800448"><ele>347</ele></trkpt>
+<trkpt lat="22.032442" lon="120.800372"><ele>368</ele></trkpt>
+<trkpt lat="22.032956" lon="120.799918"><ele>396</ele></trkpt>
+<trkpt lat="22.033571" lon="120.799535"><ele>427</ele></trkpt>
+<trkpt lat="22.033834" lon="120.798825"><ele>455</ele></trkpt>
+<trkpt lat="22.034415" lon="120.798369"><ele>471</ele></trkpt>
+<trkpt lat="22.035044" lon="120.798211"><ele>480</ele></trkpt>
+<trkpt lat="22.035738" lon="120.798061"><ele>489</ele></trkpt>
+<trkpt lat="22.036365" lon="120.797993"><ele>510</ele></trkpt>
+<trkpt lat="22.036982" lon="120.797635"><ele>526</ele></trkpt>
+<trkpt lat="22.037521" lon="120.797177"><ele>547</ele></trkpt>
+<trkpt lat="22.038075" lon="120.796730"><ele>561</ele></trkpt>
+<trkpt lat="22.038466" lon="120.796135"><ele>585</ele></trkpt>
+<trkpt lat="22.038723" lon="120.795464"><ele>610</ele></trkpt>
+<trkpt lat="22.038997" lon="120.794765"><ele>631</ele></trkpt>
+<trkpt lat="22.038741" lon="120.795098"><ele>618</ele></trkpt>
+<trkpt lat="22.038596" lon="120.794778"><ele>624</ele></trkpt>
+<trkpt lat="22.038540" lon="120.794055"><ele>646</ele></trkpt>
+<trkpt lat="22.038716" lon="120.793710"><ele>653</ele></trkpt>
+<trkpt lat="22.039243" lon="120.793248"><ele>661</ele></trkpt>
+<trkpt lat="22.039138" lon="120.792611"><ele>662</ele></trkpt>
+<trkpt lat="22.038983" lon="120.792030"><ele>665</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

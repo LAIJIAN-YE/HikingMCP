@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茅埔城古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18773890"><text>OpenStreetMap relation 18773890</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.649276" lon="121.738102"><name>登山口（低端）</name></wpt>
+<trk><name>茅埔城古道</name>
+<trkseg>
+<trkpt lat="24.649276" lon="121.738102"><ele>47</ele></trkpt>
+<trkpt lat="24.649058" lon="121.737654"><ele>61</ele></trkpt>
+<trkpt lat="24.648450" lon="121.737240"><ele>79</ele></trkpt>
+<trkpt lat="24.647877" lon="121.736899"><ele>88</ele></trkpt>
+<trkpt lat="24.647332" lon="121.736629"><ele>97</ele></trkpt>
+<trkpt lat="24.646694" lon="121.736618"><ele>112</ele></trkpt>
+<trkpt lat="24.646102" lon="121.737052"><ele>123</ele></trkpt>
+<trkpt lat="24.645536" lon="121.737534"><ele>136</ele></trkpt>
+<trkpt lat="24.644914" lon="121.737689"><ele>151</ele></trkpt>
+<trkpt lat="24.644411" lon="121.737811"><ele>157</ele></trkpt>
+<trkpt lat="24.643790" lon="121.737448"><ele>167</ele></trkpt>
+<trkpt lat="24.643511" lon="121.737953"><ele>180</ele></trkpt>
+<trkpt lat="24.643088" lon="121.738534"><ele>185</ele></trkpt>
+<trkpt lat="24.642601" lon="121.738419"><ele>184</ele></trkpt>
+<trkpt lat="24.642000" lon="121.738745"><ele>193</ele></trkpt>
+<trkpt lat="24.641300" lon="121.738674"><ele>206</ele></trkpt>
+<trkpt lat="24.640628" lon="121.738919"><ele>216</ele></trkpt>
+<trkpt lat="24.640089" lon="121.738949"><ele>226</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

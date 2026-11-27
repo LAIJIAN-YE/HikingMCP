@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>尖山湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/494079453"><text>OpenStreetMap way 494079453</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.240459" lon="121.563375"><name>登山口（低端）</name></wpt>
+<trk><name>尖山湖步道</name>
+<trkseg>
+<trkpt lat="25.240459" lon="121.563375"><ele>294</ele></trkpt>
+<trkpt lat="25.240713" lon="121.562889"><ele>302</ele></trkpt>
+<trkpt lat="25.240580" lon="121.562672"><ele>312</ele></trkpt>
+<trkpt lat="25.239886" lon="121.562517"><ele>334</ele></trkpt>
+<trkpt lat="25.240070" lon="121.562167"><ele>343</ele></trkpt>
+<trkpt lat="25.239736" lon="121.562062"><ele>363</ele></trkpt>
+<trkpt lat="25.239709" lon="121.561690"><ele>382</ele></trkpt>
+<trkpt lat="25.239162" lon="121.561684"><ele>412</ele></trkpt>
+<trkpt lat="25.238646" lon="121.561273"><ele>451</ele></trkpt>
+<trkpt lat="25.238260" lon="121.560722"><ele>476</ele></trkpt>
+<trkpt lat="25.238655" lon="121.560100"><ele>468</ele></trkpt>
+<trkpt lat="25.238710" lon="121.559389"><ele>466</ele></trkpt>
+<trkpt lat="25.238240" lon="121.558837"><ele>433</ele></trkpt>
+<trkpt lat="25.237648" lon="121.558525"><ele>396</ele></trkpt>
+<trkpt lat="25.237628" lon="121.557909"><ele>368</ele></trkpt>
+<trkpt lat="25.237780" lon="121.557207"><ele>366</ele></trkpt>
+<trkpt lat="25.238165" lon="121.556711"><ele>351</ele></trkpt>
+<trkpt lat="25.238190" lon="121.557219"><ele>360</ele></trkpt>
+<trkpt lat="25.237739" lon="121.557838"><ele>366</ele></trkpt>
+<trkpt lat="25.237588" lon="121.558046"><ele>370</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

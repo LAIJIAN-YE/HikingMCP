@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>六溪香路古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13855085"><text>OpenStreetMap relation 13855085</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.314251" lon="120.465809"><name>登山口（低端）</name></wpt>
+<trk><name>六溪香路古道</name>
+<trkseg>
+<trkpt lat="23.314251" lon="120.465809"><ele>107</ele></trkpt>
+<trkpt lat="23.314966" lon="120.465814"><ele>117</ele></trkpt>
+<trkpt lat="23.315522" lon="120.466131"><ele>124</ele></trkpt>
+<trkpt lat="23.315923" lon="120.466676"><ele>125</ele></trkpt>
+<trkpt lat="23.315807" lon="120.467408"><ele>143</ele></trkpt>
+<trkpt lat="23.315820" lon="120.468189"><ele>158</ele></trkpt>
+<trkpt lat="23.316256" lon="120.468544"><ele>168</ele></trkpt>
+<trkpt lat="23.316710" lon="120.469047"><ele>181</ele></trkpt>
+<trkpt lat="23.316833" lon="120.469733"><ele>187</ele></trkpt>
+<trkpt lat="23.317325" lon="120.469631"><ele>173</ele></trkpt>
+<trkpt lat="23.317708" lon="120.470131"><ele>164</ele></trkpt>
+<trkpt lat="23.318155" lon="120.470637"><ele>164</ele></trkpt>
+<trkpt lat="23.318775" lon="120.470962"><ele>168</ele></trkpt>
+<trkpt lat="23.319459" lon="120.471055"><ele>171</ele></trkpt>
+<trkpt lat="23.319868" lon="120.471556"><ele>191</ele></trkpt>
+<trkpt lat="23.320121" lon="120.472044"><ele>205</ele></trkpt>
+<trkpt lat="23.320427" lon="120.472495"><ele>210</ele></trkpt>
+<trkpt lat="23.320605" lon="120.473003"><ele>223</ele></trkpt>
+<trkpt lat="23.321246" lon="120.473198"><ele>210</ele></trkpt>
+<trkpt lat="23.321650" lon="120.473676"><ele>216</ele></trkpt>
+<trkpt lat="23.321850" lon="120.474338"><ele>232</ele></trkpt>
+<trkpt lat="23.322523" lon="120.474293"><ele>225</ele></trkpt>
+<trkpt lat="23.323101" lon="120.474737"><ele>227</ele></trkpt>
+<trkpt lat="23.323663" lon="120.475174"><ele>234</ele></trkpt>
+<trkpt lat="23.324175" lon="120.475715"><ele>235</ele></trkpt>
+<trkpt lat="23.324542" lon="120.476330"><ele>245</ele></trkpt>
+<trkpt lat="23.325223" lon="120.476477"><ele>253</ele></trkpt>
+<trkpt lat="23.325573" lon="120.477077"><ele>270</ele></trkpt>
+<trkpt lat="23.326173" lon="120.477455"><ele>278</ele></trkpt>
+<trkpt lat="23.325874" lon="120.478091"><ele>293</ele></trkpt>
+<trkpt lat="23.326023" lon="120.478474"><ele>298</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

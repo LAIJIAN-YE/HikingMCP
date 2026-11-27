@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>五酒桶步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13387797"><text>OpenStreetMap relation 13387797</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.065945" lon="121.293903"><name>登山口（低端）</name></wpt>
+<trk><name>五酒桶步道</name>
+<trkseg>
+<trkpt lat="25.068453" lon="121.303387"><ele>161</ele></trkpt>
+<trkpt lat="25.069136" lon="121.303310"><ele>163</ele></trkpt>
+<trkpt lat="25.069834" lon="121.303319"><ele>168</ele></trkpt>
+<trkpt lat="25.070453" lon="121.302944"><ele>164</ele></trkpt>
+<trkpt lat="25.071087" lon="121.302679"><ele>160</ele></trkpt>
+<trkpt lat="25.071656" lon="121.302857"><ele>159</ele></trkpt>
+<trkpt lat="25.071971" lon="121.302158"><ele>156</ele></trkpt>
+<trkpt lat="25.072077" lon="121.301732"><ele>152</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.067569" lon="121.302979"><ele>158</ele></trkpt>
+<trkpt lat="25.068080" lon="121.303419"><ele>162</ele></trkpt>
+<trkpt lat="25.068152" lon="121.303207"><ele>159</ele></trkpt>
+<trkpt lat="25.067520" lon="121.302829"><ele>156</ele></trkpt>
+<trkpt lat="25.067219" lon="121.302133"><ele>155</ele></trkpt>
+<trkpt lat="25.066833" lon="121.301513"><ele>156</ele></trkpt>
+<trkpt lat="25.066874" lon="121.300746"><ele>159</ele></trkpt>
+<trkpt lat="25.066813" lon="121.299972"><ele>152</ele></trkpt>
+<trkpt lat="25.066381" lon="121.299345"><ele>151</ele></trkpt>
+<trkpt lat="25.066684" lon="121.298668"><ele>152</ele></trkpt>
+<trkpt lat="25.066706" lon="121.297940"><ele>151</ele></trkpt>
+<trkpt lat="25.066379" lon="121.297242"><ele>149</ele></trkpt>
+<trkpt lat="25.066520" lon="121.296496"><ele>140</ele></trkpt>
+<trkpt lat="25.066693" lon="121.295769"><ele>140</ele></trkpt>
+<trkpt lat="25.066208" lon="121.295257"><ele>126</ele></trkpt>
+<trkpt lat="25.065624" lon="121.294803"><ele>122</ele></trkpt>
+<trkpt lat="25.065289" lon="121.294401"><ele>109</ele></trkpt>
+<trkpt lat="25.065910" lon="121.294072"><ele>97</ele></trkpt>
+<trkpt lat="25.065945" lon="121.293903"><ele>94</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>後湖底溪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11108945"><text>OpenStreetMap relation 11108945</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.159721" lon="121.581309"><name>登山口（低端）</name></wpt>
+<trk><name>後湖底溪古道</name>
+<trkseg>
+<trkpt lat="25.159721" lon="121.581309"><ele>708</ele></trkpt>
+<trkpt lat="25.160393" lon="121.581532"><ele>713</ele></trkpt>
+<trkpt lat="25.161099" lon="121.581655"><ele>720</ele></trkpt>
+<trkpt lat="25.161734" lon="121.581946"><ele>723</ele></trkpt>
+<trkpt lat="25.162408" lon="121.582208"><ele>727</ele></trkpt>
+<trkpt lat="25.163027" lon="121.582592"><ele>732</ele></trkpt>
+<trkpt lat="25.163700" lon="121.582786"><ele>736</ele></trkpt>
+<trkpt lat="25.164154" lon="121.583338"><ele>746</ele></trkpt>
+<trkpt lat="25.164451" lon="121.584051"><ele>757</ele></trkpt>
+<trkpt lat="25.164638" lon="121.584730"><ele>760</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大肚山萬里長城步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/374580775"><text>OpenStreetMap way 374580775</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.146077" lon="120.556460"><name>登山口（低端）</name></wpt>
+<trk><name>大肚山萬里長城步道</name>
+<trkseg>
+<trkpt lat="24.150867" lon="120.562894"><ele>142</ele></trkpt>
+<trkpt lat="24.150631" lon="120.563535"><ele>152</ele></trkpt>
+<trkpt lat="24.150783" lon="120.564283"><ele>169</ele></trkpt>
+<trkpt lat="24.150726" lon="120.564996"><ele>180</ele></trkpt>
+<trkpt lat="24.150465" lon="120.565730"><ele>193</ele></trkpt>
+<trkpt lat="24.149998" lon="120.566074"><ele>195</ele></trkpt>
+<trkpt lat="24.149583" lon="120.565533"><ele>175</ele></trkpt>
+<trkpt lat="24.149228" lon="120.564881"><ele>166</ele></trkpt>
+<trkpt lat="24.149235" lon="120.564096"><ele>167</ele></trkpt>
+<trkpt lat="24.149244" lon="120.563361"><ele>163</ele></trkpt>
+<trkpt lat="24.148863" lon="120.562725"><ele>147</ele></trkpt>
+<trkpt lat="24.148412" lon="120.562206"><ele>136</ele></trkpt>
+<trkpt lat="24.148218" lon="120.561532"><ele>128</ele></trkpt>
+<trkpt lat="24.148134" lon="120.560806"><ele>127</ele></trkpt>
+<trkpt lat="24.147852" lon="120.560160"><ele>125</ele></trkpt>
+<trkpt lat="24.147534" lon="120.559510"><ele>121</ele></trkpt>
+<trkpt lat="24.147321" lon="120.558834"><ele>118</ele></trkpt>
+<trkpt lat="24.147346" lon="120.558289"><ele>115</ele></trkpt>
+<trkpt lat="24.146980" lon="120.557751"><ele>115</ele></trkpt>
+<trkpt lat="24.146446" lon="120.557252"><ele>104</ele></trkpt>
+<trkpt lat="24.146097" lon="120.556571"><ele>94</ele></trkpt>
+<trkpt lat="24.145694" lon="120.556988"><ele>89</ele></trkpt>
+<trkpt lat="24.145937" lon="120.557463"><ele>97</ele></trkpt>
+<trkpt lat="24.146472" lon="120.557931"><ele>110</ele></trkpt>
+<trkpt lat="24.147016" lon="120.558405"><ele>116</ele></trkpt>
+<trkpt lat="24.147089" lon="120.558653"><ele>115</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.151255" lon="120.562671"><ele>146</ele></trkpt>
+<trkpt lat="24.151730" lon="120.563257"><ele>156</ele></trkpt>
+<trkpt lat="24.151893" lon="120.563883"><ele>157</ele></trkpt>
+<trkpt lat="24.152365" lon="120.564402"><ele>166</ele></trkpt>
+<trkpt lat="24.153002" lon="120.564709"><ele>187</ele></trkpt>
+<trkpt lat="24.153557" lon="120.565046"><ele>190</ele></trkpt>
+<trkpt lat="24.153728" lon="120.565794"><ele>199</ele></trkpt>
+<trkpt lat="24.153738" lon="120.566558"><ele>212</ele></trkpt>
+<trkpt lat="24.153802" lon="120.567335"><ele>227</ele></trkpt>
+<trkpt lat="24.154258" lon="120.567591"><ele>236</ele></trkpt>
+<trkpt lat="24.154921" lon="120.567360"><ele>246</ele></trkpt>
+<trkpt lat="24.155222" lon="120.567215"><ele>246</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.151255" lon="120.562671"><ele>146</ele></trkpt>
+<trkpt lat="24.150867" lon="120.562894"><ele>142</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.145435" lon="120.557076"><ele>81</ele></trkpt>
+<trkpt lat="24.145588" lon="120.556413"><ele>81</ele></trkpt>
+<trkpt lat="24.146077" lon="120.556460"><ele>91</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

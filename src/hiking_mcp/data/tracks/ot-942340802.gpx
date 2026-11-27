@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>掘沓山山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/942340802"><text>OpenStreetMap way 942340802</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.595509" lon="120.676101"><name>登山口（低端）</name></wpt>
+<trk><name>掘沓山山徑</name>
+<trkseg>
+<trkpt lat="23.595509" lon="120.676101"><ele>790</ele></trkpt>
+<trkpt lat="23.595550" lon="120.675375"><ele>793</ele></trkpt>
+<trkpt lat="23.594957" lon="120.675141"><ele>794</ele></trkpt>
+<trkpt lat="23.594713" lon="120.675754"><ele>811</ele></trkpt>
+<trkpt lat="23.594117" lon="120.675648"><ele>821</ele></trkpt>
+<trkpt lat="23.593803" lon="120.675373"><ele>832</ele></trkpt>
+<trkpt lat="23.593330" lon="120.674869"><ele>871</ele></trkpt>
+<trkpt lat="23.593437" lon="120.674202"><ele>896</ele></trkpt>
+<trkpt lat="23.592932" lon="120.673696"><ele>975</ele></trkpt>
+<trkpt lat="23.592252" lon="120.673504"><ele>1033</ele></trkpt>
+<trkpt lat="23.591783" lon="120.672955"><ele>1063</ele></trkpt>
+<trkpt lat="23.591450" lon="120.672297"><ele>1108</ele></trkpt>
+<trkpt lat="23.591236" lon="120.671672"><ele>1126</ele></trkpt>
+<trkpt lat="23.591074" lon="120.670947"><ele>1143</ele></trkpt>
+<trkpt lat="23.591006" lon="120.670203"><ele>1147</ele></trkpt>
+<trkpt lat="23.590865" lon="120.669445"><ele>1157</ele></trkpt>
+<trkpt lat="23.590967" lon="120.668918"><ele>1158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

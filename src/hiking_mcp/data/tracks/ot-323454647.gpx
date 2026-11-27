@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>下竹林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/323454647"><text>OpenStreetMap way 323454647</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.130717" lon="121.539801"><name>登山口（低端）</name></wpt>
+<trk><name>下竹林步道</name>
+<trkseg>
+<trkpt lat="25.130717" lon="121.539801"><ele>275</ele></trkpt>
+<trkpt lat="25.130123" lon="121.539399"><ele>247</ele></trkpt>
+<trkpt lat="25.129554" lon="121.539193"><ele>215</ele></trkpt>
+<trkpt lat="25.129086" lon="121.538698"><ele>186</ele></trkpt>
+<trkpt lat="25.128559" lon="121.538475"><ele>176</ele></trkpt>
+<trkpt lat="25.127880" lon="121.538294"><ele>158</ele></trkpt>
+<trkpt lat="25.127634" lon="121.538254"><ele>148</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.133599" lon="121.542782"><ele>403</ele></trkpt>
+<trkpt lat="25.133031" lon="121.542311"><ele>391</ele></trkpt>
+<trkpt lat="25.132421" lon="121.541901"><ele>365</ele></trkpt>
+<trkpt lat="25.131763" lon="121.541584"><ele>346</ele></trkpt>
+<trkpt lat="25.131237" lon="121.541069"><ele>326</ele></trkpt>
+<trkpt lat="25.131261" lon="121.540505"><ele>303</ele></trkpt>
+<trkpt lat="25.130816" lon="121.539940"><ele>281</ele></trkpt>
+<trkpt lat="25.130717" lon="121.539801"><ele>275</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

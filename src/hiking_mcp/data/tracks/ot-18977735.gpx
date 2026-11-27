@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>撼龍步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18977735"><text>OpenStreetMap relation 18977735</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.909916" lon="120.670108"><name>登山口（低端）</name></wpt>
+<trk><name>撼龍步道</name>
+<trkseg>
+<trkpt lat="23.905823" lon="120.655622"><ele>299</ele></trkpt>
+<trkpt lat="23.905492" lon="120.656047"><ele>297</ele></trkpt>
+<trkpt lat="23.905642" lon="120.656802"><ele>292</ele></trkpt>
+<trkpt lat="23.905899" lon="120.657537"><ele>283</ele></trkpt>
+<trkpt lat="23.906095" lon="120.658276"><ele>274</ele></trkpt>
+<trkpt lat="23.906091" lon="120.659056"><ele>267</ele></trkpt>
+<trkpt lat="23.906041" lon="120.659808"><ele>256</ele></trkpt>
+<trkpt lat="23.906285" lon="120.660537"><ele>254</ele></trkpt>
+<trkpt lat="23.906434" lon="120.661273"><ele>239</ele></trkpt>
+<trkpt lat="23.906338" lon="120.662045"><ele>232</ele></trkpt>
+<trkpt lat="23.906331" lon="120.662827"><ele>228</ele></trkpt>
+<trkpt lat="23.906381" lon="120.663594"><ele>214</ele></trkpt>
+<trkpt lat="23.906706" lon="120.664269"><ele>211</ele></trkpt>
+<trkpt lat="23.906704" lon="120.664909"><ele>206</ele></trkpt>
+<trkpt lat="23.906785" lon="120.665673"><ele>201</ele></trkpt>
+<trkpt lat="23.907098" lon="120.666297"><ele>196</ele></trkpt>
+<trkpt lat="23.907461" lon="120.666915"><ele>193</ele></trkpt>
+<trkpt lat="23.907696" lon="120.667602"><ele>181</ele></trkpt>
+<trkpt lat="23.907907" lon="120.668317"><ele>176</ele></trkpt>
+<trkpt lat="23.908355" lon="120.668833"><ele>170</ele></trkpt>
+<trkpt lat="23.908771" lon="120.669389"><ele>169</ele></trkpt>
+<trkpt lat="23.909217" lon="120.669813"><ele>161</ele></trkpt>
+<trkpt lat="23.909777" lon="120.669985"><ele>157</ele></trkpt>
+<trkpt lat="23.909916" lon="120.670108"><ele>156</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

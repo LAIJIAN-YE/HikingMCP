@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>蔡厝古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12858062"><text>OpenStreetMap relation 12858062</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.471924" lon="118.416758"><name>登山口（低端）</name></wpt>
+<trk><name>蔡厝古道</name>
+<trkseg>
+<trkpt lat="24.471924" lon="118.416758"><ele>24</ele></trkpt>
+<trkpt lat="24.471367" lon="118.417083"><ele>31</ele></trkpt>
+<trkpt lat="24.471281" lon="118.417756"><ele>46</ele></trkpt>
+<trkpt lat="24.471498" lon="118.418477"><ele>54</ele></trkpt>
+<trkpt lat="24.471144" lon="118.419050"><ele>74</ele></trkpt>
+<trkpt lat="24.470605" lon="118.419461"><ele>85</ele></trkpt>
+<trkpt lat="24.470351" lon="118.420137"><ele>94</ele></trkpt>
+<trkpt lat="24.470097" lon="118.420830"><ele>103</ele></trkpt>
+<trkpt lat="24.469602" lon="118.420882"><ele>111</ele></trkpt>
+<trkpt lat="24.468958" lon="118.420680"><ele>124</ele></trkpt>
+<trkpt lat="24.468332" lon="118.420549"><ele>154</ele></trkpt>
+<trkpt lat="24.467702" lon="118.420175"><ele>181</ele></trkpt>
+<trkpt lat="24.467121" lon="118.419711"><ele>200</ele></trkpt>
+<trkpt lat="24.466698" lon="118.419228"><ele>213</ele></trkpt>
+<trkpt lat="24.466196" lon="118.418676"><ele>227</ele></trkpt>
+<trkpt lat="24.465511" lon="118.418545"><ele>225</ele></trkpt>
+<trkpt lat="24.464967" lon="118.418172"><ele>219</ele></trkpt>
+<trkpt lat="24.464464" lon="118.417840"><ele>207</ele></trkpt>
+<trkpt lat="24.463868" lon="118.417858"><ele>199</ele></trkpt>
+<trkpt lat="24.463602" lon="118.417258"><ele>205</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

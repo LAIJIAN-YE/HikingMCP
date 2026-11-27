@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿楓山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1567811829"><text>OpenStreetMap way 1567811829</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.262017" lon="120.851098"><name>登山口（低端）</name></wpt>
+<trk><name>阿楓山徑</name>
+<trkseg>
+<trkpt lat="22.262017" lon="120.851098"><ele>406</ele></trkpt>
+<trkpt lat="22.262324" lon="120.851736"><ele>425</ele></trkpt>
+<trkpt lat="22.262359" lon="120.852216"><ele>438</ele></trkpt>
+<trkpt lat="22.262980" lon="120.852523"><ele>451</ele></trkpt>
+<trkpt lat="22.263682" lon="120.852406"><ele>459</ele></trkpt>
+<trkpt lat="22.263797" lon="120.852390"><ele>458</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

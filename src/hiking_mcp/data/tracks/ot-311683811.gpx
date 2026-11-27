@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>一線天步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/311683811"><text>OpenStreetMap way 311683811</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.071131" lon="120.566797"><name>登山口（低端）</name></wpt>
+<trk><name>一線天步道</name>
+<trkseg>
+<trkpt lat="24.071131" lon="120.566797"><ele>68</ele></trkpt>
+<trkpt lat="24.071070" lon="120.567517"><ele>78</ele></trkpt>
+<trkpt lat="24.070911" lon="120.568255"><ele>80</ele></trkpt>
+<trkpt lat="24.070384" lon="120.568615"><ele>89</ele></trkpt>
+<trkpt lat="24.070343" lon="120.569374"><ele>88</ele></trkpt>
+<trkpt lat="24.069807" lon="120.569813"><ele>87</ele></trkpt>
+<trkpt lat="24.069681" lon="120.570431"><ele>90</ele></trkpt>
+<trkpt lat="24.070260" lon="120.570862"><ele>94</ele></trkpt>
+<trkpt lat="24.070000" lon="120.571470"><ele>96</ele></trkpt>
+<trkpt lat="24.070112" lon="120.572219"><ele>106</ele></trkpt>
+<trkpt lat="24.069922" lon="120.572896"><ele>113</ele></trkpt>
+<trkpt lat="24.070045" lon="120.573642"><ele>107</ele></trkpt>
+<trkpt lat="24.070447" lon="120.573534"><ele>110</ele></trkpt>
+<trkpt lat="24.070427" lon="120.572882"><ele>106</ele></trkpt>
+<trkpt lat="24.070757" lon="120.572524"><ele>101</ele></trkpt>
+<trkpt lat="24.070974" lon="120.572032"><ele>98</ele></trkpt>
+<trkpt lat="24.070830" lon="120.571381"><ele>98</ele></trkpt>
+<trkpt lat="24.070718" lon="120.570978"><ele>97</ele></trkpt>
+<trkpt lat="24.070158" lon="120.570686"><ele>94</ele></trkpt>
+<trkpt lat="24.069905" lon="120.570623"><ele>92</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

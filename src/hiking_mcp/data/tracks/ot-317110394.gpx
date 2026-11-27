@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>作埤內古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/317110394"><text>OpenStreetMap way 317110394</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.045772" lon="121.709597"><name>登山口（低端）</name></wpt>
+<trk><name>作埤內古道</name>
+<trkseg>
+<trkpt lat="25.045772" lon="121.709597"><ele>308</ele></trkpt>
+<trkpt lat="25.045215" lon="121.709167"><ele>319</ele></trkpt>
+<trkpt lat="25.044806" lon="121.708543"><ele>315</ele></trkpt>
+<trkpt lat="25.044202" lon="121.708125"><ele>305</ele></trkpt>
+<trkpt lat="25.043664" lon="121.708437"><ele>325</ele></trkpt>
+<trkpt lat="25.042970" lon="121.708528"><ele>341</ele></trkpt>
+<trkpt lat="25.042386" lon="121.708077"><ele>332</ele></trkpt>
+<trkpt lat="25.042296" lon="121.707394"><ele>321</ele></trkpt>
+<trkpt lat="25.041614" lon="121.707345"><ele>331</ele></trkpt>
+<trkpt lat="25.040929" lon="121.707499"><ele>317</ele></trkpt>
+<trkpt lat="25.040487" lon="121.708099"><ele>337</ele></trkpt>
+<trkpt lat="25.040044" lon="121.708719"><ele>346</ele></trkpt>
+<trkpt lat="25.039598" lon="121.709339"><ele>345</ele></trkpt>
+<trkpt lat="25.038925" lon="121.709508"><ele>363</ele></trkpt>
+<trkpt lat="25.038665" lon="121.710024"><ele>372</ele></trkpt>
+<trkpt lat="25.038399" lon="121.710724"><ele>378</ele></trkpt>
+<trkpt lat="25.038533" lon="121.711488"><ele>389</ele></trkpt>
+<trkpt lat="25.038809" lon="121.712215"><ele>405</ele></trkpt>
+<trkpt lat="25.039054" lon="121.712960"><ele>418</ele></trkpt>
+<trkpt lat="25.039175" lon="121.713738"><ele>439</ele></trkpt>
+<trkpt lat="25.039361" lon="121.714497"><ele>458</ele></trkpt>
+<trkpt lat="25.039713" lon="121.715145"><ele>476</ele></trkpt>
+<trkpt lat="25.040068" lon="121.715829"><ele>502</ele></trkpt>
+<trkpt lat="25.040374" lon="121.716523"><ele>526</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

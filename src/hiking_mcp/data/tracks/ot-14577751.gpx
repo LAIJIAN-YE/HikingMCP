@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鎮西堡巨木群步道A區</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14577751"><text>OpenStreetMap relation 14577751</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.544037" lon="121.290943"><name>登山口（低端）</name></wpt>
+<trk><name>鎮西堡巨木群步道A區</name>
+<trkseg>
+<trkpt lat="24.544037" lon="121.290943"><ele>1823</ele></trkpt>
+<trkpt lat="24.544673" lon="121.290922"><ele>1831</ele></trkpt>
+<trkpt lat="24.544593" lon="121.290149"><ele>1853</ele></trkpt>
+<trkpt lat="24.544145" lon="121.289570"><ele>1885</ele></trkpt>
+<trkpt lat="24.543578" lon="121.289112"><ele>1897</ele></trkpt>
+<trkpt lat="24.543054" lon="121.288620"><ele>1908</ele></trkpt>
+<trkpt lat="24.542422" lon="121.288795"><ele>1935</ele></trkpt>
+<trkpt lat="24.541724" lon="121.288743"><ele>1983</ele></trkpt>
+<trkpt lat="24.541152" lon="121.289136"><ele>2023</ele></trkpt>
+<trkpt lat="24.540547" lon="121.288947"><ele>2044</ele></trkpt>
+<trkpt lat="24.540016" lon="121.288438"><ele>2068</ele></trkpt>
+<trkpt lat="24.539550" lon="121.287868"><ele>2095</ele></trkpt>
+<trkpt lat="24.538933" lon="121.287659"><ele>2130</ele></trkpt>
+<trkpt lat="24.538309" lon="121.287352"><ele>2156</ele></trkpt>
+<trkpt lat="24.537661" lon="121.287074"><ele>2172</ele></trkpt>
+<trkpt lat="24.537381" lon="121.286431"><ele>2190</ele></trkpt>
+<trkpt lat="24.536996" lon="121.285990"><ele>2212</ele></trkpt>
+<trkpt lat="24.536326" lon="121.285899"><ele>2229</ele></trkpt>
+<trkpt lat="24.536041" lon="121.285259"><ele>2273</ele></trkpt>
+<trkpt lat="24.535559" lon="121.284834"><ele>2322</ele></trkpt>
+<trkpt lat="24.535152" lon="121.284751"><ele>2349</ele></trkpt>
+<trkpt lat="24.535164" lon="121.284722"><ele>2350</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

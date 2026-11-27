@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹崙、志騰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16096754"><text>OpenStreetMap relation 16096754</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.688710" lon="120.784994"><name>登山口（低端）</name></wpt>
+<trk><name>竹崙、志騰步道</name>
+<trkseg>
+<trkpt lat="23.688710" lon="120.784994"><ele>907</ele></trkpt>
+<trkpt lat="23.687991" lon="120.785027"><ele>939</ele></trkpt>
+<trkpt lat="23.687432" lon="120.784614"><ele>961</ele></trkpt>
+<trkpt lat="23.686727" lon="120.784535"><ele>989</ele></trkpt>
+<trkpt lat="23.686138" lon="120.784203"><ele>1020</ele></trkpt>
+<trkpt lat="23.685463" lon="120.784088"><ele>1046</ele></trkpt>
+<trkpt lat="23.684759" lon="120.784022"><ele>1078</ele></trkpt>
+<trkpt lat="23.684189" lon="120.783567"><ele>1106</ele></trkpt>
+<trkpt lat="23.683627" lon="120.783280"><ele>1133</ele></trkpt>
+<trkpt lat="23.683045" lon="120.782856"><ele>1166</ele></trkpt>
+<trkpt lat="23.682635" lon="120.782211"><ele>1192</ele></trkpt>
+<trkpt lat="23.682076" lon="120.781761"><ele>1215</ele></trkpt>
+<trkpt lat="23.681650" lon="120.781269"><ele>1234</ele></trkpt>
+<trkpt lat="23.681446" lon="120.780587"><ele>1250</ele></trkpt>
+<trkpt lat="23.680929" lon="120.780043"><ele>1258</ele></trkpt>
+<trkpt lat="23.680333" lon="120.779620"><ele>1246</ele></trkpt>
+<trkpt lat="23.680132" lon="120.778920"><ele>1262</ele></trkpt>
+<trkpt lat="23.679824" lon="120.778331"><ele>1281</ele></trkpt>
+<trkpt lat="23.679121" lon="120.778278"><ele>1295</ele></trkpt>
+<trkpt lat="23.678536" lon="120.777830"><ele>1307</ele></trkpt>
+<trkpt lat="23.678163" lon="120.777451"><ele>1307</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

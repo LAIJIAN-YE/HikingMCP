@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中坑山&amp;坑尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1248985382"><text>OpenStreetMap way 1248985382</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.789640" lon="121.139654"><name>登山口（低端）</name></wpt>
+<trk><name>中坑山&amp;坑尾山步道</name>
+<trkseg>
+<trkpt lat="24.789640" lon="121.139654"><ele>174</ele></trkpt>
+<trkpt lat="24.789187" lon="121.139147"><ele>177</ele></trkpt>
+<trkpt lat="24.788809" lon="121.138488"><ele>182</ele></trkpt>
+<trkpt lat="24.788719" lon="121.137748"><ele>183</ele></trkpt>
+<trkpt lat="24.788213" lon="121.137291"><ele>185</ele></trkpt>
+<trkpt lat="24.787599" lon="121.136982"><ele>194</ele></trkpt>
+<trkpt lat="24.787253" lon="121.136441"><ele>199</ele></trkpt>
+<trkpt lat="24.787366" lon="121.136134"><ele>195</ele></trkpt>
+<trkpt lat="24.786781" lon="121.136432"><ele>198</ele></trkpt>
+<trkpt lat="24.786132" lon="121.136308"><ele>193</ele></trkpt>
+<trkpt lat="24.785458" lon="121.136103"><ele>206</ele></trkpt>
+<trkpt lat="24.784881" lon="121.135727"><ele>206</ele></trkpt>
+<trkpt lat="24.784189" lon="121.135620"><ele>201</ele></trkpt>
+<trkpt lat="24.783486" lon="121.135516"><ele>205</ele></trkpt>
+<trkpt lat="24.783020" lon="121.134959"><ele>206</ele></trkpt>
+<trkpt lat="24.782799" lon="121.134215"><ele>208</ele></trkpt>
+<trkpt lat="24.782396" lon="121.134163"><ele>216</ele></trkpt>
+<trkpt lat="24.781702" lon="121.134266"><ele>218</ele></trkpt>
+<trkpt lat="24.781016" lon="121.134390"><ele>224</ele></trkpt>
+<trkpt lat="24.780330" lon="121.134403"><ele>229</ele></trkpt>
+<trkpt lat="24.779781" lon="121.134734"><ele>226</ele></trkpt>
+<trkpt lat="24.779198" lon="121.135119"><ele>223</ele></trkpt>
+<trkpt lat="24.778588" lon="121.135205"><ele>233</ele></trkpt>
+<trkpt lat="24.778099" lon="121.135580"><ele>223</ele></trkpt>
+<trkpt lat="24.777450" lon="121.135521"><ele>214</ele></trkpt>
+<trkpt lat="24.776832" lon="121.135606"><ele>221</ele></trkpt>
+<trkpt lat="24.776695" lon="121.135669"><ele>224</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>萬人山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/974382536"><text>OpenStreetMap way 974382536</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.230290" lon="121.318756"><name>登山口（低端）</name></wpt>
+<trk><name>萬人山登山路線</name>
+<trkseg>
+<trkpt lat="23.230290" lon="121.318756"><ele>870</ele></trkpt>
+<trkpt lat="23.230640" lon="121.318176"><ele>863</ele></trkpt>
+<trkpt lat="23.231229" lon="121.317759"><ele>851</ele></trkpt>
+<trkpt lat="23.231529" lon="121.317460"><ele>851</ele></trkpt>
+<trkpt lat="23.231993" lon="121.316902"><ele>872</ele></trkpt>
+<trkpt lat="23.232523" lon="121.316715"><ele>871</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

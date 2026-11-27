@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>十八尖山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7650584"><text>OpenStreetMap relation 7650584</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.791892" lon="120.977200"><name>登山口（低端）</name></wpt>
+<trk><name>十八尖山步道</name>
+<trkseg>
+<trkpt lat="24.795126" lon="120.986647"><ele>66</ele></trkpt>
+<trkpt lat="24.794464" lon="120.986745"><ele>76</ele></trkpt>
+<trkpt lat="24.793811" lon="120.986906"><ele>86</ele></trkpt>
+<trkpt lat="24.793162" lon="120.986605"><ele>98</ele></trkpt>
+<trkpt lat="24.792552" lon="120.986302"><ele>93</ele></trkpt>
+<trkpt lat="24.792107" lon="120.985746"><ele>95</ele></trkpt>
+<trkpt lat="24.791952" lon="120.986454"><ele>86</ele></trkpt>
+<trkpt lat="24.791453" lon="120.986892"><ele>103</ele></trkpt>
+<trkpt lat="24.792087" lon="120.986985"><ele>97</ele></trkpt>
+<trkpt lat="24.792636" lon="120.987445"><ele>98</ele></trkpt>
+<trkpt lat="24.793177" lon="120.987798"><ele>94</ele></trkpt>
+<trkpt lat="24.793636" lon="120.988140"><ele>94</ele></trkpt>
+<trkpt lat="24.793223" lon="120.988753"><ele>99</ele></trkpt>
+<trkpt lat="24.792590" lon="120.988622"><ele>103</ele></trkpt>
+<trkpt lat="24.792061" lon="120.988528"><ele>104</ele></trkpt>
+<trkpt lat="24.791916" lon="120.987885"><ele>109</ele></trkpt>
+<trkpt lat="24.791289" lon="120.987625"><ele>106</ele></trkpt>
+<trkpt lat="24.790762" lon="120.987144"><ele>111</ele></trkpt>
+<trkpt lat="24.791114" lon="120.986459"><ele>114</ele></trkpt>
+<trkpt lat="24.791517" lon="120.985803"><ele>110</ele></trkpt>
+<trkpt lat="24.791806" lon="120.985079"><ele>118</ele></trkpt>
+<trkpt lat="24.792430" lon="120.984866"><ele>119</ele></trkpt>
+<trkpt lat="24.792888" lon="120.985434"><ele>122</ele></trkpt>
+<trkpt lat="24.792799" lon="120.984939"><ele>122</ele></trkpt>
+<trkpt lat="24.792412" lon="120.984456"><ele>117</ele></trkpt>
+<trkpt lat="24.791822" lon="120.984789"><ele>118</ele></trkpt>
+<trkpt lat="24.791375" lon="120.985188"><ele>120</ele></trkpt>
+<trkpt lat="24.791100" lon="120.984668"><ele>117</ele></trkpt>
+<trkpt lat="24.791666" lon="120.984191"><ele>112</ele></trkpt>
+<trkpt lat="24.791690" lon="120.983623"><ele>105</ele></trkpt>
+<trkpt lat="24.791352" lon="120.982930"><ele>102</ele></trkpt>
+<trkpt lat="24.791393" lon="120.982203"><ele>101</ele></trkpt>
+<trkpt lat="24.790776" lon="120.982038"><ele>102</ele></trkpt>
+<trkpt lat="24.790620" lon="120.981286"><ele>104</ele></trkpt>
+<trkpt lat="24.791128" lon="120.980990"><ele>108</ele></trkpt>
+<trkpt lat="24.791495" lon="120.980446"><ele>101</ele></trkpt>
+<trkpt lat="24.790972" lon="120.980122"><ele>113</ele></trkpt>
+<trkpt lat="24.790726" lon="120.979557"><ele>99</ele></trkpt>
+<trkpt lat="24.791386" lon="120.979266"><ele>84</ele></trkpt>
+<trkpt lat="24.791712" lon="120.978655"><ele>66</ele></trkpt>
+<trkpt lat="24.791862" lon="120.978164"><ele>61</ele></trkpt>
+<trkpt lat="24.791903" lon="120.977394"><ele>56</ele></trkpt>
+<trkpt lat="24.791892" lon="120.977200"><ele>53</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

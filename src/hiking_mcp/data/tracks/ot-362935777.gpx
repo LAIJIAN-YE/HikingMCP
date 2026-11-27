@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>澎湖窟圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/362935777"><text>OpenStreetMap way 362935777</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.839390" lon="120.975359"><name>登山口（低端）</name></wpt>
+<trk><name>澎湖窟圳步道</name>
+<trkseg>
+<trkpt lat="24.839390" lon="120.975359"><ele>16</ele></trkpt>
+<trkpt lat="24.839125" lon="120.976096"><ele>10</ele></trkpt>
+<trkpt lat="24.838860" lon="120.976834"><ele>10</ele></trkpt>
+<trkpt lat="24.838942" lon="120.977408"><ele>11</ele></trkpt>
+<trkpt lat="24.838717" lon="120.977875"><ele>11</ele></trkpt>
+<trkpt lat="24.838155" lon="120.978342"><ele>9</ele></trkpt>
+<trkpt lat="24.837690" lon="120.978933"><ele>9</ele></trkpt>
+<trkpt lat="24.837219" lon="120.979527"><ele>8</ele></trkpt>
+<trkpt lat="24.836632" lon="120.979911"><ele>10</ele></trkpt>
+<trkpt lat="24.836141" lon="120.980470"><ele>8</ele></trkpt>
+<trkpt lat="24.835833" lon="120.981184"><ele>13</ele></trkpt>
+<trkpt lat="24.835615" lon="120.981916"><ele>10</ele></trkpt>
+<trkpt lat="24.835629" lon="120.982706"><ele>13</ele></trkpt>
+<trkpt lat="24.835722" lon="120.983491"><ele>12</ele></trkpt>
+<trkpt lat="24.835770" lon="120.984270"><ele>14</ele></trkpt>
+<trkpt lat="24.835668" lon="120.985048"><ele>17</ele></trkpt>
+<trkpt lat="24.835627" lon="120.985837"><ele>15</ele></trkpt>
+<trkpt lat="24.835726" lon="120.986590"><ele>11</ele></trkpt>
+<trkpt lat="24.836031" lon="120.987068"><ele>16</ele></trkpt>
+<trkpt lat="24.836104" lon="120.987849"><ele>11</ele></trkpt>
+<trkpt lat="24.836279" lon="120.988555"><ele>18</ele></trkpt>
+<trkpt lat="24.836283" lon="120.988555"><ele>18</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

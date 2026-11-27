@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樟湖步道瓦厝支線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/574898617"><text>OpenStreetMap way 574898617</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.968256" lon="121.579627"><name>登山口（低端）</name></wpt>
+<trk><name>樟湖步道瓦厝支線</name>
+<trkseg>
+<trkpt lat="24.968256" lon="121.579627"><ele>314</ele></trkpt>
+<trkpt lat="24.968243" lon="121.579166"><ele>319</ele></trkpt>
+<trkpt lat="24.967748" lon="121.578895"><ele>322</ele></trkpt>
+<trkpt lat="24.967253" lon="121.578456"><ele>332</ele></trkpt>
+<trkpt lat="24.966842" lon="121.578145"><ele>351</ele></trkpt>
+<trkpt lat="24.966635" lon="121.577440"><ele>349</ele></trkpt>
+<trkpt lat="24.966427" lon="121.576772"><ele>347</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

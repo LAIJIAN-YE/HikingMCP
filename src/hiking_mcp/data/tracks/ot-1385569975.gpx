@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>環山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1385569975"><text>OpenStreetMap way 1385569975</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.509961" lon="120.690971"><name>登山口（低端）</name></wpt>
+<trk><name>環山步道</name>
+<trkseg>
+<trkpt lat="24.509961" lon="120.690971"><ele>27</ele></trkpt>
+<trkpt lat="24.509580" lon="120.691351"><ele>34</ele></trkpt>
+<trkpt lat="24.509642" lon="120.691983"><ele>46</ele></trkpt>
+<trkpt lat="24.510177" lon="120.692016"><ele>44</ele></trkpt>
+<trkpt lat="24.510311" lon="120.691239"><ele>32</ele></trkpt>
+<trkpt lat="24.510321" lon="120.691179"><ele>30</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樹梅坪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12773701"><text>OpenStreetMap relation 12773701</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.103613" lon="121.847669"><name>登山口（低端）</name></wpt>
+<trk><name>樹梅坪古道</name>
+<trkseg>
+<trkpt lat="25.101286" lon="121.849611"><ele>513</ele></trkpt>
+<trkpt lat="25.101627" lon="121.849551"><ele>498</ele></trkpt>
+<trkpt lat="25.102164" lon="121.849043"><ele>481</ele></trkpt>
+<trkpt lat="25.102828" lon="121.848760"><ele>458</ele></trkpt>
+<trkpt lat="25.103294" lon="121.848444"><ele>431</ele></trkpt>
+<trkpt lat="25.103937" lon="121.848205"><ele>404</ele></trkpt>
+<trkpt lat="25.103381" lon="121.847867"><ele>408</ele></trkpt>
+<trkpt lat="25.103613" lon="121.847669"><ele>395</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

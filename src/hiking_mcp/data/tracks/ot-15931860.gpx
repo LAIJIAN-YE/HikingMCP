@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>神龜步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15931860"><text>OpenStreetMap relation 15931860</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.960251" lon="121.367741"><name>登山口（低端）</name></wpt>
+<trk><name>神龜步道</name>
+<trkseg>
+<trkpt lat="24.963403" lon="121.369248"><ele>108</ele></trkpt>
+<trkpt lat="24.962710" lon="121.369255"><ele>109</ele></trkpt>
+<trkpt lat="24.962052" lon="121.369177"><ele>109</ele></trkpt>
+<trkpt lat="24.961531" lon="121.368857"><ele>115</ele></trkpt>
+<trkpt lat="24.961218" lon="121.368183"><ele>121</ele></trkpt>
+<trkpt lat="24.960544" lon="121.368132"><ele>104</ele></trkpt>
+<trkpt lat="24.960251" lon="121.367741"><ele>98</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

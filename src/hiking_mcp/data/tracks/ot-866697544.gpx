@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>松林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/866697544"><text>OpenStreetMap way 866697544</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.194105" lon="121.011423"><name>登山口（低端）</name></wpt>
+<trk><name>松林步道</name>
+<trkseg>
+<trkpt lat="24.190669" lon="121.012788"><ele>1026</ele></trkpt>
+<trkpt lat="24.191063" lon="121.012140"><ele>1034</ele></trkpt>
+<trkpt lat="24.191714" lon="121.011825"><ele>1029</ele></trkpt>
+<trkpt lat="24.192382" lon="121.011624"><ele>1027</ele></trkpt>
+<trkpt lat="24.192512" lon="121.010895"><ele>1059</ele></trkpt>
+<trkpt lat="24.192897" lon="121.010428"><ele>1054</ele></trkpt>
+<trkpt lat="24.193373" lon="121.010133"><ele>1016</ele></trkpt>
+<trkpt lat="24.193142" lon="121.009429"><ele>1034</ele></trkpt>
+<trkpt lat="24.192610" lon="121.008918"><ele>1071</ele></trkpt>
+<trkpt lat="24.192760" lon="121.008346"><ele>1062</ele></trkpt>
+<trkpt lat="24.193095" lon="121.007854"><ele>1046</ele></trkpt>
+<trkpt lat="24.193137" lon="121.008363"><ele>1022</ele></trkpt>
+<trkpt lat="24.193529" lon="121.008613"><ele>990</ele></trkpt>
+<trkpt lat="24.193812" lon="121.009240"><ele>962</ele></trkpt>
+<trkpt lat="24.194234" lon="121.009440"><ele>926</ele></trkpt>
+<trkpt lat="24.194326" lon="121.010186"><ele>911</ele></trkpt>
+<trkpt lat="24.194212" lon="121.010961"><ele>927</ele></trkpt>
+<trkpt lat="24.194105" lon="121.011423"><ele>930</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

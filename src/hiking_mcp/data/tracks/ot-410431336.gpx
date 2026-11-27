@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雪山南峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/410431336"><text>OpenStreetMap way 410431336</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.375845" lon="121.237517"><name>登山口（低端）</name></wpt>
+<trk><name>雪山南峰步道</name>
+<trkseg>
+<trkpt lat="24.375845" lon="121.237517"><ele>3332</ele></trkpt>
+<trkpt lat="24.375262" lon="121.237382"><ele>3359</ele></trkpt>
+<trkpt lat="24.374568" lon="121.237259"><ele>3401</ele></trkpt>
+<trkpt lat="24.373921" lon="121.237411"><ele>3430</ele></trkpt>
+<trkpt lat="24.373230" lon="121.237444"><ele>3474</ele></trkpt>
+<trkpt lat="24.372725" lon="121.237073"><ele>3507</ele></trkpt>
+<trkpt lat="24.372231" lon="121.237351"><ele>3507</ele></trkpt>
+<trkpt lat="24.372804" lon="121.237403"><ele>3507</ele></trkpt>
+<trkpt lat="24.372987" lon="121.237220"><ele>3500</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

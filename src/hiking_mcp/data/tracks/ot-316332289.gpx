@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南仁山自然步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/316332289"><text>OpenStreetMap way 316332289</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.084322" lon="120.835344"><name>登山口（低端）</name></wpt>
+<trk><name>南仁山自然步道</name>
+<trkseg>
+<trkpt lat="22.084322" lon="120.835344"><ele>153</ele></trkpt>
+<trkpt lat="22.083989" lon="120.836014"><ele>163</ele></trkpt>
+<trkpt lat="22.083540" lon="120.836575"><ele>175</ele></trkpt>
+<trkpt lat="22.082908" lon="120.836772"><ele>159</ele></trkpt>
+<trkpt lat="22.082766" lon="120.837489"><ele>170</ele></trkpt>
+<trkpt lat="22.082977" lon="120.838219"><ele>171</ele></trkpt>
+<trkpt lat="22.083188" lon="120.838873"><ele>170</ele></trkpt>
+<trkpt lat="22.083462" lon="120.839549"><ele>179</ele></trkpt>
+<trkpt lat="22.083989" lon="120.840059"><ele>183</ele></trkpt>
+<trkpt lat="22.084408" lon="120.840661"><ele>186</ele></trkpt>
+<trkpt lat="22.084684" lon="120.841324"><ele>188</ele></trkpt>
+<trkpt lat="22.085268" lon="120.841745"><ele>188</ele></trkpt>
+<trkpt lat="22.085789" lon="120.842050"><ele>192</ele></trkpt>
+<trkpt lat="22.086445" lon="120.842356"><ele>197</ele></trkpt>
+<trkpt lat="22.087113" lon="120.842633"><ele>204</ele></trkpt>
+<trkpt lat="22.087667" lon="120.842957"><ele>210</ele></trkpt>
+<trkpt lat="22.088094" lon="120.843495"><ele>208</ele></trkpt>
+<trkpt lat="22.088336" lon="120.844164"><ele>212</ele></trkpt>
+<trkpt lat="22.088674" lon="120.844562"><ele>214</ele></trkpt>
+<trkpt lat="22.089152" lon="120.845117"><ele>226</ele></trkpt>
+<trkpt lat="22.088917" lon="120.845732"><ele>217</ele></trkpt>
+<trkpt lat="22.088962" lon="120.846442"><ele>221</ele></trkpt>
+<trkpt lat="22.089073" lon="120.847141"><ele>228</ele></trkpt>
+<trkpt lat="22.088971" lon="120.847760"><ele>231</ele></trkpt>
+<trkpt lat="22.088963" lon="120.848496"><ele>230</ele></trkpt>
+<trkpt lat="22.089067" lon="120.848957"><ele>232</ele></trkpt>
+<trkpt lat="22.088954" lon="120.849693"><ele>237</ele></trkpt>
+<trkpt lat="22.088851" lon="120.850434"><ele>241</ele></trkpt>
+<trkpt lat="22.088377" lon="120.850972"><ele>251</ele></trkpt>
+<trkpt lat="22.087765" lon="120.851358"><ele>255</ele></trkpt>
+<trkpt lat="22.087841" lon="120.852003"><ele>265</ele></trkpt>
+<trkpt lat="22.087236" lon="120.852135"><ele>270</ele></trkpt>
+<trkpt lat="22.086887" lon="120.852752"><ele>282</ele></trkpt>
+<trkpt lat="22.087021" lon="120.853334"><ele>298</ele></trkpt>
+<trkpt lat="22.086557" lon="120.853918"><ele>319</ele></trkpt>
+<trkpt lat="22.086428" lon="120.854672"><ele>333</ele></trkpt>
+<trkpt lat="22.086084" lon="120.855348"><ele>336</ele></trkpt>
+<trkpt lat="22.085708" lon="120.856006"><ele>339</ele></trkpt>
+<trkpt lat="22.085725" lon="120.856719"><ele>341</ele></trkpt>
+<trkpt lat="22.086082" lon="120.857361"><ele>343</ele></trkpt>
+<trkpt lat="22.085790" lon="120.857927"><ele>338</ele></trkpt>
+<trkpt lat="22.085377" lon="120.858557"><ele>334</ele></trkpt>
+<trkpt lat="22.084820" lon="120.858968"><ele>331</ele></trkpt>
+<trkpt lat="22.084616" lon="120.859571"><ele>334</ele></trkpt>
+<trkpt lat="22.084646" lon="120.860338"><ele>333</ele></trkpt>
+<trkpt lat="22.084394" lon="120.860995"><ele>331</ele></trkpt>
+<trkpt lat="22.084340" lon="120.861753"><ele>331</ele></trkpt>
+<trkpt lat="22.083978" lon="120.862422"><ele>328</ele></trkpt>
+<trkpt lat="22.084034" lon="120.863163"><ele>328</ele></trkpt>
+<trkpt lat="22.084427" lon="120.863746"><ele>326</ele></trkpt>
+<trkpt lat="22.085001" lon="120.863978"><ele>325</ele></trkpt>
+<trkpt lat="22.085341" lon="120.864467"><ele>324</ele></trkpt>
+<trkpt lat="22.085817" lon="120.864428"><ele>323</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

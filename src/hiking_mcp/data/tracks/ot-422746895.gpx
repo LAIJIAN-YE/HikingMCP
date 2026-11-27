@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>犁頭山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/422746895"><text>OpenStreetMap way 422746895</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.821302" lon="121.045619"><name>登山口（低端）</name></wpt>
+<trk><name>犁頭山登山路線</name>
+<trkseg>
+<trkpt lat="24.821302" lon="121.045619"><ele>139</ele></trkpt>
+<trkpt lat="24.820951" lon="121.046225"><ele>133</ele></trkpt>
+<trkpt lat="24.820517" lon="121.046787"><ele>130</ele></trkpt>
+<trkpt lat="24.820544" lon="121.047562"><ele>141</ele></trkpt>
+<trkpt lat="24.820452" lon="121.048307"><ele>149</ele></trkpt>
+<trkpt lat="24.820199" lon="121.049037"><ele>158</ele></trkpt>
+<trkpt lat="24.819968" lon="121.049721"><ele>163</ele></trkpt>
+<trkpt lat="24.820365" lon="121.049060"><ele>157</ele></trkpt>
+<trkpt lat="24.821040" lon="121.048950"><ele>136</ele></trkpt>
+<trkpt lat="24.821712" lon="121.048713"><ele>122</ele></trkpt>
+<trkpt lat="24.822406" lon="121.048839"><ele>106</ele></trkpt>
+<trkpt lat="24.823111" lon="121.048938"><ele>109</ele></trkpt>
+<trkpt lat="24.823825" lon="121.048990"><ele>102</ele></trkpt>
+<trkpt lat="24.824513" lon="121.049173"><ele>90</ele></trkpt>
+<trkpt lat="24.825175" lon="121.049305"><ele>67</ele></trkpt>
+<trkpt lat="24.825603" lon="121.049233"><ele>51</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.819955" lon="121.049744"><ele>163</ele></trkpt>
+<trkpt lat="24.820023" lon="121.050433"><ele>169</ele></trkpt>
+<trkpt lat="24.819688" lon="121.051109"><ele>160</ele></trkpt>
+<trkpt lat="24.819634" lon="121.051876"><ele>162</ele></trkpt>
+<trkpt lat="24.819587" lon="121.052627"><ele>166</ele></trkpt>
+<trkpt lat="24.819584" lon="121.053371"><ele>168</ele></trkpt>
+<trkpt lat="24.819533" lon="121.054131"><ele>166</ele></trkpt>
+<trkpt lat="24.819156" lon="121.054728"><ele>177</ele></trkpt>
+<trkpt lat="24.818814" lon="121.055413"><ele>174</ele></trkpt>
+<trkpt lat="24.818401" lon="121.055839"><ele>169</ele></trkpt>
+<trkpt lat="24.818209" lon="121.055721"><ele>168</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.820675" lon="121.049037"><ele>149</ele></trkpt>
+<trkpt lat="24.820128" lon="121.049242"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

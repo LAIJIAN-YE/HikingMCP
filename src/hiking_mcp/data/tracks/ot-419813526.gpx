@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>柑腳山山腰古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/419813526"><text>OpenStreetMap way 419813526</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.986861" lon="121.805804"><name>登山口（低端）</name></wpt>
+<trk><name>柑腳山山腰古道</name>
+<trkseg>
+<trkpt lat="24.986861" lon="121.805804"><ele>573</ele></trkpt>
+<trkpt lat="24.987452" lon="121.806236"><ele>579</ele></trkpt>
+<trkpt lat="24.988119" lon="121.806057"><ele>580</ele></trkpt>
+<trkpt lat="24.988470" lon="121.806693"><ele>585</ele></trkpt>
+<trkpt lat="24.988214" lon="121.807346"><ele>587</ele></trkpt>
+<trkpt lat="24.987738" lon="121.807819"><ele>580</ele></trkpt>
+<trkpt lat="24.987939" lon="121.808580"><ele>578</ele></trkpt>
+<trkpt lat="24.987868" lon="121.809350"><ele>580</ele></trkpt>
+<trkpt lat="24.987592" lon="121.809980"><ele>576</ele></trkpt>
+<trkpt lat="24.987710" lon="121.810647"><ele>573</ele></trkpt>
+<trkpt lat="24.988239" lon="121.811046"><ele>569</ele></trkpt>
+<trkpt lat="24.988190" lon="121.811808"><ele>553</ele></trkpt>
+<trkpt lat="24.988439" lon="121.812185"><ele>550</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.982827" lon="121.794615"><ele>556</ele></trkpt>
+<trkpt lat="24.982698" lon="121.795386"><ele>550</ele></trkpt>
+<trkpt lat="24.982676" lon="121.796177"><ele>549</ele></trkpt>
+<trkpt lat="24.982783" lon="121.796957"><ele>551</ele></trkpt>
+<trkpt lat="24.982921" lon="121.797718"><ele>545</ele></trkpt>
+<trkpt lat="24.982932" lon="121.798492"><ele>551</ele></trkpt>
+<trkpt lat="24.982963" lon="121.799242"><ele>559</ele></trkpt>
+<trkpt lat="24.982999" lon="121.800003"><ele>577</ele></trkpt>
+<trkpt lat="24.982951" lon="121.800715"><ele>582</ele></trkpt>
+<trkpt lat="24.983101" lon="121.801438"><ele>587</ele></trkpt>
+<trkpt lat="24.983188" lon="121.802153"><ele>590</ele></trkpt>
+<trkpt lat="24.983100" lon="121.802908"><ele>588</ele></trkpt>
+<trkpt lat="24.983641" lon="121.803384"><ele>590</ele></trkpt>
+<trkpt lat="24.984187" lon="121.803888"><ele>584</ele></trkpt>
+<trkpt lat="24.984548" lon="121.804574"><ele>577</ele></trkpt>
+<trkpt lat="24.985014" lon="121.805177"><ele>578</ele></trkpt>
+<trkpt lat="24.985645" lon="121.805243"><ele>574</ele></trkpt>
+<trkpt lat="24.986314" lon="121.805265"><ele>570</ele></trkpt>
+<trkpt lat="24.986844" lon="121.805792"><ele>573</ele></trkpt>
+<trkpt lat="24.986861" lon="121.805804"><ele>573</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

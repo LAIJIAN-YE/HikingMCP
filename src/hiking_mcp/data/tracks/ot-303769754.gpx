@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>高島縱走(稜線路)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/303769754"><text>OpenStreetMap way 303769754</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.642119" lon="121.245974"><name>登山口（低端）</name></wpt>
+<trk><name>高島縱走(稜線路)</name>
+<trkseg>
+<trkpt lat="24.625350" lon="121.250168"><ele>1927</ele></trkpt>
+<trkpt lat="24.626013" lon="121.249901"><ele>1899</ele></trkpt>
+<trkpt lat="24.626612" lon="121.249525"><ele>1891</ele></trkpt>
+<trkpt lat="24.627215" lon="121.249455"><ele>1891</ele></trkpt>
+<trkpt lat="24.627716" lon="121.250011"><ele>1893</ele></trkpt>
+<trkpt lat="24.628358" lon="121.250276"><ele>1888</ele></trkpt>
+<trkpt lat="24.629039" lon="121.250062"><ele>1871</ele></trkpt>
+<trkpt lat="24.629742" lon="121.250006"><ele>1851</ele></trkpt>
+<trkpt lat="24.630437" lon="121.250084"><ele>1847</ele></trkpt>
+<trkpt lat="24.631125" lon="121.249917"><ele>1812</ele></trkpt>
+<trkpt lat="24.631841" lon="121.249880"><ele>1781</ele></trkpt>
+<trkpt lat="24.632339" lon="121.249334"><ele>1766</ele></trkpt>
+<trkpt lat="24.632781" lon="121.248712"><ele>1756</ele></trkpt>
+<trkpt lat="24.633402" lon="121.248361"><ele>1771</ele></trkpt>
+<trkpt lat="24.634028" lon="121.248018"><ele>1796</ele></trkpt>
+<trkpt lat="24.634603" lon="121.247629"><ele>1800</ele></trkpt>
+<trkpt lat="24.635121" lon="121.247104"><ele>1803</ele></trkpt>
+<trkpt lat="24.635800" lon="121.246913"><ele>1808</ele></trkpt>
+<trkpt lat="24.636479" lon="121.246662"><ele>1818</ele></trkpt>
+<trkpt lat="24.637177" lon="121.246512"><ele>1829</ele></trkpt>
+<trkpt lat="24.637845" lon="121.246781"><ele>1830</ele></trkpt>
+<trkpt lat="24.638534" lon="121.246775"><ele>1821</ele></trkpt>
+<trkpt lat="24.639147" lon="121.246468"><ele>1810</ele></trkpt>
+<trkpt lat="24.639802" lon="121.246211"><ele>1782</ele></trkpt>
+<trkpt lat="24.640500" lon="121.246067"><ele>1772</ele></trkpt>
+<trkpt lat="24.641154" lon="121.245790"><ele>1758</ele></trkpt>
+<trkpt lat="24.641833" lon="121.245985"><ele>1755</ele></trkpt>
+<trkpt lat="24.642119" lon="121.245974"><ele>1758</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

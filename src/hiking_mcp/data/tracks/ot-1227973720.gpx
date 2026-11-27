@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>里美避難步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1227973720"><text>OpenStreetMap way 1227973720</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.381698" lon="120.685618"><name>登山口（低端）</name></wpt>
+<trk><name>里美避難步道</name>
+<trkseg>
+<trkpt lat="23.381698" lon="120.685618"><ele>533</ele></trkpt>
+<trkpt lat="23.381442" lon="120.686193"><ele>534</ele></trkpt>
+<trkpt lat="23.381386" lon="120.686942"><ele>545</ele></trkpt>
+<trkpt lat="23.381377" lon="120.687571"><ele>565</ele></trkpt>
+<trkpt lat="23.381309" lon="120.687921"><ele>580</ele></trkpt>
+<trkpt lat="23.381126" lon="120.688636"><ele>610</ele></trkpt>
+<trkpt lat="23.380933" lon="120.689318"><ele>651</ele></trkpt>
+<trkpt lat="23.380813" lon="120.690041"><ele>690</ele></trkpt>
+<trkpt lat="23.381077" lon="120.690689"><ele>731</ele></trkpt>
+<trkpt lat="23.381529" lon="120.691223"><ele>783</ele></trkpt>
+<trkpt lat="23.382055" lon="120.691126"><ele>812</ele></trkpt>
+<trkpt lat="23.382472" lon="120.691596"><ele>834</ele></trkpt>
+<trkpt lat="23.383087" lon="120.691648"><ele>848</ele></trkpt>
+<trkpt lat="23.383739" lon="120.691697"><ele>888</ele></trkpt>
+<trkpt lat="23.384188" lon="120.691893"><ele>925</ele></trkpt>
+<trkpt lat="23.384776" lon="120.692220"><ele>959</ele></trkpt>
+<trkpt lat="23.384480" lon="120.692827"><ele>977</ele></trkpt>
+<trkpt lat="23.383829" lon="120.692999"><ele>981</ele></trkpt>
+<trkpt lat="23.383642" lon="120.692956"><ele>979</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

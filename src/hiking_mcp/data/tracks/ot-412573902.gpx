@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>露門山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/412573902"><text>OpenStreetMap way 412573902</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.823943" lon="121.561776"><name>登山口（低端）</name></wpt>
+<trk><name>露門山登山路線</name>
+<trkseg>
+<trkpt lat="24.811604" lon="121.570478"><ele>1260</ele></trkpt>
+<trkpt lat="24.812071" lon="121.569876"><ele>1242</ele></trkpt>
+<trkpt lat="24.812497" lon="121.569248"><ele>1233</ele></trkpt>
+<trkpt lat="24.813133" lon="121.568877"><ele>1205</ele></trkpt>
+<trkpt lat="24.813659" lon="121.568514"><ele>1190</ele></trkpt>
+<trkpt lat="24.813783" lon="121.567737"><ele>1183</ele></trkpt>
+<trkpt lat="24.814103" lon="121.567030"><ele>1183</ele></trkpt>
+<trkpt lat="24.814431" lon="121.566324"><ele>1181</ele></trkpt>
+<trkpt lat="24.814996" lon="121.565868"><ele>1167</ele></trkpt>
+<trkpt lat="24.815703" lon="121.565720"><ele>1168</ele></trkpt>
+<trkpt lat="24.816334" lon="121.565348"><ele>1174</ele></trkpt>
+<trkpt lat="24.816964" lon="121.565364"><ele>1159</ele></trkpt>
+<trkpt lat="24.817217" lon="121.565886"><ele>1134</ele></trkpt>
+<trkpt lat="24.817911" lon="121.565759"><ele>1117</ele></trkpt>
+<trkpt lat="24.818456" lon="121.566063"><ele>1126</ele></trkpt>
+<trkpt lat="24.819096" lon="121.565842"><ele>1137</ele></trkpt>
+<trkpt lat="24.819620" lon="121.565460"><ele>1140</ele></trkpt>
+<trkpt lat="24.819475" lon="121.564791"><ele>1144</ele></trkpt>
+<trkpt lat="24.820120" lon="121.564498"><ele>1147</ele></trkpt>
+<trkpt lat="24.820211" lon="121.563752"><ele>1150</ele></trkpt>
+<trkpt lat="24.820559" lon="121.563504"><ele>1149</ele></trkpt>
+<trkpt lat="24.821028" lon="121.562994"><ele>1168</ele></trkpt>
+<trkpt lat="24.821636" lon="121.562629"><ele>1172</ele></trkpt>
+<trkpt lat="24.822333" lon="121.562631"><ele>1164</ele></trkpt>
+<trkpt lat="24.822855" lon="121.562384"><ele>1168</ele></trkpt>
+<trkpt lat="24.823305" lon="121.561902"><ele>1183</ele></trkpt>
+<trkpt lat="24.823943" lon="121.561776"><ele>1182</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

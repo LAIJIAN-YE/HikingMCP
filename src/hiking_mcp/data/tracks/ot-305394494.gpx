@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>台北水道步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/305394494"><text>OpenStreetMap way 305394494</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.010721" lon="121.531331"><name>登山口（低端）</name></wpt>
+<trk><name>台北水道步道</name>
+<trkseg>
+<trkpt lat="25.010721" lon="121.531331"><ele>28</ele></trkpt>
+<trkpt lat="25.011090" lon="121.530907"><ele>26</ele></trkpt>
+<trkpt lat="25.011680" lon="121.531343"><ele>14</ele></trkpt>
+<trkpt lat="25.011293" lon="121.531730"><ele>22</ele></trkpt>
+<trkpt lat="25.011122" lon="121.532415"><ele>27</ele></trkpt>
+<trkpt lat="25.010812" lon="121.531740"><ele>34</ele></trkpt>
+<trkpt lat="25.010721" lon="121.531331"><ele>28</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

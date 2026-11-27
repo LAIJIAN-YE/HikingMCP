@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大牛埔山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/419369033"><text>OpenStreetMap way 419369033</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.080224" lon="121.865312"><name>登山口（低端）</name></wpt>
+<trk><name>大牛埔山登山路線</name>
+<trkseg>
+<trkpt lat="25.080224" lon="121.865312"><ele>362</ele></trkpt>
+<trkpt lat="25.079864" lon="121.865852"><ele>373</ele></trkpt>
+<trkpt lat="25.080131" lon="121.866556"><ele>389</ele></trkpt>
+<trkpt lat="25.080408" lon="121.867283"><ele>398</ele></trkpt>
+<trkpt lat="25.080405" lon="121.868024"><ele>418</ele></trkpt>
+<trkpt lat="25.080226" lon="121.868757"><ele>435</ele></trkpt>
+<trkpt lat="25.080095" lon="121.869399"><ele>451</ele></trkpt>
+<trkpt lat="25.080510" lon="121.869993"><ele>452</ele></trkpt>
+<trkpt lat="25.080202" lon="121.870685"><ele>436</ele></trkpt>
+<trkpt lat="25.080183" lon="121.871265"><ele>423</ele></trkpt>
+<trkpt lat="25.080340" lon="121.871985"><ele>421</ele></trkpt>
+<trkpt lat="25.080292" lon="121.872514"><ele>433</ele></trkpt>
+<trkpt lat="25.080216" lon="121.873007"><ele>442</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

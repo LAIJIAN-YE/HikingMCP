@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>下橫坑山南稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1135610179"><text>OpenStreetMap way 1135610179</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.753170" lon="121.135635"><name>登山口（低端）</name></wpt>
+<trk><name>下橫坑山南稜線</name>
+<trkseg>
+<trkpt lat="24.753170" lon="121.135635"><ele>358</ele></trkpt>
+<trkpt lat="24.753834" lon="121.135757"><ele>374</ele></trkpt>
+<trkpt lat="24.754333" lon="121.135307"><ele>375</ele></trkpt>
+<trkpt lat="24.754957" lon="121.135687"><ele>378</ele></trkpt>
+<trkpt lat="24.755593" lon="121.135658"><ele>378</ele></trkpt>
+<trkpt lat="24.756293" lon="121.135794"><ele>382</ele></trkpt>
+<trkpt lat="24.756948" lon="121.135503"><ele>396</ele></trkpt>
+<trkpt lat="24.757595" lon="121.135718"><ele>408</ele></trkpt>
+<trkpt lat="24.758262" lon="121.135937"><ele>401</ele></trkpt>
+<trkpt lat="24.758971" lon="121.136076"><ele>404</ele></trkpt>
+<trkpt lat="24.759615" lon="121.135806"><ele>404</ele></trkpt>
+<trkpt lat="24.760314" lon="121.135831"><ele>412</ele></trkpt>
+<trkpt lat="24.761022" lon="121.135732"><ele>423</ele></trkpt>
+<trkpt lat="24.761736" lon="121.135798"><ele>422</ele></trkpt>
+<trkpt lat="24.762182" lon="121.136331"><ele>433</ele></trkpt>
+<trkpt lat="24.762712" lon="121.136809"><ele>434</ele></trkpt>
+<trkpt lat="24.763397" lon="121.136883"><ele>439</ele></trkpt>
+<trkpt lat="24.764044" lon="121.137152"><ele>446</ele></trkpt>
+<trkpt lat="24.764723" lon="121.137389"><ele>451</ele></trkpt>
+<trkpt lat="24.765205" lon="121.137625"><ele>456</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

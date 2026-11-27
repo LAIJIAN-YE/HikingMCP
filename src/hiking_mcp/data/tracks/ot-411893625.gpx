@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>五叉崙山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411893625"><text>OpenStreetMap way 411893625</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.634537" lon="120.832088"><name>登山口（低端）</name></wpt>
+<trk><name>五叉崙山步道</name>
+<trkseg>
+<trkpt lat="23.634537" lon="120.832088"><ele>1825</ele></trkpt>
+<trkpt lat="23.633862" lon="120.832176"><ele>1836</ele></trkpt>
+<trkpt lat="23.633167" lon="120.832267"><ele>1838</ele></trkpt>
+<trkpt lat="23.632454" lon="120.832181"><ele>1840</ele></trkpt>
+<trkpt lat="23.631744" lon="120.832053"><ele>1842</ele></trkpt>
+<trkpt lat="23.631033" lon="120.831939"><ele>1852</ele></trkpt>
+<trkpt lat="23.630317" lon="120.831856"><ele>1846</ele></trkpt>
+<trkpt lat="23.629736" lon="120.831673"><ele>1843</ele></trkpt>
+<trkpt lat="23.629069" lon="120.831570"><ele>1847</ele></trkpt>
+<trkpt lat="23.628368" lon="120.831485"><ele>1843</ele></trkpt>
+<trkpt lat="23.628329" lon="120.830707"><ele>1865</ele></trkpt>
+<trkpt lat="23.628381" lon="120.829993"><ele>1891</ele></trkpt>
+<trkpt lat="23.627973" lon="120.830211"><ele>1891</ele></trkpt>
+<trkpt lat="23.627395" lon="120.829998"><ele>1899</ele></trkpt>
+<trkpt lat="23.626773" lon="120.829604"><ele>1917</ele></trkpt>
+<trkpt lat="23.626210" lon="120.829114"><ele>1938</ele></trkpt>
+<trkpt lat="23.625634" lon="120.828646"><ele>1943</ele></trkpt>
+<trkpt lat="23.625029" lon="120.828221"><ele>1945</ele></trkpt>
+<trkpt lat="23.624372" lon="120.827903"><ele>1936</ele></trkpt>
+<trkpt lat="23.623688" lon="120.827705"><ele>1937</ele></trkpt>
+<trkpt lat="23.623004" lon="120.827594"><ele>1945</ele></trkpt>
+<trkpt lat="23.622306" lon="120.827669"><ele>1962</ele></trkpt>
+<trkpt lat="23.621699" lon="120.827969"><ele>1987</ele></trkpt>
+<trkpt lat="23.621362" lon="120.828662"><ele>2013</ele></trkpt>
+<trkpt lat="23.620877" lon="120.828907"><ele>2032</ele></trkpt>
+<trkpt lat="23.620227" lon="120.828718"><ele>2045</ele></trkpt>
+<trkpt lat="23.619509" lon="120.828761"><ele>2064</ele></trkpt>
+<trkpt lat="23.618815" lon="120.828596"><ele>2107</ele></trkpt>
+<trkpt lat="23.618537" lon="120.828457"><ele>2118</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

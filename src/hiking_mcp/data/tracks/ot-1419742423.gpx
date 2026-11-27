@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>漁光通學古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1419742423"><text>OpenStreetMap way 1419742423</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.963545" lon="121.738966"><name>登山口（低端）</name></wpt>
+<trk><name>漁光通學古道</name>
+<trkseg>
+<trkpt lat="24.963545" lon="121.738966"><ele>289</ele></trkpt>
+<trkpt lat="24.962894" lon="121.739228"><ele>290</ele></trkpt>
+<trkpt lat="24.962361" lon="121.739245"><ele>307</ele></trkpt>
+<trkpt lat="24.961990" lon="121.738811"><ele>330</ele></trkpt>
+<trkpt lat="24.961578" lon="121.738220"><ele>358</ele></trkpt>
+<trkpt lat="24.961301" lon="121.737787"><ele>371</ele></trkpt>
+<trkpt lat="24.960901" lon="121.737351"><ele>393</ele></trkpt>
+<trkpt lat="24.960911" lon="121.737106"><ele>399</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

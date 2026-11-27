@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>清境高空觀景步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/513972261"><text>OpenStreetMap way 513972261</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.048355" lon="121.156773"><name>登山口（低端）</name></wpt>
+<trk><name>清境高空觀景步道</name>
+<trkseg>
+<trkpt lat="24.048355" lon="121.156773"><ele>1760</ele></trkpt>
+<trkpt lat="24.048635" lon="121.157484"><ele>1769</ele></trkpt>
+<trkpt lat="24.048958" lon="121.158113"><ele>1777</ele></trkpt>
+<trkpt lat="24.049535" lon="121.158571"><ele>1792</ele></trkpt>
+<trkpt lat="24.049695" lon="121.159267"><ele>1798</ele></trkpt>
+<trkpt lat="24.049785" lon="121.160040"><ele>1805</ele></trkpt>
+<trkpt lat="24.049979" lon="121.160790"><ele>1806</ele></trkpt>
+<trkpt lat="24.050379" lon="121.161161"><ele>1807</ele></trkpt>
+<trkpt lat="24.051046" lon="121.161343"><ele>1818</ele></trkpt>
+<trkpt lat="24.051349" lon="121.161957"><ele>1822</ele></trkpt>
+<trkpt lat="24.051445" lon="121.162730"><ele>1825</ele></trkpt>
+<trkpt lat="24.051997" lon="121.163155"><ele>1832</ele></trkpt>
+<trkpt lat="24.052663" lon="121.162905"><ele>1835</ele></trkpt>
+<trkpt lat="24.053310" lon="121.162564"><ele>1839</ele></trkpt>
+<trkpt lat="24.053988" lon="121.162299"><ele>1857</ele></trkpt>
+<trkpt lat="24.054679" lon="121.162230"><ele>1863</ele></trkpt>
+<trkpt lat="24.055338" lon="121.162546"><ele>1864</ele></trkpt>
+<trkpt lat="24.056030" lon="121.162746"><ele>1873</ele></trkpt>
+<trkpt lat="24.056643" lon="121.163154"><ele>1878</ele></trkpt>
+<trkpt lat="24.057345" lon="121.163304"><ele>1887</ele></trkpt>
+<trkpt lat="24.057969" lon="121.163659"><ele>1896</ele></trkpt>
+<trkpt lat="24.057790" lon="121.163186"><ele>1903</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

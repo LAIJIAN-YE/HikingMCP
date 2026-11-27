@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>文林生態古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/156793137"><text>OpenStreetMap way 156793137</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.778348" lon="121.085512"><name>登山口（低端）</name></wpt>
+<trk><name>文林生態古道</name>
+<trkseg>
+<trkpt lat="24.778348" lon="121.085512"><ele>154</ele></trkpt>
+<trkpt lat="24.778872" lon="121.085070"><ele>166</ele></trkpt>
+<trkpt lat="24.779118" lon="121.084393"><ele>166</ele></trkpt>
+<trkpt lat="24.779795" lon="121.084327"><ele>157</ele></trkpt>
+<trkpt lat="24.780284" lon="121.084864"><ele>171</ele></trkpt>
+<trkpt lat="24.780958" lon="121.085092"><ele>177</ele></trkpt>
+<trkpt lat="24.781613" lon="121.085394"><ele>179</ele></trkpt>
+<trkpt lat="24.782277" lon="121.085658"><ele>175</ele></trkpt>
+<trkpt lat="24.782892" lon="121.086059"><ele>189</ele></trkpt>
+<trkpt lat="24.783313" lon="121.085616"><ele>189</ele></trkpt>
+<trkpt lat="24.783812" lon="121.085079"><ele>188</ele></trkpt>
+<trkpt lat="24.784273" lon="121.084527"><ele>184</ele></trkpt>
+<trkpt lat="24.784695" lon="121.083900"><ele>165</ele></trkpt>
+<trkpt lat="24.785129" lon="121.083286"><ele>176</ele></trkpt>
+<trkpt lat="24.784777" lon="121.082799"><ele>173</ele></trkpt>
+<trkpt lat="24.784296" lon="121.082273"><ele>163</ele></trkpt>
+<trkpt lat="24.783655" lon="121.081923"><ele>149</ele></trkpt>
+<trkpt lat="24.783067" lon="121.081906"><ele>149</ele></trkpt>
+<trkpt lat="24.782621" lon="121.081496"><ele>145</ele></trkpt>
+<trkpt lat="24.781980" lon="121.081328"><ele>137</ele></trkpt>
+<trkpt lat="24.781268" lon="121.081393"><ele>135</ele></trkpt>
+<trkpt lat="24.780633" lon="121.081082"><ele>129</ele></trkpt>
+<trkpt lat="24.780007" lon="121.080734"><ele>125</ele></trkpt>
+<trkpt lat="24.779320" lon="121.080577"><ele>126</ele></trkpt>
+<trkpt lat="24.778647" lon="121.080456"><ele>133</ele></trkpt>
+<trkpt lat="24.778005" lon="121.080107"><ele>134</ele></trkpt>
+<trkpt lat="24.777366" lon="121.080239"><ele>136</ele></trkpt>
+<trkpt lat="24.776726" lon="121.080550"><ele>128</ele></trkpt>
+<trkpt lat="24.776385" lon="121.081213"><ele>113</ele></trkpt>
+<trkpt lat="24.776721" lon="121.081724"><ele>106</ele></trkpt>
+<trkpt lat="24.776373" lon="121.082278"><ele>114</ele></trkpt>
+<trkpt lat="24.776880" lon="121.082701"><ele>139</ele></trkpt>
+<trkpt lat="24.777367" lon="121.083042"><ele>155</ele></trkpt>
+<trkpt lat="24.778015" lon="121.083011"><ele>157</ele></trkpt>
+<trkpt lat="24.778546" lon="121.083530"><ele>159</ele></trkpt>
+<trkpt lat="24.778954" lon="121.084152"><ele>163</ele></trkpt>
+<trkpt lat="24.779409" lon="121.084387"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>獅山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/226858955"><text>OpenStreetMap way 226858955</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.029429" lon="121.579899"><name>登山口（低端）</name></wpt>
+<trk><name>獅山步道</name>
+<trkseg>
+<trkpt lat="25.025781" lon="121.580460"><ele>141</ele></trkpt>
+<trkpt lat="25.026465" lon="121.580266"><ele>133</ele></trkpt>
+<trkpt lat="25.027156" lon="121.580076"><ele>117</ele></trkpt>
+<trkpt lat="25.027868" lon="121.580116"><ele>116</ele></trkpt>
+<trkpt lat="25.028492" lon="121.580266"><ele>112</ele></trkpt>
+<trkpt lat="25.029185" lon="121.580381"><ele>103</ele></trkpt>
+<trkpt lat="25.029429" lon="121.579899"><ele>97</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

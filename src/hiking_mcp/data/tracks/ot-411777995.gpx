@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水社大山步道--伊達邵線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411777995"><text>OpenStreetMap way 411777995</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.847316" lon="120.936663"><name>登山口（低端）</name></wpt>
+<trk><name>水社大山步道--伊達邵線</name>
+<trkseg>
+<trkpt lat="23.847316" lon="120.936663"><ele>864</ele></trkpt>
+<trkpt lat="23.847631" lon="120.937323"><ele>892</ele></trkpt>
+<trkpt lat="23.847931" lon="120.938007"><ele>914</ele></trkpt>
+<trkpt lat="23.848232" lon="120.938720"><ele>939</ele></trkpt>
+<trkpt lat="23.848530" lon="120.938375"><ele>952</ele></trkpt>
+<trkpt lat="23.848768" lon="120.938795"><ele>969</ele></trkpt>
+<trkpt lat="23.848829" lon="120.939556"><ele>987</ele></trkpt>
+<trkpt lat="23.849063" lon="120.940296"><ele>999</ele></trkpt>
+<trkpt lat="23.849276" lon="120.941047"><ele>1023</ele></trkpt>
+<trkpt lat="23.849610" lon="120.941214"><ele>1036</ele></trkpt>
+<trkpt lat="23.849661" lon="120.941700"><ele>1053</ele></trkpt>
+<trkpt lat="23.849206" lon="120.942270"><ele>1065</ele></trkpt>
+<trkpt lat="23.849315" lon="120.942656"><ele>1086</ele></trkpt>
+<trkpt lat="23.849384" lon="120.943237"><ele>1108</ele></trkpt>
+<trkpt lat="23.849703" lon="120.943778"><ele>1135</ele></trkpt>
+<trkpt lat="23.849993" lon="120.943616"><ele>1139</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

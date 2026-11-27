@@ -58,14 +58,32 @@ def din_hours(distance_km: float, ascent_m: float, descent_m: float) -> float:
     return round(max(h, v) + min(h, v) / 2, 2)
 
 
+def naismith_hours(distance_km: float, ascent_m: float, descent_m: float) -> float:
+    """Naismith 法則（含 Langmuir 下坡修正的簡化版）：5 km/h，每上升 600 公尺加 1 小時，陡下坡每 300 公尺加 10 分鐘。"""
+    return max(0.0, distance_km) / 5 + max(0.0, ascent_m) / 600 + max(0.0, descent_m) / 300 * (10 / 60)
+
+
+def effort_km_hours(distance_km: float, ascent_m: float, descent_m: float) -> float:
+    """瑞士「體力公里」：公里 + 上升/100 + 陡下坡/150，以每小時 4 體力公里計。"""
+    return (max(0.0, distance_km) + max(0.0, ascent_m) / 100 + max(0.0, descent_m) / 150) / 4
+
+
+def time_range(distance_km: float, ascent_m: float, descent_m: float) -> list[float]:
+    """三個公開公式的最小～最大值，當作合理時間區間（小時）。"""
+    vals = [din_hours(distance_km, ascent_m, descent_m), naismith_hours(distance_km, ascent_m, descent_m),
+            effort_km_hours(distance_km, ascent_m, descent_m)]
+    return [round(min(vals), 2), round(max(vals), 2)]
+
+
 def times(distance_km: float | None, ascent_m: float | None, descent_m: float | None, out_and_back: bool = False) -> dict:
-    """單程（與來回）預估時間，小時。"""
+    """單程（與來回）預估時間，小時；另附三個公式的時間區間。"""
     if distance_km is None:
         return {}
     up, down = ascent_m or 0, descent_m or 0
-    out = {"time_h": din_hours(distance_km, up, down)}
+    out = {"time_h": din_hours(distance_km, up, down), "time_range_h": time_range(distance_km, up, down)}
     if out_and_back:
         out["round_trip_h"] = din_hours(distance_km * 2, up + down, down + up)
+        out["round_trip_range_h"] = time_range(distance_km * 2, up + down, down + up)
     return out
 
 

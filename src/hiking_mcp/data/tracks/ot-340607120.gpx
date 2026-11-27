@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雪蓮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/340607120"><text>OpenStreetMap way 340607120</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.123498" lon="120.584436"><name>登山口（低端）</name></wpt>
+<trk><name>雪蓮步道</name>
+<trkseg>
+<trkpt lat="24.125672" lon="120.586600"><ele>124</ele></trkpt>
+<trkpt lat="24.125148" lon="120.586090"><ele>102</ele></trkpt>
+<trkpt lat="24.124573" lon="120.585744"><ele>89</ele></trkpt>
+<trkpt lat="24.123900" lon="120.585513"><ele>68</ele></trkpt>
+<trkpt lat="24.123530" lon="120.584905"><ele>62</ele></trkpt>
+<trkpt lat="24.123498" lon="120.584436"><ele>58</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

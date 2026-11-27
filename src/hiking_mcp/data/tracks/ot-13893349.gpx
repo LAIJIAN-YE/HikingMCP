@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鷹山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13893349"><text>OpenStreetMap relation 13893349</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.711445" lon="121.361411"><name>登山口（低端）</name></wpt>
+<trk><name>鷹山登山步道</name>
+<trkseg>
+<trkpt lat="24.711445" lon="121.361411"><ele>594</ele></trkpt>
+<trkpt lat="24.711457" lon="121.362202"><ele>554</ele></trkpt>
+<trkpt lat="24.711249" lon="121.362768"><ele>520</ele></trkpt>
+<trkpt lat="24.711148" lon="121.363251"><ele>482</ele></trkpt>
+<trkpt lat="24.711558" lon="121.363863"><ele>452</ele></trkpt>
+<trkpt lat="24.711727" lon="121.364620"><ele>476</ele></trkpt>
+<trkpt lat="24.711438" lon="121.365334"><ele>515</ele></trkpt>
+<trkpt lat="24.711202" lon="121.366079"><ele>564</ele></trkpt>
+<trkpt lat="24.710906" lon="121.366747"><ele>607</ele></trkpt>
+<trkpt lat="24.711158" lon="121.367448"><ele>643</ele></trkpt>
+<trkpt lat="24.710734" lon="121.367434"><ele>677</ele></trkpt>
+<trkpt lat="24.710592" lon="121.368186"><ele>716</ele></trkpt>
+<trkpt lat="24.710860" lon="121.368853"><ele>761</ele></trkpt>
+<trkpt lat="24.710964" lon="121.369586"><ele>798</ele></trkpt>
+<trkpt lat="24.710381" lon="121.369546"><ele>800</ele></trkpt>
+<trkpt lat="24.710513" lon="121.370305"><ele>844</ele></trkpt>
+<trkpt lat="24.710892" lon="121.370953"><ele>872</ele></trkpt>
+<trkpt lat="24.711583" lon="121.371173"><ele>884</ele></trkpt>
+<trkpt lat="24.712161" lon="121.371495"><ele>902</ele></trkpt>
+<trkpt lat="24.711713" lon="121.371809"><ele>889</ele></trkpt>
+<trkpt lat="24.711110" lon="121.371514"><ele>884</ele></trkpt>
+<trkpt lat="24.710410" lon="121.371441"><ele>882</ele></trkpt>
+<trkpt lat="24.709693" lon="121.371441"><ele>879</ele></trkpt>
+<trkpt lat="24.709473" lon="121.371416"><ele>876</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

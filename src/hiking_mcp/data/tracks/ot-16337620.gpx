@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>指南宮竹柏參道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16337620"><text>OpenStreetMap relation 16337620</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.984471" lon="121.580551"><name>登山口（低端）</name></wpt>
+<trk><name>指南宮竹柏參道</name>
+<trkseg>
+<trkpt lat="24.984471" lon="121.580551"><ele>36</ele></trkpt>
+<trkpt lat="24.984368" lon="121.581335"><ele>55</ele></trkpt>
+<trkpt lat="24.983926" lon="121.581938"><ele>73</ele></trkpt>
+<trkpt lat="24.983613" lon="121.582652"><ele>85</ele></trkpt>
+<trkpt lat="24.983141" lon="121.583202"><ele>102</ele></trkpt>
+<trkpt lat="24.982558" lon="121.583663"><ele>117</ele></trkpt>
+<trkpt lat="24.982002" lon="121.584166"><ele>133</ele></trkpt>
+<trkpt lat="24.981470" lon="121.584694"><ele>158</ele></trkpt>
+<trkpt lat="24.980822" lon="121.584806"><ele>172</ele></trkpt>
+<trkpt lat="24.980376" lon="121.585353"><ele>190</ele></trkpt>
+<trkpt lat="24.979977" lon="121.585362"><ele>185</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

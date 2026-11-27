@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東保津寒山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/568241769"><text>OpenStreetMap way 568241769</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.565411" lon="121.403208"><name>登山口（低端）</name></wpt>
+<trk><name>東保津寒山步道</name>
+<trkseg>
+<trkpt lat="24.568391" lon="121.403563"><ele>1961</ele></trkpt>
+<trkpt lat="24.567767" lon="121.403501"><ele>1952</ele></trkpt>
+<trkpt lat="24.567258" lon="121.403072"><ele>1940</ele></trkpt>
+<trkpt lat="24.566629" lon="121.403102"><ele>1921</ele></trkpt>
+<trkpt lat="24.566078" lon="121.402872"><ele>1905</ele></trkpt>
+<trkpt lat="24.565443" lon="121.403122"><ele>1888</ele></trkpt>
+<trkpt lat="24.565411" lon="121.403208"><ele>1885</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

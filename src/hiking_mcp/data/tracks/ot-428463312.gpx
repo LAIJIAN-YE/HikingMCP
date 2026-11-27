@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>崑崙坳越嶺登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/428463312"><text>OpenStreetMap way 428463312</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.514444" lon="120.895564"><name>登山口（低端）</name></wpt>
+<trk><name>崑崙坳越嶺登山路線</name>
+<trkseg>
+<trkpt lat="22.514444" lon="120.895564"><ele>134</ele></trkpt>
+<trkpt lat="22.514103" lon="120.895218"><ele>135</ele></trkpt>
+<trkpt lat="22.513807" lon="120.895257"><ele>139</ele></trkpt>
+<trkpt lat="22.513722" lon="120.895413"><ele>149</ele></trkpt>
+<trkpt lat="22.513845" lon="120.895756"><ele>165</ele></trkpt>
+<trkpt lat="22.513141" lon="120.895639"><ele>164</ele></trkpt>
+<trkpt lat="22.512814" lon="120.896112"><ele>182</ele></trkpt>
+<trkpt lat="22.513300" lon="120.896354"><ele>190</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

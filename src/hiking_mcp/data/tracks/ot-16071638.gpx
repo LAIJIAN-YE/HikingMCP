@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>碧山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16071638"><text>OpenStreetMap relation 16071638</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.971771" lon="120.639513"><name>登山口（低端）</name></wpt>
+<trk><name>碧山古道</name>
+<trkseg>
+<trkpt lat="23.971993" lon="120.638039"><ele>161</ele></trkpt>
+<trkpt lat="23.971819" lon="120.637390"><ele>171</ele></trkpt>
+<trkpt lat="23.971656" lon="120.636751"><ele>176</ele></trkpt>
+<trkpt lat="23.971117" lon="120.636349"><ele>181</ele></trkpt>
+<trkpt lat="23.970570" lon="120.635870"><ele>187</ele></trkpt>
+<trkpt lat="23.970051" lon="120.635358"><ele>195</ele></trkpt>
+<trkpt lat="23.969505" lon="120.634855"><ele>206</ele></trkpt>
+<trkpt lat="23.969001" lon="120.634331"><ele>221</ele></trkpt>
+<trkpt lat="23.968382" lon="120.633944"><ele>235</ele></trkpt>
+<trkpt lat="23.967743" lon="120.633604"><ele>243</ele></trkpt>
+<trkpt lat="23.967339" lon="120.633098"><ele>256</ele></trkpt>
+<trkpt lat="23.966834" lon="120.632546"><ele>271</ele></trkpt>
+<trkpt lat="23.966354" lon="120.631980"><ele>273</ele></trkpt>
+<trkpt lat="23.966035" lon="120.631278"><ele>276</ele></trkpt>
+<trkpt lat="23.965550" lon="120.630706"><ele>291</ele></trkpt>
+<trkpt lat="23.964936" lon="120.630305"><ele>299</ele></trkpt>
+<trkpt lat="23.964755" lon="120.630162"><ele>303</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.971820" lon="120.638199"><ele>149</ele></trkpt>
+<trkpt lat="23.971868" lon="120.638524"><ele>142</ele></trkpt>
+<trkpt lat="23.971850" lon="120.639298"><ele>126</ele></trkpt>
+<trkpt lat="23.971771" lon="120.639513"><ele>121</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

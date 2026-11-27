@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雷公火泥火山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/406936430"><text>OpenStreetMap way 406936430</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.983120" lon="121.209423"><name>登山口（低端）</name></wpt>
+<trk><name>雷公火泥火山步道</name>
+<trkseg>
+<trkpt lat="22.990833" lon="121.205475"><ele>418</ele></trkpt>
+<trkpt lat="22.990625" lon="121.206187"><ele>421</ele></trkpt>
+<trkpt lat="22.990229" lon="121.206752"><ele>422</ele></trkpt>
+<trkpt lat="22.989765" lon="121.207189"><ele>419</ele></trkpt>
+<trkpt lat="22.990044" lon="121.207856"><ele>425</ele></trkpt>
+<trkpt lat="22.990436" lon="121.208471"><ele>435</ele></trkpt>
+<trkpt lat="22.990004" lon="121.209021"><ele>430</ele></trkpt>
+<trkpt lat="22.989855" lon="121.209541"><ele>434</ele></trkpt>
+<trkpt lat="22.989391" lon="121.210065"><ele>435</ele></trkpt>
+<trkpt lat="22.988703" lon="121.210042"><ele>433</ele></trkpt>
+<trkpt lat="22.988026" lon="121.210095"><ele>439</ele></trkpt>
+<trkpt lat="22.987337" lon="121.209958"><ele>433</ele></trkpt>
+<trkpt lat="22.986664" lon="121.209763"><ele>438</ele></trkpt>
+<trkpt lat="22.986167" lon="121.209538"><ele>429</ele></trkpt>
+<trkpt lat="22.985480" lon="121.209469"><ele>426</ele></trkpt>
+<trkpt lat="22.984800" lon="121.209500"><ele>413</ele></trkpt>
+<trkpt lat="22.984239" lon="121.209049"><ele>406</ele></trkpt>
+<trkpt lat="22.983747" lon="121.208546"><ele>402</ele></trkpt>
+<trkpt lat="22.983248" lon="121.208864"><ele>405</ele></trkpt>
+<trkpt lat="22.983120" lon="121.209423"><ele>404</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

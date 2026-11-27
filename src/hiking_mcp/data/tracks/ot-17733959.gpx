@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>貓蘭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17733959"><text>OpenStreetMap relation 17733959</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.877102" lon="120.912985"><name>登山口（低端）</name></wpt>
+<trk><name>貓蘭山步道</name>
+<trkseg>
+<trkpt lat="23.877102" lon="120.912985"><ele>842</ele></trkpt>
+<trkpt lat="23.877553" lon="120.912491"><ele>865</ele></trkpt>
+<trkpt lat="23.877537" lon="120.913128"><ele>852</ele></trkpt>
+<trkpt lat="23.878066" lon="120.912622"><ele>867</ele></trkpt>
+<trkpt lat="23.878724" lon="120.912618"><ele>878</ele></trkpt>
+<trkpt lat="23.879376" lon="120.912656"><ele>890</ele></trkpt>
+<trkpt lat="23.879902" lon="120.912135"><ele>906</ele></trkpt>
+<trkpt lat="23.879396" lon="120.911950"><ele>917</ele></trkpt>
+<trkpt lat="23.878812" lon="120.911491"><ele>922</ele></trkpt>
+<trkpt lat="23.878998" lon="120.911080"><ele>931</ele></trkpt>
+<trkpt lat="23.879713" lon="120.911128"><ele>943</ele></trkpt>
+<trkpt lat="23.879947" lon="120.910448"><ele>956</ele></trkpt>
+<trkpt lat="23.880401" lon="120.909842"><ele>973</ele></trkpt>
+<trkpt lat="23.880599" lon="120.909145"><ele>985</ele></trkpt>
+<trkpt lat="23.881132" lon="120.908953"><ele>994</ele></trkpt>
+<trkpt lat="23.880980" lon="120.908294"><ele>1003</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

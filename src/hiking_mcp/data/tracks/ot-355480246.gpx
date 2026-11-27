@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>杜鵑嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/355480246"><text>OpenStreetMap way 355480246</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.092650" lon="121.034051"><name>登山口（低端）</name></wpt>
+<trk><name>杜鵑嶺步道</name>
+<trkseg>
+<trkpt lat="24.092650" lon="121.034051"><ele>712</ele></trkpt>
+<trkpt lat="24.093169" lon="121.033526"><ele>722</ele></trkpt>
+<trkpt lat="24.093577" lon="121.032877"><ele>732</ele></trkpt>
+<trkpt lat="24.093450" lon="121.032133"><ele>733</ele></trkpt>
+<trkpt lat="24.093954" lon="121.032377"><ele>745</ele></trkpt>
+<trkpt lat="24.094231" lon="121.032866"><ele>750</ele></trkpt>
+<trkpt lat="24.094192" lon="121.033481"><ele>777</ele></trkpt>
+<trkpt lat="24.094081" lon="121.034084"><ele>786</ele></trkpt>
+<trkpt lat="24.093649" lon="121.034645"><ele>775</ele></trkpt>
+<trkpt lat="24.093136" lon="121.035136"><ele>770</ele></trkpt>
+<trkpt lat="24.092716" lon="121.035745"><ele>777</ele></trkpt>
+<trkpt lat="24.092322" lon="121.036236"><ele>760</ele></trkpt>
+<trkpt lat="24.091971" lon="121.036099"><ele>745</ele></trkpt>
+<trkpt lat="24.091293" lon="121.036296"><ele>726</ele></trkpt>
+<trkpt lat="24.091246" lon="121.036289"><ele>725</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

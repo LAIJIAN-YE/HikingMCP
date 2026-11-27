@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石壁寮溪棧道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13730689"><text>OpenStreetMap relation 13730689</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.963701" lon="121.440898"><name>登山口（低端）</name></wpt>
+<trk><name>石壁寮溪棧道</name>
+<trkseg>
+<trkpt lat="24.963701" lon="121.440898"><ele>25</ele></trkpt>
+<trkpt lat="24.963364" lon="121.441564"><ele>27</ele></trkpt>
+<trkpt lat="24.962957" lon="121.442173"><ele>23</ele></trkpt>
+<trkpt lat="24.962533" lon="121.442773"><ele>20</ele></trkpt>
+<trkpt lat="24.961972" lon="121.443240"><ele>21</ele></trkpt>
+<trkpt lat="24.961309" lon="121.443512"><ele>22</ele></trkpt>
+<trkpt lat="24.960658" lon="121.443556"><ele>24</ele></trkpt>
+<trkpt lat="24.959989" lon="121.443492"><ele>29</ele></trkpt>
+<trkpt lat="24.959331" lon="121.443449"><ele>46</ele></trkpt>
+<trkpt lat="24.959118" lon="121.444084"><ele>38</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

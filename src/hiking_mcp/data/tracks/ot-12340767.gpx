@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>情人谷瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12340767"><text>OpenStreetMap relation 12340767</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.882689" lon="120.665735"><name>登山口（低端）</name></wpt>
+<trk><name>情人谷瀑布步道</name>
+<trkseg>
+<trkpt lat="22.882689" lon="120.665735"><ele>183</ele></trkpt>
+<trkpt lat="22.882039" lon="120.666071"><ele>162</ele></trkpt>
+<trkpt lat="22.881518" lon="120.666526"><ele>169</ele></trkpt>
+<trkpt lat="22.881119" lon="120.667108"><ele>182</ele></trkpt>
+<trkpt lat="22.880438" lon="120.666858"><ele>197</ele></trkpt>
+<trkpt lat="22.879736" lon="120.666714"><ele>200</ele></trkpt>
+<trkpt lat="22.879090" lon="120.666467"><ele>195</ele></trkpt>
+<trkpt lat="22.878473" lon="120.666857"><ele>184</ele></trkpt>
+<trkpt lat="22.878013" lon="120.666649"><ele>184</ele></trkpt>
+<trkpt lat="22.877477" lon="120.666620"><ele>182</ele></trkpt>
+<trkpt lat="22.876928" lon="120.667075"><ele>186</ele></trkpt>
+<trkpt lat="22.876307" lon="120.667132"><ele>200</ele></trkpt>
+<trkpt lat="22.875754" lon="120.666966"><ele>240</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

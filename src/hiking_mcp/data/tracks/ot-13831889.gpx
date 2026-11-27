@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巴博庫魯山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13831889"><text>OpenStreetMap relation 13831889</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.654617" lon="121.476857"><name>登山口（低端）</name></wpt>
+<trk><name>巴博庫魯山徑</name>
+<trkseg>
+<trkpt lat="24.673732" lon="121.479777"><ele>2089</ele></trkpt>
+<trkpt lat="24.673660" lon="121.479036"><ele>2093</ele></trkpt>
+<trkpt lat="24.673430" lon="121.478317"><ele>2088</ele></trkpt>
+<trkpt lat="24.673102" lon="121.477726"><ele>2089</ele></trkpt>
+<trkpt lat="24.672578" lon="121.477334"><ele>2072</ele></trkpt>
+<trkpt lat="24.671861" lon="121.477316"><ele>2053</ele></trkpt>
+<trkpt lat="24.671151" lon="121.477278"><ele>2035</ele></trkpt>
+<trkpt lat="24.670473" lon="121.477279"><ele>2016</ele></trkpt>
+<trkpt lat="24.669818" lon="121.477094"><ele>2004</ele></trkpt>
+<trkpt lat="24.669142" lon="121.477003"><ele>1999</ele></trkpt>
+<trkpt lat="24.668557" lon="121.476738"><ele>2000</ele></trkpt>
+<trkpt lat="24.668006" lon="121.476324"><ele>1993</ele></trkpt>
+<trkpt lat="24.667307" lon="121.476193"><ele>1995</ele></trkpt>
+<trkpt lat="24.666608" lon="121.476056"><ele>1990</ele></trkpt>
+<trkpt lat="24.665952" lon="121.476367"><ele>1956</ele></trkpt>
+<trkpt lat="24.665287" lon="121.476370"><ele>1915</ele></trkpt>
+<trkpt lat="24.664631" lon="121.476523"><ele>1866</ele></trkpt>
+<trkpt lat="24.664041" lon="121.476650"><ele>1813</ele></trkpt>
+<trkpt lat="24.663365" lon="121.476670"><ele>1773</ele></trkpt>
+<trkpt lat="24.662661" lon="121.476742"><ele>1738</ele></trkpt>
+<trkpt lat="24.661964" lon="121.476793"><ele>1690</ele></trkpt>
+<trkpt lat="24.661472" lon="121.477323"><ele>1652</ele></trkpt>
+<trkpt lat="24.660831" lon="121.477589"><ele>1620</ele></trkpt>
+<trkpt lat="24.660135" lon="121.477702"><ele>1594</ele></trkpt>
+<trkpt lat="24.659457" lon="121.477880"><ele>1570</ele></trkpt>
+<trkpt lat="24.658757" lon="121.478059"><ele>1535</ele></trkpt>
+<trkpt lat="24.658047" lon="121.478177"><ele>1511</ele></trkpt>
+<trkpt lat="24.657384" lon="121.478078"><ele>1477</ele></trkpt>
+<trkpt lat="24.656829" lon="121.477679"><ele>1433</ele></trkpt>
+<trkpt lat="24.656367" lon="121.477129"><ele>1392</ele></trkpt>
+<trkpt lat="24.655722" lon="121.476824"><ele>1349</ele></trkpt>
+<trkpt lat="24.655053" lon="121.476923"><ele>1314</ele></trkpt>
+<trkpt lat="24.654617" lon="121.476857"><ele>1289</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

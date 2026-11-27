@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>長庚健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/769006521"><text>OpenStreetMap way 769006521</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.028554" lon="121.365782"><name>登山口（低端）</name></wpt>
+<trk><name>長庚健康步道</name>
+<trkseg>
+<trkpt lat="25.028554" lon="121.365782"><ele>220</ele></trkpt>
+<trkpt lat="25.028310" lon="121.365066"><ele>225</ele></trkpt>
+<trkpt lat="25.028768" lon="121.364559"><ele>237</ele></trkpt>
+<trkpt lat="25.029372" lon="121.364952"><ele>233</ele></trkpt>
+<trkpt lat="25.029920" lon="121.365457"><ele>241</ele></trkpt>
+<trkpt lat="25.030465" lon="121.365956"><ele>244</ele></trkpt>
+<trkpt lat="25.031158" lon="121.366126"><ele>245</ele></trkpt>
+<trkpt lat="25.031871" lon="121.366227"><ele>244</ele></trkpt>
+<trkpt lat="25.032587" lon="121.366304"><ele>248</ele></trkpt>
+<trkpt lat="25.033304" lon="121.366262"><ele>248</ele></trkpt>
+<trkpt lat="25.034011" lon="121.366335"><ele>249</ele></trkpt>
+<trkpt lat="25.034451" lon="121.366532"><ele>245</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

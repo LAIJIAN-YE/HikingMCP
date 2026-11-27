@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>朝山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13730687"><text>OpenStreetMap relation 13730687</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.958906" lon="121.444370"><name>登山口（低端）</name></wpt>
+<trk><name>朝山步道</name>
+<trkseg>
+<trkpt lat="24.958906" lon="121.444370"><ele>40</ele></trkpt>
+<trkpt lat="24.958241" lon="121.444338"><ele>57</ele></trkpt>
+<trkpt lat="24.957534" lon="121.444304"><ele>71</ele></trkpt>
+<trkpt lat="24.956849" lon="121.444233"><ele>77</ele></trkpt>
+<trkpt lat="24.956142" lon="121.444166"><ele>86</ele></trkpt>
+<trkpt lat="24.955475" lon="121.444269"><ele>98</ele></trkpt>
+<trkpt lat="24.954860" lon="121.443966"><ele>111</ele></trkpt>
+<trkpt lat="24.954175" lon="121.444011"><ele>122</ele></trkpt>
+<trkpt lat="24.953512" lon="121.444306"><ele>136</ele></trkpt>
+<trkpt lat="24.952811" lon="121.444423"><ele>148</ele></trkpt>
+<trkpt lat="24.952197" lon="121.444768"><ele>158</ele></trkpt>
+<trkpt lat="24.951941" lon="121.444988"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

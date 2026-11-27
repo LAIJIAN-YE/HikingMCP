@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>斷岩山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1230327612"><text>OpenStreetMap way 1230327612</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.410240" lon="121.374868"><name>登山口（低端）</name></wpt>
+<trk><name>斷岩山登山路線</name>
+<trkseg>
+<trkpt lat="24.398710" lon="121.369179"><ele>1875</ele></trkpt>
+<trkpt lat="24.398428" lon="121.369873"><ele>1918</ele></trkpt>
+<trkpt lat="24.398928" lon="121.370232"><ele>1909</ele></trkpt>
+<trkpt lat="24.399630" lon="121.370373"><ele>1904</ele></trkpt>
+<trkpt lat="24.400274" lon="121.370366"><ele>1899</ele></trkpt>
+<trkpt lat="24.400912" lon="121.370068"><ele>1866</ele></trkpt>
+<trkpt lat="24.401505" lon="121.370481"><ele>1859</ele></trkpt>
+<trkpt lat="24.402142" lon="121.370803"><ele>1847</ele></trkpt>
+<trkpt lat="24.402808" lon="121.371013"><ele>1818</ele></trkpt>
+<trkpt lat="24.403358" lon="121.371514"><ele>1798</ele></trkpt>
+<trkpt lat="24.403960" lon="121.371946"><ele>1762</ele></trkpt>
+<trkpt lat="24.404632" lon="121.372186"><ele>1752</ele></trkpt>
+<trkpt lat="24.405270" lon="121.372552"><ele>1746</ele></trkpt>
+<trkpt lat="24.405969" lon="121.372653"><ele>1728</ele></trkpt>
+<trkpt lat="24.406647" lon="121.372916"><ele>1707</ele></trkpt>
+<trkpt lat="24.407338" lon="121.372882"><ele>1683</ele></trkpt>
+<trkpt lat="24.407933" lon="121.373312"><ele>1672</ele></trkpt>
+<trkpt lat="24.408415" lon="121.373889"><ele>1658</ele></trkpt>
+<trkpt lat="24.408978" lon="121.374225"><ele>1635</ele></trkpt>
+<trkpt lat="24.409643" lon="121.374395"><ele>1611</ele></trkpt>
+<trkpt lat="24.410226" lon="121.374857"><ele>1592</ele></trkpt>
+<trkpt lat="24.410240" lon="121.374868"><ele>1592</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大尖山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/502532423"><text>OpenStreetMap way 502532423</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.849145" lon="120.993205"><name>登山口（低端）</name></wpt>
+<trk><name>大尖山步道</name>
+<trkseg>
+<trkpt lat="23.849145" lon="120.993205"><ele>1754</ele></trkpt>
+<trkpt lat="23.849779" lon="120.992935"><ele>1758</ele></trkpt>
+<trkpt lat="23.850496" lon="120.992945"><ele>1762</ele></trkpt>
+<trkpt lat="23.851199" lon="120.993113"><ele>1779</ele></trkpt>
+<trkpt lat="23.851885" lon="120.993347"><ele>1786</ele></trkpt>
+<trkpt lat="23.852558" lon="120.993626"><ele>1795</ele></trkpt>
+<trkpt lat="23.853194" lon="120.993991"><ele>1803</ele></trkpt>
+<trkpt lat="23.853758" lon="120.994479"><ele>1814</ele></trkpt>
+<trkpt lat="23.854373" lon="120.994876"><ele>1829</ele></trkpt>
+<trkpt lat="23.854987" lon="120.995240"><ele>1851</ele></trkpt>
+<trkpt lat="23.855176" lon="120.995995"><ele>1849</ele></trkpt>
+<trkpt lat="23.855642" lon="120.996463"><ele>1865</ele></trkpt>
+<trkpt lat="23.856183" lon="120.996904"><ele>1877</ele></trkpt>
+<trkpt lat="23.856399" lon="120.996625"><ele>1892</ele></trkpt>
+<trkpt lat="23.856544" lon="120.996630"><ele>1895</ele></trkpt>
+<trkpt lat="23.857111" lon="120.996318"><ele>1925</ele></trkpt>
+<trkpt lat="23.857399" lon="120.997014"><ele>1922</ele></trkpt>
+<trkpt lat="23.857161" lon="120.997691"><ele>1910</ele></trkpt>
+<trkpt lat="23.856939" lon="120.998431"><ele>1913</ele></trkpt>
+<trkpt lat="23.857137" lon="120.999161"><ele>1910</ele></trkpt>
+<trkpt lat="23.857222" lon="120.998477"><ele>1925</ele></trkpt>
+<trkpt lat="23.857535" lon="120.997772"><ele>1930</ele></trkpt>
+<trkpt lat="23.857906" lon="120.997101"><ele>1948</ele></trkpt>
+<trkpt lat="23.858056" lon="120.996340"><ele>1969</ele></trkpt>
+<trkpt lat="23.858261" lon="120.995714"><ele>1993</ele></trkpt>
+<trkpt lat="23.858109" lon="120.995200"><ele>2005</ele></trkpt>
+<trkpt lat="23.858561" lon="120.994960"><ele>2017</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

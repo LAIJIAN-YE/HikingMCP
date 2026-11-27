@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南港山峭壁攀岩線橫向步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/233130268"><text>OpenStreetMap way 233130268</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.023668" lon="121.583869"><name>登山口（低端）</name></wpt>
+<trk><name>南港山峭壁攀岩線橫向步道</name>
+<trkseg>
+<trkpt lat="25.023668" lon="121.583869"><ele>254</ele></trkpt>
+<trkpt lat="25.023679" lon="121.584392"><ele>283</ele></trkpt>
+<trkpt lat="25.024065" lon="121.584952"><ele>300</ele></trkpt>
+<trkpt lat="25.024688" lon="121.585266"><ele>322</ele></trkpt>
+<trkpt lat="25.025292" lon="121.585661"><ele>333</ele></trkpt>
+<trkpt lat="25.025861" lon="121.585990"><ele>326</ele></trkpt>
+<trkpt lat="25.026496" lon="121.586302"><ele>322</ele></trkpt>
+<trkpt lat="25.027070" lon="121.586710"><ele>323</ele></trkpt>
+<trkpt lat="25.027542" lon="121.587293"><ele>318</ele></trkpt>
+<trkpt lat="25.028087" lon="121.587791"><ele>300</ele></trkpt>
+<trkpt lat="25.028722" lon="121.588145"><ele>270</ele></trkpt>
+<trkpt lat="25.028808" lon="121.588237"><ele>265</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大尖山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/411862207"><text>OpenStreetMap way 411862207</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.875129" lon="120.985525"><name>登山口（低端）</name></wpt>
+<trk><name>大尖山登山路線</name>
+<trkseg>
+<trkpt lat="23.875129" lon="120.985525"><ele>1347</ele></trkpt>
+<trkpt lat="23.875125" lon="120.984739"><ele>1366</ele></trkpt>
+<trkpt lat="23.875253" lon="120.984029"><ele>1378</ele></trkpt>
+<trkpt lat="23.874837" lon="120.984626"><ele>1388</ele></trkpt>
+<trkpt lat="23.874627" lon="120.985336"><ele>1386</ele></trkpt>
+<trkpt lat="23.874109" lon="120.985866"><ele>1396</ele></trkpt>
+<trkpt lat="23.873645" lon="120.986463"><ele>1407</ele></trkpt>
+<trkpt lat="23.873139" lon="120.987020"><ele>1423</ele></trkpt>
+<trkpt lat="23.872826" lon="120.987713"><ele>1434</ele></trkpt>
+<trkpt lat="23.872487" lon="120.988396"><ele>1434</ele></trkpt>
+<trkpt lat="23.872237" lon="120.988179"><ele>1455</ele></trkpt>
+<trkpt lat="23.872478" lon="120.987440"><ele>1464</ele></trkpt>
+<trkpt lat="23.872609" lon="120.986669"><ele>1465</ele></trkpt>
+<trkpt lat="23.872272" lon="120.986647"><ele>1480</ele></trkpt>
+<trkpt lat="23.871985" lon="120.987367"><ele>1496</ele></trkpt>
+<trkpt lat="23.871669" lon="120.987281"><ele>1513</ele></trkpt>
+<trkpt lat="23.871403" lon="120.987385"><ele>1518</ele></trkpt>
+<trkpt lat="23.870810" lon="120.987615"><ele>1545</ele></trkpt>
+<trkpt lat="23.870194" lon="120.987992"><ele>1577</ele></trkpt>
+<trkpt lat="23.869587" lon="120.988363"><ele>1600</ele></trkpt>
+<trkpt lat="23.868899" lon="120.988590"><ele>1610</ele></trkpt>
+<trkpt lat="23.868230" lon="120.988842"><ele>1632</ele></trkpt>
+<trkpt lat="23.867596" lon="120.989206"><ele>1642</ele></trkpt>
+<trkpt lat="23.866965" lon="120.989504"><ele>1642</ele></trkpt>
+<trkpt lat="23.866405" lon="120.989988"><ele>1663</ele></trkpt>
+<trkpt lat="23.865779" lon="120.990368"><ele>1675</ele></trkpt>
+<trkpt lat="23.865157" lon="120.990756"><ele>1712</ele></trkpt>
+<trkpt lat="23.864536" lon="120.991013"><ele>1727</ele></trkpt>
+<trkpt lat="23.863916" lon="120.991294"><ele>1735</ele></trkpt>
+<trkpt lat="23.863330" lon="120.991648"><ele>1762</ele></trkpt>
+<trkpt lat="23.862807" lon="120.992183"><ele>1780</ele></trkpt>
+<trkpt lat="23.862167" lon="120.992479"><ele>1827</ele></trkpt>
+<trkpt lat="23.861538" lon="120.992823"><ele>1841</ele></trkpt>
+<trkpt lat="23.860910" lon="120.993202"><ele>1876</ele></trkpt>
+<trkpt lat="23.860301" lon="120.993620"><ele>1904</ele></trkpt>
+<trkpt lat="23.859839" lon="120.994218"><ele>1934</ele></trkpt>
+<trkpt lat="23.859292" lon="120.994726"><ele>1983</ele></trkpt>
+<trkpt lat="23.858618" lon="120.994946"><ele>2017</ele></trkpt>
+<trkpt lat="23.858561" lon="120.994960"><ele>2017</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

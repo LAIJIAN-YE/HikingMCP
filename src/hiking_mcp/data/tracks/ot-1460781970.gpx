@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>太木山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1460781970"><text>OpenStreetMap way 1460781970</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.276019" lon="121.136693"><name>登山口（低端）</name></wpt>
+<trk><name>太木山步道</name>
+<trkseg>
+<trkpt lat="24.276019" lon="121.136693"><ele>1482</ele></trkpt>
+<trkpt lat="24.276314" lon="121.137355"><ele>1509</ele></trkpt>
+<trkpt lat="24.276124" lon="121.138114"><ele>1538</ele></trkpt>
+<trkpt lat="24.275945" lon="121.138878"><ele>1566</ele></trkpt>
+<trkpt lat="24.275766" lon="121.139643"><ele>1608</ele></trkpt>
+<trkpt lat="24.275545" lon="121.140393"><ele>1653</ele></trkpt>
+<trkpt lat="24.275151" lon="121.141000"><ele>1713</ele></trkpt>
+<trkpt lat="24.274989" lon="121.141730"><ele>1766</ele></trkpt>
+<trkpt lat="24.274670" lon="121.142419"><ele>1823</ele></trkpt>
+<trkpt lat="24.274494" lon="121.143170"><ele>1878</ele></trkpt>
+<trkpt lat="24.274210" lon="121.143850"><ele>1921</ele></trkpt>
+<trkpt lat="24.273822" lon="121.144356"><ele>1934</ele></trkpt>
+<trkpt lat="24.273890" lon="121.145019"><ele>1990</ele></trkpt>
+<trkpt lat="24.273715" lon="121.145765"><ele>2027</ele></trkpt>
+<trkpt lat="24.273833" lon="121.146425"><ele>2065</ele></trkpt>
+<trkpt lat="24.273790" lon="121.147174"><ele>2121</ele></trkpt>
+<trkpt lat="24.273584" lon="121.147855"><ele>2173</ele></trkpt>
+<trkpt lat="24.273000" lon="121.148256"><ele>2230</ele></trkpt>
+<trkpt lat="24.272624" lon="121.148744"><ele>2267</ele></trkpt>
+<trkpt lat="24.272292" lon="121.149403"><ele>2323</ele></trkpt>
+<trkpt lat="24.272631" lon="121.150043"><ele>2347</ele></trkpt>
+<trkpt lat="24.272433" lon="121.150759"><ele>2419</ele></trkpt>
+<trkpt lat="24.272368" lon="121.151446"><ele>2470</ele></trkpt>
+<trkpt lat="24.272313" lon="121.152166"><ele>2541</ele></trkpt>
+<trkpt lat="24.272026" lon="121.152806"><ele>2594</ele></trkpt>
+<trkpt lat="24.271958" lon="121.153465"><ele>2610</ele></trkpt>
+<trkpt lat="24.272357" lon="121.153639"><ele>2609</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

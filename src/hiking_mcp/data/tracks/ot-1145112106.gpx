@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南華橋登山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1145112106"><text>OpenStreetMap way 1145112106</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.751474" lon="121.137130"><name>登山口（低端）</name></wpt>
+<trk><name>南華橋登山徑</name>
+<trkseg>
+<trkpt lat="24.751474" lon="121.137130"><ele>286</ele></trkpt>
+<trkpt lat="24.752133" lon="121.136866"><ele>311</ele></trkpt>
+<trkpt lat="24.752274" lon="121.136591"><ele>319</ele></trkpt>
+<trkpt lat="24.752914" lon="121.136276"><ele>340</ele></trkpt>
+<trkpt lat="24.753134" lon="121.136132"><ele>349</ele></trkpt>
+<trkpt lat="24.752879" lon="121.135818"><ele>350</ele></trkpt>
+<trkpt lat="24.753170" lon="121.135635"><ele>358</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>挑柴古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/311708692"><text>OpenStreetMap way 311708692</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.386671" lon="120.783220"><name>登山口（低端）</name></wpt>
+<trk><name>挑柴古道</name>
+<trkseg>
+<trkpt lat="24.386523" lon="120.786115"><ele>450</ele></trkpt>
+<trkpt lat="24.385930" lon="120.785981"><ele>464</ele></trkpt>
+<trkpt lat="24.385557" lon="120.785322"><ele>474</ele></trkpt>
+<trkpt lat="24.384972" lon="120.785007"><ele>476</ele></trkpt>
+<trkpt lat="24.384664" lon="120.784352"><ele>456</ele></trkpt>
+<trkpt lat="24.384309" lon="120.783925"><ele>442</ele></trkpt>
+<trkpt lat="24.384739" lon="120.783876"><ele>447</ele></trkpt>
+<trkpt lat="24.385352" lon="120.783641"><ele>439</ele></trkpt>
+<trkpt lat="24.385997" lon="120.783833"><ele>424</ele></trkpt>
+<trkpt lat="24.386503" lon="120.783423"><ele>414</ele></trkpt>
+<trkpt lat="24.386671" lon="120.783220"><ele>407</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

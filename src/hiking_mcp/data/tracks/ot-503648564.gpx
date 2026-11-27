@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水社主峰~大尖山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/503648564"><text>OpenStreetMap way 503648564</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.840064" lon="120.992959"><name>登山口（低端）</name></wpt>
+<trk><name>水社主峰~大尖山步道</name>
+<trkseg>
+<trkpt lat="23.840064" lon="120.992959"><ele>1855</ele></trkpt>
+<trkpt lat="23.839574" lon="120.992654"><ele>1863</ele></trkpt>
+<trkpt lat="23.839173" lon="120.992064"><ele>1832</ele></trkpt>
+<trkpt lat="23.839377" lon="120.991475"><ele>1804</ele></trkpt>
+<trkpt lat="23.839202" lon="120.990945"><ele>1748</ele></trkpt>
+<trkpt lat="23.839030" lon="120.990313"><ele>1715</ele></trkpt>
+<trkpt lat="23.838910" lon="120.989545"><ele>1690</ele></trkpt>
+<trkpt lat="23.838843" lon="120.988771"><ele>1695</ele></trkpt>
+<trkpt lat="23.838858" lon="120.988002"><ele>1730</ele></trkpt>
+<trkpt lat="23.839065" lon="120.987274"><ele>1758</ele></trkpt>
+<trkpt lat="23.838984" lon="120.986520"><ele>1782</ele></trkpt>
+<trkpt lat="23.839023" lon="120.985798"><ele>1804</ele></trkpt>
+<trkpt lat="23.838962" lon="120.985130"><ele>1821</ele></trkpt>
+<trkpt lat="23.838992" lon="120.984353"><ele>1845</ele></trkpt>
+<trkpt lat="23.839307" lon="120.983677"><ele>1874</ele></trkpt>
+<trkpt lat="23.839522" lon="120.982978"><ele>1879</ele></trkpt>
+<trkpt lat="23.839043" lon="120.982394"><ele>1860</ele></trkpt>
+<trkpt lat="23.838554" lon="120.981857"><ele>1858</ele></trkpt>
+<trkpt lat="23.838190" lon="120.981284"><ele>1879</ele></trkpt>
+<trkpt lat="23.838088" lon="120.980519"><ele>1923</ele></trkpt>
+<trkpt lat="23.838058" lon="120.979776"><ele>1960</ele></trkpt>
+<trkpt lat="23.838156" lon="120.979016"><ele>1989</ele></trkpt>
+<trkpt lat="23.838119" lon="120.978247"><ele>2013</ele></trkpt>
+<trkpt lat="23.838006" lon="120.977493"><ele>2031</ele></trkpt>
+<trkpt lat="23.837942" lon="120.976749"><ele>2044</ele></trkpt>
+<trkpt lat="23.837924" lon="120.976014"><ele>2055</ele></trkpt>
+<trkpt lat="23.838225" lon="120.975538"><ele>2054</ele></trkpt>
+<trkpt lat="23.838505" lon="120.974843"><ele>2064</ele></trkpt>
+<trkpt lat="23.838653" lon="120.974102"><ele>2081</ele></trkpt>
+<trkpt lat="23.838799" lon="120.973334"><ele>2094</ele></trkpt>
+<trkpt lat="23.839072" lon="120.972635"><ele>2110</ele></trkpt>
+<trkpt lat="23.839295" lon="120.972088"><ele>2118</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

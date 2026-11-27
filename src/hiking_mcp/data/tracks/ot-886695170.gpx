@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>清水山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/886695170"><text>OpenStreetMap way 886695170</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.630522" lon="120.965003"><name>登山口（低端）</name></wpt>
+<trk><name>清水山登山路線</name>
+<trkseg>
+<trkpt lat="23.630522" lon="120.965003"><ele>2833</ele></trkpt>
+<trkpt lat="23.630988" lon="120.965457"><ele>2853</ele></trkpt>
+<trkpt lat="23.631279" lon="120.966068"><ele>2887</ele></trkpt>
+<trkpt lat="23.631751" lon="120.966619"><ele>2911</ele></trkpt>
+<trkpt lat="23.632004" lon="120.967351"><ele>2927</ele></trkpt>
+<trkpt lat="23.632230" lon="120.968057"><ele>2947</ele></trkpt>
+<trkpt lat="23.632935" lon="120.968165"><ele>2959</ele></trkpt>
+<trkpt lat="23.633653" lon="120.968205"><ele>2977</ele></trkpt>
+<trkpt lat="23.634342" lon="120.968110"><ele>2970</ele></trkpt>
+<trkpt lat="23.635025" lon="120.968008"><ele>2967</ele></trkpt>
+<trkpt lat="23.635730" lon="120.967896"><ele>2958</ele></trkpt>
+<trkpt lat="23.636441" lon="120.967958"><ele>2975</ele></trkpt>
+<trkpt lat="23.637141" lon="120.967830"><ele>2987</ele></trkpt>
+<trkpt lat="23.637757" lon="120.967474"><ele>3009</ele></trkpt>
+<trkpt lat="23.638410" lon="120.967154"><ele>3017</ele></trkpt>
+<trkpt lat="23.639118" lon="120.967071"><ele>3021</ele></trkpt>
+<trkpt lat="23.639806" lon="120.967265"><ele>3025</ele></trkpt>
+<trkpt lat="23.640462" lon="120.967001"><ele>3014</ele></trkpt>
+<trkpt lat="23.641140" lon="120.966818"><ele>3019</ele></trkpt>
+<trkpt lat="23.641740" lon="120.966408"><ele>3019</ele></trkpt>
+<trkpt lat="23.642414" lon="120.966141"><ele>3034</ele></trkpt>
+<trkpt lat="23.643024" lon="120.965748"><ele>3029</ele></trkpt>
+<trkpt lat="23.643411" lon="120.965094"><ele>3018</ele></trkpt>
+<trkpt lat="23.643894" lon="120.964517"><ele>3012</ele></trkpt>
+<trkpt lat="23.644533" lon="120.964294"><ele>3017</ele></trkpt>
+<trkpt lat="23.645241" lon="120.964368"><ele>3029</ele></trkpt>
+<trkpt lat="23.645907" lon="120.964173"><ele>3046</ele></trkpt>
+<trkpt lat="23.646566" lon="120.963926"><ele>3051</ele></trkpt>
+<trkpt lat="23.646643" lon="120.963922"><ele>3050</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

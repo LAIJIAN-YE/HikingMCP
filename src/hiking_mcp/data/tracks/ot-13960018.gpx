@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>牛路崎步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13960018"><text>OpenStreetMap relation 13960018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.895679" lon="121.157706"><name>登山口（低端）</name></wpt>
+<trk><name>牛路崎步道</name>
+<trkseg>
+<trkpt lat="24.895679" lon="121.157706"><ele>255</ele></trkpt>
+<trkpt lat="24.896182" lon="121.157706"><ele>264</ele></trkpt>
+<trkpt lat="24.896836" lon="121.157554"><ele>268</ele></trkpt>
+<trkpt lat="24.897546" lon="121.157508"><ele>276</ele></trkpt>
+<trkpt lat="24.898094" lon="121.157721"><ele>283</ele></trkpt>
+<trkpt lat="24.898188" lon="121.157943"><ele>283</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

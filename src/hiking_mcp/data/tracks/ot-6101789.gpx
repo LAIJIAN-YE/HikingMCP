@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>屈尺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/6101789"><text>OpenStreetMap relation 6101789</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.936383" lon="121.543577"><name>登山口（低端）</name></wpt>
+<trk><name>屈尺古道</name>
+<trkseg>
+<trkpt lat="24.936383" lon="121.543577"><ele>48</ele></trkpt>
+<trkpt lat="24.937045" lon="121.543485"><ele>44</ele></trkpt>
+<trkpt lat="24.937708" lon="121.543204"><ele>42</ele></trkpt>
+<trkpt lat="24.938263" lon="121.542962"><ele>35</ele></trkpt>
+<trkpt lat="24.937650" lon="121.543137"><ele>40</ele></trkpt>
+<trkpt lat="24.936958" lon="121.543357"><ele>43</ele></trkpt>
+<trkpt lat="24.936271" lon="121.543567"><ele>51</ele></trkpt>
+<trkpt lat="24.935607" lon="121.543699"><ele>64</ele></trkpt>
+<trkpt lat="24.934944" lon="121.543917"><ele>67</ele></trkpt>
+<trkpt lat="24.934242" lon="121.544089"><ele>69</ele></trkpt>
+<trkpt lat="24.933579" lon="121.544092"><ele>75</ele></trkpt>
+<trkpt lat="24.932885" lon="121.544127"><ele>86</ele></trkpt>
+<trkpt lat="24.932334" lon="121.544126"><ele>96</ele></trkpt>
+<trkpt lat="24.931656" lon="121.543927"><ele>112</ele></trkpt>
+<trkpt lat="24.930951" lon="121.543818"><ele>129</ele></trkpt>
+<trkpt lat="24.930241" lon="121.543750"><ele>150</ele></trkpt>
+<trkpt lat="24.929752" lon="121.543512"><ele>150</ele></trkpt>
+<trkpt lat="24.929322" lon="121.543845"><ele>141</ele></trkpt>
+<trkpt lat="24.928850" lon="121.544279"><ele>124</ele></trkpt>
+<trkpt lat="24.928325" lon="121.544802"><ele>109</ele></trkpt>
+<trkpt lat="24.928151" lon="121.545108"><ele>100</ele></trkpt>
+<trkpt lat="24.928033" lon="121.545865"><ele>89</ele></trkpt>
+<trkpt lat="24.927503" lon="121.546367"><ele>76</ele></trkpt>
+<trkpt lat="24.926859" lon="121.546261"><ele>63</ele></trkpt>
+<trkpt lat="24.926821" lon="121.546239"><ele>62</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

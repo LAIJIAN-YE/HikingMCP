@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>笠頂山區的山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/571561913"><text>OpenStreetMap way 571561913</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.660762" lon="120.643631"><name>登山口（低端）</name></wpt>
+<trk><name>笠頂山區的山徑</name>
+<trkseg>
+<trkpt lat="22.660762" lon="120.643631"><ele>534</ele></trkpt>
+<trkpt lat="22.660304" lon="120.644186"><ele>556</ele></trkpt>
+<trkpt lat="22.659692" lon="120.644555"><ele>563</ele></trkpt>
+<trkpt lat="22.659476" lon="120.645253"><ele>573</ele></trkpt>
+<trkpt lat="22.659536" lon="120.646028"><ele>585</ele></trkpt>
+<trkpt lat="22.659579" lon="120.646677"><ele>598</ele></trkpt>
+<trkpt lat="22.659982" lon="120.647198"><ele>597</ele></trkpt>
+<trkpt lat="22.659689" lon="120.647623"><ele>608</ele></trkpt>
+<trkpt lat="22.659892" lon="120.648298"><ele>631</ele></trkpt>
+<trkpt lat="22.659951" lon="120.649048"><ele>677</ele></trkpt>
+<trkpt lat="22.660478" lon="120.649553"><ele>704</ele></trkpt>
+<trkpt lat="22.660857" lon="120.650211"><ele>726</ele></trkpt>
+<trkpt lat="22.661040" lon="120.650909"><ele>745</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

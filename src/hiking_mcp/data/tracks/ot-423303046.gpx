@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三生步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/423303046"><text>OpenStreetMap way 423303046</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.265717" lon="121.513074"><name>登山口（低端）</name></wpt>
+<trk><name>三生步道</name>
+<trkseg>
+<trkpt lat="25.265717" lon="121.513074"><ele>41</ele></trkpt>
+<trkpt lat="25.265155" lon="121.513563"><ele>44</ele></trkpt>
+<trkpt lat="25.264623" lon="121.514057"><ele>45</ele></trkpt>
+<trkpt lat="25.264496" lon="121.514816"><ele>50</ele></trkpt>
+<trkpt lat="25.264288" lon="121.515566"><ele>53</ele></trkpt>
+<trkpt lat="25.263756" lon="121.516019"><ele>53</ele></trkpt>
+<trkpt lat="25.263057" lon="121.516195"><ele>55</ele></trkpt>
+<trkpt lat="25.262498" lon="121.516688"><ele>57</ele></trkpt>
+<trkpt lat="25.261838" lon="121.516996"><ele>61</ele></trkpt>
+<trkpt lat="25.261421" lon="121.517633"><ele>63</ele></trkpt>
+<trkpt lat="25.260904" lon="121.518186"><ele>65</ele></trkpt>
+<trkpt lat="25.260437" lon="121.518790"><ele>71</ele></trkpt>
+<trkpt lat="25.259955" lon="121.519375"><ele>73</ele></trkpt>
+<trkpt lat="25.259356" lon="121.519777"><ele>81</ele></trkpt>
+<trkpt lat="25.259196" lon="121.520540"><ele>79</ele></trkpt>
+<trkpt lat="25.258960" lon="121.521234"><ele>81</ele></trkpt>
+<trkpt lat="25.258611" lon="121.521815"><ele>86</ele></trkpt>
+<trkpt lat="25.258748" lon="121.521353"><ele>83</ele></trkpt>
+<trkpt lat="25.259033" lon="121.520622"><ele>79</ele></trkpt>
+<trkpt lat="25.259243" lon="121.520086"><ele>79</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.268384" lon="121.510415"><ele>32</ele></trkpt>
+<trkpt lat="25.267777" lon="121.510821"><ele>32</ele></trkpt>
+<trkpt lat="25.267667" lon="121.511574"><ele>34</ele></trkpt>
+<trkpt lat="25.267172" lon="121.512028"><ele>37</ele></trkpt>
+<trkpt lat="25.266505" lon="121.512308"><ele>40</ele></trkpt>
+<trkpt lat="25.266077" lon="121.512924"><ele>40</ele></trkpt>
+<trkpt lat="25.265717" lon="121.513074"><ele>41</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

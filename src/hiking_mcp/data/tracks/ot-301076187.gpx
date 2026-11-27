@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鯉魚潭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/301076187"><text>OpenStreetMap way 301076187</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.961290" lon="120.997787"><name>登山口（低端）</name></wpt>
+<trk><name>鯉魚潭步道</name>
+<trkseg>
+<trkpt lat="23.961290" lon="120.997787"><ele>533</ele></trkpt>
+<trkpt lat="23.961587" lon="120.997115"><ele>549</ele></trkpt>
+<trkpt lat="23.961556" lon="120.996999"><ele>556</ele></trkpt>
+<trkpt lat="23.961716" lon="120.996763"><ele>564</ele></trkpt>
+<trkpt lat="23.961498" lon="120.996749"><ele>569</ele></trkpt>
+<trkpt lat="23.961224" lon="120.996449"><ele>575</ele></trkpt>
+<trkpt lat="23.961496" lon="120.996260"><ele>587</ele></trkpt>
+<trkpt lat="23.961755" lon="120.995533"><ele>606</ele></trkpt>
+<trkpt lat="23.961721" lon="120.994835"><ele>612</ele></trkpt>
+<trkpt lat="23.962210" lon="120.995028"><ele>622</ele></trkpt>
+<trkpt lat="23.962158" lon="120.994806"><ele>627</ele></trkpt>
+<trkpt lat="23.962170" lon="120.994401"><ele>638</ele></trkpt>
+<trkpt lat="23.962746" lon="120.994423"><ele>648</ele></trkpt>
+<trkpt lat="23.963346" lon="120.994227"><ele>661</ele></trkpt>
+<trkpt lat="23.964001" lon="120.994479"><ele>655</ele></trkpt>
+<trkpt lat="23.963991" lon="120.994265"><ele>663</ele></trkpt>
+<trkpt lat="23.963960" lon="120.993531"><ele>665</ele></trkpt>
+<trkpt lat="23.964244" lon="120.992815"><ele>657</ele></trkpt>
+<trkpt lat="23.963934" lon="120.992157"><ele>672</ele></trkpt>
+<trkpt lat="23.963769" lon="120.991401"><ele>666</ele></trkpt>
+<trkpt lat="23.963490" lon="120.990731"><ele>669</ele></trkpt>
+<trkpt lat="23.963544" lon="120.990178"><ele>676</ele></trkpt>
+<trkpt lat="23.964219" lon="120.990037"><ele>678</ele></trkpt>
+<trkpt lat="23.964240" lon="120.989973"><ele>678</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

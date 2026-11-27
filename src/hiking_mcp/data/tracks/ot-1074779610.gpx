@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>公老坪旱溪源頭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1074779610"><text>OpenStreetMap way 1074779610</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.260643" lon="120.768025"><name>登山口（低端）</name></wpt>
+<trk><name>公老坪旱溪源頭步道</name>
+<trkseg>
+<trkpt lat="24.261980" lon="120.765725"><ele>483</ele></trkpt>
+<trkpt lat="24.261625" lon="120.765324"><ele>475</ele></trkpt>
+<trkpt lat="24.261297" lon="120.764945"><ele>464</ele></trkpt>
+<trkpt lat="24.260785" lon="120.764602"><ele>449</ele></trkpt>
+<trkpt lat="24.260526" lon="120.764895"><ele>442</ele></trkpt>
+<trkpt lat="24.260227" lon="120.764277"><ele>435</ele></trkpt>
+<trkpt lat="24.259781" lon="120.763708"><ele>428</ele></trkpt>
+<trkpt lat="24.260194" lon="120.764345"><ele>436</ele></trkpt>
+<trkpt lat="24.260605" lon="120.764993"><ele>442</ele></trkpt>
+<trkpt lat="24.260869" lon="120.765716"><ele>454</ele></trkpt>
+<trkpt lat="24.261042" lon="120.766478"><ele>465</ele></trkpt>
+<trkpt lat="24.260726" lon="120.767113"><ele>469</ele></trkpt>
+<trkpt lat="24.260643" lon="120.767880"><ele>474</ele></trkpt>
+<trkpt lat="24.260643" lon="120.768025"><ele>475</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

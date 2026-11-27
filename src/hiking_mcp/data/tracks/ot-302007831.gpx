@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>八通關古道社寮線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/302007831"><text>OpenStreetMap way 302007831</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.798940" lon="120.739278"><name>登山口（低端）</name></wpt>
+<trk><name>八通關古道社寮線</name>
+<trkseg>
+<trkpt lat="23.798940" lon="120.739278"><ele>236</ele></trkpt>
+<trkpt lat="23.799197" lon="120.739919"><ele>252</ele></trkpt>
+<trkpt lat="23.799685" lon="120.739877"><ele>278</ele></trkpt>
+<trkpt lat="23.799936" lon="120.739878"><ele>284</ele></trkpt>
+<trkpt lat="23.800013" lon="120.740648"><ele>301</ele></trkpt>
+<trkpt lat="23.799650" lon="120.741275"><ele>303</ele></trkpt>
+<trkpt lat="23.799229" lon="120.741894"><ele>309</ele></trkpt>
+<trkpt lat="23.798945" lon="120.742600"><ele>313</ele></trkpt>
+<trkpt lat="23.798678" lon="120.743294"><ele>307</ele></trkpt>
+<trkpt lat="23.798242" lon="120.743913"><ele>308</ele></trkpt>
+<trkpt lat="23.797933" lon="120.744612"><ele>310</ele></trkpt>
+<trkpt lat="23.797453" lon="120.745109"><ele>332</ele></trkpt>
+<trkpt lat="23.796917" lon="120.745609"><ele>347</ele></trkpt>
+<trkpt lat="23.796416" lon="120.746120"><ele>352</ele></trkpt>
+<trkpt lat="23.795738" lon="120.746320"><ele>363</ele></trkpt>
+<trkpt lat="23.795050" lon="120.746523"><ele>366</ele></trkpt>
+<trkpt lat="23.794382" lon="120.746792"><ele>368</ele></trkpt>
+<trkpt lat="23.793768" lon="120.747138"><ele>388</ele></trkpt>
+<trkpt lat="23.793157" lon="120.747539"><ele>393</ele></trkpt>
+<trkpt lat="23.792639" lon="120.748046"><ele>413</ele></trkpt>
+<trkpt lat="23.792248" lon="120.748592"><ele>421</ele></trkpt>
+<trkpt lat="23.791659" lon="120.748978"><ele>447</ele></trkpt>
+<trkpt lat="23.790970" lon="120.749146"><ele>466</ele></trkpt>
+<trkpt lat="23.790364" lon="120.749481"><ele>478</ele></trkpt>
+<trkpt lat="23.789940" lon="120.749872"><ele>484</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

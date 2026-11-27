@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南沙魯賞螢步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1046553613"><text>OpenStreetMap way 1046553613</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.215434" lon="120.692697"><name>登山口（低端）</name></wpt>
+<trk><name>南沙魯賞螢步道</name>
+<trkseg>
+<trkpt lat="23.215434" lon="120.692697"><ele>550</ele></trkpt>
+<trkpt lat="23.215920" lon="120.693137"><ele>550</ele></trkpt>
+<trkpt lat="23.216123" lon="120.693579"><ele>564</ele></trkpt>
+<trkpt lat="23.215570" lon="120.693180"><ele>562</ele></trkpt>
+<trkpt lat="23.214939" lon="120.692876"><ele>564</ele></trkpt>
+<trkpt lat="23.214461" lon="120.693379"><ele>578</ele></trkpt>
+<trkpt lat="23.213780" lon="120.693184"><ele>599</ele></trkpt>
+<trkpt lat="23.213228" lon="120.692700"><ele>602</ele></trkpt>
+<trkpt lat="23.212680" lon="120.692223"><ele>599</ele></trkpt>
+<trkpt lat="23.211972" lon="120.692126"><ele>624</ele></trkpt>
+<trkpt lat="23.211944" lon="120.692611"><ele>640</ele></trkpt>
+<trkpt lat="23.212145" lon="120.693359"><ele>654</ele></trkpt>
+<trkpt lat="23.212220" lon="120.694074"><ele>658</ele></trkpt>
+<trkpt lat="23.212644" lon="120.694641"><ele>671</ele></trkpt>
+<trkpt lat="23.212833" lon="120.694806"><ele>674</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

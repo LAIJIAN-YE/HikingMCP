@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小關山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/817579800"><text>OpenStreetMap way 817579800</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.156923" lon="120.861539"><name>登山口（低端）</name></wpt>
+<trk><name>小關山登山步道</name>
+<trkseg>
+<trkpt lat="23.156923" lon="120.861539"><ele>2456</ele></trkpt>
+<trkpt lat="23.156528" lon="120.862133"><ele>2520</ele></trkpt>
+<trkpt lat="23.156596" lon="120.862759"><ele>2534</ele></trkpt>
+<trkpt lat="23.156145" lon="120.862958"><ele>2574</ele></trkpt>
+<trkpt lat="23.155435" lon="120.862883"><ele>2625</ele></trkpt>
+<trkpt lat="23.154856" lon="120.863288"><ele>2667</ele></trkpt>
+<trkpt lat="23.154448" lon="120.863876"><ele>2700</ele></trkpt>
+<trkpt lat="23.153950" lon="120.864436"><ele>2710</ele></trkpt>
+<trkpt lat="23.153384" lon="120.864911"><ele>2727</ele></trkpt>
+<trkpt lat="23.152945" lon="120.865517"><ele>2753</ele></trkpt>
+<trkpt lat="23.152584" lon="120.866158"><ele>2795</ele></trkpt>
+<trkpt lat="23.152551" lon="120.866928"><ele>2855</ele></trkpt>
+<trkpt lat="23.152237" lon="120.867515"><ele>2884</ele></trkpt>
+<trkpt lat="23.152517" lon="120.868230"><ele>2911</ele></trkpt>
+<trkpt lat="23.152521" lon="120.868976"><ele>2926</ele></trkpt>
+<trkpt lat="23.152314" lon="120.869685"><ele>2951</ele></trkpt>
+<trkpt lat="23.152386" lon="120.870385"><ele>2967</ele></trkpt>
+<trkpt lat="23.152368" lon="120.871158"><ele>2984</ele></trkpt>
+<trkpt lat="23.152533" lon="120.871853"><ele>3006</ele></trkpt>
+<trkpt lat="23.152645" lon="120.872618"><ele>3040</ele></trkpt>
+<trkpt lat="23.152576" lon="120.873330"><ele>3074</ele></trkpt>
+<trkpt lat="23.152626" lon="120.874058"><ele>3127</ele></trkpt>
+<trkpt lat="23.152504" lon="120.874820"><ele>3172</ele></trkpt>
+<trkpt lat="23.152058" lon="120.875353"><ele>3205</ele></trkpt>
+<trkpt lat="23.151666" lon="120.875987"><ele>3228</ele></trkpt>
+<trkpt lat="23.151602" lon="120.876135"><ele>3229</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

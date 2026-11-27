@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>山尾山山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/452901322"><text>OpenStreetMap way 452901322</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.786512" lon="120.773110"><name>登山口（低端）</name></wpt>
+<trk><name>山尾山山徑</name>
+<trkseg>
+<trkpt lat="23.786512" lon="120.773110"><ele>301</ele></trkpt>
+<trkpt lat="23.787055" lon="120.772684"><ele>317</ele></trkpt>
+<trkpt lat="23.787485" lon="120.772074"><ele>329</ele></trkpt>
+<trkpt lat="23.787914" lon="120.771919"><ele>347</ele></trkpt>
+<trkpt lat="23.788095" lon="120.771554"><ele>364</ele></trkpt>
+<trkpt lat="23.788259" lon="120.770832"><ele>381</ele></trkpt>
+<trkpt lat="23.788118" lon="120.770076"><ele>394</ele></trkpt>
+<trkpt lat="23.788255" lon="120.769661"><ele>401</ele></trkpt>
+<trkpt lat="23.788942" lon="120.769874"><ele>410</ele></trkpt>
+<trkpt lat="23.789046" lon="120.769950"><ele>414</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

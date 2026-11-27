@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鎮西堡巨木群步道B區</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/20734437"><text>OpenStreetMap relation 20734437</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.544037" lon="121.290943"><name>登山口（低端）</name></wpt>
+<trk><name>鎮西堡巨木群步道B區</name>
+<trkseg>
+<trkpt lat="24.544037" lon="121.290943"><ele>1823</ele></trkpt>
+<trkpt lat="24.543541" lon="121.290476"><ele>1844</ele></trkpt>
+<trkpt lat="24.543306" lon="121.291209"><ele>1835</ele></trkpt>
+<trkpt lat="24.542736" lon="121.291642"><ele>1848</ele></trkpt>
+<trkpt lat="24.542041" lon="121.291654"><ele>1856</ele></trkpt>
+<trkpt lat="24.541365" lon="121.291651"><ele>1867</ele></trkpt>
+<trkpt lat="24.540737" lon="121.291875"><ele>1884</ele></trkpt>
+<trkpt lat="24.540059" lon="121.291992"><ele>1901</ele></trkpt>
+<trkpt lat="24.540219" lon="121.292746"><ele>1876</ele></trkpt>
+<trkpt lat="24.540332" lon="121.293522"><ele>1881</ele></trkpt>
+<trkpt lat="24.539788" lon="121.293987"><ele>1894</ele></trkpt>
+<trkpt lat="24.539380" lon="121.294154"><ele>1906</ele></trkpt>
+<trkpt lat="24.539489" lon="121.294829"><ele>1902</ele></trkpt>
+<trkpt lat="24.540081" lon="121.294573"><ele>1887</ele></trkpt>
+<trkpt lat="24.540483" lon="121.294955"><ele>1875</ele></trkpt>
+<trkpt lat="24.541010" lon="121.295401"><ele>1859</ele></trkpt>
+<trkpt lat="24.540697" lon="121.295857"><ele>1867</ele></trkpt>
+<trkpt lat="24.540410" lon="121.296486"><ele>1878</ele></trkpt>
+<trkpt lat="24.540428" lon="121.296922"><ele>1883</ele></trkpt>
+<trkpt lat="24.541051" lon="121.296861"><ele>1857</ele></trkpt>
+<trkpt lat="24.541325" lon="121.297447"><ele>1864</ele></trkpt>
+<trkpt lat="24.541408" lon="121.297722"><ele>1864</ele></trkpt>
+<trkpt lat="24.540926" lon="121.297988"><ele>1884</ele></trkpt>
+<trkpt lat="24.540325" lon="121.297761"><ele>1894</ele></trkpt>
+<trkpt lat="24.539866" lon="121.297734"><ele>1911</ele></trkpt>
+<trkpt lat="24.539283" lon="121.297567"><ele>1945</ele></trkpt>
+<trkpt lat="24.538749" lon="121.297720"><ele>1981</ele></trkpt>
+<trkpt lat="24.538245" lon="121.297327"><ele>1995</ele></trkpt>
+<trkpt lat="24.538603" lon="121.296846"><ele>1978</ele></trkpt>
+<trkpt lat="24.539178" lon="121.296491"><ele>1957</ele></trkpt>
+<trkpt lat="24.539493" lon="121.296391"><ele>1932</ele></trkpt>
+<trkpt lat="24.539472" lon="121.295747"><ele>1943</ele></trkpt>
+<trkpt lat="24.538837" lon="121.295397"><ele>1953</ele></trkpt>
+<trkpt lat="24.538654" lon="121.294874"><ele>1932</ele></trkpt>
+<trkpt lat="24.538927" lon="121.294300"><ele>1920</ele></trkpt>
+<trkpt lat="24.539356" lon="121.294123"><ele>1907</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>戀戀復興礦走讀</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16112447"><text>OpenStreetMap relation 16112447</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.083332" lon="121.826398"><name>登山口（低端）</name></wpt>
+<trk><name>戀戀復興礦走讀</name>
+<trkseg>
+<trkpt lat="25.083332" lon="121.826398"><ele>118</ele></trkpt>
+<trkpt lat="25.082913" lon="121.826957"><ele>132</ele></trkpt>
+<trkpt lat="25.082333" lon="121.827312"><ele>149</ele></trkpt>
+<trkpt lat="25.081702" lon="121.827011"><ele>139</ele></trkpt>
+<trkpt lat="25.081805" lon="121.826695"><ele>141</ele></trkpt>
+<trkpt lat="25.081560" lon="121.826483"><ele>134</ele></trkpt>
+<trkpt lat="25.081084" lon="121.826709"><ele>133</ele></trkpt>
+<trkpt lat="25.081194" lon="121.825957"><ele>120</ele></trkpt>
+<trkpt lat="25.081826" lon="121.825601"><ele>117</ele></trkpt>
+<trkpt lat="25.082532" lon="121.825578"><ele>112</ele></trkpt>
+<trkpt lat="25.082622" lon="121.825708"><ele>116</ele></trkpt>
+<trkpt lat="25.081903" lon="121.825739"><ele>123</ele></trkpt>
+<trkpt lat="25.081184" lon="121.825769"><ele>117</ele></trkpt>
+<trkpt lat="25.080517" lon="121.825493"><ele>135</ele></trkpt>
+<trkpt lat="25.080601" lon="121.825213"><ele>119</ele></trkpt>
+<trkpt lat="25.080239" lon="121.825297"><ele>121</ele></trkpt>
+<trkpt lat="25.079662" lon="121.825718"><ele>133</ele></trkpt>
+<trkpt lat="25.078954" lon="121.825849"><ele>119</ele></trkpt>
+<trkpt lat="25.078253" lon="121.825831"><ele>117</ele></trkpt>
+<trkpt lat="25.077540" lon="121.825920"><ele>147</ele></trkpt>
+<trkpt lat="25.077129" lon="121.826441"><ele>169</ele></trkpt>
+<trkpt lat="25.077224" lon="121.827225"><ele>187</ele></trkpt>
+<trkpt lat="25.076937" lon="121.827883"><ele>194</ele></trkpt>
+<trkpt lat="25.076568" lon="121.828524"><ele>203</ele></trkpt>
+<trkpt lat="25.076466" lon="121.829007"><ele>213</ele></trkpt>
+<trkpt lat="25.076845" lon="121.829338"><ele>232</ele></trkpt>
+<trkpt lat="25.076554" lon="121.830059"><ele>252</ele></trkpt>
+<trkpt lat="25.077082" lon="121.829864"><ele>258</ele></trkpt>
+<trkpt lat="25.077052" lon="121.830529"><ele>272</ele></trkpt>
+<trkpt lat="25.077578" lon="121.830398"><ele>271</ele></trkpt>
+<trkpt lat="25.077039" lon="121.830856"><ele>282</ele></trkpt>
+<trkpt lat="25.077032" lon="121.831262"><ele>289</ele></trkpt>
+<trkpt lat="25.076402" lon="121.831562"><ele>312</ele></trkpt>
+<trkpt lat="25.075982" lon="121.831716"><ele>336</ele></trkpt>
+<trkpt lat="25.075633" lon="121.831813"><ele>347</ele></trkpt>
+<trkpt lat="25.075101" lon="121.832055"><ele>356</ele></trkpt>
+<trkpt lat="25.075100" lon="121.832211"><ele>361</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.078807" lon="121.825874"><ele>119</ele></trkpt>
+<trkpt lat="25.079365" lon="121.825953"><ele>136</ele></trkpt>
+<trkpt lat="25.079360" lon="121.825879"><ele>131</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.077112" lon="121.827916"><ele>198</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

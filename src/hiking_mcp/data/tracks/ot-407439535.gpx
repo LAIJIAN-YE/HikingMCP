@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>羅山瀑布頂端登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/407439535"><text>OpenStreetMap way 407439535</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.182606" lon="121.292254"><name>登山口（低端）</name></wpt>
+<trk><name>羅山瀑布頂端登山步道</name>
+<trkseg>
+<trkpt lat="23.182606" lon="121.292254"><ele>397</ele></trkpt>
+<trkpt lat="23.182227" lon="121.292343"><ele>416</ele></trkpt>
+<trkpt lat="23.181697" lon="121.292236"><ele>434</ele></trkpt>
+<trkpt lat="23.181278" lon="121.292508"><ele>460</ele></trkpt>
+<trkpt lat="23.181362" lon="121.292807"><ele>470</ele></trkpt>
+<trkpt lat="23.180685" lon="121.292831"><ele>510</ele></trkpt>
+<trkpt lat="23.180904" lon="121.293371"><ele>529</ele></trkpt>
+<trkpt lat="23.180200" lon="121.293364"><ele>558</ele></trkpt>
+<trkpt lat="23.179758" lon="121.293919"><ele>563</ele></trkpt>
+<trkpt lat="23.179566" lon="121.294623"><ele>563</ele></trkpt>
+<trkpt lat="23.179536" lon="121.295308"><ele>572</ele></trkpt>
+<trkpt lat="23.180229" lon="121.295486"><ele>585</ele></trkpt>
+<trkpt lat="23.180338" lon="121.296120"><ele>581</ele></trkpt>
+<trkpt lat="23.180526" lon="121.296831"><ele>578</ele></trkpt>
+<trkpt lat="23.180707" lon="121.297515"><ele>576</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

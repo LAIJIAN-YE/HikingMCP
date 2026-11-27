@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>杉林棧道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13550808"><text>OpenStreetMap relation 13550808</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.499341" lon="120.695182"><name>登山口（低端）</name></wpt>
+<trk><name>杉林棧道</name>
+<trkseg>
+<trkpt lat="23.499341" lon="120.695182"><ele>1325</ele></trkpt>
+<trkpt lat="23.499949" lon="120.694930"><ele>1335</ele></trkpt>
+<trkpt lat="23.500660" lon="120.695006"><ele>1337</ele></trkpt>
+<trkpt lat="23.501219" lon="120.694541"><ele>1357</ele></trkpt>
+<trkpt lat="23.501494" lon="120.693849"><ele>1374</ele></trkpt>
+<trkpt lat="23.501677" lon="120.693148"><ele>1396</ele></trkpt>
+<trkpt lat="23.502174" lon="120.693210"><ele>1391</ele></trkpt>
+<trkpt lat="23.502647" lon="120.693780"><ele>1383</ele></trkpt>
+<trkpt lat="23.503142" lon="120.693432"><ele>1395</ele></trkpt>
+<trkpt lat="23.503656" lon="120.693091"><ele>1417</ele></trkpt>
+<trkpt lat="23.503672" lon="120.693099"><ele>1417</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

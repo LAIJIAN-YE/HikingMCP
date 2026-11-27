@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大西山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/589721582"><text>OpenStreetMap way 589721582</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.348108" lon="120.870112"><name>登山口（低端）</name></wpt>
+<trk><name>大西山登山路徑</name>
+<trkseg>
+<trkpt lat="22.348108" lon="120.870112"><ele>243</ele></trkpt>
+<trkpt lat="22.348568" lon="120.869522"><ele>252</ele></trkpt>
+<trkpt lat="22.348890" lon="120.868896"><ele>265</ele></trkpt>
+<trkpt lat="22.349148" lon="120.868188"><ele>287</ele></trkpt>
+<trkpt lat="22.348614" lon="120.868040"><ele>299</ele></trkpt>
+<trkpt lat="22.348410" lon="120.867407"><ele>316</ele></trkpt>
+<trkpt lat="22.348121" lon="120.866850"><ele>324</ele></trkpt>
+<trkpt lat="22.348444" lon="120.866403"><ele>340</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

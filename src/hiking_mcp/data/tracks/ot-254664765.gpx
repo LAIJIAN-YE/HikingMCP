@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/254664765"><text>OpenStreetMap way 254664765</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.652173" lon="121.472516"><name>登山口（低端）</name></wpt>
+<trk><name>森林步道</name>
+<trkseg>
+<trkpt lat="24.654464" lon="121.472241"><ele>1215</ele></trkpt>
+<trkpt lat="24.654427" lon="121.472594"><ele>1234</ele></trkpt>
+<trkpt lat="24.653753" lon="121.472849"><ele>1236</ele></trkpt>
+<trkpt lat="24.653043" lon="121.472763"><ele>1214</ele></trkpt>
+<trkpt lat="24.652351" lon="121.472549"><ele>1205</ele></trkpt>
+<trkpt lat="24.652173" lon="121.472516"><ele>1201</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>狗殷勤古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7417056"><text>OpenStreetMap relation 7417056</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.114157" lon="121.554086"><name>登山口（低端）</name></wpt>
+<trk><name>狗殷勤古道</name>
+<trkseg>
+<trkpt lat="25.114157" lon="121.554086"><ele>247</ele></trkpt>
+<trkpt lat="25.114665" lon="121.554645"><ele>245</ele></trkpt>
+<trkpt lat="25.115316" lon="121.554959"><ele>249</ele></trkpt>
+<trkpt lat="25.115944" lon="121.555318"><ele>256</ele></trkpt>
+<trkpt lat="25.116569" lon="121.555682"><ele>259</ele></trkpt>
+<trkpt lat="25.117206" lon="121.556033"><ele>259</ele></trkpt>
+<trkpt lat="25.117825" lon="121.556412"><ele>268</ele></trkpt>
+<trkpt lat="25.117635" lon="121.556871"><ele>266</ele></trkpt>
+<trkpt lat="25.117003" lon="121.557226"><ele>265</ele></trkpt>
+<trkpt lat="25.116332" lon="121.557335"><ele>273</ele></trkpt>
+<trkpt lat="25.115827" lon="121.557623"><ele>275</ele></trkpt>
+<trkpt lat="25.115611" lon="121.558364"><ele>279</ele></trkpt>
+<trkpt lat="25.115524" lon="121.559103"><ele>281</ele></trkpt>
+<trkpt lat="25.115478" lon="121.559813"><ele>287</ele></trkpt>
+<trkpt lat="25.115626" lon="121.560528"><ele>293</ele></trkpt>
+<trkpt lat="25.115918" lon="121.561242"><ele>287</ele></trkpt>
+<trkpt lat="25.116287" lon="121.561917"><ele>288</ele></trkpt>
+<trkpt lat="25.116696" lon="121.562562"><ele>286</ele></trkpt>
+<trkpt lat="25.117252" lon="121.563057"><ele>284</ele></trkpt>
+<trkpt lat="25.117869" lon="121.563409"><ele>284</ele></trkpt>
+<trkpt lat="25.118275" lon="121.563694"><ele>295</ele></trkpt>
+<trkpt lat="25.118622" lon="121.564369"><ele>288</ele></trkpt>
+<trkpt lat="25.119149" lon="121.564806"><ele>296</ele></trkpt>
+<trkpt lat="25.119728" lon="121.564858"><ele>312</ele></trkpt>
+<trkpt lat="25.120342" lon="121.565200"><ele>292</ele></trkpt>
+<trkpt lat="25.120977" lon="121.565557"><ele>301</ele></trkpt>
+<trkpt lat="25.121533" lon="121.565980"><ele>304</ele></trkpt>
+<trkpt lat="25.121965" lon="121.566290"><ele>307</ele></trkpt>
+<trkpt lat="25.122665" lon="121.566308"><ele>300</ele></trkpt>
+<trkpt lat="25.123256" lon="121.566606"><ele>307</ele></trkpt>
+<trkpt lat="25.123965" lon="121.566608"><ele>318</ele></trkpt>
+<trkpt lat="25.124327" lon="121.566894"><ele>305</ele></trkpt>
+<trkpt lat="25.124606" lon="121.567179"><ele>304</ele></trkpt>
+<trkpt lat="25.125295" lon="121.567088"><ele>312</ele></trkpt>
+<trkpt lat="25.125958" lon="121.566821"><ele>315</ele></trkpt>
+<trkpt lat="25.126622" lon="121.566575"><ele>305</ele></trkpt>
+<trkpt lat="25.127329" lon="121.566516"><ele>322</ele></trkpt>
+<trkpt lat="25.127663" lon="121.567082"><ele>320</ele></trkpt>
+<trkpt lat="25.128171" lon="121.567599"><ele>322</ele></trkpt>
+<trkpt lat="25.128861" lon="121.567642"><ele>318</ele></trkpt>
+<trkpt lat="25.129516" lon="121.567850"><ele>322</ele></trkpt>
+<trkpt lat="25.130158" lon="121.567964"><ele>321</ele></trkpt>
+<trkpt lat="25.130399" lon="121.568199"><ele>318</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

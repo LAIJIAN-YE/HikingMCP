@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>祖輪山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/234999287"><text>OpenStreetMap way 234999287</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.215543" lon="121.494297"><name>登山口（低端）</name></wpt>
+<trk><name>祖輪山登山步道</name>
+<trkseg>
+<trkpt lat="24.215543" lon="121.494297"><ele>1123</ele></trkpt>
+<trkpt lat="24.216133" lon="121.494742"><ele>1113</ele></trkpt>
+<trkpt lat="24.216595" lon="121.495347"><ele>1117</ele></trkpt>
+<trkpt lat="24.217056" lon="121.495952"><ele>1126</ele></trkpt>
+<trkpt lat="24.217489" lon="121.496581"><ele>1130</ele></trkpt>
+<trkpt lat="24.217848" lon="121.497196"><ele>1133</ele></trkpt>
+<trkpt lat="24.218531" lon="121.496950"><ele>1150</ele></trkpt>
+<trkpt lat="24.218655" lon="121.497410"><ele>1149</ele></trkpt>
+<trkpt lat="24.219129" lon="121.497238"><ele>1166</ele></trkpt>
+<trkpt lat="24.219418" lon="121.496533"><ele>1179</ele></trkpt>
+<trkpt lat="24.220041" lon="121.496675"><ele>1206</ele></trkpt>
+<trkpt lat="24.220686" lon="121.496891"><ele>1242</ele></trkpt>
+<trkpt lat="24.220774" lon="121.497631"><ele>1266</ele></trkpt>
+<trkpt lat="24.221104" lon="121.498166"><ele>1285</ele></trkpt>
+<trkpt lat="24.220897" lon="121.498877"><ele>1313</ele></trkpt>
+<trkpt lat="24.220827" lon="121.499646"><ele>1331</ele></trkpt>
+<trkpt lat="24.221029" lon="121.500385"><ele>1371</ele></trkpt>
+<trkpt lat="24.221005" lon="121.501160"><ele>1403</ele></trkpt>
+<trkpt lat="24.220940" lon="121.501933"><ele>1430</ele></trkpt>
+<trkpt lat="24.221019" lon="121.502684"><ele>1459</ele></trkpt>
+<trkpt lat="24.221254" lon="121.503429"><ele>1490</ele></trkpt>
+<trkpt lat="24.221300" lon="121.504192"><ele>1509</ele></trkpt>
+<trkpt lat="24.221231" lon="121.504971"><ele>1537</ele></trkpt>
+<trkpt lat="24.221263" lon="121.505759"><ele>1551</ele></trkpt>
+<trkpt lat="24.221256" lon="121.506548"><ele>1564</ele></trkpt>
+<trkpt lat="24.221181" lon="121.507331"><ele>1578</ele></trkpt>
+<trkpt lat="24.220925" lon="121.508064"><ele>1591</ele></trkpt>
+<trkpt lat="24.220903" lon="121.508119"><ele>1591</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

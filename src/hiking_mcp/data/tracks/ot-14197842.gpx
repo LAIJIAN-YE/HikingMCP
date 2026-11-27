@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>柯子林山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14197842"><text>OpenStreetMap relation 14197842</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118840" lon="121.625811"><name>登山口（低端）</name></wpt>
+<trk><name>柯子林山步道</name>
+<trkseg>
+<trkpt lat="25.118840" lon="121.625811"><ele>194</ele></trkpt>
+<trkpt lat="25.119404" lon="121.625335"><ele>231</ele></trkpt>
+<trkpt lat="25.119791" lon="121.624876"><ele>262</ele></trkpt>
+<trkpt lat="25.120375" lon="121.624720"><ele>285</ele></trkpt>
+<trkpt lat="25.120429" lon="121.623974"><ele>309</ele></trkpt>
+<trkpt lat="25.120253" lon="121.623227"><ele>330</ele></trkpt>
+<trkpt lat="25.120052" lon="121.622513"><ele>343</ele></trkpt>
+<trkpt lat="25.119825" lon="121.621806"><ele>364</ele></trkpt>
+<trkpt lat="25.119644" lon="121.621097"><ele>369</ele></trkpt>
+<trkpt lat="25.119891" lon="121.620369"><ele>369</ele></trkpt>
+<trkpt lat="25.120442" lon="121.620092"><ele>371</ele></trkpt>
+<trkpt lat="25.121125" lon="121.620015"><ele>377</ele></trkpt>
+<trkpt lat="25.121818" lon="121.620120"><ele>377</ele></trkpt>
+<trkpt lat="25.122210" lon="121.620760"><ele>373</ele></trkpt>
+<trkpt lat="25.122304" lon="121.621546"><ele>366</ele></trkpt>
+<trkpt lat="25.122067" lon="121.622255"><ele>355</ele></trkpt>
+<trkpt lat="25.121631" lon="121.622871"><ele>323</ele></trkpt>
+<trkpt lat="25.121166" lon="121.623451"><ele>306</ele></trkpt>
+<trkpt lat="25.121136" lon="121.624218"><ele>296</ele></trkpt>
+<trkpt lat="25.120669" lon="121.624708"><ele>293</ele></trkpt>
+<trkpt lat="25.120407" lon="121.624691"><ele>287</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

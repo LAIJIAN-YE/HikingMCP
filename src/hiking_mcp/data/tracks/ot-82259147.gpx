@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>涵碧步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/82259147"><text>OpenStreetMap way 82259147</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.861684" lon="120.907264"><name>登山口（低端）</name></wpt>
+<trk><name>涵碧步道</name>
+<trkseg>
+<trkpt lat="23.864499" lon="120.911540"><ele>751</ele></trkpt>
+<trkpt lat="23.863868" lon="120.911275"><ele>752</ele></trkpt>
+<trkpt lat="23.863421" lon="120.910727"><ele>758</ele></trkpt>
+<trkpt lat="23.863100" lon="120.910116"><ele>771</ele></trkpt>
+<trkpt lat="23.862783" lon="120.909453"><ele>773</ele></trkpt>
+<trkpt lat="23.862455" lon="120.908753"><ele>762</ele></trkpt>
+<trkpt lat="23.862229" lon="120.908010"><ele>762</ele></trkpt>
+<trkpt lat="23.861804" lon="120.907435"><ele>754</ele></trkpt>
+<trkpt lat="23.861684" lon="120.907264"><ele>748</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.864416" lon="120.907059"><ele>761</ele></trkpt>
+<trkpt lat="23.864411" lon="120.907706"><ele>761</ele></trkpt>
+<trkpt lat="23.864761" lon="120.908295"><ele>761</ele></trkpt>
+<trkpt lat="23.864542" lon="120.907988"><ele>765</ele></trkpt>
+<trkpt lat="23.864419" lon="120.907213"><ele>761</ele></trkpt>
+<trkpt lat="23.864306" lon="120.906436"><ele>756</ele></trkpt>
+<trkpt lat="23.863663" lon="120.906234"><ele>756</ele></trkpt>
+<trkpt lat="23.862950" lon="120.906312"><ele>760</ele></trkpt>
+<trkpt lat="23.862235" lon="120.906399"><ele>748</ele></trkpt>
+<trkpt lat="23.861847" lon="120.907001"><ele>758</ele></trkpt>
+<trkpt lat="23.861684" lon="120.907264"><ele>748</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

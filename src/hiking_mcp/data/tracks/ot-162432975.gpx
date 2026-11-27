@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石壁潭生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/162432975"><text>OpenStreetMap way 162432975</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.754476" lon="121.098767"><name>登山口（低端）</name></wpt>
+<trk><name>石壁潭生態步道</name>
+<trkseg>
+<trkpt lat="24.754476" lon="121.098767"><ele>128</ele></trkpt>
+<trkpt lat="24.755091" lon="121.099153"><ele>135</ele></trkpt>
+<trkpt lat="24.755627" lon="121.099626"><ele>145</ele></trkpt>
+<trkpt lat="24.756086" lon="121.100156"><ele>156</ele></trkpt>
+<trkpt lat="24.756695" lon="121.100524"><ele>159</ele></trkpt>
+<trkpt lat="24.757006" lon="121.101233"><ele>165</ele></trkpt>
+<trkpt lat="24.757395" lon="121.101884"><ele>171</ele></trkpt>
+<trkpt lat="24.757906" lon="121.102400"><ele>186</ele></trkpt>
+<trkpt lat="24.758182" lon="121.103111"><ele>202</ele></trkpt>
+<trkpt lat="24.758102" lon="121.103884"><ele>219</ele></trkpt>
+<trkpt lat="24.758115" lon="121.104668"><ele>237</ele></trkpt>
+<trkpt lat="24.758435" lon="121.105355"><ele>254</ele></trkpt>
+<trkpt lat="24.758324" lon="121.106080"><ele>273</ele></trkpt>
+<trkpt lat="24.758721" lon="121.106673"><ele>293</ele></trkpt>
+<trkpt lat="24.758749" lon="121.107218"><ele>305</ele></trkpt>
+<trkpt lat="24.758067" lon="121.107267"><ele>325</ele></trkpt>
+<trkpt lat="24.757387" lon="121.107503"><ele>340</ele></trkpt>
+<trkpt lat="24.756732" lon="121.107797"><ele>360</ele></trkpt>
+<trkpt lat="24.756103" lon="121.107565"><ele>344</ele></trkpt>
+<trkpt lat="24.755428" lon="121.107351"><ele>317</ele></trkpt>
+<trkpt lat="24.755130" lon="121.106701"><ele>305</ele></trkpt>
+<trkpt lat="24.754854" lon="121.106132"><ele>280</ele></trkpt>
+<trkpt lat="24.754586" lon="121.105479"><ele>250</ele></trkpt>
+<trkpt lat="24.754253" lon="121.104812"><ele>230</ele></trkpt>
+<trkpt lat="24.753828" lon="121.104181"><ele>209</ele></trkpt>
+<trkpt lat="24.753522" lon="121.103517"><ele>191</ele></trkpt>
+<trkpt lat="24.753164" lon="121.102870"><ele>171</ele></trkpt>
+<trkpt lat="24.753156" lon="121.102204"><ele>157</ele></trkpt>
+<trkpt lat="24.752696" lon="121.101640"><ele>148</ele></trkpt>
+<trkpt lat="24.752799" lon="121.101411"><ele>140</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>酒桶山休閒農業園區步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/672301377"><text>OpenStreetMap way 672301377</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.139967" lon="120.813904"><name>登山口（低端）</name></wpt>
+<trk><name>酒桶山休閒農業園區步道</name>
+<trkseg>
+<trkpt lat="24.138209" lon="120.814380"><ele>732</ele></trkpt>
+<trkpt lat="24.138449" lon="120.814869"><ele>754</ele></trkpt>
+<trkpt lat="24.139087" lon="120.815173"><ele>757</ele></trkpt>
+<trkpt lat="24.139650" lon="120.814743"><ele>743</ele></trkpt>
+<trkpt lat="24.139944" lon="120.814034"><ele>728</ele></trkpt>
+<trkpt lat="24.139967" lon="120.813904"><ele>727</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

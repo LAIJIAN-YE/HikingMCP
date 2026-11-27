@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鶯歌石步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/688949306"><text>OpenStreetMap way 688949306</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.959034" lon="121.359380"><name>登山口（低端）</name></wpt>
+<trk><name>鶯歌石步道</name>
+<trkseg>
+<trkpt lat="24.964297" lon="121.359611"><ele>203</ele></trkpt>
+<trkpt lat="24.963611" lon="121.359546"><ele>197</ele></trkpt>
+<trkpt lat="24.962948" lon="121.359733"><ele>187</ele></trkpt>
+<trkpt lat="24.962257" lon="121.359768"><ele>170</ele></trkpt>
+<trkpt lat="24.961593" lon="121.359985"><ele>171</ele></trkpt>
+<trkpt lat="24.961016" lon="121.359518"><ele>156</ele></trkpt>
+<trkpt lat="24.960436" lon="121.359273"><ele>145</ele></trkpt>
+<trkpt lat="24.959838" lon="121.359236"><ele>146</ele></trkpt>
+<trkpt lat="24.959143" lon="121.359289"><ele>119</ele></trkpt>
+<trkpt lat="24.959034" lon="121.359380"><ele>113</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

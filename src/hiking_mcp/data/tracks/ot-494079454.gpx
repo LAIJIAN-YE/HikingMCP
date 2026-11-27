@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>青山瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/494079454"><text>OpenStreetMap way 494079454</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.241259" lon="121.554973"><name>登山口（低端）</name></wpt>
+<trk><name>青山瀑布步道</name>
+<trkseg>
+<trkpt lat="25.241259" lon="121.554973"><ele>252</ele></trkpt>
+<trkpt lat="25.241559" lon="121.554389"><ele>236</ele></trkpt>
+<trkpt lat="25.242208" lon="121.554219"><ele>225</ele></trkpt>
+<trkpt lat="25.242887" lon="121.554321"><ele>217</ele></trkpt>
+<trkpt lat="25.243530" lon="121.554600"><ele>219</ele></trkpt>
+<trkpt lat="25.244031" lon="121.555142"><ele>217</ele></trkpt>
+<trkpt lat="25.244381" lon="121.555783"><ele>224</ele></trkpt>
+<trkpt lat="25.244932" lon="121.556200"><ele>220</ele></trkpt>
+<trkpt lat="25.245424" lon="121.556691"><ele>219</ele></trkpt>
+<trkpt lat="25.245916" lon="121.557231"><ele>214</ele></trkpt>
+<trkpt lat="25.246251" lon="121.557674"><ele>212</ele></trkpt>
+<trkpt lat="25.246588" lon="121.558235"><ele>205</ele></trkpt>
+<trkpt lat="25.246987" lon="121.558641"><ele>189</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.241209" lon="121.555023"><ele>252</ele></trkpt>
+<trkpt lat="25.240777" lon="121.555166"><ele>258</ele></trkpt>
+<trkpt lat="25.240149" lon="121.555530"><ele>288</ele></trkpt>
+<trkpt lat="25.239499" lon="121.555813"><ele>302</ele></trkpt>
+<trkpt lat="25.238840" lon="121.556071"><ele>331</ele></trkpt>
+<trkpt lat="25.238326" lon="121.556482"><ele>344</ele></trkpt>
+<trkpt lat="25.238059" lon="121.556653"><ele>358</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

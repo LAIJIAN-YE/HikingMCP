@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>四圍仙山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/568244248"><text>OpenStreetMap way 568244248</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.564257" lon="121.429226"><name>登山口（低端）</name></wpt>
+<trk><name>四圍仙山步道</name>
+<trkseg>
+<trkpt lat="24.564257" lon="121.429226"><ele>1626</ele></trkpt>
+<trkpt lat="24.563679" lon="121.428811"><ele>1633</ele></trkpt>
+<trkpt lat="24.563885" lon="121.428084"><ele>1625</ele></trkpt>
+<trkpt lat="24.564353" lon="121.427619"><ele>1604</ele></trkpt>
+<trkpt lat="24.564930" lon="121.427279"><ele>1596</ele></trkpt>
+<trkpt lat="24.565342" lon="121.426823"><ele>1609</ele></trkpt>
+<trkpt lat="24.565786" lon="121.426246"><ele>1642</ele></trkpt>
+<trkpt lat="24.566261" lon="121.425724"><ele>1681</ele></trkpt>
+<trkpt lat="24.566565" lon="121.425115"><ele>1712</ele></trkpt>
+<trkpt lat="24.566595" lon="121.424779"><ele>1734</ele></trkpt>
+<trkpt lat="24.566215" lon="121.424788"><ele>1720</ele></trkpt>
+<trkpt lat="24.566540" lon="121.424659"><ele>1739</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

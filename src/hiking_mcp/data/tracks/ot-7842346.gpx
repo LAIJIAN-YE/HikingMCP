@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍崗步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7842346"><text>OpenStreetMap relation 7842346</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.149013" lon="121.775648"><name>登山口（低端）</name></wpt>
+<trk><name>龍崗步道</name>
+<trkseg>
+<trkpt lat="25.149013" lon="121.775648"><ele>22</ele></trkpt>
+<trkpt lat="25.148794" lon="121.776368"><ele>40</ele></trkpt>
+<trkpt lat="25.148566" lon="121.777104"><ele>56</ele></trkpt>
+<trkpt lat="25.148251" lon="121.777794"><ele>68</ele></trkpt>
+<trkpt lat="25.147647" lon="121.777847"><ele>67</ele></trkpt>
+<trkpt lat="25.147210" lon="121.777243"><ele>58</ele></trkpt>
+<trkpt lat="25.147086" lon="121.777276"><ele>59</ele></trkpt>
+<trkpt lat="25.147568" lon="121.777866"><ele>67</ele></trkpt>
+<trkpt lat="25.147199" lon="121.778006"><ele>75</ele></trkpt>
+<trkpt lat="25.146521" lon="121.778060"><ele>89</ele></trkpt>
+<trkpt lat="25.145873" lon="121.777807"><ele>105</ele></trkpt>
+<trkpt lat="25.145160" lon="121.777912"><ele>126</ele></trkpt>
+<trkpt lat="25.145376" lon="121.777873"><ele>119</ele></trkpt>
+<trkpt lat="25.146096" lon="121.777874"><ele>97</ele></trkpt>
+<trkpt lat="25.146745" lon="121.777768"><ele>80</ele></trkpt>
+<trkpt lat="25.146824" lon="121.777053"><ele>55</ele></trkpt>
+<trkpt lat="25.147436" lon="121.776680"><ele>46</ele></trkpt>
+<trkpt lat="25.147869" lon="121.776108"><ele>33</ele></trkpt>
+<trkpt lat="25.147999" lon="121.775425"><ele>32</ele></trkpt>
+<trkpt lat="25.147372" lon="121.775131"><ele>40</ele></trkpt>
+<trkpt lat="25.146718" lon="121.775346"><ele>45</ele></trkpt>
+<trkpt lat="25.146031" lon="121.775327"><ele>61</ele></trkpt>
+<trkpt lat="25.145807" lon="121.775639"><ele>65</ele></trkpt>
+<trkpt lat="25.145541" lon="121.776245"><ele>89</ele></trkpt>
+<trkpt lat="25.145379" lon="121.776776"><ele>109</ele></trkpt>
+<trkpt lat="25.145358" lon="121.777143"><ele>113</ele></trkpt>
+<trkpt lat="25.144923" lon="121.777737"><ele>135</ele></trkpt>
+<trkpt lat="25.144709" lon="121.778236"><ele>139</ele></trkpt>
+<trkpt lat="25.145012" lon="121.778007"><ele>131</ele></trkpt>
+<trkpt lat="25.145694" lon="121.777755"><ele>108</ele></trkpt>
+<trkpt lat="25.146323" lon="121.777399"><ele>64</ele></trkpt>
+<trkpt lat="25.146874" lon="121.777016"><ele>54</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

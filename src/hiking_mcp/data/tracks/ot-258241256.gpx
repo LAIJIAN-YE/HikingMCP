@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>天母山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/258241256"><text>OpenStreetMap way 258241256</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.124902" lon="121.537205"><name>登山口（低端）</name></wpt>
+<trk><name>天母山步道</name>
+<trkseg>
+<trkpt lat="25.125412" lon="121.539265"><ele>183</ele></trkpt>
+<trkpt lat="25.124720" lon="121.539058"><ele>180</ele></trkpt>
+<trkpt lat="25.124019" lon="121.538905"><ele>176</ele></trkpt>
+<trkpt lat="25.123649" lon="121.538349"><ele>159</ele></trkpt>
+<trkpt lat="25.123094" lon="121.537970"><ele>146</ele></trkpt>
+<trkpt lat="25.122406" lon="121.537955"><ele>139</ele></trkpt>
+<trkpt lat="25.122752" lon="121.537646"><ele>124</ele></trkpt>
+<trkpt lat="25.123247" lon="121.538224"><ele>159</ele></trkpt>
+<trkpt lat="25.123741" lon="121.538801"><ele>170</ele></trkpt>
+<trkpt lat="25.124446" lon="121.538946"><ele>179</ele></trkpt>
+<trkpt lat="25.125155" lon="121.539083"><ele>181</ele></trkpt>
+<trkpt lat="25.124995" lon="121.538515"><ele>164</ele></trkpt>
+<trkpt lat="25.124818" lon="121.537803"><ele>144</ele></trkpt>
+<trkpt lat="25.124902" lon="121.537205"><ele>120</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

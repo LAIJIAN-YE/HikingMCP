@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>桃花心木步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14392166"><text>OpenStreetMap relation 14392166</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.893148" lon="120.592263"><name>登山口（低端）</name></wpt>
+<trk><name>桃花心木步道</name>
+<trkseg>
+<trkpt lat="22.893148" lon="120.592263"><ele>177</ele></trkpt>
+<trkpt lat="22.893468" lon="120.592686"><ele>186</ele></trkpt>
+<trkpt lat="22.893506" lon="120.592994"><ele>198</ele></trkpt>
+<trkpt lat="22.893849" lon="120.593444"><ele>212</ele></trkpt>
+<trkpt lat="22.894263" lon="120.593601"><ele>227</ele></trkpt>
+<trkpt lat="22.894766" lon="120.594038"><ele>243</ele></trkpt>
+<trkpt lat="22.895094" lon="120.593742"><ele>252</ele></trkpt>
+<trkpt lat="22.895381" lon="120.594429"><ele>260</ele></trkpt>
+<trkpt lat="22.895891" lon="120.594940"><ele>269</ele></trkpt>
+<trkpt lat="22.896409" lon="120.595277"><ele>275</ele></trkpt>
+<trkpt lat="22.896847" lon="120.595847"><ele>282</ele></trkpt>
+<trkpt lat="22.896931" lon="120.595923"><ele>283</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

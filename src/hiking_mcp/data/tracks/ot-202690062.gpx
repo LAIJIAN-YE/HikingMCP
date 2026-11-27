@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/202690062"><text>OpenStreetMap way 202690062</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.968973" lon="121.595837"><name>登山口（低端）</name></wpt>
+<trk><name>健康步道</name>
+<trkseg>
+<trkpt lat="24.968973" lon="121.595837"><ele>299</ele></trkpt>
+<trkpt lat="24.969674" lon="121.595701"><ele>284</ele></trkpt>
+<trkpt lat="24.970379" lon="121.595567"><ele>279</ele></trkpt>
+<trkpt lat="24.971055" lon="121.595330"><ele>266</ele></trkpt>
+<trkpt lat="24.970909" lon="121.594959"><ele>267</ele></trkpt>
+<trkpt lat="24.971060" lon="121.594656"><ele>268</ele></trkpt>
+<trkpt lat="24.971739" lon="121.594395"><ele>238</ele></trkpt>
+<trkpt lat="24.972197" lon="121.594006"><ele>223</ele></trkpt>
+<trkpt lat="24.972536" lon="121.594153"><ele>191</ele></trkpt>
+<trkpt lat="24.972524" lon="121.594738"><ele>184</ele></trkpt>
+<trkpt lat="24.972586" lon="121.594694"><ele>183</ele></trkpt>
+<trkpt lat="24.971913" lon="121.594417"><ele>230</ele></trkpt>
+<trkpt lat="24.971363" lon="121.594750"><ele>256</ele></trkpt>
+<trkpt lat="24.970750" lon="121.594782"><ele>267</ele></trkpt>
+<trkpt lat="24.971469" lon="121.594801"><ele>250</ele></trkpt>
+<trkpt lat="24.972188" lon="121.594821"><ele>197</ele></trkpt>
+<trkpt lat="24.972313" lon="121.594613"><ele>194</ele></trkpt>
+<trkpt lat="24.972437" lon="121.593865"><ele>203</ele></trkpt>
+<trkpt lat="24.972478" lon="121.594531"><ele>187</ele></trkpt>
+<trkpt lat="24.972025" lon="121.594755"><ele>213</ele></trkpt>
+<trkpt lat="24.971305" lon="121.594762"><ele>259</ele></trkpt>
+<trkpt lat="24.970604" lon="121.594726"><ele>267</ele></trkpt>
+<trkpt lat="24.970234" lon="121.594070"><ele>287</ele></trkpt>
+<trkpt lat="24.969739" lon="121.593934"><ele>299</ele></trkpt>
+<trkpt lat="24.969320" lon="121.594026"><ele>309</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

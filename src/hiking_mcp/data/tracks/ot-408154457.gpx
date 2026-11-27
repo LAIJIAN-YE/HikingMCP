@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>楠山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408154457"><text>OpenStreetMap way 408154457</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.068721" lon="121.121281"><name>登山口（低端）</name></wpt>
+<trk><name>楠山登山路線</name>
+<trkseg>
+<trkpt lat="23.068721" lon="121.121281"><ele>1471</ele></trkpt>
+<trkpt lat="23.069213" lon="121.121672"><ele>1481</ele></trkpt>
+<trkpt lat="23.069234" lon="121.122303"><ele>1500</ele></trkpt>
+<trkpt lat="23.068875" lon="121.122936"><ele>1511</ele></trkpt>
+<trkpt lat="23.068667" lon="121.123627"><ele>1536</ele></trkpt>
+<trkpt lat="23.068692" lon="121.124389"><ele>1567</ele></trkpt>
+<trkpt lat="23.068668" lon="121.125111"><ele>1586</ele></trkpt>
+<trkpt lat="23.068746" lon="121.125839"><ele>1600</ele></trkpt>
+<trkpt lat="23.069204" lon="121.126329"><ele>1614</ele></trkpt>
+<trkpt lat="23.069220" lon="121.126453"><ele>1611</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

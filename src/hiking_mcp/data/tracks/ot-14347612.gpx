@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>草嶺古道福隆路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14347612"><text>OpenStreetMap relation 14347612</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.016525" lon="121.943527"><name>登山口（低端）</name></wpt>
+<trk><name>草嶺古道福隆路線</name>
+<trkseg>
+<trkpt lat="25.016525" lon="121.943527"><ele>16</ele></trkpt>
+<trkpt lat="25.016136" lon="121.944054"><ele>17</ele></trkpt>
+<trkpt lat="25.015977" lon="121.944734"><ele>20</ele></trkpt>
+<trkpt lat="25.016245" lon="121.944037"><ele>17</ele></trkpt>
+<trkpt lat="25.016263" lon="121.943415"><ele>17</ele></trkpt>
+<trkpt lat="25.016070" lon="121.942891"><ele>16</ele></trkpt>
+<trkpt lat="25.015679" lon="121.942310"><ele>19</ele></trkpt>
+<trkpt lat="25.015314" lon="121.941650"><ele>20</ele></trkpt>
+<trkpt lat="25.015644" lon="121.941054"><ele>28</ele></trkpt>
+<trkpt lat="25.015322" lon="121.940413"><ele>28</ele></trkpt>
+<trkpt lat="25.015052" lon="121.939690"><ele>33</ele></trkpt>
+<trkpt lat="25.014697" lon="121.939013"><ele>39</ele></trkpt>
+<trkpt lat="25.014249" lon="121.938399"><ele>42</ele></trkpt>
+<trkpt lat="25.014430" lon="121.937778"><ele>49</ele></trkpt>
+<trkpt lat="25.014552" lon="121.937112"><ele>53</ele></trkpt>
+<trkpt lat="25.014428" lon="121.936372"><ele>55</ele></trkpt>
+<trkpt lat="25.014439" lon="121.935590"><ele>57</ele></trkpt>
+<trkpt lat="25.014260" lon="121.934833"><ele>59</ele></trkpt>
+<trkpt lat="25.014464" lon="121.934099"><ele>69</ele></trkpt>
+<trkpt lat="25.014761" lon="121.933826"><ele>65</ele></trkpt>
+<trkpt lat="25.014292" lon="121.933793"><ele>69</ele></trkpt>
+<trkpt lat="25.013880" lon="121.933155"><ele>69</ele></trkpt>
+<trkpt lat="25.013360" lon="121.932690"><ele>72</ele></trkpt>
+<trkpt lat="25.012779" lon="121.932233"><ele>75</ele></trkpt>
+<trkpt lat="25.012146" lon="121.931876"><ele>83</ele></trkpt>
+<trkpt lat="25.011486" lon="121.931585"><ele>87</ele></trkpt>
+<trkpt lat="25.010801" lon="121.931591"><ele>93</ele></trkpt>
+<trkpt lat="25.010860" lon="121.932331"><ele>94</ele></trkpt>
+<trkpt lat="25.010643" lon="121.933080"><ele>97</ele></trkpt>
+<trkpt lat="25.010137" lon="121.933321"><ele>106</ele></trkpt>
+<trkpt lat="25.009750" lon="121.933051"><ele>106</ele></trkpt>
+<trkpt lat="25.009466" lon="121.932412"><ele>107</ele></trkpt>
+<trkpt lat="25.009008" lon="121.932323"><ele>107</ele></trkpt>
+<trkpt lat="25.008718" lon="121.931770"><ele>100</ele></trkpt>
+<trkpt lat="25.008110" lon="121.931445"><ele>105</ele></trkpt>
+<trkpt lat="25.007466" lon="121.931652"><ele>105</ele></trkpt>
+<trkpt lat="25.006926" lon="121.931854"><ele>106</ele></trkpt>
+<trkpt lat="25.007015" lon="121.931341"><ele>99</ele></trkpt>
+<trkpt lat="25.006647" lon="121.930729"><ele>100</ele></trkpt>
+<trkpt lat="25.006132" lon="121.930213"><ele>99</ele></trkpt>
+<trkpt lat="25.006357" lon="121.929635"><ele>84</ele></trkpt>
+<trkpt lat="25.006414" lon="121.928917"><ele>76</ele></trkpt>
+<trkpt lat="25.006150" lon="121.928503"><ele>71</ele></trkpt>
+<trkpt lat="25.005681" lon="121.928256"><ele>53</ele></trkpt>
+<trkpt lat="25.005369" lon="121.927646"><ele>45</ele></trkpt>
+<trkpt lat="25.004661" lon="121.927740"><ele>46</ele></trkpt>
+<trkpt lat="25.004011" lon="121.928022"><ele>52</ele></trkpt>
+<trkpt lat="25.003591" lon="121.928661"><ele>60</ele></trkpt>
+<trkpt lat="25.003071" lon="121.928924"><ele>59</ele></trkpt>
+<trkpt lat="25.002428" lon="121.928800"><ele>75</ele></trkpt>
+<trkpt lat="25.001868" lon="121.929297"><ele>61</ele></trkpt>
+<trkpt lat="25.001200" lon="121.929577"><ele>64</ele></trkpt>
+<trkpt lat="25.000523" lon="121.929807"><ele>78</ele></trkpt>
+<trkpt lat="25.000079" lon="121.929679"><ele>75</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

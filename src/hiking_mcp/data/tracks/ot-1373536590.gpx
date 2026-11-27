@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石城山海驛站步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1373536590"><text>OpenStreetMap way 1373536590</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.979463" lon="121.949688"><name>登山口（低端）</name></wpt>
+<trk><name>石城山海驛站步道</name>
+<trkseg>
+<trkpt lat="24.979463" lon="121.949688"><ele>7</ele></trkpt>
+<trkpt lat="24.979771" lon="121.949141"><ele>13</ele></trkpt>
+<trkpt lat="24.979474" lon="121.948418"><ele>11</ele></trkpt>
+<trkpt lat="24.979176" lon="121.947696"><ele>12</ele></trkpt>
+<trkpt lat="24.978876" lon="121.946974"><ele>13</ele></trkpt>
+<trkpt lat="24.978570" lon="121.946256"><ele>15</ele></trkpt>
+<trkpt lat="24.978285" lon="121.945527"><ele>13</ele></trkpt>
+<trkpt lat="24.978189" lon="121.945280"><ele>12</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>野分山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1133969893"><text>OpenStreetMap way 1133969893</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.629095" lon="121.712312"><name>登山口（低端）</name></wpt>
+<trk><name>野分山登山路徑</name>
+<trkseg>
+<trkpt lat="24.629095" lon="121.712312"><ele>163</ele></trkpt>
+<trkpt lat="24.628496" lon="121.712527"><ele>194</ele></trkpt>
+<trkpt lat="24.627833" lon="121.712596"><ele>224</ele></trkpt>
+<trkpt lat="24.627270" lon="121.712827"><ele>257</ele></trkpt>
+<trkpt lat="24.626717" lon="121.713100"><ele>275</ele></trkpt>
+<trkpt lat="24.626320" lon="121.713455"><ele>274</ele></trkpt>
+<trkpt lat="24.626306" lon="121.714170"><ele>277</ele></trkpt>
+<trkpt lat="24.626113" lon="121.714862"><ele>294</ele></trkpt>
+<trkpt lat="24.625484" lon="121.715121"><ele>308</ele></trkpt>
+<trkpt lat="24.625181" lon="121.715674"><ele>318</ele></trkpt>
+<trkpt lat="24.624764" lon="121.716236"><ele>306</ele></trkpt>
+<trkpt lat="24.624508" lon="121.716936"><ele>290</ele></trkpt>
+<trkpt lat="24.624437" lon="121.717680"><ele>284</ele></trkpt>
+<trkpt lat="24.624491" lon="121.718409"><ele>285</ele></trkpt>
+<trkpt lat="24.624691" lon="121.719072"><ele>287</ele></trkpt>
+<trkpt lat="24.624778" lon="121.719848"><ele>299</ele></trkpt>
+<trkpt lat="24.624743" lon="121.720587"><ele>288</ele></trkpt>
+<trkpt lat="24.625191" lon="121.721130"><ele>268</ele></trkpt>
+<trkpt lat="24.625147" lon="121.721720"><ele>250</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

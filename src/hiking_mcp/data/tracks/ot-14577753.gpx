@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>毒龍潭路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14577753"><text>OpenStreetMap relation 14577753</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.535164" lon="121.284722"><name>登山口（低端）</name></wpt>
+<trk><name>毒龍潭路線</name>
+<trkseg>
+<trkpt lat="24.551151" lon="121.275300"><ele>2572</ele></trkpt>
+<trkpt lat="24.551205" lon="121.275899"><ele>2560</ele></trkpt>
+<trkpt lat="24.550690" lon="121.276278"><ele>2546</ele></trkpt>
+<trkpt lat="24.550139" lon="121.276636"><ele>2530</ele></trkpt>
+<trkpt lat="24.549521" lon="121.276273"><ele>2511</ele></trkpt>
+<trkpt lat="24.548814" lon="121.276211"><ele>2491</ele></trkpt>
+<trkpt lat="24.548145" lon="121.276347"><ele>2475</ele></trkpt>
+<trkpt lat="24.547451" lon="121.276317"><ele>2453</ele></trkpt>
+<trkpt lat="24.546787" lon="121.276346"><ele>2433</ele></trkpt>
+<trkpt lat="24.546114" lon="121.276081"><ele>2421</ele></trkpt>
+<trkpt lat="24.545456" lon="121.275845"><ele>2409</ele></trkpt>
+<trkpt lat="24.544747" lon="121.275719"><ele>2402</ele></trkpt>
+<trkpt lat="24.544067" lon="121.275949"><ele>2410</ele></trkpt>
+<trkpt lat="24.543401" lon="121.275729"><ele>2407</ele></trkpt>
+<trkpt lat="24.542729" lon="121.275998"><ele>2422</ele></trkpt>
+<trkpt lat="24.542112" lon="121.276305"><ele>2444</ele></trkpt>
+<trkpt lat="24.541436" lon="121.276328"><ele>2455</ele></trkpt>
+<trkpt lat="24.540850" lon="121.276447"><ele>2465</ele></trkpt>
+<trkpt lat="24.540685" lon="121.277181"><ele>2440</ele></trkpt>
+<trkpt lat="24.540503" lon="121.277904"><ele>2414</ele></trkpt>
+<trkpt lat="24.539815" lon="121.278079"><ele>2400</ele></trkpt>
+<trkpt lat="24.539316" lon="121.278624"><ele>2387</ele></trkpt>
+<trkpt lat="24.539140" lon="121.279378"><ele>2379</ele></trkpt>
+<trkpt lat="24.538742" lon="121.279988"><ele>2366</ele></trkpt>
+<trkpt lat="24.538191" lon="121.280421"><ele>2358</ele></trkpt>
+<trkpt lat="24.537538" lon="121.280372"><ele>2367</ele></trkpt>
+<trkpt lat="24.537059" lon="121.280742"><ele>2378</ele></trkpt>
+<trkpt lat="24.536990" lon="121.281519"><ele>2363</ele></trkpt>
+<trkpt lat="24.536400" lon="121.281918"><ele>2375</ele></trkpt>
+<trkpt lat="24.535971" lon="121.282533"><ele>2388</ele></trkpt>
+<trkpt lat="24.535680" lon="121.283058"><ele>2410</ele></trkpt>
+<trkpt lat="24.535567" lon="121.283720"><ele>2387</ele></trkpt>
+<trkpt lat="24.535328" lon="121.284304"><ele>2365</ele></trkpt>
+<trkpt lat="24.535164" lon="121.284722"><ele>2350</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>內雙溪古道水路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/266554925"><text>OpenStreetMap way 266554925</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.150283" lon="121.581559"><name>登山口（低端）</name></wpt>
+<trk><name>內雙溪古道水路</name>
+<trkseg>
+<trkpt lat="25.156385" lon="121.588098"><ele>738</ele></trkpt>
+<trkpt lat="25.155864" lon="121.587785"><ele>725</ele></trkpt>
+<trkpt lat="25.155761" lon="121.587000"><ele>725</ele></trkpt>
+<trkpt lat="25.155831" lon="121.586233"><ele>721</ele></trkpt>
+<trkpt lat="25.155439" lon="121.585571"><ele>718</ele></trkpt>
+<trkpt lat="25.154957" lon="121.584983"><ele>709</ele></trkpt>
+<trkpt lat="25.154359" lon="121.584611"><ele>703</ele></trkpt>
+<trkpt lat="25.153812" lon="121.584202"><ele>696</ele></trkpt>
+<trkpt lat="25.153436" lon="121.583525"><ele>689</ele></trkpt>
+<trkpt lat="25.152863" lon="121.583086"><ele>669</ele></trkpt>
+<trkpt lat="25.152239" lon="121.582695"><ele>647</ele></trkpt>
+<trkpt lat="25.151599" lon="121.582402"><ele>631</ele></trkpt>
+<trkpt lat="25.151058" lon="121.581982"><ele>618</ele></trkpt>
+<trkpt lat="25.150428" lon="121.581652"><ele>580</ele></trkpt>
+<trkpt lat="25.150283" lon="121.581559"><ele>569</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三仙台步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391595"><text>OpenStreetMap relation 12391595</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.123223" lon="121.408288"><name>登山口（低端）</name></wpt>
+<trk><name>三仙台步道</name>
+<trkseg>
+<trkpt lat="23.123223" lon="121.408288"><ele>16</ele></trkpt>
+<trkpt lat="23.123405" lon="121.409007"><ele>11</ele></trkpt>
+<trkpt lat="23.123468" lon="121.409769"><ele>6</ele></trkpt>
+<trkpt lat="23.123188" lon="121.410448"><ele>8</ele></trkpt>
+<trkpt lat="23.123251" lon="121.411093"><ele>6</ele></trkpt>
+<trkpt lat="23.123428" lon="121.411852"><ele>1</ele></trkpt>
+<trkpt lat="23.123605" lon="121.412610"><ele>0</ele></trkpt>
+<trkpt lat="23.123783" lon="121.413368"><ele>1</ele></trkpt>
+<trkpt lat="23.123960" lon="121.414126"><ele>3</ele></trkpt>
+<trkpt lat="23.124310" lon="121.414757"><ele>4</ele></trkpt>
+<trkpt lat="23.124690" lon="121.415412"><ele>8</ele></trkpt>
+<trkpt lat="23.124662" lon="121.416181"><ele>9</ele></trkpt>
+<trkpt lat="23.124720" lon="121.416945"><ele>10</ele></trkpt>
+<trkpt lat="23.124707" lon="121.417667"><ele>18</ele></trkpt>
+<trkpt lat="23.125057" lon="121.418237"><ele>17</ele></trkpt>
+<trkpt lat="23.125277" lon="121.418978"><ele>16</ele></trkpt>
+<trkpt lat="23.125713" lon="121.419588"><ele>11</ele></trkpt>
+<trkpt lat="23.125878" lon="121.420101"><ele>16</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.124728" lon="121.417627"><ele>17</ele></trkpt>
+<trkpt lat="23.124170" lon="121.417964"><ele>17</ele></trkpt>
+<trkpt lat="23.124595" lon="121.418522"><ele>20</ele></trkpt>
+<trkpt lat="23.125121" lon="121.418537"><ele>16</ele></trkpt>
+<trkpt lat="23.124688" lon="121.417912"><ele>20</ele></trkpt>
+<trkpt lat="23.124802" lon="121.418074"><ele>20</ele></trkpt>
+<trkpt lat="23.125133" lon="121.418769"><ele>16</ele></trkpt>
+<trkpt lat="23.125464" lon="121.419463"><ele>13</ele></trkpt>
+<trkpt lat="23.125362" lon="121.419890"><ele>12</ele></trkpt>
+<trkpt lat="23.125209" lon="121.420508"><ele>14</ele></trkpt>
+<trkpt lat="23.125729" lon="121.420872"><ele>24</ele></trkpt>
+<trkpt lat="23.125705" lon="121.421626"><ele>15</ele></trkpt>
+<trkpt lat="23.125813" lon="121.422162"><ele>13</ele></trkpt>
+<trkpt lat="23.126258" lon="121.421826"><ele>22</ele></trkpt>
+<trkpt lat="23.126319" lon="121.421564"><ele>27</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>七星山步道冷水坑線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7229777"><text>OpenStreetMap relation 7229777</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.164959" lon="121.559314"><name>登山口（低端）</name></wpt>
+<trk><name>七星山步道冷水坑線</name>
+<trkseg>
+<trkpt lat="25.169749" lon="121.554498"><ele>1079</ele></trkpt>
+<trkpt lat="25.170253" lon="121.554013"><ele>1093</ele></trkpt>
+<trkpt lat="25.170662" lon="121.553490"><ele>1105</ele></trkpt>
+<trkpt lat="25.170186" lon="121.554033"><ele>1091</ele></trkpt>
+<trkpt lat="25.169683" lon="121.554601"><ele>1079</ele></trkpt>
+<trkpt lat="25.169539" lon="121.555302"><ele>1091</ele></trkpt>
+<trkpt lat="25.169137" lon="121.555419"><ele>1093</ele></trkpt>
+<trkpt lat="25.168561" lon="121.555614"><ele>1082</ele></trkpt>
+<trkpt lat="25.168248" lon="121.555876"><ele>1064</ele></trkpt>
+<trkpt lat="25.168106" lon="121.556217"><ele>1040</ele></trkpt>
+<trkpt lat="25.167657" lon="121.556387"><ele>1005</ele></trkpt>
+<trkpt lat="25.167096" lon="121.556490"><ele>970</ele></trkpt>
+<trkpt lat="25.166539" lon="121.556530"><ele>944</ele></trkpt>
+<trkpt lat="25.165966" lon="121.556871"><ele>926</ele></trkpt>
+<trkpt lat="25.165728" lon="121.557358"><ele>918</ele></trkpt>
+<trkpt lat="25.165186" lon="121.557533"><ele>903</ele></trkpt>
+<trkpt lat="25.165159" lon="121.558241"><ele>893</ele></trkpt>
+<trkpt lat="25.165332" lon="121.558796"><ele>892</ele></trkpt>
+<trkpt lat="25.165245" lon="121.559002"><ele>890</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.166173" lon="121.563309"><ele>744</ele></trkpt>
+<trkpt lat="25.165707" lon="121.562830"><ele>764</ele></trkpt>
+<trkpt lat="25.166180" lon="121.562444"><ele>773</ele></trkpt>
+<trkpt lat="25.166306" lon="121.561847"><ele>809</ele></trkpt>
+<trkpt lat="25.166280" lon="121.561443"><ele>834</ele></trkpt>
+<trkpt lat="25.165646" lon="121.561344"><ele>841</ele></trkpt>
+<trkpt lat="25.165179" lon="121.560767"><ele>866</ele></trkpt>
+<trkpt lat="25.164991" lon="121.560030"><ele>885</ele></trkpt>
+<trkpt lat="25.164959" lon="121.559314"><ele>884</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

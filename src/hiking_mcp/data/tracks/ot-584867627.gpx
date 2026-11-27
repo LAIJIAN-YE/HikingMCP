@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石崎步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/584867627"><text>OpenStreetMap way 584867627</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.850977" lon="121.170274"><name>登山口（低端）</name></wpt>
+<trk><name>石崎步道</name>
+<trkseg>
+<trkpt lat="24.850977" lon="121.170274"><ele>270</ele></trkpt>
+<trkpt lat="24.851398" lon="121.170900"><ele>280</ele></trkpt>
+<trkpt lat="24.851926" lon="121.171396"><ele>288</ele></trkpt>
+<trkpt lat="24.852435" lon="121.171922"><ele>294</ele></trkpt>
+<trkpt lat="24.853067" lon="121.172266"><ele>289</ele></trkpt>
+<trkpt lat="24.853748" lon="121.172489"><ele>292</ele></trkpt>
+<trkpt lat="24.853838" lon="121.172347"><ele>291</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

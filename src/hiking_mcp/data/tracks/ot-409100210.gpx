@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>吾居吾墅步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409100210"><text>OpenStreetMap way 409100210</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.967098" lon="121.920889"><name>登山口（低端）</name></wpt>
+<trk><name>吾居吾墅步道</name>
+<trkseg>
+<trkpt lat="24.967098" lon="121.920889"><ele>38</ele></trkpt>
+<trkpt lat="24.967527" lon="121.920273"><ele>64</ele></trkpt>
+<trkpt lat="24.967846" lon="121.919718"><ele>92</ele></trkpt>
+<trkpt lat="24.968449" lon="121.919352"><ele>123</ele></trkpt>
+<trkpt lat="24.969070" lon="121.919077"><ele>155</ele></trkpt>
+<trkpt lat="24.969755" lon="121.919034"><ele>175</ele></trkpt>
+<trkpt lat="24.970464" lon="121.919153"><ele>197</ele></trkpt>
+<trkpt lat="24.970854" lon="121.918705"><ele>212</ele></trkpt>
+<trkpt lat="24.971247" lon="121.918143"><ele>226</ele></trkpt>
+<trkpt lat="24.970726" lon="121.917821"><ele>237</ele></trkpt>
+<trkpt lat="24.970469" lon="121.917192"><ele>270</ele></trkpt>
+<trkpt lat="24.970573" lon="121.916418"><ele>297</ele></trkpt>
+<trkpt lat="24.970873" lon="121.915697"><ele>311</ele></trkpt>
+<trkpt lat="24.971273" lon="121.915040"><ele>320</ele></trkpt>
+<trkpt lat="24.971844" lon="121.914786"><ele>351</ele></trkpt>
+<trkpt lat="24.972378" lon="121.914311"><ele>375</ele></trkpt>
+<trkpt lat="24.972740" lon="121.913719"><ele>448</ele></trkpt>
+<trkpt lat="24.973096" lon="121.913098"><ele>488</ele></trkpt>
+<trkpt lat="24.973620" lon="121.912602"><ele>508</ele></trkpt>
+<trkpt lat="24.974167" lon="121.912196"><ele>516</ele></trkpt>
+<trkpt lat="24.974483" lon="121.911487"><ele>533</ele></trkpt>
+<trkpt lat="24.974773" lon="121.910793"><ele>591</ele></trkpt>
+<trkpt lat="24.974881" lon="121.910658"><ele>591</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

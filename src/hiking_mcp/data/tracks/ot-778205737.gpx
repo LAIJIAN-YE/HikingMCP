@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鱈葉根山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/778205737"><text>OpenStreetMap way 778205737</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.662931" lon="120.682212"><name>登山口（低端）</name></wpt>
+<trk><name>鱈葉根山登山路線</name>
+<trkseg>
+<trkpt lat="22.662931" lon="120.682212"><ele>1191</ele></trkpt>
+<trkpt lat="22.662455" lon="120.681766"><ele>1221</ele></trkpt>
+<trkpt lat="22.661823" lon="120.681630"><ele>1247</ele></trkpt>
+<trkpt lat="22.661206" lon="120.681628"><ele>1267</ele></trkpt>
+<trkpt lat="22.661043" lon="120.681602"><ele>1269</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.659184" lon="120.687466"><ele>1385</ele></trkpt>
+<trkpt lat="22.658546" lon="120.687811"><ele>1386</ele></trkpt>
+<trkpt lat="22.658039" lon="120.688309"><ele>1382</ele></trkpt>
+<trkpt lat="22.657987" lon="120.689035"><ele>1381</ele></trkpt>
+<trkpt lat="22.657598" lon="120.689690"><ele>1384</ele></trkpt>
+<trkpt lat="22.657370" lon="120.690349"><ele>1408</ele></trkpt>
+<trkpt lat="22.657052" lon="120.690961"><ele>1480</ele></trkpt>
+<trkpt lat="22.657073" lon="120.691716"><ele>1521</ele></trkpt>
+<trkpt lat="22.656986" lon="120.692128"><ele>1528</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.659184" lon="120.687466"><ele>1385</ele></trkpt>
+<trkpt lat="22.659744" lon="120.687002"><ele>1361</ele></trkpt>
+<trkpt lat="22.660361" lon="120.686650"><ele>1349</ele></trkpt>
+<trkpt lat="22.660431" lon="120.685903"><ele>1327</ele></trkpt>
+<trkpt lat="22.660777" lon="120.685226"><ele>1312</ele></trkpt>
+<trkpt lat="22.660792" lon="120.684464"><ele>1303</ele></trkpt>
+<trkpt lat="22.660757" lon="120.683706"><ele>1293</ele></trkpt>
+<trkpt lat="22.660837" lon="120.682932"><ele>1290</ele></trkpt>
+<trkpt lat="22.660798" lon="120.682181"><ele>1280</ele></trkpt>
+<trkpt lat="22.661043" lon="120.681602"><ele>1269</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>木坑溪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/406936431"><text>OpenStreetMap way 406936431</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.980114" lon="121.213594"><name>登山口（低端）</name></wpt>
+<trk><name>木坑溪步道</name>
+<trkseg>
+<trkpt lat="22.985296" lon="121.209393"><ele>422</ele></trkpt>
+<trkpt lat="22.985176" lon="121.210104"><ele>423</ele></trkpt>
+<trkpt lat="22.984974" lon="121.210728"><ele>413</ele></trkpt>
+<trkpt lat="22.984707" lon="121.211404"><ele>405</ele></trkpt>
+<trkpt lat="22.984513" lon="121.212147"><ele>414</ele></trkpt>
+<trkpt lat="22.983953" lon="121.212464"><ele>413</ele></trkpt>
+<trkpt lat="22.983390" lon="121.212673"><ele>407</ele></trkpt>
+<trkpt lat="22.982827" lon="121.212779"><ele>394</ele></trkpt>
+<trkpt lat="22.982176" lon="121.213098"><ele>384</ele></trkpt>
+<trkpt lat="22.981466" lon="121.212989"><ele>371</ele></trkpt>
+<trkpt lat="22.980796" lon="121.213145"><ele>365</ele></trkpt>
+<trkpt lat="22.980180" lon="121.213547"><ele>361</ele></trkpt>
+<trkpt lat="22.980114" lon="121.213594"><ele>362</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

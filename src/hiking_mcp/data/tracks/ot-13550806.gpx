@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>木馬棧道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13550806"><text>OpenStreetMap relation 13550806</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.506055" lon="120.695680"><name>登山口（低端）</name></wpt>
+<trk><name>木馬棧道</name>
+<trkseg>
+<trkpt lat="23.506055" lon="120.695680"><ele>1412</ele></trkpt>
+<trkpt lat="23.506071" lon="120.696301"><ele>1432</ele></trkpt>
+<trkpt lat="23.505800" lon="120.696990"><ele>1449</ele></trkpt>
+<trkpt lat="23.505945" lon="120.697714"><ele>1459</ele></trkpt>
+<trkpt lat="23.505858" lon="120.698438"><ele>1447</ele></trkpt>
+<trkpt lat="23.505598" lon="120.698891"><ele>1448</ele></trkpt>
+<trkpt lat="23.505023" lon="120.699190"><ele>1469</ele></trkpt>
+<trkpt lat="23.504627" lon="120.699255"><ele>1468</ele></trkpt>
+<trkpt lat="23.504635" lon="120.698898"><ele>1459</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三貂大崙登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12604338"><text>OpenStreetMap relation 12604338</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.074806" lon="121.833334"><name>登山口（低端）</name></wpt>
+<trk><name>三貂大崙登山路線</name>
+<trkseg>
+<trkpt lat="25.081571" lon="121.842113"><ele>500</ele></trkpt>
+<trkpt lat="25.081112" lon="121.841529"><ele>518</ele></trkpt>
+<trkpt lat="25.080878" lon="121.840791"><ele>533</ele></trkpt>
+<trkpt lat="25.080883" lon="121.840104"><ele>535</ele></trkpt>
+<trkpt lat="25.080302" lon="121.840187"><ele>518</ele></trkpt>
+<trkpt lat="25.079718" lon="121.840648"><ele>514</ele></trkpt>
+<trkpt lat="25.079076" lon="121.840801"><ele>490</ele></trkpt>
+<trkpt lat="25.078405" lon="121.840519"><ele>488</ele></trkpt>
+<trkpt lat="25.077759" lon="121.840213"><ele>504</ele></trkpt>
+<trkpt lat="25.077236" lon="121.839693"><ele>512</ele></trkpt>
+<trkpt lat="25.076585" lon="121.839447"><ele>499</ele></trkpt>
+<trkpt lat="25.076075" lon="121.838919"><ele>481</ele></trkpt>
+<trkpt lat="25.075584" lon="121.838341"><ele>460</ele></trkpt>
+<trkpt lat="25.075049" lon="121.837813"><ele>452</ele></trkpt>
+<trkpt lat="25.074565" lon="121.837257"><ele>453</ele></trkpt>
+<trkpt lat="25.074061" lon="121.836710"><ele>464</ele></trkpt>
+<trkpt lat="25.073795" lon="121.835977"><ele>446</ele></trkpt>
+<trkpt lat="25.073654" lon="121.835203"><ele>436</ele></trkpt>
+<trkpt lat="25.073556" lon="121.834514"><ele>426</ele></trkpt>
+<trkpt lat="25.073527" lon="121.834234"><ele>415</ele></trkpt>
+<trkpt lat="25.074180" lon="121.833928"><ele>389</ele></trkpt>
+<trkpt lat="25.074746" lon="121.833476"><ele>373</ele></trkpt>
+<trkpt lat="25.074806" lon="121.833334"><ele>373</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

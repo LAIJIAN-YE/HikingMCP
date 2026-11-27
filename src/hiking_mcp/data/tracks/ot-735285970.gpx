@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>羅東林業文化園區環湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/735285970"><text>OpenStreetMap way 735285970</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.685621" lon="121.773961"><name>登山口（低端）</name></wpt>
+<trk><name>羅東林業文化園區環湖步道</name>
+<trkseg>
+<trkpt lat="24.682850" lon="121.773089"><ele>13</ele></trkpt>
+<trkpt lat="24.683544" lon="121.772885"><ele>7</ele></trkpt>
+<trkpt lat="24.684201" lon="121.772719"><ele>7</ele></trkpt>
+<trkpt lat="24.684902" lon="121.772543"><ele>5</ele></trkpt>
+<trkpt lat="24.685494" lon="121.772683"><ele>8</ele></trkpt>
+<trkpt lat="24.685569" lon="121.773470"><ele>7</ele></trkpt>
+<trkpt lat="24.685644" lon="121.774258"><ele>11</ele></trkpt>
+<trkpt lat="24.685255" lon="121.774596"><ele>11</ele></trkpt>
+<trkpt lat="24.684536" lon="121.774598"><ele>10</ele></trkpt>
+<trkpt lat="24.683816" lon="121.774599"><ele>6</ele></trkpt>
+<trkpt lat="24.683097" lon="121.774601"><ele>9</ele></trkpt>
+<trkpt lat="24.683616" lon="121.774624"><ele>7</ele></trkpt>
+<trkpt lat="24.684335" lon="121.774650"><ele>9</ele></trkpt>
+<trkpt lat="24.685054" lon="121.774677"><ele>12</ele></trkpt>
+<trkpt lat="24.685667" lon="121.774595"><ele>10</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.682997" lon="121.774601"><ele>9</ele></trkpt>
+<trkpt lat="24.682817" lon="121.774010"><ele>9</ele></trkpt>
+<trkpt lat="24.682832" lon="121.773219"><ele>13</ele></trkpt>
+<trkpt lat="24.682834" lon="121.773135"><ele>13</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.685329" lon="121.771999"><ele>8</ele></trkpt>
+<trkpt lat="24.685494" lon="121.772711"><ele>8</ele></trkpt>
+<trkpt lat="24.685574" lon="121.773497"><ele>7</ele></trkpt>
+<trkpt lat="24.685621" lon="121.773961"><ele>9</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

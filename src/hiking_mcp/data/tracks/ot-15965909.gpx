@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>老銃櫃步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15965909"><text>OpenStreetMap relation 15965909</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.627628" lon="120.951137"><name>登山口（低端）</name></wpt>
+<trk><name>老銃櫃步道</name>
+<trkseg>
+<trkpt lat="24.627628" lon="120.951137"><ele>158</ele></trkpt>
+<trkpt lat="24.628075" lon="120.950518"><ele>162</ele></trkpt>
+<trkpt lat="24.628491" lon="120.949898"><ele>163</ele></trkpt>
+<trkpt lat="24.629152" lon="120.949717"><ele>173</ele></trkpt>
+<trkpt lat="24.629861" lon="120.949678"><ele>187</ele></trkpt>
+<trkpt lat="24.630310" lon="120.949146"><ele>178</ele></trkpt>
+<trkpt lat="24.630620" lon="120.948451"><ele>169</ele></trkpt>
+<trkpt lat="24.631193" lon="120.947978"><ele>168</ele></trkpt>
+<trkpt lat="24.631827" lon="120.948293"><ele>162</ele></trkpt>
+<trkpt lat="24.632357" lon="120.948821"><ele>160</ele></trkpt>
+<trkpt lat="24.632999" lon="120.949170"><ele>166</ele></trkpt>
+<trkpt lat="24.633590" lon="120.949598"><ele>174</ele></trkpt>
+<trkpt lat="24.634117" lon="120.950120"><ele>176</ele></trkpt>
+<trkpt lat="24.634305" lon="120.950451"><ele>171</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

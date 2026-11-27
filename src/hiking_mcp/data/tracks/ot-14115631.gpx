@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中之關古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14115631"><text>OpenStreetMap relation 14115631</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.287523" lon="120.899150"><name>登山口（低端）</name></wpt>
+<trk><name>中之關古道</name>
+<trkseg>
+<trkpt lat="23.287523" lon="120.899150"><ele>1982</ele></trkpt>
+<trkpt lat="23.286847" lon="120.898967"><ele>2008</ele></trkpt>
+<trkpt lat="23.286430" lon="120.898379"><ele>2040</ele></trkpt>
+<trkpt lat="23.286115" lon="120.897677"><ele>2055</ele></trkpt>
+<trkpt lat="23.285645" lon="120.897846"><ele>2061</ele></trkpt>
+<trkpt lat="23.285245" lon="120.898454"><ele>2064</ele></trkpt>
+<trkpt lat="23.284607" lon="120.898789"><ele>2075</ele></trkpt>
+<trkpt lat="23.284162" lon="120.899382"><ele>2090</ele></trkpt>
+<trkpt lat="23.283835" lon="120.899930"><ele>2118</ele></trkpt>
+<trkpt lat="23.284002" lon="120.900645"><ele>2104</ele></trkpt>
+<trkpt lat="23.283573" lon="120.901218"><ele>2111</ele></trkpt>
+<trkpt lat="23.282921" lon="120.901524"><ele>2122</ele></trkpt>
+<trkpt lat="23.282294" lon="120.901884"><ele>2133</ele></trkpt>
+<trkpt lat="23.281765" lon="120.902399"><ele>2136</ele></trkpt>
+<trkpt lat="23.281212" lon="120.902814"><ele>2138</ele></trkpt>
+<trkpt lat="23.280596" lon="120.903137"><ele>2141</ele></trkpt>
+<trkpt lat="23.280101" lon="120.903254"><ele>2181</ele></trkpt>
+<trkpt lat="23.279696" lon="120.903793"><ele>2192</ele></trkpt>
+<trkpt lat="23.279853" lon="120.904158"><ele>2183</ele></trkpt>
+<trkpt lat="23.280275" lon="120.904782"><ele>2153</ele></trkpt>
+<trkpt lat="23.279767" lon="120.905041"><ele>2187</ele></trkpt>
+<trkpt lat="23.279076" lon="120.905049"><ele>2217</ele></trkpt>
+<trkpt lat="23.278566" lon="120.905429"><ele>2217</ele></trkpt>
+<trkpt lat="23.277853" lon="120.905436"><ele>2234</ele></trkpt>
+<trkpt lat="23.277251" lon="120.905779"><ele>2233</ele></trkpt>
+<trkpt lat="23.276724" lon="120.906221"><ele>2239</ele></trkpt>
+<trkpt lat="23.276139" lon="120.906452"><ele>2257</ele></trkpt>
+<trkpt lat="23.275756" lon="120.907065"><ele>2276</ele></trkpt>
+<trkpt lat="23.275676" lon="120.907537"><ele>2294</ele></trkpt>
+<trkpt lat="23.276097" lon="120.908155"><ele>2281</ele></trkpt>
+<trkpt lat="23.276407" lon="120.908817"><ele>2272</ele></trkpt>
+<trkpt lat="23.275975" lon="120.909214"><ele>2322</ele></trkpt>
+<trkpt lat="23.276319" lon="120.909881"><ele>2294</ele></trkpt>
+<trkpt lat="23.275987" lon="120.910309"><ele>2331</ele></trkpt>
+<trkpt lat="23.275997" lon="120.910947"><ele>2332</ele></trkpt>
+<trkpt lat="23.276161" lon="120.911687"><ele>2360</ele></trkpt>
+<trkpt lat="23.276638" lon="120.912253"><ele>2370</ele></trkpt>
+<trkpt lat="23.277169" lon="120.912772"><ele>2363</ele></trkpt>
+<trkpt lat="23.277692" lon="120.913293"><ele>2352</ele></trkpt>
+<trkpt lat="23.277191" lon="120.913723"><ele>2344</ele></trkpt>
+<trkpt lat="23.276687" lon="120.914258"><ele>2326</ele></trkpt>
+<trkpt lat="23.276785" lon="120.914903"><ele>2310</ele></trkpt>
+<trkpt lat="23.277403" lon="120.914772"><ele>2306</ele></trkpt>
+<trkpt lat="23.277978" lon="120.914537"><ele>2307</ele></trkpt>
+<trkpt lat="23.277797" lon="120.915164"><ele>2301</ele></trkpt>
+<trkpt lat="23.277267" lon="120.915220"><ele>2303</ele></trkpt>
+<trkpt lat="23.276947" lon="120.915035"><ele>2307</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

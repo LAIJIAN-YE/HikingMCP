@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>毘廬寺後山石階步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1192794249"><text>OpenStreetMap way 1192794249</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.288930" lon="120.743383"><name>登山口（低端）</name></wpt>
+<trk><name>毘廬寺後山石階步道</name>
+<trkseg>
+<trkpt lat="24.288930" lon="120.743383"><ele>331</ele></trkpt>
+<trkpt lat="24.288402" lon="120.743639"><ele>342</ele></trkpt>
+<trkpt lat="24.287847" lon="120.744130"><ele>365</ele></trkpt>
+<trkpt lat="24.287588" lon="120.744801"><ele>388</ele></trkpt>
+<trkpt lat="24.287603" lon="120.745512"><ele>405</ele></trkpt>
+<trkpt lat="24.287877" lon="120.746153"><ele>420</ele></trkpt>
+<trkpt lat="24.288531" lon="120.746160"><ele>407</ele></trkpt>
+<trkpt lat="24.289218" lon="120.746012"><ele>400</ele></trkpt>
+<trkpt lat="24.289722" lon="120.745526"><ele>392</ele></trkpt>
+<trkpt lat="24.290075" lon="120.744932"><ele>373</ele></trkpt>
+<trkpt lat="24.289724" lon="120.744404"><ele>363</ele></trkpt>
+<trkpt lat="24.289438" lon="120.744019"><ele>346</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

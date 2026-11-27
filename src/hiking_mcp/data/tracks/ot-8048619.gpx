@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>開高山西稜</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8048619"><text>OpenStreetMap relation 8048619</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.575271" lon="120.918088"><name>登山口（低端）</name></wpt>
+<trk><name>開高山西稜</name>
+<trkseg>
+<trkpt lat="23.575271" lon="120.918088"><ele>1216</ele></trkpt>
+<trkpt lat="23.575226" lon="120.918641"><ele>1221</ele></trkpt>
+<trkpt lat="23.575761" lon="120.918321"><ele>1247</ele></trkpt>
+<trkpt lat="23.575607" lon="120.919019"><ele>1254</ele></trkpt>
+<trkpt lat="23.575859" lon="120.919458"><ele>1274</ele></trkpt>
+<trkpt lat="23.576109" lon="120.918735"><ele>1280</ele></trkpt>
+<trkpt lat="23.576549" lon="120.918126"><ele>1298</ele></trkpt>
+<trkpt lat="23.577006" lon="120.917567"><ele>1315</ele></trkpt>
+<trkpt lat="23.577560" lon="120.917924"><ele>1358</ele></trkpt>
+<trkpt lat="23.577926" lon="120.918510"><ele>1397</ele></trkpt>
+<trkpt lat="23.578412" lon="120.919082"><ele>1432</ele></trkpt>
+<trkpt lat="23.578831" lon="120.919685"><ele>1460</ele></trkpt>
+<trkpt lat="23.579044" lon="120.920415"><ele>1493</ele></trkpt>
+<trkpt lat="23.579050" lon="120.921131"><ele>1537</ele></trkpt>
+<trkpt lat="23.579113" lon="120.921855"><ele>1592</ele></trkpt>
+<trkpt lat="23.579136" lon="120.922518"><ele>1620</ele></trkpt>
+<trkpt lat="23.579281" lon="120.923255"><ele>1658</ele></trkpt>
+<trkpt lat="23.579272" lon="120.923940"><ele>1700</ele></trkpt>
+<trkpt lat="23.579399" lon="120.924531"><ele>1723</ele></trkpt>
+<trkpt lat="23.579796" lon="120.925035"><ele>1750</ele></trkpt>
+<trkpt lat="23.579636" lon="120.925692"><ele>1776</ele></trkpt>
+<trkpt lat="23.579392" lon="120.926415"><ele>1802</ele></trkpt>
+<trkpt lat="23.579303" lon="120.927172"><ele>1848</ele></trkpt>
+<trkpt lat="23.579179" lon="120.927920"><ele>1874</ele></trkpt>
+<trkpt lat="23.579179" lon="120.928676"><ele>1895</ele></trkpt>
+<trkpt lat="23.579089" lon="120.929407"><ele>1931</ele></trkpt>
+<trkpt lat="23.578992" lon="120.930158"><ele>1970</ele></trkpt>
+<trkpt lat="23.578643" lon="120.930807"><ele>1989</ele></trkpt>
+<trkpt lat="23.578280" lon="120.931471"><ele>2027</ele></trkpt>
+<trkpt lat="23.578081" lon="120.932201"><ele>2070</ele></trkpt>
+<trkpt lat="23.578153" lon="120.932899"><ele>2104</ele></trkpt>
+<trkpt lat="23.577941" lon="120.933609"><ele>2144</ele></trkpt>
+<trkpt lat="23.577660" lon="120.933865"><ele>2144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

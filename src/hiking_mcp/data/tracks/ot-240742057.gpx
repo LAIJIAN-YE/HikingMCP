@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>月眉古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/240742057"><text>OpenStreetMap way 240742057</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.885513" lon="121.288379"><name>登山口（低端）</name></wpt>
+<trk><name>月眉古道</name>
+<trkseg>
+<trkpt lat="24.885513" lon="121.288379"><ele>117</ele></trkpt>
+<trkpt lat="24.885936" lon="121.289013"><ele>95</ele></trkpt>
+<trkpt lat="24.886452" lon="121.288583"><ele>92</ele></trkpt>
+<trkpt lat="24.885832" lon="121.288413"><ele>111</ele></trkpt>
+<trkpt lat="24.885153" lon="121.288175"><ele>121</ele></trkpt>
+<trkpt lat="24.884892" lon="121.288014"><ele>122</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

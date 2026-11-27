@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>磐石嶺登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/409014577"><text>OpenStreetMap way 409014577</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.038835" lon="121.725543"><name>登山口（低端）</name></wpt>
+<trk><name>磐石嶺登山步道</name>
+<trkseg>
+<trkpt lat="25.042101" lon="121.718256"><ele>524</ele></trkpt>
+<trkpt lat="25.041671" lon="121.718863"><ele>495</ele></trkpt>
+<trkpt lat="25.041207" lon="121.719349"><ele>484</ele></trkpt>
+<trkpt lat="25.041167" lon="121.720125"><ele>469</ele></trkpt>
+<trkpt lat="25.040827" lon="121.720078"><ele>465</ele></trkpt>
+<trkpt lat="25.040299" lon="121.720292"><ele>455</ele></trkpt>
+<trkpt lat="25.040009" lon="121.720988"><ele>426</ele></trkpt>
+<trkpt lat="25.039528" lon="121.721569"><ele>392</ele></trkpt>
+<trkpt lat="25.039058" lon="121.722146"><ele>369</ele></trkpt>
+<trkpt lat="25.038628" lon="121.722761"><ele>355</ele></trkpt>
+<trkpt lat="25.038559" lon="121.723510"><ele>351</ele></trkpt>
+<trkpt lat="25.038603" lon="121.724163"><ele>338</ele></trkpt>
+<trkpt lat="25.038487" lon="121.724723"><ele>328</ele></trkpt>
+<trkpt lat="25.038825" lon="121.725376"><ele>326</ele></trkpt>
+<trkpt lat="25.038835" lon="121.725543"><ele>323</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

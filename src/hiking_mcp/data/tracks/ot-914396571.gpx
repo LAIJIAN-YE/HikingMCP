@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>上谷關山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/914396571"><text>OpenStreetMap way 914396571</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.207769" lon="121.015219"><name>登山口（低端）</name></wpt>
+<trk><name>上谷關山步道</name>
+<trkseg>
+<trkpt lat="24.204326" lon="121.016545"><ele>991</ele></trkpt>
+<trkpt lat="24.205000" lon="121.016346"><ele>979</ele></trkpt>
+<trkpt lat="24.205623" lon="121.016046"><ele>935</ele></trkpt>
+<trkpt lat="24.206296" lon="121.015981"><ele>900</ele></trkpt>
+<trkpt lat="24.206890" lon="121.015674"><ele>883</ele></trkpt>
+<trkpt lat="24.207478" lon="121.015344"><ele>883</ele></trkpt>
+<trkpt lat="24.207769" lon="121.015219"><ele>883</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

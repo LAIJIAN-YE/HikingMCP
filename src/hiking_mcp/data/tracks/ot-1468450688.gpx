@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>迷糊步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1468450688"><text>OpenStreetMap way 1468450688</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.462405" lon="120.712253"><name>登山口（低端）</name></wpt>
+<trk><name>迷糊步道</name>
+<trkseg>
+<trkpt lat="23.477101" lon="120.717069"><ele>1340</ele></trkpt>
+<trkpt lat="23.476778" lon="120.716475"><ele>1334</ele></trkpt>
+<trkpt lat="23.476574" lon="120.715940"><ele>1329</ele></trkpt>
+<trkpt lat="23.475955" lon="120.715702"><ele>1320</ele></trkpt>
+<trkpt lat="23.475464" lon="120.715308"><ele>1303</ele></trkpt>
+<trkpt lat="23.474838" lon="120.715116"><ele>1296</ele></trkpt>
+<trkpt lat="23.474423" lon="120.714609"><ele>1288</ele></trkpt>
+<trkpt lat="23.473881" lon="120.714229"><ele>1280</ele></trkpt>
+<trkpt lat="23.473191" lon="120.714193"><ele>1270</ele></trkpt>
+<trkpt lat="23.472962" lon="120.714676"><ele>1273</ele></trkpt>
+<trkpt lat="23.472308" lon="120.714798"><ele>1261</ele></trkpt>
+<trkpt lat="23.471771" lon="120.715230"><ele>1256</ele></trkpt>
+<trkpt lat="23.471141" lon="120.715112"><ele>1246</ele></trkpt>
+<trkpt lat="23.470497" lon="120.714879"><ele>1232</ele></trkpt>
+<trkpt lat="23.470121" lon="120.715449"><ele>1242</ele></trkpt>
+<trkpt lat="23.469457" lon="120.715254"><ele>1235</ele></trkpt>
+<trkpt lat="23.468783" lon="120.715067"><ele>1215</ele></trkpt>
+<trkpt lat="23.468315" lon="120.715064"><ele>1211</ele></trkpt>
+<trkpt lat="23.467606" lon="120.715119"><ele>1204</ele></trkpt>
+<trkpt lat="23.466903" lon="120.715168"><ele>1201</ele></trkpt>
+<trkpt lat="23.466457" lon="120.714736"><ele>1177</ele></trkpt>
+<trkpt lat="23.465867" lon="120.714526"><ele>1168</ele></trkpt>
+<trkpt lat="23.465405" lon="120.714186"><ele>1153</ele></trkpt>
+<trkpt lat="23.464714" lon="120.714097"><ele>1145</ele></trkpt>
+<trkpt lat="23.464032" lon="120.713980"><ele>1146</ele></trkpt>
+<trkpt lat="23.463368" lon="120.713760"><ele>1131</ele></trkpt>
+<trkpt lat="23.462744" lon="120.713709"><ele>1119</ele></trkpt>
+<trkpt lat="23.462292" lon="120.713152"><ele>1124</ele></trkpt>
+<trkpt lat="23.462484" lon="120.712450"><ele>1135</ele></trkpt>
+<trkpt lat="23.462405" lon="120.712253"><ele>1133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

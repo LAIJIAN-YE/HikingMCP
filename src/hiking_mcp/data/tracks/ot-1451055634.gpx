@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芎蕉坪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1451055634"><text>OpenStreetMap way 1451055634</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.198352" lon="121.648995"><name>登山口（低端）</name></wpt>
+<trk><name>芎蕉坪古道</name>
+<trkseg>
+<trkpt lat="25.197073" lon="121.653958"><ele>74</ele></trkpt>
+<trkpt lat="25.197232" lon="121.653241"><ele>73</ele></trkpt>
+<trkpt lat="25.197301" lon="121.652491"><ele>60</ele></trkpt>
+<trkpt lat="25.197452" lon="121.651751"><ele>59</ele></trkpt>
+<trkpt lat="25.197814" lon="121.651073"><ele>48</ele></trkpt>
+<trkpt lat="25.198159" lon="121.650552"><ele>46</ele></trkpt>
+<trkpt lat="25.198067" lon="121.649810"><ele>47</ele></trkpt>
+<trkpt lat="25.198308" lon="121.649146"><ele>38</ele></trkpt>
+<trkpt lat="25.198352" lon="121.648995"><ele>35</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

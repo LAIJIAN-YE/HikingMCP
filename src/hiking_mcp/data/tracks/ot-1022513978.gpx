@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>馬都安古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1022513978"><text>OpenStreetMap way 1022513978</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.427681" lon="120.933979"><name>登山口（低端）</name></wpt>
+<trk><name>馬都安古道</name>
+<trkseg>
+<trkpt lat="24.418264" lon="120.936798"><ele>982</ele></trkpt>
+<trkpt lat="24.418805" lon="120.937214"><ele>1004</ele></trkpt>
+<trkpt lat="24.419464" lon="120.937517"><ele>1016</ele></trkpt>
+<trkpt lat="24.420131" lon="120.937777"><ele>1021</ele></trkpt>
+<trkpt lat="24.420756" lon="120.937605"><ele>1018</ele></trkpt>
+<trkpt lat="24.421409" lon="120.937645"><ele>988</ele></trkpt>
+<trkpt lat="24.421948" lon="120.937137"><ele>957</ele></trkpt>
+<trkpt lat="24.422537" lon="120.936686"><ele>946</ele></trkpt>
+<trkpt lat="24.423188" lon="120.936365"><ele>938</ele></trkpt>
+<trkpt lat="24.423835" lon="120.936088"><ele>916</ele></trkpt>
+<trkpt lat="24.424532" lon="120.936010"><ele>876</ele></trkpt>
+<trkpt lat="24.424974" lon="120.935880"><ele>851</ele></trkpt>
+<trkpt lat="24.425657" lon="120.935664"><ele>840</ele></trkpt>
+<trkpt lat="24.426054" lon="120.935052"><ele>805</ele></trkpt>
+<trkpt lat="24.426311" lon="120.934328"><ele>767</ele></trkpt>
+<trkpt lat="24.426866" lon="120.933895"><ele>750</ele></trkpt>
+<trkpt lat="24.427133" lon="120.934551"><ele>742</ele></trkpt>
+<trkpt lat="24.427680" lon="120.934258"><ele>703</ele></trkpt>
+<trkpt lat="24.427681" lon="120.933979"><ele>704</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大平山山腰古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17736016"><text>OpenStreetMap relation 17736016</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.970488" lon="121.845241"><name>登山口（低端）</name></wpt>
+<trk><name>大平山山腰古道</name>
+<trkseg>
+<trkpt lat="24.970488" lon="121.845241"><ele>453</ele></trkpt>
+<trkpt lat="24.970479" lon="121.844541"><ele>454</ele></trkpt>
+<trkpt lat="24.970217" lon="121.843805"><ele>448</ele></trkpt>
+<trkpt lat="24.970399" lon="121.843051"><ele>447</ele></trkpt>
+<trkpt lat="24.970728" lon="121.842345"><ele>446</ele></trkpt>
+<trkpt lat="24.970780" lon="121.841574"><ele>447</ele></trkpt>
+<trkpt lat="24.971003" lon="121.841081"><ele>441</ele></trkpt>
+<trkpt lat="24.971643" lon="121.840851"><ele>441</ele></trkpt>
+<trkpt lat="24.971686" lon="121.840148"><ele>433</ele></trkpt>
+<trkpt lat="24.971937" lon="121.839836"><ele>434</ele></trkpt>
+<trkpt lat="24.972131" lon="121.839131"><ele>425</ele></trkpt>
+<trkpt lat="24.972695" lon="121.838893"><ele>433</ele></trkpt>
+<trkpt lat="24.973105" lon="121.838744"><ele>442</ele></trkpt>
+<trkpt lat="24.973257" lon="121.838003"><ele>421</ele></trkpt>
+<trkpt lat="24.973640" lon="121.837539"><ele>415</ele></trkpt>
+<trkpt lat="24.974215" lon="121.837136"><ele>415</ele></trkpt>
+<trkpt lat="24.974543" lon="121.837066"><ele>408</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.971836" lon="121.847746"><ele>450</ele></trkpt>
+<trkpt lat="24.971346" lon="121.847198"><ele>453</ele></trkpt>
+<trkpt lat="24.970663" lon="121.847004"><ele>449</ele></trkpt>
+<trkpt lat="24.970137" lon="121.846550"><ele>446</ele></trkpt>
+<trkpt lat="24.970219" lon="121.845774"><ele>448</ele></trkpt>
+<trkpt lat="24.970488" lon="121.845241"><ele>453</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

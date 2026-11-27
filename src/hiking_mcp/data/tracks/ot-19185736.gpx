@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>遊龍湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19185736"><text>OpenStreetMap relation 19185736</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.607444" lon="120.710856"><name>登山口（低端）</name></wpt>
+<trk><name>遊龍湖步道</name>
+<trkseg>
+<trkpt lat="23.607602" lon="120.709829"><ele>1212</ele></trkpt>
+<trkpt lat="23.607368" lon="120.710538"><ele>1202</ele></trkpt>
+<trkpt lat="23.607317" lon="120.710858"><ele>1193</ele></trkpt>
+<trkpt lat="23.607100" lon="120.711257"><ele>1176</ele></trkpt>
+<trkpt lat="23.606699" lon="120.711854"><ele>1151</ele></trkpt>
+<trkpt lat="23.606116" lon="120.712230"><ele>1124</ele></trkpt>
+<trkpt lat="23.605702" lon="120.712293"><ele>1114</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.608856" lon="120.710959"><ele>1233</ele></trkpt>
+<trkpt lat="23.608269" lon="120.710608"><ele>1214</ele></trkpt>
+<trkpt lat="23.607800" lon="120.710750"><ele>1202</ele></trkpt>
+<trkpt lat="23.607444" lon="120.710856"><ele>1195</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

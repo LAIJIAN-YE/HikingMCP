@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>指南慈惠堂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18915845"><text>OpenStreetMap relation 18915845</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.977512" lon="121.583580"><name>登山口（低端）</name></wpt>
+<trk><name>指南慈惠堂步道</name>
+<trkseg>
+<trkpt lat="24.977512" lon="121.583580"><ele>95</ele></trkpt>
+<trkpt lat="24.978126" lon="121.583609"><ele>116</ele></trkpt>
+<trkpt lat="24.978540" lon="121.584069"><ele>146</ele></trkpt>
+<trkpt lat="24.978786" lon="121.584763"><ele>177</ele></trkpt>
+<trkpt lat="24.979335" lon="121.584624"><ele>178</ele></trkpt>
+<trkpt lat="24.979754" lon="121.585194"><ele>182</ele></trkpt>
+<trkpt lat="24.979977" lon="121.585362"><ele>185</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

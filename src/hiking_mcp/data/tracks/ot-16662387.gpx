@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中正山親山步道-嶺頭線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16662387"><text>OpenStreetMap relation 16662387</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.149594" lon="121.514010"><name>登山口（低端）</name></wpt>
+<trk><name>中正山親山步道-嶺頭線</name>
+<trkseg>
+<trkpt lat="25.149594" lon="121.514010"><ele>251</ele></trkpt>
+<trkpt lat="25.149863" lon="121.513704"><ele>270</ele></trkpt>
+<trkpt lat="25.150321" lon="121.513302"><ele>302</ele></trkpt>
+<trkpt lat="25.150983" lon="121.513128"><ele>314</ele></trkpt>
+<trkpt lat="25.151676" lon="121.513138"><ele>325</ele></trkpt>
+<trkpt lat="25.152358" lon="121.512905"><ele>352</ele></trkpt>
+<trkpt lat="25.152850" lon="121.513024"><ele>366</ele></trkpt>
+<trkpt lat="25.153253" lon="121.512499"><ele>394</ele></trkpt>
+<trkpt lat="25.153656" lon="121.511979"><ele>424</ele></trkpt>
+<trkpt lat="25.153983" lon="121.511377"><ele>442</ele></trkpt>
+<trkpt lat="25.154540" lon="121.511218"><ele>469</ele></trkpt>
+<trkpt lat="25.155155" lon="121.511341"><ele>497</ele></trkpt>
+<trkpt lat="25.155834" lon="121.511501"><ele>513</ele></trkpt>
+<trkpt lat="25.155924" lon="121.511419"><ele>514</ele></trkpt>
+<trkpt lat="25.156103" lon="121.511799"><ele>519</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>臨時步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1222030824"><text>OpenStreetMap way 1222030824</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.392696" lon="121.255247"><name>登山口（低端）</name></wpt>
+<trk><name>臨時步道</name>
+<trkseg>
+<trkpt lat="24.390214" lon="121.256277"><ele>3200</ele></trkpt>
+<trkpt lat="24.390575" lon="121.255612"><ele>3198</ele></trkpt>
+<trkpt lat="24.391038" lon="121.255042"><ele>3198</ele></trkpt>
+<trkpt lat="24.391373" lon="121.254415"><ele>3198</ele></trkpt>
+<trkpt lat="24.391994" lon="121.254165"><ele>3187</ele></trkpt>
+<trkpt lat="24.392604" lon="121.253827"><ele>3187</ele></trkpt>
+<trkpt lat="24.392612" lon="121.254248"><ele>3164</ele></trkpt>
+<trkpt lat="24.392797" lon="121.253491"><ele>3197</ele></trkpt>
+<trkpt lat="24.392932" lon="121.253177"><ele>3208</ele></trkpt>
+<trkpt lat="24.392769" lon="121.253946"><ele>3174</ele></trkpt>
+<trkpt lat="24.392715" lon="121.254678"><ele>3144</ele></trkpt>
+<trkpt lat="24.392789" lon="121.255104"><ele>3125</ele></trkpt>
+<trkpt lat="24.392696" lon="121.255247"><ele>3124</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

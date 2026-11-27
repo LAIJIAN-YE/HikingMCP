@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>綠水合流步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7420562"><text>OpenStreetMap relation 7420562</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.178532" lon="121.512126"><name>登山口（低端）</name></wpt>
+<trk><name>綠水合流步道</name>
+<trkseg>
+<trkpt lat="24.179193" lon="121.508054"><ele>429</ele></trkpt>
+<trkpt lat="24.179812" lon="121.508095"><ele>438</ele></trkpt>
+<trkpt lat="24.180451" lon="121.508381"><ele>447</ele></trkpt>
+<trkpt lat="24.181024" lon="121.508790"><ele>455</ele></trkpt>
+<trkpt lat="24.180559" lon="121.509257"><ele>443</ele></trkpt>
+<trkpt lat="24.180112" lon="121.509696"><ele>420</ele></trkpt>
+<trkpt lat="24.180073" lon="121.510449"><ele>456</ele></trkpt>
+<trkpt lat="24.179545" lon="121.510909"><ele>388</ele></trkpt>
+<trkpt lat="24.179151" lon="121.511461"><ele>428</ele></trkpt>
+<trkpt lat="24.178957" lon="121.512184"><ele>474</ele></trkpt>
+<trkpt lat="24.178616" lon="121.512877"><ele>469</ele></trkpt>
+<trkpt lat="24.178171" lon="121.513419"><ele>431</ele></trkpt>
+<trkpt lat="24.178046" lon="121.514196"><ele>444</ele></trkpt>
+<trkpt lat="24.177997" lon="121.514982"><ele>456</ele></trkpt>
+<trkpt lat="24.177786" lon="121.515730"><ele>449</ele></trkpt>
+<trkpt lat="24.177482" lon="121.516295"><ele>429</ele></trkpt>
+<trkpt lat="24.177480" lon="121.515513"><ele>430</ele></trkpt>
+<trkpt lat="24.177488" lon="121.514756"><ele>415</ele></trkpt>
+<trkpt lat="24.177684" lon="121.514066"><ele>416</ele></trkpt>
+<trkpt lat="24.177860" lon="121.513387"><ele>416</ele></trkpt>
+<trkpt lat="24.178273" lon="121.512773"><ele>425</ele></trkpt>
+<trkpt lat="24.178532" lon="121.512126"><ele>404</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

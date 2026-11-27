@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>李棟山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/649796265"><text>OpenStreetMap way 649796265</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.689727" lon="121.309806"><name>登山口（低端）</name></wpt>
+<trk><name>李棟山步道</name>
+<trkseg>
+<trkpt lat="24.689727" lon="121.309806"><ele>1528</ele></trkpt>
+<trkpt lat="24.690016" lon="121.309349"><ele>1566</ele></trkpt>
+<trkpt lat="24.690272" lon="121.309075"><ele>1590</ele></trkpt>
+<trkpt lat="24.690053" lon="121.308600"><ele>1607</ele></trkpt>
+<trkpt lat="24.690577" lon="121.308580"><ele>1633</ele></trkpt>
+<trkpt lat="24.690495" lon="121.308247"><ele>1646</ele></trkpt>
+<trkpt lat="24.690541" lon="121.307508"><ele>1677</ele></trkpt>
+<trkpt lat="24.690022" lon="121.306998"><ele>1704</ele></trkpt>
+<trkpt lat="24.689764" lon="121.306711"><ele>1709</ele></trkpt>
+<trkpt lat="24.690114" lon="121.306376"><ele>1738</ele></trkpt>
+<trkpt lat="24.690561" lon="121.305889"><ele>1769</ele></trkpt>
+<trkpt lat="24.690963" lon="121.305589"><ele>1808</ele></trkpt>
+<trkpt lat="24.691505" lon="121.305206"><ele>1843</ele></trkpt>
+<trkpt lat="24.692056" lon="121.304812"><ele>1875</ele></trkpt>
+<trkpt lat="24.692493" lon="121.304276"><ele>1901</ele></trkpt>
+<trkpt lat="24.692821" lon="121.303695"><ele>1913</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

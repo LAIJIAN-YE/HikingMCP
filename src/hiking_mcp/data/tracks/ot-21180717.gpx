@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>新機親不知子海上古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/21180717"><text>OpenStreetMap relation 21180717</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.673468" lon="121.545408"><name>登山口（低端）</name></wpt>
+<trk><name>新機親不知子海上古道</name>
+<trkseg>
+<trkpt lat="23.675530" lon="121.545283"><ele>46</ele></trkpt>
+<trkpt lat="23.676231" lon="121.545449"><ele>24</ele></trkpt>
+<trkpt lat="23.676947" lon="121.545522"><ele>55</ele></trkpt>
+<trkpt lat="23.677653" lon="121.545667"><ele>51</ele></trkpt>
+<trkpt lat="23.678332" lon="121.545918"><ele>39</ele></trkpt>
+<trkpt lat="23.678803" lon="121.545877"><ele>32</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.675492" lon="121.545279"><ele>48</ele></trkpt>
+<trkpt lat="23.674849" lon="121.545304"><ele>39</ele></trkpt>
+<trkpt lat="23.674134" lon="121.545247"><ele>30</ele></trkpt>
+<trkpt lat="23.673468" lon="121.545408"><ele>21</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麗山橋口步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7444773"><text>OpenStreetMap relation 7444773</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.025444" lon="121.599090"><name>登山口（低端）</name></wpt>
+<trk><name>麗山橋口步道</name>
+<trkseg>
+<trkpt lat="25.025444" lon="121.599090"><ele>80</ele></trkpt>
+<trkpt lat="25.026135" lon="121.599000"><ele>95</ele></trkpt>
+<trkpt lat="25.026782" lon="121.598740"><ele>112</ele></trkpt>
+<trkpt lat="25.027417" lon="121.598882"><ele>118</ele></trkpt>
+<trkpt lat="25.027775" lon="121.598295"><ele>121</ele></trkpt>
+<trkpt lat="25.028417" lon="121.598028"><ele>132</ele></trkpt>
+<trkpt lat="25.029019" lon="121.597608"><ele>146</ele></trkpt>
+<trkpt lat="25.029363" lon="121.597073"><ele>154</ele></trkpt>
+<trkpt lat="25.029942" lon="121.596780"><ele>164</ele></trkpt>
+<trkpt lat="25.030604" lon="121.596529"><ele>174</ele></trkpt>
+<trkpt lat="25.030846" lon="121.595944"><ele>177</ele></trkpt>
+<trkpt lat="25.031267" lon="121.595447"><ele>180</ele></trkpt>
+<trkpt lat="25.031837" lon="121.595012"><ele>185</ele></trkpt>
+<trkpt lat="25.032419" lon="121.594607"><ele>192</ele></trkpt>
+<trkpt lat="25.032504" lon="121.594558"><ele>193</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

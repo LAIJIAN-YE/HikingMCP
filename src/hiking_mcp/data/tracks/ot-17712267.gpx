@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>賞景健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17712267"><text>OpenStreetMap relation 17712267</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.997586" lon="121.327101"><name>登山口（低端）</name></wpt>
+<trk><name>賞景健康步道</name>
+<trkseg>
+<trkpt lat="24.997586" lon="121.327101"><ele>101</ele></trkpt>
+<trkpt lat="24.997860" lon="121.327770"><ele>109</ele></trkpt>
+<trkpt lat="24.998190" lon="121.328462"><ele>128</ele></trkpt>
+<trkpt lat="24.998258" lon="121.328951"><ele>138</ele></trkpt>
+<trkpt lat="24.998957" lon="121.329106"><ele>144</ele></trkpt>
+<trkpt lat="24.999645" lon="121.329330"><ele>154</ele></trkpt>
+<trkpt lat="25.000172" lon="121.329852"><ele>164</ele></trkpt>
+<trkpt lat="25.000847" lon="121.329967"><ele>177</ele></trkpt>
+<trkpt lat="25.001533" lon="121.330155"><ele>179</ele></trkpt>
+<trkpt lat="25.002092" lon="121.330607"><ele>189</ele></trkpt>
+<trkpt lat="25.002658" lon="121.331063"><ele>197</ele></trkpt>
+<trkpt lat="25.002710" lon="121.331110"><ele>197</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

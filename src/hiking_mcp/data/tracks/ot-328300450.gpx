@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>內溝溪自然生態步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/328300450"><text>OpenStreetMap way 328300450</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.078506" lon="121.623907"><name>登山口（低端）</name></wpt>
+<trk><name>內溝溪自然生態步道</name>
+<trkseg>
+<trkpt lat="25.082074" lon="121.624435"><ele>18</ele></trkpt>
+<trkpt lat="25.081501" lon="121.624856"><ele>22</ele></trkpt>
+<trkpt lat="25.080893" lon="121.624668"><ele>14</ele></trkpt>
+<trkpt lat="25.080402" lon="121.624309"><ele>14</ele></trkpt>
+<trkpt lat="25.079722" lon="121.624236"><ele>14</ele></trkpt>
+<trkpt lat="25.079092" lon="121.624524"><ele>16</ele></trkpt>
+<trkpt lat="25.078665" lon="121.623945"><ele>17</ele></trkpt>
+<trkpt lat="25.078506" lon="121.623907"><ele>16</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

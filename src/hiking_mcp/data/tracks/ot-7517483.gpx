@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳳凰山南嶺線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7517483"><text>OpenStreetMap relation 7517483</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.661361" lon="120.807333"><name>登山口（低端）</name></wpt>
+<trk><name>鳳凰山南嶺線</name>
+<trkseg>
+<trkpt lat="23.648676" lon="120.804134"><ele>1991</ele></trkpt>
+<trkpt lat="23.649229" lon="120.804513"><ele>1978</ele></trkpt>
+<trkpt lat="23.649838" lon="120.804832"><ele>1945</ele></trkpt>
+<trkpt lat="23.650292" lon="120.805435"><ele>1925</ele></trkpt>
+<trkpt lat="23.650782" lon="120.805977"><ele>1900</ele></trkpt>
+<trkpt lat="23.651445" lon="120.806101"><ele>1870</ele></trkpt>
+<trkpt lat="23.652099" lon="120.806332"><ele>1859</ele></trkpt>
+<trkpt lat="23.652776" lon="120.806568"><ele>1855</ele></trkpt>
+<trkpt lat="23.653421" lon="120.806900"><ele>1846</ele></trkpt>
+<trkpt lat="23.653883" lon="120.807488"><ele>1852</ele></trkpt>
+<trkpt lat="23.654517" lon="120.807515"><ele>1871</ele></trkpt>
+<trkpt lat="23.654773" lon="120.806818"><ele>1838</ele></trkpt>
+<trkpt lat="23.655206" lon="120.806358"><ele>1805</ele></trkpt>
+<trkpt lat="23.655853" lon="120.806447"><ele>1826</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.648540" lon="120.803095"><ele>1971</ele></trkpt>
+<trkpt lat="23.648713" lon="120.803835"><ele>1992</ele></trkpt>
+<trkpt lat="23.648575" lon="120.803662"><ele>1986</ele></trkpt>
+<trkpt lat="23.648380" lon="120.802911"><ele>1970</ele></trkpt>
+<trkpt lat="23.647857" lon="120.802670"><ele>1973</ele></trkpt>
+<trkpt lat="23.647439" lon="120.802156"><ele>1967</ele></trkpt>
+<trkpt lat="23.647364" lon="120.801622"><ele>1973</ele></trkpt>
+<trkpt lat="23.647524" lon="120.800911"><ele>1989</ele></trkpt>
+<trkpt lat="23.647659" lon="120.800835"><ele>1995</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.655853" lon="120.806447"><ele>1826</ele></trkpt>
+<trkpt lat="23.656546" lon="120.806382"><ele>1839</ele></trkpt>
+<trkpt lat="23.657205" lon="120.806141"><ele>1827</ele></trkpt>
+<trkpt lat="23.657898" lon="120.806337"><ele>1825</ele></trkpt>
+<trkpt lat="23.658607" lon="120.806384"><ele>1828</ele></trkpt>
+<trkpt lat="23.659316" lon="120.806481"><ele>1806</ele></trkpt>
+<trkpt lat="23.660010" lon="120.806623"><ele>1806</ele></trkpt>
+<trkpt lat="23.660695" lon="120.806701"><ele>1805</ele></trkpt>
+<trkpt lat="23.661243" lon="120.807028"><ele>1794</ele></trkpt>
+<trkpt lat="23.661361" lon="120.807333"><ele>1795</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

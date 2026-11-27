@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>羊頭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7424616"><text>OpenStreetMap relation 7424616</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.194056" lon="121.384576"><name>登山口（低端）</name></wpt>
+<trk><name>羊頭山步道</name>
+<trkseg>
+<trkpt lat="24.208275" lon="121.379784"><ele>3007</ele></trkpt>
+<trkpt lat="24.207941" lon="121.379605"><ele>2979</ele></trkpt>
+<trkpt lat="24.207859" lon="121.378882"><ele>2945</ele></trkpt>
+<trkpt lat="24.207987" lon="121.378165"><ele>2962</ele></trkpt>
+<trkpt lat="24.208170" lon="121.377515"><ele>2967</ele></trkpt>
+<trkpt lat="24.208175" lon="121.376879"><ele>2974</ele></trkpt>
+<trkpt lat="24.207691" lon="121.376390"><ele>2957</ele></trkpt>
+<trkpt lat="24.207260" lon="121.375822"><ele>2939</ele></trkpt>
+<trkpt lat="24.206913" lon="121.375198"><ele>2941</ele></trkpt>
+<trkpt lat="24.206837" lon="121.374466"><ele>2973</ele></trkpt>
+<trkpt lat="24.206716" lon="121.373771"><ele>2973</ele></trkpt>
+<trkpt lat="24.206771" lon="121.373105"><ele>3008</ele></trkpt>
+<trkpt lat="24.206700" lon="121.372331"><ele>3032</ele></trkpt>
+<trkpt lat="24.206149" lon="121.372200"><ele>3001</ele></trkpt>
+<trkpt lat="24.205596" lon="121.372652"><ele>2958</ele></trkpt>
+<trkpt lat="24.205049" lon="121.372969"><ele>2917</ele></trkpt>
+<trkpt lat="24.204592" lon="121.373289"><ele>2877</ele></trkpt>
+<trkpt lat="24.204054" lon="121.373751"><ele>2835</ele></trkpt>
+<trkpt lat="24.203577" lon="121.373765"><ele>2819</ele></trkpt>
+<trkpt lat="24.202945" lon="121.374016"><ele>2780</ele></trkpt>
+<trkpt lat="24.202288" lon="121.374118"><ele>2748</ele></trkpt>
+<trkpt lat="24.201740" lon="121.374364"><ele>2726</ele></trkpt>
+<trkpt lat="24.201066" lon="121.374487"><ele>2691</ele></trkpt>
+<trkpt lat="24.200586" lon="121.375039"><ele>2651</ele></trkpt>
+<trkpt lat="24.200259" lon="121.375707"><ele>2616</ele></trkpt>
+<trkpt lat="24.199819" lon="121.376242"><ele>2591</ele></trkpt>
+<trkpt lat="24.199789" lon="121.376974"><ele>2564</ele></trkpt>
+<trkpt lat="24.199648" lon="121.377702"><ele>2534</ele></trkpt>
+<trkpt lat="24.199458" lon="121.378124"><ele>2524</ele></trkpt>
+<trkpt lat="24.199006" lon="121.378640"><ele>2497</ele></trkpt>
+<trkpt lat="24.198388" lon="121.378782"><ele>2472</ele></trkpt>
+<trkpt lat="24.198055" lon="121.379195"><ele>2435</ele></trkpt>
+<trkpt lat="24.197455" lon="121.379412"><ele>2405</ele></trkpt>
+<trkpt lat="24.197063" lon="121.379936"><ele>2366</ele></trkpt>
+<trkpt lat="24.197143" lon="121.380526"><ele>2323</ele></trkpt>
+<trkpt lat="24.196694" lon="121.380623"><ele>2288</ele></trkpt>
+<trkpt lat="24.196287" lon="121.380874"><ele>2245</ele></trkpt>
+<trkpt lat="24.195755" lon="121.381328"><ele>2197</ele></trkpt>
+<trkpt lat="24.195533" lon="121.381842"><ele>2159</ele></trkpt>
+<trkpt lat="24.195022" lon="121.382137"><ele>2121</ele></trkpt>
+<trkpt lat="24.194452" lon="121.382592"><ele>2101</ele></trkpt>
+<trkpt lat="24.193984" lon="121.383164"><ele>2070</ele></trkpt>
+<trkpt lat="24.193840" lon="121.383737"><ele>2038</ele></trkpt>
+<trkpt lat="24.193826" lon="121.384269"><ele>2021</ele></trkpt>
+<trkpt lat="24.194056" lon="121.384576"><ele>2022</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

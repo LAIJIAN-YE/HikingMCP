@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>花石溪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1260589735"><text>OpenStreetMap way 1260589735</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.525362" lon="120.713265"><name>登山口（低端）</name></wpt>
+<trk><name>花石溪步道</name>
+<trkseg>
+<trkpt lat="23.525362" lon="120.713265"><ele>1176</ele></trkpt>
+<trkpt lat="23.525304" lon="120.713950"><ele>1174</ele></trkpt>
+<trkpt lat="23.524813" lon="120.713615"><ele>1202</ele></trkpt>
+<trkpt lat="23.524245" lon="120.713270"><ele>1253</ele></trkpt>
+<trkpt lat="23.523684" lon="120.712799"><ele>1290</ele></trkpt>
+<trkpt lat="23.523098" lon="120.712372"><ele>1322</ele></trkpt>
+<trkpt lat="23.522936" lon="120.712349"><ele>1328</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

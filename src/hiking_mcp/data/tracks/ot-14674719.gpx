@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>拳山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14674719"><text>OpenStreetMap relation 14674719</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.005889" lon="121.576802"><name>登山口（低端）</name></wpt>
+<trk><name>拳山古道</name>
+<trkseg>
+<trkpt lat="25.005889" lon="121.576802"><ele>40</ele></trkpt>
+<trkpt lat="25.006008" lon="121.576066"><ele>39</ele></trkpt>
+<trkpt lat="25.006278" lon="121.575370"><ele>44</ele></trkpt>
+<trkpt lat="25.006864" lon="121.574991"><ele>48</ele></trkpt>
+<trkpt lat="25.007448" lon="121.574633"><ele>52</ele></trkpt>
+<trkpt lat="25.007716" lon="121.573898"><ele>67</ele></trkpt>
+<trkpt lat="25.008232" lon="121.573572"><ele>76</ele></trkpt>
+<trkpt lat="25.008393" lon="121.572838"><ele>97</ele></trkpt>
+<trkpt lat="25.008841" lon="121.572410"><ele>108</ele></trkpt>
+<trkpt lat="25.009481" lon="121.572160"><ele>120</ele></trkpt>
+<trkpt lat="25.010090" lon="121.571791"><ele>129</ele></trkpt>
+<trkpt lat="25.010775" lon="121.571633"><ele>133</ele></trkpt>
+<trkpt lat="25.011264" lon="121.571613"><ele>144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

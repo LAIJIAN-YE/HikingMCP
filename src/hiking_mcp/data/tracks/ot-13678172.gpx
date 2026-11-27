@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>澀水森林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13678172"><text>OpenStreetMap relation 13678172</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.924704" lon="120.918925"><name>登山口（低端）</name></wpt>
+<trk><name>澀水森林步道</name>
+<trkseg>
+<trkpt lat="23.924704" lon="120.918925"><ele>574</ele></trkpt>
+<trkpt lat="23.925299" lon="120.919293"><ele>584</ele></trkpt>
+<trkpt lat="23.925879" lon="120.919756"><ele>608</ele></trkpt>
+<trkpt lat="23.926319" lon="120.920178"><ele>621</ele></trkpt>
+<trkpt lat="23.926851" lon="120.920619"><ele>626</ele></trkpt>
+<trkpt lat="23.927463" lon="120.920247"><ele>633</ele></trkpt>
+<trkpt lat="23.927812" lon="120.919599"><ele>634</ele></trkpt>
+<trkpt lat="23.928173" lon="120.918943"><ele>633</ele></trkpt>
+<trkpt lat="23.928083" lon="120.918210"><ele>639</ele></trkpt>
+<trkpt lat="23.928350" lon="120.917498"><ele>641</ele></trkpt>
+<trkpt lat="23.928746" lon="120.917528"><ele>641</ele></trkpt>
+<trkpt lat="23.929295" lon="120.917189"><ele>648</ele></trkpt>
+<trkpt lat="23.929877" lon="120.917558"><ele>642</ele></trkpt>
+<trkpt lat="23.930449" lon="120.917232"><ele>632</ele></trkpt>
+<trkpt lat="23.931030" lon="120.916783"><ele>626</ele></trkpt>
+<trkpt lat="23.931360" lon="120.916159"><ele>610</ele></trkpt>
+<trkpt lat="23.932034" lon="120.916162"><ele>613</ele></trkpt>
+<trkpt lat="23.932621" lon="120.915758"><ele>587</ele></trkpt>
+<trkpt lat="23.932427" lon="120.915070"><ele>569</ele></trkpt>
+<trkpt lat="23.932040" lon="120.915209"><ele>571</ele></trkpt>
+<trkpt lat="23.931949" lon="120.915324"><ele>574</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.924116" lon="120.919023"><ele>569</ele></trkpt>
+<trkpt lat="23.924584" lon="120.918942"><ele>573</ele></trkpt>
+<trkpt lat="23.923869" lon="120.919007"><ele>567</ele></trkpt>
+<trkpt lat="23.923217" lon="120.919205"><ele>566</ele></trkpt>
+<trkpt lat="23.923036" lon="120.919927"><ele>571</ele></trkpt>
+<trkpt lat="23.922991" lon="120.920692"><ele>570</ele></trkpt>
+<trkpt lat="23.922532" lon="120.921184"><ele>567</ele></trkpt>
+<trkpt lat="23.921980" lon="120.921675"><ele>573</ele></trkpt>
+<trkpt lat="23.921355" lon="120.921366"><ele>568</ele></trkpt>
+<trkpt lat="23.920840" lon="120.920987"><ele>573</ele></trkpt>
+<trkpt lat="23.920139" lon="120.921147"><ele>574</ele></trkpt>
+<trkpt lat="23.919423" lon="120.921091"><ele>575</ele></trkpt>
+<trkpt lat="23.919011" lon="120.920561"><ele>573</ele></trkpt>
+<trkpt lat="23.918727" lon="120.919838"><ele>576</ele></trkpt>
+<trkpt lat="23.918594" lon="120.919465"><ele>574</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

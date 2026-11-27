@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>草濫古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13863880"><text>OpenStreetMap relation 13863880</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.068216" lon="121.718969"><name>登山口（低端）</name></wpt>
+<trk><name>草濫古道</name>
+<trkseg>
+<trkpt lat="25.067471" lon="121.719174"><ele>278</ele></trkpt>
+<trkpt lat="25.067191" lon="121.719760"><ele>291</ele></trkpt>
+<trkpt lat="25.066844" lon="121.720379"><ele>313</ele></trkpt>
+<trkpt lat="25.066326" lon="121.720617"><ele>331</ele></trkpt>
+<trkpt lat="25.066829" lon="121.720049"><ele>307</ele></trkpt>
+<trkpt lat="25.067331" lon="121.719480"><ele>285</ele></trkpt>
+<trkpt lat="25.067862" lon="121.719092"><ele>270</ele></trkpt>
+<trkpt lat="25.068216" lon="121.718969"><ele>263</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

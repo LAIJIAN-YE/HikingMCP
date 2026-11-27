@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紫微保甲路步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14275328"><text>OpenStreetMap relation 14275328</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.908923" lon="121.418223"><name>登山口（低端）</name></wpt>
+<trk><name>紫微保甲路步道</name>
+<trkseg>
+<trkpt lat="24.907203" lon="121.408089"><ele>250</ele></trkpt>
+<trkpt lat="24.907112" lon="121.408837"><ele>252</ele></trkpt>
+<trkpt lat="24.907346" lon="121.409295"><ele>245</ele></trkpt>
+<trkpt lat="24.907393" lon="121.409749"><ele>247</ele></trkpt>
+<trkpt lat="24.907116" lon="121.410433"><ele>267</ele></trkpt>
+<trkpt lat="24.907645" lon="121.410914"><ele>254</ele></trkpt>
+<trkpt lat="24.907820" lon="121.411623"><ele>250</ele></trkpt>
+<trkpt lat="24.907395" lon="121.412165"><ele>256</ele></trkpt>
+<trkpt lat="24.907770" lon="121.412736"><ele>242</ele></trkpt>
+<trkpt lat="24.908287" lon="121.413237"><ele>239</ele></trkpt>
+<trkpt lat="24.908388" lon="121.413913"><ele>249</ele></trkpt>
+<trkpt lat="24.908372" lon="121.414633"><ele>246</ele></trkpt>
+<trkpt lat="24.908774" lon="121.415136"><ele>242</ele></trkpt>
+<trkpt lat="24.908902" lon="121.415742"><ele>241</ele></trkpt>
+<trkpt lat="24.908978" lon="121.416498"><ele>228</ele></trkpt>
+<trkpt lat="24.909063" lon="121.417270"><ele>222</ele></trkpt>
+<trkpt lat="24.909021" lon="121.418044"><ele>225</ele></trkpt>
+<trkpt lat="24.908923" lon="121.418223"><ele>227</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

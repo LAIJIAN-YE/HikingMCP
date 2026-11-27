@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>木馬古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/591308759"><text>OpenStreetMap way 591308759</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.268172" lon="120.998213"><name>登山口（低端）</name></wpt>
+<trk><name>木馬古道</name>
+<trkseg>
+<trkpt lat="24.268172" lon="120.998213"><ele>2291</ele></trkpt>
+<trkpt lat="24.268326" lon="120.998952"><ele>2301</ele></trkpt>
+<trkpt lat="24.268831" lon="120.999479"><ele>2303</ele></trkpt>
+<trkpt lat="24.269373" lon="120.999957"><ele>2315</ele></trkpt>
+<trkpt lat="24.268963" lon="121.000564"><ele>2304</ele></trkpt>
+<trkpt lat="24.269042" lon="121.001326"><ele>2320</ele></trkpt>
+<trkpt lat="24.268553" lon="121.001889"><ele>2314</ele></trkpt>
+<trkpt lat="24.268394" lon="121.002589"><ele>2323</ele></trkpt>
+<trkpt lat="24.267972" lon="121.003222"><ele>2315</ele></trkpt>
+<trkpt lat="24.268405" lon="121.003852"><ele>2345</ele></trkpt>
+<trkpt lat="24.268258" lon="121.004500"><ele>2370</ele></trkpt>
+<trkpt lat="24.267573" lon="121.004727"><ele>2341</ele></trkpt>
+<trkpt lat="24.267047" lon="121.005247"><ele>2350</ele></trkpt>
+<trkpt lat="24.266930" lon="121.005949"><ele>2367</ele></trkpt>
+<trkpt lat="24.267076" lon="121.006721"><ele>2372</ele></trkpt>
+<trkpt lat="24.267186" lon="121.007441"><ele>2390</ele></trkpt>
+<trkpt lat="24.266547" lon="121.007800"><ele>2388</ele></trkpt>
+<trkpt lat="24.265853" lon="121.007859"><ele>2390</ele></trkpt>
+<trkpt lat="24.265141" lon="121.007848"><ele>2409</ele></trkpt>
+<trkpt lat="24.264450" lon="121.007758"><ele>2406</ele></trkpt>
+<trkpt lat="24.264243" lon="121.008266"><ele>2399</ele></trkpt>
+<trkpt lat="24.264148" lon="121.009001"><ele>2410</ele></trkpt>
+<trkpt lat="24.263789" lon="121.009680"><ele>2425</ele></trkpt>
+<trkpt lat="24.263213" lon="121.009934"><ele>2411</ele></trkpt>
+<trkpt lat="24.262683" lon="121.010455"><ele>2432</ele></trkpt>
+<trkpt lat="24.262178" lon="121.010997"><ele>2432</ele></trkpt>
+<trkpt lat="24.261708" lon="121.011591"><ele>2452</ele></trkpt>
+<trkpt lat="24.261094" lon="121.011933"><ele>2467</ele></trkpt>
+<trkpt lat="24.260379" lon="121.011914"><ele>2450</ele></trkpt>
+<trkpt lat="24.259704" lon="121.011751"><ele>2444</ele></trkpt>
+<trkpt lat="24.259025" lon="121.011607"><ele>2415</ele></trkpt>
+<trkpt lat="24.258454" lon="121.011324"><ele>2399</ele></trkpt>
+<trkpt lat="24.257816" lon="121.010983"><ele>2376</ele></trkpt>
+<trkpt lat="24.257235" lon="121.010526"><ele>2355</ele></trkpt>
+<trkpt lat="24.256824" lon="121.009896"><ele>2334</ele></trkpt>
+<trkpt lat="24.256300" lon="121.009389"><ele>2314</ele></trkpt>
+<trkpt lat="24.255683" lon="121.009021"><ele>2299</ele></trkpt>
+<trkpt lat="24.255731" lon="121.009403"><ele>2300</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

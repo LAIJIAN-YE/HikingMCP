@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>魚池尖登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/251717338"><text>OpenStreetMap way 251717338</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.895250" lon="120.935048"><name>登山口（低端）</name></wpt>
+<trk><name>魚池尖登山步道</name>
+<trkseg>
+<trkpt lat="23.895250" lon="120.935048"><ele>674</ele></trkpt>
+<trkpt lat="23.894623" lon="120.935366"><ele>691</ele></trkpt>
+<trkpt lat="23.894212" lon="120.935724"><ele>699</ele></trkpt>
+<trkpt lat="23.893666" lon="120.935967"><ele>699</ele></trkpt>
+<trkpt lat="23.893146" lon="120.936112"><ele>711</ele></trkpt>
+<trkpt lat="23.892800" lon="120.936779"><ele>726</ele></trkpt>
+<trkpt lat="23.892699" lon="120.936320"><ele>730</ele></trkpt>
+<trkpt lat="23.892708" lon="120.935544"><ele>729</ele></trkpt>
+<trkpt lat="23.892819" lon="120.934806"><ele>759</ele></trkpt>
+<trkpt lat="23.892876" lon="120.934274"><ele>787</ele></trkpt>
+<trkpt lat="23.893033" lon="120.933739"><ele>805</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石硬子步道(石峎古道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15965907"><text>OpenStreetMap relation 15965907</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.658115" lon="121.020843"><name>登山口（低端）</name></wpt>
+<trk><name>石硬子步道(石峎古道)</name>
+<trkseg>
+<trkpt lat="24.660741" lon="121.034814"><ele>158</ele></trkpt>
+<trkpt lat="24.661418" lon="121.034732"><ele>152</ele></trkpt>
+<trkpt lat="24.660939" lon="121.034617"><ele>153</ele></trkpt>
+<trkpt lat="24.660744" lon="121.034013"><ele>151</ele></trkpt>
+<trkpt lat="24.660538" lon="121.033264"><ele>153</ele></trkpt>
+<trkpt lat="24.660556" lon="121.032478"><ele>155</ele></trkpt>
+<trkpt lat="24.660458" lon="121.031709"><ele>150</ele></trkpt>
+<trkpt lat="24.659777" lon="121.031516"><ele>157</ele></trkpt>
+<trkpt lat="24.659585" lon="121.031324"><ele>161</ele></trkpt>
+<trkpt lat="24.660001" lon="121.030714"><ele>165</ele></trkpt>
+<trkpt lat="24.660134" lon="121.029976"><ele>152</ele></trkpt>
+<trkpt lat="24.659803" lon="121.029494"><ele>146</ele></trkpt>
+<trkpt lat="24.659667" lon="121.028719"><ele>144</ele></trkpt>
+<trkpt lat="24.659575" lon="121.027977"><ele>141</ele></trkpt>
+<trkpt lat="24.659120" lon="121.027388"><ele>149</ele></trkpt>
+<trkpt lat="24.658775" lon="121.026788"><ele>153</ele></trkpt>
+<trkpt lat="24.658871" lon="121.026027"><ele>155</ele></trkpt>
+<trkpt lat="24.658844" lon="121.025244"><ele>145</ele></trkpt>
+<trkpt lat="24.658728" lon="121.024557"><ele>136</ele></trkpt>
+<trkpt lat="24.658247" lon="121.024047"><ele>141</ele></trkpt>
+<trkpt lat="24.657909" lon="121.023349"><ele>139</ele></trkpt>
+<trkpt lat="24.658039" lon="121.022710"><ele>133</ele></trkpt>
+<trkpt lat="24.658083" lon="121.022011"><ele>127</ele></trkpt>
+<trkpt lat="24.658022" lon="121.021261"><ele>118</ele></trkpt>
+<trkpt lat="24.658115" lon="121.020843"><ele>117</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

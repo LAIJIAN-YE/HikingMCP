@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>象鼻古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/303192899"><text>OpenStreetMap way 303192899</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.361711" lon="120.946040"><name>登山口（低端）</name></wpt>
+<trk><name>象鼻古道</name>
+<trkseg>
+<trkpt lat="24.361711" lon="120.946040"><ele>703</ele></trkpt>
+<trkpt lat="24.362386" lon="120.946215"><ele>739</ele></trkpt>
+<trkpt lat="24.363057" lon="120.946385"><ele>767</ele></trkpt>
+<trkpt lat="24.363098" lon="120.947046"><ele>783</ele></trkpt>
+<trkpt lat="24.363686" lon="120.947454"><ele>824</ele></trkpt>
+<trkpt lat="24.363577" lon="120.947925"><ele>827</ele></trkpt>
+<trkpt lat="24.363655" lon="120.948689"><ele>838</ele></trkpt>
+<trkpt lat="24.363352" lon="120.949257"><ele>843</ele></trkpt>
+<trkpt lat="24.362711" lon="120.949271"><ele>808</ele></trkpt>
+<trkpt lat="24.362337" lon="120.949904"><ele>813</ele></trkpt>
+<trkpt lat="24.361897" lon="120.950428"><ele>797</ele></trkpt>
+<trkpt lat="24.361881" lon="120.951123"><ele>802</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

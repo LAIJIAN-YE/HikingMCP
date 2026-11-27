@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀日坪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/771827860"><text>OpenStreetMap way 771827860</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.762280" lon="121.105152"><name>登山口（低端）</name></wpt>
+<trk><name>觀日坪古道</name>
+<trkseg>
+<trkpt lat="24.762280" lon="121.105152"><ele>190</ele></trkpt>
+<trkpt lat="24.761880" lon="121.105757"><ele>202</ele></trkpt>
+<trkpt lat="24.761390" lon="121.106174"><ele>217</ele></trkpt>
+<trkpt lat="24.760767" lon="121.106280"><ele>230</ele></trkpt>
+<trkpt lat="24.760455" lon="121.106624"><ele>235</ele></trkpt>
+<trkpt lat="24.759862" lon="121.106707"><ele>266</ele></trkpt>
+<trkpt lat="24.759334" lon="121.106837"><ele>286</ele></trkpt>
+<trkpt lat="24.758753" lon="121.107274"><ele>305</ele></trkpt>
+<trkpt lat="24.758045" lon="121.107373"><ele>327</ele></trkpt>
+<trkpt lat="24.757367" lon="121.107617"><ele>345</ele></trkpt>
+<trkpt lat="24.756949" lon="121.108176"><ele>373</ele></trkpt>
+<trkpt lat="24.757097" lon="121.108888"><ele>381</ele></trkpt>
+<trkpt lat="24.756776" lon="121.109594"><ele>390</ele></trkpt>
+<trkpt lat="24.756905" lon="121.110202"><ele>398</ele></trkpt>
+<trkpt lat="24.757152" lon="121.110927"><ele>394</ele></trkpt>
+<trkpt lat="24.757314" lon="121.111696"><ele>390</ele></trkpt>
+<trkpt lat="24.757318" lon="121.112482"><ele>388</ele></trkpt>
+<trkpt lat="24.757440" lon="121.113254"><ele>385</ele></trkpt>
+<trkpt lat="24.757546" lon="121.113998"><ele>373</ele></trkpt>
+<trkpt lat="24.757761" lon="121.114749"><ele>380</ele></trkpt>
+<trkpt lat="24.758089" lon="121.115449"><ele>384</ele></trkpt>
+<trkpt lat="24.758523" lon="121.116072"><ele>382</ele></trkpt>
+<trkpt lat="24.758746" lon="121.116806"><ele>394</ele></trkpt>
+<trkpt lat="24.759121" lon="121.117372"><ele>400</ele></trkpt>
+<trkpt lat="24.759571" lon="121.116782"><ele>412</ele></trkpt>
+<trkpt lat="24.759962" lon="121.116118"><ele>420</ele></trkpt>
+<trkpt lat="24.760578" lon="121.116362"><ele>423</ele></trkpt>
+<trkpt lat="24.761267" lon="121.116567"><ele>429</ele></trkpt>
+<trkpt lat="24.761972" lon="121.116711"><ele>444</ele></trkpt>
+<trkpt lat="24.762644" lon="121.116482"><ele>444</ele></trkpt>
+<trkpt lat="24.763317" lon="121.116734"><ele>453</ele></trkpt>
+<trkpt lat="24.763743" lon="121.117241"><ele>452</ele></trkpt>
+<trkpt lat="24.764296" lon="121.117734"><ele>445</ele></trkpt>
+<trkpt lat="24.764535" lon="121.117860"><ele>444</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

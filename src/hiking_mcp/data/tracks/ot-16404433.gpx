@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>十八彎古道(挑鹽古道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16404433"><text>OpenStreetMap relation 16404433</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.882683" lon="120.619950"><name>登山口（低端）</name></wpt>
+<trk><name>十八彎古道(挑鹽古道)</name>
+<trkseg>
+<trkpt lat="23.882683" lon="120.619950"><ele>159</ele></trkpt>
+<trkpt lat="23.882878" lon="120.620686"><ele>171</ele></trkpt>
+<trkpt lat="23.882693" lon="120.621418"><ele>182</ele></trkpt>
+<trkpt lat="23.882314" lon="120.622066"><ele>197</ele></trkpt>
+<trkpt lat="23.881823" lon="120.622584"><ele>202</ele></trkpt>
+<trkpt lat="23.881317" lon="120.623104"><ele>213</ele></trkpt>
+<trkpt lat="23.880788" lon="120.623574"><ele>226</ele></trkpt>
+<trkpt lat="23.880465" lon="120.624255"><ele>236</ele></trkpt>
+<trkpt lat="23.879918" lon="120.624733"><ele>258</ele></trkpt>
+<trkpt lat="23.879275" lon="120.625041"><ele>268</ele></trkpt>
+<trkpt lat="23.879199" lon="120.625619"><ele>294</ele></trkpt>
+<trkpt lat="23.879221" lon="120.626100"><ele>311</ele></trkpt>
+<trkpt lat="23.879066" lon="120.626270"><ele>320</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

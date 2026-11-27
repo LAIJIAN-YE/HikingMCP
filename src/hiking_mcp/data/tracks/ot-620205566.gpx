@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>學校埤步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/620205566"><text>OpenStreetMap way 620205566</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.014891" lon="121.138352"><name>登山口（低端）</name></wpt>
+<trk><name>學校埤步道</name>
+<trkseg>
+<trkpt lat="25.014567" lon="121.138133"><ele>72</ele></trkpt>
+<trkpt lat="25.014423" lon="121.138847"><ele>74</ele></trkpt>
+<trkpt lat="25.014225" lon="121.139562"><ele>78</ele></trkpt>
+<trkpt lat="25.013980" lon="121.140213"><ele>79</ele></trkpt>
+<trkpt lat="25.013496" lon="121.140577"><ele>80</ele></trkpt>
+<trkpt lat="25.012941" lon="121.141019"><ele>68</ele></trkpt>
+<trkpt lat="25.012852" lon="121.141732"><ele>72</ele></trkpt>
+<trkpt lat="25.013347" lon="121.141898"><ele>68</ele></trkpt>
+<trkpt lat="25.014009" lon="121.141634"><ele>72</ele></trkpt>
+<trkpt lat="25.014474" lon="121.142111"><ele>72</ele></trkpt>
+<trkpt lat="25.014930" lon="121.142122"><ele>73</ele></trkpt>
+<trkpt lat="25.015007" lon="121.141413"><ele>73</ele></trkpt>
+<trkpt lat="25.015656" lon="121.141112"><ele>72</ele></trkpt>
+<trkpt lat="25.015657" lon="121.140404"><ele>75</ele></trkpt>
+<trkpt lat="25.016092" lon="121.140134"><ele>76</ele></trkpt>
+<trkpt lat="25.016464" lon="121.139729"><ele>72</ele></trkpt>
+<trkpt lat="25.016524" lon="121.138948"><ele>72</ele></trkpt>
+<trkpt lat="25.015910" lon="121.138628"><ele>71</ele></trkpt>
+<trkpt lat="25.015209" lon="121.138452"><ele>68</ele></trkpt>
+<trkpt lat="25.014891" lon="121.138352"><ele>67</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

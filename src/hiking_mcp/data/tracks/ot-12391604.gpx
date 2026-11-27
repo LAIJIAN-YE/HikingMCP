@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>加奈美山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391604"><text>OpenStreetMap relation 12391604</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.428603" lon="120.893246"><name>登山口（低端）</name></wpt>
+<trk><name>加奈美山步道</name>
+<trkseg>
+<trkpt lat="22.428603" lon="120.893246"><ele>854</ele></trkpt>
+<trkpt lat="22.429134" lon="120.893757"><ele>860</ele></trkpt>
+<trkpt lat="22.429537" lon="120.894393"><ele>861</ele></trkpt>
+<trkpt lat="22.429985" lon="120.894991"><ele>854</ele></trkpt>
+<trkpt lat="22.430202" lon="120.895715"><ele>855</ele></trkpt>
+<trkpt lat="22.430547" lon="120.895205"><ele>860</ele></trkpt>
+<trkpt lat="22.430974" lon="120.895698"><ele>853</ele></trkpt>
+<trkpt lat="22.431122" lon="120.896459"><ele>839</ele></trkpt>
+<trkpt lat="22.431059" lon="120.897210"><ele>831</ele></trkpt>
+<trkpt lat="22.431079" lon="120.897956"><ele>827</ele></trkpt>
+<trkpt lat="22.431116" lon="120.898712"><ele>817</ele></trkpt>
+<trkpt lat="22.431106" lon="120.899450"><ele>810</ele></trkpt>
+<trkpt lat="22.430982" lon="120.900158"><ele>812</ele></trkpt>
+<trkpt lat="22.431510" lon="120.900672"><ele>795</ele></trkpt>
+<trkpt lat="22.432112" lon="120.901096"><ele>787</ele></trkpt>
+<trkpt lat="22.431678" lon="120.901075"><ele>787</ele></trkpt>
+<trkpt lat="22.431374" lon="120.901627"><ele>788</ele></trkpt>
+<trkpt lat="22.431720" lon="120.902302"><ele>787</ele></trkpt>
+<trkpt lat="22.431968" lon="120.903020"><ele>788</ele></trkpt>
+<trkpt lat="22.431675" lon="120.903706"><ele>787</ele></trkpt>
+<trkpt lat="22.431287" lon="120.903980"><ele>782</ele></trkpt>
+<trkpt lat="22.431668" lon="120.904640"><ele>773</ele></trkpt>
+<trkpt lat="22.432046" lon="120.905299"><ele>772</ele></trkpt>
+<trkpt lat="22.432201" lon="120.906059"><ele>763</ele></trkpt>
+<trkpt lat="22.432408" lon="120.906800"><ele>763</ele></trkpt>
+<trkpt lat="22.432900" lon="120.907227"><ele>774</ele></trkpt>
+<trkpt lat="22.432791" lon="120.907978"><ele>777</ele></trkpt>
+<trkpt lat="22.432960" lon="120.908733"><ele>773</ele></trkpt>
+<trkpt lat="22.432860" lon="120.909443"><ele>764</ele></trkpt>
+<trkpt lat="22.432536" lon="120.910133"><ele>769</ele></trkpt>
+<trkpt lat="22.432181" lon="120.910101"><ele>775</ele></trkpt>
+<trkpt lat="22.432136" lon="120.910042"><ele>775</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.428603" lon="120.893246"><ele>854</ele></trkpt>
+<trkpt lat="22.429272" lon="120.893523"><ele>867</ele></trkpt>
+<trkpt lat="22.429895" lon="120.893912"><ele>880</ele></trkpt>
+<trkpt lat="22.430515" lon="120.894294"><ele>893</ele></trkpt>
+<trkpt lat="22.430643" lon="120.894037"><ele>897</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

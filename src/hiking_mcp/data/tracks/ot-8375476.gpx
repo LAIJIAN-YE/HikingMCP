@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大坑4號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8375476"><text>OpenStreetMap relation 8375476</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.174831" lon="120.799651"><name>登山口（低端）</name></wpt>
+<trk><name>大坑4號步道</name>
+<trkseg>
+<trkpt lat="24.178918" lon="120.799830"><ele>837</ele></trkpt>
+<trkpt lat="24.179108" lon="120.799829"><ele>844</ele></trkpt>
+<trkpt lat="24.178412" lon="120.799864"><ele>818</ele></trkpt>
+<trkpt lat="24.177868" lon="120.799504"><ele>810</ele></trkpt>
+<trkpt lat="24.177260" lon="120.799661"><ele>803</ele></trkpt>
+<trkpt lat="24.176817" lon="120.800120"><ele>795</ele></trkpt>
+<trkpt lat="24.176315" lon="120.800133"><ele>801</ele></trkpt>
+<trkpt lat="24.175759" lon="120.800330"><ele>792</ele></trkpt>
+<trkpt lat="24.175191" lon="120.799906"><ele>780</ele></trkpt>
+<trkpt lat="24.174671" lon="120.799870"><ele>797</ele></trkpt>
+<trkpt lat="24.174027" lon="120.800005"><ele>797</ele></trkpt>
+<trkpt lat="24.173818" lon="120.799372"><ele>759</ele></trkpt>
+<trkpt lat="24.173627" lon="120.798655"><ele>736</ele></trkpt>
+<trkpt lat="24.173105" lon="120.798118"><ele>727</ele></trkpt>
+<trkpt lat="24.172806" lon="120.797448"><ele>723</ele></trkpt>
+<trkpt lat="24.173165" lon="120.796955"><ele>706</ele></trkpt>
+<trkpt lat="24.173664" lon="120.796433"><ele>681</ele></trkpt>
+<trkpt lat="24.173749" lon="120.795707"><ele>661</ele></trkpt>
+<trkpt lat="24.173882" lon="120.794937"><ele>653</ele></trkpt>
+<trkpt lat="24.174003" lon="120.794174"><ele>625</ele></trkpt>
+<trkpt lat="24.173997" lon="120.793496"><ele>613</ele></trkpt>
+<trkpt lat="24.174487" lon="120.792926"><ele>583</ele></trkpt>
+<trkpt lat="24.175056" lon="120.792542"><ele>554</ele></trkpt>
+<trkpt lat="24.175307" lon="120.791925"><ele>520</ele></trkpt>
+<trkpt lat="24.175686" lon="120.791358"><ele>526</ele></trkpt>
+<trkpt lat="24.175524" lon="120.790593"><ele>524</ele></trkpt>
+<trkpt lat="24.175137" lon="120.789950"><ele>520</ele></trkpt>
+<trkpt lat="24.174528" lon="120.789599"><ele>508</ele></trkpt>
+<trkpt lat="24.174137" lon="120.788940"><ele>495</ele></trkpt>
+<trkpt lat="24.173800" lon="120.788255"><ele>486</ele></trkpt>
+<trkpt lat="24.173549" lon="120.787549"><ele>481</ele></trkpt>
+<trkpt lat="24.173518" lon="120.786766"><ele>478</ele></trkpt>
+<trkpt lat="24.173608" lon="120.785984"><ele>472</ele></trkpt>
+<trkpt lat="24.173420" lon="120.785277"><ele>475</ele></trkpt>
+<trkpt lat="24.172942" lon="120.784847"><ele>461</ele></trkpt>
+<trkpt lat="24.172862" lon="120.784378"><ele>460</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.174763" lon="120.799713"><ele>791</ele></trkpt>
+<trkpt lat="24.174831" lon="120.799651"><ele>787</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

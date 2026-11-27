@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>新興至社腳知高圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1350137875"><text>OpenStreetMap way 1350137875</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.135879" lon="120.559499"><name>登山口（低端）</name></wpt>
+<trk><name>新興至社腳知高圳步道</name>
+<trkseg>
+<trkpt lat="24.135879" lon="120.559499"><ele>52</ele></trkpt>
+<trkpt lat="24.136401" lon="120.558964"><ele>54</ele></trkpt>
+<trkpt lat="24.136846" lon="120.558365"><ele>54</ele></trkpt>
+<trkpt lat="24.137292" lon="120.557771"><ele>55</ele></trkpt>
+<trkpt lat="24.137915" lon="120.557990"><ele>56</ele></trkpt>
+<trkpt lat="24.138626" lon="120.558038"><ele>47</ele></trkpt>
+<trkpt lat="24.139215" lon="120.558472"><ele>57</ele></trkpt>
+<trkpt lat="24.139706" lon="120.558424"><ele>48</ele></trkpt>
+<trkpt lat="24.139820" lon="120.557716"><ele>52</ele></trkpt>
+<trkpt lat="24.139790" lon="120.556948"><ele>46</ele></trkpt>
+<trkpt lat="24.140177" lon="120.556611"><ele>54</ele></trkpt>
+<trkpt lat="24.140667" lon="120.556297"><ele>62</ele></trkpt>
+<trkpt lat="24.140432" lon="120.555598"><ele>57</ele></trkpt>
+<trkpt lat="24.140620" lon="120.555290"><ele>60</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

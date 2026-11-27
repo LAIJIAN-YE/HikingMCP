@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>靈山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1165024623"><text>OpenStreetMap way 1165024623</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.914189" lon="120.514100"><name>登山口（低端）</name></wpt>
+<trk><name>靈山古道</name>
+<trkseg>
+<trkpt lat="22.914189" lon="120.514100"><ele>109</ele></trkpt>
+<trkpt lat="22.913823" lon="120.514606"><ele>129</ele></trkpt>
+<trkpt lat="22.913437" lon="120.515067"><ele>151</ele></trkpt>
+<trkpt lat="22.913511" lon="120.515771"><ele>173</ele></trkpt>
+<trkpt lat="22.913736" lon="120.516089"><ele>173</ele></trkpt>
+<trkpt lat="22.913139" lon="120.516438"><ele>203</ele></trkpt>
+<trkpt lat="22.912772" lon="120.516688"><ele>230</ele></trkpt>
+<trkpt lat="22.912499" lon="120.517084"><ele>257</ele></trkpt>
+<trkpt lat="22.912557" lon="120.517691"><ele>264</ele></trkpt>
+<trkpt lat="22.912450" lon="120.518225"><ele>279</ele></trkpt>
+<trkpt lat="22.912409" lon="120.518267"><ele>280</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

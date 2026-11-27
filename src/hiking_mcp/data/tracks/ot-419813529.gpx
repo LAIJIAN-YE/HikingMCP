@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>橫坪尾古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/419813529"><text>OpenStreetMap way 419813529</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.937690" lon="121.804535"><name>登山口（低端）</name></wpt>
+<trk><name>橫坪尾古道</name>
+<trkseg>
+<trkpt lat="24.938273" lon="121.795381"><ele>630</ele></trkpt>
+<trkpt lat="24.937586" lon="121.795593"><ele>632</ele></trkpt>
+<trkpt lat="24.936907" lon="121.795762"><ele>615</ele></trkpt>
+<trkpt lat="24.936216" lon="121.795554"><ele>598</ele></trkpt>
+<trkpt lat="24.935657" lon="121.795580"><ele>575</ele></trkpt>
+<trkpt lat="24.935884" lon="121.796293"><ele>553</ele></trkpt>
+<trkpt lat="24.936200" lon="121.797000"><ele>542</ele></trkpt>
+<trkpt lat="24.936628" lon="121.797637"><ele>532</ele></trkpt>
+<trkpt lat="24.936860" lon="121.798228"><ele>546</ele></trkpt>
+<trkpt lat="24.937548" lon="121.798066"><ele>548</ele></trkpt>
+<trkpt lat="24.938221" lon="121.798133"><ele>535</ele></trkpt>
+<trkpt lat="24.938546" lon="121.798791"><ele>530</ele></trkpt>
+<trkpt lat="24.938129" lon="121.799422"><ele>530</ele></trkpt>
+<trkpt lat="24.937629" lon="121.799933"><ele>530</ele></trkpt>
+<trkpt lat="24.937255" lon="121.800538"><ele>523</ele></trkpt>
+<trkpt lat="24.937163" lon="121.800803"><ele>517</ele></trkpt>
+<trkpt lat="24.936926" lon="121.801429"><ele>516</ele></trkpt>
+<trkpt lat="24.937247" lon="121.802124"><ele>510</ele></trkpt>
+<trkpt lat="24.937688" lon="121.802747"><ele>505</ele></trkpt>
+<trkpt lat="24.938338" lon="121.802952"><ele>484</ele></trkpt>
+<trkpt lat="24.939005" lon="121.803202"><ele>473</ele></trkpt>
+<trkpt lat="24.938683" lon="121.803455"><ele>457</ele></trkpt>
+<trkpt lat="24.938125" lon="121.803827"><ele>438</ele></trkpt>
+<trkpt lat="24.937718" lon="121.804424"><ele>410</ele></trkpt>
+<trkpt lat="24.937690" lon="121.804535"><ele>406</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

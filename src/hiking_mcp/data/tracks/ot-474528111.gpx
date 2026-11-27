@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>二坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/474528111"><text>OpenStreetMap way 474528111</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.962264" lon="121.362229"><name>登山口（低端）</name></wpt>
+<trk><name>二坑步道</name>
+<trkseg>
+<trkpt lat="24.964630" lon="121.360008"><ele>191</ele></trkpt>
+<trkpt lat="24.964245" lon="121.360672"><ele>191</ele></trkpt>
+<trkpt lat="24.963935" lon="121.361374"><ele>171</ele></trkpt>
+<trkpt lat="24.963495" lon="121.361211"><ele>164</ele></trkpt>
+<trkpt lat="24.962981" lon="121.361700"><ele>144</ele></trkpt>
+<trkpt lat="24.962461" lon="121.361771"><ele>126</ele></trkpt>
+<trkpt lat="24.962264" lon="121.362229"><ele>114</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

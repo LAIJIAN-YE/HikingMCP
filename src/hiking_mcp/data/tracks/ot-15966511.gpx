@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水寨下古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15966511"><text>OpenStreetMap relation 15966511</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.578907" lon="120.915737"><name>登山口（低端）</name></wpt>
+<trk><name>水寨下古道</name>
+<trkseg>
+<trkpt lat="24.578907" lon="120.915737"><ele>195</ele></trkpt>
+<trkpt lat="24.578430" lon="120.915211"><ele>201</ele></trkpt>
+<trkpt lat="24.577847" lon="120.914777"><ele>235</ele></trkpt>
+<trkpt lat="24.577213" lon="120.914972"><ele>242</ele></trkpt>
+<trkpt lat="24.577148" lon="120.914402"><ele>230</ele></trkpt>
+<trkpt lat="24.576571" lon="120.913952"><ele>229</ele></trkpt>
+<trkpt lat="24.576243" lon="120.913417"><ele>237</ele></trkpt>
+<trkpt lat="24.576074" lon="120.913121"><ele>251</ele></trkpt>
+<trkpt lat="24.575397" lon="120.912930"><ele>260</ele></trkpt>
+<trkpt lat="24.574754" lon="120.912613"><ele>264</ele></trkpt>
+<trkpt lat="24.574165" lon="120.912216"><ele>254</ele></trkpt>
+<trkpt lat="24.573680" lon="120.911683"><ele>238</ele></trkpt>
+<trkpt lat="24.573053" lon="120.911426"><ele>246</ele></trkpt>
+<trkpt lat="24.572358" lon="120.911529"><ele>249</ele></trkpt>
+<trkpt lat="24.571671" lon="120.911712"><ele>264</ele></trkpt>
+<trkpt lat="24.571011" lon="120.911984"><ele>281</ele></trkpt>
+<trkpt lat="24.570341" lon="120.911974"><ele>291</ele></trkpt>
+<trkpt lat="24.569700" lon="120.911684"><ele>316</ele></trkpt>
+<trkpt lat="24.569012" lon="120.911869"><ele>326</ele></trkpt>
+<trkpt lat="24.568323" lon="120.911871"><ele>345</ele></trkpt>
+<trkpt lat="24.567663" lon="120.912160"><ele>349</ele></trkpt>
+<trkpt lat="24.567094" lon="120.912632"><ele>360</ele></trkpt>
+<trkpt lat="24.566569" lon="120.913054"><ele>367</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

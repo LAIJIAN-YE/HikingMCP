@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小錦屏步道 - 林間步道段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1223975487"><text>OpenStreetMap way 1223975487</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.647822" lon="121.206523"><name>登山口（低端）</name></wpt>
+<trk><name>小錦屏步道 - 林間步道段</name>
+<trkseg>
+<trkpt lat="24.647822" lon="121.206523"><ele>669</ele></trkpt>
+<trkpt lat="24.647610" lon="121.206013"><ele>688</ele></trkpt>
+<trkpt lat="24.647753" lon="121.205261"><ele>696</ele></trkpt>
+<trkpt lat="24.647607" lon="121.204658"><ele>701</ele></trkpt>
+<trkpt lat="24.647062" lon="121.204207"><ele>711</ele></trkpt>
+<trkpt lat="24.646460" lon="121.204055"><ele>723</ele></trkpt>
+<trkpt lat="24.646189" lon="121.204122"><ele>728</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.647822" lon="121.206523"><ele>669</ele></trkpt>
+<trkpt lat="24.647925" lon="121.206299"><ele>663</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.646189" lon="121.204122"><ele>728</ele></trkpt>
+<trkpt lat="24.646095" lon="121.204104"><ele>729</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

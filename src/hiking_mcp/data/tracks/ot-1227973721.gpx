@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巨石板步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1227973721"><text>OpenStreetMap way 1227973721</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.383642" lon="120.692956"><name>登山口（低端）</name></wpt>
+<trk><name>巨石板步道</name>
+<trkseg>
+<trkpt lat="23.383642" lon="120.692956"><ele>979</ele></trkpt>
+<trkpt lat="23.383762" lon="120.693641"><ele>999</ele></trkpt>
+<trkpt lat="23.383529" lon="120.694249"><ele>1008</ele></trkpt>
+<trkpt lat="23.383204" lon="120.694928"><ele>1027</ele></trkpt>
+<trkpt lat="23.382835" lon="120.695580"><ele>1046</ele></trkpt>
+<trkpt lat="23.382574" lon="120.696301"><ele>1059</ele></trkpt>
+<trkpt lat="23.383107" lon="120.696362"><ele>1066</ele></trkpt>
+<trkpt lat="23.383772" lon="120.696499"><ele>1086</ele></trkpt>
+<trkpt lat="23.384063" lon="120.697036"><ele>1095</ele></trkpt>
+<trkpt lat="23.384710" lon="120.697076"><ele>1092</ele></trkpt>
+<trkpt lat="23.384807" lon="120.697327"><ele>1103</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

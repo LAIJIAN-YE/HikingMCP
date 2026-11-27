@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三元步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/424868281"><text>OpenStreetMap way 424868281</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.015579" lon="121.324395"><name>登山口（低端）</name></wpt>
+<trk><name>三元步道</name>
+<trkseg>
+<trkpt lat="25.018960" lon="121.324729"><ele>240</ele></trkpt>
+<trkpt lat="25.018272" lon="121.324774"><ele>232</ele></trkpt>
+<trkpt lat="25.017666" lon="121.325097"><ele>231</ele></trkpt>
+<trkpt lat="25.017074" lon="121.324783"><ele>217</ele></trkpt>
+<trkpt lat="25.016737" lon="121.325334"><ele>220</ele></trkpt>
+<trkpt lat="25.016180" lon="121.325464"><ele>216</ele></trkpt>
+<trkpt lat="25.015654" lon="121.324986"><ele>208</ele></trkpt>
+<trkpt lat="25.015424" lon="121.324297"><ele>204</ele></trkpt>
+<trkpt lat="25.014893" lon="121.324610"><ele>202</ele></trkpt>
+<trkpt lat="25.014799" lon="121.324643"><ele>200</ele></trkpt>
+<trkpt lat="25.015420" lon="121.325044"><ele>212</ele></trkpt>
+<trkpt lat="25.015952" lon="121.325548"><ele>222</ele></trkpt>
+<trkpt lat="25.016537" lon="121.325995"><ele>232</ele></trkpt>
+<trkpt lat="25.016453" lon="121.325757"><ele>224</ele></trkpt>
+<trkpt lat="25.015913" lon="121.325233"><ele>213</ele></trkpt>
+<trkpt lat="25.015650" lon="121.324583"><ele>202</ele></trkpt>
+<trkpt lat="25.015579" lon="121.324395"><ele>205</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

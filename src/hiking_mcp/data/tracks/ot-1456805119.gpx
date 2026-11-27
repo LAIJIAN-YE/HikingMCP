@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>油車寮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1456805119"><text>OpenStreetMap way 1456805119</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.536215" lon="120.709794"><name>登山口（低端）</name></wpt>
+<trk><name>油車寮步道</name>
+<trkseg>
+<trkpt lat="23.538729" lon="120.709139"><ele>1291</ele></trkpt>
+<trkpt lat="23.538093" lon="120.708846"><ele>1274</ele></trkpt>
+<trkpt lat="23.537545" lon="120.709214"><ele>1240</ele></trkpt>
+<trkpt lat="23.537273" lon="120.709888"><ele>1234</ele></trkpt>
+<trkpt lat="23.536623" lon="120.710119"><ele>1208</ele></trkpt>
+<trkpt lat="23.536215" lon="120.709794"><ele>1197</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

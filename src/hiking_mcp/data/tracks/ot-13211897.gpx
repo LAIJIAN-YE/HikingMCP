@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>比壽潭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13211897"><text>OpenStreetMap relation 13211897</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.250027" lon="121.160996"><name>登山口（低端）</name></wpt>
+<trk><name>比壽潭山步道</name>
+<trkseg>
+<trkpt lat="24.250027" lon="121.160996"><ele>1461</ele></trkpt>
+<trkpt lat="24.249779" lon="121.161232"><ele>1498</ele></trkpt>
+<trkpt lat="24.249617" lon="121.161655"><ele>1505</ele></trkpt>
+<trkpt lat="24.249429" lon="121.160938"><ele>1517</ele></trkpt>
+<trkpt lat="24.248830" lon="121.160578"><ele>1545</ele></trkpt>
+<trkpt lat="24.248169" lon="121.160333"><ele>1596</ele></trkpt>
+<trkpt lat="24.247662" lon="121.159938"><ele>1661</ele></trkpt>
+<trkpt lat="24.246987" lon="121.159947"><ele>1691</ele></trkpt>
+<trkpt lat="24.246696" lon="121.159368"><ele>1744</ele></trkpt>
+<trkpt lat="24.246639" lon="121.158742"><ele>1761</ele></trkpt>
+<trkpt lat="24.246092" lon="121.158584"><ele>1816</ele></trkpt>
+<trkpt lat="24.245698" lon="121.157975"><ele>1825</ele></trkpt>
+<trkpt lat="24.245635" lon="121.157203"><ele>1832</ele></trkpt>
+<trkpt lat="24.245345" lon="121.156487"><ele>1845</ele></trkpt>
+<trkpt lat="24.245052" lon="121.155770"><ele>1881</ele></trkpt>
+<trkpt lat="24.244698" lon="121.155120"><ele>1907</ele></trkpt>
+<trkpt lat="24.244081" lon="121.154785"><ele>1950</ele></trkpt>
+<trkpt lat="24.243546" lon="121.154355"><ele>1964</ele></trkpt>
+<trkpt lat="24.242886" lon="121.154135"><ele>1959</ele></trkpt>
+<trkpt lat="24.242307" lon="121.153701"><ele>1963</ele></trkpt>
+<trkpt lat="24.241876" lon="121.153076"><ele>1981</ele></trkpt>
+<trkpt lat="24.241579" lon="121.152383"><ele>2013</ele></trkpt>
+<trkpt lat="24.241146" lon="121.151817"><ele>2060</ele></trkpt>
+<trkpt lat="24.240724" lon="121.151286"><ele>2142</ele></trkpt>
+<trkpt lat="24.240294" lon="121.150669"><ele>2197</ele></trkpt>
+<trkpt lat="24.239869" lon="121.150050"><ele>2271</ele></trkpt>
+<trkpt lat="24.239459" lon="121.149458"><ele>2304</ele></trkpt>
+<trkpt lat="24.239045" lon="121.148890"><ele>2299</ele></trkpt>
+<trkpt lat="24.238497" lon="121.148382"><ele>2316</ele></trkpt>
+<trkpt lat="24.238005" lon="121.147822"><ele>2331</ele></trkpt>
+<trkpt lat="24.237387" lon="121.147771"><ele>2370</ele></trkpt>
+<trkpt lat="24.236954" lon="121.147146"><ele>2395</ele></trkpt>
+<trkpt lat="24.236434" lon="121.146629"><ele>2422</ele></trkpt>
+<trkpt lat="24.236303" lon="121.145856"><ele>2442</ele></trkpt>
+<trkpt lat="24.236111" lon="121.145169"><ele>2470</ele></trkpt>
+<trkpt lat="24.236472" lon="121.144495"><ele>2459</ele></trkpt>
+<trkpt lat="24.237057" lon="121.144070"><ele>2431</ele></trkpt>
+<trkpt lat="24.237696" lon="121.143767"><ele>2415</ele></trkpt>
+<trkpt lat="24.238069" lon="121.143106"><ele>2420</ele></trkpt>
+<trkpt lat="24.238627" lon="121.142616"><ele>2459</ele></trkpt>
+<trkpt lat="24.238968" lon="121.142255"><ele>2469</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

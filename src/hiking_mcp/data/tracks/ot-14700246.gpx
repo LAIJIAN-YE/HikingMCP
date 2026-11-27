@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>四堵步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14700246"><text>OpenStreetMap relation 14700246</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.869674" lon="121.771388"><name>登山口（低端）</name></wpt>
+<trk><name>四堵步道</name>
+<trkseg>
+<trkpt lat="24.866407" lon="121.773490"><ele>543</ele></trkpt>
+<trkpt lat="24.867038" lon="121.773151"><ele>529</ele></trkpt>
+<trkpt lat="24.867623" lon="121.772693"><ele>523</ele></trkpt>
+<trkpt lat="24.868107" lon="121.772109"><ele>520</ele></trkpt>
+<trkpt lat="24.868584" lon="121.771548"><ele>515</ele></trkpt>
+<trkpt lat="24.869281" lon="121.771371"><ele>509</ele></trkpt>
+<trkpt lat="24.869674" lon="121.771388"><ele>504</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中華技術學院步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17419904"><text>OpenStreetMap relation 17419904</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.033107" lon="121.609797"><name>登山口（低端）</name></wpt>
+<trk><name>中華技術學院步道</name>
+<trkseg>
+<trkpt lat="25.033107" lon="121.609797"><ele>38</ele></trkpt>
+<trkpt lat="25.032978" lon="121.609056"><ele>50</ele></trkpt>
+<trkpt lat="25.032968" lon="121.608296"><ele>69</ele></trkpt>
+<trkpt lat="25.033248" lon="121.607571"><ele>88</ele></trkpt>
+<trkpt lat="25.033057" lon="121.606840"><ele>92</ele></trkpt>
+<trkpt lat="25.033063" lon="121.606128"><ele>97</ele></trkpt>
+<trkpt lat="25.032832" lon="121.605433"><ele>114</ele></trkpt>
+<trkpt lat="25.033028" lon="121.604763"><ele>119</ele></trkpt>
+<trkpt lat="25.033037" lon="121.604181"><ele>133</ele></trkpt>
+<trkpt lat="25.032729" lon="121.603537"><ele>147</ele></trkpt>
+<trkpt lat="25.032883" lon="121.602836"><ele>153</ele></trkpt>
+<trkpt lat="25.033120" lon="121.602115"><ele>162</ele></trkpt>
+<trkpt lat="25.033650" lon="121.601735"><ele>168</ele></trkpt>
+<trkpt lat="25.033894" lon="121.601153"><ele>173</ele></trkpt>
+<trkpt lat="25.033707" lon="121.600487"><ele>173</ele></trkpt>
+<trkpt lat="25.033796" lon="121.599743"><ele>188</ele></trkpt>
+<trkpt lat="25.033564" lon="121.599051"><ele>199</ele></trkpt>
+<trkpt lat="25.033287" lon="121.598448"><ele>200</ele></trkpt>
+<trkpt lat="25.033542" lon="121.597716"><ele>204</ele></trkpt>
+<trkpt lat="25.033507" lon="121.596980"><ele>209</ele></trkpt>
+<trkpt lat="25.033083" lon="121.596471"><ele>211</ele></trkpt>
+<trkpt lat="25.033009" lon="121.595772"><ele>213</ele></trkpt>
+<trkpt lat="25.032788" lon="121.595049"><ele>202</ele></trkpt>
+<trkpt lat="25.032707" lon="121.594363"><ele>193</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

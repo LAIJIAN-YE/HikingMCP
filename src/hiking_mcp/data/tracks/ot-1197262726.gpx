@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芙蓉步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1197262726"><text>OpenStreetMap way 1197262726</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.860841" lon="120.343701"><name>登山口（低端）</name></wpt>
+<trk><name>芙蓉步道</name>
+<trkseg>
+<trkpt lat="22.860841" lon="120.343701"><ele>168</ele></trkpt>
+<trkpt lat="22.860405" lon="120.343891"><ele>186</ele></trkpt>
+<trkpt lat="22.860356" lon="120.344214"><ele>199</ele></trkpt>
+<trkpt lat="22.859928" lon="120.344630"><ele>217</ele></trkpt>
+<trkpt lat="22.860247" lon="120.345183"><ele>241</ele></trkpt>
+<trkpt lat="22.860775" lon="120.345698"><ele>231</ele></trkpt>
+<trkpt lat="22.861290" lon="120.346217"><ele>234</ele></trkpt>
+<trkpt lat="22.861863" lon="120.346686"><ele>233</ele></trkpt>
+<trkpt lat="22.862434" lon="120.347160"><ele>234</ele></trkpt>
+<trkpt lat="22.862559" lon="120.347256"><ele>232</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

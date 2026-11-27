@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>見晴懷古步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/9151235"><text>OpenStreetMap relation 9151235</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.505468" lon="121.525741"><name>登山口（低端）</name></wpt>
+<trk><name>見晴懷古步道</name>
+<trkseg>
+<trkpt lat="24.498787" lon="121.523637"><ele>1960</ele></trkpt>
+<trkpt lat="24.498800" lon="121.523017"><ele>1942</ele></trkpt>
+<trkpt lat="24.498918" lon="121.523699"><ele>1949</ele></trkpt>
+<trkpt lat="24.499183" lon="121.524044"><ele>1948</ele></trkpt>
+<trkpt lat="24.499571" lon="121.524341"><ele>1954</ele></trkpt>
+<trkpt lat="24.500168" lon="121.524671"><ele>1948</ele></trkpt>
+<trkpt lat="24.500816" lon="121.525004"><ele>1954</ele></trkpt>
+<trkpt lat="24.501510" lon="121.525020"><ele>1948</ele></trkpt>
+<trkpt lat="24.502175" lon="121.525234"><ele>1950</ele></trkpt>
+<trkpt lat="24.502878" lon="121.525343"><ele>1951</ele></trkpt>
+<trkpt lat="24.503560" lon="121.525596"><ele>1948</ele></trkpt>
+<trkpt lat="24.504262" lon="121.525637"><ele>1948</ele></trkpt>
+<trkpt lat="24.504964" lon="121.525578"><ele>1939</ele></trkpt>
+<trkpt lat="24.505468" lon="121.525741"><ele>1939</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

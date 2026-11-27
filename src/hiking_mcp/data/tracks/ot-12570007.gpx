@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>飛龍登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12570007"><text>OpenStreetMap relation 12570007</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.831984" lon="121.098359"><name>登山口（低端）</name></wpt>
+<trk><name>飛龍登山步道</name>
+<trkseg>
+<trkpt lat="24.831984" lon="121.098359"><ele>76</ele></trkpt>
+<trkpt lat="24.831338" lon="121.098366"><ele>106</ele></trkpt>
+<trkpt lat="24.831397" lon="121.098196"><ele>97</ele></trkpt>
+<trkpt lat="24.830998" lon="121.097840"><ele>100</ele></trkpt>
+<trkpt lat="24.830355" lon="121.097596"><ele>125</ele></trkpt>
+<trkpt lat="24.829782" lon="121.097537"><ele>144</ele></trkpt>
+<trkpt lat="24.829197" lon="121.097846"><ele>174</ele></trkpt>
+<trkpt lat="24.828747" lon="121.098048"><ele>189</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.831058" lon="121.097832"><ele>97</ele></trkpt>
+<trkpt lat="24.831494" lon="121.098183"><ele>92</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>巴博庫魯山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/468008729"><text>OpenStreetMap way 468008729</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.676045" lon="121.506012"><name>登山口（低端）</name></wpt>
+<trk><name>巴博庫魯山登山路徑</name>
+<trkseg>
+<trkpt lat="24.676045" lon="121.506012"><ele>1640</ele></trkpt>
+<trkpt lat="24.676322" lon="121.505281"><ele>1678</ele></trkpt>
+<trkpt lat="24.676770" lon="121.504803"><ele>1719</ele></trkpt>
+<trkpt lat="24.677353" lon="121.504475"><ele>1750</ele></trkpt>
+<trkpt lat="24.677925" lon="121.504263"><ele>1798</ele></trkpt>
+<trkpt lat="24.678609" lon="121.504507"><ele>1840</ele></trkpt>
+<trkpt lat="24.679300" lon="121.504479"><ele>1861</ele></trkpt>
+<trkpt lat="24.680016" lon="121.504460"><ele>1835</ele></trkpt>
+<trkpt lat="24.680709" lon="121.504600"><ele>1815</ele></trkpt>
+<trkpt lat="24.681424" lon="121.504607"><ele>1820</ele></trkpt>
+<trkpt lat="24.682000" lon="121.504372"><ele>1863</ele></trkpt>
+<trkpt lat="24.682319" lon="121.503715"><ele>1871</ele></trkpt>
+<trkpt lat="24.681834" lon="121.503222"><ele>1896</ele></trkpt>
+<trkpt lat="24.681355" lon="121.502647"><ele>1915</ele></trkpt>
+<trkpt lat="24.680703" lon="121.502526"><ele>1918</ele></trkpt>
+<trkpt lat="24.680021" lon="121.502509"><ele>1906</ele></trkpt>
+<trkpt lat="24.679405" lon="121.502154"><ele>1886</ele></trkpt>
+<trkpt lat="24.679089" lon="121.501460"><ele>1880</ele></trkpt>
+<trkpt lat="24.678749" lon="121.500764"><ele>1880</ele></trkpt>
+<trkpt lat="24.678288" lon="121.500170"><ele>1866</ele></trkpt>
+<trkpt lat="24.677916" lon="121.499512"><ele>1870</ele></trkpt>
+<trkpt lat="24.677603" lon="121.498865"><ele>1869</ele></trkpt>
+<trkpt lat="24.677024" lon="121.498427"><ele>1858</ele></trkpt>
+<trkpt lat="24.676636" lon="121.497800"><ele>1863</ele></trkpt>
+<trkpt lat="24.676576" lon="121.497085"><ele>1873</ele></trkpt>
+<trkpt lat="24.675898" lon="121.496888"><ele>1869</ele></trkpt>
+<trkpt lat="24.675422" lon="121.496297"><ele>1856</ele></trkpt>
+<trkpt lat="24.675061" lon="121.495694"><ele>1834</ele></trkpt>
+<trkpt lat="24.674478" lon="121.495361"><ele>1824</ele></trkpt>
+<trkpt lat="24.673956" lon="121.494870"><ele>1836</ele></trkpt>
+<trkpt lat="24.673428" lon="121.494345"><ele>1861</ele></trkpt>
+<trkpt lat="24.673159" lon="121.493643"><ele>1858</ele></trkpt>
+<trkpt lat="24.673151" lon="121.492884"><ele>1843</ele></trkpt>
+<trkpt lat="24.673299" lon="121.492147"><ele>1830</ele></trkpt>
+<trkpt lat="24.673875" lon="121.491807"><ele>1838</ele></trkpt>
+<trkpt lat="24.673817" lon="121.491026"><ele>1868</ele></trkpt>
+<trkpt lat="24.674094" lon="121.490300"><ele>1895</ele></trkpt>
+<trkpt lat="24.674425" lon="121.489631"><ele>1899</ele></trkpt>
+<trkpt lat="24.674686" lon="121.488921"><ele>1917</ele></trkpt>
+<trkpt lat="24.674900" lon="121.488210"><ele>1941</ele></trkpt>
+<trkpt lat="24.674841" lon="121.487422"><ele>1954</ele></trkpt>
+<trkpt lat="24.674928" lon="121.486683"><ele>1969</ele></trkpt>
+<trkpt lat="24.674538" lon="121.486027"><ele>1975</ele></trkpt>
+<trkpt lat="24.674131" lon="121.485392"><ele>1985</ele></trkpt>
+<trkpt lat="24.673566" lon="121.484915"><ele>1997</ele></trkpt>
+<trkpt lat="24.673548" lon="121.484142"><ele>1994</ele></trkpt>
+<trkpt lat="24.673576" lon="121.483483"><ele>2002</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

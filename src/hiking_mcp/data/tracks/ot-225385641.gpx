@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>濱海步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/225385641"><text>OpenStreetMap way 225385641</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.192994" lon="121.784676"><name>登山口（低端）</name></wpt>
+<trk><name>濱海步道</name>
+<trkseg>
+<trkpt lat="25.190129" lon="121.782727"><ele>10</ele></trkpt>
+<trkpt lat="25.190504" lon="121.782538"><ele>9</ele></trkpt>
+<trkpt lat="25.191162" lon="121.782859"><ele>9</ele></trkpt>
+<trkpt lat="25.191797" lon="121.783230"><ele>13</ele></trkpt>
+<trkpt lat="25.192270" lon="121.783679"><ele>8</ele></trkpt>
+<trkpt lat="25.192766" lon="121.784248"><ele>8</ele></trkpt>
+<trkpt lat="25.192994" lon="121.784676"><ele>8</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

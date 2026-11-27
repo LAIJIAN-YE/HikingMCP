@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小觀音山群峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/627736022"><text>OpenStreetMap way 627736022</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.191906" lon="121.542792"><name>登山口（低端）</name></wpt>
+<trk><name>小觀音山群峰步道</name>
+<trkseg>
+<trkpt lat="25.191906" lon="121.542792"><ele>1034</ele></trkpt>
+<trkpt lat="25.191228" lon="121.542596"><ele>1026</ele></trkpt>
+<trkpt lat="25.190530" lon="121.542699"><ele>1009</ele></trkpt>
+<trkpt lat="25.189831" lon="121.542767"><ele>1012</ele></trkpt>
+<trkpt lat="25.189141" lon="121.542903"><ele>1042</ele></trkpt>
+<trkpt lat="25.188817" lon="121.543006"><ele>1044</ele></trkpt>
+<trkpt lat="25.188934" lon="121.542866"><ele>1048</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.194047" lon="121.543354"><ele>1023</ele></trkpt>
+<trkpt lat="25.193375" lon="121.543121"><ele>1008</ele></trkpt>
+<trkpt lat="25.192723" lon="121.543140"><ele>1013</ele></trkpt>
+<trkpt lat="25.192198" lon="121.542854"><ele>1031</ele></trkpt>
+<trkpt lat="25.191906" lon="121.542792"><ele>1034</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.187179" lon="121.540906"><ele>1044</ele></trkpt>
+<trkpt lat="25.187318" lon="121.541617"><ele>1036</ele></trkpt>
+<trkpt lat="25.187872" lon="121.542005"><ele>1042</ele></trkpt>
+<trkpt lat="25.188387" lon="121.542519"><ele>1049</ele></trkpt>
+<trkpt lat="25.188757" lon="121.542845"><ele>1048</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

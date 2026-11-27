@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>樹梅古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12504703"><text>OpenStreetMap relation 12504703</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.016542" lon="121.588235"><name>登山口（低端）</name></wpt>
+<trk><name>樹梅古道</name>
+<trkseg>
+<trkpt lat="25.016542" lon="121.588235"><ele>102</ele></trkpt>
+<trkpt lat="25.016722" lon="121.588107"><ele>105</ele></trkpt>
+<trkpt lat="25.017041" lon="121.587568"><ele>129</ele></trkpt>
+<trkpt lat="25.017606" lon="121.587086"><ele>160</ele></trkpt>
+<trkpt lat="25.018174" lon="121.586874"><ele>181</ele></trkpt>
+<trkpt lat="25.018615" lon="121.586273"><ele>205</ele></trkpt>
+<trkpt lat="25.019004" lon="121.585605"><ele>238</ele></trkpt>
+<trkpt lat="25.019384" lon="121.585740"><ele>248</ele></trkpt>
+<trkpt lat="25.019900" lon="121.585218"><ele>271</ele></trkpt>
+<trkpt lat="25.020365" lon="121.584626"><ele>289</ele></trkpt>
+<trkpt lat="25.020401" lon="121.584540"><ele>288</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

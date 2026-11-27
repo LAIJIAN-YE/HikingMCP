@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>後厝山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/416819379"><text>OpenStreetMap way 416819379</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.005874" lon="121.692779"><name>登山口（低端）</name></wpt>
+<trk><name>後厝山登山路線</name>
+<trkseg>
+<trkpt lat="24.997972" lon="121.695673"><ele>503</ele></trkpt>
+<trkpt lat="24.998489" lon="121.695376"><ele>473</ele></trkpt>
+<trkpt lat="24.999088" lon="121.695366"><ele>454</ele></trkpt>
+<trkpt lat="24.999522" lon="121.695010"><ele>428</ele></trkpt>
+<trkpt lat="25.000223" lon="121.694930"><ele>397</ele></trkpt>
+<trkpt lat="25.000880" lon="121.694657"><ele>367</ele></trkpt>
+<trkpt lat="25.001386" lon="121.694167"><ele>330</ele></trkpt>
+<trkpt lat="25.001974" lon="121.693769"><ele>297</ele></trkpt>
+<trkpt lat="25.002591" lon="121.693431"><ele>267</ele></trkpt>
+<trkpt lat="25.002744" lon="121.692930"><ele>251</ele></trkpt>
+<trkpt lat="25.002949" lon="121.692368"><ele>223</ele></trkpt>
+<trkpt lat="25.003660" lon="121.692285"><ele>206</ele></trkpt>
+<trkpt lat="25.004347" lon="121.692471"><ele>199</ele></trkpt>
+<trkpt lat="25.005002" lon="121.692599"><ele>179</ele></trkpt>
+<trkpt lat="25.005665" lon="121.692638"><ele>162</ele></trkpt>
+<trkpt lat="25.005874" lon="121.692779"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

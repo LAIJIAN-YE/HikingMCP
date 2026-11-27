@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>卯萊古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16008237"><text>OpenStreetMap relation 16008237</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.002871" lon="121.994785"><name>登山口（低端）</name></wpt>
+<trk><name>卯萊古道</name>
+<trkseg>
+<trkpt lat="25.002871" lon="121.994785"><ele>19</ele></trkpt>
+<trkpt lat="25.003268" lon="121.994230"><ele>39</ele></trkpt>
+<trkpt lat="25.003458" lon="121.993498"><ele>68</ele></trkpt>
+<trkpt lat="25.003934" lon="121.992957"><ele>99</ele></trkpt>
+<trkpt lat="25.004532" lon="121.992618"><ele>112</ele></trkpt>
+<trkpt lat="25.004828" lon="121.991986"><ele>108</ele></trkpt>
+<trkpt lat="25.005194" lon="121.991399"><ele>87</ele></trkpt>
+<trkpt lat="25.005575" lon="121.990793"><ele>65</ele></trkpt>
+<trkpt lat="25.005748" lon="121.990488"><ele>59</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>摩刻南山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/665726992"><text>OpenStreetMap way 665726992</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.174382" lon="121.030401"><name>登山口（低端）</name></wpt>
+<trk><name>摩刻南山登山路徑</name>
+<trkseg>
+<trkpt lat="23.174382" lon="121.030401"><ele>825</ele></trkpt>
+<trkpt lat="23.174242" lon="121.029699"><ele>831</ele></trkpt>
+<trkpt lat="23.174158" lon="121.028947"><ele>874</ele></trkpt>
+<trkpt lat="23.174024" lon="121.028195"><ele>909</ele></trkpt>
+<trkpt lat="23.173506" lon="121.027872"><ele>930</ele></trkpt>
+<trkpt lat="23.173537" lon="121.027162"><ele>966</ele></trkpt>
+<trkpt lat="23.173652" lon="121.026459"><ele>987</ele></trkpt>
+<trkpt lat="23.174130" lon="121.025934"><ele>1034</ele></trkpt>
+<trkpt lat="23.174205" lon="121.025193"><ele>1082</ele></trkpt>
+<trkpt lat="23.174377" lon="121.024480"><ele>1120</ele></trkpt>
+<trkpt lat="23.174197" lon="121.023735"><ele>1148</ele></trkpt>
+<trkpt lat="23.173889" lon="121.023028"><ele>1169</ele></trkpt>
+<trkpt lat="23.173629" lon="121.022321"><ele>1194</ele></trkpt>
+<trkpt lat="23.173520" lon="121.021570"><ele>1185</ele></trkpt>
+<trkpt lat="23.173824" lon="121.020917"><ele>1214</ele></trkpt>
+<trkpt lat="23.174176" lon="121.020271"><ele>1265</ele></trkpt>
+<trkpt lat="23.174042" lon="121.019595"><ele>1302</ele></trkpt>
+<trkpt lat="23.173835" lon="121.018892"><ele>1334</ele></trkpt>
+<trkpt lat="23.173800" lon="121.018177"><ele>1367</ele></trkpt>
+<trkpt lat="23.173974" lon="121.017458"><ele>1419</ele></trkpt>
+<trkpt lat="23.174185" lon="121.016739"><ele>1457</ele></trkpt>
+<trkpt lat="23.173877" lon="121.016042"><ele>1486</ele></trkpt>
+<trkpt lat="23.173889" lon="121.015265"><ele>1490</ele></trkpt>
+<trkpt lat="23.174195" lon="121.014575"><ele>1513</ele></trkpt>
+<trkpt lat="23.174768" lon="121.014113"><ele>1513</ele></trkpt>
+<trkpt lat="23.175248" lon="121.013547"><ele>1521</ele></trkpt>
+<trkpt lat="23.175199" lon="121.012786"><ele>1539</ele></trkpt>
+<trkpt lat="23.175248" lon="121.012046"><ele>1556</ele></trkpt>
+<trkpt lat="23.175065" lon="121.011338"><ele>1580</ele></trkpt>
+<trkpt lat="23.175091" lon="121.010577"><ele>1600</ele></trkpt>
+<trkpt lat="23.175320" lon="121.009853"><ele>1642</ele></trkpt>
+<trkpt lat="23.175508" lon="121.009098"><ele>1665</ele></trkpt>
+<trkpt lat="23.175702" lon="121.008345"><ele>1710</ele></trkpt>
+<trkpt lat="23.176100" lon="121.007738"><ele>1729</ele></trkpt>
+<trkpt lat="23.176322" lon="121.007004"><ele>1738</ele></trkpt>
+<trkpt lat="23.176210" lon="121.006231"><ele>1743</ele></trkpt>
+<trkpt lat="23.175996" lon="121.005521"><ele>1757</ele></trkpt>
+<trkpt lat="23.176126" lon="121.004752"><ele>1773</ele></trkpt>
+<trkpt lat="23.176325" lon="121.004002"><ele>1807</ele></trkpt>
+<trkpt lat="23.176161" lon="121.003321"><ele>1828</ele></trkpt>
+<trkpt lat="23.176143" lon="121.002562"><ele>1852</ele></trkpt>
+<trkpt lat="23.176458" lon="121.002157"><ele>1858</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

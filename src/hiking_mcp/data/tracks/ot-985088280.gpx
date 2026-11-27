@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>藤山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/985088280"><text>OpenStreetMap way 985088280</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.940215" lon="120.622716"><name>登山口（低端）</name></wpt>
+<trk><name>藤山步道</name>
+<trkseg>
+<trkpt lat="23.940215" lon="120.622716"><ele>227</ele></trkpt>
+<trkpt lat="23.940095" lon="120.623487"><ele>232</ele></trkpt>
+<trkpt lat="23.939875" lon="120.624236"><ele>245</ele></trkpt>
+<trkpt lat="23.939720" lon="120.624938"><ele>252</ele></trkpt>
+<trkpt lat="23.939624" lon="120.625673"><ele>260</ele></trkpt>
+<trkpt lat="23.939105" lon="120.626196"><ele>259</ele></trkpt>
+<trkpt lat="23.938532" lon="120.626562"><ele>263</ele></trkpt>
+<trkpt lat="23.938000" lon="120.627049"><ele>277</ele></trkpt>
+<trkpt lat="23.937350" lon="120.627372"><ele>283</ele></trkpt>
+<trkpt lat="23.937130" lon="120.627610"><ele>287</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

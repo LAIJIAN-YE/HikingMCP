@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>阿眉山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12038901"><text>OpenStreetMap relation 12038901</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.655971" lon="121.486140"><name>登山口（低端）</name></wpt>
+<trk><name>阿眉山步道</name>
+<trkseg>
+<trkpt lat="22.655971" lon="121.486140"><ele>168</ele></trkpt>
+<trkpt lat="22.656499" lon="121.486596"><ele>177</ele></trkpt>
+<trkpt lat="22.656897" lon="121.487193"><ele>186</ele></trkpt>
+<trkpt lat="22.657275" lon="121.487834"><ele>196</ele></trkpt>
+<trkpt lat="22.657343" lon="121.488572"><ele>201</ele></trkpt>
+<trkpt lat="22.657670" lon="121.489252"><ele>211</ele></trkpt>
+<trkpt lat="22.657548" lon="121.490011"><ele>215</ele></trkpt>
+<trkpt lat="22.657730" lon="121.490755"><ele>208</ele></trkpt>
+<trkpt lat="22.657786" lon="121.491521"><ele>223</ele></trkpt>
+<trkpt lat="22.658022" lon="121.492114"><ele>240</ele></trkpt>
+<trkpt lat="22.657840" lon="121.492514"><ele>249</ele></trkpt>
+<trkpt lat="22.658227" lon="121.492578"><ele>254</ele></trkpt>
+<trkpt lat="22.658289" lon="121.492662"><ele>255</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

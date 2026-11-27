@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南橫步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14282512"><text>OpenStreetMap relation 14282512</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.767807" lon="120.252347"><name>登山口（低端）</name></wpt>
+<trk><name>南橫步道</name>
+<trkseg>
+<trkpt lat="22.766086" lon="120.250723"><ele>44</ele></trkpt>
+<trkpt lat="22.766552" lon="120.250594"><ele>38</ele></trkpt>
+<trkpt lat="22.766063" lon="120.251026"><ele>38</ele></trkpt>
+<trkpt lat="22.766092" lon="120.251651"><ele>37</ele></trkpt>
+<trkpt lat="22.766528" lon="120.252033"><ele>43</ele></trkpt>
+<trkpt lat="22.767118" lon="120.252430"><ele>42</ele></trkpt>
+<trkpt lat="22.767700" lon="120.252543"><ele>36</ele></trkpt>
+<trkpt lat="22.767807" lon="120.252347"><ele>36</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

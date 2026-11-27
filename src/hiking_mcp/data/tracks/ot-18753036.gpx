@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>猴山坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18753036"><text>OpenStreetMap relation 18753036</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.987328" lon="121.587810"><name>登山口（低端）</name></wpt>
+<trk><name>猴山坑古道</name>
+<trkseg>
+<trkpt lat="24.987124" lon="121.596255"><ele>140</ele></trkpt>
+<trkpt lat="24.986852" lon="121.596817"><ele>144</ele></trkpt>
+<trkpt lat="24.987169" lon="121.596307"><ele>138</ele></trkpt>
+<trkpt lat="24.987802" lon="121.596059"><ele>129</ele></trkpt>
+<trkpt lat="24.988175" lon="121.595433"><ele>136</ele></trkpt>
+<trkpt lat="24.988621" lon="121.594933"><ele>135</ele></trkpt>
+<trkpt lat="24.988481" lon="121.594412"><ele>148</ele></trkpt>
+<trkpt lat="24.988819" lon="121.593860"><ele>141</ele></trkpt>
+<trkpt lat="24.989079" lon="121.593189"><ele>140</ele></trkpt>
+<trkpt lat="24.988860" lon="121.592571"><ele>159</ele></trkpt>
+<trkpt lat="24.989118" lon="121.591832"><ele>154</ele></trkpt>
+<trkpt lat="24.988812" lon="121.591388"><ele>164</ele></trkpt>
+<trkpt lat="24.988551" lon="121.590752"><ele>173</ele></trkpt>
+<trkpt lat="24.988799" lon="121.590021"><ele>163</ele></trkpt>
+<trkpt lat="24.988690" lon="121.589332"><ele>160</ele></trkpt>
+<trkpt lat="24.988214" lon="121.588944"><ele>152</ele></trkpt>
+<trkpt lat="24.987807" lon="121.588612"><ele>138</ele></trkpt>
+<trkpt lat="24.987509" lon="121.588020"><ele>125</ele></trkpt>
+<trkpt lat="24.987328" lon="121.587810"><ele>122</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

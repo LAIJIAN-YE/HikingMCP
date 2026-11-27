@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>甕碧潭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1435911134"><text>OpenStreetMap way 1435911134</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.738503" lon="121.263714"><name>登山口（低端）</name></wpt>
+<trk><name>甕碧潭步道</name>
+<trkseg>
+<trkpt lat="24.738503" lon="121.263714"><ele>637</ele></trkpt>
+<trkpt lat="24.739049" lon="121.263585"><ele>644</ele></trkpt>
+<trkpt lat="24.739635" lon="121.263287"><ele>632</ele></trkpt>
+<trkpt lat="24.739775" lon="121.262830"><ele>610</ele></trkpt>
+<trkpt lat="24.739062" lon="121.262928"><ele>610</ele></trkpt>
+<trkpt lat="24.738592" lon="121.263493"><ele>631</ele></trkpt>
+<trkpt lat="24.738017" lon="121.263902"><ele>645</ele></trkpt>
+<trkpt lat="24.738041" lon="121.263580"><ele>639</ele></trkpt>
+<trkpt lat="24.737698" lon="121.263088"><ele>650</ele></trkpt>
+<trkpt lat="24.737194" lon="121.262941"><ele>665</ele></trkpt>
+<trkpt lat="24.736841" lon="121.262415"><ele>675</ele></trkpt>
+<trkpt lat="24.736603" lon="121.261690"><ele>681</ele></trkpt>
+<trkpt lat="24.736592" lon="121.260930"><ele>675</ele></trkpt>
+<trkpt lat="24.736454" lon="121.260238"><ele>674</ele></trkpt>
+<trkpt lat="24.735790" lon="121.260224"><ele>676</ele></trkpt>
+<trkpt lat="24.735107" lon="121.260421"><ele>676</ele></trkpt>
+<trkpt lat="24.734653" lon="121.260279"><ele>678</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.738626" lon="121.262815"><ele>612</ele></trkpt>
+<trkpt lat="24.738044" lon="121.262781"><ele>637</ele></trkpt>
+<trkpt lat="24.737589" lon="121.262706"><ele>641</ele></trkpt>
+<trkpt lat="24.737563" lon="121.262606"><ele>639</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

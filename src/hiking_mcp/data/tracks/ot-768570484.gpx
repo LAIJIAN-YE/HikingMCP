@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>山椒山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/768570484"><text>OpenStreetMap way 768570484</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.266610" lon="120.960941"><name>登山口（低端）</name></wpt>
+<trk><name>山椒山登山步道</name>
+<trkseg>
+<trkpt lat="24.266610" lon="120.960941"><ele>1819</ele></trkpt>
+<trkpt lat="24.266277" lon="120.961625"><ele>1816</ele></trkpt>
+<trkpt lat="24.265939" lon="120.962303"><ele>1798</ele></trkpt>
+<trkpt lat="24.265759" lon="120.963047"><ele>1803</ele></trkpt>
+<trkpt lat="24.265385" lon="120.963690"><ele>1790</ele></trkpt>
+<trkpt lat="24.264910" lon="120.964273"><ele>1775</ele></trkpt>
+<trkpt lat="24.264432" lon="120.964844"><ele>1774</ele></trkpt>
+<trkpt lat="24.263995" lon="120.965360"><ele>1779</ele></trkpt>
+<trkpt lat="24.263347" lon="120.965631"><ele>1792</ele></trkpt>
+<trkpt lat="24.262816" lon="120.966146"><ele>1792</ele></trkpt>
+<trkpt lat="24.262203" lon="120.966415"><ele>1782</ele></trkpt>
+<trkpt lat="24.262029" lon="120.967160"><ele>1769</ele></trkpt>
+<trkpt lat="24.261560" lon="120.967711"><ele>1765</ele></trkpt>
+<trkpt lat="24.261147" lon="120.968333"><ele>1747</ele></trkpt>
+<trkpt lat="24.261518" lon="120.968892"><ele>1773</ele></trkpt>
+<trkpt lat="24.261518" lon="120.969636"><ele>1782</ele></trkpt>
+<trkpt lat="24.261192" lon="120.970335"><ele>1771</ele></trkpt>
+<trkpt lat="24.261147" lon="120.971108"><ele>1764</ele></trkpt>
+<trkpt lat="24.260922" lon="120.971848"><ele>1745</ele></trkpt>
+<trkpt lat="24.261047" lon="120.972619"><ele>1746</ele></trkpt>
+<trkpt lat="24.260660" lon="120.973187"><ele>1745</ele></trkpt>
+<trkpt lat="24.260008" lon="120.973512"><ele>1740</ele></trkpt>
+<trkpt lat="24.259647" lon="120.973944"><ele>1752</ele></trkpt>
+<trkpt lat="24.259702" lon="120.974415"><ele>1781</ele></trkpt>
+<trkpt lat="24.260358" lon="120.974605"><ele>1809</ele></trkpt>
+<trkpt lat="24.260266" lon="120.975287"><ele>1844</ele></trkpt>
+<trkpt lat="24.260020" lon="120.976026"><ele>1865</ele></trkpt>
+<trkpt lat="24.259879" lon="120.976795"><ele>1900</ele></trkpt>
+<trkpt lat="24.259487" lon="120.977310"><ele>1916</ele></trkpt>
+<trkpt lat="24.258909" lon="120.977709"><ele>1931</ele></trkpt>
+<trkpt lat="24.258361" lon="120.978198"><ele>1947</ele></trkpt>
+<trkpt lat="24.257803" lon="120.978681"><ele>1986</ele></trkpt>
+<trkpt lat="24.257365" lon="120.979306"><ele>2032</ele></trkpt>
+<trkpt lat="24.257159" lon="120.979965"><ele>2047</ele></trkpt>
+<trkpt lat="24.256799" lon="120.980179"><ele>2067</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

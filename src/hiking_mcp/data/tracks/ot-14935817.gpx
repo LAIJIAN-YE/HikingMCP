@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>牡丹路山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14935817"><text>OpenStreetMap relation 14935817</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.177515" lon="120.748125"><name>登山口（低端）</name></wpt>
+<trk><name>牡丹路山路線</name>
+<trkseg>
+<trkpt lat="22.177515" lon="120.748125"><ele>662</ele></trkpt>
+<trkpt lat="22.177675" lon="120.748771"><ele>663</ele></trkpt>
+<trkpt lat="22.177627" lon="120.749345"><ele>674</ele></trkpt>
+<trkpt lat="22.177942" lon="120.750009"><ele>681</ele></trkpt>
+<trkpt lat="22.177952" lon="120.750774"><ele>681</ele></trkpt>
+<trkpt lat="22.177869" lon="120.751501"><ele>694</ele></trkpt>
+<trkpt lat="22.177437" lon="120.752023"><ele>721</ele></trkpt>
+<trkpt lat="22.177320" lon="120.752747"><ele>730</ele></trkpt>
+<trkpt lat="22.177455" lon="120.753489"><ele>751</ele></trkpt>
+<trkpt lat="22.177096" lon="120.754079"><ele>761</ele></trkpt>
+<trkpt lat="22.176756" lon="120.754746"><ele>771</ele></trkpt>
+<trkpt lat="22.176536" lon="120.755384"><ele>777</ele></trkpt>
+<trkpt lat="22.177084" lon="120.755847"><ele>783</ele></trkpt>
+<trkpt lat="22.177299" lon="120.756587"><ele>790</ele></trkpt>
+<trkpt lat="22.177863" lon="120.757056"><ele>790</ele></trkpt>
+<trkpt lat="22.178032" lon="120.757747"><ele>784</ele></trkpt>
+<trkpt lat="22.178447" lon="120.758265"><ele>778</ele></trkpt>
+<trkpt lat="22.178504" lon="120.758979"><ele>785</ele></trkpt>
+<trkpt lat="22.179046" lon="120.759389"><ele>786</ele></trkpt>
+<trkpt lat="22.179530" lon="120.759944"><ele>785</ele></trkpt>
+<trkpt lat="22.180029" lon="120.760467"><ele>781</ele></trkpt>
+<trkpt lat="22.180413" lon="120.761122"><ele>787</ele></trkpt>
+<trkpt lat="22.180830" lon="120.761718"><ele>788</ele></trkpt>
+<trkpt lat="22.181336" lon="120.761447"><ele>790</ele></trkpt>
+<trkpt lat="22.181945" lon="120.761085"><ele>786</ele></trkpt>
+<trkpt lat="22.182662" lon="120.761058"><ele>781</ele></trkpt>
+<trkpt lat="22.183008" lon="120.760996"><ele>775</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

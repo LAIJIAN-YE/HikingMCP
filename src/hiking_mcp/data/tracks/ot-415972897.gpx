@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>桐林山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/415972897"><text>OpenStreetMap way 415972897</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.042434" lon="120.782689"><name>登山口（低端）</name></wpt>
+<trk><name>桐林山步道</name>
+<trkseg>
+<trkpt lat="24.042434" lon="120.782689"><ele>475</ele></trkpt>
+<trkpt lat="24.041943" lon="120.783128"><ele>462</ele></trkpt>
+<trkpt lat="24.041407" lon="120.783608"><ele>458</ele></trkpt>
+<trkpt lat="24.040841" lon="120.784048"><ele>466</ele></trkpt>
+<trkpt lat="24.040444" lon="120.784693"><ele>459</ele></trkpt>
+<trkpt lat="24.039907" lon="120.785184"><ele>455</ele></trkpt>
+<trkpt lat="24.039431" lon="120.785685"><ele>450</ele></trkpt>
+<trkpt lat="24.038976" lon="120.786267"><ele>453</ele></trkpt>
+<trkpt lat="24.038398" lon="120.786690"><ele>480</ele></trkpt>
+<trkpt lat="24.038058" lon="120.787372"><ele>518</ele></trkpt>
+<trkpt lat="24.037802" lon="120.788093"><ele>535</ele></trkpt>
+<trkpt lat="24.037209" lon="120.788247"><ele>542</ele></trkpt>
+<trkpt lat="24.036870" lon="120.787980"><ele>554</ele></trkpt>
+<trkpt lat="24.036605" lon="120.788671"><ele>558</ele></trkpt>
+<trkpt lat="24.036245" lon="120.789341"><ele>559</ele></trkpt>
+<trkpt lat="24.035837" lon="120.789934"><ele>600</ele></trkpt>
+<trkpt lat="24.035373" lon="120.790521"><ele>592</ele></trkpt>
+<trkpt lat="24.035035" lon="120.791156"><ele>623</ele></trkpt>
+<trkpt lat="24.034651" lon="120.791781"><ele>655</ele></trkpt>
+<trkpt lat="24.034611" lon="120.791913"><ele>657</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

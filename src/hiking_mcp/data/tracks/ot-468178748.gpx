@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>八卦山天空步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/468178748"><text>OpenStreetMap way 468178748</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.076556" lon="120.557043"><name>登山口（低端）</name></wpt>
+<trk><name>八卦山天空步道</name>
+<trkseg>
+<trkpt lat="24.078285" lon="120.549594"><ele>74</ele></trkpt>
+<trkpt lat="24.078323" lon="120.550166"><ele>68</ele></trkpt>
+<trkpt lat="24.078738" lon="120.550684"><ele>69</ele></trkpt>
+<trkpt lat="24.078552" lon="120.551435"><ele>75</ele></trkpt>
+<trkpt lat="24.078517" lon="120.552188"><ele>82</ele></trkpt>
+<trkpt lat="24.078691" lon="120.552929"><ele>83</ele></trkpt>
+<trkpt lat="24.078212" lon="120.553453"><ele>84</ele></trkpt>
+<trkpt lat="24.077497" lon="120.553534"><ele>77</ele></trkpt>
+<trkpt lat="24.077269" lon="120.553974"><ele>74</ele></trkpt>
+<trkpt lat="24.077328" lon="120.554562"><ele>74</ele></trkpt>
+<trkpt lat="24.076977" lon="120.555225"><ele>61</ele></trkpt>
+<trkpt lat="24.076648" lon="120.555812"><ele>52</ele></trkpt>
+<trkpt lat="24.076696" lon="120.556586"><ele>62</ele></trkpt>
+<trkpt lat="24.076556" lon="120.557043"><ele>63</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>奮起步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13550804"><text>OpenStreetMap relation 13550804</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.504767" lon="120.693270"><name>登山口（低端）</name></wpt>
+<trk><name>奮起步道</name>
+<trkseg>
+<trkpt lat="23.504767" lon="120.693270"><ele>1437</ele></trkpt>
+<trkpt lat="23.505405" lon="120.693276"><ele>1453</ele></trkpt>
+<trkpt lat="23.505946" lon="120.693413"><ele>1460</ele></trkpt>
+<trkpt lat="23.506448" lon="120.693535"><ele>1467</ele></trkpt>
+<trkpt lat="23.506921" lon="120.694100"><ele>1471</ele></trkpt>
+<trkpt lat="23.507386" lon="120.694666"><ele>1477</ele></trkpt>
+<trkpt lat="23.507809" lon="120.695288"><ele>1487</ele></trkpt>
+<trkpt lat="23.508270" lon="120.695874"><ele>1499</ele></trkpt>
+<trkpt lat="23.508140" lon="120.696409"><ele>1494</ele></trkpt>
+<trkpt lat="23.507792" lon="120.696783"><ele>1509</ele></trkpt>
+<trkpt lat="23.507168" lon="120.696773"><ele>1493</ele></trkpt>
+<trkpt lat="23.506800" lon="120.696561"><ele>1475</ele></trkpt>
+<trkpt lat="23.506743" lon="120.696408"><ele>1463</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

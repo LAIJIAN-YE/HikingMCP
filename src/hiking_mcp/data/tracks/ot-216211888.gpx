@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>寶山水庫環湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/216211888"><text>OpenStreetMap way 216211888</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.749519" lon="121.046212"><name>登山口（低端）</name></wpt>
+<trk><name>寶山水庫環湖步道</name>
+<trkseg>
+<trkpt lat="24.752799" lon="121.045411"><ele>176</ele></trkpt>
+<trkpt lat="24.752421" lon="121.046065"><ele>179</ele></trkpt>
+<trkpt lat="24.751792" lon="121.046332"><ele>178</ele></trkpt>
+<trkpt lat="24.751149" lon="121.046575"><ele>168</ele></trkpt>
+<trkpt lat="24.750519" lon="121.046462"><ele>171</ele></trkpt>
+<trkpt lat="24.749832" lon="121.046290"><ele>152</ele></trkpt>
+<trkpt lat="24.749519" lon="121.046212"><ele>145</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

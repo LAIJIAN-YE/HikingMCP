@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大崎棟古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/209196010"><text>OpenStreetMap way 209196010</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.699472" lon="121.139535"><name>登山口（低端）</name></wpt>
+<trk><name>大崎棟古道</name>
+<trkseg>
+<trkpt lat="24.699472" lon="121.139535"><ele>459</ele></trkpt>
+<trkpt lat="24.698998" lon="121.139205"><ele>471</ele></trkpt>
+<trkpt lat="24.698524" lon="121.138614"><ele>497</ele></trkpt>
+<trkpt lat="24.698859" lon="121.137965"><ele>509</ele></trkpt>
+<trkpt lat="24.698735" lon="121.137230"><ele>530</ele></trkpt>
+<trkpt lat="24.698303" lon="121.136612"><ele>546</ele></trkpt>
+<trkpt lat="24.697753" lon="121.136130"><ele>565</ele></trkpt>
+<trkpt lat="24.697434" lon="121.135422"><ele>582</ele></trkpt>
+<trkpt lat="24.697289" lon="121.134684"><ele>590</ele></trkpt>
+<trkpt lat="24.697323" lon="121.133908"><ele>599</ele></trkpt>
+<trkpt lat="24.696991" lon="121.133320"><ele>606</ele></trkpt>
+<trkpt lat="24.697417" lon="121.132686"><ele>624</ele></trkpt>
+<trkpt lat="24.697309" lon="121.132007"><ele>633</ele></trkpt>
+<trkpt lat="24.697259" lon="121.131220"><ele>638</ele></trkpt>
+<trkpt lat="24.697494" lon="121.130480"><ele>652</ele></trkpt>
+<trkpt lat="24.697102" lon="121.129878"><ele>653</ele></trkpt>
+<trkpt lat="24.696574" lon="121.129365"><ele>666</ele></trkpt>
+<trkpt lat="24.696281" lon="121.128721"><ele>689</ele></trkpt>
+<trkpt lat="24.696024" lon="121.128226"><ele>696</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

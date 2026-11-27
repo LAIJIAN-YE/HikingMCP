@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀霧瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13850010"><text>OpenStreetMap relation 13850010</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.495616" lon="121.121650"><name>登山口（低端）</name></wpt>
+<trk><name>觀霧瀑布步道</name>
+<trkseg>
+<trkpt lat="24.504594" lon="121.114985"><ele>2039</ele></trkpt>
+<trkpt lat="24.504233" lon="121.115427"><ele>2032</ele></trkpt>
+<trkpt lat="24.503567" lon="121.115456"><ele>2022</ele></trkpt>
+<trkpt lat="24.503570" lon="121.116193"><ele>2002</ele></trkpt>
+<trkpt lat="24.502919" lon="121.116391"><ele>1984</ele></trkpt>
+<trkpt lat="24.502351" lon="121.116795"><ele>1966</ele></trkpt>
+<trkpt lat="24.501908" lon="121.117263"><ele>1955</ele></trkpt>
+<trkpt lat="24.501232" lon="121.117519"><ele>1956</ele></trkpt>
+<trkpt lat="24.500591" lon="121.117848"><ele>1946</ele></trkpt>
+<trkpt lat="24.500033" lon="121.118340"><ele>1931</ele></trkpt>
+<trkpt lat="24.499478" lon="121.118842"><ele>1925</ele></trkpt>
+<trkpt lat="24.498960" lon="121.119387"><ele>1925</ele></trkpt>
+<trkpt lat="24.498511" lon="121.119977"><ele>1907</ele></trkpt>
+<trkpt lat="24.498121" lon="121.120547"><ele>1892</ele></trkpt>
+<trkpt lat="24.498088" lon="121.121183"><ele>1868</ele></trkpt>
+<trkpt lat="24.497382" lon="121.121176"><ele>1851</ele></trkpt>
+<trkpt lat="24.496713" lon="121.121107"><ele>1821</ele></trkpt>
+<trkpt lat="24.496086" lon="121.121490"><ele>1792</ele></trkpt>
+<trkpt lat="24.495616" lon="121.121650"><ele>1776</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

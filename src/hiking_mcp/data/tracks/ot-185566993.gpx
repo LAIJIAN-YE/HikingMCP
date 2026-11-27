@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雨陽步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/185566993"><text>OpenStreetMap way 185566993</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.123024" lon="121.742020"><name>登山口（低端）</name></wpt>
+<trk><name>雨陽步道</name>
+<trkseg>
+<trkpt lat="25.123024" lon="121.742020"><ele>11</ele></trkpt>
+<trkpt lat="25.123739" lon="121.741931"><ele>16</ele></trkpt>
+<trkpt lat="25.124428" lon="121.741708"><ele>17</ele></trkpt>
+<trkpt lat="25.125041" lon="121.741490"><ele>13</ele></trkpt>
+<trkpt lat="25.125609" lon="121.741005"><ele>14</ele></trkpt>
+<trkpt lat="25.125760" lon="121.740848"><ele>15</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

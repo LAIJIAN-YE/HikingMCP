@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>賞蝶步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18018449"><text>OpenStreetMap relation 18018449</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.998194" lon="121.328412"><name>登山口（低端）</name></wpt>
+<trk><name>賞蝶步道</name>
+<trkseg>
+<trkpt lat="25.001486" lon="121.328026"><ele>128</ele></trkpt>
+<trkpt lat="25.000781" lon="121.328170"><ele>126</ele></trkpt>
+<trkpt lat="25.000073" lon="121.328312"><ele>121</ele></trkpt>
+<trkpt lat="25.000504" lon="121.328202"><ele>126</ele></trkpt>
+<trkpt lat="25.000471" lon="121.328411"><ele>130</ele></trkpt>
+<trkpt lat="24.999778" lon="121.328517"><ele>129</ele></trkpt>
+<trkpt lat="24.999064" lon="121.328589"><ele>135</ele></trkpt>
+<trkpt lat="24.998359" lon="121.328484"><ele>132</ele></trkpt>
+<trkpt lat="24.998194" lon="121.328412"><ele>127</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

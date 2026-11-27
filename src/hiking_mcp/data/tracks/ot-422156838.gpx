@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>瑪西賞桐步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/422156838"><text>OpenStreetMap way 422156838</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.133423" lon="121.673417"><name>登山口（低端）</name></wpt>
+<trk><name>瑪西賞桐步道</name>
+<trkseg>
+<trkpt lat="25.133166" lon="121.673847"><ele>88</ele></trkpt>
+<trkpt lat="25.133518" lon="121.673413"><ele>86</ele></trkpt>
+<trkpt lat="25.134189" lon="121.673228"><ele>85</ele></trkpt>
+<trkpt lat="25.134511" lon="121.672729"><ele>96</ele></trkpt>
+<trkpt lat="25.134470" lon="121.672495"><ele>106</ele></trkpt>
+<trkpt lat="25.134645" lon="121.672181"><ele>124</ele></trkpt>
+<trkpt lat="25.134701" lon="121.671514"><ele>144</ele></trkpt>
+<trkpt lat="25.134584" lon="121.670744"><ele>155</ele></trkpt>
+<trkpt lat="25.134040" lon="121.670498"><ele>146</ele></trkpt>
+<trkpt lat="25.133957" lon="121.671011"><ele>134</ele></trkpt>
+<trkpt lat="25.133939" lon="121.671798"><ele>119</ele></trkpt>
+<trkpt lat="25.133779" lon="121.672543"><ele>98</ele></trkpt>
+<trkpt lat="25.133431" lon="121.673109"><ele>86</ele></trkpt>
+<trkpt lat="25.133423" lon="121.673417"><ele>85</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

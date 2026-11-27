@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>木馬古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12884907"><text>OpenStreetMap relation 12884907</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.611777" lon="120.715678"><name>登山口（低端）</name></wpt>
+<trk><name>木馬古道</name>
+<trkseg>
+<trkpt lat="23.624545" lon="120.712511"><ele>1570</ele></trkpt>
+<trkpt lat="23.624389" lon="120.711775"><ele>1562</ele></trkpt>
+<trkpt lat="23.624070" lon="120.711091"><ele>1546</ele></trkpt>
+<trkpt lat="23.623855" lon="120.711703"><ele>1560</ele></trkpt>
+<trkpt lat="23.623953" lon="120.712480"><ele>1563</ele></trkpt>
+<trkpt lat="23.624087" lon="120.713147"><ele>1564</ele></trkpt>
+<trkpt lat="23.624009" lon="120.713576"><ele>1565</ele></trkpt>
+<trkpt lat="23.623813" lon="120.714128"><ele>1563</ele></trkpt>
+<trkpt lat="23.624078" lon="120.714739"><ele>1560</ele></trkpt>
+<trkpt lat="23.623935" lon="120.715431"><ele>1561</ele></trkpt>
+<trkpt lat="23.624232" lon="120.716116"><ele>1556</ele></trkpt>
+<trkpt lat="23.624822" lon="120.716390"><ele>1543</ele></trkpt>
+<trkpt lat="23.624631" lon="120.716883"><ele>1536</ele></trkpt>
+<trkpt lat="23.624055" lon="120.716992"><ele>1532</ele></trkpt>
+<trkpt lat="23.623657" lon="120.717396"><ele>1516</ele></trkpt>
+<trkpt lat="23.623518" lon="120.718121"><ele>1490</ele></trkpt>
+<trkpt lat="23.623050" lon="120.717931"><ele>1499</ele></trkpt>
+<trkpt lat="23.623334" lon="120.718641"><ele>1467</ele></trkpt>
+<trkpt lat="23.623930" lon="120.718236"><ele>1480</ele></trkpt>
+<trkpt lat="23.623685" lon="120.718577"><ele>1469</ele></trkpt>
+<trkpt lat="23.623304" lon="120.719185"><ele>1440</ele></trkpt>
+<trkpt lat="23.622803" lon="120.718637"><ele>1461</ele></trkpt>
+<trkpt lat="23.622541" lon="120.719153"><ele>1441</ele></trkpt>
+<trkpt lat="23.622105" lon="120.719522"><ele>1430</ele></trkpt>
+<trkpt lat="23.621719" lon="120.719474"><ele>1433</ele></trkpt>
+<trkpt lat="23.621634" lon="120.720226"><ele>1412</ele></trkpt>
+<trkpt lat="23.621048" lon="120.720434"><ele>1400</ele></trkpt>
+<trkpt lat="23.620495" lon="120.720394"><ele>1393</ele></trkpt>
+<trkpt lat="23.619865" lon="120.720364"><ele>1389</ele></trkpt>
+<trkpt lat="23.619292" lon="120.720312"><ele>1389</ele></trkpt>
+<trkpt lat="23.618876" lon="120.719924"><ele>1403</ele></trkpt>
+<trkpt lat="23.618513" lon="120.720566"><ele>1378</ele></trkpt>
+<trkpt lat="23.618012" lon="120.720938"><ele>1371</ele></trkpt>
+<trkpt lat="23.617586" lon="120.720657"><ele>1378</ele></trkpt>
+<trkpt lat="23.617001" lon="120.720500"><ele>1366</ele></trkpt>
+<trkpt lat="23.616637" lon="120.719991"><ele>1351</ele></trkpt>
+<trkpt lat="23.616228" lon="120.719748"><ele>1339</ele></trkpt>
+<trkpt lat="23.615815" lon="120.719669"><ele>1326</ele></trkpt>
+<trkpt lat="23.615470" lon="120.719102"><ele>1333</ele></trkpt>
+<trkpt lat="23.614860" lon="120.719445"><ele>1317</ele></trkpt>
+<trkpt lat="23.614360" lon="120.719612"><ele>1309</ele></trkpt>
+<trkpt lat="23.614422" lon="120.718860"><ele>1321</ele></trkpt>
+<trkpt lat="23.613901" lon="120.718398"><ele>1297</ele></trkpt>
+<trkpt lat="23.614235" lon="120.717853"><ele>1313</ele></trkpt>
+<trkpt lat="23.613541" lon="120.717666"><ele>1292</ele></trkpt>
+<trkpt lat="23.613464" lon="120.717062"><ele>1295</ele></trkpt>
+<trkpt lat="23.613602" lon="120.716415"><ele>1302</ele></trkpt>
+<trkpt lat="23.612978" lon="120.716750"><ele>1289</ele></trkpt>
+<trkpt lat="23.612321" lon="120.716831"><ele>1278</ele></trkpt>
+<trkpt lat="23.611950" lon="120.716222"><ele>1263</ele></trkpt>
+<trkpt lat="23.611968" lon="120.715437"><ele>1259</ele></trkpt>
+<trkpt lat="23.611777" lon="120.715678"><ele>1250</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

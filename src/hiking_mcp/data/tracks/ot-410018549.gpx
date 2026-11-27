@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嶺頭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/410018549"><text>OpenStreetMap way 410018549</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.651252" lon="120.794738"><name>登山口（低端）</name></wpt>
+<trk><name>嶺頭山步道</name>
+<trkseg>
+<trkpt lat="23.651252" lon="120.794738"><ele>1977</ele></trkpt>
+<trkpt lat="23.651296" lon="120.795467"><ele>1990</ele></trkpt>
+<trkpt lat="23.650838" lon="120.795989"><ele>1986</ele></trkpt>
+<trkpt lat="23.650296" lon="120.796481"><ele>1985</ele></trkpt>
+<trkpt lat="23.650087" lon="120.797122"><ele>1997</ele></trkpt>
+<trkpt lat="23.649719" lon="120.797764"><ele>2025</ele></trkpt>
+<trkpt lat="23.650193" lon="120.798198"><ele>2013</ele></trkpt>
+<trkpt lat="23.649980" lon="120.798758"><ele>2018</ele></trkpt>
+<trkpt lat="23.649899" lon="120.799423"><ele>2027</ele></trkpt>
+<trkpt lat="23.649726" lon="120.800057"><ele>2009</ele></trkpt>
+<trkpt lat="23.649170" lon="120.800495"><ele>2002</ele></trkpt>
+<trkpt lat="23.648945" lon="120.801132"><ele>2018</ele></trkpt>
+<trkpt lat="23.649496" lon="120.801356"><ele>2011</ele></trkpt>
+<trkpt lat="23.649399" lon="120.800965"><ele>2008</ele></trkpt>
+<trkpt lat="23.649108" lon="120.800486"><ele>2002</ele></trkpt>
+<trkpt lat="23.649681" lon="120.800011"><ele>2011</ele></trkpt>
+<trkpt lat="23.650254" lon="120.799537"><ele>2019</ele></trkpt>
+<trkpt lat="23.650839" lon="120.799086"><ele>2012</ele></trkpt>
+<trkpt lat="23.651220" lon="120.798527"><ele>2007</ele></trkpt>
+<trkpt lat="23.651583" lon="120.797865"><ele>2001</ele></trkpt>
+<trkpt lat="23.651498" lon="120.797111"><ele>1992</ele></trkpt>
+<trkpt lat="23.651984" lon="120.796868"><ele>1982</ele></trkpt>
+<trkpt lat="23.651900" lon="120.796190"><ele>1990</ele></trkpt>
+<trkpt lat="23.651754" lon="120.795435"><ele>1993</ele></trkpt>
+<trkpt lat="23.651177" lon="120.795155"><ele>1987</ele></trkpt>
+<trkpt lat="23.651157" lon="120.795153"><ele>1987</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

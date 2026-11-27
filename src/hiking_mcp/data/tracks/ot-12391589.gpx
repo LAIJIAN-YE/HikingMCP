@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>五間登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391589"><text>OpenStreetMap relation 12391589</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.943681" lon="120.423320"><name>登山口（低端）</name></wpt>
+<trk><name>五間登山步道</name>
+<trkseg>
+<trkpt lat="22.943804" lon="120.423549"><ele>154</ele></trkpt>
+<trkpt lat="22.943544" lon="120.424272"><ele>163</ele></trkpt>
+<trkpt lat="22.943320" lon="120.425002"><ele>185</ele></trkpt>
+<trkpt lat="22.943295" lon="120.425774"><ele>191</ele></trkpt>
+<trkpt lat="22.943531" lon="120.426412"><ele>199</ele></trkpt>
+<trkpt lat="22.944012" lon="120.426935"><ele>209</ele></trkpt>
+<trkpt lat="22.943965" lon="120.427697"><ele>223</ele></trkpt>
+<trkpt lat="22.943698" lon="120.428259"><ele>242</ele></trkpt>
+<trkpt lat="22.942995" lon="120.428296"><ele>255</ele></trkpt>
+<trkpt lat="22.942762" lon="120.428528"><ele>257</ele></trkpt>
+<trkpt lat="22.943345" lon="120.428955"><ele>261</ele></trkpt>
+<trkpt lat="22.944000" lon="120.429276"><ele>269</ele></trkpt>
+<trkpt lat="22.944660" lon="120.429562"><ele>278</ele></trkpt>
+<trkpt lat="22.945371" lon="120.429629"><ele>288</ele></trkpt>
+<trkpt lat="22.946064" lon="120.429801"><ele>287</ele></trkpt>
+<trkpt lat="22.946699" lon="120.430138"><ele>291</ele></trkpt>
+<trkpt lat="22.947391" lon="120.429993"><ele>298</ele></trkpt>
+<trkpt lat="22.948102" lon="120.429977"><ele>300</ele></trkpt>
+<trkpt lat="22.948799" lon="120.430108"><ele>301</ele></trkpt>
+<trkpt lat="22.948957" lon="120.430206"><ele>302</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="22.943804" lon="120.423549"><ele>154</ele></trkpt>
+<trkpt lat="22.943681" lon="120.423320"><ele>152</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

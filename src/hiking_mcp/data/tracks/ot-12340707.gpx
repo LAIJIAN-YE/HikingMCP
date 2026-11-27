@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>涼山瀑布步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12340707"><text>OpenStreetMap relation 12340707</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.686166" lon="120.638402"><name>登山口（低端）</name></wpt>
+<trk><name>涼山瀑布步道</name>
+<trkseg>
+<trkpt lat="22.686166" lon="120.638402"><ele>82</ele></trkpt>
+<trkpt lat="22.685762" lon="120.639045"><ele>87</ele></trkpt>
+<trkpt lat="22.685366" lon="120.639692"><ele>91</ele></trkpt>
+<trkpt lat="22.684744" lon="120.640072"><ele>90</ele></trkpt>
+<trkpt lat="22.684378" lon="120.640664"><ele>100</ele></trkpt>
+<trkpt lat="22.683940" lon="120.641238"><ele>98</ele></trkpt>
+<trkpt lat="22.683474" lon="120.641820"><ele>109</ele></trkpt>
+<trkpt lat="22.683414" lon="120.642593"><ele>108</ele></trkpt>
+<trkpt lat="22.683400" lon="120.643352"><ele>105</ele></trkpt>
+<trkpt lat="22.683210" lon="120.643918"><ele>119</ele></trkpt>
+<trkpt lat="22.682524" lon="120.643909"><ele>116</ele></trkpt>
+<trkpt lat="22.681969" lon="120.644362"><ele>136</ele></trkpt>
+<trkpt lat="22.681529" lon="120.644926"><ele>151</ele></trkpt>
+<trkpt lat="22.680852" lon="120.644818"><ele>170</ele></trkpt>
+<trkpt lat="22.680210" lon="120.645058"><ele>173</ele></trkpt>
+<trkpt lat="22.679833" lon="120.645627"><ele>173</ele></trkpt>
+<trkpt lat="22.679361" lon="120.646176"><ele>181</ele></trkpt>
+<trkpt lat="22.679104" lon="120.646787"><ele>189</ele></trkpt>
+<trkpt lat="22.678494" lon="120.647177"><ele>197</ele></trkpt>
+<trkpt lat="22.677777" lon="120.647174"><ele>207</ele></trkpt>
+<trkpt lat="22.677096" lon="120.647210"><ele>209</ele></trkpt>
+<trkpt lat="22.676407" lon="120.647044"><ele>202</ele></trkpt>
+<trkpt lat="22.675868" lon="120.646554"><ele>214</ele></trkpt>
+<trkpt lat="22.675674" lon="120.646591"><ele>218</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

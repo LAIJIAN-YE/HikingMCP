@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>庫魯山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408477135"><text>OpenStreetMap way 408477135</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.645794" lon="121.419568"><name>登山口（低端）</name></wpt>
+<trk><name>庫魯山登山路線</name>
+<trkseg>
+<trkpt lat="24.645794" lon="121.419568"><ele>1072</ele></trkpt>
+<trkpt lat="24.645172" lon="121.419384"><ele>1074</ele></trkpt>
+<trkpt lat="24.644823" lon="121.418786"><ele>1077</ele></trkpt>
+<trkpt lat="24.645472" lon="121.418774"><ele>1091</ele></trkpt>
+<trkpt lat="24.645885" lon="121.418373"><ele>1114</ele></trkpt>
+<trkpt lat="24.646163" lon="121.417716"><ele>1122</ele></trkpt>
+<trkpt lat="24.646341" lon="121.417774"><ele>1129</ele></trkpt>
+<trkpt lat="24.646675" lon="121.418365"><ele>1140</ele></trkpt>
+<trkpt lat="24.647353" lon="121.418434"><ele>1149</ele></trkpt>
+<trkpt lat="24.647841" lon="121.418076"><ele>1169</ele></trkpt>
+<trkpt lat="24.648121" lon="121.417601"><ele>1169</ele></trkpt>
+<trkpt lat="24.648397" lon="121.418028"><ele>1183</ele></trkpt>
+<trkpt lat="24.648931" lon="121.417655"><ele>1191</ele></trkpt>
+<trkpt lat="24.649213" lon="121.417725"><ele>1199</ele></trkpt>
+<trkpt lat="24.648984" lon="121.418410"><ele>1211</ele></trkpt>
+<trkpt lat="24.649557" lon="121.418210"><ele>1224</ele></trkpt>
+<trkpt lat="24.650016" lon="121.417612"><ele>1232</ele></trkpt>
+<trkpt lat="24.650646" lon="121.417421"><ele>1251</ele></trkpt>
+<trkpt lat="24.651191" lon="121.417788"><ele>1274</ele></trkpt>
+<trkpt lat="24.651877" lon="121.417837"><ele>1305</ele></trkpt>
+<trkpt lat="24.652523" lon="121.417979"><ele>1334</ele></trkpt>
+<trkpt lat="24.653138" lon="121.418387"><ele>1358</ele></trkpt>
+<trkpt lat="24.653810" lon="121.418668"><ele>1382</ele></trkpt>
+<trkpt lat="24.654477" lon="121.418897"><ele>1413</ele></trkpt>
+<trkpt lat="24.655193" lon="121.418848"><ele>1436</ele></trkpt>
+<trkpt lat="24.655860" lon="121.418612"><ele>1456</ele></trkpt>
+<trkpt lat="24.656557" lon="121.418508"><ele>1462</ele></trkpt>
+<trkpt lat="24.657140" lon="121.418863"><ele>1485</ele></trkpt>
+<trkpt lat="24.657732" lon="121.419286"><ele>1499</ele></trkpt>
+<trkpt lat="24.658294" lon="121.419758"><ele>1517</ele></trkpt>
+<trkpt lat="24.658846" lon="121.420264"><ele>1547</ele></trkpt>
+<trkpt lat="24.659384" lon="121.420787"><ele>1560</ele></trkpt>
+<trkpt lat="24.659978" lon="121.421225"><ele>1578</ele></trkpt>
+<trkpt lat="24.660662" lon="121.421037"><ele>1575</ele></trkpt>
+<trkpt lat="24.660847" lon="121.421402"><ele>1576</ele></trkpt>
+<trkpt lat="24.660528" lon="121.422082"><ele>1583</ele></trkpt>
+<trkpt lat="24.660224" lon="121.422796"><ele>1600</ele></trkpt>
+<trkpt lat="24.659967" lon="121.423533"><ele>1613</ele></trkpt>
+<trkpt lat="24.659668" lon="121.424253"><ele>1617</ele></trkpt>
+<trkpt lat="24.659532" lon="121.425009"><ele>1618</ele></trkpt>
+<trkpt lat="24.659614" lon="121.425794"><ele>1614</ele></trkpt>
+<trkpt lat="24.659727" lon="121.426551"><ele>1613</ele></trkpt>
+<trkpt lat="24.660116" lon="121.427201"><ele>1610</ele></trkpt>
+<trkpt lat="24.660305" lon="121.427963"><ele>1629</ele></trkpt>
+<trkpt lat="24.660170" lon="121.428662"><ele>1642</ele></trkpt>
+<trkpt lat="24.659903" lon="121.429396"><ele>1644</ele></trkpt>
+<trkpt lat="24.659691" lon="121.430149"><ele>1642</ele></trkpt>
+<trkpt lat="24.659741" lon="121.430892"><ele>1648</ele></trkpt>
+<trkpt lat="24.659426" lon="121.431602"><ele>1660</ele></trkpt>
+<trkpt lat="24.659082" lon="121.432295"><ele>1675</ele></trkpt>
+<trkpt lat="24.658680" lon="121.432946"><ele>1683</ele></trkpt>
+<trkpt lat="24.658199" lon="121.433529"><ele>1681</ele></trkpt>
+<trkpt lat="24.658031" lon="121.433750"><ele>1678</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

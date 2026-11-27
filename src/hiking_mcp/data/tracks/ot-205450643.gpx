@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>奧山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/205450643"><text>OpenStreetMap way 205450643</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.050446" lon="120.781138"><name>登山口（低端）</name></wpt>
+<trk><name>奧山步道</name>
+<trkseg>
+<trkpt lat="24.050446" lon="120.781138"><ele>310</ele></trkpt>
+<trkpt lat="24.050117" lon="120.781013"><ele>331</ele></trkpt>
+<trkpt lat="24.049681" lon="120.780830"><ele>342</ele></trkpt>
+<trkpt lat="24.049361" lon="120.780133"><ele>365</ele></trkpt>
+<trkpt lat="24.048955" lon="120.779489"><ele>373</ele></trkpt>
+<trkpt lat="24.048817" lon="120.778758"><ele>390</ele></trkpt>
+<trkpt lat="24.048671" lon="120.778063"><ele>423</ele></trkpt>
+<trkpt lat="24.048574" lon="120.777489"><ele>434</ele></trkpt>
+<trkpt lat="24.048252" lon="120.778026"><ele>448</ele></trkpt>
+<trkpt lat="24.047800" lon="120.778261"><ele>454</ele></trkpt>
+<trkpt lat="24.047264" lon="120.777768"><ele>457</ele></trkpt>
+<trkpt lat="24.046969" lon="120.777138"><ele>472</ele></trkpt>
+<trkpt lat="24.046730" lon="120.776616"><ele>476</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

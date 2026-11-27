@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中臺科大觀音山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1108053976"><text>OpenStreetMap way 1108053976</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.173063" lon="120.738385"><name>登山口（低端）</name></wpt>
+<trk><name>中臺科大觀音山登山步道</name>
+<trkseg>
+<trkpt lat="24.173063" lon="120.738385"><ele>200</ele></trkpt>
+<trkpt lat="24.172815" lon="120.737689"><ele>195</ele></trkpt>
+<trkpt lat="24.172207" lon="120.737278"><ele>187</ele></trkpt>
+<trkpt lat="24.171547" lon="120.736970"><ele>191</ele></trkpt>
+<trkpt lat="24.170865" lon="120.736749"><ele>202</ele></trkpt>
+<trkpt lat="24.170232" lon="120.736411"><ele>186</ele></trkpt>
+<trkpt lat="24.169550" lon="120.736217"><ele>196</ele></trkpt>
+<trkpt lat="24.169323" lon="120.736778"><ele>223</ele></trkpt>
+<trkpt lat="24.169834" lon="120.737162"><ele>227</ele></trkpt>
+<trkpt lat="24.170261" lon="120.737775"><ele>235</ele></trkpt>
+<trkpt lat="24.170871" lon="120.738131"><ele>239</ele></trkpt>
+<trkpt lat="24.171552" lon="120.738325"><ele>245</ele></trkpt>
+<trkpt lat="24.171902" lon="120.738748"><ele>252</ele></trkpt>
+<trkpt lat="24.171915" lon="120.738894"><ele>254</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

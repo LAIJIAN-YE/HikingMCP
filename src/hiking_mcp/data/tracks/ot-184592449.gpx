@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>環湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/184592449"><text>OpenStreetMap way 184592449</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.840673" lon="121.940564"><name>登山口（低端）</name></wpt>
+<trk><name>環湖步道</name>
+<trkseg>
+<trkpt lat="24.840673" lon="121.940564"><ele>8</ele></trkpt>
+<trkpt lat="24.841321" lon="121.940240"><ele>3</ele></trkpt>
+<trkpt lat="24.841954" lon="121.940200"><ele>2</ele></trkpt>
+<trkpt lat="24.842037" lon="121.940966"><ele>2</ele></trkpt>
+<trkpt lat="24.842005" lon="121.941757"><ele>4</ele></trkpt>
+<trkpt lat="24.841954" lon="121.942547"><ele>5</ele></trkpt>
+<trkpt lat="24.841902" lon="121.943338"><ele>15</ele></trkpt>
+<trkpt lat="24.841405" lon="121.943836"><ele>21</ele></trkpt>
+<trkpt lat="24.840815" lon="121.944104"><ele>60</ele></trkpt>
+<trkpt lat="24.840152" lon="121.943899"><ele>50</ele></trkpt>
+<trkpt lat="24.839918" lon="121.943172"><ele>21</ele></trkpt>
+<trkpt lat="24.840266" lon="121.942499"><ele>30</ele></trkpt>
+<trkpt lat="24.840525" lon="121.941842"><ele>24</ele></trkpt>
+<trkpt lat="24.840545" lon="121.941153"><ele>18</ele></trkpt>
+<trkpt lat="24.840673" lon="121.940564"><ele>8</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.842223" lon="121.943132"><ele>7</ele></trkpt>
+<trkpt lat="24.841695" lon="121.943084"><ele>11</ele></trkpt>
+<trkpt lat="24.841177" lon="121.942534"><ele>20</ele></trkpt>
+<trkpt lat="24.840658" lon="121.941984"><ele>22</ele></trkpt>
+<trkpt lat="24.840409" lon="121.942256"><ele>27</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

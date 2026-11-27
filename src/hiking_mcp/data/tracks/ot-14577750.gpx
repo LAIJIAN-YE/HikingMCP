@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>馬望女苦山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14577750"><text>OpenStreetMap relation 14577750</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.538822" lon="121.295393"><name>登山口（低端）</name></wpt>
+<trk><name>馬望女苦山路線</name>
+<trkseg>
+<trkpt lat="24.538822" lon="121.295393"><ele>1953</ele></trkpt>
+<trkpt lat="24.538988" lon="121.296051"><ele>1970</ele></trkpt>
+<trkpt lat="24.538338" lon="121.296325"><ele>1990</ele></trkpt>
+<trkpt lat="24.537623" lon="121.296407"><ele>2030</ele></trkpt>
+<trkpt lat="24.536921" lon="121.296452"><ele>2074</ele></trkpt>
+<trkpt lat="24.536227" lon="121.296249"><ele>2121</ele></trkpt>
+<trkpt lat="24.535582" lon="121.296096"><ele>2153</ele></trkpt>
+<trkpt lat="24.534933" lon="121.296226"><ele>2192</ele></trkpt>
+<trkpt lat="24.534333" lon="121.296612"><ele>2217</ele></trkpt>
+<trkpt lat="24.533862" lon="121.297187"><ele>2279</ele></trkpt>
+<trkpt lat="24.533238" lon="121.297281"><ele>2297</ele></trkpt>
+<trkpt lat="24.532659" lon="121.297702"><ele>2351</ele></trkpt>
+<trkpt lat="24.532011" lon="121.298038"><ele>2397</ele></trkpt>
+<trkpt lat="24.531476" lon="121.298562"><ele>2425</ele></trkpt>
+<trkpt lat="24.531127" lon="121.299191"><ele>2436</ele></trkpt>
+<trkpt lat="24.530499" lon="121.299555"><ele>2443</ele></trkpt>
+<trkpt lat="24.529993" lon="121.300097"><ele>2435</ele></trkpt>
+<trkpt lat="24.529753" lon="121.300837"><ele>2419</ele></trkpt>
+<trkpt lat="24.529215" lon="121.301354"><ele>2384</ele></trkpt>
+<trkpt lat="24.528714" lon="121.301907"><ele>2353</ele></trkpt>
+<trkpt lat="24.528167" lon="121.302394"><ele>2292</ele></trkpt>
+<trkpt lat="24.527581" lon="121.302846"><ele>2249</ele></trkpt>
+<trkpt lat="24.527092" lon="121.303419"><ele>2251</ele></trkpt>
+<trkpt lat="24.526709" lon="121.304065"><ele>2300</ele></trkpt>
+<trkpt lat="24.526320" lon="121.304719"><ele>2346</ele></trkpt>
+<trkpt lat="24.525696" lon="121.305083"><ele>2392</ele></trkpt>
+<trkpt lat="24.525008" lon="121.305307"><ele>2431</ele></trkpt>
+<trkpt lat="24.524386" lon="121.305673"><ele>2465</ele></trkpt>
+<trkpt lat="24.523711" lon="121.305638"><ele>2508</ele></trkpt>
+<trkpt lat="24.523043" lon="121.305859"><ele>2533</ele></trkpt>
+<trkpt lat="24.522486" lon="121.306261"><ele>2563</ele></trkpt>
+<trkpt lat="24.522185" lon="121.306953"><ele>2587</ele></trkpt>
+<trkpt lat="24.522084" lon="121.307727"><ele>2576</ele></trkpt>
+<trkpt lat="24.522342" lon="121.308463"><ele>2567</ele></trkpt>
+<trkpt lat="24.522610" lon="121.309190"><ele>2561</ele></trkpt>
+<trkpt lat="24.522672" lon="121.309978"><ele>2548</ele></trkpt>
+<trkpt lat="24.522852" lon="121.310735"><ele>2540</ele></trkpt>
+<trkpt lat="24.523037" lon="121.311487"><ele>2552</ele></trkpt>
+<trkpt lat="24.523152" lon="121.312266"><ele>2558</ele></trkpt>
+<trkpt lat="24.523300" lon="121.313040"><ele>2555</ele></trkpt>
+<trkpt lat="24.523418" lon="121.313275"><ele>2550</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

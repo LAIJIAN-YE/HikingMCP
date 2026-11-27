@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>檜木原始林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/9151103"><text>OpenStreetMap relation 9151103</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.493745" lon="121.535201"><name>登山口（低端）</name></wpt>
+<trk><name>檜木原始林步道</name>
+<trkseg>
+<trkpt lat="24.494445" lon="121.534806"><ele>1974</ele></trkpt>
+<trkpt lat="24.495140" lon="121.534633"><ele>1986</ele></trkpt>
+<trkpt lat="24.495258" lon="121.533980"><ele>2000</ele></trkpt>
+<trkpt lat="24.495384" lon="121.533366"><ele>2012</ele></trkpt>
+<trkpt lat="24.495374" lon="121.534105"><ele>1996</ele></trkpt>
+<trkpt lat="24.495305" lon="121.534721"><ele>1983</ele></trkpt>
+<trkpt lat="24.495001" lon="121.535159"><ele>1970</ele></trkpt>
+<trkpt lat="24.494373" lon="121.535022"><ele>1970</ele></trkpt>
+<trkpt lat="24.494792" lon="121.534473"><ele>1987</ele></trkpt>
+<trkpt lat="24.495084" lon="121.534107"><ele>1996</ele></trkpt>
+<trkpt lat="24.494630" lon="121.534510"><ele>1982</ele></trkpt>
+<trkpt lat="24.494258" lon="121.534937"><ele>1969</ele></trkpt>
+<trkpt lat="24.493747" lon="121.535199"><ele>1947</ele></trkpt>
+<trkpt lat="24.493676" lon="121.535138"><ele>1944</ele></trkpt>
+<trkpt lat="24.493212" lon="121.535742"><ele>1915</ele></trkpt>
+<trkpt lat="24.492748" lon="121.536346"><ele>1889</ele></trkpt>
+<trkpt lat="24.492491" lon="121.536692"><ele>1878</ele></trkpt>
+<trkpt lat="24.492953" lon="121.536122"><ele>1902</ele></trkpt>
+<trkpt lat="24.493435" lon="121.535535"><ele>1925</ele></trkpt>
+<trkpt lat="24.493745" lon="121.535201"><ele>1947</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>田美山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026590699"><text>OpenStreetMap way 1026590699</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.798920" lon="121.327093"><name>登山口（低端）</name></wpt>
+<trk><name>田美山登山路徑</name>
+<trkseg>
+<trkpt lat="24.798920" lon="121.327093"><ele>363</ele></trkpt>
+<trkpt lat="24.798958" lon="121.326527"><ele>374</ele></trkpt>
+<trkpt lat="24.798357" lon="121.326116"><ele>402</ele></trkpt>
+<trkpt lat="24.797724" lon="121.325782"><ele>444</ele></trkpt>
+<trkpt lat="24.797253" lon="121.325229"><ele>500</ele></trkpt>
+<trkpt lat="24.797189" lon="121.325088"><ele>502</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

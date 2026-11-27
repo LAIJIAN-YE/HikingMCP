@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南坑山西北峰登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1077849596"><text>OpenStreetMap way 1077849596</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.370585" lon="120.979775"><name>登山口（低端）</name></wpt>
+<trk><name>南坑山西北峰登山路線</name>
+<trkseg>
+<trkpt lat="24.370585" lon="120.979775"><ele>1093</ele></trkpt>
+<trkpt lat="24.370230" lon="120.980153"><ele>1128</ele></trkpt>
+<trkpt lat="24.369970" lon="120.980386"><ele>1147</ele></trkpt>
+<trkpt lat="24.369439" lon="120.980806"><ele>1159</ele></trkpt>
+<trkpt lat="24.368987" lon="120.981415"><ele>1177</ele></trkpt>
+<trkpt lat="24.369151" lon="120.981913"><ele>1185</ele></trkpt>
+<trkpt lat="24.369461" lon="120.982463"><ele>1208</ele></trkpt>
+<trkpt lat="24.369313" lon="120.983211"><ele>1237</ele></trkpt>
+<trkpt lat="24.369279" lon="120.983851"><ele>1261</ele></trkpt>
+<trkpt lat="24.369174" lon="120.984624"><ele>1308</ele></trkpt>
+<trkpt lat="24.368996" lon="120.985372"><ele>1361</ele></trkpt>
+<trkpt lat="24.369143" lon="120.986064"><ele>1402</ele></trkpt>
+<trkpt lat="24.369602" lon="120.986582"><ele>1418</ele></trkpt>
+<trkpt lat="24.369962" lon="120.986219"><ele>1383</ele></trkpt>
+<trkpt lat="24.369844" lon="120.985579"><ele>1359</ele></trkpt>
+<trkpt lat="24.369762" lon="120.984901"><ele>1310</ele></trkpt>
+<trkpt lat="24.369430" lon="120.984405"><ele>1290</ele></trkpt>
+<trkpt lat="24.369268" lon="120.984258"><ele>1282</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>丹鳳山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16132667"><text>OpenStreetMap relation 16132667</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.130816" lon="121.507370"><name>登山口（低端）</name></wpt>
+<trk><name>丹鳳山步道</name>
+<trkseg>
+<trkpt lat="25.130816" lon="121.507370"><ele>69</ele></trkpt>
+<trkpt lat="25.131399" lon="121.507303"><ele>81</ele></trkpt>
+<trkpt lat="25.131686" lon="121.507722"><ele>94</ele></trkpt>
+<trkpt lat="25.131887" lon="121.508260"><ele>109</ele></trkpt>
+<trkpt lat="25.132478" lon="121.508644"><ele>112</ele></trkpt>
+<trkpt lat="25.132919" lon="121.509184"><ele>117</ele></trkpt>
+<trkpt lat="25.133328" lon="121.509800"><ele>142</ele></trkpt>
+<trkpt lat="25.133694" lon="121.510122"><ele>144</ele></trkpt>
+<trkpt lat="25.133681" lon="121.510769"><ele>153</ele></trkpt>
+<trkpt lat="25.133158" lon="121.511211"><ele>157</ele></trkpt>
+<trkpt lat="25.132718" lon="121.511789"><ele>159</ele></trkpt>
+<trkpt lat="25.132540" lon="121.512546"><ele>164</ele></trkpt>
+<trkpt lat="25.132261" lon="121.513264"><ele>157</ele></trkpt>
+<trkpt lat="25.132149" lon="121.514037"><ele>159</ele></trkpt>
+<trkpt lat="25.131805" lon="121.514578"><ele>153</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

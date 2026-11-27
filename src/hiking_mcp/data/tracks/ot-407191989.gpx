@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三環步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/407191989"><text>OpenStreetMap way 407191989</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.873626" lon="121.409076"><name>登山口（低端）</name></wpt>
+<trk><name>三環步道</name>
+<trkseg>
+<trkpt lat="24.873626" lon="121.409076"><ele>261</ele></trkpt>
+<trkpt lat="24.873936" lon="121.409784"><ele>284</ele></trkpt>
+<trkpt lat="24.874502" lon="121.410090"><ele>313</ele></trkpt>
+<trkpt lat="24.875052" lon="121.410341"><ele>354</ele></trkpt>
+<trkpt lat="24.875140" lon="121.409624"><ele>354</ele></trkpt>
+<trkpt lat="24.874883" lon="121.408903"><ele>333</ele></trkpt>
+<trkpt lat="24.874628" lon="121.408179"><ele>306</ele></trkpt>
+<trkpt lat="24.874136" lon="121.408115"><ele>278</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

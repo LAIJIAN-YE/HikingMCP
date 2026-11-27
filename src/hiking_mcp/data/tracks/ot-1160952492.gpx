@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>園區步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1160952492"><text>OpenStreetMap way 1160952492</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.327403" lon="120.616143"><name>登山口（低端）</name></wpt>
+<trk><name>園區步道</name>
+<trkseg>
+<trkpt lat="24.327403" lon="120.616143"><ele>168</ele></trkpt>
+<trkpt lat="24.327755" lon="120.616651"><ele>161</ele></trkpt>
+<trkpt lat="24.327968" lon="120.617360"><ele>163</ele></trkpt>
+<trkpt lat="24.327940" lon="120.618117"><ele>165</ele></trkpt>
+<trkpt lat="24.327787" lon="120.618875"><ele>175</ele></trkpt>
+<trkpt lat="24.327615" lon="120.619637"><ele>178</ele></trkpt>
+<trkpt lat="24.327464" lon="120.620390"><ele>183</ele></trkpt>
+<trkpt lat="24.327335" lon="120.621145"><ele>182</ele></trkpt>
+<trkpt lat="24.327314" lon="120.621917"><ele>179</ele></trkpt>
+<trkpt lat="24.326927" lon="120.622181"><ele>173</ele></trkpt>
+<trkpt lat="24.326308" lon="120.622418"><ele>170</ele></trkpt>
+<trkpt lat="24.325650" lon="120.622526"><ele>162</ele></trkpt>
+<trkpt lat="24.325629" lon="120.621806"><ele>162</ele></trkpt>
+<trkpt lat="24.325505" lon="120.621051"><ele>162</ele></trkpt>
+<trkpt lat="24.325623" lon="120.620294"><ele>168</ele></trkpt>
+<trkpt lat="24.325731" lon="120.619521"><ele>170</ele></trkpt>
+<trkpt lat="24.325880" lon="120.618769"><ele>169</ele></trkpt>
+<trkpt lat="24.326148" lon="120.618045"><ele>169</ele></trkpt>
+<trkpt lat="24.326414" lon="120.617326"><ele>171</ele></trkpt>
+<trkpt lat="24.326628" lon="120.616586"><ele>175</ele></trkpt>
+<trkpt lat="24.327040" lon="120.616000"><ele>166</ele></trkpt>
+<trkpt lat="24.327404" lon="120.616146"><ele>168</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

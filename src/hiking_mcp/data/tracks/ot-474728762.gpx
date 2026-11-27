@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>丹大溫泉哈巴昂山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/474728762"><text>OpenStreetMap way 474728762</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.709919" lon="121.157609"><name>登山口（低端）</name></wpt>
+<trk><name>丹大溫泉哈巴昂山登山路線</name>
+<trkseg>
+<trkpt lat="23.702613" lon="121.167260"><ele>1546</ele></trkpt>
+<trkpt lat="23.703114" lon="121.166734"><ele>1500</ele></trkpt>
+<trkpt lat="23.703629" lon="121.166201"><ele>1433</ele></trkpt>
+<trkpt lat="23.703818" lon="121.165537"><ele>1385</ele></trkpt>
+<trkpt lat="23.704019" lon="121.164797"><ele>1338</ele></trkpt>
+<trkpt lat="23.704465" lon="121.164210"><ele>1312</ele></trkpt>
+<trkpt lat="23.704632" lon="121.163499"><ele>1304</ele></trkpt>
+<trkpt lat="23.704989" lon="121.162832"><ele>1309</ele></trkpt>
+<trkpt lat="23.705391" lon="121.162194"><ele>1313</ele></trkpt>
+<trkpt lat="23.705648" lon="121.161473"><ele>1312</ele></trkpt>
+<trkpt lat="23.706094" lon="121.160872"><ele>1308</ele></trkpt>
+<trkpt lat="23.706728" lon="121.160503"><ele>1272</ele></trkpt>
+<trkpt lat="23.706693" lon="121.159831"><ele>1250</ele></trkpt>
+<trkpt lat="23.706291" lon="121.159184"><ele>1255</ele></trkpt>
+<trkpt lat="23.706336" lon="121.158406"><ele>1233</ele></trkpt>
+<trkpt lat="23.706881" lon="121.157928"><ele>1203</ele></trkpt>
+<trkpt lat="23.707590" lon="121.157808"><ele>1170</ele></trkpt>
+<trkpt lat="23.708003" lon="121.158001"><ele>1160</ele></trkpt>
+<trkpt lat="23.708129" lon="121.158296"><ele>1152</ele></trkpt>
+<trkpt lat="23.708755" lon="121.158373"><ele>1143</ele></trkpt>
+<trkpt lat="23.709417" lon="121.158070"><ele>1132</ele></trkpt>
+<trkpt lat="23.709919" lon="121.157609"><ele>1133</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

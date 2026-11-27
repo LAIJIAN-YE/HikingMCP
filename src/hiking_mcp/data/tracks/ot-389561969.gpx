@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>兩份八古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/389561969"><text>OpenStreetMap way 389561969</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.712888" lon="121.190173"><name>登山口（低端）</name></wpt>
+<trk><name>兩份八古道</name>
+<trkseg>
+<trkpt lat="24.712888" lon="121.190173"><ele>449</ele></trkpt>
+<trkpt lat="24.712738" lon="121.190872"><ele>496</ele></trkpt>
+<trkpt lat="24.712816" lon="121.191561"><ele>525</ele></trkpt>
+<trkpt lat="24.713327" lon="121.192027"><ele>545</ele></trkpt>
+<trkpt lat="24.713823" lon="121.192563"><ele>569</ele></trkpt>
+<trkpt lat="24.714333" lon="121.193121"><ele>575</ele></trkpt>
+<trkpt lat="24.714820" lon="121.193634"><ele>589</ele></trkpt>
+<trkpt lat="24.715050" lon="121.194379"><ele>596</ele></trkpt>
+<trkpt lat="24.715206" lon="121.195093"><ele>609</ele></trkpt>
+<trkpt lat="24.715233" lon="121.195845"><ele>636</ele></trkpt>
+<trkpt lat="24.715452" lon="121.196558"><ele>652</ele></trkpt>
+<trkpt lat="24.715460" lon="121.197349"><ele>681</ele></trkpt>
+<trkpt lat="24.715759" lon="121.198058"><ele>704</ele></trkpt>
+<trkpt lat="24.715886" lon="121.198373"><ele>709</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

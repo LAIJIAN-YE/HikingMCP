@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>內灣山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/423101802"><text>OpenStreetMap way 423101802</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.704183" lon="121.184172"><name>登山口（低端）</name></wpt>
+<trk><name>內灣山步道</name>
+<trkseg>
+<trkpt lat="24.704183" lon="121.184172"><ele>289</ele></trkpt>
+<trkpt lat="24.703916" lon="121.184849"><ele>309</ele></trkpt>
+<trkpt lat="24.704104" lon="121.185048"><ele>324</ele></trkpt>
+<trkpt lat="24.704646" lon="121.184859"><ele>332</ele></trkpt>
+<trkpt lat="24.704912" lon="121.185462"><ele>363</ele></trkpt>
+<trkpt lat="24.705175" lon="121.185713"><ele>374</ele></trkpt>
+<trkpt lat="24.705505" lon="121.185859"><ele>386</ele></trkpt>
+<trkpt lat="24.705793" lon="121.185688"><ele>389</ele></trkpt>
+<trkpt lat="24.706029" lon="121.185570"><ele>376</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

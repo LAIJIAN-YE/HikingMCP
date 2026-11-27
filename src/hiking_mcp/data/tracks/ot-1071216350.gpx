@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>旗尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1071216350"><text>OpenStreetMap way 1071216350</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.904140" lon="120.499039"><name>登山口（低端）</name></wpt>
+<trk><name>旗尾山步道</name>
+<trkseg>
+<trkpt lat="22.904140" lon="120.499039"><ele>58</ele></trkpt>
+<trkpt lat="22.903586" lon="120.499352"><ele>67</ele></trkpt>
+<trkpt lat="22.903074" lon="120.499867"><ele>85</ele></trkpt>
+<trkpt lat="22.902860" lon="120.500450"><ele>108</ele></trkpt>
+<trkpt lat="22.902360" lon="120.500345"><ele>120</ele></trkpt>
+<trkpt lat="22.902087" lon="120.500521"><ele>132</ele></trkpt>
+<trkpt lat="22.901557" lon="120.500148"><ele>138</ele></trkpt>
+<trkpt lat="22.901547" lon="120.500493"><ele>153</ele></trkpt>
+<trkpt lat="22.901544" lon="120.500656"><ele>161</ele></trkpt>
+<trkpt lat="22.901036" lon="120.500640"><ele>191</ele></trkpt>
+<trkpt lat="22.900968" lon="120.501150"><ele>225</ele></trkpt>
+<trkpt lat="22.900580" lon="120.501416"><ele>248</ele></trkpt>
+<trkpt lat="22.900550" lon="120.501431"><ele>249</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

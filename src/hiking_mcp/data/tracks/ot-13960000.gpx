@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>茶山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13960000"><text>OpenStreetMap relation 13960000</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.907567" lon="121.185474"><name>登山口（低端）</name></wpt>
+<trk><name>茶山步道</name>
+<trkseg>
+<trkpt lat="24.907567" lon="121.185474"><ele>201</ele></trkpt>
+<trkpt lat="24.906849" lon="121.185506"><ele>213</ele></trkpt>
+<trkpt lat="24.906291" lon="121.185554"><ele>220</ele></trkpt>
+<trkpt lat="24.907007" lon="121.185478"><ele>210</ele></trkpt>
+<trkpt lat="24.906738" lon="121.184984"><ele>209</ele></trkpt>
+<trkpt lat="24.906431" lon="121.184343"><ele>219</ele></trkpt>
+<trkpt lat="24.906367" lon="121.185042"><ele>208</ele></trkpt>
+<trkpt lat="24.906440" lon="121.185807"><ele>218</ele></trkpt>
+<trkpt lat="24.906134" lon="121.185292"><ele>217</ele></trkpt>
+<trkpt lat="24.905879" lon="121.184551"><ele>231</ele></trkpt>
+<trkpt lat="24.905726" lon="121.184982"><ele>234</ele></trkpt>
+<trkpt lat="24.905592" lon="121.185758"><ele>239</ele></trkpt>
+<trkpt lat="24.905613" lon="121.186548"><ele>239</ele></trkpt>
+<trkpt lat="24.905313" lon="121.186063"><ele>244</ele></trkpt>
+<trkpt lat="24.905186" lon="121.185329"><ele>243</ele></trkpt>
+<trkpt lat="24.905898" lon="121.185449"><ele>231</ele></trkpt>
+<trkpt lat="24.906011" lon="121.185908"><ele>229</ele></trkpt>
+<trkpt lat="24.905686" lon="121.186616"><ele>238</ele></trkpt>
+<trkpt lat="24.906039" lon="121.186287"><ele>227</ele></trkpt>
+<trkpt lat="24.906547" lon="121.185725"><ele>216</ele></trkpt>
+<trkpt lat="24.907054" lon="121.185162"><ele>205</ele></trkpt>
+<trkpt lat="24.906720" lon="121.184882"><ele>211</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

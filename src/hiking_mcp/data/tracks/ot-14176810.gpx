@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>乾坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14176810"><text>OpenStreetMap relation 14176810</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.046063" lon="121.791821"><name>登山口（低端）</name></wpt>
+<trk><name>乾坑古道</name>
+<trkseg>
+<trkpt lat="25.046063" lon="121.791821"><ele>219</ele></trkpt>
+<trkpt lat="25.045579" lon="121.792408"><ele>243</ele></trkpt>
+<trkpt lat="25.045075" lon="121.792973"><ele>248</ele></trkpt>
+<trkpt lat="25.044498" lon="121.793388"><ele>250</ele></trkpt>
+<trkpt lat="25.044143" lon="121.793981"><ele>262</ele></trkpt>
+<trkpt lat="25.043548" lon="121.794231"><ele>264</ele></trkpt>
+<trkpt lat="25.043238" lon="121.794925"><ele>281</ele></trkpt>
+<trkpt lat="25.042891" lon="121.795590"><ele>285</ele></trkpt>
+<trkpt lat="25.042603" lon="121.796268"><ele>294</ele></trkpt>
+<trkpt lat="25.042305" lon="121.796270"><ele>296</ele></trkpt>
+<trkpt lat="25.041809" lon="121.795846"><ele>303</ele></trkpt>
+<trkpt lat="25.041259" lon="121.795336"><ele>313</ele></trkpt>
+<trkpt lat="25.040726" lon="121.794804"><ele>323</ele></trkpt>
+<trkpt lat="25.040491" lon="121.794260"><ele>332</ele></trkpt>
+<trkpt lat="25.041048" lon="121.793762"><ele>330</ele></trkpt>
+<trkpt lat="25.041658" lon="121.793423"><ele>331</ele></trkpt>
+<trkpt lat="25.041179" lon="121.792896"><ele>344</ele></trkpt>
+<trkpt lat="25.040940" lon="121.792408"><ele>358</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

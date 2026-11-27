@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>青蛙石步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/306378563"><text>OpenStreetMap way 306378563</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.095408" lon="121.029848"><name>登山口（低端）</name></wpt>
+<trk><name>青蛙石步道</name>
+<trkseg>
+<trkpt lat="24.093689" lon="121.030711"><ele>719</ele></trkpt>
+<trkpt lat="24.094222" lon="121.030390"><ele>670</ele></trkpt>
+<trkpt lat="24.094753" lon="121.030008"><ele>612</ele></trkpt>
+<trkpt lat="24.094897" lon="121.029440"><ele>579</ele></trkpt>
+<trkpt lat="24.095504" lon="121.029358"><ele>557</ele></trkpt>
+<trkpt lat="24.095408" lon="121.029848"><ele>561</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

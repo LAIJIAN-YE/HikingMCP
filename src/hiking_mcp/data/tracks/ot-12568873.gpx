@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>八分寮砲台路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12568873"><text>OpenStreetMap relation 12568873</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.079181" lon="121.809292"><name>登山口（低端）</name></wpt>
+<trk><name>八分寮砲台路線</name>
+<trkseg>
+<trkpt lat="25.077727" lon="121.796909"><ele>452</ele></trkpt>
+<trkpt lat="25.077610" lon="121.797682"><ele>446</ele></trkpt>
+<trkpt lat="25.077935" lon="121.798337"><ele>460</ele></trkpt>
+<trkpt lat="25.078345" lon="121.798963"><ele>463</ele></trkpt>
+<trkpt lat="25.078503" lon="121.799637"><ele>457</ele></trkpt>
+<trkpt lat="25.078585" lon="121.800233"><ele>451</ele></trkpt>
+<trkpt lat="25.078232" lon="121.800765"><ele>430</ele></trkpt>
+<trkpt lat="25.078529" lon="121.801478"><ele>438</ele></trkpt>
+<trkpt lat="25.078112" lon="121.802089"><ele>429</ele></trkpt>
+<trkpt lat="25.077934" lon="121.802725"><ele>425</ele></trkpt>
+<trkpt lat="25.078167" lon="121.803411"><ele>430</ele></trkpt>
+<trkpt lat="25.078414" lon="121.804109"><ele>440</ele></trkpt>
+<trkpt lat="25.078525" lon="121.804764"><ele>449</ele></trkpt>
+<trkpt lat="25.078672" lon="121.805527"><ele>447</ele></trkpt>
+<trkpt lat="25.078924" lon="121.806095"><ele>437</ele></trkpt>
+<trkpt lat="25.078903" lon="121.806818"><ele>430</ele></trkpt>
+<trkpt lat="25.079071" lon="121.807524"><ele>429</ele></trkpt>
+<trkpt lat="25.079546" lon="121.808085"><ele>433</ele></trkpt>
+<trkpt lat="25.079436" lon="121.808680"><ele>438</ele></trkpt>
+<trkpt lat="25.079182" lon="121.809284"><ele>437</ele></trkpt>
+<trkpt lat="25.079181" lon="121.809292"><ele>436</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

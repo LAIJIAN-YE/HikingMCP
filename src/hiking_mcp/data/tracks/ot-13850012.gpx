@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>榛山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13850012"><text>OpenStreetMap relation 13850012</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.489861" lon="121.114308"><name>登山口（低端）</name></wpt>
+<trk><name>榛山登山路線</name>
+<trkseg>
+<trkpt lat="24.489861" lon="121.114308"><ele>2309</ele></trkpt>
+<trkpt lat="24.489150" lon="121.114290"><ele>2311</ele></trkpt>
+<trkpt lat="24.488588" lon="121.113854"><ele>2314</ele></trkpt>
+<trkpt lat="24.488161" lon="121.113268"><ele>2322</ele></trkpt>
+<trkpt lat="24.487455" lon="121.113115"><ele>2329</ele></trkpt>
+<trkpt lat="24.486742" lon="121.113156"><ele>2345</ele></trkpt>
+<trkpt lat="24.486203" lon="121.112821"><ele>2369</ele></trkpt>
+<trkpt lat="24.485485" lon="121.112858"><ele>2390</ele></trkpt>
+<trkpt lat="24.484794" lon="121.112650"><ele>2406</ele></trkpt>
+<trkpt lat="24.484075" lon="121.112640"><ele>2422</ele></trkpt>
+<trkpt lat="24.483366" lon="121.112647"><ele>2433</ele></trkpt>
+<trkpt lat="24.482677" lon="121.112454"><ele>2444</ele></trkpt>
+<trkpt lat="24.481985" lon="121.112281"><ele>2454</ele></trkpt>
+<trkpt lat="24.481493" lon="121.111756"><ele>2449</ele></trkpt>
+<trkpt lat="24.480886" lon="121.111573"><ele>2445</ele></trkpt>
+<trkpt lat="24.480316" lon="121.111817"><ele>2419</ele></trkpt>
+<trkpt lat="24.479835" lon="121.111467"><ele>2423</ele></trkpt>
+<trkpt lat="24.479990" lon="121.110727"><ele>2434</ele></trkpt>
+<trkpt lat="24.479793" lon="121.110070"><ele>2421</ele></trkpt>
+<trkpt lat="24.479347" lon="121.109507"><ele>2426</ele></trkpt>
+<trkpt lat="24.479096" lon="121.108777"><ele>2447</ele></trkpt>
+<trkpt lat="24.478620" lon="121.108239"><ele>2456</ele></trkpt>
+<trkpt lat="24.478499" lon="121.108168"><ele>2449</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>青年嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19571043"><text>OpenStreetMap relation 19571043</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.534608" lon="120.665005"><name>登山口（低端）</name></wpt>
+<trk><name>青年嶺步道</name>
+<trkseg>
+<trkpt lat="23.534608" lon="120.665005"><ele>714</ele></trkpt>
+<trkpt lat="23.535034" lon="120.665098"><ele>729</ele></trkpt>
+<trkpt lat="23.535139" lon="120.664322"><ele>730</ele></trkpt>
+<trkpt lat="23.535314" lon="120.663561"><ele>727</ele></trkpt>
+<trkpt lat="23.535403" lon="120.662784"><ele>732</ele></trkpt>
+<trkpt lat="23.535648" lon="120.662080"><ele>715</ele></trkpt>
+<trkpt lat="23.536205" lon="120.662148"><ele>763</ele></trkpt>
+<trkpt lat="23.536807" lon="120.662575"><ele>825</ele></trkpt>
+<trkpt lat="23.537496" lon="120.662798"><ele>893</ele></trkpt>
+<trkpt lat="23.537972" lon="120.663290"><ele>929</ele></trkpt>
+<trkpt lat="23.538314" lon="120.663966"><ele>1002</ele></trkpt>
+<trkpt lat="23.538834" lon="120.664474"><ele>1025</ele></trkpt>
+<trkpt lat="23.539028" lon="120.665203"><ele>1027</ele></trkpt>
+<trkpt lat="23.539205" lon="120.665490"><ele>1030</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.534045" lon="120.657695"><ele>851</ele></trkpt>
+<trkpt lat="23.534156" lon="120.658276"><ele>828</ele></trkpt>
+<trkpt lat="23.534089" lon="120.659026"><ele>805</ele></trkpt>
+<trkpt lat="23.534019" lon="120.659797"><ele>788</ele></trkpt>
+<trkpt lat="23.534074" lon="120.660562"><ele>782</ele></trkpt>
+<trkpt lat="23.534264" lon="120.661294"><ele>762</ele></trkpt>
+<trkpt lat="23.534378" lon="120.661989"><ele>762</ele></trkpt>
+<trkpt lat="23.534664" lon="120.662683"><ele>749</ele></trkpt>
+<trkpt lat="23.534841" lon="120.663441"><ele>738</ele></trkpt>
+<trkpt lat="23.534869" lon="120.664202"><ele>730</ele></trkpt>
+<trkpt lat="23.534617" lon="120.664927"><ele>716</ele></trkpt>
+<trkpt lat="23.534608" lon="120.665005"><ele>714</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

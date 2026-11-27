@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>墩子銃古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1387284168"><text>OpenStreetMap way 1387284168</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.713359" lon="121.122500"><name>登山口（低端）</name></wpt>
+<trk><name>墩子銃古道</name>
+<trkseg>
+<trkpt lat="24.708073" lon="121.123585"><ele>238</ele></trkpt>
+<trkpt lat="24.708770" lon="121.123537"><ele>220</ele></trkpt>
+<trkpt lat="24.709438" lon="121.123522"><ele>223</ele></trkpt>
+<trkpt lat="24.710149" lon="121.123398"><ele>231</ele></trkpt>
+<trkpt lat="24.710824" lon="121.123161"><ele>225</ele></trkpt>
+<trkpt lat="24.711466" lon="121.123114"><ele>218</ele></trkpt>
+<trkpt lat="24.712072" lon="121.122743"><ele>212</ele></trkpt>
+<trkpt lat="24.712506" lon="121.122880"><ele>199</ele></trkpt>
+<trkpt lat="24.712770" lon="121.122998"><ele>190</ele></trkpt>
+<trkpt lat="24.713286" lon="121.122512"><ele>180</ele></trkpt>
+<trkpt lat="24.713359" lon="121.122500"><ele>180</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

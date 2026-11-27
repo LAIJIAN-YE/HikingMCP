@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>南隘勇(南長城)步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13109678"><text>OpenStreetMap relation 13109678</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.547396" lon="120.906239"><name>登山口（低端）</name></wpt>
+<trk><name>南隘勇(南長城)步道</name>
+<trkseg>
+<trkpt lat="24.541749" lon="120.902445"><ele>531</ele></trkpt>
+<trkpt lat="24.542014" lon="120.903104"><ele>537</ele></trkpt>
+<trkpt lat="24.542378" lon="120.903541"><ele>532</ele></trkpt>
+<trkpt lat="24.543066" lon="120.903722"><ele>518</ele></trkpt>
+<trkpt lat="24.543557" lon="120.904297"><ele>520</ele></trkpt>
+<trkpt lat="24.544165" lon="120.904639"><ele>517</ele></trkpt>
+<trkpt lat="24.544859" lon="120.904799"><ele>497</ele></trkpt>
+<trkpt lat="24.545477" lon="120.905164"><ele>504</ele></trkpt>
+<trkpt lat="24.545890" lon="120.905796"><ele>513</ele></trkpt>
+<trkpt lat="24.546572" lon="120.906020"><ele>512</ele></trkpt>
+<trkpt lat="24.547204" lon="120.906283"><ele>505</ele></trkpt>
+<trkpt lat="24.547396" lon="120.906239"><ele>502</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

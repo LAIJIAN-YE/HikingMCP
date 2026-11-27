@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>北得拉曼巨木步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10741898"><text>OpenStreetMap relation 10741898</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.738753" lon="121.279769"><name>登山口（低端）</name></wpt>
+<trk><name>北得拉曼巨木步道</name>
+<trkseg>
+<trkpt lat="24.738753" lon="121.279769"><ele>1048</ele></trkpt>
+<trkpt lat="24.738561" lon="121.280396"><ele>1066</ele></trkpt>
+<trkpt lat="24.738022" lon="121.280855"><ele>1088</ele></trkpt>
+<trkpt lat="24.737603" lon="121.281382"><ele>1117</ele></trkpt>
+<trkpt lat="24.737251" lon="121.282040"><ele>1138</ele></trkpt>
+<trkpt lat="24.736992" lon="121.282754"><ele>1163</ele></trkpt>
+<trkpt lat="24.737170" lon="121.283486"><ele>1187</ele></trkpt>
+<trkpt lat="24.737288" lon="121.284157"><ele>1217</ele></trkpt>
+<trkpt lat="24.737362" lon="121.284608"><ele>1240</ele></trkpt>
+<trkpt lat="24.737389" lon="121.284852"><ele>1257</ele></trkpt>
+<trkpt lat="24.737643" lon="121.285126"><ele>1281</ele></trkpt>
+<trkpt lat="24.737876" lon="121.285502"><ele>1294</ele></trkpt>
+<trkpt lat="24.737437" lon="121.285960"><ele>1335</ele></trkpt>
+<trkpt lat="24.737249" lon="121.286675"><ele>1372</ele></trkpt>
+<trkpt lat="24.736681" lon="121.286859"><ele>1394</ele></trkpt>
+<trkpt lat="24.736805" lon="121.287563"><ele>1399</ele></trkpt>
+<trkpt lat="24.736981" lon="121.288304"><ele>1403</ele></trkpt>
+<trkpt lat="24.737254" lon="121.289018"><ele>1406</ele></trkpt>
+<trkpt lat="24.737464" lon="121.289633"><ele>1416</ele></trkpt>
+<trkpt lat="24.737344" lon="121.290385"><ele>1435</ele></trkpt>
+<trkpt lat="24.737197" lon="121.291006"><ele>1464</ele></trkpt>
+<trkpt lat="24.736901" lon="121.291613"><ele>1489</ele></trkpt>
+<trkpt lat="24.736274" lon="121.291758"><ele>1490</ele></trkpt>
+<trkpt lat="24.735724" lon="121.292036"><ele>1489</ele></trkpt>
+<trkpt lat="24.735223" lon="121.292018"><ele>1466</ele></trkpt>
+<trkpt lat="24.735424" lon="121.291408"><ele>1439</ele></trkpt>
+<trkpt lat="24.735153" lon="121.291192"><ele>1428</ele></trkpt>
+<trkpt lat="24.735055" lon="121.290808"><ele>1400</ele></trkpt>
+<trkpt lat="24.735410" lon="121.290475"><ele>1383</ele></trkpt>
+<trkpt lat="24.736097" lon="121.290610"><ele>1414</ele></trkpt>
+<trkpt lat="24.736703" lon="121.290394"><ele>1415</ele></trkpt>
+<trkpt lat="24.737249" lon="121.290020"><ele>1421</ele></trkpt>
+<trkpt lat="24.737365" lon="121.289995"><ele>1421</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

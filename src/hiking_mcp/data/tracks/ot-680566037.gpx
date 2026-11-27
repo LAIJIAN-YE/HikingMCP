@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三方向山山腰古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/680566037"><text>OpenStreetMap way 680566037</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.961760" lon="121.867301"><name>登山口（低端）</name></wpt>
+<trk><name>三方向山山腰古道</name>
+<trkseg>
+<trkpt lat="24.961760" lon="121.867301"><ele>442</ele></trkpt>
+<trkpt lat="24.962201" lon="121.866674"><ele>445</ele></trkpt>
+<trkpt lat="24.962606" lon="121.866049"><ele>441</ele></trkpt>
+<trkpt lat="24.963032" lon="121.865432"><ele>429</ele></trkpt>
+<trkpt lat="24.963612" lon="121.865526"><ele>429</ele></trkpt>
+<trkpt lat="24.964225" lon="121.865452"><ele>439</ele></trkpt>
+<trkpt lat="24.964817" lon="121.865209"><ele>443</ele></trkpt>
+<trkpt lat="24.965332" lon="121.865045"><ele>453</ele></trkpt>
+<trkpt lat="24.965639" lon="121.864561"><ele>456</ele></trkpt>
+<trkpt lat="24.965552" lon="121.863807"><ele>471</ele></trkpt>
+<trkpt lat="24.965701" lon="121.863236"><ele>487</ele></trkpt>
+<trkpt lat="24.966090" lon="121.862773"><ele>494</ele></trkpt>
+<trkpt lat="24.966081" lon="121.862045"><ele>504</ele></trkpt>
+<trkpt lat="24.966335" lon="121.861322"><ele>534</ele></trkpt>
+<trkpt lat="24.966667" lon="121.860980"><ele>547</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

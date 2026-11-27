@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>炮仔崙茶山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/425050214"><text>OpenStreetMap way 425050214</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.985471" lon="121.604910"><name>登山口（低端）</name></wpt>
+<trk><name>炮仔崙茶山古道</name>
+<trkseg>
+<trkpt lat="24.981107" lon="121.604069"><ele>350</ele></trkpt>
+<trkpt lat="24.981759" lon="121.603964"><ele>337</ele></trkpt>
+<trkpt lat="24.982403" lon="121.603701"><ele>320</ele></trkpt>
+<trkpt lat="24.983007" lon="121.603330"><ele>304</ele></trkpt>
+<trkpt lat="24.983207" lon="121.603707"><ele>295</ele></trkpt>
+<trkpt lat="24.983120" lon="121.604254"><ele>285</ele></trkpt>
+<trkpt lat="24.983406" lon="121.604848"><ele>263</ele></trkpt>
+<trkpt lat="24.984092" lon="121.604953"><ele>233</ele></trkpt>
+<trkpt lat="24.984762" lon="121.604859"><ele>211</ele></trkpt>
+<trkpt lat="24.985227" lon="121.604862"><ele>197</ele></trkpt>
+<trkpt lat="24.985471" lon="121.604910"><ele>187</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

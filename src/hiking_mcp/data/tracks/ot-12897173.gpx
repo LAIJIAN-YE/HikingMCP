@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>神阿古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12897173"><text>OpenStreetMap relation 12897173</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.532421" lon="120.842619"><name>登山口（低端）</name></wpt>
+<trk><name>神阿古道</name>
+<trkseg>
+<trkpt lat="23.532421" lon="120.842619"><ele>1569</ele></trkpt>
+<trkpt lat="23.531988" lon="120.842118"><ele>1580</ele></trkpt>
+<trkpt lat="23.531288" lon="120.842083"><ele>1605</ele></trkpt>
+<trkpt lat="23.530593" lon="120.842217"><ele>1617</ele></trkpt>
+<trkpt lat="23.529888" lon="120.842081"><ele>1636</ele></trkpt>
+<trkpt lat="23.529295" lon="120.841702"><ele>1670</ele></trkpt>
+<trkpt lat="23.528840" lon="120.841162"><ele>1683</ele></trkpt>
+<trkpt lat="23.528386" lon="120.840616"><ele>1697</ele></trkpt>
+<trkpt lat="23.527730" lon="120.840362"><ele>1714</ele></trkpt>
+<trkpt lat="23.527447" lon="120.839690"><ele>1727</ele></trkpt>
+<trkpt lat="23.527305" lon="120.838931"><ele>1739</ele></trkpt>
+<trkpt lat="23.527244" lon="120.838253"><ele>1735</ele></trkpt>
+<trkpt lat="23.526732" lon="120.837769"><ele>1746</ele></trkpt>
+<trkpt lat="23.526465" lon="120.837178"><ele>1757</ele></trkpt>
+<trkpt lat="23.526656" lon="120.836560"><ele>1758</ele></trkpt>
+<trkpt lat="23.526993" lon="120.835914"><ele>1766</ele></trkpt>
+<trkpt lat="23.527327" lon="120.835230"><ele>1775</ele></trkpt>
+<trkpt lat="23.527575" lon="120.834502"><ele>1782</ele></trkpt>
+<trkpt lat="23.527943" lon="120.833849"><ele>1791</ele></trkpt>
+<trkpt lat="23.528233" lon="120.833224"><ele>1808</ele></trkpt>
+<trkpt lat="23.528249" lon="120.832504"><ele>1838</ele></trkpt>
+<trkpt lat="23.528182" lon="120.831934"><ele>1858</ele></trkpt>
+<trkpt lat="23.528024" lon="120.831440"><ele>1888</ele></trkpt>
+<trkpt lat="23.528041" lon="120.830791"><ele>1912</ele></trkpt>
+<trkpt lat="23.528065" lon="120.830078"><ele>1955</ele></trkpt>
+<trkpt lat="23.528234" lon="120.829577"><ele>1992</ele></trkpt>
+<trkpt lat="23.528191" lon="120.828986"><ele>2040</ele></trkpt>
+<trkpt lat="23.528374" lon="120.828553"><ele>2085</ele></trkpt>
+<trkpt lat="23.527944" lon="120.828303"><ele>2130</ele></trkpt>
+<trkpt lat="23.528267" lon="120.828010"><ele>2139</ele></trkpt>
+<trkpt lat="23.528291" lon="120.827696"><ele>2165</ele></trkpt>
+<trkpt lat="23.528345" lon="120.827043"><ele>2191</ele></trkpt>
+<trkpt lat="23.528715" lon="120.826721"><ele>2201</ele></trkpt>
+<trkpt lat="23.529118" lon="120.826322"><ele>2224</ele></trkpt>
+<trkpt lat="23.528982" lon="120.825772"><ele>2252</ele></trkpt>
+<trkpt lat="23.528638" lon="120.825214"><ele>2273</ele></trkpt>
+<trkpt lat="23.527959" lon="120.825187"><ele>2285</ele></trkpt>
+<trkpt lat="23.527399" lon="120.825071"><ele>2289</ele></trkpt>
+<trkpt lat="23.526840" lon="120.824592"><ele>2292</ele></trkpt>
+<trkpt lat="23.526522" lon="120.823908"><ele>2294</ele></trkpt>
+<trkpt lat="23.525880" lon="120.823597"><ele>2310</ele></trkpt>
+<trkpt lat="23.525391" lon="120.823080"><ele>2301</ele></trkpt>
+<trkpt lat="23.525144" lon="120.822650"><ele>2299</ele></trkpt>
+<trkpt lat="23.525052" lon="120.822013"><ele>2294</ele></trkpt>
+<trkpt lat="23.524349" lon="120.821898"><ele>2300</ele></trkpt>
+<trkpt lat="23.523754" lon="120.821581"><ele>2300</ele></trkpt>
+<trkpt lat="23.523548" lon="120.821234"><ele>2302</ele></trkpt>
+<trkpt lat="23.523272" lon="120.820520"><ele>2315</ele></trkpt>
+<trkpt lat="23.523521" lon="120.819833"><ele>2321</ele></trkpt>
+<trkpt lat="23.523057" lon="120.819356"><ele>2339</ele></trkpt>
+<trkpt lat="23.522567" lon="120.819424"><ele>2348</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

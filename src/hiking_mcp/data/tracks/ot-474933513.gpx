@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>逃學步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/474933513"><text>OpenStreetMap way 474933513</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.684921" lon="121.138722"><name>登山口（低端）</name></wpt>
+<trk><name>逃學步道</name>
+<trkseg>
+<trkpt lat="24.682764" lon="121.137326"><ele>486</ele></trkpt>
+<trkpt lat="24.683471" lon="121.137464"><ele>495</ele></trkpt>
+<trkpt lat="24.683517" lon="121.137910"><ele>505</ele></trkpt>
+<trkpt lat="24.683557" lon="121.138639"><ele>508</ele></trkpt>
+<trkpt lat="24.684151" lon="121.138865"><ele>504</ele></trkpt>
+<trkpt lat="24.684659" lon="121.138713"><ele>470</ele></trkpt>
+<trkpt lat="24.684921" lon="121.138722"><ele>465</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

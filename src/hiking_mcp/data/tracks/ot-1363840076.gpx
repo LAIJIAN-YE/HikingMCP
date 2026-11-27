@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嘎色鬧山東峰登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1363840076"><text>OpenStreetMap way 1363840076</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.765659" lon="121.337049"><name>登山口（低端）</name></wpt>
+<trk><name>嘎色鬧山東峰登山路線</name>
+<trkseg>
+<trkpt lat="24.765659" lon="121.337049"><ele>786</ele></trkpt>
+<trkpt lat="24.766207" lon="121.336547"><ele>810</ele></trkpt>
+<trkpt lat="24.766827" lon="121.336712"><ele>840</ele></trkpt>
+<trkpt lat="24.767507" lon="121.336753"><ele>867</ele></trkpt>
+<trkpt lat="24.768195" lon="121.336948"><ele>897</ele></trkpt>
+<trkpt lat="24.768427" lon="121.336946"><ele>910</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

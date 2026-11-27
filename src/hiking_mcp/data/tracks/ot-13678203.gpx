@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>麟趾山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13678203"><text>OpenStreetMap relation 13678203</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.475752" lon="120.899971"><name>登山口（低端）</name></wpt>
+<trk><name>麟趾山登山步道</name>
+<trkseg>
+<trkpt lat="23.475752" lon="120.899971"><ele>2609</ele></trkpt>
+<trkpt lat="23.475402" lon="120.899691"><ele>2617</ele></trkpt>
+<trkpt lat="23.475634" lon="120.899410"><ele>2626</ele></trkpt>
+<trkpt lat="23.475539" lon="120.899089"><ele>2631</ele></trkpt>
+<trkpt lat="23.475972" lon="120.898474"><ele>2669</ele></trkpt>
+<trkpt lat="23.475997" lon="120.897735"><ele>2692</ele></trkpt>
+<trkpt lat="23.476096" lon="120.896986"><ele>2724</ele></trkpt>
+<trkpt lat="23.475973" lon="120.896237"><ele>2770</ele></trkpt>
+<trkpt lat="23.475938" lon="120.895489"><ele>2799</ele></trkpt>
+<trkpt lat="23.475927" lon="120.894722"><ele>2816</ele></trkpt>
+<trkpt lat="23.475806" lon="120.893967"><ele>2849</ele></trkpt>
+<trkpt lat="23.475496" lon="120.893279"><ele>2842</ele></trkpt>
+<trkpt lat="23.475556" lon="120.892509"><ele>2850</ele></trkpt>
+<trkpt lat="23.475566" lon="120.891744"><ele>2836</ele></trkpt>
+<trkpt lat="23.475734" lon="120.891003"><ele>2829</ele></trkpt>
+<trkpt lat="23.476014" lon="120.890335"><ele>2823</ele></trkpt>
+<trkpt lat="23.475960" lon="120.889627"><ele>2815</ele></trkpt>
+<trkpt lat="23.475611" lon="120.889012"><ele>2806</ele></trkpt>
+<trkpt lat="23.475824" lon="120.888318"><ele>2782</ele></trkpt>
+<trkpt lat="23.475992" lon="120.887589"><ele>2774</ele></trkpt>
+<trkpt lat="23.475956" lon="120.886868"><ele>2759</ele></trkpt>
+<trkpt lat="23.475595" lon="120.886190"><ele>2746</ele></trkpt>
+<trkpt lat="23.475224" lon="120.885517"><ele>2735</ele></trkpt>
+<trkpt lat="23.475486" lon="120.885314"><ele>2736</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

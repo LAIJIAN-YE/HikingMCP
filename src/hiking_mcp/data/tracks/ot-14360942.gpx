@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳶尾山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14360942"><text>OpenStreetMap relation 14360942</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.925992" lon="121.363030"><name>登山口（低端）</name></wpt>
+<trk><name>鳶尾山登山步道</name>
+<trkseg>
+<trkpt lat="24.925992" lon="121.363030"><ele>48</ele></trkpt>
+<trkpt lat="24.926581" lon="121.362615"><ele>72</ele></trkpt>
+<trkpt lat="24.927140" lon="121.362415"><ele>90</ele></trkpt>
+<trkpt lat="24.927529" lon="121.361757"><ele>107</ele></trkpt>
+<trkpt lat="24.927579" lon="121.361091"><ele>121</ele></trkpt>
+<trkpt lat="24.927549" lon="121.360309"><ele>146</ele></trkpt>
+<trkpt lat="24.927899" lon="121.359675"><ele>162</ele></trkpt>
+<trkpt lat="24.927653" lon="121.359006"><ele>160</ele></trkpt>
+<trkpt lat="24.927784" lon="121.358284"><ele>151</ele></trkpt>
+<trkpt lat="24.927863" lon="121.357552"><ele>148</ele></trkpt>
+<trkpt lat="24.927934" lon="121.356773"><ele>150</ele></trkpt>
+<trkpt lat="24.927923" lon="121.356625"><ele>150</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

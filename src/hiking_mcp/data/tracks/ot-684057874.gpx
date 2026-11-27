@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>二萬坪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/684057874"><text>OpenStreetMap way 684057874</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.509134" lon="120.790869"><name>登山口（低端）</name></wpt>
+<trk><name>二萬坪步道</name>
+<trkseg>
+<trkpt lat="23.509295" lon="120.791147"><ele>2004</ele></trkpt>
+<trkpt lat="23.509437" lon="120.791839"><ele>2026</ele></trkpt>
+<trkpt lat="23.509992" lon="120.791574"><ele>2023</ele></trkpt>
+<trkpt lat="23.509774" lon="120.790887"><ele>2018</ele></trkpt>
+<trkpt lat="23.509459" lon="120.790358"><ele>2001</ele></trkpt>
+<trkpt lat="23.509134" lon="120.790869"><ele>2000</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

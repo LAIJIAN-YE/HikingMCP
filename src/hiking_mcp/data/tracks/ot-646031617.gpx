@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/646031617"><text>OpenStreetMap way 646031617</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.001640" lon="121.903407"><name>登山口（低端）</name></wpt>
+<trk><name>大嶺古道</name>
+<trkseg>
+<trkpt lat="25.001640" lon="121.903407"><ele>202</ele></trkpt>
+<trkpt lat="25.000923" lon="121.903372"><ele>211</ele></trkpt>
+<trkpt lat="25.000306" lon="121.903660"><ele>223</ele></trkpt>
+<trkpt lat="24.999616" lon="121.903864"><ele>235</ele></trkpt>
+<trkpt lat="24.998994" lon="121.903605"><ele>254</ele></trkpt>
+<trkpt lat="24.998497" lon="121.904175"><ele>267</ele></trkpt>
+<trkpt lat="24.998012" lon="121.904747"><ele>282</ele></trkpt>
+<trkpt lat="24.997392" lon="121.905065"><ele>301</ele></trkpt>
+<trkpt lat="24.996931" lon="121.905640"><ele>307</ele></trkpt>
+<trkpt lat="24.996468" lon="121.905359"><ele>307</ele></trkpt>
+<trkpt lat="24.996163" lon="121.904688"><ele>309</ele></trkpt>
+<trkpt lat="24.995682" lon="121.904110"><ele>314</ele></trkpt>
+<trkpt lat="24.995257" lon="121.903500"><ele>318</ele></trkpt>
+<trkpt lat="24.994867" lon="121.903061"><ele>324</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

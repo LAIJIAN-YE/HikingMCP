@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀魚步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/303287832"><text>OpenStreetMap way 303287832</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.934845" lon="121.703990"><name>登山口（低端）</name></wpt>
+<trk><name>觀魚步道</name>
+<trkseg>
+<trkpt lat="24.933858" lon="121.711307"><ele>197</ele></trkpt>
+<trkpt lat="24.933924" lon="121.710609"><ele>191</ele></trkpt>
+<trkpt lat="24.933593" lon="121.709908"><ele>186</ele></trkpt>
+<trkpt lat="24.933371" lon="121.709160"><ele>185</ele></trkpt>
+<trkpt lat="24.933291" lon="121.708376"><ele>185</ele></trkpt>
+<trkpt lat="24.933460" lon="121.707608"><ele>182</ele></trkpt>
+<trkpt lat="24.933701" lon="121.706861"><ele>186</ele></trkpt>
+<trkpt lat="24.933899" lon="121.706098"><ele>182</ele></trkpt>
+<trkpt lat="24.934116" lon="121.705347"><ele>186</ele></trkpt>
+<trkpt lat="24.934492" lon="121.704670"><ele>179</ele></trkpt>
+<trkpt lat="24.934845" lon="121.703990"><ele>181</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

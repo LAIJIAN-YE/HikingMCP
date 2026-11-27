@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三角山A線步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/241405437"><text>OpenStreetMap way 241405437</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.421248" lon="120.781665"><name>登山口（低端）</name></wpt>
+<trk><name>三角山A線步道</name>
+<trkseg>
+<trkpt lat="24.421248" lon="120.781665"><ele>444</ele></trkpt>
+<trkpt lat="24.421527" lon="120.782051"><ele>447</ele></trkpt>
+<trkpt lat="24.421015" lon="120.782416"><ele>474</ele></trkpt>
+<trkpt lat="24.420874" lon="120.782764"><ele>483</ele></trkpt>
+<trkpt lat="24.420937" lon="120.783529"><ele>483</ele></trkpt>
+<trkpt lat="24.420778" lon="120.784289"><ele>488</ele></trkpt>
+<trkpt lat="24.420975" lon="120.784997"><ele>520</ele></trkpt>
+<trkpt lat="24.420723" lon="120.785637"><ele>547</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.422146" lon="120.780602"><ele>397</ele></trkpt>
+<trkpt lat="24.421721" lon="120.781104"><ele>407</ele></trkpt>
+<trkpt lat="24.421337" lon="120.781441"><ele>427</ele></trkpt>
+<trkpt lat="24.421248" lon="120.781665"><ele>444</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

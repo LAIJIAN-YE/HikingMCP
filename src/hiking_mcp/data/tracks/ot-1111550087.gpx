@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>西龜山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1111550087"><text>OpenStreetMap way 1111550087</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.007443" lon="120.675619"><name>登山口（低端）</name></wpt>
+<trk><name>西龜山登山路線</name>
+<trkseg>
+<trkpt lat="23.007443" lon="120.675619"><ele>689</ele></trkpt>
+<trkpt lat="23.006974" lon="120.675074"><ele>702</ele></trkpt>
+<trkpt lat="23.006853" lon="120.674363"><ele>706</ele></trkpt>
+<trkpt lat="23.006519" lon="120.673689"><ele>710</ele></trkpt>
+<trkpt lat="23.006469" lon="120.674030"><ele>723</ele></trkpt>
+<trkpt lat="23.006493" lon="120.674790"><ele>730</ele></trkpt>
+<trkpt lat="23.006160" lon="120.675450"><ele>747</ele></trkpt>
+<trkpt lat="23.006274" lon="120.676182"><ele>748</ele></trkpt>
+<trkpt lat="23.006138" lon="120.676599"><ele>760</ele></trkpt>
+<trkpt lat="23.005687" lon="120.676122"><ele>780</ele></trkpt>
+<trkpt lat="23.005589" lon="120.675399"><ele>783</ele></trkpt>
+<trkpt lat="23.005296" lon="120.674706"><ele>795</ele></trkpt>
+<trkpt lat="23.004926" lon="120.674552"><ele>811</ele></trkpt>
+<trkpt lat="23.004608" lon="120.675157"><ele>829</ele></trkpt>
+<trkpt lat="23.004048" lon="120.674865"><ele>864</ele></trkpt>
+<trkpt lat="23.004007" lon="120.674661"><ele>870</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

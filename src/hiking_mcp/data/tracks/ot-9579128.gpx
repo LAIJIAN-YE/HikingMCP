@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>日人路(砲管路)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/9579128"><text>OpenStreetMap relation 9579128</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.177995" lon="121.583225"><name>登山口（低端）</name></wpt>
+<trk><name>日人路(砲管路)</name>
+<trkseg>
+<trkpt lat="25.177995" lon="121.583225"><ele>388</ele></trkpt>
+<trkpt lat="25.177436" lon="121.583653"><ele>404</ele></trkpt>
+<trkpt lat="25.176717" lon="121.583659"><ele>418</ele></trkpt>
+<trkpt lat="25.176212" lon="121.584181"><ele>428</ele></trkpt>
+<trkpt lat="25.176696" lon="121.584128"><ele>426</ele></trkpt>
+<trkpt lat="25.176761" lon="121.584384"><ele>434</ele></trkpt>
+<trkpt lat="25.176380" lon="121.584846"><ele>455</ele></trkpt>
+<trkpt lat="25.175722" lon="121.584884"><ele>455</ele></trkpt>
+<trkpt lat="25.176025" lon="121.585110"><ele>465</ele></trkpt>
+<trkpt lat="25.175719" lon="121.585514"><ele>482</ele></trkpt>
+<trkpt lat="25.175361" lon="121.585345"><ele>475</ele></trkpt>
+<trkpt lat="25.174769" lon="121.585090"><ele>475</ele></trkpt>
+<trkpt lat="25.174091" lon="121.585080"><ele>483</ele></trkpt>
+<trkpt lat="25.173470" lon="121.585302"><ele>499</ele></trkpt>
+<trkpt lat="25.172821" lon="121.585243"><ele>507</ele></trkpt>
+<trkpt lat="25.172331" lon="121.585022"><ele>504</ele></trkpt>
+<trkpt lat="25.171746" lon="121.584885"><ele>524</ele></trkpt>
+<trkpt lat="25.171052" lon="121.584956"><ele>535</ele></trkpt>
+<trkpt lat="25.170478" lon="121.585097"><ele>545</ele></trkpt>
+<trkpt lat="25.169902" lon="121.585329"><ele>557</ele></trkpt>
+<trkpt lat="25.169611" lon="121.584675"><ele>566</ele></trkpt>
+<trkpt lat="25.169751" lon="121.584047"><ele>571</ele></trkpt>
+<trkpt lat="25.169242" lon="121.583549"><ele>577</ele></trkpt>
+<trkpt lat="25.168874" lon="121.582931"><ele>593</ele></trkpt>
+<trkpt lat="25.168750" lon="121.582289"><ele>592</ele></trkpt>
+<trkpt lat="25.168394" lon="121.581637"><ele>611</ele></trkpt>
+<trkpt lat="25.168826" lon="121.581140"><ele>611</ele></trkpt>
+<trkpt lat="25.169003" lon="121.580469"><ele>628</ele></trkpt>
+<trkpt lat="25.168830" lon="121.580095"><ele>642</ele></trkpt>
+<trkpt lat="25.168417" lon="121.579921"><ele>654</ele></trkpt>
+<trkpt lat="25.168262" lon="121.579246"><ele>672</ele></trkpt>
+<trkpt lat="25.167879" lon="121.579849"><ele>667</ele></trkpt>
+<trkpt lat="25.167454" lon="121.580426"><ele>680</ele></trkpt>
+<trkpt lat="25.166741" lon="121.580342"><ele>704</ele></trkpt>
+<trkpt lat="25.166584" lon="121.579569"><ele>718</ele></trkpt>
+<trkpt lat="25.166528" lon="121.578802"><ele>723</ele></trkpt>
+<trkpt lat="25.167061" lon="121.578330"><ele>729</ele></trkpt>
+<trkpt lat="25.167614" lon="121.577930"><ele>735</ele></trkpt>
+<trkpt lat="25.167854" lon="121.577233"><ele>739</ele></trkpt>
+<trkpt lat="25.167560" lon="121.576552"><ele>755</ele></trkpt>
+<trkpt lat="25.167319" lon="121.575858"><ele>759</ele></trkpt>
+<trkpt lat="25.167010" lon="121.575147"><ele>762</ele></trkpt>
+<trkpt lat="25.166958" lon="121.575020"><ele>763</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

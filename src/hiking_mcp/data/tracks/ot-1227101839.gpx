@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>嘉義市蘭潭環潭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1227101839"><text>OpenStreetMap way 1227101839</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.470766" lon="120.483061"><name>登山口（低端）</name></wpt>
+<trk><name>嘉義市蘭潭環潭步道</name>
+<trkseg>
+<trkpt lat="23.470766" lon="120.483061"><ele>84</ele></trkpt>
+<trkpt lat="23.471429" lon="120.482862"><ele>88</ele></trkpt>
+<trkpt lat="23.471704" lon="120.482749"><ele>90</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.474047" lon="120.484843"><ele>87</ele></trkpt>
+<trkpt lat="23.473926" lon="120.484749"><ele>88</ele></trkpt>
+<trkpt lat="23.473760" lon="120.484021"><ele>94</ele></trkpt>
+<trkpt lat="23.473107" lon="120.483691"><ele>98</ele></trkpt>
+<trkpt lat="23.472609" lon="120.483194"><ele>98</ele></trkpt>
+<trkpt lat="23.471993" lon="120.483285"><ele>103</ele></trkpt>
+<trkpt lat="23.471456" lon="120.483514"><ele>89</ele></trkpt>
+<trkpt lat="23.472174" lon="120.483574"><ele>93</ele></trkpt>
+<trkpt lat="23.472891" lon="120.483635"><ele>97</ele></trkpt>
+<trkpt lat="23.473494" lon="120.483621"><ele>98</ele></trkpt>
+<trkpt lat="23.473203" lon="120.483586"><ele>99</ele></trkpt>
+<trkpt lat="23.472662" lon="120.483070"><ele>95</ele></trkpt>
+<trkpt lat="23.472194" lon="120.482541"><ele>94</ele></trkpt>
+<trkpt lat="23.471697" lon="120.482751"><ele>90</ele></trkpt>
+<trkpt lat="23.471012" lon="120.482991"><ele>85</ele></trkpt>
+<trkpt lat="23.470526" lon="120.483158"><ele>86</ele></trkpt>
+<trkpt lat="23.470766" lon="120.483061"><ele>84</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.473877" lon="120.484535"><ele>89</ele></trkpt>
+<trkpt lat="23.473917" lon="120.484448"><ele>89</ele></trkpt>
+<trkpt lat="23.473534" lon="120.483902"><ele>98</ele></trkpt>
+<trkpt lat="23.473010" lon="120.483365"><ele>97</ele></trkpt>
+<trkpt lat="23.472486" lon="120.482828"><ele>96</ele></trkpt>
+<trkpt lat="23.472010" lon="120.482327"><ele>93</ele></trkpt>
+<trkpt lat="23.471923" lon="120.482373"><ele>93</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雙溪溝古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13178189"><text>OpenStreetMap relation 13178189</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.129134" lon="121.600568"><name>登山口（低端）</name></wpt>
+<trk><name>雙溪溝古道</name>
+<trkseg>
+<trkpt lat="25.120507" lon="121.599387"><ele>558</ele></trkpt>
+<trkpt lat="25.121095" lon="121.599676"><ele>566</ele></trkpt>
+<trkpt lat="25.121755" lon="121.599744"><ele>567</ele></trkpt>
+<trkpt lat="25.122436" lon="121.599962"><ele>561</ele></trkpt>
+<trkpt lat="25.123121" lon="121.600168"><ele>562</ele></trkpt>
+<trkpt lat="25.123794" lon="121.600326"><ele>569</ele></trkpt>
+<trkpt lat="25.124466" lon="121.600245"><ele>575</ele></trkpt>
+<trkpt lat="25.125085" lon="121.600075"><ele>571</ele></trkpt>
+<trkpt lat="25.125762" lon="121.599881"><ele>577</ele></trkpt>
+<trkpt lat="25.126425" lon="121.599680"><ele>579</ele></trkpt>
+<trkpt lat="25.127117" lon="121.599530"><ele>573</ele></trkpt>
+<trkpt lat="25.127609" lon="121.600043"><ele>567</ele></trkpt>
+<trkpt lat="25.128113" lon="121.600558"><ele>563</ele></trkpt>
+<trkpt lat="25.128825" lon="121.600520"><ele>553</ele></trkpt>
+<trkpt lat="25.129134" lon="121.600568"><ele>551</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

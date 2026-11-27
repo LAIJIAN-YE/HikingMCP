@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>半屏山步道 - A2 路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15647090"><text>OpenStreetMap relation 15647090</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.690637" lon="120.307529"><name>登山口（低端）</name></wpt>
+<trk><name>半屏山步道 - A2 路線</name>
+<trkseg>
+<trkpt lat="22.690637" lon="120.307529"><ele>18</ele></trkpt>
+<trkpt lat="22.690541" lon="120.306824"><ele>22</ele></trkpt>
+<trkpt lat="22.691084" lon="120.306382"><ele>21</ele></trkpt>
+<trkpt lat="22.691344" lon="120.305832"><ele>20</ele></trkpt>
+<trkpt lat="22.690913" lon="120.305213"><ele>25</ele></trkpt>
+<trkpt lat="22.690684" lon="120.304929"><ele>26</ele></trkpt>
+<trkpt lat="22.691262" lon="120.305337"><ele>25</ele></trkpt>
+<trkpt lat="22.691779" lon="120.305868"><ele>31</ele></trkpt>
+<trkpt lat="22.692326" lon="120.306356"><ele>41</ele></trkpt>
+<trkpt lat="22.691968" lon="120.305815"><ele>44</ele></trkpt>
+<trkpt lat="22.691581" lon="120.305171"><ele>40</ele></trkpt>
+<trkpt lat="22.691419" lon="120.304441"><ele>45</ele></trkpt>
+<trkpt lat="22.691985" lon="120.304626"><ele>59</ele></trkpt>
+<trkpt lat="22.692686" lon="120.304776"><ele>76</ele></trkpt>
+<trkpt lat="22.692459" lon="120.305004"><ele>77</ele></trkpt>
+<trkpt lat="22.692334" lon="120.305190"><ele>76</ele></trkpt>
+<trkpt lat="22.693029" lon="120.305385"><ele>91</ele></trkpt>
+<trkpt lat="22.693670" lon="120.305703"><ele>99</ele></trkpt>
+<trkpt lat="22.694215" lon="120.306208"><ele>105</ele></trkpt>
+<trkpt lat="22.694765" lon="120.306700"><ele>115</ele></trkpt>
+<trkpt lat="22.695325" lon="120.307183"><ele>120</ele></trkpt>
+<trkpt lat="22.695870" lon="120.307686"><ele>125</ele></trkpt>
+<trkpt lat="22.696398" lon="120.308217"><ele>135</ele></trkpt>
+<trkpt lat="22.696939" lon="120.308729"><ele>140</ele></trkpt>
+<trkpt lat="22.697442" lon="120.309283"><ele>151</ele></trkpt>
+<trkpt lat="22.697971" lon="120.309809"><ele>163</ele></trkpt>
+<trkpt lat="22.698242" lon="120.310062"><ele>170</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

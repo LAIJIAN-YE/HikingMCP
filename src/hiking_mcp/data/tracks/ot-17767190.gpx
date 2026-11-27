@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>盤山坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/17767190"><text>OpenStreetMap relation 17767190</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.996118" lon="121.772894"><name>登山口（低端）</name></wpt>
+<trk><name>盤山坑古道</name>
+<trkseg>
+<trkpt lat="24.996118" lon="121.772894"><ele>253</ele></trkpt>
+<trkpt lat="24.996332" lon="121.772154"><ele>264</ele></trkpt>
+<trkpt lat="24.996413" lon="121.771411"><ele>278</ele></trkpt>
+<trkpt lat="24.996554" lon="121.770671"><ele>295</ele></trkpt>
+<trkpt lat="24.996112" lon="121.770160"><ele>308</ele></trkpt>
+<trkpt lat="24.996207" lon="121.769635"><ele>330</ele></trkpt>
+<trkpt lat="24.995701" lon="121.769278"><ele>338</ele></trkpt>
+<trkpt lat="24.996247" lon="121.769279"><ele>347</ele></trkpt>
+<trkpt lat="24.995888" lon="121.768944"><ele>363</ele></trkpt>
+<trkpt lat="24.995865" lon="121.768153"><ele>383</ele></trkpt>
+<trkpt lat="24.995764" lon="121.767417"><ele>395</ele></trkpt>
+<trkpt lat="24.995381" lon="121.766784"><ele>413</ele></trkpt>
+<trkpt lat="24.994906" lon="121.766200"><ele>422</ele></trkpt>
+<trkpt lat="24.994909" lon="121.765420"><ele>446</ele></trkpt>
+<trkpt lat="24.994546" lon="121.764773"><ele>465</ele></trkpt>
+<trkpt lat="24.994309" lon="121.764031"><ele>460</ele></trkpt>
+<trkpt lat="24.993967" lon="121.763334"><ele>436</ele></trkpt>
+<trkpt lat="24.993654" lon="121.762623"><ele>409</ele></trkpt>
+<trkpt lat="24.993313" lon="121.761925"><ele>384</ele></trkpt>
+<trkpt lat="24.993165" lon="121.761191"><ele>366</ele></trkpt>
+<trkpt lat="24.992600" lon="121.760771"><ele>361</ele></trkpt>
+<trkpt lat="24.992405" lon="121.760012"><ele>343</ele></trkpt>
+<trkpt lat="24.992238" lon="121.759297"><ele>323</ele></trkpt>
+<trkpt lat="24.992169" lon="121.759125"><ele>321</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

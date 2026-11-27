@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三角頂埔-荒煙漫草步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/287871180"><text>OpenStreetMap way 287871180</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.014172" lon="121.402909"><name>登山口（低端）</name></wpt>
+<trk><name>三角頂埔-荒煙漫草步道</name>
+<trkseg>
+<trkpt lat="25.014172" lon="121.402909"><ele>41</ele></trkpt>
+<trkpt lat="25.013506" lon="121.402846"><ele>47</ele></trkpt>
+<trkpt lat="25.012850" lon="121.403099"><ele>59</ele></trkpt>
+<trkpt lat="25.012375" lon="121.403494"><ele>77</ele></trkpt>
+<trkpt lat="25.011992" lon="121.403918"><ele>93</ele></trkpt>
+<trkpt lat="25.011538" lon="121.404167"><ele>112</ele></trkpt>
+<trkpt lat="25.010997" lon="121.404347"><ele>124</ele></trkpt>
+<trkpt lat="25.010304" lon="121.404499"><ele>140</ele></trkpt>
+<trkpt lat="25.009681" lon="121.404208"><ele>162</ele></trkpt>
+<trkpt lat="25.009007" lon="121.403981"><ele>174</ele></trkpt>
+<trkpt lat="25.008370" lon="121.403768"><ele>199</ele></trkpt>
+<trkpt lat="25.007714" lon="121.403548"><ele>222</ele></trkpt>
+<trkpt lat="25.007081" lon="121.403198"><ele>231</ele></trkpt>
+<trkpt lat="25.006982" lon="121.403226"><ele>228</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

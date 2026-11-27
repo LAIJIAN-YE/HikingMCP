@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>尖凍山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/11161594"><text>OpenStreetMap relation 11161594</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.057577" lon="121.423719"><name>登山口（低端）</name></wpt>
+<trk><name>尖凍山登山步道</name>
+<trkseg>
+<trkpt lat="25.061052" lon="121.425049"><ele>151</ele></trkpt>
+<trkpt lat="25.060941" lon="121.425806"><ele>136</ele></trkpt>
+<trkpt lat="25.061240" lon="121.426474"><ele>126</ele></trkpt>
+<trkpt lat="25.061183" lon="121.427233"><ele>113</ele></trkpt>
+<trkpt lat="25.060965" lon="121.427972"><ele>99</ele></trkpt>
+<trkpt lat="25.060374" lon="121.428381"><ele>76</ele></trkpt>
+<trkpt lat="25.059865" lon="121.428206"><ele>69</ele></trkpt>
+<trkpt lat="25.059593" lon="121.427534"><ele>64</ele></trkpt>
+<trkpt lat="25.059569" lon="121.427521"><ele>63</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.060454" lon="121.424302"><ele>157</ele></trkpt>
+<trkpt lat="25.060979" lon="121.424773"><ele>150</ele></trkpt>
+<trkpt lat="25.060735" lon="121.424699"><ele>152</ele></trkpt>
+<trkpt lat="25.060164" lon="121.424290"><ele>160</ele></trkpt>
+<trkpt lat="25.059452" lon="121.424242"><ele>153</ele></trkpt>
+<trkpt lat="25.058852" lon="121.424584"><ele>141</ele></trkpt>
+<trkpt lat="25.058318" lon="121.424693"><ele>110</ele></trkpt>
+<trkpt lat="25.058178" lon="121.423994"><ele>107</ele></trkpt>
+<trkpt lat="25.057617" lon="121.423729"><ele>90</ele></trkpt>
+<trkpt lat="25.057577" lon="121.423719"><ele>89</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

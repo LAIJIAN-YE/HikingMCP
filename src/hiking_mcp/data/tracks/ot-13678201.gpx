@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>玉山東峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13678201"><text>OpenStreetMap relation 13678201</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.470726" lon="120.965188"><name>登山口（低端）</name></wpt>
+<trk><name>玉山東峰步道</name>
+<trkseg>
+<trkpt lat="23.470726" lon="120.965188"><ele>3843</ele></trkpt>
+<trkpt lat="23.470463" lon="120.964592"><ele>3787</ele></trkpt>
+<trkpt lat="23.470722" lon="120.963951"><ele>3757</ele></trkpt>
+<trkpt lat="23.470947" lon="120.963329"><ele>3731</ele></trkpt>
+<trkpt lat="23.471083" lon="120.962642"><ele>3740</ele></trkpt>
+<trkpt lat="23.470838" lon="120.961976"><ele>3745</ele></trkpt>
+<trkpt lat="23.470598" lon="120.961340"><ele>3760</ele></trkpt>
+<trkpt lat="23.470315" lon="120.960653"><ele>3784</ele></trkpt>
+<trkpt lat="23.470057" lon="120.959938"><ele>3809</ele></trkpt>
+<trkpt lat="23.469655" lon="120.959334"><ele>3825</ele></trkpt>
+<trkpt lat="23.469373" lon="120.958627"><ele>3867</ele></trkpt>
+<trkpt lat="23.469100" lon="120.958173"><ele>3880</ele></trkpt>
+<trkpt lat="23.469617" lon="120.957849"><ele>3925</ele></trkpt>
+<trkpt lat="23.470002" lon="120.957271"><ele>3921</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

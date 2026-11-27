@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>三層山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1023160078"><text>OpenStreetMap way 1023160078</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.861571" lon="121.306589"><name>登山口（低端）</name></wpt>
+<trk><name>三層山登山路線</name>
+<trkseg>
+<trkpt lat="24.861571" lon="121.306589"><ele>176</ele></trkpt>
+<trkpt lat="24.861181" lon="121.307221"><ele>187</ele></trkpt>
+<trkpt lat="24.861348" lon="121.307675"><ele>208</ele></trkpt>
+<trkpt lat="24.861932" lon="121.307895"><ele>224</ele></trkpt>
+<trkpt lat="24.862472" lon="121.308323"><ele>237</ele></trkpt>
+<trkpt lat="24.862746" lon="121.308818"><ele>242</ele></trkpt>
+<trkpt lat="24.862494" lon="121.309413"><ele>274</ele></trkpt>
+<trkpt lat="24.862048" lon="121.309908"><ele>304</ele></trkpt>
+<trkpt lat="24.861804" lon="121.310643"><ele>295</ele></trkpt>
+<trkpt lat="24.861629" lon="121.311316"><ele>301</ele></trkpt>
+<trkpt lat="24.861216" lon="121.311920"><ele>313</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>挑物古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14280789"><text>OpenStreetMap relation 14280789</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.270844" lon="120.776289"><name>登山口（低端）</name></wpt>
+<trk><name>挑物古道</name>
+<trkseg>
+<trkpt lat="24.270844" lon="120.776289"><ele>305</ele></trkpt>
+<trkpt lat="24.270990" lon="120.776898"><ele>311</ele></trkpt>
+<trkpt lat="24.270366" lon="120.777271"><ele>330</ele></trkpt>
+<trkpt lat="24.269922" lon="120.777820"><ele>340</ele></trkpt>
+<trkpt lat="24.269552" lon="120.778314"><ele>351</ele></trkpt>
+<trkpt lat="24.269215" lon="120.779001"><ele>371</ele></trkpt>
+<trkpt lat="24.268815" lon="120.779460"><ele>388</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

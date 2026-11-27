@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>赫威神木群步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19699266"><text>OpenStreetMap relation 19699266</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.797939" lon="121.420257"><name>登山口（低端）</name></wpt>
+<trk><name>赫威神木群步道</name>
+<trkseg>
+<trkpt lat="24.797939" lon="121.420257"><ele>921</ele></trkpt>
+<trkpt lat="24.797568" lon="121.420900"><ele>950</ele></trkpt>
+<trkpt lat="24.797291" lon="121.421583"><ele>976</ele></trkpt>
+<trkpt lat="24.797073" lon="121.422330"><ele>992</ele></trkpt>
+<trkpt lat="24.796647" lon="121.422904"><ele>1001</ele></trkpt>
+<trkpt lat="24.796225" lon="121.423484"><ele>1016</ele></trkpt>
+<trkpt lat="24.795929" lon="121.424206"><ele>1036</ele></trkpt>
+<trkpt lat="24.795633" lon="121.424928"><ele>1053</ele></trkpt>
+<trkpt lat="24.795297" lon="121.425629"><ele>1072</ele></trkpt>
+<trkpt lat="24.794952" lon="121.426324"><ele>1094</ele></trkpt>
+<trkpt lat="24.794604" lon="121.427018"><ele>1125</ele></trkpt>
+<trkpt lat="24.794248" lon="121.427707"><ele>1148</ele></trkpt>
+<trkpt lat="24.793893" lon="121.428395"><ele>1168</ele></trkpt>
+<trkpt lat="24.793253" lon="121.428660"><ele>1184</ele></trkpt>
+<trkpt lat="24.793050" lon="121.429341"><ele>1202</ele></trkpt>
+<trkpt lat="24.792947" lon="121.430126"><ele>1200</ele></trkpt>
+<trkpt lat="24.792845" lon="121.430910"><ele>1201</ele></trkpt>
+<trkpt lat="24.792742" lon="121.431695"><ele>1200</ele></trkpt>
+<trkpt lat="24.792661" lon="121.432476"><ele>1205</ele></trkpt>
+<trkpt lat="24.792957" lon="121.433198"><ele>1231</ele></trkpt>
+<trkpt lat="24.792879" lon="121.433950"><ele>1230</ele></trkpt>
+<trkpt lat="24.792833" lon="121.434739"><ele>1235</ele></trkpt>
+<trkpt lat="24.792557" lon="121.435439"><ele>1243</ele></trkpt>
+<trkpt lat="24.792473" lon="121.436180"><ele>1248</ele></trkpt>
+<trkpt lat="24.792085" lon="121.436424"><ele>1243</ele></trkpt>
+<trkpt lat="24.791732" lon="121.437092"><ele>1255</ele></trkpt>
+<trkpt lat="24.791091" lon="121.437405"><ele>1254</ele></trkpt>
+<trkpt lat="24.790445" lon="121.437638"><ele>1242</ele></trkpt>
+<trkpt lat="24.789908" lon="121.437963"><ele>1234</ele></trkpt>
+<trkpt lat="24.789915" lon="121.438698"><ele>1244</ele></trkpt>
+<trkpt lat="24.790148" lon="121.439448"><ele>1261</ele></trkpt>
+<trkpt lat="24.790766" lon="121.439820"><ele>1277</ele></trkpt>
+<trkpt lat="24.791054" lon="121.440424"><ele>1300</ele></trkpt>
+<trkpt lat="24.790687" lon="121.441047"><ele>1330</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

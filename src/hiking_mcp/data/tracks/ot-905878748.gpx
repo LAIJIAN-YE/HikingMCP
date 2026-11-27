@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>螺婆間山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/905878748"><text>OpenStreetMap way 905878748</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.895277" lon="121.067226"><name>登山口（低端）</name></wpt>
+<trk><name>螺婆間山登山路線</name>
+<trkseg>
+<trkpt lat="23.895277" lon="121.067226"><ele>1527</ele></trkpt>
+<trkpt lat="23.895945" lon="121.066955"><ele>1488</ele></trkpt>
+<trkpt lat="23.896517" lon="121.067378"><ele>1498</ele></trkpt>
+<trkpt lat="23.897228" lon="121.067443"><ele>1495</ele></trkpt>
+<trkpt lat="23.897929" lon="121.067592"><ele>1506</ele></trkpt>
+<trkpt lat="23.898619" lon="121.067808"><ele>1508</ele></trkpt>
+<trkpt lat="23.899317" lon="121.067998"><ele>1514</ele></trkpt>
+<trkpt lat="23.899568" lon="121.068363"><ele>1536</ele></trkpt>
+<trkpt lat="23.898855" lon="121.068260"><ele>1546</ele></trkpt>
+<trkpt lat="23.898757" lon="121.068654"><ele>1565</ele></trkpt>
+<trkpt lat="23.899037" lon="121.068866"><ele>1565</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

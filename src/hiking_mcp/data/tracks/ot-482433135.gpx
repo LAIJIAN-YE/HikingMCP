@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>碧山露營場步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/482433135"><text>OpenStreetMap way 482433135</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.104047" lon="121.580904"><name>登山口（低端）</name></wpt>
+<trk><name>碧山露營場步道</name>
+<trkseg>
+<trkpt lat="25.104608" lon="121.581521"><ele>354</ele></trkpt>
+<trkpt lat="25.104658" lon="121.580779"><ele>349</ele></trkpt>
+<trkpt lat="25.104369" lon="121.580054"><ele>358</ele></trkpt>
+<trkpt lat="25.104561" lon="121.580480"><ele>352</ele></trkpt>
+<trkpt lat="25.105057" lon="121.580594"><ele>357</ele></trkpt>
+<trkpt lat="25.105338" lon="121.581200"><ele>366</ele></trkpt>
+<trkpt lat="25.105499" lon="121.581722"><ele>380</ele></trkpt>
+<trkpt lat="25.104860" lon="121.582061"><ele>378</ele></trkpt>
+<trkpt lat="25.104641" lon="121.581859"><ele>367</ele></trkpt>
+<trkpt lat="25.104294" lon="121.581486"><ele>346</ele></trkpt>
+<trkpt lat="25.104054" lon="121.580929"><ele>335</ele></trkpt>
+<trkpt lat="25.104047" lon="121.580904"><ele>335</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

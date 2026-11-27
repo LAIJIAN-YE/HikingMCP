@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東湖環山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/62080964"><text>OpenStreetMap way 62080964</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.073850" lon="121.617664"><name>登山口（低端）</name></wpt>
+<trk><name>東湖環山步道</name>
+<trkseg>
+<trkpt lat="25.073046" lon="121.615384"><ele>33</ele></trkpt>
+<trkpt lat="25.073181" lon="121.616042"><ele>45</ele></trkpt>
+<trkpt lat="25.073239" lon="121.616636"><ele>41</ele></trkpt>
+<trkpt lat="25.073798" lon="121.617066"><ele>30</ele></trkpt>
+<trkpt lat="25.073850" lon="121.617664"><ele>25</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

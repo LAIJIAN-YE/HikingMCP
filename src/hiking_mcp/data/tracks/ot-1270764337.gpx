@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>自然林蔭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1270764337"><text>OpenStreetMap way 1270764337</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.866725" lon="120.348377"><name>登山口（低端）</name></wpt>
+<trk><name>自然林蔭步道</name>
+<trkseg>
+<trkpt lat="22.866725" lon="120.348377"><ele>172</ele></trkpt>
+<trkpt lat="22.866426" lon="120.349028"><ele>177</ele></trkpt>
+<trkpt lat="22.865796" lon="120.348670"><ele>184</ele></trkpt>
+<trkpt lat="22.865081" lon="120.348582"><ele>199</ele></trkpt>
+<trkpt lat="22.864496" lon="120.348205"><ele>205</ele></trkpt>
+<trkpt lat="22.864197" lon="120.347838"><ele>201</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

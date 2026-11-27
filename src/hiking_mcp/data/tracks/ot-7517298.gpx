@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>金柑樹山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7517298"><text>OpenStreetMap relation 7517298</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.648676" lon="120.804134"><name>登山口（低端）</name></wpt>
+<trk><name>金柑樹山步道</name>
+<trkseg>
+<trkpt lat="23.648676" lon="120.804134"><ele>1991</ele></trkpt>
+<trkpt lat="23.648006" lon="120.804320"><ele>1996</ele></trkpt>
+<trkpt lat="23.647506" lon="120.804822"><ele>1994</ele></trkpt>
+<trkpt lat="23.646998" lon="120.805317"><ele>1986</ele></trkpt>
+<trkpt lat="23.646402" lon="120.805726"><ele>1997</ele></trkpt>
+<trkpt lat="23.646249" lon="120.806433"><ele>1982</ele></trkpt>
+<trkpt lat="23.645999" lon="120.807162"><ele>1986</ele></trkpt>
+<trkpt lat="23.646070" lon="120.807919"><ele>1989</ele></trkpt>
+<trkpt lat="23.645645" lon="120.808516"><ele>1979</ele></trkpt>
+<trkpt lat="23.645034" lon="120.808912"><ele>1986</ele></trkpt>
+<trkpt lat="23.644400" lon="120.809261"><ele>2006</ele></trkpt>
+<trkpt lat="23.644093" lon="120.809927"><ele>2014</ele></trkpt>
+<trkpt lat="23.643689" lon="120.810572"><ele>2026</ele></trkpt>
+<trkpt lat="23.643088" lon="120.810987"><ele>2046</ele></trkpt>
+<trkpt lat="23.642669" lon="120.811547"><ele>2053</ele></trkpt>
+<trkpt lat="23.642340" lon="120.812212"><ele>2064</ele></trkpt>
+<trkpt lat="23.641965" lon="120.812872"><ele>2072</ele></trkpt>
+<trkpt lat="23.641458" lon="120.813428"><ele>2084</ele></trkpt>
+<trkpt lat="23.640992" lon="120.813952"><ele>2086</ele></trkpt>
+<trkpt lat="23.640294" lon="120.813964"><ele>2070</ele></trkpt>
+<trkpt lat="23.639676" lon="120.814213"><ele>2057</ele></trkpt>
+<trkpt lat="23.638998" lon="120.814218"><ele>2050</ele></trkpt>
+<trkpt lat="23.638328" lon="120.814219"><ele>2075</ele></trkpt>
+<trkpt lat="23.637695" lon="120.814424"><ele>2093</ele></trkpt>
+<trkpt lat="23.637054" lon="120.814611"><ele>2086</ele></trkpt>
+<trkpt lat="23.636385" lon="120.814799"><ele>2104</ele></trkpt>
+<trkpt lat="23.635932" lon="120.814932"><ele>2117</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

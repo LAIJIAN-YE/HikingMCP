@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>霧台山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/539005220"><text>OpenStreetMap way 539005220</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.749116" lon="120.739868"><name>登山口（低端）</name></wpt>
+<trk><name>霧台山登山步道</name>
+<trkseg>
+<trkpt lat="22.743960" lon="120.743382"><ele>1036</ele></trkpt>
+<trkpt lat="22.744531" lon="120.743106"><ele>1025</ele></trkpt>
+<trkpt lat="22.745141" lon="120.743193"><ele>997</ele></trkpt>
+<trkpt lat="22.745566" lon="120.742757"><ele>981</ele></trkpt>
+<trkpt lat="22.746175" lon="120.742392"><ele>961</ele></trkpt>
+<trkpt lat="22.746819" lon="120.742115"><ele>952</ele></trkpt>
+<trkpt lat="22.747351" lon="120.741675"><ele>945</ele></trkpt>
+<trkpt lat="22.747752" lon="120.741042"><ele>951</ele></trkpt>
+<trkpt lat="22.748276" lon="120.740540"><ele>952</ele></trkpt>
+<trkpt lat="22.748821" lon="120.740048"><ele>944</ele></trkpt>
+<trkpt lat="22.749116" lon="120.739868"><ele>932</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鎮南宮後山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/3874927"><text>OpenStreetMap relation 3874927</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.220277" lon="120.365798"><name>登山口（低端）</name></wpt>
+<trk><name>鎮南宮後山步道</name>
+<trkseg>
+<trkpt lat="23.220277" lon="120.365798"><ele>58</ele></trkpt>
+<trkpt lat="23.220046" lon="120.366356"><ele>72</ele></trkpt>
+<trkpt lat="23.219401" lon="120.366616"><ele>71</ele></trkpt>
+<trkpt lat="23.219740" lon="120.366927"><ele>78</ele></trkpt>
+<trkpt lat="23.220379" lon="120.366695"><ele>78</ele></trkpt>
+<trkpt lat="23.221047" lon="120.366724"><ele>78</ele></trkpt>
+<trkpt lat="23.221658" lon="120.367116"><ele>69</ele></trkpt>
+<trkpt lat="23.221851" lon="120.367738"><ele>69</ele></trkpt>
+<trkpt lat="23.221864" lon="120.368425"><ele>73</ele></trkpt>
+<trkpt lat="23.222346" lon="120.368943"><ele>85</ele></trkpt>
+<trkpt lat="23.222449" lon="120.369683"><ele>89</ele></trkpt>
+<trkpt lat="23.222754" lon="120.370370"><ele>97</ele></trkpt>
+<trkpt lat="23.222826" lon="120.371113"><ele>102</ele></trkpt>
+<trkpt lat="23.223367" lon="120.371516"><ele>92</ele></trkpt>
+<trkpt lat="23.223974" lon="120.371808"><ele>95</ele></trkpt>
+<trkpt lat="23.224667" lon="120.371817"><ele>91</ele></trkpt>
+<trkpt lat="23.225367" lon="120.371973"><ele>91</ele></trkpt>
+<trkpt lat="23.226038" lon="120.371799"><ele>87</ele></trkpt>
+<trkpt lat="23.226517" lon="120.372307"><ele>89</ele></trkpt>
+<trkpt lat="23.227156" lon="120.372648"><ele>92</ele></trkpt>
+<trkpt lat="23.227696" lon="120.373068"><ele>92</ele></trkpt>
+<trkpt lat="23.228390" lon="120.373178"><ele>89</ele></trkpt>
+<trkpt lat="23.229077" lon="120.373161"><ele>92</ele></trkpt>
+<trkpt lat="23.229668" lon="120.373557"><ele>89</ele></trkpt>
+<trkpt lat="23.230361" lon="120.373605"><ele>88</ele></trkpt>
+<trkpt lat="23.231009" lon="120.373838"><ele>91</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.227981" lon="120.373177"><ele>89</ele></trkpt>
+<trkpt lat="23.228052" lon="120.372425"><ele>80</ele></trkpt>
+<trkpt lat="23.228139" lon="120.371648"><ele>77</ele></trkpt>
+<trkpt lat="23.228317" lon="120.370958"><ele>69</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>楊梅步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/303134149"><text>OpenStreetMap way 303134149</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.764571" lon="121.283998"><name>登山口（低端）</name></wpt>
+<trk><name>楊梅步道</name>
+<trkseg>
+<trkpt lat="24.764571" lon="121.283998"><ele>825</ele></trkpt>
+<trkpt lat="24.764988" lon="121.283706"><ele>820</ele></trkpt>
+<trkpt lat="24.765188" lon="121.283528"><ele>811</ele></trkpt>
+<trkpt lat="24.765753" lon="121.283225"><ele>810</ele></trkpt>
+<trkpt lat="24.766201" lon="121.283083"><ele>813</ele></trkpt>
+<trkpt lat="24.766575" lon="121.283746"><ele>842</ele></trkpt>
+<trkpt lat="24.765952" lon="121.283889"><ele>845</ele></trkpt>
+<trkpt lat="24.765289" lon="121.284160"><ele>849</ele></trkpt>
+<trkpt lat="24.764852" lon="121.284124"><ele>836</ele></trkpt>
+<trkpt lat="24.764565" lon="121.283981"><ele>825</ele></trkpt>
+<trkpt lat="24.764525" lon="121.284046"><ele>826</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

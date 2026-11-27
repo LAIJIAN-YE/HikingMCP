@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>馬錫山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1323550738"><text>OpenStreetMap way 1323550738</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.664658" lon="121.378067"><name>登山口（低端）</name></wpt>
+<trk><name>馬錫山登山路線</name>
+<trkseg>
+<trkpt lat="23.664658" lon="121.378067"><ele>1044</ele></trkpt>
+<trkpt lat="23.664505" lon="121.378808"><ele>1061</ele></trkpt>
+<trkpt lat="23.664057" lon="121.379373"><ele>1075</ele></trkpt>
+<trkpt lat="23.663445" lon="121.379729"><ele>1097</ele></trkpt>
+<trkpt lat="23.662894" lon="121.380199"><ele>1118</ele></trkpt>
+<trkpt lat="23.662525" lon="121.380846"><ele>1133</ele></trkpt>
+<trkpt lat="23.661853" lon="121.381096"><ele>1151</ele></trkpt>
+<trkpt lat="23.661231" lon="121.381420"><ele>1167</ele></trkpt>
+<trkpt lat="23.660705" lon="121.381954"><ele>1167</ele></trkpt>
+<trkpt lat="23.660249" lon="121.382344"><ele>1173</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

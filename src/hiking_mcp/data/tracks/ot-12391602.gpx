@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>紅頭山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12391602"><text>OpenStreetMap relation 12391602</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.044077" lon="121.518464"><name>登山口（低端）</name></wpt>
+<trk><name>紅頭山登山步道</name>
+<trkseg>
+<trkpt lat="22.044077" lon="121.518464"><ele>9</ele></trkpt>
+<trkpt lat="22.044697" lon="121.518838"><ele>18</ele></trkpt>
+<trkpt lat="22.045396" lon="121.518892"><ele>32</ele></trkpt>
+<trkpt lat="22.046093" lon="121.519072"><ele>44</ele></trkpt>
+<trkpt lat="22.046754" lon="121.518897"><ele>58</ele></trkpt>
+<trkpt lat="22.047309" lon="121.518821"><ele>59</ele></trkpt>
+<trkpt lat="22.047621" lon="121.519518"><ele>74</ele></trkpt>
+<trkpt lat="22.047953" lon="121.520200"><ele>94</ele></trkpt>
+<trkpt lat="22.048351" lon="121.520718"><ele>107</ele></trkpt>
+<trkpt lat="22.048641" lon="121.521422"><ele>131</ele></trkpt>
+<trkpt lat="22.048894" lon="121.522106"><ele>160</ele></trkpt>
+<trkpt lat="22.049239" lon="121.522731"><ele>190</ele></trkpt>
+<trkpt lat="22.049005" lon="121.523277"><ele>220</ele></trkpt>
+<trkpt lat="22.048920" lon="121.524023"><ele>240</ele></trkpt>
+<trkpt lat="22.049008" lon="121.524756"><ele>259</ele></trkpt>
+<trkpt lat="22.049382" lon="121.525407"><ele>294</ele></trkpt>
+<trkpt lat="22.049720" lon="121.525911"><ele>318</ele></trkpt>
+<trkpt lat="22.049430" lon="121.526605"><ele>328</ele></trkpt>
+<trkpt lat="22.048968" lon="121.527165"><ele>350</ele></trkpt>
+<trkpt lat="22.048829" lon="121.527903"><ele>382</ele></trkpt>
+<trkpt lat="22.049092" lon="121.528593"><ele>410</ele></trkpt>
+<trkpt lat="22.049348" lon="121.529316"><ele>425</ele></trkpt>
+<trkpt lat="22.049746" lon="121.529924"><ele>433</ele></trkpt>
+<trkpt lat="22.050171" lon="121.530537"><ele>441</ele></trkpt>
+<trkpt lat="22.050658" lon="121.531109"><ele>465</ele></trkpt>
+<trkpt lat="22.051197" lon="121.531602"><ele>484</ele></trkpt>
+<trkpt lat="22.051693" lon="121.532092"><ele>501</ele></trkpt>
+<trkpt lat="22.052112" lon="121.532689"><ele>510</ele></trkpt>
+<trkpt lat="22.052627" lon="121.533232"><ele>518</ele></trkpt>
+<trkpt lat="22.053007" lon="121.533882"><ele>521</ele></trkpt>
+<trkpt lat="22.053041" lon="121.534608"><ele>533</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

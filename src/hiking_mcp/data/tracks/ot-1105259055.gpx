@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>榕樹步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1105259055"><text>OpenStreetMap way 1105259055</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.106733" lon="120.803622"><name>登山口（低端）</name></wpt>
+<trk><name>榕樹步道</name>
+<trkseg>
+<trkpt lat="22.105366" lon="120.803515"><ele>296</ele></trkpt>
+<trkpt lat="22.106084" lon="120.803571"><ele>278</ele></trkpt>
+<trkpt lat="22.106800" lon="120.803606"><ele>255</ele></trkpt>
+<trkpt lat="22.106935" lon="120.803937"><ele>256</ele></trkpt>
+<trkpt lat="22.106248" lon="120.803705"><ele>275</ele></trkpt>
+<trkpt lat="22.105562" lon="120.803472"><ele>290</ele></trkpt>
+<trkpt lat="22.105320" lon="120.802923"><ele>287</ele></trkpt>
+<trkpt lat="22.105957" lon="120.803170"><ele>271</ele></trkpt>
+<trkpt lat="22.106531" lon="120.803540"><ele>263</ele></trkpt>
+<trkpt lat="22.106733" lon="120.803622"><ele>257</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

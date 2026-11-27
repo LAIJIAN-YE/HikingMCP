@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>挑水古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16071637"><text>OpenStreetMap relation 16071637</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.966910" lon="120.633874"><name>登山口（低端）</name></wpt>
+<trk><name>挑水古道</name>
+<trkseg>
+<trkpt lat="23.966910" lon="120.633874"><ele>231</ele></trkpt>
+<trkpt lat="23.967436" lon="120.634404"><ele>223</ele></trkpt>
+<trkpt lat="23.968041" lon="120.634829"><ele>215</ele></trkpt>
+<trkpt lat="23.968660" lon="120.635218"><ele>206</ele></trkpt>
+<trkpt lat="23.969236" lon="120.635681"><ele>195</ele></trkpt>
+<trkpt lat="23.969884" lon="120.636014"><ele>183</ele></trkpt>
+<trkpt lat="23.970354" lon="120.636603"><ele>175</ele></trkpt>
+<trkpt lat="23.970698" lon="120.637288"><ele>162</ele></trkpt>
+<trkpt lat="23.971103" lon="120.637939"><ele>153</ele></trkpt>
+<trkpt lat="23.971511" lon="120.638585"><ele>134</ele></trkpt>
+<trkpt lat="23.971713" lon="120.639338"><ele>123</ele></trkpt>
+<trkpt lat="23.971869" lon="120.640105"><ele>111</ele></trkpt>
+<trkpt lat="23.972078" lon="120.640850"><ele>98</ele></trkpt>
+<trkpt lat="23.972260" lon="120.641568"><ele>89</ele></trkpt>
+<trkpt lat="23.972366" lon="120.641952"><ele>87</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.962332" lon="120.630213"><ele>330</ele></trkpt>
+<trkpt lat="23.963005" lon="120.630398"><ele>318</ele></trkpt>
+<trkpt lat="23.962941" lon="120.630013"><ele>318</ele></trkpt>
+<trkpt lat="23.963260" lon="120.630114"><ele>308</ele></trkpt>
+<trkpt lat="23.963840" lon="120.630392"><ele>299</ele></trkpt>
+<trkpt lat="23.964395" lon="120.630789"><ele>290</ele></trkpt>
+<trkpt lat="23.965020" lon="120.631117"><ele>277</ele></trkpt>
+<trkpt lat="23.965516" lon="120.631633"><ele>265</ele></trkpt>
+<trkpt lat="23.965849" lon="120.632321"><ele>258</ele></trkpt>
+<trkpt lat="23.966164" lon="120.633018"><ele>241</ele></trkpt>
+<trkpt lat="23.966660" lon="120.633512"><ele>236</ele></trkpt>
+<trkpt lat="23.966910" lon="120.633874"><ele>231</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.962250" lon="120.630190"><ele>330</ele></trkpt>
+<trkpt lat="23.961829" lon="120.629838"><ele>332</ele></trkpt>
+<trkpt lat="23.961160" lon="120.629582"><ele>336</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小粗坑古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14334580"><text>OpenStreetMap relation 14334580</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.097377" lon="121.833956"><name>登山口（低端）</name></wpt>
+<trk><name>小粗坑古道</name>
+<trkseg>
+<trkpt lat="25.103431" lon="121.839394"><ele>459</ele></trkpt>
+<trkpt lat="25.103820" lon="121.838782"><ele>450</ele></trkpt>
+<trkpt lat="25.104308" lon="121.838746"><ele>435</ele></trkpt>
+<trkpt lat="25.104937" lon="121.839019"><ele>413</ele></trkpt>
+<trkpt lat="25.105594" lon="121.839224"><ele>392</ele></trkpt>
+<trkpt lat="25.106255" lon="121.839379"><ele>365</ele></trkpt>
+<trkpt lat="25.106956" lon="121.839412"><ele>344</ele></trkpt>
+<trkpt lat="25.107623" lon="121.839413"><ele>327</ele></trkpt>
+<trkpt lat="25.108143" lon="121.839572"><ele>306</ele></trkpt>
+<trkpt lat="25.108542" lon="121.839982"><ele>284</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.103084" lon="121.838829"><ele>472</ele></trkpt>
+<trkpt lat="25.103378" lon="121.839333"><ele>461</ele></trkpt>
+<trkpt lat="25.102841" lon="121.838858"><ele>473</ele></trkpt>
+<trkpt lat="25.102166" lon="121.838697"><ele>430</ele></trkpt>
+<trkpt lat="25.101576" lon="121.838665"><ele>409</ele></trkpt>
+<trkpt lat="25.101609" lon="121.839445"><ele>404</ele></trkpt>
+<trkpt lat="25.101071" lon="121.839651"><ele>372</ele></trkpt>
+<trkpt lat="25.100422" lon="121.839482"><ele>334</ele></trkpt>
+<trkpt lat="25.099953" lon="121.838947"><ele>311</ele></trkpt>
+<trkpt lat="25.099386" lon="121.838559"><ele>292</ele></trkpt>
+<trkpt lat="25.098891" lon="121.838166"><ele>267</ele></trkpt>
+<trkpt lat="25.098317" lon="121.837982"><ele>236</ele></trkpt>
+<trkpt lat="25.097689" lon="121.838327"><ele>208</ele></trkpt>
+<trkpt lat="25.097360" lon="121.837769"><ele>196</ele></trkpt>
+<trkpt lat="25.097372" lon="121.837135"><ele>175</ele></trkpt>
+<trkpt lat="25.097133" lon="121.836508"><ele>158</ele></trkpt>
+<trkpt lat="25.096861" lon="121.835773"><ele>130</ele></trkpt>
+<trkpt lat="25.096502" lon="121.835091"><ele>116</ele></trkpt>
+<trkpt lat="25.096913" lon="121.834529"><ele>97</ele></trkpt>
+<trkpt lat="25.097377" lon="121.833956"><ele>84</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大坑山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408821585"><text>OpenStreetMap way 408821585</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.107081" lon="121.784283"><name>登山口（低端）</name></wpt>
+<trk><name>大坑山步道</name>
+<trkseg>
+<trkpt lat="25.115411" lon="121.782594"><ele>179</ele></trkpt>
+<trkpt lat="25.114802" lon="121.782936"><ele>172</ele></trkpt>
+<trkpt lat="25.114143" lon="121.783244"><ele>164</ele></trkpt>
+<trkpt lat="25.113526" lon="121.783542"><ele>159</ele></trkpt>
+<trkpt lat="25.112861" lon="121.783617"><ele>159</ele></trkpt>
+<trkpt lat="25.112352" lon="121.783264"><ele>165</ele></trkpt>
+<trkpt lat="25.111737" lon="121.782864"><ele>159</ele></trkpt>
+<trkpt lat="25.111020" lon="121.782880"><ele>166</ele></trkpt>
+<trkpt lat="25.110490" lon="121.783371"><ele>154</ele></trkpt>
+<trkpt lat="25.109987" lon="121.783811"><ele>132</ele></trkpt>
+<trkpt lat="25.109441" lon="121.783408"><ele>116</ele></trkpt>
+<trkpt lat="25.108755" lon="121.783615"><ele>96</ele></trkpt>
+<trkpt lat="25.108838" lon="121.783356"><ele>99</ele></trkpt>
+<trkpt lat="25.108452" lon="121.783043"><ele>95</ele></trkpt>
+<trkpt lat="25.107759" lon="121.783183"><ele>79</ele></trkpt>
+<trkpt lat="25.107369" lon="121.783814"><ele>52</ele></trkpt>
+<trkpt lat="25.107081" lon="121.784283"><ele>43</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

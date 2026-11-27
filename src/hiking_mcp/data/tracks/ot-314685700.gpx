@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鹿廚坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/314685700"><text>OpenStreetMap way 314685700</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.651627" lon="120.890826"><name>登山口（低端）</name></wpt>
+<trk><name>鹿廚坑步道</name>
+<trkseg>
+<trkpt lat="24.646728" lon="120.890311"><ele>63</ele></trkpt>
+<trkpt lat="24.646842" lon="120.890952"><ele>72</ele></trkpt>
+<trkpt lat="24.646690" lon="120.891697"><ele>77</ele></trkpt>
+<trkpt lat="24.646622" lon="120.892466"><ele>73</ele></trkpt>
+<trkpt lat="24.646617" lon="120.893222"><ele>74</ele></trkpt>
+<trkpt lat="24.646720" lon="120.893996"><ele>79</ele></trkpt>
+<trkpt lat="24.646724" lon="120.894727"><ele>90</ele></trkpt>
+<trkpt lat="24.647334" lon="120.895021"><ele>91</ele></trkpt>
+<trkpt lat="24.648022" lon="120.895216"><ele>96</ele></trkpt>
+<trkpt lat="24.648509" lon="120.895008"><ele>97</ele></trkpt>
+<trkpt lat="24.649030" lon="120.894486"><ele>85</ele></trkpt>
+<trkpt lat="24.649613" lon="120.894072"><ele>88</ele></trkpt>
+<trkpt lat="24.649956" lon="120.893397"><ele>82</ele></trkpt>
+<trkpt lat="24.650165" lon="120.892663"><ele>77</ele></trkpt>
+<trkpt lat="24.650713" lon="120.892212"><ele>75</ele></trkpt>
+<trkpt lat="24.651404" lon="120.892050"><ele>69</ele></trkpt>
+<trkpt lat="24.651747" lon="120.891568"><ele>64</ele></trkpt>
+<trkpt lat="24.652420" lon="120.891373"><ele>57</ele></trkpt>
+<trkpt lat="24.652062" lon="120.890934"><ele>47</ele></trkpt>
+<trkpt lat="24.651627" lon="120.890826"><ele>44</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

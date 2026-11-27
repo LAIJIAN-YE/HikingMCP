@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>楓山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/408500584"><text>OpenStreetMap way 408500584</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.862031" lon="120.978975"><name>登山口（低端）</name></wpt>
+<trk><name>楓山步道</name>
+<trkseg>
+<trkpt lat="22.862031" lon="120.978975"><ele>388</ele></trkpt>
+<trkpt lat="22.862670" lon="120.978664"><ele>402</ele></trkpt>
+<trkpt lat="22.863051" lon="120.978182"><ele>425</ele></trkpt>
+<trkpt lat="22.863551" lon="120.977988"><ele>460</ele></trkpt>
+<trkpt lat="22.864184" lon="120.977857"><ele>487</ele></trkpt>
+<trkpt lat="22.864818" lon="120.978113"><ele>518</ele></trkpt>
+<trkpt lat="22.865362" lon="120.978585"><ele>566</ele></trkpt>
+<trkpt lat="22.865635" lon="120.979254"><ele>607</ele></trkpt>
+<trkpt lat="22.866069" lon="120.979735"><ele>646</ele></trkpt>
+<trkpt lat="22.866611" lon="120.980232"><ele>671</ele></trkpt>
+<trkpt lat="22.866970" lon="120.980872"><ele>718</ele></trkpt>
+<trkpt lat="22.867209" lon="120.981547"><ele>764</ele></trkpt>
+<trkpt lat="22.867490" lon="120.982253"><ele>816</ele></trkpt>
+<trkpt lat="22.867999" lon="120.982629"><ele>858</ele></trkpt>
+<trkpt lat="22.868475" lon="120.982700"><ele>885</ele></trkpt>
+<trkpt lat="22.868574" lon="120.983429"><ele>912</ele></trkpt>
+<trkpt lat="22.868954" lon="120.984073"><ele>917</ele></trkpt>
+<trkpt lat="22.869412" lon="120.984651"><ele>937</ele></trkpt>
+<trkpt lat="22.869634" lon="120.985392"><ele>943</ele></trkpt>
+<trkpt lat="22.870056" lon="120.986009"><ele>964</ele></trkpt>
+<trkpt lat="22.870432" lon="120.986582"><ele>991</ele></trkpt>
+<trkpt lat="22.870871" lon="120.987082"><ele>1024</ele></trkpt>
+<trkpt lat="22.870958" lon="120.987814"><ele>1061</ele></trkpt>
+<trkpt lat="22.870914" lon="120.988532"><ele>1097</ele></trkpt>
+<trkpt lat="22.871010" lon="120.989287"><ele>1141</ele></trkpt>
+<trkpt lat="22.871424" lon="120.989901"><ele>1175</ele></trkpt>
+<trkpt lat="22.872033" lon="120.990269"><ele>1201</ele></trkpt>
+<trkpt lat="22.872668" lon="120.990474"><ele>1210</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

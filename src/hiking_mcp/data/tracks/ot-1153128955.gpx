@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>根本古道;檜山道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1153128955"><text>OpenStreetMap way 1153128955</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.533200" lon="121.197600"><name>登山口（低端）</name></wpt>
+<trk><name>根本古道;檜山道路</name>
+<trkseg>
+<trkpt lat="24.537102" lon="121.191869"><ele>2097</ele></trkpt>
+<trkpt lat="24.536888" lon="121.192455"><ele>2068</ele></trkpt>
+<trkpt lat="24.536868" lon="121.193089"><ele>2066</ele></trkpt>
+<trkpt lat="24.536811" lon="121.193745"><ele>2080</ele></trkpt>
+<trkpt lat="24.536820" lon="121.194446"><ele>2075</ele></trkpt>
+<trkpt lat="24.536321" lon="121.194937"><ele>2149</ele></trkpt>
+<trkpt lat="24.535623" lon="121.194836"><ele>2115</ele></trkpt>
+<trkpt lat="24.534919" lon="121.194735"><ele>2039</ele></trkpt>
+<trkpt lat="24.534215" lon="121.194818"><ele>2046</ele></trkpt>
+<trkpt lat="24.533964" lon="121.195545"><ele>2046</ele></trkpt>
+<trkpt lat="24.533849" lon="121.196316"><ele>2045</ele></trkpt>
+<trkpt lat="24.533616" lon="121.197046"><ele>2044</ele></trkpt>
+<trkpt lat="24.533212" lon="121.197597"><ele>2048</ele></trkpt>
+<trkpt lat="24.533200" lon="121.197600"><ele>2048</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

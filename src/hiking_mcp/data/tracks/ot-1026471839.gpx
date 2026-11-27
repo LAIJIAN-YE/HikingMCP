@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>尋寶步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1026471839"><text>OpenStreetMap way 1026471839</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.010175" lon="121.534023"><name>登山口（低端）</name></wpt>
+<trk><name>尋寶步道</name>
+<trkseg>
+<trkpt lat="25.011881" lon="121.534623"><ele>22</ele></trkpt>
+<trkpt lat="25.011648" lon="121.535018"><ele>24</ele></trkpt>
+<trkpt lat="25.011275" lon="121.535532"><ele>18</ele></trkpt>
+<trkpt lat="25.010915" lon="121.534844"><ele>20</ele></trkpt>
+<trkpt lat="25.010555" lon="121.534157"><ele>21</ele></trkpt>
+<trkpt lat="25.010378" lon="121.533675"><ele>23</ele></trkpt>
+<trkpt lat="25.010975" lon="121.534118"><ele>25</ele></trkpt>
+<trkpt lat="25.011571" lon="121.534562"><ele>25</ele></trkpt>
+<trkpt lat="25.011507" lon="121.534699"><ele>25</ele></trkpt>
+<trkpt lat="25.010873" lon="121.534324"><ele>24</ele></trkpt>
+<trkpt lat="25.010239" lon="121.533948"><ele>20</ele></trkpt>
+<trkpt lat="25.010481" lon="121.534198"><ele>20</ele></trkpt>
+<trkpt lat="25.011094" lon="121.534447"><ele>24</ele></trkpt>
+<trkpt lat="25.011252" lon="121.535176"><ele>20</ele></trkpt>
+<trkpt lat="25.011150" lon="121.535392"><ele>18</ele></trkpt>
+<trkpt lat="25.010674" lon="121.534797"><ele>19</ele></trkpt>
+<trkpt lat="25.010176" lon="121.534246"><ele>15</ele></trkpt>
+<trkpt lat="25.010175" lon="121.534023"><ele>18</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

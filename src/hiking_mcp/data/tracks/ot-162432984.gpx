@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>飛鳳山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/162432984"><text>OpenStreetMap way 162432984</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.764419" lon="121.107926"><name>登山口（低端）</name></wpt>
+<trk><name>飛鳳山步道</name>
+<trkseg>
+<trkpt lat="24.763627" lon="121.116830"><ele>453</ele></trkpt>
+<trkpt lat="24.763980" lon="121.116156"><ele>447</ele></trkpt>
+<trkpt lat="24.764179" lon="121.115442"><ele>440</ele></trkpt>
+<trkpt lat="24.764525" lon="121.114748"><ele>423</ele></trkpt>
+<trkpt lat="24.764896" lon="121.114072"><ele>420</ele></trkpt>
+<trkpt lat="24.765320" lon="121.113472"><ele>416</ele></trkpt>
+<trkpt lat="24.765394" lon="121.112696"><ele>409</ele></trkpt>
+<trkpt lat="24.765762" lon="121.112016"><ele>412</ele></trkpt>
+<trkpt lat="24.765784" lon="121.111253"><ele>403</ele></trkpt>
+<trkpt lat="24.765845" lon="121.110808"><ele>382</ele></trkpt>
+<trkpt lat="24.766240" lon="121.110168"><ele>351</ele></trkpt>
+<trkpt lat="24.765734" lon="121.109981"><ele>341</ele></trkpt>
+<trkpt lat="24.765259" lon="121.109523"><ele>321</ele></trkpt>
+<trkpt lat="24.765080" lon="121.108763"><ele>290</ele></trkpt>
+<trkpt lat="24.764923" lon="121.107997"><ele>268</ele></trkpt>
+<trkpt lat="24.764482" lon="121.107971"><ele>259</ele></trkpt>
+<trkpt lat="24.764419" lon="121.107926"><ele>256</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

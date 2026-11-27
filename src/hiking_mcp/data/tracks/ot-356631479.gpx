@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>野薑花溪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/356631479"><text>OpenStreetMap way 356631479</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.547584" lon="120.681585"><name>登山口（低端）</name></wpt>
+<trk><name>野薑花溪步道</name>
+<trkseg>
+<trkpt lat="23.544819" lon="120.686207"><ele>1091</ele></trkpt>
+<trkpt lat="23.545498" lon="120.686153"><ele>1084</ele></trkpt>
+<trkpt lat="23.546016" lon="120.685663"><ele>1066</ele></trkpt>
+<trkpt lat="23.546624" lon="120.685502"><ele>1060</ele></trkpt>
+<trkpt lat="23.547109" lon="120.684927"><ele>1049</ele></trkpt>
+<trkpt lat="23.547219" lon="120.684276"><ele>1042</ele></trkpt>
+<trkpt lat="23.546845" lon="120.683635"><ele>1041</ele></trkpt>
+<trkpt lat="23.547081" lon="120.682910"><ele>1043</ele></trkpt>
+<trkpt lat="23.547384" lon="120.682199"><ele>1040</ele></trkpt>
+<trkpt lat="23.547688" lon="120.681487"><ele>1026</ele></trkpt>
+<trkpt lat="23.547924" lon="120.680780"><ele>1013</ele></trkpt>
+<trkpt lat="23.547623" lon="120.681493"><ele>1028</ele></trkpt>
+<trkpt lat="23.547841" lon="120.680962"><ele>1013</ele></trkpt>
+<trkpt lat="23.548122" lon="120.680241"><ele>1020</ele></trkpt>
+<trkpt lat="23.548226" lon="120.679484"><ele>1008</ele></trkpt>
+<trkpt lat="23.548501" lon="120.678760"><ele>999</ele></trkpt>
+<trkpt lat="23.548427" lon="120.677996"><ele>1010</ele></trkpt>
+<trkpt lat="23.548793" lon="120.677389"><ele>990</ele></trkpt>
+<trkpt lat="23.549126" lon="120.676753"><ele>987</ele></trkpt>
+<trkpt lat="23.549687" lon="120.676281"><ele>973</ele></trkpt>
+<trkpt lat="23.549951" lon="120.675598"><ele>966</ele></trkpt>
+<trkpt lat="23.550223" lon="120.674968"><ele>968</ele></trkpt>
+<trkpt lat="23.550081" lon="120.674212"><ele>961</ele></trkpt>
+<trkpt lat="23.550175" lon="120.673435"><ele>958</ele></trkpt>
+<trkpt lat="23.550155" lon="120.673281"><ele>953</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.547389" lon="120.682766"><ele>1046</ele></trkpt>
+<trkpt lat="23.547314" lon="120.682057"><ele>1042</ele></trkpt>
+<trkpt lat="23.547381" lon="120.682504"><ele>1043</ele></trkpt>
+<trkpt lat="23.547186" lon="120.683201"><ele>1043</ele></trkpt>
+<trkpt lat="23.546921" lon="120.683215"><ele>1042</ele></trkpt>
+<trkpt lat="23.547155" lon="120.682473"><ele>1044</ele></trkpt>
+<trkpt lat="23.547397" lon="120.681740"><ele>1039</ele></trkpt>
+<trkpt lat="23.547584" lon="120.681585"><ele>1031</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

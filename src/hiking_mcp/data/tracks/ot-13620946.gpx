@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>坪溪古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13620946"><text>OpenStreetMap relation 13620946</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.918795" lon="121.838540"><name>登山口（低端）</name></wpt>
+<trk><name>坪溪古道</name>
+<trkseg>
+<trkpt lat="24.910249" lon="121.837210"><ele>515</ele></trkpt>
+<trkpt lat="24.910868" lon="121.837594"><ele>510</ele></trkpt>
+<trkpt lat="24.911531" lon="121.837889"><ele>507</ele></trkpt>
+<trkpt lat="24.912157" lon="121.838210"><ele>502</ele></trkpt>
+<trkpt lat="24.912821" lon="121.838469"><ele>504</ele></trkpt>
+<trkpt lat="24.913499" lon="121.838735"><ele>504</ele></trkpt>
+<trkpt lat="24.914159" lon="121.839049"><ele>503</ele></trkpt>
+<trkpt lat="24.914798" lon="121.839408"><ele>501</ele></trkpt>
+<trkpt lat="24.915305" lon="121.839964"><ele>502</ele></trkpt>
+<trkpt lat="24.915984" lon="121.840143"><ele>497</ele></trkpt>
+<trkpt lat="24.916082" lon="121.839508"><ele>495</ele></trkpt>
+<trkpt lat="24.916452" lon="121.838980"><ele>499</ele></trkpt>
+<trkpt lat="24.917080" lon="121.838608"><ele>505</ele></trkpt>
+<trkpt lat="24.917485" lon="121.838258"><ele>492</ele></trkpt>
+<trkpt lat="24.918094" lon="121.838586"><ele>480</ele></trkpt>
+<trkpt lat="24.918775" lon="121.838552"><ele>480</ele></trkpt>
+<trkpt lat="24.918795" lon="121.838540"><ele>480</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

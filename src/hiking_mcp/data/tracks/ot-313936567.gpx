@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>飛雪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/313936567"><text>OpenStreetMap way 313936567</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.388343" lon="120.782044"><name>登山口（低端）</name></wpt>
+<trk><name>飛雪步道</name>
+<trkseg>
+<trkpt lat="24.391162" lon="120.781655"><ele>395</ele></trkpt>
+<trkpt lat="24.390786" lon="120.782196"><ele>413</ele></trkpt>
+<trkpt lat="24.390305" lon="120.782772"><ele>425</ele></trkpt>
+<trkpt lat="24.389911" lon="120.783365"><ele>443</ele></trkpt>
+<trkpt lat="24.389428" lon="120.782956"><ele>438</ele></trkpt>
+<trkpt lat="24.389066" lon="120.782530"><ele>422</ele></trkpt>
+<trkpt lat="24.388635" lon="120.782144"><ele>390</ele></trkpt>
+<trkpt lat="24.388343" lon="120.782044"><ele>381</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

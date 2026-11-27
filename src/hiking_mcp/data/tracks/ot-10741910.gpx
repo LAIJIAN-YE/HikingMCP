@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>鳥嘴山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10741910"><text>OpenStreetMap relation 10741910</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.470063" lon="120.976554"><name>登山口（低端）</name></wpt>
+<trk><name>鳥嘴山登山步道</name>
+<trkseg>
+<trkpt lat="24.470063" lon="120.976554"><ele>605</ele></trkpt>
+<trkpt lat="24.469642" lon="120.976047"><ele>613</ele></trkpt>
+<trkpt lat="24.469218" lon="120.975621"><ele>635</ele></trkpt>
+<trkpt lat="24.468824" lon="120.975683"><ele>660</ele></trkpt>
+<trkpt lat="24.468703" lon="120.974987"><ele>664</ele></trkpt>
+<trkpt lat="24.468220" lon="120.975131"><ele>689</ele></trkpt>
+<trkpt lat="24.467680" lon="120.975637"><ele>729</ele></trkpt>
+<trkpt lat="24.467375" lon="120.976286"><ele>770</ele></trkpt>
+<trkpt lat="24.467234" lon="120.977050"><ele>802</ele></trkpt>
+<trkpt lat="24.466926" lon="120.977758"><ele>841</ele></trkpt>
+<trkpt lat="24.466492" lon="120.978309"><ele>891</ele></trkpt>
+<trkpt lat="24.465919" lon="120.978727"><ele>934</ele></trkpt>
+<trkpt lat="24.465896" lon="120.979490"><ele>958</ele></trkpt>
+<trkpt lat="24.466263" lon="120.980127"><ele>959</ele></trkpt>
+<trkpt lat="24.466150" lon="120.980828"><ele>991</ele></trkpt>
+<trkpt lat="24.465747" lon="120.981445"><ele>1016</ele></trkpt>
+<trkpt lat="24.465437" lon="120.982131"><ele>1017</ele></trkpt>
+<trkpt lat="24.464768" lon="120.982130"><ele>1044</ele></trkpt>
+<trkpt lat="24.464073" lon="120.982154"><ele>1077</ele></trkpt>
+<trkpt lat="24.464184" lon="120.981658"><ele>1092</ele></trkpt>
+<trkpt lat="24.464134" lon="120.981316"><ele>1105</ele></trkpt>
+<trkpt lat="24.463485" lon="120.981620"><ele>1127</ele></trkpt>
+<trkpt lat="24.462859" lon="120.981998"><ele>1137</ele></trkpt>
+<trkpt lat="24.462173" lon="120.982102"><ele>1172</ele></trkpt>
+<trkpt lat="24.461928" lon="120.981481"><ele>1197</ele></trkpt>
+<trkpt lat="24.461238" lon="120.981627"><ele>1227</ele></trkpt>
+<trkpt lat="24.460733" lon="120.982168"><ele>1265</ele></trkpt>
+<trkpt lat="24.460035" lon="120.982198"><ele>1248</ele></trkpt>
+<trkpt lat="24.459488" lon="120.982605"><ele>1270</ele></trkpt>
+<trkpt lat="24.458926" lon="120.983050"><ele>1277</ele></trkpt>
+<trkpt lat="24.458374" lon="120.983553"><ele>1302</ele></trkpt>
+<trkpt lat="24.457876" lon="120.983910"><ele>1308</ele></trkpt>
+<trkpt lat="24.458013" lon="120.984670"><ele>1338</ele></trkpt>
+<trkpt lat="24.457779" lon="120.985133"><ele>1345</ele></trkpt>
+<trkpt lat="24.458395" lon="120.984740"><ele>1370</ele></trkpt>
+<trkpt lat="24.459071" lon="120.984504"><ele>1398</ele></trkpt>
+<trkpt lat="24.459752" lon="120.984567"><ele>1425</ele></trkpt>
+<trkpt lat="24.460105" lon="120.984602"><ele>1412</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

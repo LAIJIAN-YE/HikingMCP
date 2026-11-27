@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import json
+import re
 from functools import lru_cache
 from importlib.resources import files
 
@@ -101,6 +102,18 @@ def forest_trails() -> dict:
             t.update(times(km, up, down, out_and_back=True))
         else:
             t["ascent_source"] = "estimate"
+        # 多來源比對：官方軌跡、OSM 同名步道、海拔估計，列出上升的範圍
+        srcs = {}
+        if t["id"] in official:
+            o = official[t["id"]]
+            srcs["official"] = max(o["ascent_m"], o["descent_m"])
+        if t["id"] in osm_for:
+            o = osm_for[t["id"]]
+            srcs["osm"] = max(o["ascent_m"], o["descent_m"])
+        if t["est_ascent_m"] is not None:
+            srcs["estimate"] = t["est_ascent_m"]
+        t["ascent_sources"] = srcs
+        t["ascent_range_m"] = [min(srcs.values()), max(srcs.values())] if srcs else None
     data["levels"] = TRAIL_LEVELS
     data["tracks_source"] = official_meta.get("source", "")
     data["effort_scale"] = scale()
@@ -163,6 +176,35 @@ def hot_springs() -> dict:
     return data
 
 
+_FILE_OK = re.compile(r"(?:osm|small|hs|ot|ft|ap)-\d{1,12}(?:-\d)?\.gpx")
+
+
+def _ok_track(t: dict) -> bool:
+    try:
+        th = t["trailhead"]
+        return bool(_FILE_OK.fullmatch(str(t["file"]))) and all(
+            isinstance(v, (int, float)) for v in (t["distance_km"], t["ascent_m"], t["descent_m"], th["lat"], th["lon"]))
+    except (KeyError, TypeError):
+        return False
+
+
+@lru_cache(maxsize=1)
+def baiyue_approach() -> dict:
+    """百岳「登山口 → 山頂」完整路線（scripts/build_baiyue_approach.py 產生）。"""
+    try:
+        data = _load("baiyue_approach.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "peaks": {}}
+    data["peaks"] = {k: a for k, a in data["peaks"].items() if _ok_track(a)}
+    for a in data["peaks"].values():
+        th = a["trailhead"]
+        a["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
+        a["trailhead_map_url"] = f"{GMAPS}{th['lat']},{th['lon']}"
+        a.update(effort(a["distance_km"], a["ascent_m"]) or {})
+        a.update(times(a["distance_km"], a["ascent_m"], a["descent_m"], out_and_back=True))
+    return data
+
+
 @lru_cache(maxsize=1)
 def poi() -> dict:
     """登山口周邊：最後一間便利商店、下山順路美食（scripts/build_poi.py 產生）。"""
@@ -184,7 +226,8 @@ def osm_trails() -> dict:
     except FileNotFoundError:
         return {"source": "", "note": "", "trails": []}
     known = _county_points()
-    data["trails"] = [t for t in data["trails"] if not t.get("forest_id")]   # 林業署同名步道的軌跡已併到林業署那邊
+    # 林業署同名步道的軌跡已併到林業署那邊；檔名或數值不合格的項目一律略過（防建置資料被汙染）
+    data["trails"] = [t for t in data["trails"] if not t.get("forest_id") and _ok_track(t)]
     for t in data["trails"]:
         th = t["trailhead"]
         near = min(known, key=lambda k: (k[0] - th["lat"]) ** 2 + (k[1] - th["lon"]) ** 2) if known else None

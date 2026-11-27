@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>碇內防汛步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/68083805"><text>OpenStreetMap way 68083805</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.098994" lon="121.747034"><name>登山口（低端）</name></wpt>
+<trk><name>碇內防汛步道</name>
+<trkseg>
+<trkpt lat="25.098994" lon="121.747034"><ele>33</ele></trkpt>
+<trkpt lat="25.098831" lon="121.747762"><ele>33</ele></trkpt>
+<trkpt lat="25.098873" lon="121.748554"><ele>32</ele></trkpt>
+<trkpt lat="25.099013" lon="121.749333"><ele>29</ele></trkpt>
+<trkpt lat="25.099228" lon="121.750090"><ele>35</ele></trkpt>
+<trkpt lat="25.099425" lon="121.750854"><ele>31</ele></trkpt>
+<trkpt lat="25.099629" lon="121.751616"><ele>28</ele></trkpt>
+<trkpt lat="25.099862" lon="121.752368"><ele>31</ele></trkpt>
+<trkpt lat="25.100125" lon="121.753107"><ele>32</ele></trkpt>
+<trkpt lat="25.100411" lon="121.753835"><ele>38</ele></trkpt>
+<trkpt lat="25.100724" lon="121.754551"><ele>32</ele></trkpt>
+<trkpt lat="25.101009" lon="121.755280"><ele>33</ele></trkpt>
+<trkpt lat="25.101194" lon="121.756041"><ele>32</ele></trkpt>
+<trkpt lat="25.101085" lon="121.756820"><ele>39</ele></trkpt>
+<trkpt lat="25.100777" lon="121.757538"><ele>35</ele></trkpt>
+<trkpt lat="25.100471" lon="121.758256"><ele>36</ele></trkpt>
+<trkpt lat="25.100181" lon="121.758984"><ele>39</ele></trkpt>
+<trkpt lat="25.099939" lon="121.759729"><ele>36</ele></trkpt>
+<trkpt lat="25.099714" lon="121.760484"><ele>39</ele></trkpt>
+<trkpt lat="25.099476" lon="121.761233"><ele>45</ele></trkpt>
+<trkpt lat="25.099163" lon="121.761945"><ele>38</ele></trkpt>
+<trkpt lat="25.098861" lon="121.762333"><ele>38</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

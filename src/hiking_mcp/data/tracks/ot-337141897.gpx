@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>芬多精步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/337141897"><text>OpenStreetMap way 337141897</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.027966" lon="120.337135"><name>登山口（低端）</name></wpt>
+<trk><name>芬多精步道</name>
+<trkseg>
+<trkpt lat="23.027966" lon="120.337135"><ele>44</ele></trkpt>
+<trkpt lat="23.028613" lon="120.337112"><ele>50</ele></trkpt>
+<trkpt lat="23.028995" lon="120.336690"><ele>59</ele></trkpt>
+<trkpt lat="23.029366" lon="120.337341"><ele>56</ele></trkpt>
+<trkpt lat="23.029987" lon="120.337652"><ele>50</ele></trkpt>
+<trkpt lat="23.030702" lon="120.337575"><ele>50</ele></trkpt>
+<trkpt lat="23.031299" lon="120.337884"><ele>52</ele></trkpt>
+<trkpt lat="23.031259" lon="120.338558"><ele>55</ele></trkpt>
+<trkpt lat="23.031113" lon="120.339317"><ele>53</ele></trkpt>
+<trkpt lat="23.031128" lon="120.340061"><ele>49</ele></trkpt>
+<trkpt lat="23.031496" lon="120.340726"><ele>55</ele></trkpt>
+<trkpt lat="23.031952" lon="120.341327"><ele>59</ele></trkpt>
+<trkpt lat="23.032156" lon="120.342044"><ele>60</ele></trkpt>
+<trkpt lat="23.031493" lon="120.341926"><ele>60</ele></trkpt>
+<trkpt lat="23.030782" lon="120.341929"><ele>57</ele></trkpt>
+<trkpt lat="23.030157" lon="120.341601"><ele>61</ele></trkpt>
+<trkpt lat="23.030110" lon="120.341546"><ele>60</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

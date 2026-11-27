@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大湖尾古道支線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/1339492482"><text>OpenStreetMap way 1339492482</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.934605" lon="121.816441"><name>登山口（低端）</name></wpt>
+<trk><name>大湖尾古道支線</name>
+<trkseg>
+<trkpt lat="24.937871" lon="121.808532"><ele>507</ele></trkpt>
+<trkpt lat="24.937789" lon="121.809174"><ele>520</ele></trkpt>
+<trkpt lat="24.937510" lon="121.809633"><ele>530</ele></trkpt>
+<trkpt lat="24.937185" lon="121.810295"><ele>542</ele></trkpt>
+<trkpt lat="24.936740" lon="121.810726"><ele>550</ele></trkpt>
+<trkpt lat="24.936883" lon="121.811327"><ele>563</ele></trkpt>
+<trkpt lat="24.937057" lon="121.812028"><ele>573</ele></trkpt>
+<trkpt lat="24.936523" lon="121.811822"><ele>576</ele></trkpt>
+<trkpt lat="24.936140" lon="121.812289"><ele>594</ele></trkpt>
+<trkpt lat="24.935710" lon="121.812787"><ele>600</ele></trkpt>
+<trkpt lat="24.935864" lon="121.813560"><ele>587</ele></trkpt>
+<trkpt lat="24.936321" lon="121.814140"><ele>591</ele></trkpt>
+<trkpt lat="24.935953" lon="121.814475"><ele>566</ele></trkpt>
+<trkpt lat="24.935375" lon="121.814813"><ele>544</ele></trkpt>
+<trkpt lat="24.934868" lon="121.815337"><ele>523</ele></trkpt>
+<trkpt lat="24.934759" lon="121.816070"><ele>500</ele></trkpt>
+<trkpt lat="24.934605" lon="121.816441"><ele>483</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

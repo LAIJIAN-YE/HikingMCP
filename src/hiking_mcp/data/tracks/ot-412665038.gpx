@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>卓武山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/412665038"><text>OpenStreetMap way 412665038</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.305327" lon="120.707077"><name>登山口（低端）</name></wpt>
+<trk><name>卓武山步道</name>
+<trkseg>
+<trkpt lat="23.305283" lon="120.707345"><ele>1477</ele></trkpt>
+<trkpt lat="23.305906" lon="120.707734"><ele>1494</ele></trkpt>
+<trkpt lat="23.306429" lon="120.708260"><ele>1521</ele></trkpt>
+<trkpt lat="23.306878" lon="120.708866"><ele>1549</ele></trkpt>
+<trkpt lat="23.307455" lon="120.709223"><ele>1583</ele></trkpt>
+<trkpt lat="23.307681" lon="120.709230"><ele>1581</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.311006" lon="120.701090"><ele>1312</ele></trkpt>
+<trkpt lat="23.310794" lon="120.701831"><ele>1328</ele></trkpt>
+<trkpt lat="23.310603" lon="120.702568"><ele>1346</ele></trkpt>
+<trkpt lat="23.310330" lon="120.703283"><ele>1368</ele></trkpt>
+<trkpt lat="23.309925" lon="120.703929"><ele>1383</ele></trkpt>
+<trkpt lat="23.309660" lon="120.704607"><ele>1385</ele></trkpt>
+<trkpt lat="23.309260" lon="120.705245"><ele>1396</ele></trkpt>
+<trkpt lat="23.308877" lon="120.705890"><ele>1407</ele></trkpt>
+<trkpt lat="23.308717" lon="120.706599"><ele>1420</ele></trkpt>
+<trkpt lat="23.308152" lon="120.707036"><ele>1434</ele></trkpt>
+<trkpt lat="23.307448" lon="120.707195"><ele>1441</ele></trkpt>
+<trkpt lat="23.306735" lon="120.707283"><ele>1451</ele></trkpt>
+<trkpt lat="23.306097" lon="120.707039"><ele>1447</ele></trkpt>
+<trkpt lat="23.305394" lon="120.707015"><ele>1466</ele></trkpt>
+<trkpt lat="23.305327" lon="120.707077"><ele>1469</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
