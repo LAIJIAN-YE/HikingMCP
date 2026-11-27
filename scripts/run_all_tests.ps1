@@ -5,7 +5,7 @@
 .DESCRIPTION
   1. 離線測試：解析器、百岳、進度、缺額通知、快取、Playwright 網頁 UI（API 用假資料）
   2. hiking-watch --list
-  3. （-Live）網頁線上測試、MCP 端對端測試（16 個工具）、hiking-watch 實際檢查
+  3. （-Live）網頁線上測試、MCP 端對端測試（18 個工具）、hiking-watch 實際檢查
   4. （-Toast）送一則真的 Windows 測試通知
 
   所有測試都用暫存的進度檔、通知檔與快取，不會動到你自己的資料；
@@ -62,7 +62,7 @@ try {
         Invoke-Step '網頁線上測試（真實官網）' {
             & $py -m pytest -q -p no:cacheprovider -W ignore::pytest.PytestRemovedIn10Warning -k live tests\test_web_e2e.py
         }
-        Invoke-Step 'MCP 端對端測試（16 個工具，真實官網）' { & $py scripts\smoke_test.py }
+        Invoke-Step 'MCP 端對端測試（18 個工具，真實官網）' { & $py scripts\smoke_test.py }
         Invoke-Step 'hiking-watch 實際檢查（雪霸七卡山莊，連跑兩次確認不重複通知）' {
             $day = (Get-Date).AddDays(10).ToString('yyyy-MM-dd')
             & $py -c "from hiking_mcp.watch import WatchStore; WatchStore().add('雪霸', '七卡山莊', ['$day'], need=1)"

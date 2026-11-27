@@ -526,7 +526,7 @@
   Object.assign(STR.zh, {
     serverDown: "網頁伺服器沒有在執行，請重新啟動 hiking-web；啟動後這裡會自動恢復",
     ruleLabel: "申請時程", ruleSource: "規定原文",
-    trackLine: (t0) => `${t0.name}：${t0.distance_km} 公里、爬升約 ${t0.ascent_m} 公尺、下降約 ${t0.descent_m} 公尺（單程），最高 ${t0.max_ele_m} 公尺`,
+    trackLine: (t0) => `${t0.name}：${t0.distance_km} 公里，上升約 ${t0.ascent_m} 公尺、下降約 ${t0.descent_m} 公尺（依 OSM 路線方向，反向走則對調），最高 ${t0.max_ele_m} 公尺`,
     gpx: "下載 GPX", moreTracks: (n) => `另有 ${n} 條路線經過`, noTrack: "OpenStreetMap 上還沒有這條路線的軌跡",
     trackSource: "軌跡與山頂座標：© OpenStreetMap contributors（ODbL）；海拔：SRTM 30 公尺（OpenTopoData）。距離與爬升多為單程估算，誤差可能超過 10%，請搭配正式地圖使用。",
     byAbc: "難度等級", abcAll: "全部難度", abcTitle: (g) => `舊制難度 ${g} 級`,
@@ -552,7 +552,7 @@
   Object.assign(STR.en, {
     serverDown: "The web server isn't running. Restart hiking-web; this page recovers on its own once it's back",
     ruleLabel: "Booking window", ruleSource: "Official rules (Chinese)",
-    trackLine: (t0) => `${t0.name}: ${t0.distance_km} km, about ${t0.ascent_m} m up and ${t0.descent_m} m down (one way), high point ${t0.max_ele_m} m`,
+    trackLine: (t0) => `${t0.name}: ${t0.distance_km} km, about ${t0.ascent_m} m up and ${t0.descent_m} m down (in the OSM route's direction; swap them if you walk it the other way), high point ${t0.max_ele_m} m`,
     gpx: "Download GPX", moreTracks: (n) => `${n} more routes pass here`, noTrack: "No track for this route on OpenStreetMap yet",
     trackSource: "Tracks and summit coordinates: © OpenStreetMap contributors (ODbL). Elevation: SRTM 30 m (OpenTopoData). Distance and gain are mostly one-way estimates and can be off by more than 10%; use with a proper map.",
     byAbc: "Difficulty", abcAll: "All grades", abcTitle: (g) => `Legacy grade ${g}`,

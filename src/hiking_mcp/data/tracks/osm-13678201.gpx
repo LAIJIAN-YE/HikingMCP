@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>玉山東峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/13678201"><text>OpenStreetMap relation 13678201</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.469987" lon="120.957274"><ele>3952</ele><name>玉山</name></wpt>
+<wpt lat="23.470743" lon="120.965193"><ele>3869</ele><name>玉山東峰</name></wpt>
+<trk><name>玉山東峰步道</name>
+<trkseg>
+<trkpt lat="23.470726" lon="120.965188"><ele>3843</ele></trkpt>
+<trkpt lat="23.470571" lon="120.964797"><ele>3807</ele></trkpt>
+<trkpt lat="23.470506" lon="120.964427"><ele>3779</ele></trkpt>
+<trkpt lat="23.470704" lon="120.964040"><ele>3763</ele></trkpt>
+<trkpt lat="23.470750" lon="120.963631"><ele>3736</ele></trkpt>
+<trkpt lat="23.471030" lon="120.963293"><ele>3732</ele></trkpt>
+<trkpt lat="23.471080" lon="120.962832"><ele>3740</ele></trkpt>
+<trkpt lat="23.470939" lon="120.962398"><ele>3739</ele></trkpt>
+<trkpt lat="23.470838" lon="120.961976"><ele>3745</ele></trkpt>
+<trkpt lat="23.470795" lon="120.961540"><ele>3757</ele></trkpt>
+<trkpt lat="23.470579" lon="120.961148"><ele>3769</ele></trkpt>
+<trkpt lat="23.470321" lon="120.960750"><ele>3780</ele></trkpt>
+<trkpt lat="23.470236" lon="120.960275"><ele>3799</ele></trkpt>
+<trkpt lat="23.469994" lon="120.959869"><ele>3813</ele></trkpt>
+<trkpt lat="23.469714" lon="120.959518"><ele>3820</ele></trkpt>
+<trkpt lat="23.469590" lon="120.959050"><ele>3838</ele></trkpt>
+<trkpt lat="23.469373" lon="120.958627"><ele>3867</ele></trkpt>
+<trkpt lat="23.469052" lon="120.958414"><ele>3870</ele></trkpt>
+<trkpt lat="23.469262" lon="120.958121"><ele>3893</ele></trkpt>
+<trkpt lat="23.469554" lon="120.957916"><ele>3922</ele></trkpt>
+<trkpt lat="23.469823" lon="120.957531"><ele>3926</ele></trkpt>
+<trkpt lat="23.470002" lon="120.957271"><ele>3921</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

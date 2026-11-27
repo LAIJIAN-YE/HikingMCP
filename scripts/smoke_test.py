@@ -77,6 +77,14 @@ async def main() -> None:
         show("mark_baiyue_climbed 取消", await s.call_tool("mark_baiyue_climbed", {"peak": "雪山", "climbed": False}))
         show("錯誤處理：不是百岳", await s.call_tool("mark_baiyue_climbed", {"peak": "陽明山"}))
 
+        r = show("get_booking_dates 排雲", await s.call_tool(
+            "get_booking_dates", {"park": "玉山", "cabin": "排雲山莊", "date": "2027-01-15"}))
+        assert r["lottery"] == "2026-12-15" and r["opens"] == "2026-11-15", r
+        r = show("get_peak_track 雪山", await s.call_tool("get_peak_track", {"peak": "雪山"}))
+        assert r["tracks"] and r["tracks"][0]["gpx_path"].endswith(".gpx"), r
+        r = show("get_peak_track 不是百岳", await s.call_tool("get_peak_track", {"peak": "陽明山"}))
+        assert "error" in r, r
+
         # 缺額通知：新增 → 列出 → 檢查 → 刪除（run_all_tests.ps1 會把通知檔指到暫存位置）
         day = (dt.date.today() + dt.timedelta(days=10)).isoformat()
         r = show("add_vacancy_watch", await s.call_tool(

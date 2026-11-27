@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>玉山北峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18229953"><text>OpenStreetMap relation 18229953</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.469987" lon="120.957274"><ele>3952</ele><name>玉山</name></wpt>
+<wpt lat="23.487570" lon="120.959497"><ele>3858</ele><name>玉山北峰</name></wpt>
+<trk><name>玉山北峰步道</name>
+<trkseg>
+<trkpt lat="23.470430" lon="120.956053"><ele>3856</ele></trkpt>
+<trkpt lat="23.470798" lon="120.955930"><ele>3854</ele></trkpt>
+<trkpt lat="23.471239" lon="120.956002"><ele>3822</ele></trkpt>
+<trkpt lat="23.471651" lon="120.956175"><ele>3795</ele></trkpt>
+<trkpt lat="23.472099" lon="120.956175"><ele>3752</ele></trkpt>
+<trkpt lat="23.472542" lon="120.956118"><ele>3726</ele></trkpt>
+<trkpt lat="23.472979" lon="120.956151"><ele>3702</ele></trkpt>
+<trkpt lat="23.473423" lon="120.956163"><ele>3692</ele></trkpt>
+<trkpt lat="23.473857" lon="120.956269"><ele>3678</ele></trkpt>
+<trkpt lat="23.474238" lon="120.956437"><ele>3675</ele></trkpt>
+<trkpt lat="23.474584" lon="120.956697"><ele>3668</ele></trkpt>
+<trkpt lat="23.475007" lon="120.956804"><ele>3673</ele></trkpt>
+<trkpt lat="23.475444" lon="120.956910"><ele>3675</ele></trkpt>
+<trkpt lat="23.475885" lon="120.956977"><ele>3682</ele></trkpt>
+<trkpt lat="23.476264" lon="120.957232"><ele>3680</ele></trkpt>
+<trkpt lat="23.476592" lon="120.957559"><ele>3682</ele></trkpt>
+<trkpt lat="23.477029" lon="120.957659"><ele>3685</ele></trkpt>
+<trkpt lat="23.477304" lon="120.958012"><ele>3687</ele></trkpt>
+<trkpt lat="23.477645" lon="120.958326"><ele>3678</ele></trkpt>
+<trkpt lat="23.477938" lon="120.958680"><ele>3671</ele></trkpt>
+<trkpt lat="23.478327" lon="120.958922"><ele>3666</ele></trkpt>
+<trkpt lat="23.478772" lon="120.958879"><ele>3656</ele></trkpt>
+<trkpt lat="23.479183" lon="120.959074"><ele>3649</ele></trkpt>
+<trkpt lat="23.479623" lon="120.959037"><ele>3659</ele></trkpt>
+<trkpt lat="23.480055" lon="120.959001"><ele>3663</ele></trkpt>
+<trkpt lat="23.480493" lon="120.959063"><ele>3667</ele></trkpt>
+<trkpt lat="23.480923" lon="120.959161"><ele>3671</ele></trkpt>
+<trkpt lat="23.481342" lon="120.959331"><ele>3680</ele></trkpt>
+<trkpt lat="23.481779" lon="120.959410"><ele>3692</ele></trkpt>
+<trkpt lat="23.482221" lon="120.959438"><ele>3703</ele></trkpt>
+<trkpt lat="23.482594" lon="120.959692"><ele>3705</ele></trkpt>
+<trkpt lat="23.483035" lon="120.959677"><ele>3712</ele></trkpt>
+<trkpt lat="23.483470" lon="120.959789"><ele>3721</ele></trkpt>
+<trkpt lat="23.483889" lon="120.959677"><ele>3731</ele></trkpt>
+<trkpt lat="23.484336" lon="120.959628"><ele>3735</ele></trkpt>
+<trkpt lat="23.484706" lon="120.959376"><ele>3748</ele></trkpt>
+<trkpt lat="23.485136" lon="120.959385"><ele>3763</ele></trkpt>
+<trkpt lat="23.485559" lon="120.959279"><ele>3779</ele></trkpt>
+<trkpt lat="23.485990" lon="120.959193"><ele>3789</ele></trkpt>
+<trkpt lat="23.486437" lon="120.959170"><ele>3812</ele></trkpt>
+<trkpt lat="23.486814" lon="120.959252"><ele>3826</ele></trkpt>
+<trkpt lat="23.487222" lon="120.959242"><ele>3840</ele></trkpt>
+<trkpt lat="23.487506" lon="120.959478"><ele>3848</ele></trkpt>
+<trkpt lat="23.487944" lon="120.959397"><ele>3815</ele></trkpt>
+<trkpt lat="23.488368" lon="120.959481"><ele>3801</ele></trkpt>
+<trkpt lat="23.488791" lon="120.959396"><ele>3784</ele></trkpt>
+<trkpt lat="23.489188" lon="120.959178"><ele>3778</ele></trkpt>
+<trkpt lat="23.489624" lon="120.959230"><ele>3773</ele></trkpt>
+<trkpt lat="23.490063" lon="120.959150"><ele>3777</ele></trkpt>
+<trkpt lat="23.490509" lon="120.959102"><ele>3791</ele></trkpt>
+<trkpt lat="23.490955" lon="120.959064"><ele>3797</ele></trkpt>
+<trkpt lat="23.491108" lon="120.959021"><ele>3801</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

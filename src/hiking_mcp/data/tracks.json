@@ -1,0 +1,559 @@
+{
+ "source": "軌跡與山頂座標：© OpenStreetMap contributors（ODbL）；海拔：SRTM 30 m（OpenTopoData）",
+ "note": "距離與上升／下降依 OSM 路線關係計算，方向依 OSM 繪製方向（反向走則上升與下降對調），多為單程；海拔為 30 m 網格估算值，實際可能有 ±10% 以上差異。",
+ "built_at": "2026-11-27",
+ "tracks": {
+  "osm-7417552": {
+   "name": "武陵四秀",
+   "osm_id": 7417552,
+   "file": "osm-7417552.gpx",
+   "distance_km": 15.3,
+   "ascent_m": 1986,
+   "descent_m": 1650,
+   "max_ele_m": 3486,
+   "min_ele_m": 1959,
+   "segments": 4,
+   "peaks": [
+    "品田山",
+    "喀拉業山",
+    "桃山",
+    "池有山"
+   ]
+  },
+  "osm-7417736": {
+   "name": "雪東線",
+   "osm_id": 7417736,
+   "file": "osm-7417736.gpx",
+   "distance_km": 10.1,
+   "ascent_m": 1782,
+   "descent_m": 78,
+   "max_ele_m": 3866,
+   "min_ele_m": 2158,
+   "segments": 1,
+   "peaks": [
+    "雪山",
+    "雪山東峰"
+   ]
+  },
+  "osm-7424616": {
+   "name": "羊頭山步道",
+   "osm_id": 7424616,
+   "file": "osm-7424616.gpx",
+   "distance_km": 3.5,
+   "ascent_m": 90,
+   "descent_m": 1055,
+   "max_ele_m": 3029,
+   "min_ele_m": 2022,
+   "segments": 1,
+   "peaks": [
+    "羊頭山"
+   ]
+  },
+  "osm-7424624": {
+   "name": "畢祿山步道",
+   "osm_id": 7424624,
+   "file": "osm-7424624.gpx",
+   "distance_km": 10.2,
+   "ascent_m": 1234,
+   "descent_m": 428,
+   "max_ele_m": 3356,
+   "min_ele_m": 2574,
+   "segments": 2,
+   "peaks": [
+    "畢祿山"
+   ]
+  },
+  "osm-7424724": {
+   "name": "畢祿羊頭縱走",
+   "osm_id": 7424724,
+   "file": "osm-7424724.gpx",
+   "distance_km": 4.5,
+   "ascent_m": 514,
+   "descent_m": 137,
+   "max_ele_m": 3356,
+   "min_ele_m": 2935,
+   "segments": 1,
+   "peaks": [
+    "畢祿山",
+    "羊頭山"
+   ]
+  },
+  "osm-8247581": {
+   "name": "大霸線",
+   "osm_id": 8247581,
+   "file": "osm-8247581.gpx",
+   "distance_km": 31.8,
+   "ascent_m": 2338,
+   "descent_m": 996,
+   "max_ele_m": 3376,
+   "min_ele_m": 1813,
+   "segments": 4,
+   "peaks": [
+    "伊澤山",
+    "加利山",
+    "大霸尖山",
+    "小霸尖山"
+   ]
+  },
+  "osm-9296111": {
+   "name": "奇萊南華",
+   "osm_id": 9296111,
+   "file": "osm-9296111.gpx",
+   "distance_km": 21.0,
+   "ascent_m": 1721,
+   "descent_m": 389,
+   "max_ele_m": 3349,
+   "min_ele_m": 2000,
+   "segments": 3,
+   "peaks": [
+    "南華山",
+    "奇萊南峰"
+   ]
+  },
+  "osm-9299801": {
+   "name": "嘉明湖國家步道",
+   "osm_id": 9299801,
+   "file": "osm-9299801.gpx",
+   "distance_km": 14.2,
+   "ascent_m": 1576,
+   "descent_m": 506,
+   "max_ele_m": 3577,
+   "min_ele_m": 2319,
+   "segments": 3,
+   "peaks": [
+    "三叉山",
+    "向陽山"
+   ]
+  },
+  "osm-10742618": {
+   "name": "白姑大山山徑",
+   "osm_id": 10742618,
+   "file": "osm-10742618.gpx",
+   "distance_km": 8.0,
+   "ascent_m": 297,
+   "descent_m": 1628,
+   "max_ele_m": 3323,
+   "min_ele_m": 1987,
+   "segments": 1,
+   "peaks": [
+    "白姑大山"
+   ]
+  },
+  "osm-11909937": {
+   "name": "郡大山登山步道",
+   "osm_id": 11909937,
+   "file": "osm-11909937.gpx",
+   "distance_km": 3.7,
+   "ascent_m": 437,
+   "descent_m": 82,
+   "max_ele_m": 3273,
+   "min_ele_m": 2869,
+   "segments": 1,
+   "peaks": [
+    "郡大山"
+   ]
+  },
+  "osm-12340706": {
+   "name": "北大武登山步道",
+   "osm_id": 12340706,
+   "file": "osm-12340706.gpx",
+   "distance_km": 11.4,
+   "ascent_m": 1293,
+   "descent_m": 833,
+   "max_ele_m": 3057,
+   "min_ele_m": 1185,
+   "segments": 3,
+   "peaks": [
+    "北大武山"
+   ]
+  },
+  "osm-12508512": {
+   "name": "雪劍線",
+   "osm_id": 12508512,
+   "file": "osm-12508512.gpx",
+   "distance_km": 23.8,
+   "ascent_m": 3346,
+   "descent_m": 1094,
+   "max_ele_m": 3800,
+   "min_ele_m": 1575,
+   "segments": 2,
+   "peaks": [
+    "佳陽山",
+    "劍山",
+    "大劍山",
+    "雪山"
+   ]
+  },
+  "osm-12508513": {
+   "name": "雪山主峰翠池步道",
+   "osm_id": 12508513,
+   "file": "osm-12508513.gpx",
+   "distance_km": 1.7,
+   "ascent_m": 35,
+   "descent_m": 276,
+   "max_ele_m": 3797,
+   "min_ele_m": 3521,
+   "segments": 1,
+   "peaks": [
+    "雪山"
+   ]
+  },
+  "osm-13578865": {
+   "name": "南三段橫斷",
+   "osm_id": 13578865,
+   "file": "osm-13578865.gpx",
+   "distance_km": 14.7,
+   "ascent_m": 1622,
+   "descent_m": 723,
+   "max_ele_m": 3310,
+   "min_ele_m": 2339,
+   "segments": 1,
+   "peaks": [
+    "丹大山"
+   ]
+  },
+  "osm-13678201": {
+   "name": "玉山東峰步道",
+   "osm_id": 13678201,
+   "file": "osm-13678201.gpx",
+   "distance_km": 1.0,
+   "ascent_m": 187,
+   "descent_m": 89,
+   "max_ele_m": 3926,
+   "min_ele_m": 3732,
+   "segments": 1,
+   "peaks": [
+    "玉山",
+    "玉山東峰"
+   ]
+  },
+  "osm-13678202": {
+   "name": "玉山步道",
+   "osm_id": 13678202,
+   "file": "osm-13678202.gpx",
+   "distance_km": 10.1,
+   "ascent_m": 616,
+   "descent_m": 890,
+   "max_ele_m": 3923,
+   "min_ele_m": 2603,
+   "segments": 2,
+   "peaks": [
+    "玉山"
+   ]
+  },
+  "osm-13678205": {
+   "name": "玉山前峰步道",
+   "osm_id": 13678205,
+   "file": "osm-13678205.gpx",
+   "distance_km": 0.6,
+   "ascent_m": 0,
+   "descent_m": 349,
+   "max_ele_m": 3221,
+   "min_ele_m": 2862,
+   "segments": 1,
+   "peaks": [
+    "玉山前峰"
+   ]
+  },
+  "osm-13678206": {
+   "name": "玉山西峰步道",
+   "osm_id": 13678206,
+   "file": "osm-13678206.gpx",
+   "distance_km": 2.2,
+   "ascent_m": 156,
+   "descent_m": 81,
+   "max_ele_m": 3515,
+   "min_ele_m": 3400,
+   "segments": 1,
+   "peaks": [
+    "玉山西峰"
+   ]
+  },
+  "osm-13942433": {
+   "name": "聖稜線",
+   "osm_id": 13942433,
+   "file": "osm-13942433.gpx",
+   "distance_km": 11.2,
+   "ascent_m": 1207,
+   "descent_m": 700,
+   "max_ele_m": 3870,
+   "min_ele_m": 3106,
+   "segments": 1,
+   "peaks": [
+    "大霸尖山",
+    "雪山",
+    "雪山北峰"
+   ]
+  },
+  "osm-14522297": {
+   "name": "能高安東軍縱走",
+   "osm_id": 14522297,
+   "file": "osm-14522297.gpx",
+   "distance_km": 36.6,
+   "ascent_m": 2407,
+   "descent_m": 3830,
+   "max_ele_m": 3334,
+   "min_ele_m": 1317,
+   "segments": 3,
+   "peaks": [
+    "光頭山",
+    "安東軍山",
+    "白石山",
+    "能高山",
+    "能高山南峰"
+   ]
+  },
+  "osm-14698657": {
+   "name": "合歡山東峰步道",
+   "osm_id": 14698657,
+   "file": "osm-14698657.gpx",
+   "distance_km": 0.9,
+   "ascent_m": 282,
+   "descent_m": 0,
+   "max_ele_m": 3412,
+   "min_ele_m": 3126,
+   "segments": 1,
+   "peaks": [
+    "合歡山東峰"
+   ]
+  },
+  "osm-14698658": {
+   "name": "石門山步道",
+   "osm_id": 14698658,
+   "file": "osm-14698658.gpx",
+   "distance_km": 1.0,
+   "ascent_m": 79,
+   "descent_m": 30,
+   "max_ele_m": 3227,
+   "min_ele_m": 3140,
+   "segments": 1,
+   "peaks": [
+    "石門山"
+   ]
+  },
+  "osm-14698659": {
+   "name": "石門北峰步道",
+   "osm_id": 14698659,
+   "file": "osm-14698659.gpx",
+   "distance_km": 0.9,
+   "ascent_m": 80,
+   "descent_m": 0,
+   "max_ele_m": 3276,
+   "min_ele_m": 3187,
+   "segments": 1,
+   "peaks": [
+    "石門山"
+   ]
+  },
+  "osm-14698660": {
+   "name": "北合歡山步道",
+   "osm_id": 14698660,
+   "file": "osm-14698660.gpx",
+   "distance_km": 2.2,
+   "ascent_m": 459,
+   "descent_m": 0,
+   "max_ele_m": 3409,
+   "min_ele_m": 2946,
+   "segments": 1,
+   "peaks": [
+    "北合歡山"
+   ]
+  },
+  "osm-14698661": {
+   "name": "西合歡山步道",
+   "osm_id": 14698661,
+   "file": "osm-14698661.gpx",
+   "distance_km": 4.5,
+   "ascent_m": 177,
+   "descent_m": 458,
+   "max_ele_m": 3416,
+   "min_ele_m": 3086,
+   "segments": 1,
+   "peaks": [
+    "北合歡山",
+    "西合歡山"
+   ]
+  },
+  "osm-18229953": {
+   "name": "玉山北峰步道",
+   "osm_id": 18229953,
+   "file": "osm-18229953.gpx",
+   "distance_km": 2.5,
+   "ascent_m": 210,
+   "descent_m": 269,
+   "max_ele_m": 3856,
+   "min_ele_m": 3649,
+   "segments": 1,
+   "peaks": [
+    "玉山",
+    "玉山北峰"
+   ]
+  },
+  "osm-18229965": {
+   "name": "八通關上玉山",
+   "osm_id": 18229965,
+   "file": "osm-18229965.gpx",
+   "distance_km": 5.9,
+   "ascent_m": 1102,
+   "descent_m": 185,
+   "max_ele_m": 3721,
+   "min_ele_m": 2799,
+   "segments": 1,
+   "peaks": [
+    "玉山"
+   ]
+  },
+  "osm-18232290": {
+   "name": "奇萊主北",
+   "osm_id": 18232290,
+   "file": "osm-18232290.gpx",
+   "distance_km": 11.0,
+   "ascent_m": 1242,
+   "descent_m": 593,
+   "max_ele_m": 3574,
+   "min_ele_m": 2716,
+   "segments": 2,
+   "peaks": [
+    "奇萊主山",
+    "奇萊北峰"
+   ]
+  },
+  "osm-18232299": {
+   "name": "奇萊東稜",
+   "osm_id": 18232299,
+   "file": "osm-18232299.gpx",
+   "distance_km": 40.2,
+   "ascent_m": 2347,
+   "descent_m": 4887,
+   "max_ele_m": 3581,
+   "min_ele_m": 390,
+   "segments": 3,
+   "peaks": [
+    "太魯閣大山",
+    "奇萊北峰",
+    "帕托魯山",
+    "磐石山",
+    "立霧主山"
+   ]
+  },
+  "osm-18232307": {
+   "name": "志佳陽線",
+   "osm_id": 18232307,
+   "file": "osm-18232307.gpx",
+   "distance_km": 11.4,
+   "ascent_m": 2466,
+   "descent_m": 175,
+   "max_ele_m": 3865,
+   "min_ele_m": 1571,
+   "segments": 1,
+   "peaks": [
+    "志佳陽大山",
+    "雪山"
+   ]
+  },
+  "osm-18232409": {
+   "name": "玉山後四峰",
+   "osm_id": 18232409,
+   "file": "osm-18232409.gpx",
+   "distance_km": 13.4,
+   "ascent_m": 930,
+   "descent_m": 1155,
+   "max_ele_m": 3827,
+   "min_ele_m": 2965,
+   "segments": 4,
+   "peaks": [
+    "南玉山",
+    "東小南山",
+    "玉山南峰",
+    "鹿山"
+   ]
+  },
+  "osm-18300500": {
+   "name": "馬博橫斷",
+   "osm_id": 18300500,
+   "file": "osm-18300500.gpx",
+   "distance_km": 48.3,
+   "ascent_m": 3107,
+   "descent_m": 5357,
+   "max_ele_m": 3821,
+   "min_ele_m": 1245,
+   "segments": 4,
+   "peaks": [
+    "喀西帕南山",
+    "秀姑巒山",
+    "馬利加南山",
+    "馬博拉斯山",
+    "馬西山",
+    "駒盆山"
+   ]
+  },
+  "osm-18300514": {
+   "name": "丹大東郡橫斷",
+   "osm_id": 18300514,
+   "file": "osm-18300514.gpx",
+   "distance_km": 65.9,
+   "ascent_m": 5636,
+   "descent_m": 7090,
+   "max_ele_m": 3601,
+   "min_ele_m": 1384,
+   "segments": 5,
+   "peaks": [
+    "丹大山",
+    "內嶺爾山",
+    "東巒大山",
+    "東郡大山",
+    "義西請馬至山"
+   ]
+  },
+  "osm-19930450": {
+   "name": "干卓萬群峰",
+   "osm_id": 19930450,
+   "file": "osm-19930450.gpx",
+   "distance_km": 28.8,
+   "ascent_m": 2907,
+   "descent_m": 2318,
+   "max_ele_m": 3347,
+   "min_ele_m": 1504,
+   "segments": 2,
+   "peaks": [
+    "卓社大山",
+    "干卓萬山",
+    "牧山",
+    "萬東山西峰"
+   ]
+  },
+  "osm-19936719": {
+   "name": "雪山西稜",
+   "osm_id": 19936719,
+   "file": "osm-19936719.gpx",
+   "distance_km": 51.7,
+   "ascent_m": 3386,
+   "descent_m": 3428,
+   "max_ele_m": 3530,
+   "min_ele_m": 2381,
+   "segments": 3,
+   "peaks": [
+    "中雪山",
+    "大雪山",
+    "火石山",
+    "頭鷹山"
+   ]
+  },
+  "osm-21799516": {
+   "name": "新康橫斷",
+   "osm_id": 21799516,
+   "file": "osm-21799516.gpx",
+   "distance_km": 27.7,
+   "ascent_m": 1431,
+   "descent_m": 3013,
+   "max_ele_m": 3424,
+   "min_ele_m": 1799,
+   "segments": 3,
+   "peaks": [
+    "三叉山",
+    "布拉克桑山",
+    "新康山"
+   ]
+  }
+ }
+}

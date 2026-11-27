@@ -41,8 +41,10 @@ def test_resample_spacing():
 def test_climb_ignores_noise_and_counts_real_gain():
     flat_noise = [3000, 3002, 2999, 3001, 3000, 3003, 3000]
     assert bt.climb(flat_noise) == (0.0, 0.0)
-    up, down = bt.climb([2000, 2100, 2200, 2300, 2200, 2100])
-    assert 250 <= up <= 300 and 150 <= down <= 200
+    # 接近真實取樣：每點高差 10 m，上升 1000 m 再下降 500 m；三點平滑只會在頂點少算幾公尺
+    profile = [2000 + 10 * i for i in range(101)] + [3000 - 10 * i for i in range(1, 51)]
+    up, down = bt.climb(profile)
+    assert abs(up - 1000) <= 30 and abs(down - 500) <= 15
     assert bt.climb([None, 3000, None]) == (0.0, 0.0)
 
 

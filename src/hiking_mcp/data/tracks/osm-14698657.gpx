@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>合歡山東峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14698657"><text>OpenStreetMap relation 14698657</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.135666" lon="121.281113"><ele>3419</ele><name>合歡山東峰</name></wpt>
+<trk><name>合歡山東峰步道</name>
+<trkseg>
+<trkpt lat="24.140518" lon="121.286153"><ele>3126</ele></trkpt>
+<trkpt lat="24.140105" lon="121.286319"><ele>3130</ele></trkpt>
+<trkpt lat="24.139663" lon="121.286340"><ele>3138</ele></trkpt>
+<trkpt lat="24.139418" lon="121.286026"><ele>3153</ele></trkpt>
+<trkpt lat="24.139218" lon="121.285675"><ele>3169</ele></trkpt>
+<trkpt lat="24.138904" lon="121.285374"><ele>3184</ele></trkpt>
+<trkpt lat="24.138543" lon="121.285095"><ele>3202</ele></trkpt>
+<trkpt lat="24.138197" lon="121.284788"><ele>3227</ele></trkpt>
+<trkpt lat="24.138068" lon="121.284372"><ele>3244</ele></trkpt>
+<trkpt lat="24.138025" lon="121.283935"><ele>3263</ele></trkpt>
+<trkpt lat="24.137849" lon="121.283614"><ele>3285</ele></trkpt>
+<trkpt lat="24.137799" lon="121.283147"><ele>3307</ele></trkpt>
+<trkpt lat="24.137507" lon="121.282777"><ele>3323</ele></trkpt>
+<trkpt lat="24.137138" lon="121.282540"><ele>3341</ele></trkpt>
+<trkpt lat="24.136760" lon="121.282332"><ele>3360</ele></trkpt>
+<trkpt lat="24.136667" lon="121.281875"><ele>3377</ele></trkpt>
+<trkpt lat="24.136397" lon="121.281594"><ele>3393</ele></trkpt>
+<trkpt lat="24.136050" lon="121.281306"><ele>3407</ele></trkpt>
+<trkpt lat="24.135886" lon="121.281246"><ele>3412</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -249,7 +249,7 @@ def main() -> None:
     print("4/4 存檔")
     meta = {
         "source": "軌跡與山頂座標：© OpenStreetMap contributors（ODbL）；海拔：SRTM 30 m（OpenTopoData）",
-        "note": "距離與爬升依 OSM 路線關係計算，多為單程（登山口→終點）；海拔為 30 m 網格估算值，實際可能有 ±10% 以上差異。",
+        "note": "距離與上升／下降依 OSM 路線關係計算，方向依 OSM 繪製方向（反向走則上升與下降對調），多為單程；海拔為 30 m 網格估算值，實際可能有 ±10% 以上差異。",
         "built_at": time.strftime("%Y-%m-%d"),
         "tracks": out_tracks,
     }

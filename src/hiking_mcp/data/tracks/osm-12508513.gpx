@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>雪山主峰翠池步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12508513"><text>OpenStreetMap relation 12508513</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.383404" lon="121.231797"><ele>3886</ele><name>雪山</name></wpt>
+<trk><name>雪山主峰翠池步道</name>
+<trkseg>
+<trkpt lat="24.385955" lon="121.231544"><ele>3797</ele></trkpt>
+<trkpt lat="24.385744" lon="121.231120"><ele>3795</ele></trkpt>
+<trkpt lat="24.385978" lon="121.230810"><ele>3795</ele></trkpt>
+<trkpt lat="24.385647" lon="121.230495"><ele>3752</ele></trkpt>
+<trkpt lat="24.385376" lon="121.230104"><ele>3719</ele></trkpt>
+<trkpt lat="24.385128" lon="121.229701"><ele>3689</ele></trkpt>
+<trkpt lat="24.384841" lon="121.229322"><ele>3676</ele></trkpt>
+<trkpt lat="24.384681" lon="121.228864"><ele>3654</ele></trkpt>
+<trkpt lat="24.384460" lon="121.228444"><ele>3647</ele></trkpt>
+<trkpt lat="24.384519" lon="121.228018"><ele>3637</ele></trkpt>
+<trkpt lat="24.384691" lon="121.227625"><ele>3615</ele></trkpt>
+<trkpt lat="24.384587" lon="121.227150"><ele>3602</ele></trkpt>
+<trkpt lat="24.384598" lon="121.226665"><ele>3592</ele></trkpt>
+<trkpt lat="24.384496" lon="121.226188"><ele>3583</ele></trkpt>
+<trkpt lat="24.384360" lon="121.225739"><ele>3585</ele></trkpt>
+<trkpt lat="24.384307" lon="121.225253"><ele>3578</ele></trkpt>
+<trkpt lat="24.384145" lon="121.224817"><ele>3574</ele></trkpt>
+<trkpt lat="24.383879" lon="121.224432"><ele>3582</ele></trkpt>
+<trkpt lat="24.383922" lon="121.223965"><ele>3580</ele></trkpt>
+<trkpt lat="24.384235" lon="121.223619"><ele>3568</ele></trkpt>
+<trkpt lat="24.384676" lon="121.223534"><ele>3555</ele></trkpt>
+<trkpt lat="24.384857" lon="121.223288"><ele>3548</ele></trkpt>
+<trkpt lat="24.385037" lon="121.223018"><ele>3536</ele></trkpt>
+<trkpt lat="24.385258" lon="121.222622"><ele>3524</ele></trkpt>
+<trkpt lat="24.385431" lon="121.222708"><ele>3521</ele></trkpt>
+<trkpt lat="24.385424" lon="121.222290"><ele>3523</ele></trkpt>
+<trkpt lat="24.385032" lon="121.222079"><ele>3532</ele></trkpt>
+<trkpt lat="24.384738" lon="121.221729"><ele>3548</ele></trkpt>
+<trkpt lat="24.384298" lon="121.221628"><ele>3558</ele></trkpt>
+<trkpt lat="24.383850" lon="121.221586"><ele>3564</ele></trkpt>
+<trkpt lat="24.383413" lon="121.221483"><ele>3563</ele></trkpt>
+<trkpt lat="24.383050" lon="121.221227"><ele>3560</ele></trkpt>
+<trkpt lat="24.382628" lon="121.221105"><ele>3559</ele></trkpt>
+<trkpt lat="24.382192" lon="121.221021"><ele>3556</ele></trkpt>
+<trkpt lat="24.381913" lon="121.220908"><ele>3548</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

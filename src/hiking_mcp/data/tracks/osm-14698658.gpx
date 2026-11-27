@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>石門山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14698658"><text>OpenStreetMap relation 14698658</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.152422" lon="121.284546"><ele>3235.9</ele><name>石門山</name></wpt>
+<trk><name>石門山步道</name>
+<trkseg>
+<trkpt lat="24.145973" lon="121.284295"><ele>3140</ele></trkpt>
+<trkpt lat="24.146406" lon="121.284201"><ele>3144</ele></trkpt>
+<trkpt lat="24.146829" lon="121.284165"><ele>3147</ele></trkpt>
+<trkpt lat="24.147260" lon="121.284079"><ele>3157</ele></trkpt>
+<trkpt lat="24.147697" lon="121.283985"><ele>3167</ele></trkpt>
+<trkpt lat="24.148111" lon="121.284157"><ele>3169</ele></trkpt>
+<trkpt lat="24.148554" lon="121.284182"><ele>3172</ele></trkpt>
+<trkpt lat="24.149000" lon="121.284225"><ele>3176</ele></trkpt>
+<trkpt lat="24.149445" lon="121.284230"><ele>3180</ele></trkpt>
+<trkpt lat="24.149858" lon="121.284339"><ele>3183</ele></trkpt>
+<trkpt lat="24.150253" lon="121.284496"><ele>3187</ele></trkpt>
+<trkpt lat="24.150695" lon="121.284584"><ele>3197</ele></trkpt>
+<trkpt lat="24.151113" lon="121.284442"><ele>3204</ele></trkpt>
+<trkpt lat="24.151555" lon="121.284362"><ele>3209</ele></trkpt>
+<trkpt lat="24.151964" lon="121.284422"><ele>3227</ele></trkpt>
+<trkpt lat="24.152368" lon="121.284591"><ele>3227</ele></trkpt>
+<trkpt lat="24.152734" lon="121.284362"><ele>3220</ele></trkpt>
+<trkpt lat="24.153052" lon="121.284028"><ele>3206</ele></trkpt>
+<trkpt lat="24.153366" lon="121.283712"><ele>3197</ele></trkpt>
+<trkpt lat="24.153571" lon="121.283489"><ele>3192</ele></trkpt>
+<trkpt lat="24.153126" lon="121.283536"><ele>3192</ele></trkpt>
+<trkpt lat="24.153083" lon="121.283503"><ele>3190</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
