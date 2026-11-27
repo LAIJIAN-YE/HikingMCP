@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #40 聚興山：第三步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2457648791"><text>OpenStreetMap relation 2457648791</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.220222" lon="120.742710"><ele>500</ele><name>聚興山</name></wpt>
+<wpt lat="24.213846" lon="120.744080"><name>登山口（豐興路二段龍興巷）</name></wpt>
+<trk><name>小百岳 #40 聚興山：第三步道</name>
+<trkseg>
+<trkpt lat="24.213846" lon="120.744080"><ele>338</ele></trkpt>
+<trkpt lat="24.213942" lon="120.743645"><ele>332</ele></trkpt>
+<trkpt lat="24.214245" lon="120.743649"><ele>342</ele></trkpt>
+<trkpt lat="24.214386" lon="120.743565"><ele>345</ele></trkpt>
+<trkpt lat="24.214662" lon="120.743620"><ele>359</ele></trkpt>
+<trkpt lat="24.214661" lon="120.743999"><ele>360</ele></trkpt>
+<trkpt lat="24.215018" lon="120.744123"><ele>372</ele></trkpt>
+<trkpt lat="24.215406" lon="120.743932"><ele>387</ele></trkpt>
+<trkpt lat="24.215692" lon="120.743667"><ele>401</ele></trkpt>
+<trkpt lat="24.216067" lon="120.743894"><ele>413</ele></trkpt>
+<trkpt lat="24.216116" lon="120.743717"><ele>416</ele></trkpt>
+<trkpt lat="24.216529" lon="120.743523"><ele>437</ele></trkpt>
+<trkpt lat="24.216908" lon="120.743383"><ele>450</ele></trkpt>
+<trkpt lat="24.217318" lon="120.743286"><ele>460</ele></trkpt>
+<trkpt lat="24.217748" lon="120.743167"><ele>466</ele></trkpt>
+<trkpt lat="24.218164" lon="120.743071"><ele>468</ele></trkpt>
+<trkpt lat="24.218575" lon="120.743115"><ele>467</ele></trkpt>
+<trkpt lat="24.218965" lon="120.742908"><ele>471</ele></trkpt>
+<trkpt lat="24.219261" lon="120.742564"><ele>472</ele></trkpt>
+<trkpt lat="24.219648" lon="120.742757"><ele>482</ele></trkpt>
+<trkpt lat="24.220073" lon="120.742707"><ele>488</ele></trkpt>
+<trkpt lat="24.220222" lon="120.742710"><ele>489</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

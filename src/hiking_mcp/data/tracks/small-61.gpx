@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #61 大湖尖山（最近車道 → 山頂）</name>
+<name>小百岳 #61 大湖尖山：大湖尖山步道</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/2465722604"><text>OpenStreetMap relation 2465722604</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="23.487340" lon="120.637583"><ele>1316</ele><name>大湖尖山</name></wpt>
-<wpt lat="23.482003" lon="120.625869"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #61 大湖尖山（最近車道 → 山頂）</name>
+<wpt lat="23.482003" lon="120.625869"><name>登山口（大華公路）</name></wpt>
+<trk><name>小百岳 #61 大湖尖山：大湖尖山步道</name>
 <trkseg>
 <trkpt lat="23.482003" lon="120.625869"><ele>792</ele></trkpt>
 <trkpt lat="23.481691" lon="120.626222"><ele>797</ele></trkpt>

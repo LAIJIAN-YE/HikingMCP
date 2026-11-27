@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #70 刣牛湖山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5582288235"><text>OpenStreetMap relation 5582288235</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.048471" lon="120.523085"><ele>798</ele><name>刣牛湖山</name></wpt>
+<wpt lat="23.035201" lon="120.510758"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #70 刣牛湖山：路線 2</name>
+<trkseg>
+<trkpt lat="23.035201" lon="120.510758"><ele>670</ele></trkpt>
+<trkpt lat="23.035469" lon="120.511150"><ele>668</ele></trkpt>
+<trkpt lat="23.035685" lon="120.511575"><ele>662</ele></trkpt>
+<trkpt lat="23.036012" lon="120.511660"><ele>666</ele></trkpt>
+<trkpt lat="23.036424" lon="120.511500"><ele>671</ele></trkpt>
+<trkpt lat="23.036857" lon="120.511618"><ele>665</ele></trkpt>
+<trkpt lat="23.037134" lon="120.512003"><ele>674</ele></trkpt>
+<trkpt lat="23.037456" lon="120.512291"><ele>687</ele></trkpt>
+<trkpt lat="23.037906" lon="120.512309"><ele>690</ele></trkpt>
+<trkpt lat="23.038169" lon="120.512705"><ele>693</ele></trkpt>
+<trkpt lat="23.038432" lon="120.513101"><ele>689</ele></trkpt>
+<trkpt lat="23.038697" lon="120.513496"><ele>688</ele></trkpt>
+<trkpt lat="23.038963" lon="120.513889"><ele>685</ele></trkpt>
+<trkpt lat="23.039263" lon="120.514247"><ele>680</ele></trkpt>
+<trkpt lat="23.039610" lon="120.514532"><ele>679</ele></trkpt>
+<trkpt lat="23.039939" lon="120.514851"><ele>691</ele></trkpt>
+<trkpt lat="23.040323" lon="120.515095"><ele>703</ele></trkpt>
+<trkpt lat="23.040713" lon="120.515329"><ele>708</ele></trkpt>
+<trkpt lat="23.041085" lon="120.515588"><ele>727</ele></trkpt>
+<trkpt lat="23.041479" lon="120.515791"><ele>725</ele></trkpt>
+<trkpt lat="23.041819" lon="120.516074"><ele>731</ele></trkpt>
+<trkpt lat="23.042068" lon="120.516480"><ele>747</ele></trkpt>
+<trkpt lat="23.042312" lon="120.516879"><ele>746</ele></trkpt>
+<trkpt lat="23.042718" lon="120.517042"><ele>732</ele></trkpt>
+<trkpt lat="23.042831" lon="120.517509"><ele>731</ele></trkpt>
+<trkpt lat="23.043162" lon="120.517820"><ele>737</ele></trkpt>
+<trkpt lat="23.043525" lon="120.518049"><ele>735</ele></trkpt>
+<trkpt lat="23.043648" lon="120.518505"><ele>732</ele></trkpt>
+<trkpt lat="23.043969" lon="120.518844"><ele>722</ele></trkpt>
+<trkpt lat="23.044355" lon="120.519083"><ele>718</ele></trkpt>
+<trkpt lat="23.044688" lon="120.519408"><ele>724</ele></trkpt>
+<trkpt lat="23.045032" lon="120.519713"><ele>729</ele></trkpt>
+<trkpt lat="23.045307" lon="120.520100"><ele>740</ele></trkpt>
+<trkpt lat="23.045476" lon="120.520547"><ele>743</ele></trkpt>
+<trkpt lat="23.045737" lon="120.520918"><ele>747</ele></trkpt>
+<trkpt lat="23.045954" lon="120.521338"><ele>753</ele></trkpt>
+<trkpt lat="23.046112" lon="120.521796"><ele>758</ele></trkpt>
+<trkpt lat="23.046270" lon="120.522253"><ele>760</ele></trkpt>
+<trkpt lat="23.046589" lon="120.522569"><ele>759</ele></trkpt>
+<trkpt lat="23.046859" lon="120.522948"><ele>764</ele></trkpt>
+<trkpt lat="23.047117" lon="120.523328"><ele>777</ele></trkpt>
+<trkpt lat="23.047478" lon="120.523524"><ele>783</ele></trkpt>
+<trkpt lat="23.047858" lon="120.523677"><ele>786</ele></trkpt>
+<trkpt lat="23.048215" lon="120.523380"><ele>781</ele></trkpt>
+<trkpt lat="23.048493" lon="120.523082"><ele>776</ele></trkpt>
+<trkpt lat="23.048471" lon="120.523085"><ele>776</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

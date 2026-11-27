@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #58 獨立山：獨立山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2377741632"><text>OpenStreetMap relation 2377741632</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.536884" lon="120.607722"><ele>840</ele><name>獨立山</name></wpt>
+<wpt lat="23.534576" lon="120.602701"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #58 獨立山：獨立山步道</name>
+<trkseg>
+<trkpt lat="23.534576" lon="120.602701"><ele>584</ele></trkpt>
+<trkpt lat="23.534748" lon="120.603153"><ele>587</ele></trkpt>
+<trkpt lat="23.535052" lon="120.603487"><ele>588</ele></trkpt>
+<trkpt lat="23.535373" lon="120.603629"><ele>594</ele></trkpt>
+<trkpt lat="23.535047" lon="120.603962"><ele>568</ele></trkpt>
+<trkpt lat="23.535112" lon="120.604328"><ele>557</ele></trkpt>
+<trkpt lat="23.535554" lon="120.604299"><ele>578</ele></trkpt>
+<trkpt lat="23.535867" lon="120.604506"><ele>583</ele></trkpt>
+<trkpt lat="23.535673" lon="120.604888"><ele>604</ele></trkpt>
+<trkpt lat="23.535498" lon="120.605332"><ele>627</ele></trkpt>
+<trkpt lat="23.535438" lon="120.605814"><ele>660</ele></trkpt>
+<trkpt lat="23.535134" lon="120.606159"><ele>672</ele></trkpt>
+<trkpt lat="23.535266" lon="120.606312"><ele>685</ele></trkpt>
+<trkpt lat="23.535707" lon="120.606316"><ele>694</ele></trkpt>
+<trkpt lat="23.535714" lon="120.606676"><ele>715</ele></trkpt>
+<trkpt lat="23.535613" lon="120.606928"><ele>735</ele></trkpt>
+<trkpt lat="23.535638" lon="120.607290"><ele>758</ele></trkpt>
+<trkpt lat="23.535810" lon="120.607516"><ele>767</ele></trkpt>
+<trkpt lat="23.536257" lon="120.607566"><ele>779</ele></trkpt>
+<trkpt lat="23.536690" lon="120.607680"><ele>790</ele></trkpt>
+<trkpt lat="23.536884" lon="120.607722"><ele>793</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

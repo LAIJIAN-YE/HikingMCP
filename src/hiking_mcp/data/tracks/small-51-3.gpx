@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #51 松柏坑山：由埔中巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/14372537323"><text>OpenStreetMap relation 14372537323</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.820995" lon="120.641991"><ele>431</ele><name>松柏坑山</name></wpt>
+<wpt lat="23.831762" lon="120.638352"><name>登山口（埔中巷）</name></wpt>
+<trk><name>小百岳 #51 松柏坑山：由埔中巷</name>
+<trkseg>
+<trkpt lat="23.831762" lon="120.638352"><ele>413</ele></trkpt>
+<trkpt lat="23.831352" lon="120.638547"><ele>414</ele></trkpt>
+<trkpt lat="23.830916" lon="120.638664"><ele>416</ele></trkpt>
+<trkpt lat="23.830492" lon="120.638827"><ele>414</ele></trkpt>
+<trkpt lat="23.830063" lon="120.638970"><ele>412</ele></trkpt>
+<trkpt lat="23.829622" lon="120.639066"><ele>411</ele></trkpt>
+<trkpt lat="23.829181" lon="120.639162"><ele>411</ele></trkpt>
+<trkpt lat="23.828744" lon="120.639273"><ele>414</ele></trkpt>
+<trkpt lat="23.828319" lon="120.639421"><ele>418</ele></trkpt>
+<trkpt lat="23.827895" lon="120.639583"><ele>417</ele></trkpt>
+<trkpt lat="23.827484" lon="120.639781"><ele>416</ele></trkpt>
+<trkpt lat="23.827068" lon="120.639953"><ele>418</ele></trkpt>
+<trkpt lat="23.826620" lon="120.639927"><ele>418</ele></trkpt>
+<trkpt lat="23.826170" lon="120.639939"><ele>418</ele></trkpt>
+<trkpt lat="23.825721" lon="120.639951"><ele>422</ele></trkpt>
+<trkpt lat="23.825279" lon="120.640022"><ele>424</ele></trkpt>
+<trkpt lat="23.824920" lon="120.639872"><ele>422</ele></trkpt>
+<trkpt lat="23.824583" lon="120.639581"><ele>421</ele></trkpt>
+<trkpt lat="23.824135" lon="120.639577"><ele>423</ele></trkpt>
+<trkpt lat="23.823765" lon="120.639816"><ele>424</ele></trkpt>
+<trkpt lat="23.823728" lon="120.640279"><ele>424</ele></trkpt>
+<trkpt lat="23.823494" lon="120.640613"><ele>427</ele></trkpt>
+<trkpt lat="23.823086" lon="120.640648"><ele>429</ele></trkpt>
+<trkpt lat="23.822691" lon="120.640421"><ele>428</ele></trkpt>
+<trkpt lat="23.822343" lon="120.640699"><ele>426</ele></trkpt>
+<trkpt lat="23.822396" lon="120.641173"><ele>428</ele></trkpt>
+<trkpt lat="23.822272" lon="120.641561"><ele>431</ele></trkpt>
+<trkpt lat="23.821910" lon="120.641822"><ele>429</ele></trkpt>
+<trkpt lat="23.821858" lon="120.642304"><ele>428</ele></trkpt>
+<trkpt lat="23.821411" lon="120.642246"><ele>429</ele></trkpt>
+<trkpt lat="23.820979" lon="120.642176"><ele>429</ele></trkpt>
+<trkpt lat="23.820995" lon="120.641991"><ele>429</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

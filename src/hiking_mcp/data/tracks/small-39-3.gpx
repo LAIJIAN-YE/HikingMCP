@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #39 稍來山：鳶嘴稍來山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2306474941"><text>OpenStreetMap relation 2306474941</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.237450" lon="120.971845"><ele>2307</ele><name>稍來山</name></wpt>
+<wpt lat="24.244829" lon="120.974889"><name>登山口（雪山路）</name></wpt>
+<trk><name>小百岳 #39 稍來山：鳶嘴稍來山步道</name>
+<trkseg>
+<trkpt lat="24.244829" lon="120.974889"><ele>2015</ele></trkpt>
+<trkpt lat="24.244586" lon="120.974482"><ele>2022</ele></trkpt>
+<trkpt lat="24.244332" lon="120.974107"><ele>2032</ele></trkpt>
+<trkpt lat="24.244093" lon="120.974171"><ele>2038</ele></trkpt>
+<trkpt lat="24.243653" lon="120.974188"><ele>2047</ele></trkpt>
+<trkpt lat="24.243232" lon="120.974308"><ele>2058</ele></trkpt>
+<trkpt lat="24.242852" lon="120.974084"><ele>2063</ele></trkpt>
+<trkpt lat="24.242909" lon="120.974561"><ele>2074</ele></trkpt>
+<trkpt lat="24.242629" lon="120.974602"><ele>2088</ele></trkpt>
+<trkpt lat="24.242312" lon="120.974303"><ele>2094</ele></trkpt>
+<trkpt lat="24.242016" lon="120.973936"><ele>2087</ele></trkpt>
+<trkpt lat="24.241629" lon="120.973787"><ele>2094</ele></trkpt>
+<trkpt lat="24.241862" lon="120.974202"><ele>2106</ele></trkpt>
+<trkpt lat="24.241853" lon="120.974662"><ele>2124</ele></trkpt>
+<trkpt lat="24.241591" lon="120.974359"><ele>2125</ele></trkpt>
+<trkpt lat="24.241621" lon="120.974685"><ele>2135</ele></trkpt>
+<trkpt lat="24.241598" lon="120.974794"><ele>2139</ele></trkpt>
+<trkpt lat="24.241325" lon="120.975112"><ele>2159</ele></trkpt>
+<trkpt lat="24.241007" lon="120.974803"><ele>2164</ele></trkpt>
+<trkpt lat="24.240706" lon="120.974595"><ele>2164</ele></trkpt>
+<trkpt lat="24.240676" lon="120.974977"><ele>2185</ele></trkpt>
+<trkpt lat="24.240416" lon="120.974638"><ele>2178</ele></trkpt>
+<trkpt lat="24.240531" lon="120.975092"><ele>2196</ele></trkpt>
+<trkpt lat="24.240200" lon="120.974864"><ele>2197</ele></trkpt>
+<trkpt lat="24.240042" lon="120.974448"><ele>2203</ele></trkpt>
+<trkpt lat="24.239988" lon="120.974198"><ele>2202</ele></trkpt>
+<trkpt lat="24.239770" lon="120.974604"><ele>2218</ele></trkpt>
+<trkpt lat="24.239439" lon="120.974436"><ele>2226</ele></trkpt>
+<trkpt lat="24.239043" lon="120.974210"><ele>2227</ele></trkpt>
+<trkpt lat="24.239007" lon="120.973781"><ele>2240</ele></trkpt>
+<trkpt lat="24.238778" lon="120.973364"><ele>2251</ele></trkpt>
+<trkpt lat="24.238412" lon="120.973092"><ele>2252</ele></trkpt>
+<trkpt lat="24.238109" lon="120.972756"><ele>2262</ele></trkpt>
+<trkpt lat="24.238494" lon="120.972907"><ele>2262</ele></trkpt>
+<trkpt lat="24.238316" lon="120.972640"><ele>2270</ele></trkpt>
+<trkpt lat="24.238027" lon="120.972494"><ele>2275</ele></trkpt>
+<trkpt lat="24.237606" lon="120.972624"><ele>2291</ele></trkpt>
+<trkpt lat="24.237322" lon="120.972853"><ele>2285</ele></trkpt>
+<trkpt lat="24.236981" lon="120.972555"><ele>2291</ele></trkpt>
+<trkpt lat="24.236565" lon="120.972529"><ele>2295</ele></trkpt>
+<trkpt lat="24.236774" lon="120.972356"><ele>2297</ele></trkpt>
+<trkpt lat="24.236579" lon="120.972212"><ele>2301</ele></trkpt>
+<trkpt lat="24.236920" lon="120.971979"><ele>2307</ele></trkpt>
+<trkpt lat="24.237303" lon="120.971736"><ele>2314</ele></trkpt>
+<trkpt lat="24.237450" lon="120.971845"><ele>2313</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

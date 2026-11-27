@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #6 基隆山（最近車道 → 山頂）</name>
+<name>小百岳 #6 基隆山：基隆山登山步道</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/2079679446"><text>OpenStreetMap relation 2079679446</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="25.118912" lon="121.849214"><ele>588</ele><name>基隆山</name></wpt>
-<wpt lat="25.111710" lon="121.847509"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #6 基隆山（最近車道 → 山頂）</name>
+<wpt lat="25.111710" lon="121.847509"><name>登山口（汽車路）</name></wpt>
+<trk><name>小百岳 #6 基隆山：基隆山登山步道</name>
 <trkseg>
 <trkpt lat="25.111710" lon="121.847509"><ele>328</ele></trkpt>
 <trkpt lat="25.112086" lon="121.847247"><ele>324</ele></trkpt>

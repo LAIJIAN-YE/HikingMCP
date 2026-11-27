@@ -10,7 +10,7 @@ import json
 from dataclasses import dataclass, field
 from importlib.resources import files
 
-from .effort import effort, gpx_endpoints
+from .effort import effort, gpx_endpoints, times
 from .parsers import Route
 
 FORESTRY = "林業署"
@@ -236,6 +236,7 @@ def peak_tracks(name: str, tracks: dict | None = None) -> list[dict]:
          # 路線方向不一定（依 OSM 繪製方向），體力等級取上升與下降較大者，保守估計
          **(effort(v["distance_km"], max(v["ascent_m"], v["descent_m"])) or {}),
          "high_altitude": (v.get("max_ele_m") or 0) >= 3000,
+         **times(v["distance_km"], v["ascent_m"], v["descent_m"]),
          "trailheads": gpx_endpoints(v["file"])}
         for slug, v in t.items() if name in v.get("peaks", [])
     ]

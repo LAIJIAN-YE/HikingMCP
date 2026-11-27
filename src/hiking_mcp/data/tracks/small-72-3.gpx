@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #72 旗尾山：旗尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4128287417"><text>OpenStreetMap relation 4128287417</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.896817" lon="120.496935"><ele>315</ele><name>旗尾山</name></wpt>
+<wpt lat="22.904162" lon="120.498809"><name>登山口（竹寮巷）</name></wpt>
+<trk><name>小百岳 #72 旗尾山：旗尾山步道</name>
+<trkseg>
+<trkpt lat="22.904162" lon="120.498809"><ele>58</ele></trkpt>
+<trkpt lat="22.903986" lon="120.499156"><ele>60</ele></trkpt>
+<trkpt lat="22.903609" lon="120.499322"><ele>67</ele></trkpt>
+<trkpt lat="22.903302" lon="120.499657"><ele>77</ele></trkpt>
+<trkpt lat="22.902946" lon="120.499923"><ele>91</ele></trkpt>
+<trkpt lat="22.902879" lon="120.500330"><ele>104</ele></trkpt>
+<trkpt lat="22.902601" lon="120.500292"><ele>113</ele></trkpt>
+<trkpt lat="22.902377" lon="120.500386"><ele>121</ele></trkpt>
+<trkpt lat="22.902289" lon="120.500627"><ele>132</ele></trkpt>
+<trkpt lat="22.901903" lon="120.500393"><ele>133</ele></trkpt>
+<trkpt lat="22.901588" lon="120.500189"><ele>139</ele></trkpt>
+<trkpt lat="22.901390" lon="120.500238"><ele>148</ele></trkpt>
+<trkpt lat="22.901628" lon="120.500599"><ele>154</ele></trkpt>
+<trkpt lat="22.901662" lon="120.500717"><ele>158</ele></trkpt>
+<trkpt lat="22.901295" lon="120.500619"><ele>172</ele></trkpt>
+<trkpt lat="22.901045" lon="120.500684"><ele>193</ele></trkpt>
+<trkpt lat="22.900984" lon="120.500938"><ele>213</ele></trkpt>
+<trkpt lat="22.900787" lon="120.501134"><ele>235</ele></trkpt>
+<trkpt lat="22.900584" lon="120.501363"><ele>247</ele></trkpt>
+<trkpt lat="22.900400" lon="120.501097"><ele>243</ele></trkpt>
+<trkpt lat="22.900149" lon="120.500697"><ele>241</ele></trkpt>
+<trkpt lat="22.899903" lon="120.500308"><ele>237</ele></trkpt>
+<trkpt lat="22.899514" lon="120.500073"><ele>243</ele></trkpt>
+<trkpt lat="22.899178" lon="120.499750"><ele>249</ele></trkpt>
+<trkpt lat="22.898853" lon="120.499413"><ele>259</ele></trkpt>
+<trkpt lat="22.898625" lon="120.498993"><ele>258</ele></trkpt>
+<trkpt lat="22.898411" lon="120.498565"><ele>265</ele></trkpt>
+<trkpt lat="22.898198" lon="120.498135"><ele>264</ele></trkpt>
+<trkpt lat="22.897899" lon="120.497779"><ele>266</ele></trkpt>
+<trkpt lat="22.897521" lon="120.497521"><ele>275</ele></trkpt>
+<trkpt lat="22.897183" lon="120.497221"><ele>273</ele></trkpt>
+<trkpt lat="22.896779" lon="120.497022"><ele>271</ele></trkpt>
+<trkpt lat="22.896817" lon="120.496935"><ele>273</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #6 基隆山：基隆山大拇指岩路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2079679446"><text>OpenStreetMap relation 2079679446</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118912" lon="121.849214"><ele>588</ele><name>基隆山</name></wpt>
+<wpt lat="25.125670" lon="121.851012"><name>登山口（北部濱海公路）</name></wpt>
+<trk><name>小百岳 #6 基隆山：基隆山大拇指岩路線</name>
+<trkseg>
+<trkpt lat="25.125670" lon="121.851012"><ele>18</ele></trkpt>
+<trkpt lat="25.125268" lon="121.850794"><ele>45</ele></trkpt>
+<trkpt lat="25.124979" lon="121.850461"><ele>65</ele></trkpt>
+<trkpt lat="25.124608" lon="121.850256"><ele>90</ele></trkpt>
+<trkpt lat="25.124355" lon="121.849894"><ele>120</ele></trkpt>
+<trkpt lat="25.124048" lon="121.849587"><ele>158</ele></trkpt>
+<trkpt lat="25.123773" lon="121.849198"><ele>195</ele></trkpt>
+<trkpt lat="25.123353" lon="121.849049"><ele>242</ele></trkpt>
+<trkpt lat="25.122941" lon="121.848853"><ele>290</ele></trkpt>
+<trkpt lat="25.122639" lon="121.848516"><ele>323</ele></trkpt>
+<trkpt lat="25.122219" lon="121.848358"><ele>360</ele></trkpt>
+<trkpt lat="25.122006" lon="121.848025"><ele>381</ele></trkpt>
+<trkpt lat="25.121627" lon="121.848136"><ele>407</ele></trkpt>
+<trkpt lat="25.121224" lon="121.848264"><ele>434</ele></trkpt>
+<trkpt lat="25.120813" lon="121.848318"><ele>466</ele></trkpt>
+<trkpt lat="25.120423" lon="121.848513"><ele>500</ele></trkpt>
+<trkpt lat="25.120045" lon="121.848756"><ele>527</ele></trkpt>
+<trkpt lat="25.119687" lon="121.849054"><ele>549</ele></trkpt>
+<trkpt lat="25.119310" lon="121.849259"><ele>565</ele></trkpt>
+<trkpt lat="25.118886" lon="121.849120"><ele>571</ele></trkpt>
+<trkpt lat="25.118912" lon="121.849214"><ele>572</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

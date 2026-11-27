@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #57 梨子腳山：雲嘉五連峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12468292947"><text>OpenStreetMap relation 12468292947</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.567183" lon="120.608099"><ele>1176</ele><name>梨子腳山</name></wpt>
+<wpt lat="23.569608" lon="120.614964"><name>登山口（嘉151）</name></wpt>
+<trk><name>小百岳 #57 梨子腳山：雲嘉五連峰步道</name>
+<trkseg>
+<trkpt lat="23.569608" lon="120.614964"><ele>1102</ele></trkpt>
+<trkpt lat="23.569375" lon="120.614546"><ele>1109</ele></trkpt>
+<trkpt lat="23.569449" lon="120.614114"><ele>1122</ele></trkpt>
+<trkpt lat="23.569123" lon="120.613835"><ele>1122</ele></trkpt>
+<trkpt lat="23.568906" lon="120.613474"><ele>1124</ele></trkpt>
+<trkpt lat="23.568584" lon="120.613207"><ele>1119</ele></trkpt>
+<trkpt lat="23.568493" lon="120.612732"><ele>1128</ele></trkpt>
+<trkpt lat="23.568641" lon="120.612354"><ele>1137</ele></trkpt>
+<trkpt lat="23.568840" lon="120.612137"><ele>1145</ele></trkpt>
+<trkpt lat="23.568766" lon="120.611820"><ele>1149</ele></trkpt>
+<trkpt lat="23.569131" lon="120.611918"><ele>1158</ele></trkpt>
+<trkpt lat="23.568990" lon="120.611515"><ele>1158</ele></trkpt>
+<trkpt lat="23.568657" lon="120.611196"><ele>1159</ele></trkpt>
+<trkpt lat="23.568362" lon="120.610829"><ele>1165</ele></trkpt>
+<trkpt lat="23.568058" lon="120.610470"><ele>1168</ele></trkpt>
+<trkpt lat="23.567863" lon="120.610030"><ele>1166</ele></trkpt>
+<trkpt lat="23.567733" lon="120.609563"><ele>1174</ele></trkpt>
+<trkpt lat="23.567589" lon="120.609101"><ele>1172</ele></trkpt>
+<trkpt lat="23.567392" lon="120.608662"><ele>1168</ele></trkpt>
+<trkpt lat="23.567211" lon="120.608214"><ele>1163</ele></trkpt>
+<trkpt lat="23.567183" lon="120.608099"><ele>1161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

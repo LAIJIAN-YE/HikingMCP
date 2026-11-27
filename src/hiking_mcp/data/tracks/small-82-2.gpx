@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #82 灣坑頭山：吾居吾墅步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2356795872"><text>OpenStreetMap relation 2356795872</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.974561" lon="121.910424"><ele>616</ele><name>灣坑頭山</name></wpt>
+<wpt lat="24.967098" lon="121.920889"><name>登山口（濱海路六段313巷）</name></wpt>
+<trk><name>小百岳 #82 灣坑頭山：吾居吾墅步道</name>
+<trkseg>
+<trkpt lat="24.967098" lon="121.920889"><ele>38</ele></trkpt>
+<trkpt lat="24.967378" lon="121.920518"><ele>52</ele></trkpt>
+<trkpt lat="24.967664" lon="121.920165"><ele>71</ele></trkpt>
+<trkpt lat="24.967848" lon="121.919817"><ele>88</ele></trkpt>
+<trkpt lat="24.968165" lon="121.919586"><ele>105</ele></trkpt>
+<trkpt lat="24.968517" lon="121.919287"><ele>128</ele></trkpt>
+<trkpt lat="24.968891" lon="121.919069"><ele>148</ele></trkpt>
+<trkpt lat="24.969335" lon="121.919135"><ele>165</ele></trkpt>
+<trkpt lat="24.969755" lon="121.919034"><ele>175</ele></trkpt>
+<trkpt lat="24.970198" lon="121.919105"><ele>188</ele></trkpt>
+<trkpt lat="24.970642" lon="121.919185"><ele>202</ele></trkpt>
+<trkpt lat="24.970827" lon="121.918799"><ele>209</ele></trkpt>
+<trkpt lat="24.971052" lon="121.918395"><ele>218</ele></trkpt>
+<trkpt lat="24.971223" lon="121.918048"><ele>228</ele></trkpt>
+<trkpt lat="24.970884" lon="121.917867"><ele>233</ele></trkpt>
+<trkpt lat="24.970571" lon="121.917590"><ele>253</ele></trkpt>
+<trkpt lat="24.970469" lon="121.917192"><ele>270</ele></trkpt>
+<trkpt lat="24.970503" lon="121.916704"><ele>288</ele></trkpt>
+<trkpt lat="24.970645" lon="121.916236"><ele>300</ele></trkpt>
+<trkpt lat="24.970825" lon="121.915781"><ele>310</ele></trkpt>
+<trkpt lat="24.971070" lon="121.915365"><ele>314</ele></trkpt>
+<trkpt lat="24.971345" lon="121.914979"><ele>324</ele></trkpt>
+<trkpt lat="24.971696" lon="121.914765"><ele>343</ele></trkpt>
+<trkpt lat="24.972043" lon="121.914610"><ele>361</ele></trkpt>
+<trkpt lat="24.972378" lon="121.914311"><ele>375</ele></trkpt>
+<trkpt lat="24.972732" lon="121.914017"><ele>428</ele></trkpt>
+<trkpt lat="24.972841" lon="121.913599"><ele>459</ele></trkpt>
+<trkpt lat="24.973060" lon="121.913188"><ele>486</ele></trkpt>
+<trkpt lat="24.973309" lon="121.912801"><ele>502</ele></trkpt>
+<trkpt lat="24.973703" lon="121.912565"><ele>507</ele></trkpt>
+<trkpt lat="24.974108" lon="121.912370"><ele>511</ele></trkpt>
+<trkpt lat="24.974271" lon="121.911924"><ele>519</ele></trkpt>
+<trkpt lat="24.974483" lon="121.911487"><ele>533</ele></trkpt>
+<trkpt lat="24.974622" lon="121.911017"><ele>568</ele></trkpt>
+<trkpt lat="24.974873" lon="121.910650"><ele>592</ele></trkpt>
+<trkpt lat="24.974561" lon="121.910424"><ele>591</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

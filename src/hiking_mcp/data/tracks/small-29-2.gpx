@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #29 獅頭山：獅山古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2289242535"><text>OpenStreetMap relation 2289242535</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.644241" lon="121.006526"><ele>492</ele><name>獅頭山</name></wpt>
+<wpt lat="24.639648" lon="121.010717"><name>登山口（獅山道）</name></wpt>
+<trk><name>小百岳 #29 獅頭山：獅山古道</name>
+<trkseg>
+<trkpt lat="24.639648" lon="121.010717"><ele>295</ele></trkpt>
+<trkpt lat="24.640003" lon="121.010725"><ele>292</ele></trkpt>
+<trkpt lat="24.640338" lon="121.011041"><ele>309</ele></trkpt>
+<trkpt lat="24.640775" lon="121.011120"><ele>324</ele></trkpt>
+<trkpt lat="24.641060" lon="121.010764"><ele>317</ele></trkpt>
+<trkpt lat="24.641245" lon="121.010317"><ele>308</ele></trkpt>
+<trkpt lat="24.641583" lon="121.010002"><ele>309</ele></trkpt>
+<trkpt lat="24.642000" lon="121.009840"><ele>320</ele></trkpt>
+<trkpt lat="24.642407" lon="121.009653"><ele>323</ele></trkpt>
+<trkpt lat="24.642528" lon="121.009741"><ele>333</ele></trkpt>
+<trkpt lat="24.642933" lon="121.009702"><ele>358</ele></trkpt>
+<trkpt lat="24.642876" lon="121.010184"><ele>379</ele></trkpt>
+<trkpt lat="24.643261" lon="121.010218"><ele>413</ele></trkpt>
+<trkpt lat="24.643437" lon="121.009869"><ele>407</ele></trkpt>
+<trkpt lat="24.643727" lon="121.009535"><ele>423</ele></trkpt>
+<trkpt lat="24.643904" lon="121.009094"><ele>437</ele></trkpt>
+<trkpt lat="24.643924" lon="121.009259"><ele>437</ele></trkpt>
+<trkpt lat="24.643790" lon="121.009726"><ele>433</ele></trkpt>
+<trkpt lat="24.643750" lon="121.010213"><ele>450</ele></trkpt>
+<trkpt lat="24.643709" lon="121.010696"><ele>458</ele></trkpt>
+<trkpt lat="24.643752" lon="121.010719"><ele>459</ele></trkpt>
+<trkpt lat="24.643928" lon="121.010266"><ele>461</ele></trkpt>
+<trkpt lat="24.644078" lon="121.009802"><ele>455</ele></trkpt>
+<trkpt lat="24.644187" lon="121.009330"><ele>453</ele></trkpt>
+<trkpt lat="24.644267" lon="121.008871"><ele>456</ele></trkpt>
+<trkpt lat="24.644098" lon="121.008524"><ele>454</ele></trkpt>
+<trkpt lat="24.644251" lon="121.008072"><ele>461</ele></trkpt>
+<trkpt lat="24.644476" lon="121.007651"><ele>474</ele></trkpt>
+<trkpt lat="24.644450" lon="121.007252"><ele>476</ele></trkpt>
+<trkpt lat="24.644332" lon="121.006787"><ele>473</ele></trkpt>
+<trkpt lat="24.644241" lon="121.006526"><ele>467</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #89 鯉魚山（最近車道 → 山頂）</name>
+<name>小百岳 #89 鯉魚山：池南路二段37巷</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/2268441058"><text>OpenStreetMap relation 2268441058</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="23.919089" lon="121.520656"><ele>601</ele><name>鯉魚山</name></wpt>
-<wpt lat="23.915026" lon="121.518669"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #89 鯉魚山（最近車道 → 山頂）</name>
+<wpt lat="23.915026" lon="121.518669"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #89 鯉魚山：池南路二段37巷</name>
 <trkseg>
 <trkpt lat="23.915026" lon="121.518669"><ele>554</ele></trkpt>
 <trkpt lat="23.915441" lon="121.518845"><ele>553</ele></trkpt>

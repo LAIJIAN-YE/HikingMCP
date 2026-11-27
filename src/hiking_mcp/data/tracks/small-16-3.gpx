@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #16 南勢角山：路線 3</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5585899084"><text>OpenStreetMap relation 5585899084</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.969275" lon="121.495750"><ele>302</ele><name>南勢角山</name></wpt>
+<wpt lat="24.962887" lon="121.493578"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #16 南勢角山：路線 3</name>
+<trkseg>
+<trkpt lat="24.962887" lon="121.493578"><ele>105</ele></trkpt>
+<trkpt lat="24.963280" lon="121.493348"><ele>108</ele></trkpt>
+<trkpt lat="24.963712" lon="121.493246"><ele>115</ele></trkpt>
+<trkpt lat="24.963790" lon="121.493640"><ele>125</ele></trkpt>
+<trkpt lat="24.963551" lon="121.494057"><ele>131</ele></trkpt>
+<trkpt lat="24.963143" lon="121.494080"><ele>127</ele></trkpt>
+<trkpt lat="24.963096" lon="121.494167"><ele>130</ele></trkpt>
+<trkpt lat="24.963495" lon="121.494286"><ele>135</ele></trkpt>
+<trkpt lat="24.963929" lon="121.494161"><ele>138</ele></trkpt>
+<trkpt lat="24.964312" lon="121.493962"><ele>147</ele></trkpt>
+<trkpt lat="24.964749" lon="121.493934"><ele>160</ele></trkpt>
+<trkpt lat="24.965184" lon="121.493842"><ele>166</ele></trkpt>
+<trkpt lat="24.965509" lon="121.493560"><ele>179</ele></trkpt>
+<trkpt lat="24.965882" lon="121.493284"><ele>194</ele></trkpt>
+<trkpt lat="24.966311" lon="121.493275"><ele>199</ele></trkpt>
+<trkpt lat="24.966702" lon="121.493202"><ele>201</ele></trkpt>
+<trkpt lat="24.966840" lon="121.492939"><ele>212</ele></trkpt>
+<trkpt lat="24.967025" lon="121.492569"><ele>229</ele></trkpt>
+<trkpt lat="24.967441" lon="121.492519"><ele>242</ele></trkpt>
+<trkpt lat="24.967883" lon="121.492573"><ele>257</ele></trkpt>
+<trkpt lat="24.968228" lon="121.492840"><ele>256</ele></trkpt>
+<trkpt lat="24.968548" lon="121.493183"><ele>247</ele></trkpt>
+<trkpt lat="24.968747" lon="121.493619"><ele>252</ele></trkpt>
+<trkpt lat="24.969045" lon="121.493982"><ele>248</ele></trkpt>
+<trkpt lat="24.969050" lon="121.494454"><ele>265</ele></trkpt>
+<trkpt lat="24.969005" lon="121.494939"><ele>277</ele></trkpt>
+<trkpt lat="24.969151" lon="121.495403"><ele>285</ele></trkpt>
+<trkpt lat="24.969275" lon="121.495750"><ele>287</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

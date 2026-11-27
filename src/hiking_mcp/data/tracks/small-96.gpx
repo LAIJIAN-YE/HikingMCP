@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #96 巴塱衛山（最近車道 → 山頂）</name>
+<name>小百岳 #96 巴塱衛山：路線 1</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/2383146026"><text>OpenStreetMap relation 2383146026</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="22.322655" lon="120.878083"><ele>325</ele><name>巴塱衛山</name></wpt>
-<wpt lat="22.322339" lon="120.878158"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #96 巴塱衛山（最近車道 → 山頂）</name>
+<wpt lat="22.322339" lon="120.878158"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #96 巴塱衛山：路線 1</name>
 <trkseg>
 <trkpt lat="22.322339" lon="120.878158"><ele>318</ele></trkpt>
 <trkpt lat="22.322655" lon="120.878083"><ele>322</ele></trkpt>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #72 旗尾山：旗尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4128287417"><text>OpenStreetMap relation 4128287417</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.896817" lon="120.496935"><ele>315</ele><name>旗尾山</name></wpt>
+<wpt lat="22.889168" lon="120.491779"><name>登山口（竹寮巷）</name></wpt>
+<trk><name>小百岳 #72 旗尾山：旗尾山步道</name>
+<trkseg>
+<trkpt lat="22.889168" lon="120.491779"><ele>58</ele></trkpt>
+<trkpt lat="22.888936" lon="120.491972"><ele>71</ele></trkpt>
+<trkpt lat="22.888780" lon="120.492133"><ele>83</ele></trkpt>
+<trkpt lat="22.888361" lon="120.492212"><ele>96</ele></trkpt>
+<trkpt lat="22.888135" lon="120.492437"><ele>110</ele></trkpt>
+<trkpt lat="22.888353" lon="120.492863"><ele>125</ele></trkpt>
+<trkpt lat="22.888685" lon="120.493190"><ele>136</ele></trkpt>
+<trkpt lat="22.889086" lon="120.493394"><ele>154</ele></trkpt>
+<trkpt lat="22.889476" lon="120.493637"><ele>162</ele></trkpt>
+<trkpt lat="22.889922" lon="120.493610"><ele>160</ele></trkpt>
+<trkpt lat="22.890324" lon="120.493418"><ele>155</ele></trkpt>
+<trkpt lat="22.890773" lon="120.493404"><ele>159</ele></trkpt>
+<trkpt lat="22.891175" lon="120.493585"><ele>159</ele></trkpt>
+<trkpt lat="22.891622" lon="120.493639"><ele>158</ele></trkpt>
+<trkpt lat="22.892053" lon="120.493780"><ele>153</ele></trkpt>
+<trkpt lat="22.892492" lon="120.493757"><ele>133</ele></trkpt>
+<trkpt lat="22.892937" lon="120.493724"><ele>133</ele></trkpt>
+<trkpt lat="22.893372" lon="120.493820"><ele>137</ele></trkpt>
+<trkpt lat="22.893766" lon="120.494053"><ele>144</ele></trkpt>
+<trkpt lat="22.894146" lon="120.494312"><ele>157</ele></trkpt>
+<trkpt lat="22.894438" lon="120.494665"><ele>171</ele></trkpt>
+<trkpt lat="22.894774" lon="120.494982"><ele>179</ele></trkpt>
+<trkpt lat="22.895120" lon="120.495274"><ele>186</ele></trkpt>
+<trkpt lat="22.895527" lon="120.495480"><ele>195</ele></trkpt>
+<trkpt lat="22.895929" lon="120.495699"><ele>209</ele></trkpt>
+<trkpt lat="22.896289" lon="120.495976"><ele>234</ele></trkpt>
+<trkpt lat="22.896629" lon="120.496286"><ele>249</ele></trkpt>
+<trkpt lat="22.896686" lon="120.496766"><ele>268</ele></trkpt>
+<trkpt lat="22.896817" lon="120.496935"><ele>273</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

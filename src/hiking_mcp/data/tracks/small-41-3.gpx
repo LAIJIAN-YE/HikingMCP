@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #41 頭嵙山：大坑三號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2110803156"><text>OpenStreetMap relation 2110803156</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.179365" lon="120.800146"><ele>859</ele><name>頭嵙山</name></wpt>
+<wpt lat="24.175981" lon="120.792080"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #41 頭嵙山：大坑三號步道</name>
+<trkseg>
+<trkpt lat="24.175981" lon="120.792080"><ele>535</ele></trkpt>
+<trkpt lat="24.176423" lon="120.792149"><ele>552</ele></trkpt>
+<trkpt lat="24.176855" lon="120.792123"><ele>560</ele></trkpt>
+<trkpt lat="24.177285" lon="120.792178"><ele>573</ele></trkpt>
+<trkpt lat="24.177647" lon="120.792434"><ele>594</ele></trkpt>
+<trkpt lat="24.177847" lon="120.792853"><ele>603</ele></trkpt>
+<trkpt lat="24.178015" lon="120.793309"><ele>606</ele></trkpt>
+<trkpt lat="24.178374" lon="120.793421"><ele>616</ele></trkpt>
+<trkpt lat="24.178587" lon="120.793591"><ele>624</ele></trkpt>
+<trkpt lat="24.178637" lon="120.794029"><ele>631</ele></trkpt>
+<trkpt lat="24.178762" lon="120.794494"><ele>645</ele></trkpt>
+<trkpt lat="24.178911" lon="120.794922"><ele>655</ele></trkpt>
+<trkpt lat="24.179244" lon="120.795246"><ele>667</ele></trkpt>
+<trkpt lat="24.179291" lon="120.795715"><ele>680</ele></trkpt>
+<trkpt lat="24.179247" lon="120.796103"><ele>693</ele></trkpt>
+<trkpt lat="24.179376" lon="120.796569"><ele>703</ele></trkpt>
+<trkpt lat="24.179722" lon="120.796880"><ele>714</ele></trkpt>
+<trkpt lat="24.179975" lon="120.797264"><ele>727</ele></trkpt>
+<trkpt lat="24.179681" lon="120.797585"><ele>740</ele></trkpt>
+<trkpt lat="24.179815" lon="120.798026"><ele>750</ele></trkpt>
+<trkpt lat="24.179814" lon="120.798456"><ele>768</ele></trkpt>
+<trkpt lat="24.179901" lon="120.798752"><ele>782</ele></trkpt>
+<trkpt lat="24.179818" lon="120.799107"><ele>803</ele></trkpt>
+<trkpt lat="24.179669" lon="120.799543"><ele>820</ele></trkpt>
+<trkpt lat="24.179629" lon="120.799874"><ele>833</ele></trkpt>
+<trkpt lat="24.179387" lon="120.800142"><ele>847</ele></trkpt>
+<trkpt lat="24.179365" lon="120.800146"><ele>847</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

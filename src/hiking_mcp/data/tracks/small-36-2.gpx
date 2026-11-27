@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #36 關刀山：出關古道（聖關段）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2383917979"><text>OpenStreetMap relation 2383917979</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.375372" lon="120.811003"><ele>889</ele><name>關刀山</name></wpt>
+<wpt lat="24.385529" lon="120.822272"><name>登山口（大通公路）</name></wpt>
+<trk><name>小百岳 #36 關刀山：出關古道（聖關段）</name>
+<trkseg>
+<trkpt lat="24.385529" lon="120.822272"><ele>755</ele></trkpt>
+<trkpt lat="24.385082" lon="120.822251"><ele>742</ele></trkpt>
+<trkpt lat="24.384792" lon="120.822336"><ele>739</ele></trkpt>
+<trkpt lat="24.384507" lon="120.822032"><ele>737</ele></trkpt>
+<trkpt lat="24.384065" lon="120.821950"><ele>735</ele></trkpt>
+<trkpt lat="24.383620" lon="120.821933"><ele>744</ele></trkpt>
+<trkpt lat="24.383200" lon="120.822077"><ele>753</ele></trkpt>
+<trkpt lat="24.382760" lon="120.821984"><ele>753</ele></trkpt>
+<trkpt lat="24.382346" lon="120.821804"><ele>750</ele></trkpt>
+<trkpt lat="24.381919" lon="120.821656"><ele>754</ele></trkpt>
+<trkpt lat="24.381480" lon="120.821548"><ele>760</ele></trkpt>
+<trkpt lat="24.381090" lon="120.821381"><ele>765</ele></trkpt>
+<trkpt lat="24.380773" lon="120.821064"><ele>758</ele></trkpt>
+<trkpt lat="24.380409" lon="120.820791"><ele>750</ele></trkpt>
+<trkpt lat="24.380302" lon="120.820327"><ele>748</ele></trkpt>
+<trkpt lat="24.379936" lon="120.820133"><ele>743</ele></trkpt>
+<trkpt lat="24.379488" lon="120.820150"><ele>738</ele></trkpt>
+<trkpt lat="24.379112" lon="120.819891"><ele>726</ele></trkpt>
+<trkpt lat="24.378711" lon="120.819681"><ele>715</ele></trkpt>
+<trkpt lat="24.378269" lon="120.819670"><ele>713</ele></trkpt>
+<trkpt lat="24.377923" lon="120.819364"><ele>703</ele></trkpt>
+<trkpt lat="24.377572" lon="120.819072"><ele>699</ele></trkpt>
+<trkpt lat="24.377135" lon="120.819025"><ele>702</ele></trkpt>
+<trkpt lat="24.376686" lon="120.819031"><ele>716</ele></trkpt>
+<trkpt lat="24.376237" lon="120.819023"><ele>756</ele></trkpt>
+<trkpt lat="24.375853" lon="120.818892"><ele>786</ele></trkpt>
+<trkpt lat="24.375955" lon="120.818426"><ele>783</ele></trkpt>
+<trkpt lat="24.375729" lon="120.818014"><ele>794</ele></trkpt>
+<trkpt lat="24.375600" lon="120.817545"><ele>794</ele></trkpt>
+<trkpt lat="24.375441" lon="120.817087"><ele>795</ele></trkpt>
+<trkpt lat="24.375344" lon="120.816606"><ele>796</ele></trkpt>
+<trkpt lat="24.375266" lon="120.816138"><ele>799</ele></trkpt>
+<trkpt lat="24.375112" lon="120.815686"><ele>808</ele></trkpt>
+<trkpt lat="24.375014" lon="120.815204"><ele>811</ele></trkpt>
+<trkpt lat="24.374890" lon="120.814730"><ele>818</ele></trkpt>
+<trkpt lat="24.374890" lon="120.814244"><ele>832</ele></trkpt>
+<trkpt lat="24.374925" lon="120.813780"><ele>842</ele></trkpt>
+<trkpt lat="24.374924" lon="120.813338"><ele>852</ele></trkpt>
+<trkpt lat="24.375139" lon="120.812906"><ele>856</ele></trkpt>
+<trkpt lat="24.375354" lon="120.812477"><ele>861</ele></trkpt>
+<trkpt lat="24.375359" lon="120.812011"><ele>870</ele></trkpt>
+<trkpt lat="24.375323" lon="120.811526"><ele>878</ele></trkpt>
+<trkpt lat="24.375391" lon="120.811062"><ele>881</ele></trkpt>
+<trkpt lat="24.375372" lon="120.811003"><ele>881</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

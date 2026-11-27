@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #4 槓子寮山：槓子寮路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2356788687"><text>OpenStreetMap relation 2356788687</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.143129" lon="121.775643"><ele>163</ele><name>槓子寮山</name></wpt>
+<wpt lat="25.139383" lon="121.779775"><name>登山口（教忠街）</name></wpt>
+<trk><name>小百岳 #4 槓子寮山：槓子寮路</name>
+<trkseg>
+<trkpt lat="25.139383" lon="121.779775"><ele>75</ele></trkpt>
+<trkpt lat="25.139494" lon="121.779293"><ele>75</ele></trkpt>
+<trkpt lat="25.139689" lon="121.778974"><ele>77</ele></trkpt>
+<trkpt lat="25.140120" lon="121.779112"><ele>75</ele></trkpt>
+<trkpt lat="25.140501" lon="121.779147"><ele>77</ele></trkpt>
+<trkpt lat="25.140743" lon="121.778888"><ele>79</ele></trkpt>
+<trkpt lat="25.141112" lon="121.778809"><ele>84</ele></trkpt>
+<trkpt lat="25.141534" lon="121.778962"><ele>88</ele></trkpt>
+<trkpt lat="25.141968" lon="121.779081"><ele>99</ele></trkpt>
+<trkpt lat="25.142402" lon="121.778981"><ele>104</ele></trkpt>
+<trkpt lat="25.142840" lon="121.778951"><ele>113</ele></trkpt>
+<trkpt lat="25.143235" lon="121.778719"><ele>119</ele></trkpt>
+<trkpt lat="25.143606" lon="121.778473"><ele>121</ele></trkpt>
+<trkpt lat="25.144025" lon="121.778404"><ele>134</ele></trkpt>
+<trkpt lat="25.144456" lon="121.778476"><ele>141</ele></trkpt>
+<trkpt lat="25.144477" lon="121.778038"><ele>137</ele></trkpt>
+<trkpt lat="25.144153" lon="121.777750"><ele>141</ele></trkpt>
+<trkpt lat="25.144209" lon="121.777259"><ele>146</ele></trkpt>
+<trkpt lat="25.144279" lon="121.776769"><ele>146</ele></trkpt>
+<trkpt lat="25.144245" lon="121.776319"><ele>139</ele></trkpt>
+<trkpt lat="25.143834" lon="121.776127"><ele>153</ele></trkpt>
+<trkpt lat="25.143404" lon="121.775990"><ele>156</ele></trkpt>
+<trkpt lat="25.143124" lon="121.775664"><ele>158</ele></trkpt>
+<trkpt lat="25.143129" lon="121.775643"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #41 頭嵙山：大坑5號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2110803156"><text>OpenStreetMap relation 2110803156</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.179365" lon="120.800146"><ele>859</ele><name>頭嵙山</name></wpt>
+<wpt lat="24.185672" lon="120.801716"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #41 頭嵙山：大坑5號步道</name>
+<trkseg>
+<trkpt lat="24.185672" lon="120.801716"><ele>675</ele></trkpt>
+<trkpt lat="24.185322" lon="120.801817"><ele>677</ele></trkpt>
+<trkpt lat="24.185030" lon="120.801444"><ele>685</ele></trkpt>
+<trkpt lat="24.184733" lon="120.801077"><ele>689</ele></trkpt>
+<trkpt lat="24.184451" lon="120.800695"><ele>694</ele></trkpt>
+<trkpt lat="24.184123" lon="120.800363"><ele>705</ele></trkpt>
+<trkpt lat="24.183889" lon="120.799997"><ele>714</ele></trkpt>
+<trkpt lat="24.183451" lon="120.799914"><ele>720</ele></trkpt>
+<trkpt lat="24.183045" lon="120.799718"><ele>723</ele></trkpt>
+<trkpt lat="24.182605" lon="120.799619"><ele>734</ele></trkpt>
+<trkpt lat="24.182179" lon="120.799464"><ele>742</ele></trkpt>
+<trkpt lat="24.181761" lon="120.799288"><ele>757</ele></trkpt>
+<trkpt lat="24.181319" lon="120.799273"><ele>768</ele></trkpt>
+<trkpt lat="24.180872" lon="120.799231"><ele>779</ele></trkpt>
+<trkpt lat="24.180450" lon="120.799114"><ele>792</ele></trkpt>
+<trkpt lat="24.180032" lon="120.798945"><ele>791</ele></trkpt>
+<trkpt lat="24.179815" lon="120.799101"><ele>803</ele></trkpt>
+<trkpt lat="24.179673" lon="120.799539"><ele>820</ele></trkpt>
+<trkpt lat="24.179635" lon="120.799874"><ele>832</ele></trkpt>
+<trkpt lat="24.179392" lon="120.800142"><ele>847</ele></trkpt>
+<trkpt lat="24.179365" lon="120.800146"><ele>847</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #81 大山母山（最近車道 → 山頂）</name>
+<name>小百岳 #81 大山母山：由南灣路52巷</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/2482530511"><text>OpenStreetMap relation 2482530511</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="21.968468" lon="120.778941"><ele>325</ele><name>大山母山</name></wpt>
-<wpt lat="21.960619" lon="120.766934"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #81 大山母山（最近車道 → 山頂）</name>
+<wpt lat="21.960619" lon="120.766934"><name>登山口（南灣路52巷）</name></wpt>
+<trk><name>小百岳 #81 大山母山：由南灣路52巷</name>
 <trkseg>
 <trkpt lat="21.960619" lon="120.766934"><ele>23</ele></trkpt>
 <trkpt lat="21.960772" lon="120.767372"><ele>37</ele></trkpt>

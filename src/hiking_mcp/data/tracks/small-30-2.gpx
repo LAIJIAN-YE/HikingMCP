@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #30 五指山：五指山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/3008000235"><text>OpenStreetMap relation 3008000235</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.641288" lon="121.096160"><ele>1062</ele><name>五指山</name></wpt>
+<wpt lat="24.638621" lon="121.086234"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #30 五指山：五指山登山步道</name>
+<trkseg>
+<trkpt lat="24.638621" lon="121.086234"><ele>733</ele></trkpt>
+<trkpt lat="24.638284" lon="121.086469"><ele>741</ele></trkpt>
+<trkpt lat="24.637912" lon="121.086698"><ele>754</ele></trkpt>
+<trkpt lat="24.637569" lon="121.086979"><ele>783</ele></trkpt>
+<trkpt lat="24.637396" lon="121.087212"><ele>807</ele></trkpt>
+<trkpt lat="24.637502" lon="121.087662"><ele>821</ele></trkpt>
+<trkpt lat="24.637925" lon="121.087764"><ele>812</ele></trkpt>
+<trkpt lat="24.638154" lon="121.088183"><ele>820</ele></trkpt>
+<trkpt lat="24.638423" lon="121.088575"><ele>821</ele></trkpt>
+<trkpt lat="24.638660" lon="121.088995"><ele>824</ele></trkpt>
+<trkpt lat="24.638935" lon="121.089385"><ele>825</ele></trkpt>
+<trkpt lat="24.639224" lon="121.089750"><ele>816</ele></trkpt>
+<trkpt lat="24.639540" lon="121.090090"><ele>815</ele></trkpt>
+<trkpt lat="24.639902" lon="121.090370"><ele>811</ele></trkpt>
+<trkpt lat="24.640303" lon="121.090564"><ele>804</ele></trkpt>
+<trkpt lat="24.640399" lon="121.090879"><ele>814</ele></trkpt>
+<trkpt lat="24.640147" lon="121.091267"><ele>849</ele></trkpt>
+<trkpt lat="24.640008" lon="121.091704"><ele>894</ele></trkpt>
+<trkpt lat="24.640304" lon="121.092047"><ele>897</ele></trkpt>
+<trkpt lat="24.640534" lon="121.092460"><ele>886</ele></trkpt>
+<trkpt lat="24.640797" lon="121.092828"><ele>902</ele></trkpt>
+<trkpt lat="24.640894" lon="121.093176"><ele>908</ele></trkpt>
+<trkpt lat="24.640569" lon="121.093205"><ele>932</ele></trkpt>
+<trkpt lat="24.640379" lon="121.093599"><ele>960</ele></trkpt>
+<trkpt lat="24.640037" lon="121.093647"><ele>1007</ele></trkpt>
+<trkpt lat="24.639732" lon="121.093602"><ele>1026</ele></trkpt>
+<trkpt lat="24.639422" lon="121.093715"><ele>1030</ele></trkpt>
+<trkpt lat="24.639475" lon="121.093943"><ele>1020</ele></trkpt>
+<trkpt lat="24.639730" lon="121.094320"><ele>1013</ele></trkpt>
+<trkpt lat="24.639944" lon="121.094583"><ele>1008</ele></trkpt>
+<trkpt lat="24.640328" lon="121.094593"><ele>1001</ele></trkpt>
+<trkpt lat="24.640425" lon="121.094957"><ele>1012</ele></trkpt>
+<trkpt lat="24.640774" lon="121.095230"><ele>1017</ele></trkpt>
+<trkpt lat="24.640949" lon="121.095635"><ele>1040</ele></trkpt>
+<trkpt lat="24.641175" lon="121.096015"><ele>1044</ele></trkpt>
+<trkpt lat="24.641288" lon="121.096160"><ele>1041</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

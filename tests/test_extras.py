@@ -94,6 +94,54 @@ def test_small100_tracks():
     assert extras.small100()["tracks_source"].startswith("山頂與路網")
 
 
+def test_small_multiple_routes_and_times():
+    peaks = extras.small100()["peaks"]
+    multi = [p for p in peaks if len(p["tracks"]) >= 2]
+    assert len(multi) >= 30
+    for p in multi:
+        files = [x["file"] for x in p["tracks"]]
+        assert len(set(files)) == len(files) and files[0] == f"small-{p['no']}.gpx"
+        assert all(x["round_trip_h"] >= x["time_h"] > 0 or x["road_to_summit"] for x in p["tracks"])
+        assert all(x["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/") for x in p["tracks"])
+    qx = next(p for p in peaks if p["name"] == "七星山")
+    assert len(qx["tracks"]) >= 2
+
+
+def test_din_and_gpx_analysis():
+    from hiking_mcp.effort import analyze_gpx, din_hours
+    assert din_hours(8, 0, 0) == 2.0                   # 只有水平：8 公里 ÷ 4
+    assert din_hours(4, 600, 0) == 2.5                 # 垂直 2 小時 + 水平 1 小時的一半
+    gpx = "<gpx><trk><trkseg>" + "".join(
+        f'<trkpt lat="{25 + i * 0.001:.6f}" lon="121.5"><ele>{100 + i * 20}</ele><time>2026-01-01T00:{i * 3:02d}:00Z</time></trkpt>'
+        for i in range(20)) + "</trkseg></trk></gpx>"
+    r = analyze_gpx(gpx)
+    assert 2.0 < r["distance_km"] < 2.2 and 360 <= r["ascent_m"] <= 380
+    assert r["moving_h"] == 0.95 and 0.5 < r["pace_factor"] < 0.75
+    assert r["start"]["nav_url"].startswith("https://www.google.com/maps/dir/")
+    # XML 實體不會被展開（只用正規表示式讀點）
+    evil = '<!DOCTYPE x [<!ENTITY a "aaaa">]><gpx><trkpt lat="25" lon="121"><ele>&a;</ele></trkpt><trkpt lat="25.01" lon="121"/></gpx>'
+    r = analyze_gpx(evil)
+    assert r["points"] == 2 and r["has_elevation"] is False
+    import pytest
+    with pytest.raises(ValueError):
+        analyze_gpx("<gpx></gpx>")
+    # 資安審查回歸測試：沒有結尾的 <time> 加大量空白、大量開頭標籤，都要在很短時間內結束
+    import time as _t
+    t0 = _t.perf_counter()
+    r = analyze_gpx(('<trkpt lat="1" lon="1"><time>' + " " * 1990) * 50)   # 合法但沒有時間：只要快速算完
+    assert r["points"] == 50 and "elapsed_h" not in r
+    with pytest.raises(ValueError):
+        analyze_gpx("<trkpt>" * 1_000_000)
+    assert _t.perf_counter() - t0 < 3
+
+
+def test_estimate_tool():
+    r = server.estimate_hiking_time(distance_km=4, ascent_m=600, pace_factor=0.8)
+    assert r["din_h"] == 2.5 and r["your_estimate_h"] == 2.0
+    assert "error" in server.estimate_hiking_time()
+    assert "error" in server.estimate_hiking_time(gpx_text="<gpx/>")
+
+
 def test_small_gpx_served(monkeypatch, tmp_path):
     monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
     p = next(p for p in extras.small100()["peaks"] if p["track"])
@@ -103,6 +151,10 @@ def test_small_gpx_served(monkeypatch, tmp_path):
         assert "<trkpt" in r.text and "OpenStreetMap" in r.text
         assert c.get("/tracks/small-..%2Fsmall100.json").status_code == 404
         assert c.get("/tracks/evil-1.gpx").status_code == 404
+        p2 = next(p for p in extras.small100()["peaks"] if len(p["tracks"]) > 1)
+        assert c.get(f"/tracks/{p2['tracks'][1]['file']}").status_code == 200
+        assert c.get("/tracks/small-1-22.gpx").status_code == 404
+        assert c.get("/tracks/small-1.gpx%0A").status_code == 404
 
 
 def test_en_names(monkeypatch, tmp_path):

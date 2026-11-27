@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #43 三汀山：咬人狗坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2112345723"><text>OpenStreetMap relation 2112345723</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.139136" lon="120.752610"><ele>480</ele><name>三汀山</name></wpt>
+<wpt lat="24.139302" lon="120.740926"><name>登山口（東平路2巷）</name></wpt>
+<trk><name>小百岳 #43 三汀山：咬人狗坑步道</name>
+<trkseg>
+<trkpt lat="24.139302" lon="120.740926"><ele>141</ele></trkpt>
+<trkpt lat="24.139201" lon="120.741386"><ele>150</ele></trkpt>
+<trkpt lat="24.138978" lon="120.741800"><ele>167</ele></trkpt>
+<trkpt lat="24.138823" lon="120.742262"><ele>177</ele></trkpt>
+<trkpt lat="24.138618" lon="120.742677"><ele>185</ele></trkpt>
+<trkpt lat="24.138974" lon="120.742818"><ele>205</ele></trkpt>
+<trkpt lat="24.139112" lon="120.743276"><ele>219</ele></trkpt>
+<trkpt lat="24.139214" lon="120.743744"><ele>222</ele></trkpt>
+<trkpt lat="24.139244" lon="120.744212"><ele>227</ele></trkpt>
+<trkpt lat="24.139406" lon="120.744665"><ele>239</ele></trkpt>
+<trkpt lat="24.139738" lon="120.744462"><ele>227</ele></trkpt>
+<trkpt lat="24.140092" lon="120.744606"><ele>234</ele></trkpt>
+<trkpt lat="24.140318" lon="120.744872"><ele>246</ele></trkpt>
+<trkpt lat="24.140401" lon="120.745321"><ele>253</ele></trkpt>
+<trkpt lat="24.140287" lon="120.745784"><ele>263</ele></trkpt>
+<trkpt lat="24.140164" lon="120.746250"><ele>283</ele></trkpt>
+<trkpt lat="24.139901" lon="120.746588"><ele>297</ele></trkpt>
+<trkpt lat="24.139725" lon="120.746857"><ele>310</ele></trkpt>
+<trkpt lat="24.139828" lon="120.747299"><ele>336</ele></trkpt>
+<trkpt lat="24.139700" lon="120.747661"><ele>346</ele></trkpt>
+<trkpt lat="24.139434" lon="120.748013"><ele>346</ele></trkpt>
+<trkpt lat="24.139703" lon="120.748395"><ele>354</ele></trkpt>
+<trkpt lat="24.139911" lon="120.748802"><ele>354</ele></trkpt>
+<trkpt lat="24.139999" lon="120.749243"><ele>360</ele></trkpt>
+<trkpt lat="24.139970" lon="120.749727"><ele>382</ele></trkpt>
+<trkpt lat="24.140006" lon="120.750182"><ele>388</ele></trkpt>
+<trkpt lat="24.139759" lon="120.750585"><ele>393</ele></trkpt>
+<trkpt lat="24.139661" lon="120.751064"><ele>405</ele></trkpt>
+<trkpt lat="24.139595" lon="120.751548"><ele>416</ele></trkpt>
+<trkpt lat="24.139587" lon="120.752037"><ele>430</ele></trkpt>
+<trkpt lat="24.139746" lon="120.752489"><ele>466</ele></trkpt>
+<trkpt lat="24.140018" lon="120.752878"><ele>455</ele></trkpt>
+<trkpt lat="24.140099" lon="120.753122"><ele>455</ele></trkpt>
+<trkpt lat="24.139683" lon="120.752942"><ele>469</ele></trkpt>
+<trkpt lat="24.139282" lon="120.752727"><ele>479</ele></trkpt>
+<trkpt lat="24.139136" lon="120.752610"><ele>480</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

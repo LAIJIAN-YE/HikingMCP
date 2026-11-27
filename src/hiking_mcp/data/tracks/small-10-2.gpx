@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #10 五分山：由靜安路三段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440737"><text>OpenStreetMap relation 2268440737</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.070953" lon="121.780662"><ele>757</ele><name>五分山</name></wpt>
+<wpt lat="25.069094" lon="121.788169"><name>登山口（靜安路三段）</name></wpt>
+<trk><name>小百岳 #10 五分山：由靜安路三段</name>
+<trkseg>
+<trkpt lat="25.069094" lon="121.788169"><ele>422</ele></trkpt>
+<trkpt lat="25.069370" lon="121.787778"><ele>433</ele></trkpt>
+<trkpt lat="25.069584" lon="121.787347"><ele>444</ele></trkpt>
+<trkpt lat="25.069703" lon="121.786869"><ele>459</ele></trkpt>
+<trkpt lat="25.069774" lon="121.786380"><ele>477</ele></trkpt>
+<trkpt lat="25.069616" lon="121.785915"><ele>490</ele></trkpt>
+<trkpt lat="25.069439" lon="121.785460"><ele>507</ele></trkpt>
+<trkpt lat="25.069221" lon="121.785036"><ele>531</ele></trkpt>
+<trkpt lat="25.068822" lon="121.784807"><ele>558</ele></trkpt>
+<trkpt lat="25.068772" lon="121.784393"><ele>570</ele></trkpt>
+<trkpt lat="25.068940" lon="121.783953"><ele>585</ele></trkpt>
+<trkpt lat="25.069169" lon="121.783630"><ele>597</ele></trkpt>
+<trkpt lat="25.069324" lon="121.783232"><ele>621</ele></trkpt>
+<trkpt lat="25.069410" lon="121.782867"><ele>642</ele></trkpt>
+<trkpt lat="25.069725" lon="121.782541"><ele>668</ele></trkpt>
+<trkpt lat="25.069908" lon="121.782132"><ele>687</ele></trkpt>
+<trkpt lat="25.070210" lon="121.781847"><ele>699</ele></trkpt>
+<trkpt lat="25.070441" lon="121.781461"><ele>713</ele></trkpt>
+<trkpt lat="25.070873" lon="121.781370"><ele>727</ele></trkpt>
+<trkpt lat="25.070799" lon="121.781034"><ele>740</ele></trkpt>
+<trkpt lat="25.070958" lon="121.780666"><ele>748</ele></trkpt>
+<trkpt lat="25.070953" lon="121.780662"><ele>748</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

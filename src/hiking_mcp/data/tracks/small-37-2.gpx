@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #37 馬那邦山：馬那邦山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1513715598"><text>OpenStreetMap relation 1513715598</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.367231" lon="120.913804"><ele>1407</ele><name>馬那邦山</name></wpt>
+<wpt lat="24.379627" lon="120.911884"><name>登山口（珠湖農路）</name></wpt>
+<trk><name>小百岳 #37 馬那邦山：馬那邦山步道</name>
+<trkseg>
+<trkpt lat="24.379627" lon="120.911884"><ele>921</ele></trkpt>
+<trkpt lat="24.379704" lon="120.911410"><ele>924</ele></trkpt>
+<trkpt lat="24.379820" lon="120.910982"><ele>925</ele></trkpt>
+<trkpt lat="24.379566" lon="120.910607"><ele>939</ele></trkpt>
+<trkpt lat="24.379630" lon="120.910122"><ele>944</ele></trkpt>
+<trkpt lat="24.379259" lon="120.910264"><ele>961</ele></trkpt>
+<trkpt lat="24.378859" lon="120.910480"><ele>967</ele></trkpt>
+<trkpt lat="24.378585" lon="120.910233"><ele>995</ele></trkpt>
+<trkpt lat="24.378802" lon="120.909809"><ele>1005</ele></trkpt>
+<trkpt lat="24.379058" lon="120.909460"><ele>1008</ele></trkpt>
+<trkpt lat="24.379465" lon="120.909259"><ele>1010</ele></trkpt>
+<trkpt lat="24.379645" lon="120.908846"><ele>1011</ele></trkpt>
+<trkpt lat="24.379338" lon="120.908690"><ele>1021</ele></trkpt>
+<trkpt lat="24.378951" lon="120.908903"><ele>1028</ele></trkpt>
+<trkpt lat="24.378585" lon="120.909181"><ele>1031</ele></trkpt>
+<trkpt lat="24.378254" lon="120.909492"><ele>1042</ele></trkpt>
+<trkpt lat="24.378000" lon="120.909898"><ele>1054</ele></trkpt>
+<trkpt lat="24.377734" lon="120.910286"><ele>1067</ele></trkpt>
+<trkpt lat="24.377343" lon="120.910520"><ele>1086</ele></trkpt>
+<trkpt lat="24.377083" lon="120.910909"><ele>1101</ele></trkpt>
+<trkpt lat="24.376745" lon="120.911185"><ele>1118</ele></trkpt>
+<trkpt lat="24.376339" lon="120.911385"><ele>1135</ele></trkpt>
+<trkpt lat="24.376103" lon="120.911749"><ele>1145</ele></trkpt>
+<trkpt lat="24.375825" lon="120.912082"><ele>1162</ele></trkpt>
+<trkpt lat="24.375448" lon="120.912347"><ele>1173</ele></trkpt>
+<trkpt lat="24.375039" lon="120.912433"><ele>1183</ele></trkpt>
+<trkpt lat="24.374697" lon="120.912673"><ele>1201</ele></trkpt>
+<trkpt lat="24.374482" lon="120.913101"><ele>1212</ele></trkpt>
+<trkpt lat="24.374160" lon="120.913405"><ele>1224</ele></trkpt>
+<trkpt lat="24.373744" lon="120.913526"><ele>1238</ele></trkpt>
+<trkpt lat="24.373336" lon="120.913581"><ele>1247</ele></trkpt>
+<trkpt lat="24.372897" lon="120.913498"><ele>1253</ele></trkpt>
+<trkpt lat="24.372450" lon="120.913541"><ele>1254</ele></trkpt>
+<trkpt lat="24.372014" lon="120.913628"><ele>1262</ele></trkpt>
+<trkpt lat="24.371574" lon="120.913686"><ele>1271</ele></trkpt>
+<trkpt lat="24.371130" lon="120.913628"><ele>1263</ele></trkpt>
+<trkpt lat="24.370683" lon="120.913583"><ele>1260</ele></trkpt>
+<trkpt lat="24.370257" lon="120.913732"><ele>1276</ele></trkpt>
+<trkpt lat="24.369845" lon="120.913915"><ele>1289</ele></trkpt>
+<trkpt lat="24.369410" lon="120.914011"><ele>1302</ele></trkpt>
+<trkpt lat="24.368972" lon="120.914054"><ele>1318</ele></trkpt>
+<trkpt lat="24.368528" lon="120.914071"><ele>1334</ele></trkpt>
+<trkpt lat="24.368122" lon="120.913961"><ele>1368</ele></trkpt>
+<trkpt lat="24.368010" lon="120.913594"><ele>1371</ele></trkpt>
+<trkpt lat="24.367579" lon="120.913714"><ele>1386</ele></trkpt>
+<trkpt lat="24.367151" lon="120.913637"><ele>1387</ele></trkpt>
+<trkpt lat="24.367231" lon="120.913804"><ele>1380</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

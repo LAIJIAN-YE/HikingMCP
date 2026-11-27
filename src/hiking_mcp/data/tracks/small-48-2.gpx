@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #48 橫山：橫山觀日步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2283843201"><text>OpenStreetMap relation 2283843201</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.889209" lon="120.631578"><ele>443</ele><name>橫山</name></wpt>
+<wpt lat="23.888673" lon="120.627747"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #48 橫山：橫山觀日步道</name>
+<trkseg>
+<trkpt lat="23.888673" lon="120.627747"><ele>403</ele></trkpt>
+<trkpt lat="23.888731" lon="120.628209"><ele>409</ele></trkpt>
+<trkpt lat="23.888869" lon="120.627865"><ele>413</ele></trkpt>
+<trkpt lat="23.889018" lon="120.627412"><ele>419</ele></trkpt>
+<trkpt lat="23.889213" lon="120.626982"><ele>408</ele></trkpt>
+<trkpt lat="23.889405" lon="120.627015"><ele>414</ele></trkpt>
+<trkpt lat="23.889321" lon="120.627493"><ele>428</ele></trkpt>
+<trkpt lat="23.889281" lon="120.627974"><ele>431</ele></trkpt>
+<trkpt lat="23.889233" lon="120.628458"><ele>433</ele></trkpt>
+<trkpt lat="23.889236" lon="120.628947"><ele>437</ele></trkpt>
+<trkpt lat="23.889201" lon="120.629437"><ele>439</ele></trkpt>
+<trkpt lat="23.889163" lon="120.629920"><ele>435</ele></trkpt>
+<trkpt lat="23.889152" lon="120.630409"><ele>435</ele></trkpt>
+<trkpt lat="23.889329" lon="120.630839"><ele>440</ele></trkpt>
+<trkpt lat="23.889176" lon="120.631266"><ele>439</ele></trkpt>
+<trkpt lat="23.889210" lon="120.631579"><ele>436</ele></trkpt>
+<trkpt lat="23.889209" lon="120.631578"><ele>436</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #13 南港山（最近車道 → 山頂）</name>
+<name>小百岳 #13 南港山：南港山峭壁攀岩線橫向步道</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/5585727570"><text>OpenStreetMap relation 5585727570</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="25.025599" lon="121.586236"><ele>375</ele><name>南港山</name></wpt>
-<wpt lat="25.022703" lon="121.580690"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #13 南港山（最近車道 → 山頂）</name>
+<wpt lat="25.022703" lon="121.580690"><name>登山口（信義路五段150巷）</name></wpt>
+<trk><name>小百岳 #13 南港山：南港山峭壁攀岩線橫向步道</name>
 <trkseg>
 <trkpt lat="25.022703" lon="121.580690"><ele>96</ele></trkpt>
 <trkpt lat="25.022970" lon="121.580865"><ele>101</ele></trkpt>

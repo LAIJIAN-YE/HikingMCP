@@ -515,6 +515,43 @@ def search_popular_trails(
 
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def estimate_hiking_time(
+    gpx_text: str = "", distance_km: float = 0, ascent_m: float = 0, descent_m: float = 0, pace_factor: float = 1.0
+) -> dict:
+    """估算登山行程時間（不含休息）。可以給 GPX 內容，或直接給距離與上升／下降。
+
+    用公開的 DIN 33466 健行時間公式（水平 4 km/h、上升 300 m/h、下降 500 m/h），另附 Tobler 健行函數的結果。
+    GPX 若有時間戳記（別人或自己的實際紀錄），會算出實際移動時間與速度係數（實際 ÷ 公式），
+    可以把這個係數當作 pace_factor，套用到其他路線。上河時間是上河文化的著作，這裡不使用。
+
+    Args:
+        gpx_text: GPX 檔的文字內容（上限 20 MB）。有給就忽略距離與爬升參數。
+        distance_km: 沒有 GPX 時的路線距離（公里）。
+        ascent_m: 累積上升（公尺）。
+        descent_m: 累積下降（公尺）。
+        pace_factor: 你的速度係數，1 = 標準，0.8 = 比標準快 20%，1.3 = 慢 30%。
+    """
+    from .effort import analyze_gpx, din_hours, effort
+
+    pf = min(max(pace_factor or 1.0, 0.3), 3.0)
+    if gpx_text.strip():
+        try:
+            r = analyze_gpx(gpx_text)
+        except ValueError as e:
+            return {"error": str(e)}
+    else:
+        if distance_km <= 0:
+            return {"error": "請提供 gpx_text，或 distance_km（以及 ascent_m、descent_m）"}
+        r = {"distance_km": distance_km, "ascent_m": ascent_m, "descent_m": descent_m,
+             "din_h": din_hours(distance_km, ascent_m, descent_m), **(effort(distance_km, ascent_m) or {})}
+    r["your_estimate_h"] = round(r["din_h"] * pf, 2)
+    r["pace_factor_used"] = pf
+    r["method"] = "DIN 33466：時間 = max(水平, 垂直) + min(水平, 垂直)/2；水平 = 公里/4，垂直 = 上升/300 + 下降/500（小時）"
+    r["note"] = "預估不含休息與拍照；高海拔、負重、路況差時要再加時間。"
+    return r
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def list_national_parks() -> dict:
     """列出臺灣所有國家公園的登山/生態保護區申請規定與管道：哪些在一站式服務網（可即時查詢），
     哪些要到管理處自己的系統（陽明山磺嘴山、墾丁南仁山/龍坑），哪些不需申請。"""

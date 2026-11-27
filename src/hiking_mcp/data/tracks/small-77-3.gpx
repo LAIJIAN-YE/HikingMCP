@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #77 壽山：天堂路 (排水道, 雨後勿入)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4936308096"><text>OpenStreetMap relation 4936308096</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.642019" lon="120.265562"><ele>356</ele><name>壽山</name></wpt>
+<wpt lat="22.649595" lon="120.273390"><name>登山口（青泉街）</name></wpt>
+<trk><name>小百岳 #77 壽山：天堂路 (排水道, 雨後勿入)</name>
+<trkseg>
+<trkpt lat="22.649595" lon="120.273390"><ele>8</ele></trkpt>
+<trkpt lat="22.649478" lon="120.273186"><ele>10</ele></trkpt>
+<trkpt lat="22.649030" lon="120.273153"><ele>10</ele></trkpt>
+<trkpt lat="22.648581" lon="120.273120"><ele>12</ele></trkpt>
+<trkpt lat="22.648175" lon="120.273042"><ele>11</ele></trkpt>
+<trkpt lat="22.647818" lon="120.272785"><ele>12</ele></trkpt>
+<trkpt lat="22.647455" lon="120.272632"><ele>14</ele></trkpt>
+<trkpt lat="22.647006" lon="120.272662"><ele>15</ele></trkpt>
+<trkpt lat="22.646557" lon="120.272639"><ele>15</ele></trkpt>
+<trkpt lat="22.646114" lon="120.272558"><ele>21</ele></trkpt>
+<trkpt lat="22.645676" lon="120.272584"><ele>23</ele></trkpt>
+<trkpt lat="22.645234" lon="120.272672"><ele>24</ele></trkpt>
+<trkpt lat="22.644836" lon="120.272862"><ele>24</ele></trkpt>
+<trkpt lat="22.644738" lon="120.273321"><ele>17</ele></trkpt>
+<trkpt lat="22.644623" lon="120.273601"><ele>18</ele></trkpt>
+<trkpt lat="22.644525" lon="120.273166"><ele>23</ele></trkpt>
+<trkpt lat="22.644164" lon="120.273011"><ele>33</ele></trkpt>
+<trkpt lat="22.643822" lon="120.272812"><ele>48</ele></trkpt>
+<trkpt lat="22.643470" lon="120.272711"><ele>65</ele></trkpt>
+<trkpt lat="22.643102" lon="120.272591"><ele>77</ele></trkpt>
+<trkpt lat="22.642705" lon="120.272526"><ele>93</ele></trkpt>
+<trkpt lat="22.642511" lon="120.272198"><ele>103</ele></trkpt>
+<trkpt lat="22.642226" lon="120.272368"><ele>104</ele></trkpt>
+<trkpt lat="22.641969" lon="120.272039"><ele>102</ele></trkpt>
+<trkpt lat="22.641597" lon="120.271811"><ele>103</ele></trkpt>
+<trkpt lat="22.641199" lon="120.271586"><ele>104</ele></trkpt>
+<trkpt lat="22.640868" lon="120.271262"><ele>111</ele></trkpt>
+<trkpt lat="22.640738" lon="120.270838"><ele>125</ele></trkpt>
+<trkpt lat="22.640835" lon="120.270404"><ele>139</ele></trkpt>
+<trkpt lat="22.641050" lon="120.270037"><ele>155</ele></trkpt>
+<trkpt lat="22.641281" lon="120.269652"><ele>172</ele></trkpt>
+<trkpt lat="22.641022" lon="120.269282"><ele>179</ele></trkpt>
+<trkpt lat="22.640659" lon="120.268999"><ele>180</ele></trkpt>
+<trkpt lat="22.640229" lon="120.268862"><ele>174</ele></trkpt>
+<trkpt lat="22.639939" lon="120.268616"><ele>182</ele></trkpt>
+<trkpt lat="22.640258" lon="120.268367"><ele>195</ele></trkpt>
+<trkpt lat="22.640663" lon="120.268244"><ele>205</ele></trkpt>
+<trkpt lat="22.640953" lon="120.267932"><ele>218</ele></trkpt>
+<trkpt lat="22.640940" lon="120.267487"><ele>227</ele></trkpt>
+<trkpt lat="22.641262" lon="120.267240"><ele>235</ele></trkpt>
+<trkpt lat="22.641689" lon="120.267243"><ele>242</ele></trkpt>
+<trkpt lat="22.641884" lon="120.266834"><ele>263</ele></trkpt>
+<trkpt lat="22.642074" lon="120.266400"><ele>284</ele></trkpt>
+<trkpt lat="22.642061" lon="120.266137"><ele>294</ele></trkpt>
+<trkpt lat="22.642071" lon="120.265665"><ele>313</ele></trkpt>
+<trkpt lat="22.642019" lon="120.265562"><ele>315</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

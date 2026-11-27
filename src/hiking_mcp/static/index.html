@@ -339,6 +339,34 @@
   .lv.l3 { color: var(--lake); }
   .lv.l4 { color: #A46A12; }
   .lv.l5, .lv.l6 { color: var(--full); }
+  .sources { max-width: 1400px; margin: 8px auto 0; padding: 0 28px 120px; font-size: 13px; color: var(--muted); }
+  .sources summary { cursor: pointer; font-weight: 600; color: var(--ink); padding: 8px 0; }
+  .sources ul { margin: 4px 0 8px; padding-left: 1.2em; display: grid; gap: 4px; max-width: 100ch; }
+  @media (max-width: 640px) { .sources { padding: 0 16px 120px; } }
+  /* GPX 估時 */
+  .drop { border: 2px dashed var(--line); border-radius: 12px; padding: 22px 16px; text-align: center; background: var(--paper-2); }
+  .drop.over { border-color: var(--lake); }
+  .drop input[type=file] { margin-top: 10px; max-width: 100%; }
+  .drop p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
+  .gstats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px 16px; margin: 16px 0; }
+  .gstats div { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .gstats dt { font-size: 12px; color: var(--muted); }
+  .gstats dd { margin: 2px 0 0; font-size: 20px; font-weight: 700; }
+  .gstats .big { border-color: var(--plenty); box-shadow: inset 3px 0 0 var(--plenty); }
+  .profile { width: 100%; height: 150px; display: block; margin: 8px 0 4px; }
+  .profile path.area { fill: var(--paper-2); stroke: none; }
+  .profile path.line { fill: none; stroke: var(--lake); stroke-width: 2; }
+  .profile text { font-size: 11px; fill: var(--muted); }
+  .pace { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; margin: 12px 0; }
+  .pace input[type=number] { width: 5em; }
+  .pace b { font-size: 18px; }
+  .routecards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .routecards li { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; }
+  .routecards li:first-child { border-color: var(--plenty); }
+  .routecards .rt { font-weight: 700; }
+  .routecards .rm { font-size: 13px; color: var(--muted); }
+  .timeline { font-size: 13.5px; }
+  .gpxlinks a { margin-right: 6px; }
   .badge.alt { border-color: var(--full); color: var(--full); background: none; }
   .navrow { margin: 0 0 8px; }
   .facts dd small { font-weight: 400; color: var(--muted); font-size: 12px; }
@@ -415,6 +443,7 @@
       <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋缺額</button>
       <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="viewBaiyue">百岳路線</button>
       <button role="tab" id="tabTrails" data-view="trails" aria-selected="false" aria-controls="viewTrails" data-i18n="viewTrails">郊山步道</button>
+      <button role="tab" id="tabGpx" data-view="gpx" aria-selected="false" aria-controls="viewGpx" data-i18n="viewGpx">GPX 估時</button>
       <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
       <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
     </div>
@@ -433,6 +462,7 @@
     <button class="park" data-park="林業署" aria-pressed="false"></button>
   </nav>
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
+  <div class="bigtitle" id="gpxTitle" hidden><span data-i18n="gpxTitle">要爬多久？</span><small data-i18n="gpxSub">上傳 GPX（自己或別人的紀錄都可以），用公開公式估算行程時間，並算出你的速度</small></div>
   <div class="bigtitle" id="trailsTitle" hidden><span data-i18n="trailsTitle">郊山與步道</span><small data-i18n="trailsSub">小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請</small></div>
   <div class="mine-head" id="mineTitle" hidden>
     <div class="count"><b id="mineDone">0</b><span>/ 100</span></div>
@@ -526,6 +556,24 @@
     <p class="note" id="trNote"></p>
   </section>
 
+  <!-- GPX 估時 -->
+  <section id="viewGpx" role="tabpanel" aria-labelledby="tabGpx" hidden>
+    <div class="drop" id="gpxDrop">
+      <b data-i18n="gpxDrop">把 GPX 檔拖到這裡，或選擇檔案</b>
+      <div><input type="file" id="gpxFile" accept=".gpx,application/gpx+xml,application/xml,text/xml" data-i18n-aria="gpxPick"></div>
+      <p data-i18n="gpxPrivacy">檔案只在你的瀏覽器裡分析，不會上傳到伺服器。</p>
+    </div>
+    <p class="status" id="gpxStatus" aria-live="polite"></p>
+    <div id="gpxResult"></div>
+    <div class="pace" id="paceBox">
+      <label for="paceInput"><span data-i18n="paceLabel">我的速度係數</span></label>
+      <input type="number" id="paceInput" min="0.4" max="2.5" step="0.05" value="1">
+      <b id="paceText"></b>
+      <button class="text-btn" id="paceReset" data-i18n="paceReset">恢復標準</button>
+    </div>
+    <p class="note" data-i18n="gpxNote">時間用公開的 DIN 33466 健行時間公式：水平每小時 4 公里、上升每小時 300 公尺、下降每小時 500 公尺，總時間 = 較大者 ＋ 較小者的一半，不含休息。另附 Tobler 健行函數的結果對照。GPX 有時間戳記時，會算出實際移動時間（扣掉停留），實際 ÷ 公式 就是速度係數；設成你的係數後，百岳、小百岳每條路線的時間都會依你的速度換算。上河時間是上河文化的實測著作，這裡不使用也不推算。</p>
+  </section>
+
   <!-- 我的百岳 -->
   <section id="viewMine" role="tabpanel" aria-labelledby="tabMine" hidden>
     <div class="codebox" id="codeBox">
@@ -571,6 +619,24 @@
     <p class="note" data-i18n="watchNote">在「山屋缺額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。</p>
   </section>
 </main>
+
+<footer class="sources" id="sources">
+  <details>
+    <summary data-i18n="srcTitle">資料來源與參考網站</summary>
+    <ul>
+      <li><a href="https://hike.taiwan.gov.tw/" target="_blank" rel="noopener">臺灣登山申請一站式服務網</a>：山屋／營地床位、路線開放狀態、公告（即時查詢；依〈政府網站資料開放宣告〉再利用）</li>
+      <li>國家公園管理處：<a href="https://www.ysnp.gov.tw/" target="_blank" rel="noopener">玉山</a>、<a href="https://www.spnp.gov.tw/" target="_blank" rel="noopener">雪霸</a>、<a href="https://www.taroko.gov.tw/" target="_blank" rel="noopener">太魯閣</a>、<a href="https://www.nps.gov.tw/" target="_blank" rel="noopener">國家公園署</a>：入園申請規定、抽籤與申請時程</li>
+      <li>農業部林業及自然保育署：<a href="https://recreation.forest.gov.tw/" target="_blank" rel="noopener">台灣山林悠遊網</a>（山屋申請、步道公告）、<a href="https://data.gov.tw/dataset/71520" target="_blank" rel="noopener">自然步道基本資料（開放資料）</a>，<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權條款第 1 版</a></li>
+      <li>維基百科 <a href="https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3" target="_blank" rel="noopener">台灣百岳</a>、<a href="https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%B0%8F%E7%99%BE%E5%B2%B3" target="_blank" rel="noopener">台灣小百岳</a>（CC BY-SA 4.0）；小百岳官方清單：教育部體育署 <a href="https://isports.sa.gov.tw/" target="_blank" rel="noopener">i 運動資訊平台</a></li>
+      <li>百岳 A/B/C 舊制分級：雪霸國家公園管理處「官方版台灣百岳分級」（約 2015 年），依台灣登山協會 PDF 與網路整理表交叉比對</li>
+      <li>軌跡、山頂座標、路網：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors（ODbL）</a>；海拔：SRTM 30 m，經 <a href="https://www.opentopodata.org/datasets/srtm/" target="_blank" rel="noopener">OpenTopoData</a></li>
+      <li>行程時間公式：DIN 33466（<a href="https://de.wikipedia.org/wiki/Marschzeitberechnung" target="_blank" rel="noopener">Marschzeitberechnung</a>）、<a href="https://en.wikipedia.org/wiki/Tobler%27s_hiking_function" target="_blank" rel="noopener">Tobler 健行函數</a></li>
+      <li>導航與地圖連結：<a href="https://developers.google.com/maps/documentation/urls/get-started" target="_blank" rel="noopener">Google Maps URLs</a></li>
+      <li>英文山名、地名：依漢語拼音音譯（pypinyin），官方英文名稱可能不同</li>
+    </ul>
+    <p data-i18n="srcNote">本站只整理公開與開放資料，申請、規定與路況請以各官方網站最新公告為準。</p>
+  </details>
+</footer>
 
 <aside id="detail" hidden aria-live="polite">
   <button class="close" data-i18n-aria="close">×</button>
@@ -803,6 +869,42 @@
   // 入園前幾天就截止申請，月底時本月幾乎沒有可申請的日子，所以 20 日以後預設看下個月
   const start = today.getDate() > 20 ? new Date(today.getFullYear(), today.getMonth() + 1, 1) : today;
   Object.assign(STR.zh, {
+    viewGpx: "GPX 估時", gpxTitle: "要爬多久？", gpxSub: "上傳 GPX（自己或別人的紀錄都可以），用公開公式估算行程時間，並算出你的速度",
+    gpxDrop: "把 GPX 檔拖到這裡，或選擇檔案", gpxPick: "選擇 GPX 檔", gpxPrivacy: "檔案只在你的瀏覽器裡分析，不會上傳到伺服器。",
+    paceLabel: "我的速度係數", paceReset: "恢復標準",
+    paceText: (f) => f === 1 ? "標準速度" : f < 1 ? `比標準快 ${Math.round((1 - f) * 100)}%` : `比標準慢 ${Math.round((f - 1) * 100)}%`,
+    gpxNote: "時間用公開的 DIN 33466 健行時間公式：水平每小時 4 公里、上升每小時 300 公尺、下降每小時 500 公尺，總時間 = 較大者 ＋ 較小者的一半，不含休息。另附 Tobler 健行函數的結果對照。GPX 有時間戳記時，會算出實際移動時間（扣掉停留），實際 ÷ 公式 就是速度係數；設成你的係數後，百岳、小百岳每條路線的時間都會依你的速度換算。上河時間是上河文化的實測著作，這裡不使用也不推算。",
+    gpxReading: "分析中…", gpxBad: "讀不到軌跡點：請確認是 GPX 檔（含 trkpt 或 rtept）。", gpxTooBig: "檔案太大（上限 20 MB）。",
+    gDist: "距離", gUp: "累積上升", gDown: "累積下降", gMax: "最高點", gDin: "公式預估（DIN 33466）", gTobler: "Tobler 估算",
+    gYou: "依你的速度", gElapsed: "紀錄總時間", gMoving: "實際移動時間", gFactor: "這份紀錄的速度係數",
+    gUseFactor: "設成我的速度", gUsed: "已設定，各路線時間會依這個速度換算", gNoEle: "這個 GPX 沒有海拔資料，只用距離估算，爬升會被低估。",
+    gNoTime: "這個 GPX 沒有時間戳記，所以只能用公式估算；想知道自己的速度，請上傳你自己走過的紀錄。",
+    gProfile: "海拔剖面", gStart: "起點導航",
+    hm: (h) => { const m = Math.round(h * 60); return m < 60 ? `${m} 分鐘` : `${Math.floor(m / 60)} 小時${m % 60 ? ` ${m % 60} 分` : ""}`; },
+    oneWay: "單程", roundTrip: "來回", aboutTime: (a) => `預估 ${a}`, yourPace: (a) => `依你的速度 ${a}`,
+    routesN: (n) => `${n} 條路線`, routeNo: (i) => `路線 ${i}`, colTimeEst: "預估時間",
+    hours: (n) => `約 ${n} 小時`, underHour: "1 小時內", rtHours: (s) => `來回${s}`, secSmallTracks: (n) => `登頂路線（${n} 條，最近車道 → 山頂）`,
+    srcTitle: "資料來源與參考網站", srcNote: "本站只整理公開與開放資料，申請、規定與路況請以各官方網站最新公告為準。",
+  });
+  Object.assign(STR.en, {
+    viewGpx: "GPX timing", gpxTitle: "How long will it take?", gpxSub: "Upload a GPX (your own or someone else's) to estimate hiking time with public formulas and work out your pace",
+    gpxDrop: "Drop a GPX file here, or choose one", gpxPick: "Choose a GPX file", gpxPrivacy: "The file is analysed in your browser and never uploaded.",
+    paceLabel: "My pace factor", paceReset: "Reset",
+    paceText: (f) => f === 1 ? "Standard pace" : f < 1 ? `${Math.round((1 - f) * 100)}% faster than standard` : `${Math.round((f - 1) * 100)}% slower than standard`,
+    gpxNote: "Times use the public DIN 33466 hiking-time formula: 4 km/h on the flat, 300 m/h up, 500 m/h down; total = the larger part plus half the smaller, without breaks. Tobler's hiking function is shown for comparison. If the GPX has timestamps, the actual moving time (without stops) divided by the formula gives a pace factor; set it as yours and every route time on this site is scaled to your pace. Shangri-La (上河) map times are copyrighted measurements and are not used or reproduced.",
+    gpxReading: "Analysing…", gpxBad: "No track points found. Make sure it's a GPX file with trkpt or rtept.", gpxTooBig: "File too large (20 MB max).",
+    gDist: "Distance", gUp: "Total climb", gDown: "Total descent", gMax: "High point", gDin: "Formula (DIN 33466)", gTobler: "Tobler estimate",
+    gYou: "At your pace", gElapsed: "Recorded total time", gMoving: "Moving time", gFactor: "Pace factor of this record",
+    gUseFactor: "Use as my pace", gUsed: "Saved. Route times now use this pace", gNoEle: "This GPX has no elevation, so only distance is used and climbing is underestimated.",
+    gNoTime: "This GPX has no timestamps, so only the formula applies. Upload a track you recorded yourself to find your pace.",
+    gProfile: "Elevation profile", gStart: "Navigate to start",
+    hm: (h) => { const m = Math.round(h * 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`; },
+    oneWay: "one way", roundTrip: "round trip", aboutTime: (a) => `about ${a}`, yourPace: (a) => `${a} at your pace`,
+    routesN: (n) => `${n} routes`, routeNo: (i) => `Route ${i}`, colTimeEst: "Est. time",
+    hours: (n) => `about ${n} h`, underHour: "under 1 h", rtHours: (s) => `round trip ${s}`, secSmallTracks: (n) => `Summit routes (${n}, nearest road → summit)`,
+    srcTitle: "Data sources and references", srcNote: "This site only compiles public and open data. Check each official site for the latest rules, applications and trail conditions.",
+  });
+  Object.assign(STR.zh, {
     viewTrails: "郊山步道", trailsTitle: "郊山與步道", trailsSub: "小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請",
     trKind: "清單", trSmall: "小百岳", trForest: "林業署步道", trSearch: "搜尋山名或步道", trCounty: "縣市", trAllCounty: "全部縣市",
     trLevel: "體力等級", trAllLevel: "全部等級", trLevelOpt: (n) => `${EFFORT_ZH[n]}以下`, lvShort: (n) => `${n} 級`,
@@ -883,7 +985,7 @@
     if (saved.metric) state.metric = saved.metric;
     if (saved.mode === "day" || saved.mode === "month") state.mode = saved.mode;
     if (saved.lang === "en") lang = "en";
-    if (["baiyue", "trails", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
+    if (["baiyue", "trails", "gpx", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
   } catch { /* 無痕模式等情況讀不到也沒關係 */ }
 
   const $ = (s) => document.querySelector(s);
@@ -1412,8 +1514,13 @@
     const lowTh = tr.flatMap((x) => x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
     const tracks = tr.length
       ? (lowTh ? `<div class="linkrow navrow">${navLink(lowTh.nav_url, lowTh.ele != null ? t("navAt", lowTh.ele) : t("nav"))}</div>` : "") +
-        `<ul class="tracklist">${tr.slice(0, 4).map((x) =>
-          `<li><span>${effBadge(x)} ${esc(t("trackLine", x))}</span><a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></li>`).join("")}</ul>` +
+        `<ul class="routecards">${tr.map((x) => {
+          const th = (x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
+          return `<li><span class="rt">${effBadge(x)}${altBadge(x)} ${esc(x.name)}</span><span class="rm">${esc(t("trackLine", x))}</span>` +
+            `<span class="timeline">${esc(timeText(x))}</span><span class="linkrow">` +
+            (th ? navLink(th.nav_url, t("navAt", th.ele)) : "") +
+            `<a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></span></li>`;
+        }).join("")}</ul>` +
         `<p class="pnote">${esc(t("effortNote"))}</p>`
       : `<p class="track none">${esc(t("noTrack"))}</p>`;
     const chips = p.cabins.map((c) => `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`);
@@ -1519,19 +1626,31 @@
   }
 
   // 電腦：一張表看完全部欄位；手機：一列只放名稱與兩三個重點，其餘點進面板
+  // 小百岳：欄位跟林業署步道一致（名稱、位置、長度、海拔、體力、所需時間），另加 GPX；時間取到小時
   function smallTable(items) {
-    return `<div class="lwrap"><table class="ltable"><thead><tr><th>${esc(t("colNo"))}</th><th>${esc(t("colName"))}</th>` +
-      `<th>${esc(t("colHeight"))}</th><th>${esc(t("colCounty"))}</th><th>${esc(t("colRoute"))}</th><th>${esc(t("colGpx"))}</th><th>${esc(t("colNote"))}</th></tr></thead><tbody>` +
-      items.map((p) => `<tr><td class="num">${p.no}</td>` +
-        `<td><button class="nm" data-small="${p.no}" aria-haspopup="dialog">${esc(nm(p.name))}</button>${p.alias ? `<span class="alias">${esc(nmList(p.alias))}</span>` : ""}</td>` +
-        `<td class="num">${p.height_m != null ? esc(t("height", num(p.height_m))) : "—"}</td><td class="nowrap">${esc(nm(p.district))}</td>` +
-        `<td class="nowrap">${smallRoute(p)}</td><td>${gpxLink(p)}</td><td class="wide">${esc(p.note)}</td></tr>`).join("") +
-      `</tbody></table></div>`;
+    const cols = ["colName", "colLoc", "colLen", "colAlt", "colEffort", "colTime", "colGpx"];
+    return `<div class="lwrap"><table class="ltable"><thead><tr>${cols.map((c) => `<th>${esc(t(c))}</th>`).join("")}</tr></thead><tbody>` +
+      items.map((p) => {
+        const b = p.track;
+        return `<tr><td><button class="nm" data-small="${p.no}" aria-haspopup="dialog">${esc(nm(p.name))}</button>` +
+          `<span class="alias">#${p.no}${p.alias ? `・${esc(nmList(p.alias))}` : ""}</span></td>` +
+          `<td class="nowrap">${esc(nm(p.district))}</td>` +
+          `<td class="num">${b ? esc(t("km", b.distance_km)) : "—"}</td>` +
+          `<td class="num">${p.height_m != null ? esc(`${num(p.height_m)} m`) : "—"}</td>` +
+          `<td class="nowrap">${b ? (b.road_to_summit ? esc(t("roadSummit")) : effBadge(b)) : "—"}</td>` +
+          `<td class="nowrap">${b && b.round_trip_h != null ? esc(t("rtHours", hrs(b.round_trip_h))) : "—"}</td>` +
+          `<td class="nowrap gpxlinks">${gpxLinks(p)}</td></tr>`;
+      }).join("") + `</tbody></table></div>`;
   }
   function smallRows(items) {
-    return items.map((p) => `<button class="peak" data-small="${p.no}" aria-haspopup="dialog"><span class="rank">#${p.no}</span>` +
-      `<span class="pname"><b>${esc(nm(p.name))}</b><span>${p.height_m != null ? esc(t("height", num(p.height_m))) + "・" : ""}${esc(nm(p.district))}</span></span>` +
-      `<span class="pmeta">${p.track ? `<span class="hint">${smallRoute(p)}</span>` : p.alias ? `<span class="hint">${esc(nmList(p.alias))}</span>` : ""}</span><span class="go" aria-hidden="true">›</span></button>`).join("");
+    return items.map((p) => {
+      const b = p.track;
+      const meta = b ? [t("km", b.distance_km), b.round_trip_h != null ? t("rtHours", hrs(b.round_trip_h)) : "", nm(p.district)] : [nm(p.district)];
+      return `<button class="peak" data-small="${p.no}" aria-haspopup="dialog"><span class="rank">${b && !b.road_to_summit ? effBadge(b) : `#${p.no}`}</span>` +
+        `<span class="pname"><b>${esc(nm(p.name))}</b><span>${meta.filter(Boolean).map(esc).join("・")}</span></span>` +
+        `<span class="pmeta">${(p.tracks || []).length > 1 ? `<span class="hint">${esc(t("routesN", p.tracks.length))}</span>` : ""}</span>` +
+        `<span class="go" aria-hidden="true">›</span></button>`;
+    }).join("");
   }
   function forestTable(items) {
     const cols = ["colName", "colLoc", "colLen", "colAlt", "colEffort", "colTime", "colSeason", "colEntry"];
@@ -1554,20 +1673,28 @@
     return `<header class="sheet-head"><h2 id="sheetTitle">${title}</h2><p>${esc(sub)}</p>` +
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header><div class="sheet-body">${body}</div>`;
   }
-  const smallRoute = (p) => !p.track ? esc(t("noRoute"))
-    : p.track.road_to_summit ? esc(t("roadSummit")) : effBadge(p.track) + " " + esc(t("smallTrack", p.track.distance_km, p.track.ascent_m));
-  const gpxLink = (p) => p.track ? `<a href="/tracks/${encodeURIComponent(p.track.file)}" download>GPX</a>` : "";
+  const hrs = (h) => { const v = h * pace; return v < 1 ? t("underHour") : t("hours", Math.round(v)); };
+  const gpxLinks = (p) => (p.tracks || []).map((x, i) =>
+    `<a href="/tracks/${encodeURIComponent(x.file)}" download title="${esc(x.label || "")}">${(p.tracks.length > 1 ? `GPX ${i + 1}` : "GPX")}</a>`).join(" ") || "—";
+  function routeCard(x, i, n) {
+    const head = n > 1 ? `${t("routeNo", i + 1)}：${x.label || ""}` : (x.label || "");
+    return `<li><span class="rt">${effBadge(x)} ${esc(head)}</span>` +
+      `<span class="rm">${esc(x.road_to_summit ? t("roadSummit") : t("smallTrackLine", x))}</span>` +
+      `<span class="timeline">${esc(timeText(x, true))}</span>` +
+      `<span class="linkrow">${navLink(x.trailhead_nav_url, x.start_ele_m != null ? t("navAt", x.start_ele_m) : t("nav"))}` +
+      `<a href="/tracks/${encodeURIComponent(x.file)}" download>GPX</a>${ext(x.trailhead_map_url, t("trailheadMap"))}</span></li>`;
+  }
   function openSmall(no) {
     const p = trState.data?.small100?.find((x) => String(x.no) === String(no));
     if (!p) return;
-    const tr = p.track;
-    const route = tr
-      ? `<p class="pnote">${esc(tr.road_to_summit ? t("roadSummit") : t("smallTrackLine", tr))}</p>` +
-        `<div class="linkrow">${navLink(tr.trailhead_nav_url, tr.start_ele_m != null ? t("navAt", tr.start_ele_m) : t("nav"))}${gpxLink(p)}${ext(tr.trailhead_map_url, t("trailheadMap"))}${p.map_url ? ext(p.map_url, t("summitMap")) : ""}</div>`
+    const rs = p.tracks || [];
+    const route = rs.length
+      ? `<ul class="routecards">${rs.map((x, i) => routeCard(x, i, rs.length)).join("")}</ul>` +
+        (p.map_url ? `<div class="linkrow">${ext(p.map_url, t("summitMap"))}</div>` : "")
       : `<p class="pnote">${esc(t("noSmallTrack"))}</p>${p.map_url ? `<div class="linkrow">${ext(p.map_url, t("summitMap"))}</div>` : ""}`;
     openSheet(sheetShell(esc(nm(p.name)), [lang === "en" ? p.name : "", `#${p.no}`, p.height_m != null ? t("height", num(p.height_m)) : "", nm(p.district), nmList(p.alias)].filter(Boolean).join("・"),
       `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("noPermitSmall"))}</p></section>` +
-      `<section><h3>${esc(t("secSmallTrack"))}</h3>${route}<p class="pnote">${esc(t("smallTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
+      `<section><h3>${esc(rs.length > 1 ? t("secSmallTracks", rs.length) : t("secSmallTrack"))}</h3>${route}<p class="pnote">${esc(t("smallTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
       (p.note ? `<section><h3>${esc(t("secNote"))}</h3><p class="pnote">${esc(p.note)}</p></section>` : "")));
   }
   function openTrail(id) {
@@ -1585,6 +1712,132 @@
       (x.special ? `<section><h3>${esc(t("secSpecial"))}</h3><p class="pnote">${esc(x.special)}</p></section>` : "") +
       (ents.length ? `<section><h3>${esc(t("secEntries"))}</h3><ul class="tracklist">${ents.join("")}</ul></section>` : "") +
       `<section><h3>${esc(t("secAdmin"))}</h3><p class="pnote">${esc(x.admin)} ${tel(x.phone)}</p></section>`));
+  }
+
+
+  // ---------------------------------------------------------------- 行程時間（DIN 33466）與個人速度
+  const PACE_KEY = "hike-pace";
+  let pace = 1;
+  try { const v = Number(localStorage.getItem(PACE_KEY)); if (v >= 0.4 && v <= 2.5) pace = v; } catch {}
+  const setPace = (v) => {
+    pace = Math.min(2.5, Math.max(0.4, Math.round(Number(v) * 100) / 100 || 1));
+    try { localStorage.setItem(PACE_KEY, String(pace)); } catch {}
+    renderPace(); renderBaiyue(); renderTrails();
+  };
+  const din = (km, up, down) => { const h = km / 4, v = up / 300 + down / 500; return Math.max(h, v) + Math.min(h, v) / 2; };
+  // 一條路線的時間文字：單程（來回），換成個人速度
+  function timeText(x, both = false) {
+    if (x == null || x.time_h == null) return "";
+    const f = (h) => t("hm", h * pace);
+    let s = `${t("oneWay")} ${f(x.time_h)}`;
+    if (both && x.round_trip_h != null) s += `・${t("roundTrip")} ${f(x.round_trip_h)}`;
+    return pace === 1 ? t("aboutTime", s) : t("yourPace", s);
+  }
+  function renderPace() {
+    const i = $("#paceInput");
+    if (i && document.activeElement !== i) i.value = String(pace);
+    if ($("#paceText")) $("#paceText").textContent = t("paceText", pace);
+  }
+
+  // ---- GPX 分析（瀏覽器端，不上傳）----
+  function hav(a, b) {
+    const R = 6371000, r = Math.PI / 180;
+    const dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+  function analyzeGpx(text) {
+    const doc = new DOMParser().parseFromString(text, "application/xml");
+    let nodes = [...doc.getElementsByTagName("trkpt")];
+    if (!nodes.length) nodes = [...doc.getElementsByTagName("rtept")];
+    const pts = nodes.map((n) => {
+      const e = n.getElementsByTagName("ele")[0], tm = n.getElementsByTagName("time")[0];
+      const ts = tm ? Date.parse(tm.textContent.trim()) / 1000 : NaN;
+      return [Number(n.getAttribute("lat")), Number(n.getAttribute("lon")), e ? Number(e.textContent) : null, Number.isFinite(ts) ? ts : null];
+    }).filter((p) => Number.isFinite(p[0]) && Number.isFinite(p[1]));
+    if (pts.length < 2) throw new Error(t("gpxBad"));
+    let dist = 0, tobler = 0, moving = 0;
+    const prof = [[0, pts[0][2]]];
+    for (let i = 1; i < pts.length; i++) {
+      const p = pts[i - 1], q = pts[i], d = hav(p, q);
+      dist += d;
+      if (p[2] != null && q[2] != null && d > 0) tobler += d / 1000 / Math.max(6 * Math.exp(-3.5 * Math.abs((q[2] - p[2]) / d + 0.05)), 0.3);
+      else tobler += d / 1000 / 5;
+      if (p[3] != null && q[3] != null) { const dt = q[3] - p[3]; if (dt > 0 && dt < 600 && d / dt >= 0.15) moving += dt; }
+      prof.push([dist, q[2]]);
+    }
+    const eles = pts.map((p) => p[2]).filter((v) => v != null && Number.isFinite(v));
+    let up = 0, down = 0;
+    if (eles.length >= 2) {
+      const sm = eles.map((_, i) => { const w = eles.slice(Math.max(0, i - 1), i + 2); return w.reduce((a, b) => a + b, 0) / w.length; });
+      let ref = sm[0];
+      for (const v of sm.slice(1)) { if (v - ref >= 5) { up += v - ref; ref = v; } else if (ref - v >= 5) { down += ref - v; ref = v; } }
+    }
+    const km = dist / 1000, dinH = din(km, up, down);
+    const stamps = pts.map((p) => p[3]).filter((v) => v != null);
+    // 用 reduce 取最大最小值：幾十萬個點時 Math.max(...arr) 會超出參數上限
+    const maxOf = (a) => a.reduce((m, v) => (v > m ? v : m), -Infinity), minOf = (a) => a.reduce((m, v) => (v < m ? v : m), Infinity);
+    const r = { km, up, down, max: eles.length ? maxOf(eles) : null, min: eles.length ? minOf(eles) : null,
+      dinH, toblerH: tobler, prof, hasEle: eles.length > 0, start: pts[0] };
+    if (stamps.length >= 2 && stamps[stamps.length - 1] > stamps[0]) {
+      r.elapsedH = (stamps[stamps.length - 1] - stamps[0]) / 3600;
+      r.movingH = moving / 3600;
+      if (dinH > 0 && moving > 0) r.factor = Math.round(moving / 3600 / dinH * 100) / 100;
+    }
+    return r;
+  }
+  function profileSvg(r) {
+    const pts = r.prof.filter((p) => p[1] != null);
+    if (pts.length < 2) return "";
+    const W = 600, H = 150, pad = 26, maxD = pts[pts.length - 1][0] || 1;
+    let lo = Infinity, hi = -Infinity;
+    for (const p of pts) { if (p[1] < lo) lo = p[1]; if (p[1] > hi) hi = p[1]; }
+    const span = Math.max(hi - lo, 20);
+    const step = Math.max(1, Math.floor(pts.length / 400));
+    const xy = pts.filter((_, i) => i % step === 0).map(([d, e]) => [pad + (d / maxD) * (W - pad - 6), 8 + (1 - (e - lo) / span) * (H - pad - 8)]);
+    const line = xy.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`).join("");
+    const area = `${line}L${xy[xy.length - 1][0].toFixed(1)},${H - pad + 4}L${xy[0][0].toFixed(1)},${H - pad + 4}Z`;
+    return `<svg class="profile" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(t("gProfile"))}">` +
+      `<path class="area" d="${area}"/><path class="line" d="${line}"/>` +
+      `<text x="2" y="14">${Math.round(hi)} m</text><text x="2" y="${H - pad}">${Math.round(lo)} m</text>` +
+      `<text x="${W - 6}" y="${H - 6}" text-anchor="end">${(maxD / 1000).toFixed(1)} km</text></svg>`;
+  }
+  let gpxLast = null;
+  function renderGpx() {
+    renderPace();
+    const box = $("#gpxResult");
+    if (!box) return;
+    const r = gpxLast;
+    if (!r) { box.innerHTML = ""; return; }
+    const st = (k, v, big = false) => `<div${big ? ' class="big"' : ""}><dt>${esc(t(k))}</dt><dd>${v}</dd></div>`;
+    let html = `<dl class="gstats">` +
+      st("gDist", esc(t("km", r.km.toFixed(2)))) + st("gUp", r.hasEle ? `${Math.round(r.up)} m` : "—") +
+      st("gDown", r.hasEle ? `${Math.round(r.down)} m` : "—") + st("gMax", r.max != null ? `${Math.round(r.max)} m` : "—") +
+      st("gDin", esc(t("hm", r.dinH))) + st("gTobler", esc(t("hm", r.toblerH))) +
+      (pace !== 1 ? st("gYou", esc(t("hm", r.dinH * pace)), true) : "") +
+      (r.elapsedH != null ? st("gElapsed", esc(t("hm", r.elapsedH))) : "") +
+      (r.movingH ? st("gMoving", esc(t("hm", r.movingH)), true) : "") +
+      (r.factor ? st("gFactor", `${r.factor}`) : "") + `</dl>`;
+    html += profileSvg(r);
+    html += `<div class="linkrow">${ext(`https://www.google.com/maps/dir/?api=1&destination=${r.start[0].toFixed(6)},${r.start[1].toFixed(6)}`, t("gStart"))}` +
+      (r.factor ? `<button class="text-btn" id="gpxUseFactor">${esc(t("gUseFactor"))}</button>` : "") + `</div>`;
+    if (!r.hasEle) html += `<p class="pnote">${esc(t("gNoEle"))}</p>`;
+    if (r.elapsedH == null) html += `<p class="pnote">${esc(t("gNoTime"))}</p>`;
+    box.innerHTML = html;
+  }
+  async function readGpxFile(file) {
+    if (!file) return;
+    const status = $("#gpxStatus");
+    if (file.size > 20 * 1024 * 1024) { status.textContent = t("gpxTooBig"); return; }
+    status.textContent = t("gpxReading");
+    try {
+      gpxLast = analyzeGpx(await file.text());
+      status.textContent = file.name;
+    } catch (e) {
+      gpxLast = null;
+      status.textContent = e.message || t("gpxBad");
+    }
+    renderGpx();
   }
 
   // ---- 頁首「手機版／電腦版」按鈕：顯示目前偵測結果，按了強制切換 ----
@@ -1834,11 +2087,11 @@
   }
 
   // ---------------------------------------------------------------- 頁面切換
-  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", mine: "viewMine", watch: "viewWatch" };
+  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
   function setView(view) {
     state.view = view;
-    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", mine: "#viewMine", watch: "#viewWatch" };
-    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", mine: "#tabMine", watch: "#tabWatch" };
+    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
     for (const v of Object.keys(panels)) {
       $(tabs[v]).setAttribute("aria-selected", String(v === view));
       $(panels[v]).hidden = v !== view;
@@ -1847,10 +2100,12 @@
     $("#baiyueTitle").hidden = view !== "baiyue";
     $("#mineTitle").hidden = view !== "mine";
     $("#trailsTitle").hidden = view !== "trails";
+    $("#gpxTitle").hidden = view !== "gpx";
     document.title = t(VIEW_TITLE[view]);
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
     if (view === "trails") loadTrails();
+    if (view === "gpx") renderGpx();
     if (view === "mine") loadMine();
     if (view === "watch") loadWatches();
     save();
@@ -1931,6 +2186,17 @@
     save(); applyDevice();
   });
   phoneQuery.addEventListener("change", () => { if (!deviceOverride) applyDevice(); });
+
+  $("#gpxFile").addEventListener("change", (e) => readGpxFile(e.target.files[0]));
+  const drop = $("#gpxDrop");
+  drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
+  drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); readGpxFile(e.dataTransfer.files[0]); });
+  $("#gpxResult").addEventListener("click", (e) => {
+    if (e.target.id === "gpxUseFactor" && gpxLast?.factor) { setPace(gpxLast.factor); renderGpx(); $("#gpxStatus").textContent = t("gUsed"); }
+  });
+  $("#paceInput").addEventListener("change", (e) => { setPace(e.target.value); renderGpx(); });
+  $("#paceReset").addEventListener("click", () => { setPace(1); renderGpx(); });
 
   $("#mineSuggest").addEventListener("click", (e) => {
     const chip = e.target.closest("button.chip");

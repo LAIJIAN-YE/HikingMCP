@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #74 大崗山（最近車道 → 山頂）</name>
+<name>小百岳 #74 大崗山：由稜線公路</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/10917660768"><text>OpenStreetMap relation 10917660768</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="22.841165" lon="120.344998"><ele>312</ele><name>大崗山</name></wpt>
-<wpt lat="22.846597" lon="120.344797"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #74 大崗山（最近車道 → 山頂）</name>
+<wpt lat="22.846597" lon="120.344797"><name>登山口（稜線公路）</name></wpt>
+<trk><name>小百岳 #74 大崗山：由稜線公路</name>
 <trkseg>
 <trkpt lat="22.846597" lon="120.344797"><ele>294</ele></trkpt>
 <trkpt lat="22.846163" lon="120.344672"><ele>296</ele></trkpt>

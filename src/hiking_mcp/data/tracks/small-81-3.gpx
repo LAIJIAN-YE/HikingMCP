@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #81 大山母山：由南灣路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482530511"><text>OpenStreetMap relation 2482530511</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="21.968468" lon="120.778941"><ele>325</ele><name>大山母山</name></wpt>
+<wpt lat="21.954909" lon="120.770676"><name>登山口（南灣路）</name></wpt>
+<trk><name>小百岳 #81 大山母山：由南灣路</name>
+<trkseg>
+<trkpt lat="21.954909" lon="120.770676"><ele>29</ele></trkpt>
+<trkpt lat="21.955231" lon="120.771004"><ele>37</ele></trkpt>
+<trkpt lat="21.955257" lon="120.771393"><ele>45</ele></trkpt>
+<trkpt lat="21.955312" lon="120.771866"><ele>56</ele></trkpt>
+<trkpt lat="21.955619" lon="120.772158"><ele>65</ele></trkpt>
+<trkpt lat="21.956056" lon="120.772129"><ele>65</ele></trkpt>
+<trkpt lat="21.956487" lon="120.772053"><ele>65</ele></trkpt>
+<trkpt lat="21.956931" lon="120.771984"><ele>68</ele></trkpt>
+<trkpt lat="21.956801" lon="120.772283"><ele>73</ele></trkpt>
+<trkpt lat="21.956792" lon="120.772609"><ele>79</ele></trkpt>
+<trkpt lat="21.957240" lon="120.772651"><ele>79</ele></trkpt>
+<trkpt lat="21.957682" lon="120.772604"><ele>79</ele></trkpt>
+<trkpt lat="21.957938" lon="120.772984"><ele>83</ele></trkpt>
+<trkpt lat="21.958198" lon="120.773373"><ele>88</ele></trkpt>
+<trkpt lat="21.958424" lon="120.773765"><ele>94</ele></trkpt>
+<trkpt lat="21.958612" lon="120.774198"><ele>102</ele></trkpt>
+<trkpt lat="21.958865" lon="120.774587"><ele>105</ele></trkpt>
+<trkpt lat="21.959224" lon="120.774812"><ele>109</ele></trkpt>
+<trkpt lat="21.959621" lon="120.775015"><ele>113</ele></trkpt>
+<trkpt lat="21.960057" lon="120.775046"><ele>109</ele></trkpt>
+<trkpt lat="21.960484" lon="120.775146"><ele>109</ele></trkpt>
+<trkpt lat="21.960855" lon="120.775413"><ele>115</ele></trkpt>
+<trkpt lat="21.961202" lon="120.775700"><ele>122</ele></trkpt>
+<trkpt lat="21.961561" lon="120.775977"><ele>130</ele></trkpt>
+<trkpt lat="21.961893" lon="120.776186"><ele>132</ele></trkpt>
+<trkpt lat="21.962208" lon="120.775891"><ele>135</ele></trkpt>
+<trkpt lat="21.962487" lon="120.775551"><ele>139</ele></trkpt>
+<trkpt lat="21.962526" lon="120.775158"><ele>142</ele></trkpt>
+<trkpt lat="21.962893" lon="120.774941"><ele>146</ele></trkpt>
+<trkpt lat="21.963285" lon="120.774944"><ele>151</ele></trkpt>
+<trkpt lat="21.963630" lon="120.775232"><ele>157</ele></trkpt>
+<trkpt lat="21.964004" lon="120.775487"><ele>165</ele></trkpt>
+<trkpt lat="21.964376" lon="120.775733"><ele>169</ele></trkpt>
+<trkpt lat="21.964767" lon="120.775901"><ele>176</ele></trkpt>
+<trkpt lat="21.965159" lon="120.776123"><ele>187</ele></trkpt>
+<trkpt lat="21.965594" lon="120.776153"><ele>191</ele></trkpt>
+<trkpt lat="21.965987" lon="120.776347"><ele>197</ele></trkpt>
+<trkpt lat="21.966298" lon="120.776661"><ele>204</ele></trkpt>
+<trkpt lat="21.966668" lon="120.776920"><ele>213</ele></trkpt>
+<trkpt lat="21.966979" lon="120.777250"><ele>229</ele></trkpt>
+<trkpt lat="21.967370" lon="120.777472"><ele>245</ele></trkpt>
+<trkpt lat="21.967277" lon="120.777770"><ele>257</ele></trkpt>
+<trkpt lat="21.966973" lon="120.778110"><ele>269</ele></trkpt>
+<trkpt lat="21.966607" lon="120.778388"><ele>266</ele></trkpt>
+<trkpt lat="21.966538" lon="120.778850"><ele>275</ele></trkpt>
+<trkpt lat="21.966895" lon="120.779003"><ele>288</ele></trkpt>
+<trkpt lat="21.967321" lon="120.779126"><ele>301</ele></trkpt>
+<trkpt lat="21.967716" lon="120.779049"><ele>312</ele></trkpt>
+<trkpt lat="21.968116" lon="120.778945"><ele>317</ele></trkpt>
+<trkpt lat="21.968468" lon="120.778941"><ele>315</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

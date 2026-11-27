@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #8 大崙頭山：大崙頭山森林木棧步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1662377765"><text>OpenStreetMap relation 1662377765</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.108831" lon="121.585323"><ele>478</ele><name>大崙頭山</name></wpt>
+<wpt lat="25.113183" lon="121.581596"><name>登山口（碧山路）</name></wpt>
+<trk><name>小百岳 #8 大崙頭山：大崙頭山森林木棧步道</name>
+<trkseg>
+<trkpt lat="25.113183" lon="121.581596"><ele>283</ele></trkpt>
+<trkpt lat="25.113092" lon="121.582055"><ele>295</ele></trkpt>
+<trkpt lat="25.112826" lon="121.582446"><ele>313</ele></trkpt>
+<trkpt lat="25.112947" lon="121.582913"><ele>323</ele></trkpt>
+<trkpt lat="25.112847" lon="121.583351"><ele>337</ele></trkpt>
+<trkpt lat="25.112578" lon="121.583711"><ele>353</ele></trkpt>
+<trkpt lat="25.112138" lon="121.583745"><ele>365</ele></trkpt>
+<trkpt lat="25.111843" lon="121.583945"><ele>377</ele></trkpt>
+<trkpt lat="25.111793" lon="121.584399"><ele>396</ele></trkpt>
+<trkpt lat="25.111648" lon="121.584737"><ele>414</ele></trkpt>
+<trkpt lat="25.111199" lon="121.584711"><ele>421</ele></trkpt>
+<trkpt lat="25.110951" lon="121.584858"><ele>431</ele></trkpt>
+<trkpt lat="25.111135" lon="121.585279"><ele>444</ele></trkpt>
+<trkpt lat="25.111136" lon="121.585687"><ele>452</ele></trkpt>
+<trkpt lat="25.110895" lon="121.586106"><ele>459</ele></trkpt>
+<trkpt lat="25.110611" lon="121.586337"><ele>461</ele></trkpt>
+<trkpt lat="25.110208" lon="121.586138"><ele>460</ele></trkpt>
+<trkpt lat="25.109800" lon="121.585955"><ele>460</ele></trkpt>
+<trkpt lat="25.109400" lon="121.585768"><ele>462</ele></trkpt>
+<trkpt lat="25.109059" lon="121.585449"><ele>465</ele></trkpt>
+<trkpt lat="25.108831" lon="121.585323"><ele>464</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

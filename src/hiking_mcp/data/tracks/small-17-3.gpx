@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #17 二格山：由阿柔洋產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440736"><text>OpenStreetMap relation 2268440736</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.967225" lon="121.619640"><ele>678</ele><name>二格山</name></wpt>
+<wpt lat="24.970820" lon="121.614803"><name>登山口（阿柔洋產業道路）</name></wpt>
+<trk><name>小百岳 #17 二格山：由阿柔洋產業道路</name>
+<trkseg>
+<trkpt lat="24.970820" lon="121.614803"><ele>401</ele></trkpt>
+<trkpt lat="24.970712" lon="121.615194"><ele>413</ele></trkpt>
+<trkpt lat="24.970819" lon="121.615608"><ele>426</ele></trkpt>
+<trkpt lat="24.971196" lon="121.615508"><ele>441</ele></trkpt>
+<trkpt lat="24.970993" lon="121.615844"><ele>437</ele></trkpt>
+<trkpt lat="24.970818" lon="121.616293"><ele>444</ele></trkpt>
+<trkpt lat="24.970666" lon="121.616733"><ele>455</ele></trkpt>
+<trkpt lat="24.970572" lon="121.617207"><ele>471</ele></trkpt>
+<trkpt lat="24.970297" lon="121.617591"><ele>487</ele></trkpt>
+<trkpt lat="24.970195" lon="121.618034"><ele>498</ele></trkpt>
+<trkpt lat="24.970077" lon="121.618489"><ele>520</ele></trkpt>
+<trkpt lat="24.970065" lon="121.618941"><ele>534</ele></trkpt>
+<trkpt lat="24.970021" lon="121.619425"><ele>546</ele></trkpt>
+<trkpt lat="24.969874" lon="121.619874"><ele>553</ele></trkpt>
+<trkpt lat="24.969629" lon="121.620279"><ele>567</ele></trkpt>
+<trkpt lat="24.969520" lon="121.620512"><ele>569</ele></trkpt>
+<trkpt lat="24.969396" lon="121.620050"><ele>575</ele></trkpt>
+<trkpt lat="24.969083" lon="121.619699"><ele>583</ele></trkpt>
+<trkpt lat="24.968676" lon="121.619547"><ele>589</ele></trkpt>
+<trkpt lat="24.968251" lon="121.619643"><ele>599</ele></trkpt>
+<trkpt lat="24.967831" lon="121.619783"><ele>618</ele></trkpt>
+<trkpt lat="24.967509" lon="121.620112"><ele>644</ele></trkpt>
+<trkpt lat="24.967393" lon="121.620321"><ele>651</ele></trkpt>
+<trkpt lat="24.967188" lon="121.620155"><ele>659</ele></trkpt>
+<trkpt lat="24.967170" lon="121.619690"><ele>659</ele></trkpt>
+<trkpt lat="24.967225" lon="121.619640"><ele>659</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

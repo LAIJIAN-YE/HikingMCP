@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #19 鳶山：由中山路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2300441179"><text>OpenStreetMap relation 2300441179</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.926599" lon="121.345096"><ele>321</ele><name>鳶山</name></wpt>
+<wpt lat="24.927903" lon="121.341790"><name>登山口（中山路）</name></wpt>
+<trk><name>小百岳 #19 鳶山：由中山路</name>
+<trkseg>
+<trkpt lat="24.927903" lon="121.341790"><ele>60</ele></trkpt>
+<trkpt lat="24.927612" lon="121.342140"><ele>89</ele></trkpt>
+<trkpt lat="24.927558" lon="121.342494"><ele>112</ele></trkpt>
+<trkpt lat="24.927347" lon="121.342732"><ele>139</ele></trkpt>
+<trkpt lat="24.927644" lon="121.343096"><ele>150</ele></trkpt>
+<trkpt lat="24.928023" lon="121.343358"><ele>144</ele></trkpt>
+<trkpt lat="24.928006" lon="121.343792"><ele>171</ele></trkpt>
+<trkpt lat="24.927707" lon="121.344122"><ele>201</ele></trkpt>
+<trkpt lat="24.927293" lon="121.343979"><ele>217</ele></trkpt>
+<trkpt lat="24.926944" lon="121.343679"><ele>217</ele></trkpt>
+<trkpt lat="24.926564" lon="121.343469"><ele>225</ele></trkpt>
+<trkpt lat="24.926170" lon="121.343339"><ele>237</ele></trkpt>
+<trkpt lat="24.926010" lon="121.343771"><ele>263</ele></trkpt>
+<trkpt lat="24.926133" lon="121.344211"><ele>281</ele></trkpt>
+<trkpt lat="24.926501" lon="121.344494"><ele>289</ele></trkpt>
+<trkpt lat="24.926604" lon="121.344851"><ele>302</ele></trkpt>
+<trkpt lat="24.926599" lon="121.345096"><ele>311</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

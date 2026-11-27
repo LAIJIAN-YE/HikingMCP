@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #44 暗影山：暗影山南稜步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482543245"><text>OpenStreetMap relation 2482543245</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.137985" lon="120.817801"><ele>997</ele><name>暗影山</name></wpt>
+<wpt lat="24.122658" lon="120.818117"><name>登山口（山田路大湖巷）</name></wpt>
+<trk><name>小百岳 #44 暗影山：暗影山南稜步道</name>
+<trkseg>
+<trkpt lat="24.122658" lon="120.818117"><ele>433</ele></trkpt>
+<trkpt lat="24.122922" lon="120.818500"><ele>445</ele></trkpt>
+<trkpt lat="24.123147" lon="120.818881"><ele>453</ele></trkpt>
+<trkpt lat="24.123120" lon="120.819348"><ele>437</ele></trkpt>
+<trkpt lat="24.123462" lon="120.819601"><ele>444</ele></trkpt>
+<trkpt lat="24.123775" lon="120.819887"><ele>440</ele></trkpt>
+<trkpt lat="24.123868" lon="120.819602"><ele>454</ele></trkpt>
+<trkpt lat="24.123903" lon="120.819207"><ele>467</ele></trkpt>
+<trkpt lat="24.123721" lon="120.818880"><ele>472</ele></trkpt>
+<trkpt lat="24.123868" lon="120.818502"><ele>484</ele></trkpt>
+<trkpt lat="24.123964" lon="120.818132"><ele>502</ele></trkpt>
+<trkpt lat="24.124129" lon="120.817776"><ele>515</ele></trkpt>
+<trkpt lat="24.124429" lon="120.817609"><ele>533</ele></trkpt>
+<trkpt lat="24.124721" lon="120.817729"><ele>543</ele></trkpt>
+<trkpt lat="24.124969" lon="120.817433"><ele>558</ele></trkpt>
+<trkpt lat="24.125268" lon="120.817448"><ele>568</ele></trkpt>
+<trkpt lat="24.125549" lon="120.817094"><ele>594</ele></trkpt>
+<trkpt lat="24.125834" lon="120.816724"><ele>608</ele></trkpt>
+<trkpt lat="24.126060" lon="120.816524"><ele>622</ele></trkpt>
+<trkpt lat="24.126308" lon="120.816455"><ele>643</ele></trkpt>
+<trkpt lat="24.126684" lon="120.816218"><ele>660</ele></trkpt>
+<trkpt lat="24.127038" lon="120.815934"><ele>671</ele></trkpt>
+<trkpt lat="24.127419" lon="120.815694"><ele>689</ele></trkpt>
+<trkpt lat="24.127801" lon="120.815503"><ele>699</ele></trkpt>
+<trkpt lat="24.128230" lon="120.815400"><ele>704</ele></trkpt>
+<trkpt lat="24.128659" lon="120.815310"><ele>710</ele></trkpt>
+<trkpt lat="24.129088" lon="120.815338"><ele>721</ele></trkpt>
+<trkpt lat="24.129490" lon="120.815555"><ele>735</ele></trkpt>
+<trkpt lat="24.129843" lon="120.815856"><ele>761</ele></trkpt>
+<trkpt lat="24.130210" lon="120.816122"><ele>796</ele></trkpt>
+<trkpt lat="24.130514" lon="120.816301"><ele>806</ele></trkpt>
+<trkpt lat="24.130948" lon="120.816220"><ele>804</ele></trkpt>
+<trkpt lat="24.131381" lon="120.816246"><ele>806</ele></trkpt>
+<trkpt lat="24.131806" lon="120.816120"><ele>815</ele></trkpt>
+<trkpt lat="24.132251" lon="120.816056"><ele>832</ele></trkpt>
+<trkpt lat="24.132682" lon="120.815923"><ele>848</ele></trkpt>
+<trkpt lat="24.133103" lon="120.815798"><ele>874</ele></trkpt>
+<trkpt lat="24.133532" lon="120.815903"><ele>872</ele></trkpt>
+<trkpt lat="24.133893" lon="120.816156"><ele>871</ele></trkpt>
+<trkpt lat="24.134328" lon="120.816200"><ele>874</ele></trkpt>
+<trkpt lat="24.134742" lon="120.816341"><ele>884</ele></trkpt>
+<trkpt lat="24.135164" lon="120.816477"><ele>887</ele></trkpt>
+<trkpt lat="24.135602" lon="120.816571"><ele>901</ele></trkpt>
+<trkpt lat="24.136025" lon="120.816587"><ele>921</ele></trkpt>
+<trkpt lat="24.136455" lon="120.816632"><ele>935</ele></trkpt>
+<trkpt lat="24.136836" lon="120.816720"><ele>940</ele></trkpt>
+<trkpt lat="24.137236" lon="120.816881"><ele>941</ele></trkpt>
+<trkpt lat="24.137611" lon="120.817114"><ele>950</ele></trkpt>
+<trkpt lat="24.137883" lon="120.817474"><ele>969</ele></trkpt>
+<trkpt lat="24.137985" lon="120.817801"><ele>971</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

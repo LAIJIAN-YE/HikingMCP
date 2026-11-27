@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #68 藤枝山：由寶山巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5434716513"><text>OpenStreetMap relation 5434716513</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.062057" lon="120.738488"><ele>1565</ele><name>藤枝山</name></wpt>
+<wpt lat="23.060340" lon="120.733891"><name>登山口（寶山巷）</name></wpt>
+<trk><name>小百岳 #68 藤枝山：由寶山巷</name>
+<trkseg>
+<trkpt lat="23.060340" lon="120.733891"><ele>1489</ele></trkpt>
+<trkpt lat="23.060692" lon="120.734149"><ele>1486</ele></trkpt>
+<trkpt lat="23.060919" lon="120.734487"><ele>1484</ele></trkpt>
+<trkpt lat="23.061162" lon="120.734188"><ele>1478</ele></trkpt>
+<trkpt lat="23.061268" lon="120.734662"><ele>1485</ele></trkpt>
+<trkpt lat="23.061303" lon="120.735148"><ele>1502</ele></trkpt>
+<trkpt lat="23.061212" lon="120.735618"><ele>1512</ele></trkpt>
+<trkpt lat="23.061286" lon="120.736099"><ele>1518</ele></trkpt>
+<trkpt lat="23.061546" lon="120.736487"><ele>1518</ele></trkpt>
+<trkpt lat="23.061604" lon="120.736933"><ele>1523</ele></trkpt>
+<trkpt lat="23.061509" lon="120.737399"><ele>1534</ele></trkpt>
+<trkpt lat="23.061219" lon="120.737756"><ele>1525</ele></trkpt>
+<trkpt lat="23.061434" lon="120.737778"><ele>1537</ele></trkpt>
+<trkpt lat="23.061841" lon="120.737640"><ele>1551</ele></trkpt>
+<trkpt lat="23.061821" lon="120.738008"><ele>1553</ele></trkpt>
+<trkpt lat="23.062036" lon="120.738393"><ele>1554</ele></trkpt>
+<trkpt lat="23.062057" lon="120.738488"><ele>1553</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

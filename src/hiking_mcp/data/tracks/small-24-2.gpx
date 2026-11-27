@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #24 石門山：石門山-觀音像路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2301484960"><text>OpenStreetMap relation 2301484960</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.809995" lon="121.229415"><ele>551</ele><name>石門山</name></wpt>
+<wpt lat="24.818428" lon="121.233005"><name>登山口（民治十六街87巷）</name></wpt>
+<trk><name>小百岳 #24 石門山：石門山-觀音像路徑</name>
+<trkseg>
+<trkpt lat="24.818428" lon="121.233005"><ele>285</ele></trkpt>
+<trkpt lat="24.818101" lon="121.232752"><ele>291</ele></trkpt>
+<trkpt lat="24.817722" lon="121.232490"><ele>297</ele></trkpt>
+<trkpt lat="24.817298" lon="121.232324"><ele>305</ele></trkpt>
+<trkpt lat="24.816870" lon="121.232174"><ele>315</ele></trkpt>
+<trkpt lat="24.816442" lon="121.232034"><ele>327</ele></trkpt>
+<trkpt lat="24.816178" lon="121.231754"><ele>328</ele></trkpt>
+<trkpt lat="24.815844" lon="121.231672"><ele>339</ele></trkpt>
+<trkpt lat="24.815409" lon="121.231559"><ele>355</ele></trkpt>
+<trkpt lat="24.815030" lon="121.231602"><ele>360</ele></trkpt>
+<trkpt lat="24.814812" lon="121.231317"><ele>368</ele></trkpt>
+<trkpt lat="24.814396" lon="121.231319"><ele>379</ele></trkpt>
+<trkpt lat="24.813979" lon="121.231190"><ele>393</ele></trkpt>
+<trkpt lat="24.813568" lon="121.231019"><ele>411</ele></trkpt>
+<trkpt lat="24.813125" lon="121.231054"><ele>423</ele></trkpt>
+<trkpt lat="24.812721" lon="121.230889"><ele>436</ele></trkpt>
+<trkpt lat="24.812284" lon="121.230839"><ele>448</ele></trkpt>
+<trkpt lat="24.811917" lon="121.230571"><ele>460</ele></trkpt>
+<trkpt lat="24.811497" lon="121.230506"><ele>478</ele></trkpt>
+<trkpt lat="24.811289" lon="121.230845"><ele>484</ele></trkpt>
+<trkpt lat="24.810967" lon="121.230911"><ele>495</ele></trkpt>
+<trkpt lat="24.810756" lon="121.230482"><ele>507</ele></trkpt>
+<trkpt lat="24.810559" lon="121.230062"><ele>525</ele></trkpt>
+<trkpt lat="24.810304" lon="121.229740"><ele>533</ele></trkpt>
+<trkpt lat="24.809980" lon="121.229426"><ele>544</ele></trkpt>
+<trkpt lat="24.809995" lon="121.229415"><ele>544</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

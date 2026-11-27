@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #33 仙山：仙山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2659173937"><text>OpenStreetMap relation 2659173937</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.542560" lon="120.952974"><ele>967</ele><name>仙山</name></wpt>
+<wpt lat="24.534982" lon="120.953350"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #33 仙山：仙山登山步道</name>
+<trkseg>
+<trkpt lat="24.534982" lon="120.953350"><ele>759</ele></trkpt>
+<trkpt lat="24.535101" lon="120.953713"><ele>760</ele></trkpt>
+<trkpt lat="24.535545" lon="120.953724"><ele>777</ele></trkpt>
+<trkpt lat="24.535981" lon="120.953661"><ele>787</ele></trkpt>
+<trkpt lat="24.536373" lon="120.953848"><ele>787</ele></trkpt>
+<trkpt lat="24.536671" lon="120.954163"><ele>795</ele></trkpt>
+<trkpt lat="24.537013" lon="120.954478"><ele>788</ele></trkpt>
+<trkpt lat="24.537390" lon="120.954747"><ele>798</ele></trkpt>
+<trkpt lat="24.537790" lon="120.954971"><ele>800</ele></trkpt>
+<trkpt lat="24.538203" lon="120.955167"><ele>807</ele></trkpt>
+<trkpt lat="24.538602" lon="120.955232"><ele>815</ele></trkpt>
+<trkpt lat="24.539017" lon="120.955410"><ele>823</ele></trkpt>
+<trkpt lat="24.539462" lon="120.955481"><ele>841</ele></trkpt>
+<trkpt lat="24.539899" lon="120.955587"><ele>856</ele></trkpt>
+<trkpt lat="24.540173" lon="120.955229"><ele>854</ele></trkpt>
+<trkpt lat="24.540477" lon="120.954871"><ele>865</ele></trkpt>
+<trkpt lat="24.540693" lon="120.954464"><ele>878</ele></trkpt>
+<trkpt lat="24.541094" lon="120.954258"><ele>884</ele></trkpt>
+<trkpt lat="24.541477" lon="120.954008"><ele>897</ele></trkpt>
+<trkpt lat="24.541882" lon="120.953821"><ele>907</ele></trkpt>
+<trkpt lat="24.542319" lon="120.953732"><ele>936</ele></trkpt>
+<trkpt lat="24.542566" lon="120.953491"><ele>936</ele></trkpt>
+<trkpt lat="24.542607" lon="120.953014"><ele>935</ele></trkpt>
+<trkpt lat="24.542560" lon="120.952974"><ele>937</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

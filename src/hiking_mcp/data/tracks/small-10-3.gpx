@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #10 五分山：由粗坑口路1巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440737"><text>OpenStreetMap relation 2268440737</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.070953" lon="121.780662"><ele>757</ele><name>五分山</name></wpt>
+<wpt lat="25.079989" lon="121.765865"><name>登山口（粗坑口路1巷）</name></wpt>
+<trk><name>小百岳 #10 五分山：由粗坑口路1巷</name>
+<trkseg>
+<trkpt lat="25.079989" lon="121.765865"><ele>304</ele></trkpt>
+<trkpt lat="25.079599" lon="121.766094"><ele>326</ele></trkpt>
+<trkpt lat="25.079187" lon="121.766258"><ele>344</ele></trkpt>
+<trkpt lat="25.078944" lon="121.766586"><ele>355</ele></trkpt>
+<trkpt lat="25.078735" lon="121.767016"><ele>370</ele></trkpt>
+<trkpt lat="25.078490" lon="121.767428"><ele>387</ele></trkpt>
+<trkpt lat="25.078482" lon="121.767918"><ele>400</ele></trkpt>
+<trkpt lat="25.078500" lon="121.768413"><ele>404</ele></trkpt>
+<trkpt lat="25.078222" lon="121.768759"><ele>417</ele></trkpt>
+<trkpt lat="25.077915" lon="121.769110"><ele>428</ele></trkpt>
+<trkpt lat="25.077690" lon="121.769500"><ele>450</ele></trkpt>
+<trkpt lat="25.077444" lon="121.769910"><ele>472</ele></trkpt>
+<trkpt lat="25.077196" lon="121.770323"><ele>494</ele></trkpt>
+<trkpt lat="25.077202" lon="121.770807"><ele>502</ele></trkpt>
+<trkpt lat="25.077050" lon="121.771190"><ele>510</ele></trkpt>
+<trkpt lat="25.076793" lon="121.771544"><ele>525</ele></trkpt>
+<trkpt lat="25.076435" lon="121.771783"><ele>536</ele></trkpt>
+<trkpt lat="25.075988" lon="121.771731"><ele>550</ele></trkpt>
+<trkpt lat="25.075564" lon="121.771570"><ele>562</ele></trkpt>
+<trkpt lat="25.075143" lon="121.771515"><ele>573</ele></trkpt>
+<trkpt lat="25.074734" lon="121.771716"><ele>579</ele></trkpt>
+<trkpt lat="25.074309" lon="121.771797"><ele>589</ele></trkpt>
+<trkpt lat="25.074022" lon="121.772164"><ele>596</ele></trkpt>
+<trkpt lat="25.073658" lon="121.772451"><ele>599</ele></trkpt>
+<trkpt lat="25.073319" lon="121.772747"><ele>613</ele></trkpt>
+<trkpt lat="25.073101" lon="121.773174"><ele>625</ele></trkpt>
+<trkpt lat="25.072763" lon="121.773497"><ele>639</ele></trkpt>
+<trkpt lat="25.072395" lon="121.773783"><ele>646</ele></trkpt>
+<trkpt lat="25.072085" lon="121.774125"><ele>656</ele></trkpt>
+<trkpt lat="25.071700" lon="121.774358"><ele>668</ele></trkpt>
+<trkpt lat="25.071264" lon="121.774449"><ele>680</ele></trkpt>
+<trkpt lat="25.070861" lon="121.774646"><ele>689</ele></trkpt>
+<trkpt lat="25.070699" lon="121.775094"><ele>697</ele></trkpt>
+<trkpt lat="25.070354" lon="121.775376"><ele>714</ele></trkpt>
+<trkpt lat="25.070003" lon="121.775629"><ele>723</ele></trkpt>
+<trkpt lat="25.070197" lon="121.776065"><ele>714</ele></trkpt>
+<trkpt lat="25.070341" lon="121.776523"><ele>703</ele></trkpt>
+<trkpt lat="25.070618" lon="121.776878"><ele>704</ele></trkpt>
+<trkpt lat="25.070755" lon="121.777344"><ele>699</ele></trkpt>
+<trkpt lat="25.071010" lon="121.777710"><ele>711</ele></trkpt>
+<trkpt lat="25.071243" lon="121.778131"><ele>725</ele></trkpt>
+<trkpt lat="25.071209" lon="121.778544"><ele>730</ele></trkpt>
+<trkpt lat="25.070979" lon="121.778963"><ele>737</ele></trkpt>
+<trkpt lat="25.070971" lon="121.779442"><ele>732</ele></trkpt>
+<trkpt lat="25.071132" lon="121.779891"><ele>742</ele></trkpt>
+<trkpt lat="25.071148" lon="121.780245"><ele>747</ele></trkpt>
+<trkpt lat="25.070947" lon="121.780642"><ele>748</ele></trkpt>
+<trkpt lat="25.070953" lon="121.780662"><ele>748</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

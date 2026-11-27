@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #26 十八尖山：桐花步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2308379546"><text>OpenStreetMap relation 2308379546</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.792532" lon="120.984607"><ele>132</ele><name>十八尖山</name></wpt>
+<wpt lat="24.788316" lon="120.982419"><name>登山口（寶山路）</name></wpt>
+<trk><name>小百岳 #26 十八尖山：桐花步道</name>
+<trkseg>
+<trkpt lat="24.788316" lon="120.982419"><ele>65</ele></trkpt>
+<trkpt lat="24.788567" lon="120.982533"><ele>60</ele></trkpt>
+<trkpt lat="24.788901" lon="120.982845"><ele>75</ele></trkpt>
+<trkpt lat="24.789336" lon="120.982941"><ele>87</ele></trkpt>
+<trkpt lat="24.789339" lon="120.983243"><ele>90</ele></trkpt>
+<trkpt lat="24.789511" lon="120.983606"><ele>92</ele></trkpt>
+<trkpt lat="24.789831" lon="120.983925"><ele>98</ele></trkpt>
+<trkpt lat="24.790250" lon="120.984086"><ele>103</ele></trkpt>
+<trkpt lat="24.790586" lon="120.984352"><ele>112</ele></trkpt>
+<trkpt lat="24.790840" lon="120.984729"><ele>120</ele></trkpt>
+<trkpt lat="24.791235" lon="120.984592"><ele>115</ele></trkpt>
+<trkpt lat="24.791572" lon="120.984265"><ele>113</ele></trkpt>
+<trkpt lat="24.791888" lon="120.984321"><ele>113</ele></trkpt>
+<trkpt lat="24.792186" lon="120.984585"><ele>116</ele></trkpt>
+<trkpt lat="24.792532" lon="120.984607"><ele>119</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

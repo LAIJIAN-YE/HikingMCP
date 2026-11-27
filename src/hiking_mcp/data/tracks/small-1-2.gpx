@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #1 大屯山：大屯山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1519026317"><text>OpenStreetMap relation 1519026317</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.178741" lon="121.522191"><ele>1092</ele><name>大屯山</name></wpt>
+<wpt lat="25.186271" lon="121.525317"><name>登山口（巴拉卡公路）</name></wpt>
+<trk><name>小百岳 #1 大屯山：大屯山步道</name>
+<trkseg>
+<trkpt lat="25.186271" lon="121.525317"><ele>839</ele></trkpt>
+<trkpt lat="25.185904" lon="121.525387"><ele>843</ele></trkpt>
+<trkpt lat="25.185746" lon="121.525827"><ele>850</ele></trkpt>
+<trkpt lat="25.185451" lon="121.526200"><ele>858</ele></trkpt>
+<trkpt lat="25.185156" lon="121.526575"><ele>863</ele></trkpt>
+<trkpt lat="25.184849" lon="121.526754"><ele>869</ele></trkpt>
+<trkpt lat="25.184720" lon="121.526605"><ele>876</ele></trkpt>
+<trkpt lat="25.184370" lon="121.526905"><ele>878</ele></trkpt>
+<trkpt lat="25.183953" lon="121.527081"><ele>884</ele></trkpt>
+<trkpt lat="25.183509" lon="121.527160"><ele>886</ele></trkpt>
+<trkpt lat="25.183161" lon="121.526928"><ele>893</ele></trkpt>
+<trkpt lat="25.183029" lon="121.526539"><ele>903</ele></trkpt>
+<trkpt lat="25.182931" lon="121.526055"><ele>913</ele></trkpt>
+<trkpt lat="25.182667" lon="121.525663"><ele>923</ele></trkpt>
+<trkpt lat="25.182339" lon="121.525323"><ele>937</ele></trkpt>
+<trkpt lat="25.182003" lon="121.524992"><ele>957</ele></trkpt>
+<trkpt lat="25.181686" lon="121.524640"><ele>980</ele></trkpt>
+<trkpt lat="25.181334" lon="121.524332"><ele>998</ele></trkpt>
+<trkpt lat="25.180988" lon="121.524015"><ele>1010</ele></trkpt>
+<trkpt lat="25.180689" lon="121.523645"><ele>1023</ele></trkpt>
+<trkpt lat="25.180416" lon="121.523282"><ele>1047</ele></trkpt>
+<trkpt lat="25.180064" lon="121.522974"><ele>1057</ele></trkpt>
+<trkpt lat="25.179799" lon="121.522574"><ele>1070</ele></trkpt>
+<trkpt lat="25.179496" lon="121.522208"><ele>1078</ele></trkpt>
+<trkpt lat="25.179082" lon="121.522160"><ele>1085</ele></trkpt>
+<trkpt lat="25.178694" lon="121.522102"><ele>1086</ele></trkpt>
+<trkpt lat="25.178741" lon="121.522191"><ele>1086</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

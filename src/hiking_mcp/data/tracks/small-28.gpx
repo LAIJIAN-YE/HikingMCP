@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>小百岳 #28 李棟山（最近車道 → 山頂）</name>
+<name>小百岳 #28 李棟山：李棟山步道</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/relation/1506293185"><text>OpenStreetMap relation 1506293185</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="24.692638" lon="121.303644"><ele>1914</ele><name>李棟山</name></wpt>
-<wpt lat="24.689727" lon="121.309806"><name>登山口（最近車道）</name></wpt>
-<trk><name>小百岳 #28 李棟山（最近車道 → 山頂）</name>
+<wpt lat="24.689727" lon="121.309806"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #28 李棟山：李棟山步道</name>
 <trkseg>
 <trkpt lat="24.689727" lon="121.309806"><ele>1528</ele></trkpt>
 <trkpt lat="24.689784" lon="121.309395"><ele>1549</ele></trkpt>

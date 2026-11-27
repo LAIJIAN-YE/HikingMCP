@@ -590,13 +590,13 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^(?:osm|small)-\d{1,12}\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small)-\d{1,12}(?:-\d)?\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:
     """下載預先建好的 GPX。檔名只接受 osm-<數字>.gpx，避免路徑穿越。"""
     name = request.path_params["name"]
-    if not _GPX_NAME.match(name):
+    if not _GPX_NAME.fullmatch(name):
         return JSONResponse({"error": "找不到這個檔案"}, status_code=404)
     res = files("hiking_mcp").joinpath(f"data/tracks/{name}")
     try:

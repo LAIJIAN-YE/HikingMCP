@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #60 大凍山：由中湖部落聯絡道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4462742356"><text>OpenStreetMap relation 4462742356</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.497859" lon="120.719893"><ele>1976</ele><name>大凍山</name></wpt>
+<wpt lat="23.490295" lon="120.718718"><name>登山口（中湖部落聯絡道）</name></wpt>
+<trk><name>小百岳 #60 大凍山：由中湖部落聯絡道</name>
+<trkseg>
+<trkpt lat="23.490295" lon="120.718718"><ele>1654</ele></trkpt>
+<trkpt lat="23.490713" lon="120.718753"><ele>1653</ele></trkpt>
+<trkpt lat="23.491144" lon="120.718827"><ele>1660</ele></trkpt>
+<trkpt lat="23.491576" lon="120.718828"><ele>1673</ele></trkpt>
+<trkpt lat="23.491848" lon="120.719195"><ele>1681</ele></trkpt>
+<trkpt lat="23.492073" lon="120.719593"><ele>1683</ele></trkpt>
+<trkpt lat="23.492225" lon="120.720030"><ele>1693</ele></trkpt>
+<trkpt lat="23.492528" lon="120.720116"><ele>1703</ele></trkpt>
+<trkpt lat="23.492879" lon="120.720108"><ele>1719</ele></trkpt>
+<trkpt lat="23.492899" lon="120.719683"><ele>1719</ele></trkpt>
+<trkpt lat="23.492903" lon="120.719196"><ele>1712</ele></trkpt>
+<trkpt lat="23.493214" lon="120.718932"><ele>1719</ele></trkpt>
+<trkpt lat="23.493632" lon="120.718803"><ele>1729</ele></trkpt>
+<trkpt lat="23.494064" lon="120.718691"><ele>1742</ele></trkpt>
+<trkpt lat="23.494405" lon="120.718392"><ele>1741</ele></trkpt>
+<trkpt lat="23.494806" lon="120.718308"><ele>1755</ele></trkpt>
+<trkpt lat="23.495050" lon="120.718006"><ele>1756</ele></trkpt>
+<trkpt lat="23.495384" lon="120.717685"><ele>1762</ele></trkpt>
+<trkpt lat="23.495681" lon="120.717345"><ele>1771</ele></trkpt>
+<trkpt lat="23.495800" lon="120.716874"><ele>1764</ele></trkpt>
+<trkpt lat="23.496089" lon="120.716531"><ele>1771</ele></trkpt>
+<trkpt lat="23.496365" lon="120.716170"><ele>1779</ele></trkpt>
+<trkpt lat="23.496733" lon="120.716162"><ele>1793</ele></trkpt>
+<trkpt lat="23.496916" lon="120.715957"><ele>1801</ele></trkpt>
+<trkpt lat="23.497284" lon="120.716198"><ele>1814</ele></trkpt>
+<trkpt lat="23.497510" lon="120.716137"><ele>1822</ele></trkpt>
+<trkpt lat="23.497788" lon="120.716136"><ele>1833</ele></trkpt>
+<trkpt lat="23.497933" lon="120.715886"><ele>1841</ele></trkpt>
+<trkpt lat="23.498301" lon="120.715898"><ele>1853</ele></trkpt>
+<trkpt lat="23.498363" lon="120.716370"><ele>1855</ele></trkpt>
+<trkpt lat="23.498407" lon="120.716794"><ele>1860</ele></trkpt>
+<trkpt lat="23.498430" lon="120.717129"><ele>1873</ele></trkpt>
+<trkpt lat="23.498624" lon="120.717439"><ele>1900</ele></trkpt>
+<trkpt lat="23.498651" lon="120.717593"><ele>1912</ele></trkpt>
+<trkpt lat="23.498545" lon="120.717769"><ele>1930</ele></trkpt>
+<trkpt lat="23.498509" lon="120.717951"><ele>1941</ele></trkpt>
+<trkpt lat="23.498261" lon="120.718212"><ele>1955</ele></trkpt>
+<trkpt lat="23.498317" lon="120.718490"><ele>1961</ele></trkpt>
+<trkpt lat="23.498096" lon="120.718908"><ele>1961</ele></trkpt>
+<trkpt lat="23.498040" lon="120.719374"><ele>1968</ele></trkpt>
+<trkpt lat="23.497855" lon="120.719809"><ele>1973</ele></trkpt>
+<trkpt lat="23.497859" lon="120.719893"><ele>1974</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

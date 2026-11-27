@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #24 石門山：粗坑路145巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2301484960"><text>OpenStreetMap relation 2301484960</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.809995" lon="121.229415"><ele>551</ele><name>石門山</name></wpt>
+<wpt lat="24.814891" lon="121.221559"><name>登山口（粗坑路）</name></wpt>
+<trk><name>小百岳 #24 石門山：粗坑路145巷</name>
+<trkseg>
+<trkpt lat="24.814891" lon="121.221559"><ele>275</ele></trkpt>
+<trkpt lat="24.814454" lon="121.221508"><ele>276</ele></trkpt>
+<trkpt lat="24.814024" lon="121.221500"><ele>280</ele></trkpt>
+<trkpt lat="24.813616" lon="121.221601"><ele>281</ele></trkpt>
+<trkpt lat="24.813211" lon="121.221388"><ele>277</ele></trkpt>
+<trkpt lat="24.812889" lon="121.221049"><ele>279</ele></trkpt>
+<trkpt lat="24.812458" lon="121.220925"><ele>278</ele></trkpt>
+<trkpt lat="24.812259" lon="121.221194"><ele>275</ele></trkpt>
+<trkpt lat="24.812036" lon="121.221582"><ele>283</ele></trkpt>
+<trkpt lat="24.811602" lon="121.221704"><ele>292</ele></trkpt>
+<trkpt lat="24.811233" lon="121.221956"><ele>307</ele></trkpt>
+<trkpt lat="24.811023" lon="121.222394"><ele>320</ele></trkpt>
+<trkpt lat="24.810827" lon="121.222837"><ele>324</ele></trkpt>
+<trkpt lat="24.810528" lon="121.223206"><ele>329</ele></trkpt>
+<trkpt lat="24.810292" lon="121.223627"><ele>336</ele></trkpt>
+<trkpt lat="24.810063" lon="121.224053"><ele>348</ele></trkpt>
+<trkpt lat="24.810007" lon="121.224482"><ele>345</ele></trkpt>
+<trkpt lat="24.810371" lon="121.224742"><ele>356</ele></trkpt>
+<trkpt lat="24.810749" lon="121.224995"><ele>372</ele></trkpt>
+<trkpt lat="24.811110" lon="121.225145"><ele>388</ele></trkpt>
+<trkpt lat="24.811228" lon="121.225488"><ele>390</ele></trkpt>
+<trkpt lat="24.810945" lon="121.225862"><ele>405</ele></trkpt>
+<trkpt lat="24.810711" lon="121.226285"><ele>419</ele></trkpt>
+<trkpt lat="24.810460" lon="121.226695"><ele>438</ele></trkpt>
+<trkpt lat="24.810152" lon="121.227055"><ele>469</ele></trkpt>
+<trkpt lat="24.809940" lon="121.227479"><ele>492</ele></trkpt>
+<trkpt lat="24.809860" lon="121.227967"><ele>498</ele></trkpt>
+<trkpt lat="24.809871" lon="121.228456"><ele>518</ele></trkpt>
+<trkpt lat="24.809884" lon="121.228944"><ele>535</ele></trkpt>
+<trkpt lat="24.809808" lon="121.229302"><ele>544</ele></trkpt>
+<trkpt lat="24.809995" lon="121.229415"><ele>544</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

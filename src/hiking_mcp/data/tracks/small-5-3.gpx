@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #5 觀音山：硬漢嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440742"><text>OpenStreetMap relation 2268440742</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.135939" lon="121.426676"><ele>616</ele><name>觀音山</name></wpt>
+<wpt lat="25.128380" lon="121.424264"><name>登山口（凌雲路三段）</name></wpt>
+<trk><name>小百岳 #5 觀音山：硬漢嶺步道</name>
+<trkseg>
+<trkpt lat="25.128380" lon="121.424264"><ele>325</ele></trkpt>
+<trkpt lat="25.128787" lon="121.424437"><ele>341</ele></trkpt>
+<trkpt lat="25.128855" lon="121.424871"><ele>361</ele></trkpt>
+<trkpt lat="25.129105" lon="121.424818"><ele>377</ele></trkpt>
+<trkpt lat="25.129508" lon="121.424611"><ele>396</ele></trkpt>
+<trkpt lat="25.129887" lon="121.424346"><ele>408</ele></trkpt>
+<trkpt lat="25.130196" lon="121.423995"><ele>422</ele></trkpt>
+<trkpt lat="25.130456" lon="121.423837"><ele>439</ele></trkpt>
+<trkpt lat="25.130743" lon="121.423681"><ele>459</ele></trkpt>
+<trkpt lat="25.131155" lon="121.423794"><ele>471</ele></trkpt>
+<trkpt lat="25.131326" lon="121.423509"><ele>481</ele></trkpt>
+<trkpt lat="25.131728" lon="121.423701"><ele>489</ele></trkpt>
+<trkpt lat="25.131938" lon="121.424079"><ele>502</ele></trkpt>
+<trkpt lat="25.132290" lon="121.424182"><ele>509</ele></trkpt>
+<trkpt lat="25.132653" lon="121.424457"><ele>519</ele></trkpt>
+<trkpt lat="25.133025" lon="121.424235"><ele>515</ele></trkpt>
+<trkpt lat="25.133406" lon="121.423986"><ele>519</ele></trkpt>
+<trkpt lat="25.133799" lon="121.423754"><ele>526</ele></trkpt>
+<trkpt lat="25.134218" lon="121.423719"><ele>535</ele></trkpt>
+<trkpt lat="25.134658" lon="121.423689"><ele>549</ele></trkpt>
+<trkpt lat="25.135107" lon="121.423672"><ele>560</ele></trkpt>
+<trkpt lat="25.135484" lon="121.423837"><ele>569</ele></trkpt>
+<trkpt lat="25.135712" lon="121.424260"><ele>573</ele></trkpt>
+<trkpt lat="25.135858" lon="121.424729"><ele>576</ele></trkpt>
+<trkpt lat="25.136021" lon="121.425192"><ele>582</ele></trkpt>
+<trkpt lat="25.136062" lon="121.425675"><ele>587</ele></trkpt>
+<trkpt lat="25.136040" lon="121.426169"><ele>591</ele></trkpt>
+<trkpt lat="25.135966" lon="121.426647"><ele>594</ele></trkpt>
+<trkpt lat="25.135939" lon="121.426676"><ele>593</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

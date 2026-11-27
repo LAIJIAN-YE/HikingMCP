@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #56 大尖山：10-5號步道與12號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482523883"><text>OpenStreetMap relation 2482523883</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.590011" lon="120.623140"><ele>1305</ele><name>大尖山</name></wpt>
+<wpt lat="23.597444" lon="120.612603"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #56 大尖山：10-5號步道與12號步道</name>
+<trkseg>
+<trkpt lat="23.597444" lon="120.612603"><ele>689</ele></trkpt>
+<trkpt lat="23.597159" lon="120.612910"><ele>697</ele></trkpt>
+<trkpt lat="23.596920" lon="120.613323"><ele>707</ele></trkpt>
+<trkpt lat="23.596691" lon="120.613741"><ele>730</ele></trkpt>
+<trkpt lat="23.596567" lon="120.614200"><ele>747</ele></trkpt>
+<trkpt lat="23.596372" lon="120.614632"><ele>762</ele></trkpt>
+<trkpt lat="23.596252" lon="120.615089"><ele>777</ele></trkpt>
+<trkpt lat="23.596004" lon="120.615471"><ele>794</ele></trkpt>
+<trkpt lat="23.595897" lon="120.615936"><ele>807</ele></trkpt>
+<trkpt lat="23.595618" lon="120.616299"><ele>820</ele></trkpt>
+<trkpt lat="23.595335" lon="120.616667"><ele>844</ele></trkpt>
+<trkpt lat="23.595124" lon="120.617086"><ele>868</ele></trkpt>
+<trkpt lat="23.594795" lon="120.617376"><ele>887</ele></trkpt>
+<trkpt lat="23.594383" lon="120.617395"><ele>902</ele></trkpt>
+<trkpt lat="23.593960" lon="120.617535"><ele>907</ele></trkpt>
+<trkpt lat="23.593569" lon="120.617740"><ele>917</ele></trkpt>
+<trkpt lat="23.593415" lon="120.618145"><ele>932</ele></trkpt>
+<trkpt lat="23.593254" lon="120.618413"><ele>949</ele></trkpt>
+<trkpt lat="23.592940" lon="120.618386"><ele>947</ele></trkpt>
+<trkpt lat="23.592749" lon="120.618773"><ele>993</ele></trkpt>
+<trkpt lat="23.592461" lon="120.618962"><ele>1017</ele></trkpt>
+<trkpt lat="23.592395" lon="120.619376"><ele>1050</ele></trkpt>
+<trkpt lat="23.592315" lon="120.619750"><ele>1087</ele></trkpt>
+<trkpt lat="23.592082" lon="120.620037"><ele>1123</ele></trkpt>
+<trkpt lat="23.592037" lon="120.620464"><ele>1155</ele></trkpt>
+<trkpt lat="23.591810" lon="120.620614"><ele>1158</ele></trkpt>
+<trkpt lat="23.591561" lon="120.621004"><ele>1170</ele></trkpt>
+<trkpt lat="23.591275" lon="120.621368"><ele>1199</ele></trkpt>
+<trkpt lat="23.590952" lon="120.621693"><ele>1215</ele></trkpt>
+<trkpt lat="23.590811" lon="120.622145"><ele>1226</ele></trkpt>
+<trkpt lat="23.590694" lon="120.622609"><ele>1253</ele></trkpt>
+<trkpt lat="23.590447" lon="120.622674"><ele>1264</ele></trkpt>
+<trkpt lat="23.590143" lon="120.623020"><ele>1288</ele></trkpt>
+<trkpt lat="23.590011" lon="120.623140"><ele>1295</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

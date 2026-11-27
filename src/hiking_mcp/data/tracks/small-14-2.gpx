@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #14 土庫岳：土庫岳登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2299907353"><text>OpenStreetMap relation 2299907353</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.023139" lon="121.635512"><ele>389</ele><name>土庫岳</name></wpt>
+<wpt lat="25.018629" lon="121.630927"><name>登山口（土庫尖路）</name></wpt>
+<trk><name>小百岳 #14 土庫岳：土庫岳登山步道</name>
+<trkseg>
+<trkpt lat="25.018629" lon="121.630927"><ele>226</ele></trkpt>
+<trkpt lat="25.019054" lon="121.630933"><ele>237</ele></trkpt>
+<trkpt lat="25.019168" lon="121.630645"><ele>246</ele></trkpt>
+<trkpt lat="25.019615" lon="121.630676"><ele>253</ele></trkpt>
+<trkpt lat="25.020057" lon="121.630764"><ele>258</ele></trkpt>
+<trkpt lat="25.020501" lon="121.630825"><ele>260</ele></trkpt>
+<trkpt lat="25.020711" lon="121.631235"><ele>261</ele></trkpt>
+<trkpt lat="25.021043" lon="121.631526"><ele>271</ele></trkpt>
+<trkpt lat="25.021324" lon="121.631885"><ele>282</ele></trkpt>
+<trkpt lat="25.021754" lon="121.631885"><ele>293</ele></trkpt>
+<trkpt lat="25.021926" lon="121.632207"><ele>300</ele></trkpt>
+<trkpt lat="25.021891" lon="121.632561"><ele>306</ele></trkpt>
+<trkpt lat="25.022098" lon="121.632898"><ele>315</ele></trkpt>
+<trkpt lat="25.022121" lon="121.633250"><ele>322</ele></trkpt>
+<trkpt lat="25.022377" lon="121.633217"><ele>324</ele></trkpt>
+<trkpt lat="25.022769" lon="121.633279"><ele>334</ele></trkpt>
+<trkpt lat="25.023146" lon="121.633446"><ele>340</ele></trkpt>
+<trkpt lat="25.023456" lon="121.633801"><ele>348</ele></trkpt>
+<trkpt lat="25.023688" lon="121.634144"><ele>356</ele></trkpt>
+<trkpt lat="25.023815" lon="121.634609"><ele>373</ele></trkpt>
+<trkpt lat="25.023879" lon="121.635093"><ele>379</ele></trkpt>
+<trkpt lat="25.023685" lon="121.635513"><ele>378</ele></trkpt>
+<trkpt lat="25.023444" lon="121.635912"><ele>377</ele></trkpt>
+<trkpt lat="25.023177" lon="121.635597"><ele>384</ele></trkpt>
+<trkpt lat="25.023139" lon="121.635512"><ele>385</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

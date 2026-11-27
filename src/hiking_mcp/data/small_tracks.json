@@ -1,6 +1,6 @@
 {
  "source": "山頂與路網：© OpenStreetMap contributors（ODbL）；海拔：SRTM 30 m（OpenTopoData）",
- "note": "路線是由 OSM 路網自動算出「最近可開車抵達的道路 → 山頂」的最短步行路徑（單程），不一定是最熱門或最好走的登山口；海拔為 30 m 網格估算，矮山與陡坡誤差較大。請搭配正式地圖與現場指標。",
+ "note": "路線由 OSM 路網自動算出：從不同的「可開車抵達的道路」走到山頂的最短步行路徑（單程，最多 3 條），不一定涵蓋所有登山口，也不一定是最熱門的一條；海拔為 30 m 網格估算，矮山與陡坡誤差較大。請搭配正式地圖與現場指標。",
  "built_at": "2026-11-27",
  "peaks": {
   "1": {
@@ -9,6 +9,9 @@
    "lon": 121.5221914,
    "osm": 1519026317,
    "file": "small-1.gpx",
+   "label": "大屯山步道",
+   "trail_name": "大屯山步道",
+   "road_name": "百拉卡公路",
    "distance_km": 1.0,
    "ascent_m": 252,
    "descent_m": 0,
@@ -18,7 +21,57 @@
     "lat": 25.183222,
     "lon": 121.529228
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-1.gpx",
+     "label": "大屯山步道",
+     "trail_name": "大屯山步道",
+     "road_name": "百拉卡公路",
+     "distance_km": 1.0,
+     "ascent_m": 252,
+     "descent_m": 0,
+     "max_ele_m": 1086,
+     "start_ele_m": 834,
+     "trailhead": {
+      "lat": 25.183222,
+      "lon": 121.529228
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-1-2.gpx",
+     "label": "大屯山步道",
+     "trail_name": "大屯山步道",
+     "road_name": "巴拉卡公路",
+     "distance_km": 1.26,
+     "ascent_m": 242,
+     "descent_m": 0,
+     "max_ele_m": 1086,
+     "start_ele_m": 839,
+     "trailhead": {
+      "lat": 25.186271,
+      "lon": 121.525317
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-1-3.gpx",
+     "label": "百拉卡公路人車分道",
+     "trail_name": "百拉卡公路人車分道",
+     "road_name": "百拉卡公路",
+     "distance_km": 2.01,
+     "ascent_m": 283,
+     "descent_m": 0,
+     "max_ele_m": 1086,
+     "start_ele_m": 804,
+     "trailhead": {
+      "lat": 25.179899,
+      "lon": 121.537331
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "2": {
    "name": "七星山",
@@ -26,6 +79,9 @@
    "lon": 121.5534401,
    "osm": 4254423699,
    "file": "small-2.gpx",
+   "label": "七星山登山步道苗圃線",
+   "trail_name": "七星山登山步道苗圃線",
+   "road_name": "竹子湖路",
    "distance_km": 1.65,
    "ascent_m": 460,
    "descent_m": 6,
@@ -35,7 +91,57 @@
     "lat": 25.165115,
     "lon": 121.543668
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-2.gpx",
+     "label": "七星山登山步道苗圃線",
+     "trail_name": "七星山登山步道苗圃線",
+     "road_name": "竹子湖路",
+     "distance_km": 1.65,
+     "ascent_m": 460,
+     "descent_m": 6,
+     "max_ele_m": 1105,
+     "start_ele_m": 639,
+     "trailhead": {
+      "lat": 25.165115,
+      "lon": 121.543668
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-2-2.gpx",
+     "label": "七星山北峰、北北峰箭竹林小徑",
+     "trail_name": "七星山北峰、北北峰箭竹林小徑",
+     "road_name": "竹子湖路",
+     "distance_km": 1.81,
+     "ascent_m": 311,
+     "descent_m": 0,
+     "max_ele_m": 1105,
+     "start_ele_m": 792,
+     "trailhead": {
+      "lat": 25.179967,
+      "lon": 121.545955
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-2-3.gpx",
+     "label": "七星山步道冷水坑線",
+     "trail_name": "七星山步道冷水坑線",
+     "road_name": "菁山路101巷",
+     "distance_km": 1.94,
+     "ascent_m": 352,
+     "descent_m": 0,
+     "max_ele_m": 1105,
+     "start_ele_m": 743,
+     "trailhead": {
+      "lat": 25.166192,
+      "lon": 121.563378
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "3": {
    "name": "大武崙山",
@@ -43,6 +149,9 @@
    "lon": 121.7097303,
    "osm": 2268440740,
    "file": "small-3.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.07,
    "ascent_m": 0,
    "descent_m": 0,
@@ -52,7 +161,57 @@
     "lat": 25.158164,
     "lon": 121.710142
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-3.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.07,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 218,
+     "start_ele_m": 218,
+     "trailhead": {
+      "lat": 25.158164,
+      "lon": 121.710142
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "small-3-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.8,
+     "ascent_m": 101,
+     "descent_m": 5,
+     "max_ele_m": 228,
+     "start_ele_m": 119,
+     "trailhead": {
+      "lat": 25.157021,
+      "lon": 121.706007
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-3-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.04,
+     "ascent_m": 69,
+     "descent_m": 6,
+     "max_ele_m": 216,
+     "start_ele_m": 152,
+     "trailhead": {
+      "lat": 25.161221,
+      "lon": 121.717998
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "4": {
    "name": "槓子寮山",
@@ -60,6 +219,9 @@
    "lon": 121.7756426,
    "osm": 2356788687,
    "file": "small-4.gpx",
+   "label": "槓子寮路",
+   "trail_name": "槓子寮路",
+   "road_name": "立德路",
    "distance_km": 0.34,
    "ascent_m": 42,
    "descent_m": 0,
@@ -69,7 +231,57 @@
     "lat": 25.140982,
     "lon": 121.773715
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-4.gpx",
+     "label": "槓子寮路",
+     "trail_name": "槓子寮路",
+     "road_name": "立德路",
+     "distance_km": 0.34,
+     "ascent_m": 42,
+     "descent_m": 0,
+     "max_ele_m": 158,
+     "start_ele_m": 114,
+     "trailhead": {
+      "lat": 25.140982,
+      "lon": 121.773715
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-4-2.gpx",
+     "label": "北溪谷步道",
+     "trail_name": "北溪谷步道",
+     "road_name": "",
+     "distance_km": 0.93,
+     "ascent_m": 126,
+     "descent_m": 0,
+     "max_ele_m": 158,
+     "start_ele_m": 31,
+     "trailhead": {
+      "lat": 25.148093,
+      "lon": 121.775519
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-4-3.gpx",
+     "label": "槓子寮路",
+     "trail_name": "槓子寮路",
+     "road_name": "教忠街",
+     "distance_km": 1.1,
+     "ascent_m": 81,
+     "descent_m": 0,
+     "max_ele_m": 158,
+     "start_ele_m": 75,
+     "trailhead": {
+      "lat": 25.139383,
+      "lon": 121.779775
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "5": {
    "name": "觀音山",
@@ -77,6 +289,9 @@
    "lon": 121.4266759,
    "osm": 2268440742,
    "file": "small-5.gpx",
+   "label": "牛寮埔步道",
+   "trail_name": "牛寮埔步道",
+   "road_name": "",
    "distance_km": 0.7,
    "ascent_m": 270,
    "descent_m": 0,
@@ -86,7 +301,57 @@
     "lat": 25.139485,
     "lon": 121.430693
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-5.gpx",
+     "label": "牛寮埔步道",
+     "trail_name": "牛寮埔步道",
+     "road_name": "",
+     "distance_km": 0.7,
+     "ascent_m": 270,
+     "descent_m": 0,
+     "max_ele_m": 593,
+     "start_ele_m": 310,
+     "trailhead": {
+      "lat": 25.139485,
+      "lon": 121.430693
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-5-2.gpx",
+     "label": "硬漢嶺步道",
+     "trail_name": "硬漢嶺步道",
+     "road_name": "楓櫃斗湖步道",
+     "distance_km": 0.94,
+     "ascent_m": 202,
+     "descent_m": 0,
+     "max_ele_m": 593,
+     "start_ele_m": 385,
+     "trailhead": {
+      "lat": 25.131967,
+      "lon": 121.420711
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-5-3.gpx",
+     "label": "硬漢嶺步道",
+     "trail_name": "硬漢嶺步道",
+     "road_name": "凌雲路三段",
+     "distance_km": 1.36,
+     "ascent_m": 260,
+     "descent_m": 0,
+     "max_ele_m": 594,
+     "start_ele_m": 325,
+     "trailhead": {
+      "lat": 25.12838,
+      "lon": 121.424264
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "6": {
    "name": "基隆山",
@@ -94,6 +359,9 @@
    "lon": 121.8492141,
    "osm": 2079679446,
    "file": "small-6.gpx",
+   "label": "基隆山登山步道",
+   "trail_name": "基隆山登山步道",
+   "road_name": "汽車路",
    "distance_km": 0.91,
    "ascent_m": 243,
    "descent_m": 0,
@@ -103,7 +371,57 @@
     "lat": 25.11171,
     "lon": 121.847509
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-6.gpx",
+     "label": "基隆山登山步道",
+     "trail_name": "基隆山登山步道",
+     "road_name": "汽車路",
+     "distance_km": 0.91,
+     "ascent_m": 243,
+     "descent_m": 0,
+     "max_ele_m": 572,
+     "start_ele_m": 328,
+     "trailhead": {
+      "lat": 25.11171,
+      "lon": 121.847509
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-6-2.gpx",
+     "label": "基隆山大拇指岩路線",
+     "trail_name": "基隆山大拇指岩路線",
+     "road_name": "北部濱海公路",
+     "distance_km": 0.98,
+     "ascent_m": 538,
+     "descent_m": 0,
+     "max_ele_m": 572,
+     "start_ele_m": 18,
+     "trailhead": {
+      "lat": 25.12567,
+      "lon": 121.851012
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-6-3.gpx",
+     "label": "基隆山稜(黃金一稜)",
+     "trail_name": "基隆山稜(黃金一稜)",
+     "road_name": "山尖路",
+     "distance_km": 1.24,
+     "ascent_m": 344,
+     "descent_m": 0,
+     "max_ele_m": 572,
+     "start_ele_m": 229,
+     "trailhead": {
+      "lat": 25.115235,
+      "lon": 121.852799
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "7": {
    "name": "紅淡山",
@@ -111,6 +429,9 @@
    "lon": 121.7520325,
    "osm": 2356788884,
    "file": "small-7.gpx",
+   "label": "紅淡山登山步道 - A3 線",
+   "trail_name": "紅淡山登山步道 - A3 線",
+   "road_name": "紅淡山登山步道 - A3 線",
    "distance_km": 0.88,
    "ascent_m": 87,
    "descent_m": 6,
@@ -120,7 +441,57 @@
     "lat": 25.115812,
     "lon": 121.746131
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-7.gpx",
+     "label": "紅淡山登山步道 - A3 線",
+     "trail_name": "紅淡山登山步道 - A3 線",
+     "road_name": "紅淡山登山步道 - A3 線",
+     "distance_km": 0.88,
+     "ascent_m": 87,
+     "descent_m": 6,
+     "max_ele_m": 196,
+     "start_ele_m": 116,
+     "trailhead": {
+      "lat": 25.115812,
+      "lon": 121.746131
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-7-2.gpx",
+     "label": "紅淡山步道A1路線",
+     "trail_name": "紅淡山步道A1路線",
+     "road_name": "劉銘傳路",
+     "distance_km": 0.94,
+     "ascent_m": 158,
+     "descent_m": 0,
+     "max_ele_m": 196,
+     "start_ele_m": 30,
+     "trailhead": {
+      "lat": 25.124399,
+      "lon": 121.750533
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-7-3.gpx",
+     "label": "月眉路316巷",
+     "trail_name": "月眉路316巷",
+     "road_name": "",
+     "distance_km": 1.25,
+     "ascent_m": 163,
+     "descent_m": 0,
+     "max_ele_m": 196,
+     "start_ele_m": 24,
+     "trailhead": {
+      "lat": 25.124439,
+      "lon": 121.756921
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "8": {
    "name": "大崙頭山",
@@ -128,6 +499,9 @@
    "lon": 121.5853232,
    "osm": 1662377765,
    "file": "small-8.gpx",
+   "label": "大崙頭尾山親山步道",
+   "trail_name": "大崙頭尾山親山步道",
+   "road_name": "碧山路",
    "distance_km": 0.42,
    "ascent_m": 72,
    "descent_m": 0,
@@ -137,7 +511,57 @@
     "lat": 25.106107,
     "lon": 121.583719
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-8.gpx",
+     "label": "大崙頭尾山親山步道",
+     "trail_name": "大崙頭尾山親山步道",
+     "road_name": "碧山路",
+     "distance_km": 0.42,
+     "ascent_m": 72,
+     "descent_m": 0,
+     "max_ele_m": 464,
+     "start_ele_m": 389,
+     "trailhead": {
+      "lat": 25.106107,
+      "lon": 121.583719
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-8-2.gpx",
+     "label": "大崙頭山森林木棧步道",
+     "trail_name": "大崙頭山森林木棧步道",
+     "road_name": "碧山路",
+     "distance_km": 0.98,
+     "ascent_m": 173,
+     "descent_m": 0,
+     "max_ele_m": 465,
+     "start_ele_m": 283,
+     "trailhead": {
+      "lat": 25.113183,
+      "lon": 121.581596
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-8-3.gpx",
+     "label": "大崙頭山北面步道",
+     "trail_name": "大崙頭山北面步道",
+     "road_name": "碧山路",
+     "distance_km": 1.14,
+     "ascent_m": 135,
+     "descent_m": 0,
+     "max_ele_m": 465,
+     "start_ele_m": 325,
+     "trailhead": {
+      "lat": 25.105995,
+      "lon": 121.587955
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "9": {
    "name": "劍潭山",
@@ -145,6 +569,9 @@
    "lon": 121.5293056,
    "osm": 2268440738,
    "file": "small-9.gpx",
+   "label": "毋忘在莒步道",
+   "trail_name": "毋忘在莒步道",
+   "road_name": "中山北路五段282巷",
    "distance_km": 0.65,
    "ascent_m": 124,
    "descent_m": 0,
@@ -154,7 +581,57 @@
     "lat": 25.087726,
     "lon": 121.528024
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-9.gpx",
+     "label": "毋忘在莒步道",
+     "trail_name": "毋忘在莒步道",
+     "road_name": "中山北路五段282巷",
+     "distance_km": 0.65,
+     "ascent_m": 124,
+     "descent_m": 0,
+     "max_ele_m": 148,
+     "start_ele_m": 16,
+     "trailhead": {
+      "lat": 25.087726,
+      "lon": 121.528024
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-9-2.gpx",
+     "label": "圓山水神社步道",
+     "trail_name": "圓山水神社步道",
+     "road_name": "中山北路五段",
+     "distance_km": 0.65,
+     "ascent_m": 130,
+     "descent_m": 0,
+     "max_ele_m": 148,
+     "start_ele_m": 11,
+     "trailhead": {
+      "lat": 25.08401,
+      "lon": 121.525585
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-9-3.gpx",
+     "label": "劍潭山親山步道",
+     "trail_name": "劍潭山親山步道",
+     "road_name": "中山北路五段",
+     "distance_km": 0.9,
+     "ascent_m": 128,
+     "descent_m": 0,
+     "max_ele_m": 148,
+     "start_ele_m": 14,
+     "trailhead": {
+      "lat": 25.079995,
+      "lon": 121.524398
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "10": {
    "name": "五分山",
@@ -162,6 +639,9 @@
    "lon": 121.780662,
    "osm": 2268440737,
    "file": "small-10.gpx",
+   "label": "由靜安路四段1巷",
+   "trail_name": "",
+   "road_name": "靜安路四段1巷",
    "distance_km": 0.23,
    "ascent_m": 20,
    "descent_m": 0,
@@ -171,7 +651,57 @@
     "lat": 25.072273,
     "lon": 121.780573
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-10.gpx",
+     "label": "由靜安路四段1巷",
+     "trail_name": "",
+     "road_name": "靜安路四段1巷",
+     "distance_km": 0.23,
+     "ascent_m": 20,
+     "descent_m": 0,
+     "max_ele_m": 748,
+     "start_ele_m": 718,
+     "trailhead": {
+      "lat": 25.072273,
+      "lon": 121.780573
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-10-2.gpx",
+     "label": "由靜安路三段",
+     "trail_name": "",
+     "road_name": "靜安路三段",
+     "distance_km": 1.0,
+     "ascent_m": 318,
+     "descent_m": 0,
+     "max_ele_m": 748,
+     "start_ele_m": 422,
+     "trailhead": {
+      "lat": 25.069094,
+      "lon": 121.788169
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-10-3.gpx",
+     "label": "由粗坑口路1巷",
+     "trail_name": "",
+     "road_name": "粗坑口路1巷",
+     "distance_km": 2.3,
+     "ascent_m": 446,
+     "descent_m": 15,
+     "max_ele_m": 748,
+     "start_ele_m": 304,
+     "trailhead": {
+      "lat": 25.079989,
+      "lon": 121.765865
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "11": {
    "name": "姜子寮山",
@@ -179,6 +709,9 @@
    "lon": 121.7300579,
    "osm": 2299907364,
    "file": "small-11.gpx",
+   "label": "鳥嘴尖步道",
+   "trail_name": "鳥嘴尖步道",
+   "road_name": "汐平公路",
    "distance_km": 1.5,
    "ascent_m": 218,
    "descent_m": 0,
@@ -188,7 +721,57 @@
     "lat": 25.045275,
     "lon": 121.723383
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-11.gpx",
+     "label": "鳥嘴尖步道",
+     "trail_name": "鳥嘴尖步道",
+     "road_name": "汐平公路",
+     "distance_km": 1.5,
+     "ascent_m": 218,
+     "descent_m": 0,
+     "max_ele_m": 711,
+     "start_ele_m": 480,
+     "trailhead": {
+      "lat": 25.045275,
+      "lon": 121.723383
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-11-2.gpx",
+     "label": "姜子寮山登山步道",
+     "trail_name": "姜子寮山登山步道",
+     "road_name": "泰安路",
+     "distance_km": 1.53,
+     "ascent_m": 268,
+     "descent_m": 0,
+     "max_ele_m": 714,
+     "start_ele_m": 439,
+     "trailhead": {
+      "lat": 25.063053,
+      "lon": 121.722549
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-11-3.gpx",
+     "label": "由汐平公路",
+     "trail_name": "",
+     "road_name": "汐平公路",
+     "distance_km": 1.57,
+     "ascent_m": 291,
+     "descent_m": 0,
+     "max_ele_m": 711,
+     "start_ele_m": 413,
+     "trailhead": {
+      "lat": 25.043409,
+      "lon": 121.727541
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "13": {
    "name": "南港山",
@@ -196,6 +779,9 @@
    "lon": 121.586236,
    "osm": 5585727570,
    "file": "small-13.gpx",
+   "label": "南港山峭壁攀岩線橫向步道",
+   "trail_name": "南港山峭壁攀岩線橫向步道",
+   "road_name": "信義路五段150巷",
    "distance_km": 0.99,
    "ascent_m": 254,
    "descent_m": 0,
@@ -205,7 +791,57 @@
     "lat": 25.022703,
     "lon": 121.58069
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-13.gpx",
+     "label": "南港山峭壁攀岩線橫向步道",
+     "trail_name": "南港山峭壁攀岩線橫向步道",
+     "road_name": "信義路五段150巷",
+     "distance_km": 0.99,
+     "ascent_m": 254,
+     "descent_m": 0,
+     "max_ele_m": 357,
+     "start_ele_m": 96,
+     "trailhead": {
+      "lat": 25.022703,
+      "lon": 121.58069
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-13-2.gpx",
+     "label": "南港山峭壁電視塔攀岩線",
+     "trail_name": "南港山峭壁電視塔攀岩線",
+     "road_name": "",
+     "distance_km": 1.29,
+     "ascent_m": 305,
+     "descent_m": 0,
+     "max_ele_m": 357,
+     "start_ele_m": 38,
+     "trailhead": {
+      "lat": 25.032195,
+      "lon": 121.58193
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-13-3.gpx",
+     "label": "南港山步道",
+     "trail_name": "南港山步道",
+     "road_name": "研究院路四段",
+     "distance_km": 1.43,
+     "ascent_m": 256,
+     "descent_m": 6,
+     "max_ele_m": 357,
+     "start_ele_m": 102,
+     "trailhead": {
+      "lat": 25.016331,
+      "lon": 121.588377
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "14": {
    "name": "土庫岳",
@@ -213,6 +849,9 @@
    "lon": 121.635512,
    "osm": 2299907353,
    "file": "small-14.gpx",
+   "label": "更寮古道",
+   "trail_name": "更寮古道",
+   "road_name": "",
    "distance_km": 0.72,
    "ascent_m": 117,
    "descent_m": 0,
@@ -222,7 +861,57 @@
     "lat": 25.025271,
     "lon": 121.639629
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-14.gpx",
+     "label": "更寮古道",
+     "trail_name": "更寮古道",
+     "road_name": "",
+     "distance_km": 0.72,
+     "ascent_m": 117,
+     "descent_m": 0,
+     "max_ele_m": 385,
+     "start_ele_m": 253,
+     "trailhead": {
+      "lat": 25.025271,
+      "lon": 121.639629
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-14-2.gpx",
+     "label": "土庫岳登山步道",
+     "trail_name": "土庫岳登山步道",
+     "road_name": "土庫尖路",
+     "distance_km": 1.16,
+     "ascent_m": 150,
+     "descent_m": 0,
+     "max_ele_m": 385,
+     "start_ele_m": 226,
+     "trailhead": {
+      "lat": 25.018629,
+      "lon": 121.630927
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-14-3.gpx",
+     "label": "更寮古道",
+     "trail_name": "更寮古道",
+     "road_name": "",
+     "distance_km": 1.59,
+     "ascent_m": 134,
+     "descent_m": 0,
+     "max_ele_m": 385,
+     "start_ele_m": 241,
+     "trailhead": {
+      "lat": 25.022512,
+      "lon": 121.648245
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "15": {
    "name": "大棟山",
@@ -230,6 +919,9 @@
    "lon": 121.3841072,
    "osm": 5579557329,
    "file": "small-15.gpx",
+   "label": "大棟山步道",
+   "trail_name": "大棟山步道",
+   "road_name": "",
    "distance_km": 0.02,
    "ascent_m": 0,
    "descent_m": 0,
@@ -239,7 +931,57 @@
     "lat": 24.995697,
     "lon": 121.384179
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-15.gpx",
+     "label": "大棟山步道",
+     "trail_name": "大棟山步道",
+     "road_name": "",
+     "distance_km": 0.02,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 394,
+     "start_ele_m": 394,
+     "trailhead": {
+      "lat": 24.995697,
+      "lon": 121.384179
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "small-15-2.gpx",
+     "label": "大棟山-青龍嶺登山步道",
+     "trail_name": "大棟山-青龍嶺登山步道",
+     "road_name": "龍校街",
+     "distance_km": 0.57,
+     "ascent_m": 58,
+     "descent_m": 0,
+     "max_ele_m": 394,
+     "start_ele_m": 329,
+     "trailhead": {
+      "lat": 24.997843,
+      "lon": 121.387857
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-15-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.57,
+     "ascent_m": 77,
+     "descent_m": 0,
+     "max_ele_m": 392,
+     "start_ele_m": 308,
+     "trailhead": {
+      "lat": 24.998993,
+      "lon": 121.380641
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "16": {
    "name": "南勢角山",
@@ -247,6 +989,9 @@
    "lon": 121.4957505,
    "osm": 5585899084,
    "file": "small-16.gpx",
+   "label": "由興南路二段399巷",
+   "trail_name": "",
+   "road_name": "興南路二段399巷",
    "distance_km": 0.52,
    "ascent_m": 52,
    "descent_m": 0,
@@ -256,7 +1001,57 @@
     "lat": 24.971474,
     "lon": 121.498328
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-16.gpx",
+     "label": "由興南路二段399巷",
+     "trail_name": "",
+     "road_name": "興南路二段399巷",
+     "distance_km": 0.52,
+     "ascent_m": 52,
+     "descent_m": 0,
+     "max_ele_m": 287,
+     "start_ele_m": 225,
+     "trailhead": {
+      "lat": 24.971474,
+      "lon": 121.498328
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-16-2.gpx",
+     "label": "興南路三段91巷",
+     "trail_name": "興南路三段91巷",
+     "road_name": "興南路四段",
+     "distance_km": 1.11,
+     "ascent_m": 220,
+     "descent_m": 0,
+     "max_ele_m": 288,
+     "start_ele_m": 66,
+     "trailhead": {
+      "lat": 24.973586,
+      "lon": 121.490748
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-16-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.35,
+     "ascent_m": 176,
+     "descent_m": 0,
+     "max_ele_m": 287,
+     "start_ele_m": 105,
+     "trailhead": {
+      "lat": 24.962887,
+      "lon": 121.493578
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "17": {
    "name": "二格山",
@@ -264,6 +1059,9 @@
    "lon": 121.6196399,
    "osm": 2268440736,
    "file": "small-17.gpx",
+   "label": "由二格路",
+   "trail_name": "",
+   "road_name": "二格路",
    "distance_km": 0.3,
    "ascent_m": 72,
    "descent_m": 0,
@@ -273,7 +1071,57 @@
     "lat": 24.968466,
     "lon": 121.620394
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-17.gpx",
+     "label": "由二格路",
+     "trail_name": "",
+     "road_name": "二格路",
+     "distance_km": 0.3,
+     "ascent_m": 72,
+     "descent_m": 0,
+     "max_ele_m": 659,
+     "start_ele_m": 578,
+     "trailhead": {
+      "lat": 24.968466,
+      "lon": 121.620394
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-17-2.gpx",
+     "label": "由二格路",
+     "trail_name": "",
+     "road_name": "二格路",
+     "distance_km": 0.61,
+     "ascent_m": 126,
+     "descent_m": 0,
+     "max_ele_m": 659,
+     "start_ele_m": 523,
+     "trailhead": {
+      "lat": 24.966014,
+      "lon": 121.625052
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-17-3.gpx",
+     "label": "由阿柔洋產業道路",
+     "trail_name": "",
+     "road_name": "阿柔洋產業道路",
+     "distance_km": 1.21,
+     "ascent_m": 249,
+     "descent_m": 0,
+     "max_ele_m": 659,
+     "start_ele_m": 401,
+     "trailhead": {
+      "lat": 24.97082,
+      "lon": 121.614803
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "18": {
    "name": "天上山",
@@ -281,6 +1129,9 @@
    "lon": 121.456085,
    "osm": 5585899083,
    "file": "small-18.gpx",
+   "label": "由承天路",
+   "trail_name": "",
+   "road_name": "承天路",
    "distance_km": 0.37,
    "ascent_m": 94,
    "descent_m": 0,
@@ -290,7 +1141,57 @@
     "lat": 24.947863,
     "lon": 121.453726
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-18.gpx",
+     "label": "由承天路",
+     "trail_name": "",
+     "road_name": "承天路",
+     "distance_km": 0.37,
+     "ascent_m": 94,
+     "descent_m": 0,
+     "max_ele_m": 408,
+     "start_ele_m": 304,
+     "trailhead": {
+      "lat": 24.947863,
+      "lon": 121.453726
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-18-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.81,
+     "ascent_m": 101,
+     "descent_m": 0,
+     "max_ele_m": 408,
+     "start_ele_m": 293,
+     "trailhead": {
+      "lat": 24.951723,
+      "lon": 121.455518
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-18-3.gpx",
+     "label": "由龍泉路",
+     "trail_name": "",
+     "road_name": "龍泉路",
+     "distance_km": 1.05,
+     "ascent_m": 117,
+     "descent_m": 0,
+     "max_ele_m": 408,
+     "start_ele_m": 289,
+     "trailhead": {
+      "lat": 24.942739,
+      "lon": 121.448437
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "19": {
    "name": "鳶山",
@@ -298,6 +1199,9 @@
    "lon": 121.3450961,
    "osm": 2300441179,
    "file": "small-19.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.71,
    "ascent_m": 80,
    "descent_m": 0,
@@ -307,7 +1211,57 @@
     "lat": 24.923128,
     "lon": 121.344142
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-19.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.71,
+     "ascent_m": 80,
+     "descent_m": 0,
+     "max_ele_m": 311,
+     "start_ele_m": 229,
+     "trailhead": {
+      "lat": 24.923128,
+      "lon": 121.344142
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-19-2.gpx",
+     "label": "由中山路",
+     "trail_name": "",
+     "road_name": "中山路",
+     "distance_km": 0.78,
+     "ascent_m": 232,
+     "descent_m": 0,
+     "max_ele_m": 311,
+     "start_ele_m": 60,
+     "trailhead": {
+      "lat": 24.927903,
+      "lon": 121.34179
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-19-3.gpx",
+     "label": "由鳶峰路",
+     "trail_name": "",
+     "road_name": "鳶峰路",
+     "distance_km": 1.26,
+     "ascent_m": 57,
+     "descent_m": 0,
+     "max_ele_m": 311,
+     "start_ele_m": 250,
+     "trailhead": {
+      "lat": 24.931116,
+      "lon": 121.354736
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "21": {
    "name": "金面山",
@@ -315,6 +1269,9 @@
    "lon": 121.3354429,
    "osm": 2313335681,
    "file": "small-21.gpx",
+   "label": "由金山路",
+   "trail_name": "",
+   "road_name": "金山路",
    "distance_km": 1.62,
    "ascent_m": 305,
    "descent_m": 0,
@@ -324,7 +1281,57 @@
     "lat": 24.868879,
     "lon": 121.32691
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-21.gpx",
+     "label": "由金山路",
+     "trail_name": "",
+     "road_name": "金山路",
+     "distance_km": 1.62,
+     "ascent_m": 305,
+     "descent_m": 0,
+     "max_ele_m": 636,
+     "start_ele_m": 326,
+     "trailhead": {
+      "lat": 24.868879,
+      "lon": 121.32691
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-21-2.gpx",
+     "label": "由三民路二段7巷",
+     "trail_name": "",
+     "road_name": "三民路二段7巷",
+     "distance_km": 1.82,
+     "ascent_m": 314,
+     "descent_m": 15,
+     "max_ele_m": 636,
+     "start_ele_m": 331,
+     "trailhead": {
+      "lat": 24.857398,
+      "lon": 121.3414
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-21-3.gpx",
+     "label": "三民路一段529巷50弄",
+     "trail_name": "三民路一段529巷50弄",
+     "road_name": "",
+     "distance_km": 1.92,
+     "ascent_m": 162,
+     "descent_m": 25,
+     "max_ele_m": 637,
+     "start_ele_m": 503,
+     "trailhead": {
+      "lat": 24.856204,
+      "lon": 121.333209
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "22": {
    "name": "東眼山",
@@ -332,6 +1339,9 @@
    "lon": 121.418253,
    "osm": 1474242645,
    "file": "small-22.gpx",
+   "label": "東眼山自導式步道",
+   "trail_name": "東眼山自導式步道",
+   "road_name": "東眼山林道",
    "distance_km": 1.82,
    "ascent_m": 315,
    "descent_m": 0,
@@ -341,7 +1351,41 @@
     "lat": 24.828799,
     "lon": 121.408919
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-22.gpx",
+     "label": "東眼山自導式步道",
+     "trail_name": "東眼山自導式步道",
+     "road_name": "東眼山林道",
+     "distance_km": 1.82,
+     "ascent_m": 315,
+     "descent_m": 0,
+     "max_ele_m": 1203,
+     "start_ele_m": 881,
+     "trailhead": {
+      "lat": 24.828799,
+      "lon": 121.408919
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-22-2.gpx",
+     "label": "東眼山志繼山步道",
+     "trail_name": "東眼山志繼山步道",
+     "road_name": "東眼山林道",
+     "distance_km": 2.99,
+     "ascent_m": 394,
+     "descent_m": 39,
+     "max_ele_m": 1203,
+     "start_ele_m": 838,
+     "trailhead": {
+      "lat": 24.840835,
+      "lon": 121.405943
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "23": {
    "name": "溪洲山",
@@ -349,6 +1393,9 @@
    "lon": 121.2771898,
    "osm": 2482550086,
    "file": "small-23.gpx",
+   "label": "由康莊路五段",
+   "trail_name": "",
+   "road_name": "康莊路五段",
    "distance_km": 1.26,
    "ascent_m": 417,
    "descent_m": 0,
@@ -358,7 +1405,57 @@
     "lat": 24.83182,
     "lon": 121.271297
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-23.gpx",
+     "label": "由康莊路五段",
+     "trail_name": "",
+     "road_name": "康莊路五段",
+     "distance_km": 1.26,
+     "ascent_m": 417,
+     "descent_m": 0,
+     "max_ele_m": 573,
+     "start_ele_m": 147,
+     "trailhead": {
+      "lat": 24.83182,
+      "lon": 121.271297
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-23-2.gpx",
+     "label": "由頭寮路",
+     "trail_name": "",
+     "road_name": "頭寮路",
+     "distance_km": 1.39,
+     "ascent_m": 260,
+     "descent_m": 0,
+     "max_ele_m": 573,
+     "start_ele_m": 304,
+     "trailhead": {
+      "lat": 24.830345,
+      "lon": 121.28443
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-23-3.gpx",
+     "label": "環湖路一段585巷",
+     "trail_name": "環湖路一段585巷",
+     "road_name": "",
+     "distance_km": 1.45,
+     "ascent_m": 167,
+     "descent_m": 20,
+     "max_ele_m": 573,
+     "start_ele_m": 422,
+     "trailhead": {
+      "lat": 24.819558,
+      "lon": 121.268194
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "24": {
    "name": "石門山",
@@ -366,6 +1463,9 @@
    "lon": 121.229415,
    "osm": 2301484960,
    "file": "small-24.gpx",
+   "label": "石門山登山步道",
+   "trail_name": "石門山登山步道",
+   "road_name": "粗坑路",
    "distance_km": 0.69,
    "ascent_m": 78,
    "descent_m": 0,
@@ -375,7 +1475,57 @@
     "lat": 24.804878,
     "lon": 121.226737
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-24.gpx",
+     "label": "石門山登山步道",
+     "trail_name": "石門山登山步道",
+     "road_name": "粗坑路",
+     "distance_km": 0.69,
+     "ascent_m": 78,
+     "descent_m": 0,
+     "max_ele_m": 544,
+     "start_ele_m": 463,
+     "trailhead": {
+      "lat": 24.804878,
+      "lon": 121.226737
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-24-2.gpx",
+     "label": "石門山-觀音像路徑",
+     "trail_name": "石門山-觀音像路徑",
+     "road_name": "民治十六街87巷",
+     "distance_km": 1.2,
+     "ascent_m": 252,
+     "descent_m": 0,
+     "max_ele_m": 544,
+     "start_ele_m": 285,
+     "trailhead": {
+      "lat": 24.818428,
+      "lon": 121.233005
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-24-3.gpx",
+     "label": "粗坑路145巷",
+     "trail_name": "粗坑路145巷",
+     "road_name": "粗坑路",
+     "distance_km": 1.48,
+     "ascent_m": 266,
+     "descent_m": 0,
+     "max_ele_m": 544,
+     "start_ele_m": 275,
+     "trailhead": {
+      "lat": 24.814891,
+      "lon": 121.221559
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "25": {
    "name": "石牛山",
@@ -383,6 +1533,9 @@
    "lon": 121.2533235,
    "osm": 2474785614,
    "file": "small-25.gpx",
+   "label": "石牛山登山路線",
+   "trail_name": "石牛山登山路線",
+   "road_name": "羅馬公路",
    "distance_km": 2.93,
    "ascent_m": 385,
    "descent_m": 7,
@@ -392,7 +1545,57 @@
     "lat": 24.777367,
     "lon": 121.241598
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-25.gpx",
+     "label": "石牛山登山路線",
+     "trail_name": "石牛山登山路線",
+     "road_name": "羅馬公路",
+     "distance_km": 2.93,
+     "ascent_m": 385,
+     "descent_m": 7,
+     "max_ele_m": 643,
+     "start_ele_m": 262,
+     "trailhead": {
+      "lat": 24.777367,
+      "lon": 121.241598
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-25-2.gpx",
+     "label": "石牛山登山路線",
+     "trail_name": "石牛山登山路線",
+     "road_name": "仁和道路",
+     "distance_km": 3.3,
+     "ascent_m": 374,
+     "descent_m": 117,
+     "max_ele_m": 641,
+     "start_ele_m": 386,
+     "trailhead": {
+      "lat": 24.799202,
+      "lon": 121.232146
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-25-3.gpx",
+     "label": "喜龍路53巷",
+     "trail_name": "喜龍路53巷",
+     "road_name": "喜龍道路",
+     "distance_km": 3.95,
+     "ascent_m": 372,
+     "descent_m": 37,
+     "max_ele_m": 638,
+     "start_ele_m": 303,
+     "trailhead": {
+      "lat": 24.792068,
+      "lon": 121.271844
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "26": {
    "name": "十八尖山",
@@ -400,6 +1603,9 @@
    "lon": 120.9846069,
    "osm": 2308379546,
    "file": "small-26.gpx",
+   "label": "博愛街5巷",
+   "trail_name": "博愛街5巷",
+   "road_name": "博愛街",
    "distance_km": 0.65,
    "ascent_m": 72,
    "descent_m": 0,
@@ -409,7 +1615,57 @@
     "lat": 24.797161,
     "lon": 120.987445
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-26.gpx",
+     "label": "博愛街5巷",
+     "trail_name": "博愛街5巷",
+     "road_name": "博愛街",
+     "distance_km": 0.65,
+     "ascent_m": 72,
+     "descent_m": 0,
+     "max_ele_m": 124,
+     "start_ele_m": 46,
+     "trailhead": {
+      "lat": 24.797161,
+      "lon": 120.987445
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-26-2.gpx",
+     "label": "桐花步道",
+     "trail_name": "桐花步道",
+     "road_name": "寶山路",
+     "distance_km": 0.69,
+     "ascent_m": 55,
+     "descent_m": 0,
+     "max_ele_m": 120,
+     "start_ele_m": 65,
+     "trailhead": {
+      "lat": 24.788316,
+      "lon": 120.982419
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-26-3.gpx",
+     "label": "操場路",
+     "trail_name": "操場路",
+     "road_name": "東山街",
+     "distance_km": 0.86,
+     "ascent_m": 69,
+     "descent_m": 0,
+     "max_ele_m": 119,
+     "start_ele_m": 42,
+     "trailhead": {
+      "lat": 24.795434,
+      "lon": 120.980563
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "27": {
    "name": "中坑山",
@@ -417,6 +1673,9 @@
    "lon": 121.118965,
    "osm": 2308379555,
    "file": "small-27.gpx",
+   "label": "觀日坪古道",
+   "trail_name": "觀日坪古道",
+   "road_name": "",
    "distance_km": 1.08,
    "ascent_m": 94,
    "descent_m": 15,
@@ -426,7 +1685,57 @@
     "lat": 24.760291,
     "lon": 121.118238
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-27.gpx",
+     "label": "觀日坪古道",
+     "trail_name": "觀日坪古道",
+     "road_name": "",
+     "distance_km": 1.08,
+     "ascent_m": 94,
+     "descent_m": 15,
+     "max_ele_m": 453,
+     "start_ele_m": 364,
+     "trailhead": {
+      "lat": 24.760291,
+      "lon": 121.118238
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-27-2.gpx",
+     "label": "觀日坪古道",
+     "trail_name": "觀日坪古道",
+     "road_name": "",
+     "distance_km": 1.41,
+     "ascent_m": 234,
+     "descent_m": 16,
+     "max_ele_m": 453,
+     "start_ele_m": 223,
+     "trailhead": {
+      "lat": 24.761276,
+      "lon": 121.108901
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-27-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.57,
+     "ascent_m": 242,
+     "descent_m": 0,
+     "max_ele_m": 448,
+     "start_ele_m": 203,
+     "trailhead": {
+      "lat": 24.77685,
+      "lon": 121.12274
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "28": {
    "name": "李棟山",
@@ -434,6 +1743,9 @@
    "lon": 121.3036444,
    "osm": 1506293185,
    "file": "small-28.gpx",
+   "label": "李棟山步道",
+   "trail_name": "李棟山步道",
+   "road_name": "",
    "distance_km": 1.23,
    "ascent_m": 370,
    "descent_m": 0,
@@ -443,7 +1755,25 @@
     "lat": 24.689727,
     "lon": 121.309806
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-28.gpx",
+     "label": "李棟山步道",
+     "trail_name": "李棟山步道",
+     "road_name": "",
+     "distance_km": 1.23,
+     "ascent_m": 370,
+     "descent_m": 0,
+     "max_ele_m": 1913,
+     "start_ele_m": 1528,
+     "trailhead": {
+      "lat": 24.689727,
+      "lon": 121.309806
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "29": {
    "name": "獅頭山",
@@ -451,6 +1781,9 @@
    "lon": 121.006526,
    "osm": 2289242535,
    "file": "small-29.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.57,
    "ascent_m": 16,
    "descent_m": 0,
@@ -460,7 +1793,57 @@
     "lat": 24.643548,
     "lon": 121.011506
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-29.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.57,
+     "ascent_m": 16,
+     "descent_m": 0,
+     "max_ele_m": 477,
+     "start_ele_m": 454,
+     "trailhead": {
+      "lat": 24.643548,
+      "lon": 121.011506
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-29-2.gpx",
+     "label": "獅山古道",
+     "trail_name": "獅山古道",
+     "road_name": "獅山道",
+     "distance_km": 1.48,
+     "ascent_m": 182,
+     "descent_m": 5,
+     "max_ele_m": 476,
+     "start_ele_m": 295,
+     "trailhead": {
+      "lat": 24.639648,
+      "lon": 121.010717
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-29-3.gpx",
+     "label": "獅山古道",
+     "trail_name": "獅山古道",
+     "road_name": "",
+     "distance_km": 1.81,
+     "ascent_m": 199,
+     "descent_m": 27,
+     "max_ele_m": 477,
+     "start_ele_m": 292,
+     "trailhead": {
+      "lat": 24.639888,
+      "lon": 121.004384
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "30": {
    "name": "五指山",
@@ -468,6 +1851,9 @@
    "lon": 121.09616,
    "osm": 3008000235,
    "file": "small-30.gpx",
+   "label": "五指山步道",
+   "trail_name": "五指山步道",
+   "road_name": "",
    "distance_km": 1.27,
    "ascent_m": 369,
    "descent_m": 14,
@@ -477,7 +1863,57 @@
     "lat": 24.642292,
     "lon": 121.089369
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-30.gpx",
+     "label": "五指山步道",
+     "trail_name": "五指山步道",
+     "road_name": "",
+     "distance_km": 1.27,
+     "ascent_m": 369,
+     "descent_m": 14,
+     "max_ele_m": 1043,
+     "start_ele_m": 683,
+     "trailhead": {
+      "lat": 24.642292,
+      "lon": 121.089369
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-30-2.gpx",
+     "label": "五指山登山步道",
+     "trail_name": "五指山登山步道",
+     "road_name": "",
+     "distance_km": 1.72,
+     "ascent_m": 326,
+     "descent_m": 21,
+     "max_ele_m": 1044,
+     "start_ele_m": 733,
+     "trailhead": {
+      "lat": 24.638621,
+      "lon": 121.086234
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-30-3.gpx",
+     "label": "五指山步道",
+     "trail_name": "五指山步道",
+     "road_name": "",
+     "distance_km": 1.89,
+     "ascent_m": 258,
+     "descent_m": 0,
+     "max_ele_m": 1044,
+     "start_ele_m": 781,
+     "trailhead": {
+      "lat": 24.633404,
+      "lon": 121.09392
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "31": {
    "name": "鵝公髻山",
@@ -485,6 +1921,9 @@
    "lon": 121.075545,
    "osm": 1974838911,
    "file": "small-31.gpx",
+   "label": "鵝公髻山步道",
+   "trail_name": "鵝公髻山步道",
+   "road_name": "",
    "distance_km": 2.45,
    "ascent_m": 701,
    "descent_m": 0,
@@ -494,7 +1933,57 @@
     "lat": 24.617147,
     "lon": 121.093366
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-31.gpx",
+     "label": "鵝公髻山步道",
+     "trail_name": "鵝公髻山步道",
+     "road_name": "",
+     "distance_km": 2.45,
+     "ascent_m": 701,
+     "descent_m": 0,
+     "max_ele_m": 1584,
+     "start_ele_m": 883,
+     "trailhead": {
+      "lat": 24.617147,
+      "lon": 121.093366
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-31-2.gpx",
+     "label": "鵝公髻山步道",
+     "trail_name": "鵝公髻山步道",
+     "road_name": "",
+     "distance_km": 3.07,
+     "ascent_m": 711,
+     "descent_m": 0,
+     "max_ele_m": 1584,
+     "start_ele_m": 863,
+     "trailhead": {
+      "lat": 24.624904,
+      "lon": 121.090179
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-31-3.gpx",
+     "label": "雲霧步道下線",
+     "trail_name": "雲霧步道下線",
+     "road_name": "",
+     "distance_km": 3.89,
+     "ascent_m": 747,
+     "descent_m": 134,
+     "max_ele_m": 1584,
+     "start_ele_m": 958,
+     "trailhead": {
+      "lat": 24.605579,
+      "lon": 121.094676
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "32": {
    "name": "向天湖山",
@@ -502,6 +1991,9 @@
    "lon": 121.027012,
    "osm": 2482561170,
    "file": "small-32.gpx",
+   "label": "向天湖山(光天高山)登山步道",
+   "trail_name": "向天湖山(光天高山)登山步道",
+   "road_name": "",
    "distance_km": 2.15,
    "ascent_m": 438,
    "descent_m": 0,
@@ -511,7 +2003,25 @@
     "lat": 24.583163,
     "lon": 121.03049
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-32.gpx",
+     "label": "向天湖山(光天高山)登山步道",
+     "trail_name": "向天湖山(光天高山)登山步道",
+     "road_name": "",
+     "distance_km": 2.15,
+     "ascent_m": 438,
+     "descent_m": 0,
+     "max_ele_m": 1245,
+     "start_ele_m": 803,
+     "trailhead": {
+      "lat": 24.583163,
+      "lon": 121.03049
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "33": {
    "name": "仙山",
@@ -519,6 +2029,9 @@
    "lon": 120.9529739,
    "osm": 2659173937,
    "file": "small-33.gpx",
+   "label": "仙山登山步道",
+   "trail_name": "仙山登山步道",
+   "road_name": "",
    "distance_km": 0.68,
    "ascent_m": 220,
    "descent_m": 0,
@@ -528,7 +2041,41 @@
     "lat": 24.541476,
     "lon": 120.949047
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-33.gpx",
+     "label": "仙山登山步道",
+     "trail_name": "仙山登山步道",
+     "road_name": "",
+     "distance_km": 0.68,
+     "ascent_m": 220,
+     "descent_m": 0,
+     "max_ele_m": 937,
+     "start_ele_m": 712,
+     "trailhead": {
+      "lat": 24.541476,
+      "lon": 120.949047
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-33-2.gpx",
+     "label": "仙山登山步道",
+     "trail_name": "仙山登山步道",
+     "road_name": "",
+     "distance_km": 1.11,
+     "ascent_m": 176,
+     "descent_m": 0,
+     "max_ele_m": 937,
+     "start_ele_m": 759,
+     "trailhead": {
+      "lat": 24.534982,
+      "lon": 120.95335
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "34": {
    "name": "加里山",
@@ -536,6 +2083,9 @@
    "lon": 121.0124262,
    "osm": 1513705302,
    "file": "small-34.gpx",
+   "label": "向天湖山(光天高山)登山步道",
+   "trail_name": "向天湖山(光天高山)登山步道",
+   "road_name": "",
    "distance_km": 10.17,
    "ascent_m": 1573,
    "descent_m": 186,
@@ -545,7 +2095,25 @@
     "lat": 24.583163,
     "lon": 121.03049
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-34.gpx",
+     "label": "向天湖山(光天高山)登山步道",
+     "trail_name": "向天湖山(光天高山)登山步道",
+     "road_name": "",
+     "distance_km": 10.17,
+     "ascent_m": 1573,
+     "descent_m": 186,
+     "max_ele_m": 2190,
+     "start_ele_m": 803,
+     "trailhead": {
+      "lat": 24.583163,
+      "lon": 121.03049
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "35": {
    "name": "火炎山",
@@ -553,6 +2121,9 @@
    "lon": 120.7309748,
    "osm": 12031269004,
    "file": "small-35.gpx",
+   "label": "火炎山山徑-北鞍線",
+   "trail_name": "火炎山山徑-北鞍線",
+   "road_name": "",
    "distance_km": 0.91,
    "ascent_m": 84,
    "descent_m": 25,
@@ -562,7 +2133,57 @@
     "lat": 24.380976,
     "lon": 120.734054
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-35.gpx",
+     "label": "火炎山山徑-北鞍線",
+     "trail_name": "火炎山山徑-北鞍線",
+     "road_name": "",
+     "distance_km": 0.91,
+     "ascent_m": 84,
+     "descent_m": 25,
+     "max_ele_m": 592,
+     "start_ele_m": 527,
+     "trailhead": {
+      "lat": 24.380976,
+      "lon": 120.734054
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-35-2.gpx",
+     "label": "火炎山山徑-北鞍線",
+     "trail_name": "火炎山山徑-北鞍線",
+     "road_name": "",
+     "distance_km": 1.68,
+     "ascent_m": 248,
+     "descent_m": 6,
+     "max_ele_m": 590,
+     "start_ele_m": 339,
+     "trailhead": {
+      "lat": 24.372125,
+      "lon": 120.740627
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-35-3.gpx",
+     "label": "火炎山山徑-北鞍線",
+     "trail_name": "火炎山山徑-北鞍線",
+     "road_name": "",
+     "distance_km": 2.12,
+     "ascent_m": 333,
+     "descent_m": 0,
+     "max_ele_m": 592,
+     "start_ele_m": 251,
+     "trailhead": {
+      "lat": 24.379005,
+      "lon": 120.716556
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "36": {
    "name": "關刀山",
@@ -570,6 +2191,9 @@
    "lon": 120.811003,
    "osm": 2383917979,
    "file": "small-36.gpx",
+   "label": "出關古道（聖關段）",
+   "trail_name": "出關古道（聖關段）",
+   "road_name": "復興產業道路",
    "distance_km": 1.3,
    "ascent_m": 193,
    "descent_m": 0,
@@ -579,7 +2203,41 @@
     "lat": 24.36587,
     "lon": 120.805777
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-36.gpx",
+     "label": "出關古道（聖關段）",
+     "trail_name": "出關古道（聖關段）",
+     "road_name": "復興產業道路",
+     "distance_km": 1.3,
+     "ascent_m": 193,
+     "descent_m": 0,
+     "max_ele_m": 881,
+     "start_ele_m": 686,
+     "trailhead": {
+      "lat": 24.36587,
+      "lon": 120.805777
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-36-2.gpx",
+     "label": "出關古道（聖關段）",
+     "trail_name": "出關古道（聖關段）",
+     "road_name": "大通公路",
+     "distance_km": 2.11,
+     "ascent_m": 192,
+     "descent_m": 64,
+     "max_ele_m": 881,
+     "start_ele_m": 755,
+     "trailhead": {
+      "lat": 24.385529,
+      "lon": 120.822272
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "37": {
    "name": "馬那邦山",
@@ -587,6 +2245,9 @@
    "lon": 120.9138043,
    "osm": 1513715598,
    "file": "small-37.gpx",
+   "label": "馬那邦山步道",
+   "trail_name": "馬那邦山步道",
+   "road_name": "",
    "distance_km": 1.93,
    "ascent_m": 390,
    "descent_m": 0,
@@ -596,7 +2257,57 @@
     "lat": 24.366663,
     "lon": 120.903661
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-37.gpx",
+     "label": "馬那邦山步道",
+     "trail_name": "馬那邦山步道",
+     "road_name": "",
+     "distance_km": 1.93,
+     "ascent_m": 390,
+     "descent_m": 0,
+     "max_ele_m": 1388,
+     "start_ele_m": 989,
+     "trailhead": {
+      "lat": 24.366663,
+      "lon": 120.903661
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-37-2.gpx",
+     "label": "馬那邦山步道",
+     "trail_name": "馬那邦山步道",
+     "road_name": "珠湖農路",
+     "distance_km": 2.28,
+     "ascent_m": 459,
+     "descent_m": 0,
+     "max_ele_m": 1387,
+     "start_ele_m": 921,
+     "trailhead": {
+      "lat": 24.379627,
+      "lon": 120.911884
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-37-3.gpx",
+     "label": "馬那邦山步道",
+     "trail_name": "馬那邦山步道",
+     "road_name": "東興產業道路",
+     "distance_km": 2.85,
+     "ascent_m": 556,
+     "descent_m": 0,
+     "max_ele_m": 1387,
+     "start_ele_m": 825,
+     "trailhead": {
+      "lat": 24.378765,
+      "lon": 120.90303
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "38": {
    "name": "鐵砧山",
@@ -604,6 +2315,9 @@
    "lon": 120.6551166,
    "osm": 2365740800,
    "file": "small-38.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.38,
    "ascent_m": 0,
    "descent_m": 0,
@@ -613,7 +2327,25 @@
     "lat": 24.356866,
     "lon": 120.65309
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-38.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.38,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 234,
+     "start_ele_m": 231,
+     "trailhead": {
+      "lat": 24.356866,
+      "lon": 120.65309
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "39": {
    "name": "稍來山",
@@ -621,6 +2353,9 @@
    "lon": 120.9718454,
    "osm": 2306474941,
    "file": "small-39.gpx",
+   "label": "鳶嘴稍來山步道",
+   "trail_name": "鳶嘴稍來山步道",
+   "road_name": "雪山路",
    "distance_km": 1.85,
    "ascent_m": 427,
    "descent_m": 0,
@@ -630,7 +2365,57 @@
     "lat": 24.235904,
     "lon": 120.962605
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-39.gpx",
+     "label": "鳶嘴稍來山步道",
+     "trail_name": "鳶嘴稍來山步道",
+     "road_name": "雪山路",
+     "distance_km": 1.85,
+     "ascent_m": 427,
+     "descent_m": 0,
+     "max_ele_m": 2313,
+     "start_ele_m": 1873,
+     "trailhead": {
+      "lat": 24.235904,
+      "lon": 120.962605
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-39-2.gpx",
+     "label": "鳶嘴稍來山步道",
+     "trail_name": "鳶嘴稍來山步道",
+     "road_name": "雪山路",
+     "distance_km": 1.89,
+     "ascent_m": 340,
+     "descent_m": 6,
+     "max_ele_m": 2322,
+     "start_ele_m": 1967,
+     "trailhead": {
+      "lat": 24.226517,
+      "lon": 120.963904
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-39-3.gpx",
+     "label": "鳶嘴稍來山步道",
+     "trail_name": "鳶嘴稍來山步道",
+     "road_name": "雪山路",
+     "distance_km": 2.18,
+     "ascent_m": 295,
+     "descent_m": 0,
+     "max_ele_m": 2314,
+     "start_ele_m": 2015,
+     "trailhead": {
+      "lat": 24.244829,
+      "lon": 120.974889
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "40": {
    "name": "聚興山",
@@ -638,6 +2423,9 @@
    "lon": 120.7427104,
    "osm": 2457648791,
    "file": "small-40.gpx",
+   "label": "由東陽路福德巷",
+   "trail_name": "",
+   "road_name": "東陽路福德巷",
    "distance_km": 0.28,
    "ascent_m": 28,
    "descent_m": 0,
@@ -647,7 +2435,57 @@
     "lat": 24.220692,
     "lon": 120.744151
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-40.gpx",
+     "label": "由東陽路福德巷",
+     "trail_name": "",
+     "road_name": "東陽路福德巷",
+     "distance_km": 0.28,
+     "ascent_m": 28,
+     "descent_m": 0,
+     "max_ele_m": 489,
+     "start_ele_m": 463,
+     "trailhead": {
+      "lat": 24.220692,
+      "lon": 120.744151
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-40-2.gpx",
+     "label": "第三步道",
+     "trail_name": "第三步道",
+     "road_name": "豐興路二段龍興巷",
+     "distance_km": 0.98,
+     "ascent_m": 128,
+     "descent_m": 0,
+     "max_ele_m": 489,
+     "start_ele_m": 358,
+     "trailhead": {
+      "lat": 24.216742,
+      "lon": 120.746945
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-40-3.gpx",
+     "label": "第三步道",
+     "trail_name": "第三步道",
+     "road_name": "豐興路二段龍興巷",
+     "distance_km": 1.02,
+     "ascent_m": 151,
+     "descent_m": 0,
+     "max_ele_m": 489,
+     "start_ele_m": 338,
+     "trailhead": {
+      "lat": 24.213846,
+      "lon": 120.74408
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "41": {
    "name": "頭嵙山",
@@ -655,6 +2493,9 @@
    "lon": 120.800146,
    "osm": 2110803156,
    "file": "small-41.gpx",
+   "label": "大坑5號步道",
+   "trail_name": "大坑5號步道",
+   "road_name": "斜頭巷",
    "distance_km": 0.94,
    "ascent_m": 121,
    "descent_m": 11,
@@ -664,7 +2505,57 @@
     "lat": 24.185007,
     "lon": 120.795794
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-41.gpx",
+     "label": "大坑5號步道",
+     "trail_name": "大坑5號步道",
+     "road_name": "斜頭巷",
+     "distance_km": 0.94,
+     "ascent_m": 121,
+     "descent_m": 11,
+     "max_ele_m": 847,
+     "start_ele_m": 727,
+     "trailhead": {
+      "lat": 24.185007,
+      "lon": 120.795794
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-41-2.gpx",
+     "label": "大坑5號步道",
+     "trail_name": "大坑5號步道",
+     "road_name": "",
+     "distance_km": 0.95,
+     "ascent_m": 171,
+     "descent_m": 0,
+     "max_ele_m": 847,
+     "start_ele_m": 675,
+     "trailhead": {
+      "lat": 24.185672,
+      "lon": 120.801716
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-41-3.gpx",
+     "label": "大坑三號步道",
+     "trail_name": "大坑三號步道",
+     "road_name": "",
+     "distance_km": 1.25,
+     "ascent_m": 299,
+     "descent_m": 0,
+     "max_ele_m": 847,
+     "start_ele_m": 535,
+     "trailhead": {
+      "lat": 24.175981,
+      "lon": 120.79208
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "42": {
    "name": "南觀音山",
@@ -672,6 +2563,9 @@
    "lon": 120.7409775,
    "osm": 2290100470,
    "file": "small-42.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.04,
    "ascent_m": 0,
    "descent_m": 0,
@@ -681,7 +2575,41 @@
     "lat": 24.173027,
     "lon": 120.741358
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-42.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.04,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 306,
+     "start_ele_m": 306,
+     "trailhead": {
+      "lat": 24.173027,
+      "lon": 120.741358
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "small-42-2.gpx",
+     "label": "南觀音山登山步道",
+     "trail_name": "南觀音山登山步道",
+     "road_name": "廍子路",
+     "distance_km": 0.6,
+     "ascent_m": 106,
+     "descent_m": 0,
+     "max_ele_m": 304,
+     "start_ele_m": 183,
+     "trailhead": {
+      "lat": 24.177127,
+      "lon": 120.73893
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "43": {
    "name": "三汀山",
@@ -689,6 +2617,9 @@
    "lon": 120.7526097,
    "osm": 2112345723,
    "file": "small-43.gpx",
+   "label": "咬人狗坑步道",
+   "trail_name": "咬人狗坑步道",
+   "road_name": "坪林路",
    "distance_km": 0.67,
    "ascent_m": 48,
    "descent_m": 0,
@@ -698,7 +2629,57 @@
     "lat": 24.143314,
     "lon": 120.755775
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-43.gpx",
+     "label": "咬人狗坑步道",
+     "trail_name": "咬人狗坑步道",
+     "road_name": "坪林路",
+     "distance_km": 0.67,
+     "ascent_m": 48,
+     "descent_m": 0,
+     "max_ele_m": 480,
+     "start_ele_m": 424,
+     "trailhead": {
+      "lat": 24.143314,
+      "lon": 120.755775
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-43-2.gpx",
+     "label": "北田路265巷",
+     "trail_name": "北田路265巷",
+     "road_name": "",
+     "distance_km": 1.25,
+     "ascent_m": 102,
+     "descent_m": 0,
+     "max_ele_m": 481,
+     "start_ele_m": 369,
+     "trailhead": {
+      "lat": 24.139624,
+      "lon": 120.756869
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-43-3.gpx",
+     "label": "咬人狗坑步道",
+     "trail_name": "咬人狗坑步道",
+     "road_name": "東平路2巷",
+     "distance_km": 1.73,
+     "ascent_m": 330,
+     "descent_m": 0,
+     "max_ele_m": 480,
+     "start_ele_m": 141,
+     "trailhead": {
+      "lat": 24.139302,
+      "lon": 120.740926
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "44": {
    "name": "暗影山",
@@ -706,6 +2687,9 @@
    "lon": 120.8178011,
    "osm": 2482543245,
    "file": "small-44.gpx",
+   "label": "暗影山西北稜步道",
+   "trail_name": "暗影山西北稜步道",
+   "road_name": "山田路長青巷",
    "distance_km": 0.68,
    "ascent_m": 240,
    "descent_m": 0,
@@ -715,7 +2699,57 @@
     "lat": 24.139967,
     "lon": 120.813904
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-44.gpx",
+     "label": "暗影山西北稜步道",
+     "trail_name": "暗影山西北稜步道",
+     "road_name": "山田路長青巷",
+     "distance_km": 0.68,
+     "ascent_m": 240,
+     "descent_m": 0,
+     "max_ele_m": 972,
+     "start_ele_m": 727,
+     "trailhead": {
+      "lat": 24.139967,
+      "lon": 120.813904
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-44-2.gpx",
+     "label": "暗影山南稜步道",
+     "trail_name": "暗影山南稜步道",
+     "road_name": "山田路大湖巷",
+     "distance_km": 2.44,
+     "ascent_m": 531,
+     "descent_m": 0,
+     "max_ele_m": 971,
+     "start_ele_m": 433,
+     "trailhead": {
+      "lat": 24.122658,
+      "lon": 120.818117
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-44-3.gpx",
+     "label": "暗影山東北稜步道",
+     "trail_name": "暗影山東北稜步道",
+     "road_name": "",
+     "distance_km": 2.65,
+     "ascent_m": 312,
+     "descent_m": 6,
+     "max_ele_m": 971,
+     "start_ele_m": 658,
+     "trailhead": {
+      "lat": 24.148614,
+      "lon": 120.823796
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "45": {
    "name": "大橫屏山",
@@ -723,6 +2757,9 @@
    "lon": 120.828953,
    "osm": 2482625497,
    "file": "small-45.gpx",
+   "label": "大橫屏山北稜",
+   "trail_name": "大橫屏山北稜",
+   "road_name": "",
    "distance_km": 1.85,
    "ascent_m": 380,
    "descent_m": 59,
@@ -732,7 +2769,57 @@
     "lat": 24.081823,
     "lon": 120.832703
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-45.gpx",
+     "label": "大橫屏山北稜",
+     "trail_name": "大橫屏山北稜",
+     "road_name": "",
+     "distance_km": 1.85,
+     "ascent_m": 380,
+     "descent_m": 59,
+     "max_ele_m": 1188,
+     "start_ele_m": 867,
+     "trailhead": {
+      "lat": 24.081823,
+      "lon": 120.832703
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-45-2.gpx",
+     "label": "赤崁頭乾溝上大橫屏山北稜",
+     "trail_name": "赤崁頭乾溝上大橫屏山北稜",
+     "road_name": "長龍路四段",
+     "distance_km": 2.68,
+     "ascent_m": 508,
+     "descent_m": 31,
+     "max_ele_m": 1189,
+     "start_ele_m": 702,
+     "trailhead": {
+      "lat": 24.081556,
+      "lon": 120.818788
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-45-3.gpx",
+     "label": "大橫屏山濬祥探勘挑戰路線(極危險請備繩索)",
+     "trail_name": "大橫屏山濬祥探勘挑戰路線(極危險請備繩索)",
+     "road_name": "中西巷",
+     "distance_km": 3.12,
+     "ascent_m": 598,
+     "descent_m": 9,
+     "max_ele_m": 1184,
+     "start_ele_m": 587,
+     "trailhead": {
+      "lat": 24.063103,
+      "lon": 120.8202
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "46": {
    "name": "阿罩霧山",
@@ -740,6 +2827,9 @@
    "lon": 120.7135128,
    "osm": 2356277010,
    "file": "small-46.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.09,
    "ascent_m": 7,
    "descent_m": 0,
@@ -749,7 +2839,57 @@
     "lat": 24.060613,
     "lon": 120.713212
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-46.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.09,
+     "ascent_m": 7,
+     "descent_m": 0,
+     "max_ele_m": 241,
+     "start_ele_m": 227,
+     "trailhead": {
+      "lat": 24.060613,
+      "lon": 120.713212
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "small-46-2.gpx",
+     "label": "樟公巷",
+     "trail_name": "樟公巷",
+     "road_name": "吉峰東路",
+     "distance_km": 1.22,
+     "ascent_m": 40,
+     "descent_m": 29,
+     "max_ele_m": 244,
+     "start_ele_m": 229,
+     "trailhead": {
+      "lat": 24.0643,
+      "lon": 120.718735
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-46-3.gpx",
+     "label": "仁德巷",
+     "trail_name": "仁德巷",
+     "road_name": "仁德巷",
+     "distance_km": 1.27,
+     "ascent_m": 45,
+     "descent_m": 5,
+     "max_ele_m": 241,
+     "start_ele_m": 202,
+     "trailhead": {
+      "lat": 24.05744,
+      "lon": 120.708791
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "47": {
    "name": "九份二山",
@@ -757,6 +2897,9 @@
    "lon": 120.84163,
    "osm": 2482530189,
    "file": "small-47.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.49,
    "ascent_m": 178,
    "descent_m": 0,
@@ -766,7 +2909,57 @@
     "lat": 23.936158,
     "lon": 120.838192
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-47.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.49,
+     "ascent_m": 178,
+     "descent_m": 0,
+     "max_ele_m": 1139,
+     "start_ele_m": 953,
+     "trailhead": {
+      "lat": 23.936158,
+      "lon": 120.838192
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-47-2.gpx",
+     "label": "九份二山登山步道",
+     "trail_name": "九份二山登山步道",
+     "road_name": "",
+     "distance_km": 1.61,
+     "ascent_m": 280,
+     "descent_m": 0,
+     "max_ele_m": 1139,
+     "start_ele_m": 858,
+     "trailhead": {
+      "lat": 23.937063,
+      "lon": 120.84667
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-47-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 3.29,
+     "ascent_m": 396,
+     "descent_m": 32,
+     "max_ele_m": 1139,
+     "start_ele_m": 774,
+     "trailhead": {
+      "lat": 23.924747,
+      "lon": 120.832443
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "48": {
    "name": "橫山",
@@ -774,6 +2967,9 @@
    "lon": 120.6315779,
    "osm": 2283843201,
    "file": "small-48.gpx",
+   "label": "橫山觀日步道",
+   "trail_name": "橫山觀日步道",
+   "road_name": "",
    "distance_km": 0.61,
    "ascent_m": 0,
    "descent_m": 6,
@@ -783,7 +2979,41 @@
     "lat": 23.891873,
     "lon": 120.634273
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-48.gpx",
+     "label": "橫山觀日步道",
+     "trail_name": "橫山觀日步道",
+     "road_name": "",
+     "distance_km": 0.61,
+     "ascent_m": 0,
+     "descent_m": 6,
+     "max_ele_m": 447,
+     "start_ele_m": 439,
+     "trailhead": {
+      "lat": 23.891873,
+      "lon": 120.634273
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-48-2.gpx",
+     "label": "橫山觀日步道",
+     "trail_name": "橫山觀日步道",
+     "road_name": "",
+     "distance_km": 0.75,
+     "ascent_m": 30,
+     "descent_m": 0,
+     "max_ele_m": 440,
+     "start_ele_m": 403,
+     "trailhead": {
+      "lat": 23.888673,
+      "lon": 120.627747
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "49": {
    "name": "貓囒山",
@@ -791,6 +3021,9 @@
    "lon": 120.9079643,
    "osm": 4381460218,
    "file": "small-49.gpx",
+   "label": "貓囒山步道",
+   "trail_name": "貓囒山步道",
+   "road_name": "中山路270巷",
    "distance_km": 0.12,
    "ascent_m": 0,
    "descent_m": 0,
@@ -800,7 +3033,25 @@
     "lat": 23.88098,
     "lon": 120.908294
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-49.gpx",
+     "label": "貓囒山步道",
+     "trail_name": "貓囒山步道",
+     "road_name": "中山路270巷",
+     "distance_km": 0.12,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 1011,
+     "start_ele_m": 1003,
+     "trailhead": {
+      "lat": 23.88098,
+      "lon": 120.908294
+     },
+     "road_to_summit": true
+    }
+   ]
   },
   "50": {
    "name": "集集大山",
@@ -808,6 +3059,9 @@
    "lon": 120.8375894,
    "osm": 2349661219,
    "file": "small-50.gpx",
+   "label": "由富山產業道路",
+   "trail_name": "",
+   "road_name": "富山產業道路",
    "distance_km": 0.0,
    "ascent_m": 0,
    "descent_m": 0,
@@ -817,7 +3071,25 @@
     "lat": 23.855249,
     "lon": 120.837605
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-50.gpx",
+     "label": "由富山產業道路",
+     "trail_name": "",
+     "road_name": "富山產業道路",
+     "distance_km": 0.0,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 1388,
+     "start_ele_m": 1388,
+     "trailhead": {
+      "lat": 23.855249,
+      "lon": 120.837605
+     },
+     "road_to_summit": true
+    }
+   ]
   },
   "51": {
    "name": "松柏坑山",
@@ -825,6 +3097,9 @@
    "lon": 120.6419913,
    "osm": 14372537323,
    "file": "small-51.gpx",
+   "label": "由埔中巷",
+   "trail_name": "",
+   "road_name": "埔中巷",
    "distance_km": 0.19,
    "ascent_m": 0,
    "descent_m": 0,
@@ -834,7 +3109,57 @@
     "lat": 23.820667,
     "lon": 120.643828
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-51.gpx",
+     "label": "由埔中巷",
+     "trail_name": "",
+     "road_name": "埔中巷",
+     "distance_km": 0.19,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 432,
+     "start_ele_m": 432,
+     "trailhead": {
+      "lat": 23.820667,
+      "lon": 120.643828
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-51-2.gpx",
+     "label": "由埔中巷",
+     "trail_name": "",
+     "road_name": "埔中巷",
+     "distance_km": 1.14,
+     "ascent_m": 6,
+     "descent_m": 0,
+     "max_ele_m": 430,
+     "start_ele_m": 419,
+     "trailhead": {
+      "lat": 23.824427,
+      "lon": 120.643795
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-51-3.gpx",
+     "label": "由埔中巷",
+     "trail_name": "",
+     "road_name": "埔中巷",
+     "distance_km": 1.52,
+     "ascent_m": 12,
+     "descent_m": 0,
+     "max_ele_m": 431,
+     "start_ele_m": 413,
+     "trailhead": {
+      "lat": 23.831762,
+      "lon": 120.638352
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "52": {
    "name": "後尖山",
@@ -842,6 +3167,9 @@
    "lon": 120.8981419,
    "osm": 2341498881,
    "file": "small-52.gpx",
+   "label": "後尖山步道",
+   "trail_name": "後尖山步道",
+   "road_name": "",
    "distance_km": 0.9,
    "ascent_m": 262,
    "descent_m": 0,
@@ -851,7 +3179,57 @@
     "lat": 23.816884,
     "lon": 120.902531
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-52.gpx",
+     "label": "後尖山步道",
+     "trail_name": "後尖山步道",
+     "road_name": "",
+     "distance_km": 0.9,
+     "ascent_m": 262,
+     "descent_m": 0,
+     "max_ele_m": 980,
+     "start_ele_m": 703,
+     "trailhead": {
+      "lat": 23.816884,
+      "lon": 120.902531
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-52-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 2.66,
+     "ascent_m": 281,
+     "descent_m": 0,
+     "max_ele_m": 980,
+     "start_ele_m": 694,
+     "trailhead": {
+      "lat": 23.823066,
+      "lon": 120.89404
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-52-3.gpx",
+     "label": "逐鹿古道",
+     "trail_name": "逐鹿古道",
+     "road_name": "中潭公路",
+     "distance_km": 2.67,
+     "ascent_m": 341,
+     "descent_m": 21,
+     "max_ele_m": 980,
+     "start_ele_m": 657,
+     "trailhead": {
+      "lat": 23.818494,
+      "lon": 120.886626
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "53": {
    "name": "鳳凰山",
@@ -859,6 +3237,9 @@
    "lon": 120.8061779,
    "osm": 2482530193,
    "file": "small-53.gpx",
+   "label": "鳳凰山北嶺支線",
+   "trail_name": "鳳凰山北嶺支線",
+   "road_name": "米堤街",
    "distance_km": 3.31,
    "ascent_m": 741,
    "descent_m": 131,
@@ -868,7 +3249,25 @@
     "lat": 23.679665,
     "lon": 120.796459
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-53.gpx",
+     "label": "鳳凰山北嶺支線",
+     "trail_name": "鳳凰山北嶺支線",
+     "road_name": "米堤街",
+     "distance_km": 3.31,
+     "ascent_m": 741,
+     "descent_m": 131,
+     "max_ele_m": 1732,
+     "start_ele_m": 1075,
+     "trailhead": {
+      "lat": 23.679665,
+      "lon": 120.796459
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "54": {
    "name": "金柑樹山",
@@ -876,6 +3275,9 @@
    "lon": 120.8138816,
    "osm": 2482543708,
    "file": "small-54.gpx",
+   "label": "聚英村水路",
+   "trail_name": "聚英村水路",
+   "road_name": "",
    "distance_km": 3.18,
    "ascent_m": 302,
    "descent_m": 6,
@@ -885,7 +3287,25 @@
     "lat": 23.642528,
     "lon": 120.795268
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-54.gpx",
+     "label": "聚英村水路",
+     "trail_name": "聚英村水路",
+     "road_name": "",
+     "distance_km": 3.18,
+     "ascent_m": 302,
+     "descent_m": 6,
+     "max_ele_m": 2089,
+     "start_ele_m": 1783,
+     "trailhead": {
+      "lat": 23.642528,
+      "lon": 120.795268
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "55": {
    "name": "石壁山",
@@ -893,6 +3313,9 @@
    "lon": 120.7245889,
    "osm": 2482543563,
    "file": "small-55.gpx",
+   "label": "嘉南雲峰步道",
+   "trail_name": "嘉南雲峰步道",
+   "road_name": "",
    "distance_km": 1.93,
    "ascent_m": 470,
    "descent_m": 0,
@@ -902,7 +3325,57 @@
     "lat": 23.613847,
     "lon": 120.719983
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-55.gpx",
+     "label": "嘉南雲峰步道",
+     "trail_name": "嘉南雲峰步道",
+     "road_name": "",
+     "distance_km": 1.93,
+     "ascent_m": 470,
+     "descent_m": 0,
+     "max_ele_m": 1750,
+     "start_ele_m": 1275,
+     "trailhead": {
+      "lat": 23.613847,
+      "lon": 120.719983
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-55-2.gpx",
+     "label": "嘉南雲峰步道",
+     "trail_name": "嘉南雲峰步道",
+     "road_name": "",
+     "distance_km": 2.9,
+     "ascent_m": 307,
+     "descent_m": 106,
+     "max_ele_m": 1789,
+     "start_ele_m": 1539,
+     "trailhead": {
+      "lat": 23.610173,
+      "lon": 120.736882
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-55-3.gpx",
+     "label": "嘉南雲峰步道(北側)",
+     "trail_name": "嘉南雲峰步道(北側)",
+     "road_name": "",
+     "distance_km": 3.14,
+     "ascent_m": 294,
+     "descent_m": 34,
+     "max_ele_m": 1747,
+     "start_ele_m": 1482,
+     "trailhead": {
+      "lat": 23.618924,
+      "lon": 120.728802
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "56": {
    "name": "大尖山",
@@ -910,6 +3383,9 @@
    "lon": 120.6231401,
    "osm": 2482523883,
    "file": "small-56.gpx",
+   "label": "華山13號步道",
+   "trail_name": "華山13號步道",
+   "road_name": "",
    "distance_km": 0.84,
    "ascent_m": 222,
    "descent_m": 0,
@@ -919,7 +3395,57 @@
     "lat": 23.589191,
     "lon": 120.629647
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-56.gpx",
+     "label": "華山13號步道",
+     "trail_name": "華山13號步道",
+     "road_name": "",
+     "distance_km": 0.84,
+     "ascent_m": 222,
+     "descent_m": 0,
+     "max_ele_m": 1295,
+     "start_ele_m": 1059,
+     "trailhead": {
+      "lat": 23.589191,
+      "lon": 120.629647
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-56-2.gpx",
+     "label": "10-5號步道與12號步道",
+     "trail_name": "10-5號步道與12號步道",
+     "road_name": "",
+     "distance_km": 1.62,
+     "ascent_m": 598,
+     "descent_m": 0,
+     "max_ele_m": 1295,
+     "start_ele_m": 689,
+     "trailhead": {
+      "lat": 23.597444,
+      "lon": 120.612603
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-56-3.gpx",
+     "label": "華山4-2號步道",
+     "trail_name": "華山4-2號步道",
+     "road_name": "山豬湖步道",
+     "distance_km": 2.41,
+     "ascent_m": 505,
+     "descent_m": 18,
+     "max_ele_m": 1295,
+     "start_ele_m": 796,
+     "trailhead": {
+      "lat": 23.58315,
+      "lon": 120.608447
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "57": {
    "name": "梨子腳山",
@@ -927,6 +3453,9 @@
    "lon": 120.6080988,
    "osm": 12468292947,
    "file": "small-57.gpx",
+   "label": "雲嘉五連峰步道",
+   "trail_name": "雲嘉五連峰步道",
+   "road_name": "嘉151",
    "distance_km": 0.58,
    "ascent_m": 124,
    "descent_m": 0,
@@ -936,7 +3465,57 @@
     "lat": 23.564577,
     "lon": 120.605903
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-57.gpx",
+     "label": "雲嘉五連峰步道",
+     "trail_name": "雲嘉五連峰步道",
+     "road_name": "嘉151",
+     "distance_km": 0.58,
+     "ascent_m": 124,
+     "descent_m": 0,
+     "max_ele_m": 1161,
+     "start_ele_m": 1029,
+     "trailhead": {
+      "lat": 23.564577,
+      "lon": 120.605903
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-57-2.gpx",
+     "label": "雲嘉五連峰步道",
+     "trail_name": "雲嘉五連峰步道",
+     "road_name": "嘉151",
+     "distance_km": 0.96,
+     "ascent_m": 64,
+     "descent_m": 5,
+     "max_ele_m": 1174,
+     "start_ele_m": 1102,
+     "trailhead": {
+      "lat": 23.569608,
+      "lon": 120.614964
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-57-3.gpx",
+     "label": "學生古道",
+     "trail_name": "學生古道",
+     "road_name": "",
+     "distance_km": 1.02,
+     "ascent_m": 233,
+     "descent_m": 0,
+     "max_ele_m": 1161,
+     "start_ele_m": 918,
+     "trailhead": {
+      "lat": 23.571931,
+      "lon": 120.608095
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "58": {
    "name": "獨立山",
@@ -944,6 +3523,9 @@
    "lon": 120.6077219,
    "osm": 2377741632,
    "file": "small-58.gpx",
+   "label": "獨立山步道",
+   "trail_name": "獨立山步道",
+   "road_name": "",
    "distance_km": 0.57,
    "ascent_m": 13,
    "descent_m": 43,
@@ -953,7 +3535,41 @@
     "lat": 23.541434,
     "lon": 120.605948
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-58.gpx",
+     "label": "獨立山步道",
+     "trail_name": "獨立山步道",
+     "road_name": "",
+     "distance_km": 0.57,
+     "ascent_m": 13,
+     "descent_m": 43,
+     "max_ele_m": 824,
+     "start_ele_m": 824,
+     "trailhead": {
+      "lat": 23.541434,
+      "lon": 120.605948
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-58-2.gpx",
+     "label": "獨立山步道",
+     "trail_name": "獨立山步道",
+     "road_name": "",
+     "distance_km": 0.99,
+     "ascent_m": 220,
+     "descent_m": 18,
+     "max_ele_m": 793,
+     "start_ele_m": 584,
+     "trailhead": {
+      "lat": 23.534576,
+      "lon": 120.602701
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "59": {
    "name": "大塔山",
@@ -967,6 +3583,9 @@
    "lon": 120.7198932,
    "osm": 4462742356,
    "file": "small-60.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 1.44,
    "ascent_m": 324,
    "descent_m": 0,
@@ -976,7 +3595,41 @@
     "lat": 23.500182,
     "lon": 120.712268
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-60.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.44,
+     "ascent_m": 324,
+     "descent_m": 0,
+     "max_ele_m": 1974,
+     "start_ele_m": 1645,
+     "trailhead": {
+      "lat": 23.500182,
+      "lon": 120.712268
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-60-2.gpx",
+     "label": "由中湖部落聯絡道",
+     "trail_name": "",
+     "road_name": "中湖部落聯絡道",
+     "distance_km": 2.02,
+     "ascent_m": 320,
+     "descent_m": 0,
+     "max_ele_m": 1974,
+     "start_ele_m": 1654,
+     "trailhead": {
+      "lat": 23.490295,
+      "lon": 120.718718
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "61": {
    "name": "大湖尖山",
@@ -984,6 +3637,9 @@
    "lon": 120.6375834,
    "osm": 2465722604,
    "file": "small-61.gpx",
+   "label": "大湖尖山步道",
+   "trail_name": "大湖尖山步道",
+   "road_name": "大華公路",
    "distance_km": 2.43,
    "ascent_m": 497,
    "descent_m": 0,
@@ -993,7 +3649,57 @@
     "lat": 23.482003,
     "lon": 120.625869
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-61.gpx",
+     "label": "大湖尖山步道",
+     "trail_name": "大湖尖山步道",
+     "road_name": "大華公路",
+     "distance_km": 2.43,
+     "ascent_m": 497,
+     "descent_m": 0,
+     "max_ele_m": 1292,
+     "start_ele_m": 792,
+     "trailhead": {
+      "lat": 23.482003,
+      "lon": 120.625869
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-61-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 3.56,
+     "ascent_m": 357,
+     "descent_m": 169,
+     "max_ele_m": 1338,
+     "start_ele_m": 1100,
+     "trailhead": {
+      "lat": 23.496426,
+      "lon": 120.636344
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-61-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 6.17,
+     "ascent_m": 707,
+     "descent_m": 195,
+     "max_ele_m": 1336,
+     "start_ele_m": 777,
+     "trailhead": {
+      "lat": 23.501036,
+      "lon": 120.625787
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "62": {
    "name": "紅毛埤山",
@@ -1001,6 +3707,9 @@
    "lon": 120.4919421,
    "osm": 12468292421,
    "file": "small-62.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.13,
    "ascent_m": 0,
    "descent_m": 0,
@@ -1010,7 +3719,57 @@
     "lat": 23.480767,
     "lon": 120.491757
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-62.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.13,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 150,
+     "start_ele_m": 145,
+     "trailhead": {
+      "lat": 23.480767,
+      "lon": 120.491757
+     },
+     "road_to_summit": true
+    },
+    {
+     "file": "small-62-2.gpx",
+     "label": "蘭潭步道",
+     "trail_name": "蘭潭步道",
+     "road_name": "",
+     "distance_km": 0.65,
+     "ascent_m": 22,
+     "descent_m": 6,
+     "max_ele_m": 149,
+     "start_ele_m": 128,
+     "trailhead": {
+      "lat": 23.479542,
+      "lon": 120.488051
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-62-3.gpx",
+     "label": "蘭潭風景區後山步道主要路線",
+     "trail_name": "蘭潭風景區後山步道主要路線",
+     "road_name": "",
+     "distance_km": 1.44,
+     "ascent_m": 47,
+     "descent_m": 38,
+     "max_ele_m": 155,
+     "start_ele_m": 148,
+     "trailhead": {
+      "lat": 23.478671,
+      "lon": 120.49897
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "64": {
    "name": "崁頭山",
@@ -1018,6 +3777,9 @@
    "lon": 120.5046351,
    "osm": 2318615579,
    "file": "small-64.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 1.1,
    "ascent_m": 270,
    "descent_m": 0,
@@ -1027,7 +3789,57 @@
     "lat": 23.267106,
     "lon": 120.500373
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-64.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 1.1,
+     "ascent_m": 270,
+     "descent_m": 0,
+     "max_ele_m": 834,
+     "start_ele_m": 559,
+     "trailhead": {
+      "lat": 23.267106,
+      "lon": 120.500373
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-64-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 2.88,
+     "ascent_m": 356,
+     "descent_m": 0,
+     "max_ele_m": 836,
+     "start_ele_m": 473,
+     "trailhead": {
+      "lat": 23.273122,
+      "lon": 120.509885
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-64-3.gpx",
+     "label": "路線 3",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 3.23,
+     "ascent_m": 456,
+     "descent_m": 69,
+     "max_ele_m": 836,
+     "start_ele_m": 446,
+     "trailhead": {
+      "lat": 23.265718,
+      "lon": 120.496551
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "65": {
    "name": "三腳南山",
@@ -1035,6 +3847,9 @@
    "lon": 120.592456,
    "osm": 2482533793,
    "file": "small-65.gpx",
+   "label": "西稜線",
+   "trail_name": "西稜線",
+   "road_name": "",
    "distance_km": 2.9,
    "ascent_m": 711,
    "descent_m": 0,
@@ -1044,7 +3859,25 @@
     "lat": 23.245057,
     "lon": 120.57675
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-65.gpx",
+     "label": "西稜線",
+     "trail_name": "西稜線",
+     "road_name": "",
+     "distance_km": 2.9,
+     "ascent_m": 711,
+     "descent_m": 0,
+     "max_ele_m": 1161,
+     "start_ele_m": 440,
+     "trailhead": {
+      "lat": 23.245057,
+      "lon": 120.57675
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "66": {
    "name": "西阿里關山",
@@ -1052,6 +3885,9 @@
    "lon": 120.6413192,
    "osm": 2316047802,
    "file": "small-66.gpx",
+   "label": "北平巷",
+   "trail_name": "北平巷",
+   "road_name": "忠義路",
    "distance_km": 3.57,
    "ascent_m": 552,
    "descent_m": 0,
@@ -1061,7 +3897,25 @@
     "lat": 23.170374,
     "lon": 120.6459
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-66.gpx",
+     "label": "北平巷",
+     "trail_name": "北平巷",
+     "road_name": "忠義路",
+     "distance_km": 3.57,
+     "ascent_m": 552,
+     "descent_m": 0,
+     "max_ele_m": 959,
+     "start_ele_m": 395,
+     "trailhead": {
+      "lat": 23.170374,
+      "lon": 120.6459
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "67": {
    "name": "竹子尖山",
@@ -1069,6 +3923,9 @@
    "lon": 120.5655559,
    "osm": 2318615582,
    "file": "small-67.gpx",
+   "label": "觀音步道",
+   "trail_name": "觀音步道",
+   "road_name": "",
    "distance_km": 1.79,
    "ascent_m": 439,
    "descent_m": 0,
@@ -1078,7 +3935,41 @@
     "lat": 23.182108,
     "lon": 120.559274
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-67.gpx",
+     "label": "觀音步道",
+     "trail_name": "觀音步道",
+     "road_name": "",
+     "distance_km": 1.79,
+     "ascent_m": 439,
+     "descent_m": 0,
+     "max_ele_m": 1087,
+     "start_ele_m": 643,
+     "trailhead": {
+      "lat": 23.182108,
+      "lon": 120.559274
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-67-2.gpx",
+     "label": "觀音步道",
+     "trail_name": "觀音步道",
+     "road_name": "",
+     "distance_km": 3.09,
+     "ascent_m": 499,
+     "descent_m": 75,
+     "max_ele_m": 1087,
+     "start_ele_m": 657,
+     "trailhead": {
+      "lat": 23.185756,
+      "lon": 120.560618
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "68": {
    "name": "藤枝山",
@@ -1086,6 +3977,9 @@
    "lon": 120.7384876,
    "osm": 5434716513,
    "file": "small-68.gpx",
+   "label": "由藤枝林道",
+   "trail_name": "",
+   "road_name": "藤枝林道",
    "distance_km": 0.48,
    "ascent_m": 62,
    "descent_m": 0,
@@ -1095,7 +3989,41 @@
     "lat": 23.063002,
     "lon": 120.74275
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-68.gpx",
+     "label": "由藤枝林道",
+     "trail_name": "",
+     "road_name": "藤枝林道",
+     "distance_km": 0.48,
+     "ascent_m": 62,
+     "descent_m": 0,
+     "max_ele_m": 1553,
+     "start_ele_m": 1481,
+     "trailhead": {
+      "lat": 23.063002,
+      "lon": 120.74275
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-68-2.gpx",
+     "label": "由寶山巷",
+     "trail_name": "",
+     "road_name": "寶山巷",
+     "distance_km": 0.76,
+     "ascent_m": 70,
+     "descent_m": 5,
+     "max_ele_m": 1554,
+     "start_ele_m": 1489,
+     "trailhead": {
+      "lat": 23.06034,
+      "lon": 120.733891
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "70": {
    "name": "刣牛湖山",
@@ -1103,6 +4031,9 @@
    "lon": 120.5230849,
    "osm": 5582288235,
    "file": "small-70.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.92,
    "ascent_m": 58,
    "descent_m": 16,
@@ -1112,7 +4043,57 @@
     "lat": 23.043358,
     "lon": 120.518101
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-70.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.92,
+     "ascent_m": 58,
+     "descent_m": 16,
+     "max_ele_m": 786,
+     "start_ele_m": 739,
+     "trailhead": {
+      "lat": 23.043358,
+      "lon": 120.518101
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-70-2.gpx",
+     "label": "路線 2",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 2.2,
+     "ascent_m": 136,
+     "descent_m": 29,
+     "max_ele_m": 786,
+     "start_ele_m": 670,
+     "trailhead": {
+      "lat": 23.035201,
+      "lon": 120.510758
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-70-3.gpx",
+     "label": "仙林巷",
+     "trail_name": "仙林巷",
+     "road_name": "茄苳巷",
+     "distance_km": 3.91,
+     "ascent_m": 332,
+     "descent_m": 77,
+     "max_ele_m": 776,
+     "start_ele_m": 520,
+     "trailhead": {
+      "lat": 23.048337,
+      "lon": 120.529237
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "71": {
    "name": "鳴海山",
@@ -1126,6 +4107,9 @@
    "lon": 120.4969346,
    "osm": 4128287417,
    "file": "small-72.gpx",
+   "label": "旗尾山步道",
+   "trail_name": "旗尾山步道",
+   "road_name": "竹寮巷",
    "distance_km": 0.93,
    "ascent_m": 208,
    "descent_m": 0,
@@ -1135,7 +4119,57 @@
     "lat": 22.895409,
     "lon": 120.489835
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-72.gpx",
+     "label": "旗尾山步道",
+     "trail_name": "旗尾山步道",
+     "road_name": "竹寮巷",
+     "distance_km": 0.93,
+     "ascent_m": 208,
+     "descent_m": 0,
+     "max_ele_m": 273,
+     "start_ele_m": 57,
+     "trailhead": {
+      "lat": 22.895409,
+      "lon": 120.489835
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-72-2.gpx",
+     "label": "旗尾山步道",
+     "trail_name": "旗尾山步道",
+     "road_name": "竹寮巷",
+     "distance_km": 1.38,
+     "ascent_m": 230,
+     "descent_m": 24,
+     "max_ele_m": 273,
+     "start_ele_m": 58,
+     "trailhead": {
+      "lat": 22.889168,
+      "lon": 120.491779
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-72-3.gpx",
+     "label": "旗尾山步道",
+     "trail_name": "旗尾山步道",
+     "road_name": "竹寮巷",
+     "distance_km": 1.58,
+     "ascent_m": 209,
+     "descent_m": 0,
+     "max_ele_m": 275,
+     "start_ele_m": 58,
+     "trailhead": {
+      "lat": 22.904162,
+      "lon": 120.498809
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "73": {
    "name": "尾寮山",
@@ -1143,6 +4177,9 @@
    "lon": 120.6762601,
    "osm": 5582288232,
    "file": "small-73.gpx",
+   "label": "尾寮山登山路線",
+   "trail_name": "尾寮山登山路線",
+   "road_name": "沙溪林道",
    "distance_km": 2.13,
    "ascent_m": 285,
    "descent_m": 39,
@@ -1152,7 +4189,25 @@
     "lat": 22.86248,
     "lon": 120.683932
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-73.gpx",
+     "label": "尾寮山登山路線",
+     "trail_name": "尾寮山登山路線",
+     "road_name": "沙溪林道",
+     "distance_km": 2.13,
+     "ascent_m": 285,
+     "descent_m": 39,
+     "max_ele_m": 1408,
+     "start_ele_m": 1156,
+     "trailhead": {
+      "lat": 22.86248,
+      "lon": 120.683932
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "74": {
    "name": "大崗山",
@@ -1160,6 +4215,9 @@
    "lon": 120.344998,
    "osm": 10917660768,
    "file": "small-74.gpx",
+   "label": "由稜線公路",
+   "trail_name": "",
+   "road_name": "稜線公路",
    "distance_km": 0.89,
    "ascent_m": 8,
    "descent_m": 0,
@@ -1169,7 +4227,25 @@
     "lat": 22.846597,
     "lon": 120.344797
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-74.gpx",
+     "label": "由稜線公路",
+     "trail_name": "",
+     "road_name": "稜線公路",
+     "distance_km": 0.89,
+     "ascent_m": 8,
+     "descent_m": 0,
+     "max_ele_m": 308,
+     "start_ele_m": 294,
+     "trailhead": {
+      "lat": 22.846597,
+      "lon": 120.344797
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "75": {
    "name": "觀音山",
@@ -1177,6 +4253,9 @@
    "lon": 120.3779971,
    "osm": 2482641881,
    "file": "small-75.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.33,
    "ascent_m": 14,
    "descent_m": 0,
@@ -1186,7 +4265,25 @@
     "lat": 23.005511,
     "lon": 120.375495
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-75.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.33,
+     "ascent_m": 14,
+     "descent_m": 0,
+     "max_ele_m": 134,
+     "start_ele_m": 117,
+     "trailhead": {
+      "lat": 23.005511,
+      "lon": 120.375495
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "76": {
    "name": "笠頂山",
@@ -1194,6 +4291,9 @@
    "lon": 120.6439581,
    "osm": 2482554923,
    "file": "small-76.gpx",
+   "label": "由環山路",
+   "trail_name": "",
+   "road_name": "環山路",
    "distance_km": 2.56,
    "ascent_m": 576,
    "descent_m": 6,
@@ -1203,7 +4303,41 @@
     "lat": 22.654876,
     "lon": 120.630183
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-76.gpx",
+     "label": "由環山路",
+     "trail_name": "",
+     "road_name": "環山路",
+     "distance_km": 2.56,
+     "ascent_m": 576,
+     "descent_m": 6,
+     "max_ele_m": 649,
+     "start_ele_m": 76,
+     "trailhead": {
+      "lat": 22.654876,
+      "lon": 120.630183
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-76-2.gpx",
+     "label": "由沿山路二段",
+     "trail_name": "",
+     "road_name": "沿山路二段",
+     "distance_km": 4.2,
+     "ascent_m": 600,
+     "descent_m": 17,
+     "max_ele_m": 649,
+     "start_ele_m": 58,
+     "trailhead": {
+      "lat": 22.640582,
+      "lon": 120.626313
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "77": {
    "name": "壽山",
@@ -1211,6 +4345,9 @@
    "lon": 120.2655619,
    "osm": 4936308096,
    "file": "small-77.gpx",
+   "label": "忠義路",
+   "trail_name": "忠義路",
+   "road_name": "",
    "distance_km": 1.24,
    "ascent_m": 12,
    "descent_m": 35,
@@ -1220,7 +4357,57 @@
     "lat": 22.647079,
     "lon": 120.26194
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-77.gpx",
+     "label": "忠義路",
+     "trail_name": "忠義路",
+     "road_name": "",
+     "distance_km": 1.24,
+     "ascent_m": 12,
+     "descent_m": 35,
+     "max_ele_m": 344,
+     "start_ele_m": 336,
+     "trailhead": {
+      "lat": 22.647079,
+      "lon": 120.26194
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-77-2.gpx",
+     "label": "南好漢坡",
+     "trail_name": "南好漢坡",
+     "road_name": "興隆路",
+     "distance_km": 1.97,
+     "ascent_m": 296,
+     "descent_m": 0,
+     "max_ele_m": 315,
+     "start_ele_m": 17,
+     "trailhead": {
+      "lat": 22.637939,
+      "lon": 120.279162
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-77-3.gpx",
+     "label": "天堂路 (排水道, 雨後勿入)",
+     "trail_name": "天堂路 (排水道, 雨後勿入)",
+     "road_name": "青泉街",
+     "distance_km": 2.21,
+     "ascent_m": 305,
+     "descent_m": 0,
+     "max_ele_m": 315,
+     "start_ele_m": 8,
+     "trailhead": {
+      "lat": 22.649595,
+      "lon": 120.27339
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "78": {
    "name": "棚集山",
@@ -1246,6 +4433,9 @@
    "lon": 120.7789411,
    "osm": 2482530511,
    "file": "small-81.gpx",
+   "label": "由南灣路52巷",
+   "trail_name": "",
+   "road_name": "南灣路52巷",
    "distance_km": 2.18,
    "ascent_m": 282,
    "descent_m": 0,
@@ -1255,7 +4445,57 @@
     "lat": 21.960619,
     "lon": 120.766934
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-81.gpx",
+     "label": "由南灣路52巷",
+     "trail_name": "",
+     "road_name": "南灣路52巷",
+     "distance_km": 2.18,
+     "ascent_m": 282,
+     "descent_m": 0,
+     "max_ele_m": 317,
+     "start_ele_m": 23,
+     "trailhead": {
+      "lat": 21.960619,
+      "lon": 120.766934
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-81-2.gpx",
+     "label": "由南灣路金鼎巷",
+     "trail_name": "",
+     "road_name": "南灣路金鼎巷",
+     "distance_km": 2.19,
+     "ascent_m": 199,
+     "descent_m": 6,
+     "max_ele_m": 316,
+     "start_ele_m": 119,
+     "trailhead": {
+      "lat": 21.966952,
+      "lon": 120.764681
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-81-3.gpx",
+     "label": "由南灣路",
+     "trail_name": "",
+     "road_name": "南灣路",
+     "distance_km": 2.45,
+     "ascent_m": 283,
+     "descent_m": 0,
+     "max_ele_m": 317,
+     "start_ele_m": 29,
+     "trailhead": {
+      "lat": 21.954909,
+      "lon": 120.770676
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "82": {
    "name": "灣坑頭山",
@@ -1263,6 +4503,9 @@
    "lon": 121.9104242,
    "osm": 2356795872,
    "file": "small-82.gpx",
+   "label": "桃源谷(草嶺線步道)",
+   "trail_name": "桃源谷(草嶺線步道)",
+   "road_name": "",
    "distance_km": 1.68,
    "ascent_m": 153,
    "descent_m": 42,
@@ -1272,7 +4515,57 @@
     "lat": 24.969654,
     "lon": 121.899196
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-82.gpx",
+     "label": "桃源谷(草嶺線步道)",
+     "trail_name": "桃源谷(草嶺線步道)",
+     "road_name": "",
+     "distance_km": 1.68,
+     "ascent_m": 153,
+     "descent_m": 42,
+     "max_ele_m": 603,
+     "start_ele_m": 490,
+     "trailhead": {
+      "lat": 24.969654,
+      "lon": 121.899196
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-82-2.gpx",
+     "label": "吾居吾墅步道",
+     "trail_name": "吾居吾墅步道",
+     "road_name": "濱海路六段313巷",
+     "distance_km": 1.75,
+     "ascent_m": 546,
+     "descent_m": 0,
+     "max_ele_m": 592,
+     "start_ele_m": 38,
+     "trailhead": {
+      "lat": 24.967098,
+      "lon": 121.920889
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-82-3.gpx",
+     "label": "吾居吾墅步道",
+     "trail_name": "吾居吾墅步道",
+     "road_name": "濱海路六段",
+     "distance_km": 2.33,
+     "ascent_m": 569,
+     "descent_m": 0,
+     "max_ele_m": 596,
+     "start_ele_m": 19,
+     "trailhead": {
+      "lat": 24.963438,
+      "lon": 121.920001
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "83": {
    "name": "三角崙山",
@@ -1280,6 +4573,9 @@
    "lon": 121.7296869,
    "osm": 2313335131,
    "file": "small-83.gpx",
+   "label": "巴唐古道",
+   "trail_name": "巴唐古道",
+   "road_name": "北宜公路",
    "distance_km": 6.38,
    "ascent_m": 561,
    "descent_m": 89,
@@ -1289,7 +4585,41 @@
     "lat": 24.866587,
     "lon": 121.773842
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-83.gpx",
+     "label": "巴唐古道",
+     "trail_name": "巴唐古道",
+     "road_name": "北宜公路",
+     "distance_km": 6.38,
+     "ascent_m": 561,
+     "descent_m": 89,
+     "max_ele_m": 1015,
+     "start_ele_m": 543,
+     "trailhead": {
+      "lat": 24.866587,
+      "lon": 121.773842
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-83-2.gpx",
+     "label": "巴唐古道",
+     "trail_name": "巴唐古道",
+     "road_name": "",
+     "distance_km": 8.36,
+     "ascent_m": 1059,
+     "descent_m": 114,
+     "max_ele_m": 1016,
+     "start_ele_m": 65,
+     "trailhead": {
+      "lat": 24.836626,
+      "lon": 121.776089
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "84": {
    "name": "鵲子山",
@@ -1297,6 +4627,9 @@
    "lon": 121.76733,
    "osm": 2482609407,
    "file": "small-84.gpx",
+   "label": "鵲子山登山步道",
+   "trail_name": "鵲子山登山步道",
+   "road_name": "",
    "distance_km": 1.42,
    "ascent_m": 245,
    "descent_m": 0,
@@ -1306,7 +4639,57 @@
     "lat": 24.856575,
     "lon": 121.774132
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-84.gpx",
+     "label": "鵲子山登山步道",
+     "trail_name": "鵲子山登山步道",
+     "road_name": "",
+     "distance_km": 1.42,
+     "ascent_m": 245,
+     "descent_m": 0,
+     "max_ele_m": 664,
+     "start_ele_m": 411,
+     "trailhead": {
+      "lat": 24.856575,
+      "lon": 121.774132
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-84-2.gpx",
+     "label": "鵲子山登山步道",
+     "trail_name": "鵲子山登山步道",
+     "road_name": "北宜路二段",
+     "distance_km": 2.79,
+     "ascent_m": 267,
+     "descent_m": 49,
+     "max_ele_m": 665,
+     "start_ele_m": 446,
+     "trailhead": {
+      "lat": 24.861538,
+      "lon": 121.778418
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-84-3.gpx",
+     "label": "鵲子山登山步道",
+     "trail_name": "鵲子山登山步道",
+     "road_name": "",
+     "distance_km": 3.18,
+     "ascent_m": 588,
+     "descent_m": 0,
+     "max_ele_m": 661,
+     "start_ele_m": 65,
+     "trailhead": {
+      "lat": 24.836626,
+      "lon": 121.776089
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "85": {
    "name": "三星山",
@@ -1320,6 +4703,9 @@
    "lon": 121.399396,
    "osm": 4272959977,
    "file": "small-86.gpx",
+   "label": "由中部橫貫公路",
+   "trail_name": "",
+   "road_name": "中部橫貫公路",
    "distance_km": 0.58,
    "ascent_m": 184,
    "descent_m": 0,
@@ -1329,7 +4715,25 @@
     "lat": 24.180299,
     "lon": 121.403401
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-86.gpx",
+     "label": "由中部橫貫公路",
+     "trail_name": "",
+     "road_name": "中部橫貫公路",
+     "distance_km": 0.58,
+     "ascent_m": 184,
+     "descent_m": 0,
+     "max_ele_m": 2391,
+     "start_ele_m": 2193,
+     "trailhead": {
+      "lat": 24.180299,
+      "lon": 121.403401
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "87": {
    "name": "立霧山",
@@ -1343,6 +4747,9 @@
    "lon": 121.53137,
    "osm": 2482534699,
    "file": "small-88.gpx",
+   "label": "初音山-吉安路線",
+   "trail_name": "初音山-吉安路線",
+   "road_name": "白雲步道",
    "distance_km": 3.98,
    "ascent_m": 653,
    "descent_m": 0,
@@ -1352,7 +4759,41 @@
     "lat": 23.981358,
     "lon": 121.545575
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-88.gpx",
+     "label": "初音山-吉安路線",
+     "trail_name": "初音山-吉安路線",
+     "road_name": "白雲步道",
+     "distance_km": 3.98,
+     "ascent_m": 653,
+     "descent_m": 0,
+     "max_ele_m": 891,
+     "start_ele_m": 242,
+     "trailhead": {
+      "lat": 23.981358,
+      "lon": 121.545575
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-88-2.gpx",
+     "label": "由白雲步道",
+     "trail_name": "",
+     "road_name": "白雲步道",
+     "distance_km": 4.81,
+     "ascent_m": 612,
+     "descent_m": 0,
+     "max_ele_m": 890,
+     "start_ele_m": 273,
+     "trailhead": {
+      "lat": 23.96862,
+      "lon": 121.544318
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "89": {
    "name": "鯉魚山",
@@ -1360,6 +4801,9 @@
    "lon": 121.5206564,
    "osm": 2268441058,
    "file": "small-89.gpx",
+   "label": "池南路二段37巷",
+   "trail_name": "池南路二段37巷",
+   "road_name": "",
    "distance_km": 0.58,
    "ascent_m": 34,
    "descent_m": 6,
@@ -1369,7 +4813,57 @@
     "lat": 23.915026,
     "lon": 121.518669
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-89.gpx",
+     "label": "池南路二段37巷",
+     "trail_name": "池南路二段37巷",
+     "road_name": "",
+     "distance_km": 0.58,
+     "ascent_m": 34,
+     "descent_m": 6,
+     "max_ele_m": 584,
+     "start_ele_m": 554,
+     "trailhead": {
+      "lat": 23.915026,
+      "lon": 121.518669
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-89-2.gpx",
+     "label": "鯉魚山賞鳥步道",
+     "trail_name": "鯉魚山賞鳥步道",
+     "road_name": "",
+     "distance_km": 1.99,
+     "ascent_m": 428,
+     "descent_m": 0,
+     "max_ele_m": 584,
+     "start_ele_m": 145,
+     "trailhead": {
+      "lat": 23.922218,
+      "lon": 121.506956
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-89-3.gpx",
+     "label": "環潭南路",
+     "trail_name": "環潭南路",
+     "road_name": "環潭北路",
+     "distance_km": 3.17,
+     "ascent_m": 435,
+     "descent_m": 6,
+     "max_ele_m": 584,
+     "start_ele_m": 152,
+     "trailhead": {
+      "lat": 23.935005,
+      "lon": 121.512478
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "90": {
    "name": "月眉山",
@@ -1377,6 +4871,9 @@
    "lon": 121.5520386,
    "osm": 2482524900,
    "file": "small-90.gpx",
+   "label": "月眉山步道",
+   "trail_name": "月眉山步道",
+   "road_name": "",
    "distance_km": 2.28,
    "ascent_m": 154,
    "descent_m": 5,
@@ -1386,7 +4883,25 @@
     "lat": 23.8144,
     "lon": 121.542373
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-90.gpx",
+     "label": "月眉山步道",
+     "trail_name": "月眉山步道",
+     "road_name": "",
+     "distance_km": 2.28,
+     "ascent_m": 154,
+     "descent_m": 5,
+     "max_ele_m": 610,
+     "start_ele_m": 457,
+     "trailhead": {
+      "lat": 23.8144,
+      "lon": 121.542373
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "91": {
    "name": "八里灣山",
@@ -1400,6 +4915,9 @@
    "lon": 121.3167371,
    "osm": 5582288254,
    "file": "small-92.gpx",
+   "label": "萬人山登山路線",
+   "trail_name": "萬人山登山路線",
+   "road_name": "",
    "distance_km": 1.42,
    "ascent_m": 17,
    "descent_m": 53,
@@ -1409,7 +4927,25 @@
     "lat": 23.224971,
     "lon": 121.317816
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-92.gpx",
+     "label": "萬人山登山路線",
+     "trail_name": "萬人山登山路線",
+     "road_name": "",
+     "distance_km": 1.42,
+     "ascent_m": 17,
+     "descent_m": 53,
+     "max_ele_m": 909,
+     "start_ele_m": 909,
+     "trailhead": {
+      "lat": 23.224971,
+      "lon": 121.317816
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "93": {
    "name": "都蘭山",
@@ -1423,6 +4959,9 @@
    "lon": 120.9524888,
    "osm": 2482530525,
    "file": "small-94.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.09,
    "ascent_m": 0,
    "descent_m": 0,
@@ -1432,7 +4971,25 @@
     "lat": 22.643371,
     "lon": 120.951797
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-94.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.09,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 1328,
+     "start_ele_m": 1320,
+     "trailhead": {
+      "lat": 22.643371,
+      "lon": 120.951797
+     },
+     "road_to_summit": true
+    }
+   ]
   },
   "95": {
    "name": "加奈美山",
@@ -1440,6 +4997,9 @@
    "lon": 120.909934,
    "osm": 2383191303,
    "file": "small-95.gpx",
+   "label": "加奈美山登山步道",
+   "trail_name": "加奈美山登山步道",
+   "road_name": "加津林聯外道路",
    "distance_km": 9.34,
    "ascent_m": 797,
    "descent_m": 111,
@@ -1449,7 +5009,25 @@
     "lat": 22.4164,
     "lon": 120.917639
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-95.gpx",
+     "label": "加奈美山登山步道",
+     "trail_name": "加奈美山登山步道",
+     "road_name": "加津林聯外道路",
+     "distance_km": 9.34,
+     "ascent_m": 797,
+     "descent_m": 111,
+     "max_ele_m": 861,
+     "start_ele_m": 82,
+     "trailhead": {
+      "lat": 22.4164,
+      "lon": 120.917639
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "96": {
    "name": "巴塱衛山",
@@ -1457,6 +5035,9 @@
    "lon": 120.8780831,
    "osm": 2383146026,
    "file": "small-96.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.04,
    "ascent_m": 0,
    "descent_m": 0,
@@ -1466,7 +5047,25 @@
     "lat": 22.322339,
     "lon": 120.878158
    },
-   "road_to_summit": true
+   "road_to_summit": true,
+   "routes": [
+    {
+     "file": "small-96.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.04,
+     "ascent_m": 0,
+     "descent_m": 0,
+     "max_ele_m": 322,
+     "start_ele_m": 318,
+     "trailhead": {
+      "lat": 22.322339,
+      "lon": 120.878158
+     },
+     "road_to_summit": true
+    }
+   ]
   },
   "97": {
    "name": "紅頭山",
@@ -1474,6 +5073,9 @@
    "lon": 121.5345515,
    "osm": 2383293859,
    "file": "small-97.gpx",
+   "label": "紅頭山登山步道",
+   "trail_name": "紅頭山登山步道",
+   "road_name": "蘭嶼環島公路",
    "distance_km": 2.3,
    "ascent_m": 507,
    "descent_m": 0,
@@ -1483,7 +5085,25 @@
     "lat": 22.045495,
     "lon": 121.517711
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-97.gpx",
+     "label": "紅頭山登山步道",
+     "trail_name": "紅頭山登山步道",
+     "road_name": "蘭嶼環島公路",
+     "distance_km": 2.3,
+     "ascent_m": 507,
+     "descent_m": 0,
+     "max_ele_m": 534,
+     "start_ele_m": 14,
+     "trailhead": {
+      "lat": 22.045495,
+      "lon": 121.517711
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "98": {
    "name": "雲台山",
@@ -1491,6 +5111,9 @@
    "lon": 119.9234513,
    "osm": 3947428325,
    "file": "small-98.gpx",
+   "label": "由津沙路",
+   "trail_name": "",
+   "road_name": "津沙路",
    "distance_km": 0.36,
    "ascent_m": 41,
    "descent_m": 0,
@@ -1500,7 +5123,25 @@
     "lat": 26.148749,
     "lon": 119.923086
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-98.gpx",
+     "label": "由津沙路",
+     "trail_name": "",
+     "road_name": "津沙路",
+     "distance_km": 0.36,
+     "ascent_m": 41,
+     "descent_m": 0,
+     "max_ele_m": 239,
+     "start_ele_m": 191,
+     "trailhead": {
+      "lat": 26.148749,
+      "lon": 119.923086
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "99": {
    "name": "太武山",
@@ -1508,6 +5149,9 @@
    "lon": 118.4176707,
    "osm": 2357167485,
    "file": "small-99.gpx",
+   "label": "由玉章路",
+   "trail_name": "",
+   "road_name": "玉章路",
    "distance_km": 0.35,
    "ascent_m": 26,
    "descent_m": 0,
@@ -1517,7 +5161,41 @@
     "lat": 24.463227,
     "lon": 118.417844
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-99.gpx",
+     "label": "由玉章路",
+     "trail_name": "",
+     "road_name": "玉章路",
+     "distance_km": 0.35,
+     "ascent_m": 26,
+     "descent_m": 0,
+     "max_ele_m": 230,
+     "start_ele_m": 198,
+     "trailhead": {
+      "lat": 24.463227,
+      "lon": 118.417844
+     },
+     "road_to_summit": false
+    },
+    {
+     "file": "small-99-2.gpx",
+     "label": "大縱走路線",
+     "trail_name": "大縱走路線",
+     "road_name": "環島東路二段",
+     "distance_km": 2.74,
+     "ascent_m": 176,
+     "descent_m": 0,
+     "max_ele_m": 230,
+     "start_ele_m": 49,
+     "trailhead": {
+      "lat": 24.46748,
+      "lon": 118.434755
+     },
+     "road_to_summit": false
+    }
+   ]
   },
   "100": {
    "name": "蛇頭山",
@@ -1525,6 +5203,9 @@
    "lon": 119.5486266,
    "osm": 4381519227,
    "file": "small-100.gpx",
+   "label": "路線 1",
+   "trail_name": "",
+   "road_name": "",
    "distance_km": 0.52,
    "ascent_m": 6,
    "descent_m": 6,
@@ -1534,7 +5215,25 @@
     "lat": 23.549701,
     "lon": 119.548094
    },
-   "road_to_summit": false
+   "road_to_summit": false,
+   "routes": [
+    {
+     "file": "small-100.gpx",
+     "label": "路線 1",
+     "trail_name": "",
+     "road_name": "",
+     "distance_km": 0.52,
+     "ascent_m": 6,
+     "descent_m": 6,
+     "max_ele_m": 14,
+     "start_ele_m": 13,
+     "trailhead": {
+      "lat": 23.549701,
+      "lon": 119.548094
+     },
+     "road_to_summit": false
+    }
+   ]
   }
  }
 }

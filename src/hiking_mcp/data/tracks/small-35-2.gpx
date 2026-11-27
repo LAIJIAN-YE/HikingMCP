@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #35 火炎山：火炎山山徑-北鞍線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12031269004"><text>OpenStreetMap relation 12031269004</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.377324" lon="120.730975"><ele>596</ele><name>火炎山</name></wpt>
+<wpt lat="24.372125" lon="120.740627"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #35 火炎山：火炎山山徑-北鞍線</name>
+<trkseg>
+<trkpt lat="24.372125" lon="120.740627"><ele>339</ele></trkpt>
+<trkpt lat="24.371845" lon="120.740242"><ele>351</ele></trkpt>
+<trkpt lat="24.371623" lon="120.739814"><ele>357</ele></trkpt>
+<trkpt lat="24.371574" lon="120.739348"><ele>361</ele></trkpt>
+<trkpt lat="24.371702" lon="120.738877"><ele>369</ele></trkpt>
+<trkpt lat="24.371856" lon="120.738417"><ele>377</ele></trkpt>
+<trkpt lat="24.372171" lon="120.738102"><ele>387</ele></trkpt>
+<trkpt lat="24.372616" lon="120.738108"><ele>389</ele></trkpt>
+<trkpt lat="24.373058" lon="120.738165"><ele>394</ele></trkpt>
+<trkpt lat="24.373472" lon="120.738148"><ele>404</ele></trkpt>
+<trkpt lat="24.373834" lon="120.738066"><ele>413</ele></trkpt>
+<trkpt lat="24.374187" lon="120.737760"><ele>418</ele></trkpt>
+<trkpt lat="24.374559" lon="120.737484"><ele>426</ele></trkpt>
+<trkpt lat="24.374951" lon="120.737243"><ele>435</ele></trkpt>
+<trkpt lat="24.375359" lon="120.737038"><ele>446</ele></trkpt>
+<trkpt lat="24.375740" lon="120.736777"><ele>456</ele></trkpt>
+<trkpt lat="24.376069" lon="120.736448"><ele>461</ele></trkpt>
+<trkpt lat="24.376350" lon="120.736063"><ele>470</ele></trkpt>
+<trkpt lat="24.376658" lon="120.735703"><ele>478</ele></trkpt>
+<trkpt lat="24.376859" lon="120.735270"><ele>486</ele></trkpt>
+<trkpt lat="24.377161" lon="120.734942"><ele>494</ele></trkpt>
+<trkpt lat="24.377254" lon="120.734459"><ele>501</ele></trkpt>
+<trkpt lat="24.377374" lon="120.733984"><ele>511</ele></trkpt>
+<trkpt lat="24.377498" lon="120.733509"><ele>521</ele></trkpt>
+<trkpt lat="24.377644" lon="120.733042"><ele>531</ele></trkpt>
+<trkpt lat="24.377805" lon="120.732582"><ele>541</ele></trkpt>
+<trkpt lat="24.377969" lon="120.732122"><ele>552</ele></trkpt>
+<trkpt lat="24.378172" lon="120.731682"><ele>563</ele></trkpt>
+<trkpt lat="24.378489" lon="120.731331"><ele>573</ele></trkpt>
+<trkpt lat="24.378782" lon="120.730958"><ele>575</ele></trkpt>
+<trkpt lat="24.378790" lon="120.730618"><ele>562</ele></trkpt>
+<trkpt lat="24.378350" lon="120.730621"><ele>557</ele></trkpt>
+<trkpt lat="24.377944" lon="120.730813"><ele>568</ele></trkpt>
+<trkpt lat="24.377540" lon="120.731010"><ele>584</ele></trkpt>
+<trkpt lat="24.377324" lon="120.730975"><ele>590</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

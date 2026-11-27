@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #6 基隆山：基隆山稜(黃金一稜)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2079679446"><text>OpenStreetMap relation 2079679446</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118912" lon="121.849214"><ele>588</ele><name>基隆山</name></wpt>
+<wpt lat="25.115235" lon="121.852799"><name>登山口（山尖路）</name></wpt>
+<trk><name>小百岳 #6 基隆山：基隆山稜(黃金一稜)</name>
+<trkseg>
+<trkpt lat="25.115235" lon="121.852799"><ele>229</ele></trkpt>
+<trkpt lat="25.115545" lon="121.853092"><ele>225</ele></trkpt>
+<trkpt lat="25.115972" lon="121.853009"><ele>239</ele></trkpt>
+<trkpt lat="25.116349" lon="121.853167"><ele>244</ele></trkpt>
+<trkpt lat="25.116545" lon="121.853613"><ele>240</ele></trkpt>
+<trkpt lat="25.116893" lon="121.853912"><ele>247</ele></trkpt>
+<trkpt lat="25.117316" lon="121.854065"><ele>252</ele></trkpt>
+<trkpt lat="25.117758" lon="121.854156"><ele>268</ele></trkpt>
+<trkpt lat="25.118185" lon="121.854255"><ele>288</ele></trkpt>
+<trkpt lat="25.118589" lon="121.854179"><ele>317</ele></trkpt>
+<trkpt lat="25.118983" lon="121.854292"><ele>349</ele></trkpt>
+<trkpt lat="25.119401" lon="121.854194"><ele>386</ele></trkpt>
+<trkpt lat="25.119749" lon="121.854493"><ele>405</ele></trkpt>
+<trkpt lat="25.119992" lon="121.854485"><ele>416</ele></trkpt>
+<trkpt lat="25.119936" lon="121.854002"><ele>419</ele></trkpt>
+<trkpt lat="25.119785" lon="121.853537"><ele>434</ele></trkpt>
+<trkpt lat="25.119878" lon="121.853063"><ele>449</ele></trkpt>
+<trkpt lat="25.119684" lon="121.852645"><ele>460</ele></trkpt>
+<trkpt lat="25.119467" lon="121.852217"><ele>470</ele></trkpt>
+<trkpt lat="25.119235" lon="121.851831"><ele>465</ele></trkpt>
+<trkpt lat="25.119097" lon="121.851364"><ele>473</ele></trkpt>
+<trkpt lat="25.119026" lon="121.850896"><ele>497</ele></trkpt>
+<trkpt lat="25.118977" lon="121.850433"><ele>523</ele></trkpt>
+<trkpt lat="25.119137" lon="121.850002"><ele>552</ele></trkpt>
+<trkpt lat="25.119069" lon="121.849541"><ele>569</ele></trkpt>
+<trkpt lat="25.118912" lon="121.849214"><ele>572</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #13 南港山：南港山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5585727570"><text>OpenStreetMap relation 5585727570</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.025599" lon="121.586236"><ele>375</ele><name>南港山</name></wpt>
+<wpt lat="25.016331" lon="121.588377"><name>登山口（研究院路四段）</name></wpt>
+<trk><name>小百岳 #13 南港山：南港山步道</name>
+<trkseg>
+<trkpt lat="25.016331" lon="121.588377"><ele>102</ele></trkpt>
+<trkpt lat="25.016698" lon="121.588113"><ele>105</ele></trkpt>
+<trkpt lat="25.016815" lon="121.587767"><ele>115</ele></trkpt>
+<trkpt lat="25.017178" lon="121.587487"><ele>136</ele></trkpt>
+<trkpt lat="25.017522" lon="121.587171"><ele>155</ele></trkpt>
+<trkpt lat="25.017825" lon="121.586807"><ele>175</ele></trkpt>
+<trkpt lat="25.018226" lon="121.586833"><ele>182</ele></trkpt>
+<trkpt lat="25.018505" lon="121.586463"><ele>197</ele></trkpt>
+<trkpt lat="25.018748" lon="121.586046"><ele>215</ele></trkpt>
+<trkpt lat="25.018990" lon="121.585628"><ele>236</ele></trkpt>
+<trkpt lat="25.019270" lon="121.585695"><ele>246</ele></trkpt>
+<trkpt lat="25.019513" lon="121.585646"><ele>256</ele></trkpt>
+<trkpt lat="25.019812" lon="121.585300"><ele>266</ele></trkpt>
+<trkpt lat="25.020140" lon="121.584962"><ele>283</ele></trkpt>
+<trkpt lat="25.020398" lon="121.584570"><ele>288</ele></trkpt>
+<trkpt lat="25.020418" lon="121.584251"><ele>287</ele></trkpt>
+<trkpt lat="25.020832" lon="121.584362"><ele>274</ele></trkpt>
+<trkpt lat="25.021210" lon="121.584607"><ele>283</ele></trkpt>
+<trkpt lat="25.021567" lon="121.584874"><ele>305</ele></trkpt>
+<trkpt lat="25.021977" lon="121.584799"><ele>311</ele></trkpt>
+<trkpt lat="25.022424" lon="121.584755"><ele>321</ele></trkpt>
+<trkpt lat="25.022857" lon="121.584846"><ele>328</ele></trkpt>
+<trkpt lat="25.023250" lon="121.584765"><ele>317</ele></trkpt>
+<trkpt lat="25.023591" lon="121.585032"><ele>314</ele></trkpt>
+<trkpt lat="25.023974" lon="121.585172"><ele>312</ele></trkpt>
+<trkpt lat="25.024392" lon="121.585283"><ele>318</ele></trkpt>
+<trkpt lat="25.024762" lon="121.585565"><ele>338</ele></trkpt>
+<trkpt lat="25.025048" lon="121.585914"><ele>353</ele></trkpt>
+<trkpt lat="25.025469" lon="121.586018"><ele>350</ele></trkpt>
+<trkpt lat="25.025599" lon="121.586236"><ele>357</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #43 三汀山：北田路265巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2112345723"><text>OpenStreetMap relation 2112345723</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.139136" lon="120.752610"><ele>480</ele><name>三汀山</name></wpt>
+<wpt lat="24.139624" lon="120.756869"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #43 三汀山：北田路265巷</name>
+<trkseg>
+<trkpt lat="24.139624" lon="120.756869"><ele>369</ele></trkpt>
+<trkpt lat="24.139605" lon="120.756377"><ele>376</ele></trkpt>
+<trkpt lat="24.139585" lon="120.756086"><ele>379</ele></trkpt>
+<trkpt lat="24.139322" lon="120.756480"><ele>376</ele></trkpt>
+<trkpt lat="24.139187" lon="120.756099"><ele>388</ele></trkpt>
+<trkpt lat="24.138957" lon="120.756239"><ele>393</ele></trkpt>
+<trkpt lat="24.138879" lon="120.755790"><ele>405</ele></trkpt>
+<trkpt lat="24.138546" lon="120.755493"><ele>421</ele></trkpt>
+<trkpt lat="24.138309" lon="120.755091"><ele>431</ele></trkpt>
+<trkpt lat="24.138335" lon="120.754631"><ele>437</ele></trkpt>
+<trkpt lat="24.138587" lon="120.754298"><ele>437</ele></trkpt>
+<trkpt lat="24.139034" lon="120.754259"><ele>433</ele></trkpt>
+<trkpt lat="24.138853" lon="120.754077"><ele>443</ele></trkpt>
+<trkpt lat="24.138406" lon="120.754042"><ele>450</ele></trkpt>
+<trkpt lat="24.137967" lon="120.754111"><ele>457</ele></trkpt>
+<trkpt lat="24.138231" lon="120.753900"><ele>456</ele></trkpt>
+<trkpt lat="24.138627" lon="120.753677"><ele>462</ele></trkpt>
+<trkpt lat="24.138428" lon="120.753428"><ele>474</ele></trkpt>
+<trkpt lat="24.137995" lon="120.753534"><ele>472</ele></trkpt>
+<trkpt lat="24.137615" lon="120.753767"><ele>470</ele></trkpt>
+<trkpt lat="24.137376" lon="120.753688"><ele>468</ele></trkpt>
+<trkpt lat="24.137799" lon="120.753541"><ele>475</ele></trkpt>
+<trkpt lat="24.138161" lon="120.753256"><ele>481</ele></trkpt>
+<trkpt lat="24.138565" lon="120.753039"><ele>475</ele></trkpt>
+<trkpt lat="24.138701" lon="120.752683"><ele>465</ele></trkpt>
+<trkpt lat="24.139122" lon="120.752587"><ele>479</ele></trkpt>
+<trkpt lat="24.139136" lon="120.752610"><ele>480</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

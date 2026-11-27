@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #62 紅毛埤山：蘭潭風景區後山步道主要路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12468292421"><text>OpenStreetMap relation 12468292421</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.479974" lon="120.491942"><ele>150</ele><name>紅毛埤山</name></wpt>
+<wpt lat="23.478671" lon="120.498970"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #62 紅毛埤山：蘭潭風景區後山步道主要路線</name>
+<trkseg>
+<trkpt lat="23.478671" lon="120.498970"><ele>148</ele></trkpt>
+<trkpt lat="23.478306" lon="120.498686"><ele>135</ele></trkpt>
+<trkpt lat="23.477892" lon="120.498497"><ele>127</ele></trkpt>
+<trkpt lat="23.477457" lon="120.498379"><ele>125</ele></trkpt>
+<trkpt lat="23.477233" lon="120.497975"><ele>130</ele></trkpt>
+<trkpt lat="23.477453" lon="120.497612"><ele>128</ele></trkpt>
+<trkpt lat="23.477520" lon="120.497142"><ele>118</ele></trkpt>
+<trkpt lat="23.477501" lon="120.496673"><ele>111</ele></trkpt>
+<trkpt lat="23.477259" lon="120.496272"><ele>103</ele></trkpt>
+<trkpt lat="23.477134" lon="120.495848"><ele>98</ele></trkpt>
+<trkpt lat="23.477362" lon="120.495496"><ele>99</ele></trkpt>
+<trkpt lat="23.477664" lon="120.495570"><ele>101</ele></trkpt>
+<trkpt lat="23.477832" lon="120.495306"><ele>108</ele></trkpt>
+<trkpt lat="23.478133" lon="120.495017"><ele>121</ele></trkpt>
+<trkpt lat="23.478573" lon="120.495004"><ele>125</ele></trkpt>
+<trkpt lat="23.478910" lon="120.495280"><ele>130</ele></trkpt>
+<trkpt lat="23.479140" lon="120.495598"><ele>135</ele></trkpt>
+<trkpt lat="23.479493" lon="120.495857"><ele>137</ele></trkpt>
+<trkpt lat="23.479704" lon="120.495578"><ele>139</ele></trkpt>
+<trkpt lat="23.479784" lon="120.495159"><ele>135</ele></trkpt>
+<trkpt lat="23.479772" lon="120.494768"><ele>133</ele></trkpt>
+<trkpt lat="23.479648" lon="120.494319"><ele>140</ele></trkpt>
+<trkpt lat="23.479486" lon="120.493932"><ele>147</ele></trkpt>
+<trkpt lat="23.479563" lon="120.493663"><ele>152</ele></trkpt>
+<trkpt lat="23.479808" lon="120.493317"><ele>155</ele></trkpt>
+<trkpt lat="23.480031" lon="120.493148"><ele>155</ele></trkpt>
+<trkpt lat="23.480178" lon="120.492694"><ele>154</ele></trkpt>
+<trkpt lat="23.480420" lon="120.492280"><ele>151</ele></trkpt>
+<trkpt lat="23.480216" lon="120.492009"><ele>151</ele></trkpt>
+<trkpt lat="23.479974" lon="120.491942"><ele>149</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

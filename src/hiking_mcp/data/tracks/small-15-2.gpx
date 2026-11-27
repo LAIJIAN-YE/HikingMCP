@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #15 大棟山：大棟山-青龍嶺登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5579557329"><text>OpenStreetMap relation 5579557329</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.995877" lon="121.384107"><ele>405</ele><name>大棟山</name></wpt>
+<wpt lat="24.997843" lon="121.387857"><name>登山口（龍校街）</name></wpt>
+<trk><name>小百岳 #15 大棟山：大棟山-青龍嶺登山步道</name>
+<trkseg>
+<trkpt lat="24.997843" lon="121.387857"><ele>329</ele></trkpt>
+<trkpt lat="24.997427" lon="121.388031"><ele>334</ele></trkpt>
+<trkpt lat="24.996985" lon="121.388026"><ele>348</ele></trkpt>
+<trkpt lat="24.996612" lon="121.387759"><ele>357</ele></trkpt>
+<trkpt lat="24.996301" lon="121.387403"><ele>362</ele></trkpt>
+<trkpt lat="24.995978" lon="121.387069"><ele>367</ele></trkpt>
+<trkpt lat="24.995860" lon="121.386597"><ele>376</ele></trkpt>
+<trkpt lat="24.995862" lon="121.386110"><ele>379</ele></trkpt>
+<trkpt lat="24.995747" lon="121.385633"><ele>380</ele></trkpt>
+<trkpt lat="24.995628" lon="121.385176"><ele>385</ele></trkpt>
+<trkpt lat="24.995668" lon="121.384683"><ele>391</ele></trkpt>
+<trkpt lat="24.995783" lon="121.384233"><ele>394</ele></trkpt>
+<trkpt lat="24.995877" lon="121.384107"><ele>392</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

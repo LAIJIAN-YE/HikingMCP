@@ -668,14 +668,15 @@ def test_trails_desktop_table_and_sheet(mocked: Page):
     gpx = page.locator("#trList tbody a[download]")
     assert gpx.count() >= 80
     expect(gpx.first).to_have_attribute("href", re.compile(r"^/tracks/small-\d+\.gpx$"))
-    expect(first).to_contain_text(re.compile(r"(公里・上升 \d+ 公尺|車道可達)"))   # 大屯山有登頂路線
+    expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "海拔", "體力", "所需時間", "GPX"])
+    expect(first).to_contain_text(re.compile(r"來回(約 \d+ 小時|1 小時內)"))   # 時間取到小時
     expect(first.locator(".lv")).to_have_count(1)                                  # 體力等級徽章
     page.locator("#trSearch").fill("鳶山")
     expect(page.locator("#trList tbody tr")).to_have_count(1)
     page.locator("#trSearch").fill("")
     page.locator("#trCounty").select_option("澎湖縣")
     expect(page.locator("#trList tbody tr")).to_have_count(page.locator("#trList tbody tr").count())
-    assert all("澎湖" in r for r in page.locator("#trList tbody tr td:nth-child(4)").all_inner_texts())
+    assert all("澎湖" in r for r in page.locator("#trList tbody tr td:nth-child(2)").all_inner_texts())
     # 林業署步道：分級篩選，點名稱開詳情面板（登山口地圖連結）
     page.locator("#trKindSeg button[data-kind=forest]").click()
     page.locator("#trCounty").select_option("")
@@ -697,9 +698,65 @@ def test_trails_desktop_table_and_sheet(mocked: Page):
     page.locator("#trSearch").fill("鳶山")
     page.locator("#trList button.nm").first.click()
     expect(sheet.locator("h3", has_text="登頂路線")).to_be_visible()
-    expect(sheet.get_by_role("link", name="GPX")).to_have_attribute("href", re.compile(r"^/tracks/small-\d+\.gpx$"))
-    expect(sheet.get_by_role("link", name="登山口地圖")).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/"))
-    expect(sheet.get_by_role("link", name=re.compile("登山口導航"))).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/"))
+    expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/small-\d+(-\d)?\.gpx$"))
+    expect(sheet.get_by_role("link", name="登山口地圖").first).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/"))
+    expect(sheet.get_by_role("link", name=re.compile("登山口導航")).first).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/"))
+    expect(sheet.locator(".routecards li").first).to_contain_text(re.compile(r"(單程|來回)"))
+    page.keyboard.press("Escape")
+    # 七星山有多條路線可選，每條各自的 GPX
+    page.locator("#trSearch").fill("七星山")
+    page.locator("#trList button.nm").first.click()
+    cards = sheet.locator(".routecards li")
+    assert cards.count() >= 2
+    hrefs = {cards.nth(i).get_by_role("link", name="GPX").get_attribute("href") for i in range(cards.count())}
+    assert len(hrefs) == cards.count()
+    page.keyboard.press("Escape")
+    # 資料來源列出參考網站
+    page.locator("#sources summary").click()
+    expect(page.locator("#sources a[href='https://hike.taiwan.gov.tw/']")).to_be_visible()
+    expect(page.locator("#sources")).to_contain_text("OpenStreetMap")
+
+
+GPX_SAMPLE = """<?xml version="1.0"?><gpx version="1.1" xmlns="http://www.topografix.com/GPX/1/1"><trk><trkseg>""" + "".join(
+    f'<trkpt lat="{25.0 + i * 0.001:.6f}" lon="121.5"><ele>{100 + i * 20}</ele><time>2026-01-01T00:{i * 3:02d}:00Z</time></trkpt>'
+    for i in range(20)) + "</trkseg></trk></gpx>"
+
+
+def test_gpx_upload_estimates_time_and_pace(mocked: Page, tmp_path):
+    page = mocked
+    f = tmp_path / "me.gpx"
+    f.write_text(GPX_SAMPLE, encoding="utf-8")
+    page.get_by_role("tab", name="GPX 估時").click()
+    expect(page.locator("#gpxTitle")).to_be_visible()
+    page.locator("#gpxFile").set_input_files(str(f))
+    res = page.locator("#gpxResult")
+    expect(res).to_contain_text("公式預估（DIN 33466）")
+    expect(res).to_contain_text("實際移動時間")
+    expect(res.locator("svg.profile")).to_be_visible()
+    # 約 2.1 公里、上升 380 公尺：DIN ≈ 1 小時 34 分；實際 57 分 → 係數約 0.6
+    factor = float(res.locator(".gstats div", has_text="速度係數").locator("dd").inner_text())
+    assert 0.5 < factor < 0.75
+    page.locator("#gpxUseFactor").click()
+    expect(page.locator("#paceText")).to_contain_text("比標準快")
+    assert abs(page.evaluate("Number(localStorage.getItem('hike-pace'))") - factor) < 0.01
+    # 其他路線的時間改成依我的速度
+    page.get_by_role("tab", name="郊山步道").click()
+    page.locator("#trSearch").fill("七星山")
+    page.locator("#trList button.nm").first.click()
+    expect(page.locator("#peakSheet .timeline").first).to_contain_text("依你的速度")
+    page.keyboard.press("Escape")
+    page.get_by_role("tab", name="GPX 估時").click()
+    page.locator("#paceReset").click()
+    expect(page.locator("#paceText")).to_have_text("標準速度")
+
+
+def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
+    page = mocked
+    f = tmp_path / "x.gpx"
+    f.write_text("<html><body>not a track</body></html>", encoding="utf-8")
+    page.get_by_role("tab", name="GPX 估時").click()
+    page.locator("#gpxFile").set_input_files(str(f))
+    expect(page.locator("#gpxStatus")).to_contain_text("讀不到軌跡點")
 
 
 def test_english_names(mocked: Page):

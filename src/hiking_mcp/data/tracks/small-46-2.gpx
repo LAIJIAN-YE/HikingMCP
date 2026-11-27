@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #46 阿罩霧山：樟公巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2356277010"><text>OpenStreetMap relation 2356277010</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.061251" lon="120.713513"><ele>249</ele><name>阿罩霧山</name></wpt>
+<wpt lat="24.064300" lon="120.718735"><name>登山口（吉峰東路）</name></wpt>
+<trk><name>小百岳 #46 阿罩霧山：樟公巷</name>
+<trkseg>
+<trkpt lat="24.064300" lon="120.718735"><ele>229</ele></trkpt>
+<trkpt lat="24.064003" lon="120.719078"><ele>233</ele></trkpt>
+<trkpt lat="24.063751" lon="120.719487"><ele>239</ele></trkpt>
+<trkpt lat="24.063636" lon="120.719288"><ele>239</ele></trkpt>
+<trkpt lat="24.063855" lon="120.718881"><ele>235</ele></trkpt>
+<trkpt lat="24.064043" lon="120.718439"><ele>236</ele></trkpt>
+<trkpt lat="24.064142" lon="120.717960"><ele>237</ele></trkpt>
+<trkpt lat="24.064283" lon="120.717493"><ele>235</ele></trkpt>
+<trkpt lat="24.064455" lon="120.717051"><ele>234</ele></trkpt>
+<trkpt lat="24.064703" lon="120.716650"><ele>232</ele></trkpt>
+<trkpt lat="24.065015" lon="120.716337"><ele>221</ele></trkpt>
+<trkpt lat="24.065155" lon="120.716003"><ele>219</ele></trkpt>
+<trkpt lat="24.065212" lon="120.715516"><ele>211</ele></trkpt>
+<trkpt lat="24.065255" lon="120.715054"><ele>208</ele></trkpt>
+<trkpt lat="24.065127" lon="120.714911"><ele>206</ele></trkpt>
+<trkpt lat="24.064695" lon="120.714842"><ele>209</ele></trkpt>
+<trkpt lat="24.064280" lon="120.714934"><ele>224</ele></trkpt>
+<trkpt lat="24.063877" lon="120.714734"><ele>226</ele></trkpt>
+<trkpt lat="24.063541" lon="120.714769"><ele>227</ele></trkpt>
+<trkpt lat="24.063120" lon="120.714833"><ele>228</ele></trkpt>
+<trkpt lat="24.062751" lon="120.714570"><ele>228</ele></trkpt>
+<trkpt lat="24.062472" lon="120.714190"><ele>232</ele></trkpt>
+<trkpt lat="24.062171" lon="120.713947"><ele>232</ele></trkpt>
+<trkpt lat="24.061739" lon="120.713924"><ele>235</ele></trkpt>
+<trkpt lat="24.061389" lon="120.713620"><ele>244</ele></trkpt>
+<trkpt lat="24.061251" lon="120.713513"><ele>241</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #89 鯉魚山：鯉魚山賞鳥步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268441058"><text>OpenStreetMap relation 2268441058</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.919089" lon="121.520656"><ele>601</ele><name>鯉魚山</name></wpt>
+<wpt lat="23.922218" lon="121.506956"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #89 鯉魚山：鯉魚山賞鳥步道</name>
+<trkseg>
+<trkpt lat="23.922218" lon="121.506956"><ele>145</ele></trkpt>
+<trkpt lat="23.922054" lon="121.507404"><ele>155</ele></trkpt>
+<trkpt lat="23.922223" lon="121.507852"><ele>153</ele></trkpt>
+<trkpt lat="23.922641" lon="121.508029"><ele>142</ele></trkpt>
+<trkpt lat="23.922798" lon="121.508387"><ele>147</ele></trkpt>
+<trkpt lat="23.922711" lon="121.508863"><ele>150</ele></trkpt>
+<trkpt lat="23.922705" lon="121.509355"><ele>149</ele></trkpt>
+<trkpt lat="23.922602" lon="121.509828"><ele>163</ele></trkpt>
+<trkpt lat="23.922401" lon="121.510267"><ele>168</ele></trkpt>
+<trkpt lat="23.922162" lon="121.510681"><ele>158</ele></trkpt>
+<trkpt lat="23.922112" lon="121.511079"><ele>161</ele></trkpt>
+<trkpt lat="23.922443" lon="121.511392"><ele>163</ele></trkpt>
+<trkpt lat="23.922551" lon="121.511755"><ele>175</ele></trkpt>
+<trkpt lat="23.922379" lon="121.512209"><ele>187</ele></trkpt>
+<trkpt lat="23.922159" lon="121.512634"><ele>204</ele></trkpt>
+<trkpt lat="23.921938" lon="121.513056"><ele>223</ele></trkpt>
+<trkpt lat="23.921705" lon="121.513438"><ele>240</ele></trkpt>
+<trkpt lat="23.921754" lon="121.513701"><ele>250</ele></trkpt>
+<trkpt lat="23.922039" lon="121.514033"><ele>255</ele></trkpt>
+<trkpt lat="23.921884" lon="121.514474"><ele>262</ele></trkpt>
+<trkpt lat="23.921619" lon="121.514872"><ele>282</ele></trkpt>
+<trkpt lat="23.921286" lon="121.515193"><ele>299</ele></trkpt>
+<trkpt lat="23.921026" lon="121.515581"><ele>308</ele></trkpt>
+<trkpt lat="23.920703" lon="121.515910"><ele>319</ele></trkpt>
+<trkpt lat="23.920346" lon="121.516198"><ele>336</ele></trkpt>
+<trkpt lat="23.919978" lon="121.516481"><ele>349</ele></trkpt>
+<trkpt lat="23.919610" lon="121.516764"><ele>362</ele></trkpt>
+<trkpt lat="23.919356" lon="121.517169"><ele>384</ele></trkpt>
+<trkpt lat="23.919103" lon="121.517576"><ele>403</ele></trkpt>
+<trkpt lat="23.919067" lon="121.518064"><ele>424</ele></trkpt>
+<trkpt lat="23.918980" lon="121.518535"><ele>446</ele></trkpt>
+<trkpt lat="23.918670" lon="121.518601"><ele>450</ele></trkpt>
+<trkpt lat="23.918438" lon="121.518868"><ele>469</ele></trkpt>
+<trkpt lat="23.918257" lon="121.519319"><ele>500</ele></trkpt>
+<trkpt lat="23.918101" lon="121.519776"><ele>529</ele></trkpt>
+<trkpt lat="23.918037" lon="121.520262"><ele>543</ele></trkpt>
+<trkpt lat="23.917838" lon="121.520703"><ele>559</ele></trkpt>
+<trkpt lat="23.917970" lon="121.520990"><ele>557</ele></trkpt>
+<trkpt lat="23.918395" lon="121.520903"><ele>559</ele></trkpt>
+<trkpt lat="23.918790" lon="121.520674"><ele>573</ele></trkpt>
+<trkpt lat="23.919089" lon="121.520656"><ele>584</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

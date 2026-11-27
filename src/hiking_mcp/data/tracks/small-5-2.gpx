@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #5 觀音山：硬漢嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440742"><text>OpenStreetMap relation 2268440742</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.135939" lon="121.426676"><ele>616</ele><name>觀音山</name></wpt>
+<wpt lat="25.131967" lon="121.420711"><name>登山口（楓櫃斗湖步道）</name></wpt>
+<trk><name>小百岳 #5 觀音山：硬漢嶺步道</name>
+<trkseg>
+<trkpt lat="25.131967" lon="121.420711"><ele>385</ele></trkpt>
+<trkpt lat="25.132341" lon="121.420671"><ele>388</ele></trkpt>
+<trkpt lat="25.132354" lon="121.421144"><ele>395</ele></trkpt>
+<trkpt lat="25.132619" lon="121.421495"><ele>412</ele></trkpt>
+<trkpt lat="25.132905" lon="121.421859"><ele>437</ele></trkpt>
+<trkpt lat="25.133279" lon="121.422024"><ele>454</ele></trkpt>
+<trkpt lat="25.133657" lon="121.422272"><ele>470</ele></trkpt>
+<trkpt lat="25.134027" lon="121.422475"><ele>488</ele></trkpt>
+<trkpt lat="25.134456" lon="121.422600"><ele>511</ele></trkpt>
+<trkpt lat="25.134740" lon="121.422897"><ele>531</ele></trkpt>
+<trkpt lat="25.135124" lon="121.423062"><ele>547</ele></trkpt>
+<trkpt lat="25.135002" lon="121.423513"><ele>556</ele></trkpt>
+<trkpt lat="25.135246" lon="121.423673"><ele>564</ele></trkpt>
+<trkpt lat="25.135563" lon="121.423962"><ele>571</ele></trkpt>
+<trkpt lat="25.135756" lon="121.424404"><ele>574</ele></trkpt>
+<trkpt lat="25.135906" lon="121.424873"><ele>578</ele></trkpt>
+<trkpt lat="25.136065" lon="121.425337"><ele>584</ele></trkpt>
+<trkpt lat="25.136062" lon="121.425828"><ele>588</ele></trkpt>
+<trkpt lat="25.136015" lon="121.426320"><ele>593</ele></trkpt>
+<trkpt lat="25.135939" lon="121.426676"><ele>593</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

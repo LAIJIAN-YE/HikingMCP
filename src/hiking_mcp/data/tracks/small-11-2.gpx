@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #11 姜子寮山：姜子寮山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2299907364"><text>OpenStreetMap relation 2299907364</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.053264" lon="121.730058"><ele>729</ele><name>姜子寮山</name></wpt>
+<wpt lat="25.063053" lon="121.722549"><name>登山口（泰安路）</name></wpt>
+<trk><name>小百岳 #11 姜子寮山：姜子寮山登山步道</name>
+<trkseg>
+<trkpt lat="25.063053" lon="121.722549"><ele>439</ele></trkpt>
+<trkpt lat="25.062928" lon="121.722991"><ele>447</ele></trkpt>
+<trkpt lat="25.062618" lon="121.723137"><ele>457</ele></trkpt>
+<trkpt lat="25.062242" lon="121.722876"><ele>461</ele></trkpt>
+<trkpt lat="25.061859" lon="121.722981"><ele>474</ele></trkpt>
+<trkpt lat="25.061598" lon="121.723386"><ele>486</ele></trkpt>
+<trkpt lat="25.061281" lon="121.723705"><ele>498</ele></trkpt>
+<trkpt lat="25.060952" lon="121.723999"><ele>508</ele></trkpt>
+<trkpt lat="25.060531" lon="121.724104"><ele>513</ele></trkpt>
+<trkpt lat="25.060156" lon="121.724240"><ele>523</ele></trkpt>
+<trkpt lat="25.059860" lon="121.724167"><ele>535</ele></trkpt>
+<trkpt lat="25.059477" lon="121.724363"><ele>546</ele></trkpt>
+<trkpt lat="25.059239" lon="121.724614"><ele>551</ele></trkpt>
+<trkpt lat="25.058846" lon="121.724710"><ele>558</ele></trkpt>
+<trkpt lat="25.058553" lon="121.725049"><ele>558</ele></trkpt>
+<trkpt lat="25.058429" lon="121.725526"><ele>560</ele></trkpt>
+<trkpt lat="25.058123" lon="121.725882"><ele>563</ele></trkpt>
+<trkpt lat="25.057805" lon="121.726233"><ele>566</ele></trkpt>
+<trkpt lat="25.057400" lon="121.726446"><ele>567</ele></trkpt>
+<trkpt lat="25.056991" lon="121.726608"><ele>577</ele></trkpt>
+<trkpt lat="25.056647" lon="121.726862"><ele>591</ele></trkpt>
+<trkpt lat="25.056248" lon="121.727042"><ele>600</ele></trkpt>
+<trkpt lat="25.055920" lon="121.727374"><ele>614</ele></trkpt>
+<trkpt lat="25.055560" lon="121.727671"><ele>625</ele></trkpt>
+<trkpt lat="25.055205" lon="121.727974"><ele>638</ele></trkpt>
+<trkpt lat="25.054884" lon="121.728321"><ele>645</ele></trkpt>
+<trkpt lat="25.054480" lon="121.728498"><ele>658</ele></trkpt>
+<trkpt lat="25.054340" lon="121.728959"><ele>675</ele></trkpt>
+<trkpt lat="25.054072" lon="121.729344"><ele>690</ele></trkpt>
+<trkpt lat="25.053823" lon="121.729732"><ele>707</ele></trkpt>
+<trkpt lat="25.053448" lon="121.729915"><ele>714</ele></trkpt>
+<trkpt lat="25.053264" lon="121.730058"><ele>711</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

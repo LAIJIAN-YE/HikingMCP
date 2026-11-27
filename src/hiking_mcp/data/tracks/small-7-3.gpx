@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #7 紅淡山：月眉路316巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2356788884"><text>OpenStreetMap relation 2356788884</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118848" lon="121.752032"><ele>210</ele><name>紅淡山</name></wpt>
+<wpt lat="25.124439" lon="121.756921"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #7 紅淡山：月眉路316巷</name>
+<trkseg>
+<trkpt lat="25.124439" lon="121.756921"><ele>24</ele></trkpt>
+<trkpt lat="25.124639" lon="121.756674"><ele>36</ele></trkpt>
+<trkpt lat="25.124192" lon="121.756648"><ele>33</ele></trkpt>
+<trkpt lat="25.123777" lon="121.756816"><ele>26</ele></trkpt>
+<trkpt lat="25.123353" lon="121.756718"><ele>24</ele></trkpt>
+<trkpt lat="25.123219" lon="121.756304"><ele>37</ele></trkpt>
+<trkpt lat="25.123295" lon="121.755814"><ele>46</ele></trkpt>
+<trkpt lat="25.123523" lon="121.755388"><ele>58</ele></trkpt>
+<trkpt lat="25.123838" lon="121.755051"><ele>66</ele></trkpt>
+<trkpt lat="25.124189" lon="121.754927"><ele>78</ele></trkpt>
+<trkpt lat="25.124093" lon="121.754500"><ele>86</ele></trkpt>
+<trkpt lat="25.123706" lon="121.754247"><ele>93</ele></trkpt>
+<trkpt lat="25.123296" lon="121.754070"><ele>103</ele></trkpt>
+<trkpt lat="25.122941" lon="121.753770"><ele>102</ele></trkpt>
+<trkpt lat="25.122556" lon="121.753512"><ele>96</ele></trkpt>
+<trkpt lat="25.122125" lon="121.753395"><ele>98</ele></trkpt>
+<trkpt lat="25.121676" lon="121.753415"><ele>115</ele></trkpt>
+<trkpt lat="25.121237" lon="121.753373"><ele>123</ele></trkpt>
+<trkpt lat="25.120886" lon="121.753086"><ele>134</ele></trkpt>
+<trkpt lat="25.120568" lon="121.752741"><ele>139</ele></trkpt>
+<trkpt lat="25.120182" lon="121.752487"><ele>142</ele></trkpt>
+<trkpt lat="25.119778" lon="121.752280"><ele>150</ele></trkpt>
+<trkpt lat="25.119357" lon="121.752111"><ele>164</ele></trkpt>
+<trkpt lat="25.118983" lon="121.751892"><ele>189</ele></trkpt>
+<trkpt lat="25.118788" lon="121.751640"><ele>196</ele></trkpt>
+<trkpt lat="25.118848" lon="121.752032"><ele>194</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

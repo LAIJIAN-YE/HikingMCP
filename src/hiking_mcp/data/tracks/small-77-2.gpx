@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #77 壽山：南好漢坡</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4936308096"><text>OpenStreetMap relation 4936308096</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.642019" lon="120.265562"><ele>356</ele><name>壽山</name></wpt>
+<wpt lat="22.637939" lon="120.279162"><name>登山口（興隆路）</name></wpt>
+<trk><name>小百岳 #77 壽山：南好漢坡</name>
+<trkseg>
+<trkpt lat="22.637939" lon="120.279162"><ele>17</ele></trkpt>
+<trkpt lat="22.638285" lon="120.278919"><ele>18</ele></trkpt>
+<trkpt lat="22.638124" lon="120.278492"><ele>38</ele></trkpt>
+<trkpt lat="22.637865" lon="120.278134"><ele>55</ele></trkpt>
+<trkpt lat="22.638244" lon="120.277884"><ele>60</ele></trkpt>
+<trkpt lat="22.638649" lon="120.277674"><ele>58</ele></trkpt>
+<trkpt lat="22.639068" lon="120.277497"><ele>55</ele></trkpt>
+<trkpt lat="22.639333" lon="120.277250"><ele>67</ele></trkpt>
+<trkpt lat="22.639296" lon="120.276767"><ele>73</ele></trkpt>
+<trkpt lat="22.639598" lon="120.276456"><ele>75</ele></trkpt>
+<trkpt lat="22.639796" lon="120.276161"><ele>80</ele></trkpt>
+<trkpt lat="22.639710" lon="120.275717"><ele>84</ele></trkpt>
+<trkpt lat="22.639539" lon="120.275305"><ele>92</ele></trkpt>
+<trkpt lat="22.639244" lon="120.274949"><ele>103</ele></trkpt>
+<trkpt lat="22.639151" lon="120.274485"><ele>104</ele></trkpt>
+<trkpt lat="22.639377" lon="120.274086"><ele>109</ele></trkpt>
+<trkpt lat="22.639162" lon="120.273691"><ele>117</ele></trkpt>
+<trkpt lat="22.639113" lon="120.273271"><ele>124</ele></trkpt>
+<trkpt lat="22.639293" lon="120.272864"><ele>132</ele></trkpt>
+<trkpt lat="22.639261" lon="120.272415"><ele>136</ele></trkpt>
+<trkpt lat="22.639339" lon="120.271962"><ele>131</ele></trkpt>
+<trkpt lat="22.639020" lon="120.271665"><ele>136</ele></trkpt>
+<trkpt lat="22.639275" lon="120.271347"><ele>136</ele></trkpt>
+<trkpt lat="22.639492" lon="120.271073"><ele>140</ele></trkpt>
+<trkpt lat="22.639817" lon="120.270753"><ele>142</ele></trkpt>
+<trkpt lat="22.640052" lon="120.270453"><ele>146</ele></trkpt>
+<trkpt lat="22.639878" lon="120.270005"><ele>154</ele></trkpt>
+<trkpt lat="22.639869" lon="120.269543"><ele>155</ele></trkpt>
+<trkpt lat="22.639879" lon="120.269060"><ele>166</ele></trkpt>
+<trkpt lat="22.639922" lon="120.268642"><ele>181</ele></trkpt>
+<trkpt lat="22.640228" lon="120.268364"><ele>195</ele></trkpt>
+<trkpt lat="22.640635" lon="120.268258"><ele>204</ele></trkpt>
+<trkpt lat="22.640937" lon="120.267961"><ele>217</ele></trkpt>
+<trkpt lat="22.640924" lon="120.267514"><ele>226</ele></trkpt>
+<trkpt lat="22.641234" lon="120.267252"><ele>234</ele></trkpt>
+<trkpt lat="22.641664" lon="120.267253"><ele>241</ele></trkpt>
+<trkpt lat="22.641863" lon="120.266858"><ele>261</ele></trkpt>
+<trkpt lat="22.642055" lon="120.266425"><ele>283</ele></trkpt>
+<trkpt lat="22.642070" lon="120.266167"><ele>293</ele></trkpt>
+<trkpt lat="22.642079" lon="120.265696"><ele>312</ele></trkpt>
+<trkpt lat="22.642019" lon="120.265562"><ele>315</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

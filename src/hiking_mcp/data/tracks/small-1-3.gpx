@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #1 大屯山：百拉卡公路人車分道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1519026317"><text>OpenStreetMap relation 1519026317</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.178741" lon="121.522191"><ele>1092</ele><name>大屯山</name></wpt>
+<wpt lat="25.179899" lon="121.537331"><name>登山口（百拉卡公路）</name></wpt>
+<trk><name>小百岳 #1 大屯山：百拉卡公路人車分道</name>
+<trkseg>
+<trkpt lat="25.179899" lon="121.537331"><ele>804</ele></trkpt>
+<trkpt lat="25.179746" lon="121.537183"><ele>796</ele></trkpt>
+<trkpt lat="25.179997" lon="121.536775"><ele>803</ele></trkpt>
+<trkpt lat="25.180252" lon="121.536376"><ele>810</ele></trkpt>
+<trkpt lat="25.180520" lon="121.535978"><ele>806</ele></trkpt>
+<trkpt lat="25.180844" lon="121.535640"><ele>806</ele></trkpt>
+<trkpt lat="25.181167" lon="121.535316"><ele>810</ele></trkpt>
+<trkpt lat="25.181389" lon="121.534888"><ele>813</ele></trkpt>
+<trkpt lat="25.181540" lon="121.534423"><ele>814</ele></trkpt>
+<trkpt lat="25.181664" lon="121.533955"><ele>818</ele></trkpt>
+<trkpt lat="25.181652" lon="121.533464"><ele>819</ele></trkpt>
+<trkpt lat="25.181648" lon="121.532977"><ele>814</ele></trkpt>
+<trkpt lat="25.181679" lon="121.532537"><ele>824</ele></trkpt>
+<trkpt lat="25.181607" lon="121.532053"><ele>818</ele></trkpt>
+<trkpt lat="25.181799" lon="121.531642"><ele>824</ele></trkpt>
+<trkpt lat="25.181999" lon="121.531219"><ele>830</ele></trkpt>
+<trkpt lat="25.182069" lon="121.530731"><ele>829</ele></trkpt>
+<trkpt lat="25.182234" lon="121.530329"><ele>831</ele></trkpt>
+<trkpt lat="25.182604" lon="121.530068"><ele>836</ele></trkpt>
+<trkpt lat="25.182957" lon="121.529761"><ele>835</ele></trkpt>
+<trkpt lat="25.183160" lon="121.529329"><ele>835</ele></trkpt>
+<trkpt lat="25.183001" lon="121.528971"><ele>834</ele></trkpt>
+<trkpt lat="25.183105" lon="121.528489"><ele>846</ele></trkpt>
+<trkpt lat="25.182988" lon="121.528014"><ele>869</ele></trkpt>
+<trkpt lat="25.183006" lon="121.527520"><ele>882</ele></trkpt>
+<trkpt lat="25.183049" lon="121.527030"><ele>892</ele></trkpt>
+<trkpt lat="25.183028" lon="121.526536"><ele>903</ele></trkpt>
+<trkpt lat="25.182930" lon="121.526052"><ele>913</ele></trkpt>
+<trkpt lat="25.182665" lon="121.525660"><ele>923</ele></trkpt>
+<trkpt lat="25.182337" lon="121.525321"><ele>937</ele></trkpt>
+<trkpt lat="25.182001" lon="121.524990"><ele>957</ele></trkpt>
+<trkpt lat="25.181684" lon="121.524638"><ele>980</ele></trkpt>
+<trkpt lat="25.181332" lon="121.524330"><ele>998</ele></trkpt>
+<trkpt lat="25.180986" lon="121.524013"><ele>1010</ele></trkpt>
+<trkpt lat="25.180687" lon="121.523642"><ele>1023</ele></trkpt>
+<trkpt lat="25.180414" lon="121.523280"><ele>1047</ele></trkpt>
+<trkpt lat="25.180062" lon="121.522971"><ele>1057</ele></trkpt>
+<trkpt lat="25.179797" lon="121.522571"><ele>1070</ele></trkpt>
+<trkpt lat="25.179493" lon="121.522207"><ele>1078</ele></trkpt>
+<trkpt lat="25.179079" lon="121.522158"><ele>1085</ele></trkpt>
+<trkpt lat="25.178695" lon="121.522105"><ele>1086</ele></trkpt>
+<trkpt lat="25.178741" lon="121.522191"><ele>1086</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #23 溪洲山：由頭寮路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482550086"><text>OpenStreetMap relation 2482550086</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.824451" lon="121.277190"><ele>577</ele><name>溪洲山</name></wpt>
+<wpt lat="24.830345" lon="121.284430"><name>登山口（頭寮路）</name></wpt>
+<trk><name>小百岳 #23 溪洲山：由頭寮路</name>
+<trkseg>
+<trkpt lat="24.830345" lon="121.284430"><ele>304</ele></trkpt>
+<trkpt lat="24.829913" lon="121.284536"><ele>318</ele></trkpt>
+<trkpt lat="24.829531" lon="121.284730"><ele>338</ele></trkpt>
+<trkpt lat="24.829495" lon="121.284264"><ele>336</ele></trkpt>
+<trkpt lat="24.829807" lon="121.283938"><ele>320</ele></trkpt>
+<trkpt lat="24.829763" lon="121.283618"><ele>326</ele></trkpt>
+<trkpt lat="24.829331" lon="121.283738"><ele>344</ele></trkpt>
+<trkpt lat="24.828884" lon="121.283690"><ele>365</ele></trkpt>
+<trkpt lat="24.828620" lon="121.283385"><ele>374</ele></trkpt>
+<trkpt lat="24.828676" lon="121.282984"><ele>374</ele></trkpt>
+<trkpt lat="24.828688" lon="121.282650"><ele>379</ele></trkpt>
+<trkpt lat="24.828559" lon="121.282216"><ele>390</ele></trkpt>
+<trkpt lat="24.828187" lon="121.282036"><ele>427</ele></trkpt>
+<trkpt lat="24.827827" lon="121.282009"><ele>468</ele></trkpt>
+<trkpt lat="24.827670" lon="121.281545"><ele>468</ele></trkpt>
+<trkpt lat="24.827326" lon="121.281321"><ele>491</ele></trkpt>
+<trkpt lat="24.826886" lon="121.281291"><ele>496</ele></trkpt>
+<trkpt lat="24.826453" lon="121.281208"><ele>513</ele></trkpt>
+<trkpt lat="24.826152" lon="121.281194"><ele>528</ele></trkpt>
+<trkpt lat="24.825776" lon="121.281002"><ele>540</ele></trkpt>
+<trkpt lat="24.825603" lon="121.280559"><ele>546</ele></trkpt>
+<trkpt lat="24.825393" lon="121.280122"><ele>542</ele></trkpt>
+<trkpt lat="24.825204" lon="121.279677"><ele>543</ele></trkpt>
+<trkpt lat="24.824874" lon="121.279343"><ele>544</ele></trkpt>
+<trkpt lat="24.824626" lon="121.278933"><ele>549</ele></trkpt>
+<trkpt lat="24.824533" lon="121.278506"><ele>547</ele></trkpt>
+<trkpt lat="24.824621" lon="121.278024"><ele>551</ele></trkpt>
+<trkpt lat="24.824563" lon="121.277538"><ele>568</ele></trkpt>
+<trkpt lat="24.824451" lon="121.277190"><ele>573</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

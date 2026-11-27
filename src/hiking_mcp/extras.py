@@ -11,7 +11,7 @@ import json
 from functools import lru_cache
 from importlib.resources import files
 
-from .effort import HIGH_ALTITUDE_M, effort, nav_url, scale
+from .effort import HIGH_ALTITUDE_M, effort, nav_url, scale, times
 
 GMAPS = "https://www.google.com/maps/search/?api=1&query="
 
@@ -41,13 +41,23 @@ def small100() -> dict:
         t = tracks["peaks"].get(str(p["no"]), {})
         p["coords"] = {"lat": t["lat"], "lon": t["lon"]} if "lat" in t else None
         p["map_url"] = f"{GMAPS}{t['lat']},{t['lon']}" if "lat" in t else None
-        p["track"] = {k: t[k] for k in ("file", "distance_km", "ascent_m", "descent_m", "max_ele_m", "start_ele_m",
-                                         "trailhead", "road_to_summit") if k in t} if t.get("file") else None
-        if p["track"]:
-            th = p["track"]["trailhead"]
-            p["track"]["trailhead_map_url"] = f"{GMAPS}{th['lat']},{th['lon']}"
-            p["track"]["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
-            p["track"].update(effort(p["track"]["distance_km"], p["track"]["ascent_m"]) or {})
+        routes = t.get("routes") or ([t] if t.get("file") else [])
+        p["tracks"] = []
+        for r in routes:
+            x = {k: r[k] for k in ("file", "label", "trail_name", "road_name", "distance_km", "ascent_m", "descent_m",
+                                   "max_ele_m", "start_ele_m", "trailhead", "road_to_summit") if k in r}
+            th = x["trailhead"]
+            x["trailhead_map_url"] = f"{GMAPS}{th['lat']},{th['lon']}"
+            x["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
+            x.update(effort(x["distance_km"], x["ascent_m"]) or {})
+            x.update(times(x["distance_km"], x["ascent_m"], x["descent_m"], out_and_back=True))  # 小百岳多半原路來回
+            p["tracks"].append(x)
+        seen: dict[str, int] = {}
+        for i, x in enumerate(p["tracks"], 1):   # 同名路線（例如都從同一條路進去）加上編號區分
+            lab = x.get("label") or f"路線 {i}"
+            seen[lab] = seen.get(lab, 0) + 1
+            x["label"] = lab if seen[lab] == 1 else f"{lab}（{seen[lab]}）"
+        p["track"] = p["tracks"][0] if p["tracks"] else None
     data["tracks_source"] = tracks.get("source", "")
     data["tracks_note"] = tracks.get("note", "")
     return data
@@ -67,6 +77,7 @@ def forest_trails() -> dict:
         t["est_ascent_m"] = round(max(0.0, top - min(eles))) if top is not None and eles else None
         t["high_altitude"] = (top or 0) >= HIGH_ALTITUDE_M
         t.update(effort(t["length_km"], t["est_ascent_m"]) or {"effort_km": None, "effort_level": None})
+        t.update(times(t["length_km"], t["est_ascent_m"], 0))
     data["levels"] = TRAIL_LEVELS
     data["effort_scale"] = scale()
     return data

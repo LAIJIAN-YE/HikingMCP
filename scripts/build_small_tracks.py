@@ -2,8 +2,8 @@
 
 小百岳多半沒有 OSM「登山路線關係」，所以改用路網計算：
 1. 山頂座標：OSM 的 natural=peak，名稱（或別名）相符，標高最接近者。
-2. 路線：抓山頂 2.5 公里內的 OSM 道路與步道，從山頂沿可步行的路段找「最近可開車抵達的道路」的最短路徑，
-   當作登山口 → 山頂的單程路線（不一定是最熱門的那條）。
+2. 路線：抓山頂 2 公里內的 OSM 道路與步道，從山頂沿可步行的路段找「可開車抵達的道路」，
+   取最短的一條，再挑登山口不同、路線差異夠大的其他條（最多 3 條），各自產生 GPX。
 3. 海拔：SRTM 30 m（OpenTopoData）；爬升計算與百岳相同（50 m 取樣、3 點平滑、5 m 門檻）。
 
 資料：© OpenStreetMap contributors（ODbL）；SRTM 30 m（OpenTopoData）。
@@ -111,10 +111,16 @@ def fetch_ways(points: list[tuple[float, float]]) -> list[dict]:
     return overpass_strict(f"[out:json][timeout:120];({parts});out geom;")["elements"]
 
 
-def shortest_to_road(lat: float, lon: float, ways: list[dict]) -> tuple[list[tuple[float, float]], str] | None:
+MAX_ROUTES = 3
+MIN_TRAILHEAD_GAP_M = 400      # 不同登山口至少相距多遠
+MAX_SHARED = 0.6               # 跟已選路線重疊超過這個比例就不算另一條
+MAX_ROUTE_M = 12000
+
+
+def build_graph(ways: list[dict]):
     pos: dict[int, tuple[float, float]] = {}
-    adj: dict[int, list[tuple[int, float]]] = {}
-    car_nodes: set[int] = set()
+    adj: dict[int, list[tuple[int, float, str]]] = {}
+    car_nodes: dict[int, str] = {}
     for w in ways:
         tags = w.get("tags", {})
         hw = tags.get("highway", "")
@@ -124,96 +130,113 @@ def shortest_to_road(lat: float, lon: float, ways: list[dict]) -> tuple[list[tup
         for nid, g in zip(ids, geo):
             if g:
                 pos[nid] = (g["lat"], g["lon"])
-        is_car = hw in CAR and tags.get("access") not in NO_CAR and tags.get("motor_vehicle") not in NO_CAR \
-            and tags.get("motorcar") not in NO_CAR
+        name = tags.get("name", "")
+        label = name if hw not in CAR else ""   # 步道名稱（車道名稱另外記在登山口）
         for a, b in zip(ids, ids[1:]):
             if a in pos and b in pos:
                 d = bt.hav(pos[a], pos[b])
-                adj.setdefault(a, []).append((b, d))
-                adj.setdefault(b, []).append((a, d))
+                adj.setdefault(a, []).append((b, d, label))
+                adj.setdefault(b, []).append((a, d, label))
+        is_car = hw in CAR and tags.get("access") not in NO_CAR and tags.get("motor_vehicle") not in NO_CAR \
+            and tags.get("motorcar") not in NO_CAR
         if is_car:
-            car_nodes.update(n for n in ids if n in pos)
+            for n in ids:
+                if n in pos:
+                    car_nodes[n] = car_nodes.get(n) or name
+    return pos, adj, car_nodes
+
+
+def routes_to_roads(lat: float, lon: float, ways: list[dict], k: int = MAX_ROUTES) -> list[dict]:
+    """從山頂往外找多個「可開車抵達的道路」：最短的一條，再挑登山口不同、路線差異夠大的其他條。"""
+    pos, adj, car_nodes = build_graph(ways)
     if not adj:
-        return None
+        return []
     start = min(adj, key=lambda n: bt.hav(pos[n], (lat, lon)))
     if bt.hav(pos[start], (lat, lon)) > SNAP_M:
-        return None
-    dist, prev = {start: 0.0}, {}
+        return []
+    dist, prev, plabel = {start: 0.0}, {}, {}
     heap = [(0.0, start)]
-    goal = None
+    reached: list[int] = []
     while heap:
         d, n = heapq.heappop(heap)
-        if d > dist.get(n, 1e18):
+        if d > dist.get(n, 1e18) or d > MAX_ROUTE_M:
             continue
         if n in car_nodes:
-            goal = n
-            break
-        for m, w in adj.get(n, []):
+            reached.append(n)       # 到了車道就不再往外（車道上的路不算登山路線）
+            if n == start:
+                break
+            continue
+        for m, w, lab in adj.get(n, []):
             nd = d + w
             if nd < dist.get(m, 1e18):
-                dist[m], prev[m] = nd, n
+                dist[m], prev[m], plabel[m] = nd, n, lab
                 heapq.heappush(heap, (nd, m))
-    if goal is None:
-        return None
-    path = [goal]
-    while path[-1] != start:
-        path.append(prev[path[-1]])
-    pts = [pos[n] for n in path]           # 登山口 → 山頂
-    pts.append((lat, lon))
-    return pts, "road" if goal != start else "summit-road"
-
-
-def fill_missing() -> None:
-    """補跑：只處理有山頂座標、但上次沒算出軌跡的山（一次一座、半徑縮小，避開 Overpass 逾時）。"""
-    global RADIUS_M
-    RADIUS_M = 1500
-    small = {p["no"]: p for p in json.loads((DATA / "small100.json").read_text(encoding="utf-8"))["peaks"]}
-    meta = json.loads((DATA / "small_tracks.json").read_text(encoding="utf-8"))
-    todo = [int(k) for k, v in meta["peaks"].items() if "lat" in v and not v.get("file")]
-    print(f"補跑 {len(todo)} 座：{todo}")
-    for no in todo:
-        e = meta["peaks"][str(no)]
-        try:
-            ways = fetch_ways([(e["lat"], e["lon"])])
-        except RuntimeError as err:
-            print(f"  #{no}: {err}")
+    if not reached:
+        return []
+    best = dist[reached[0]]
+    chosen: list[dict] = []
+    for goal in reached:  # 已依距離由近到遠
+        if dist[goal] > max(3 * best, best + 3000):
+            break
+        path = [goal]
+        while path[-1] != start:
+            path.append(prev[path[-1]])
+        edges = set(zip(path, path[1:]))
+        if any(bt.hav(pos[goal], c["pos"]) < MIN_TRAILHEAD_GAP_M for c in chosen):
             continue
-        meta["peaks"][str(no)] = build_one(small[no], {"lat": e["lat"], "lon": e["lon"], "osm": e["osm"]}, ways)
-        time.sleep(2)
-    (DATA / "small_tracks.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"完成：軌跡 {sum(1 for v in meta['peaks'].values() if v.get('file'))}/100")
+        if chosen:
+            seg_len = {e: bt.hav(pos[e[0]], pos[e[1]]) for e in edges}
+            total = sum(seg_len.values()) or 1
+            if any(sum(v for e, v in seg_len.items() if e in c["edges"]) / total > MAX_SHARED for c in chosen):
+                continue
+        # 路線名稱：沿途最常出現的步道名，沒有就用登山口的道路名
+        names: dict[str, float] = {}
+        for n in path[:-1]:
+            if plabel.get(n):
+                names[plabel[n]] = names.get(plabel[n], 0) + 1
+        trail = max(names, key=names.get) if names else ""
+        pts = [pos[n] for n in path] + [(lat, lon)]      # 登山口 → 山頂
+        chosen.append({"pos": pos[goal], "edges": edges, "pts": pts, "trail": trail, "road": car_nodes.get(goal, ""),
+                       "kind": "summit-road" if goal == start else "road"})
+        if len(chosen) >= k:
+            break
+    return chosen
 
 
 def build_one(p: dict, c: dict, ways: list[dict]) -> dict:
     entry = {"name": p["name"], "lat": c["lat"], "lon": c["lon"], "osm": c["osm"]}
-    res = shortest_to_road(c["lat"], c["lon"], ways)
-    if not res:
+    found = routes_to_roads(c["lat"], c["lon"], ways)
+    if not found:
         print(f"  #{p['no']} {p['name']}: 找不到路網")
         return entry
-    pts, kind = res
-    rs = bt.resample(pts, bt.SAMPLE_M) if len(pts) > 1 else pts
-    elev = bt.elevations(rs)
-    up, down = bt.climb(elev)
-    dist = sum(bt.hav(a, b) for a, b in zip(pts, pts[1:]))
-    vals = [z for z in elev if z is not None]
-    fname = f"small-{p['no']}.gpx"
-    bt.write_gpx(TRACKS / fname, f"小百岳 #{p['no']} {p['name']}（最近車道 → 山頂）",
-                 [[(la, lo, z) for (la, lo), z in zip(rs, elev)]],
-                 [{"name": p["name"], "lat": c["lat"], "lon": c["lon"], "ele": p["height_m"]},
-                  {"name": "登山口（最近車道）", "lat": pts[0][0], "lon": pts[0][1]}], c["osm"])
-    entry.update({
-        "file": fname, "distance_km": round(dist / 1000, 2), "ascent_m": round(up), "descent_m": round(down),
-        "max_ele_m": round(max(vals)) if vals else None, "start_ele_m": round(vals[0]) if vals else None,
-        "trailhead": {"lat": round(pts[0][0], 6), "lon": round(pts[0][1], 6)},
-        "road_to_summit": kind == "summit-road" or dist < 150,
-    })
-    print(f"  #{p['no']} {p['name']}: {dist / 1000:.2f} km，上升 {up:.0f} m，下降 {down:.0f} m")
+    routes = []
+    for i, r in enumerate(found, 1):
+        pts = r["pts"]
+        rs = bt.resample(pts, bt.SAMPLE_M) if len(pts) > 1 else pts
+        elev = bt.elevations(rs)
+        up, down = bt.climb(elev)
+        dist = sum(bt.hav(a, b) for a, b in zip(pts, pts[1:]))
+        vals = [z for z in elev if z is not None]
+        fname = f"small-{p['no']}.gpx" if i == 1 else f"small-{p['no']}-{i}.gpx"
+        label = r["trail"] or (f"由{r['road']}" if r["road"] else f"路線 {i}")
+        bt.write_gpx(TRACKS / fname, f"小百岳 #{p['no']} {p['name']}：{label}",
+                     [[(la, lo, z) for (la, lo), z in zip(rs, elev)]],
+                     [{"name": p["name"], "lat": c["lat"], "lon": c["lon"], "ele": p["height_m"]},
+                      {"name": f"登山口（{r['road'] or '車道'}）", "lat": pts[0][0], "lon": pts[0][1]}], c["osm"])
+        routes.append({
+            "file": fname, "label": label, "trail_name": r["trail"], "road_name": r["road"],
+            "distance_km": round(dist / 1000, 2), "ascent_m": round(up), "descent_m": round(down),
+            "max_ele_m": round(max(vals)) if vals else None, "start_ele_m": round(vals[0]) if vals else None,
+            "trailhead": {"lat": round(pts[0][0], 6), "lon": round(pts[0][1], 6)},
+            "road_to_summit": r["kind"] == "summit-road" or dist < 150,
+        })
+    entry.update({k: v for k, v in routes[0].items()})   # 第一條（最短）也放在最外層，相容舊格式
+    entry["routes"] = routes
+    print(f"  #{p['no']} {p['name']}: " + "；".join(f"{x['label']} {x['distance_km']} km ↑{x['ascent_m']} m" for x in routes))
     return entry
 
 
 def main() -> None:
-    if "--fill" in sys.argv:
-        return fill_missing()
     small = json.loads((DATA / "small100.json").read_text(encoding="utf-8"))["peaks"]
     print("1/3 山頂座標（OSM）")
     cache = Path(__file__).resolve().parent / ".small_peaks_cache.json"
@@ -225,12 +248,13 @@ def main() -> None:
     missing = [p["name"] for p in small if p["no"] not in peaks]
     print(f"  有座標 {len(peaks)}/100；缺：{missing}")
 
-    print("2/3 從最近車道到山頂的最短步行路線")
+    print("2/3 路網（有本機快取就不再下載）與登頂路線")
     TRACKS.mkdir(parents=True, exist_ok=True)
+    for old in TRACKS.glob("small-*.gpx"):
+        old.unlink()
     out: dict[str, dict] = {}
     by_no = {p["no"]: p for p in small}
     order = sorted(peaks)
-    ways_by_no: dict[int, list[dict]] = {}
     for i in range(0, len(order), BATCH):
         group = order[i:i + BATCH]
         try:
@@ -238,49 +262,21 @@ def main() -> None:
         except RuntimeError as e:
             print(f"  批次 {group}: {e}")
             ways = []
-        for n in group:
-            ways_by_no[n] = ways
-        print(f"  已下載路網 {min(i + BATCH, len(order))}/{len(order)}（{len(ways)} 條路）")
-        time.sleep(2)  # 對 Overpass 客氣一點
-    for no in order:
-        p, c = by_no[no], peaks[no]
-        res = shortest_to_road(c["lat"], c["lon"], ways_by_no[no])
-        entry = {"name": p["name"], "lat": c["lat"], "lon": c["lon"], "osm": c["osm"]}
-        if not res:
-            print(f"  #{no} {p['name']}: 找不到路網")
-            out[str(no)] = entry
-            continue
-        pts, kind = res
-        rs = bt.resample(pts, bt.SAMPLE_M) if len(pts) > 1 else pts
-        elev = bt.elevations(rs)
-        up, down = bt.climb(elev)
-        dist = sum(bt.hav(a, b) for a, b in zip(pts, pts[1:]))
-        vals = [z for z in elev if z is not None]
-        fname = f"small-{no}.gpx"
-        bt.write_gpx(TRACKS / fname, f"小百岳 #{no} {p['name']}（最近車道 → 山頂）",
-                     [[(la, lo, z) for (la, lo), z in zip(rs, elev)]],
-                     [{"name": p["name"], "lat": c["lat"], "lon": c["lon"], "ele": p["height_m"]},
-                      {"name": "登山口（最近車道）", "lat": pts[0][0], "lon": pts[0][1]}], c["osm"])
-        entry.update({
-            "file": fname, "distance_km": round(dist / 1000, 2), "ascent_m": round(up), "descent_m": round(down),
-            "max_ele_m": round(max(vals)) if vals else None, "start_ele_m": round(vals[0]) if vals else None,
-            "trailhead": {"lat": round(pts[0][0], 6), "lon": round(pts[0][1], 6)},
-            "road_to_summit": kind == "summit-road" or dist < 150,
-        })
-        out[str(no)] = entry
-        print(f"  #{no} {p['name']}: {dist / 1000:.2f} km，上升 {up:.0f} m，下降 {down:.0f} m")
+        for no in group:
+            out[str(no)] = build_one(by_no[no], peaks[no], ways)
 
     print("3/3 存檔")
     meta = {
         "source": "山頂與路網：© OpenStreetMap contributors（ODbL）；海拔：SRTM 30 m（OpenTopoData）",
-        "note": "路線是由 OSM 路網自動算出「最近可開車抵達的道路 → 山頂」的最短步行路徑（單程），不一定是最熱門或最好走的登山口；"
-                "海拔為 30 m 網格估算，矮山與陡坡誤差較大。請搭配正式地圖與現場指標。",
+        "note": "路線由 OSM 路網自動算出：從不同的「可開車抵達的道路」走到山頂的最短步行路徑（單程，最多 3 條），"
+                "不一定涵蓋所有登山口，也不一定是最熱門的一條；海拔為 30 m 網格估算，矮山與陡坡誤差較大。請搭配正式地圖與現場指標。",
         "built_at": time.strftime("%Y-%m-%d"),
         "peaks": out,
     }
     (DATA / "small_tracks.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     n = sum(1 for v in out.values() if v.get("file"))
-    print(f"完成：座標 {len(out)}/100，軌跡 {n}/100")
+    m = sum(len(v.get("routes", [])) for v in out.values())
+    print(f"完成：座標 {len(out)}/100，有軌跡 {n}/100，共 {m} 條路線")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #17 二格山：由二格路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440736"><text>OpenStreetMap relation 2268440736</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.967225" lon="121.619640"><ele>678</ele><name>二格山</name></wpt>
+<wpt lat="24.966014" lon="121.625052"><name>登山口（二格路）</name></wpt>
+<trk><name>小百岳 #17 二格山：由二格路</name>
+<trkseg>
+<trkpt lat="24.966014" lon="121.625052"><ele>523</ele></trkpt>
+<trkpt lat="24.966369" lon="121.624780"><ele>538</ele></trkpt>
+<trkpt lat="24.966495" lon="121.624310"><ele>556</ele></trkpt>
+<trkpt lat="24.966751" lon="121.623903"><ele>565</ele></trkpt>
+<trkpt lat="24.966847" lon="121.623433"><ele>572</ele></trkpt>
+<trkpt lat="24.966962" lon="121.622969"><ele>584</ele></trkpt>
+<trkpt lat="24.967123" lon="121.622508"><ele>600</ele></trkpt>
+<trkpt lat="24.967202" lon="121.622028"><ele>618</ele></trkpt>
+<trkpt lat="24.967141" lon="121.621562"><ele>630</ele></trkpt>
+<trkpt lat="24.967307" lon="121.621125"><ele>642</ele></trkpt>
+<trkpt lat="24.967296" lon="121.620640"><ele>652</ele></trkpt>
+<trkpt lat="24.967188" lon="121.620165"><ele>659</ele></trkpt>
+<trkpt lat="24.967166" lon="121.619696"><ele>659</ele></trkpt>
+<trkpt lat="24.967225" lon="121.619640"><ele>659</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

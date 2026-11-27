@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #9 劍潭山：圓山水神社步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440738"><text>OpenStreetMap relation 2268440738</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.084269" lon="121.529306"><ele>153</ele><name>劍潭山</name></wpt>
+<wpt lat="25.084010" lon="121.525585"><name>登山口（中山北路五段）</name></wpt>
+<trk><name>小百岳 #9 劍潭山：圓山水神社步道</name>
+<trkseg>
+<trkpt lat="25.084010" lon="121.525585"><ele>11</ele></trkpt>
+<trkpt lat="25.084109" lon="121.526067"><ele>21</ele></trkpt>
+<trkpt lat="25.083829" lon="121.526371"><ele>24</ele></trkpt>
+<trkpt lat="25.083704" lon="121.526796"><ele>35</ele></trkpt>
+<trkpt lat="25.084011" lon="121.527026"><ele>50</ele></trkpt>
+<trkpt lat="25.084325" lon="121.527175"><ele>57</ele></trkpt>
+<trkpt lat="25.084414" lon="121.527427"><ele>63</ele></trkpt>
+<trkpt lat="25.084373" lon="121.527864"><ele>91</ele></trkpt>
+<trkpt lat="25.084423" lon="121.528161"><ele>109</ele></trkpt>
+<trkpt lat="25.084647" lon="121.528478"><ele>121</ele></trkpt>
+<trkpt lat="25.084610" lon="121.528682"><ele>132</ele></trkpt>
+<trkpt lat="25.084191" lon="121.528601"><ele>141</ele></trkpt>
+<trkpt lat="25.084395" lon="121.528912"><ele>148</ele></trkpt>
+<trkpt lat="25.084269" lon="121.529306"><ele>148</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

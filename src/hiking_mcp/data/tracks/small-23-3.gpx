@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #23 溪洲山：環湖路一段585巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482550086"><text>OpenStreetMap relation 2482550086</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.824451" lon="121.277190"><ele>577</ele><name>溪洲山</name></wpt>
+<wpt lat="24.819558" lon="121.268194"><name>登山口（車道）</name></wpt>
+<trk><name>小百岳 #23 溪洲山：環湖路一段585巷</name>
+<trkseg>
+<trkpt lat="24.819558" lon="121.268194"><ele>422</ele></trkpt>
+<trkpt lat="24.819963" lon="121.268064"><ele>420</ele></trkpt>
+<trkpt lat="24.820137" lon="121.267608"><ele>430</ele></trkpt>
+<trkpt lat="24.820412" lon="121.267376"><ele>435</ele></trkpt>
+<trkpt lat="24.820437" lon="121.267864"><ele>426</ele></trkpt>
+<trkpt lat="24.820409" lon="121.268358"><ele>413</ele></trkpt>
+<trkpt lat="24.820208" lon="121.268796"><ele>406</ele></trkpt>
+<trkpt lat="24.819978" lon="121.269221"><ele>406</ele></trkpt>
+<trkpt lat="24.819883" lon="121.269576"><ele>406</ele></trkpt>
+<trkpt lat="24.820054" lon="121.269781"><ele>411</ele></trkpt>
+<trkpt lat="24.820030" lon="121.270184"><ele>423</ele></trkpt>
+<trkpt lat="24.820084" lon="121.270646"><ele>437</ele></trkpt>
+<trkpt lat="24.820457" lon="121.270771"><ele>457</ele></trkpt>
+<trkpt lat="24.820787" lon="121.271001"><ele>473</ele></trkpt>
+<trkpt lat="24.820864" lon="121.271412"><ele>488</ele></trkpt>
+<trkpt lat="24.821090" lon="121.271827"><ele>501</ele></trkpt>
+<trkpt lat="24.821471" lon="121.272069"><ele>513</ele></trkpt>
+<trkpt lat="24.821704" lon="121.272399"><ele>521</ele></trkpt>
+<trkpt lat="24.821814" lon="121.272877"><ele>519</ele></trkpt>
+<trkpt lat="24.822027" lon="121.273313"><ele>526</ele></trkpt>
+<trkpt lat="24.822299" lon="121.273700"><ele>531</ele></trkpt>
+<trkpt lat="24.822412" lon="121.274180"><ele>533</ele></trkpt>
+<trkpt lat="24.822710" lon="121.274547"><ele>538</ele></trkpt>
+<trkpt lat="24.822989" lon="121.274932"><ele>548</ele></trkpt>
+<trkpt lat="24.823242" lon="121.275337"><ele>558</ele></trkpt>
+<trkpt lat="24.823574" lon="121.275670"><ele>560</ele></trkpt>
+<trkpt lat="24.823865" lon="121.276043"><ele>565</ele></trkpt>
+<trkpt lat="24.824098" lon="121.276466"><ele>569</ele></trkpt>
+<trkpt lat="24.824314" lon="121.276894"><ele>569</ele></trkpt>
+<trkpt lat="24.824451" lon="121.277190"><ele>573</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

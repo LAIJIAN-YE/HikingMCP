@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #45 大橫屏山：赤崁頭乾溝上大橫屏山北稜</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482625497"><text>OpenStreetMap relation 2482625497</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.074954" lon="120.828953"><ele>1206</ele><name>大橫屏山</name></wpt>
+<wpt lat="24.081556" lon="120.818788"><name>登山口（長龍路四段）</name></wpt>
+<trk><name>小百岳 #45 大橫屏山：赤崁頭乾溝上大橫屏山北稜</name>
+<trkseg>
+<trkpt lat="24.081556" lon="120.818788"><ele>702</ele></trkpt>
+<trkpt lat="24.081127" lon="120.818925"><ele>707</ele></trkpt>
+<trkpt lat="24.080754" lon="120.819198"><ele>713</ele></trkpt>
+<trkpt lat="24.080490" lon="120.819572"><ele>725</ele></trkpt>
+<trkpt lat="24.080363" lon="120.820042"><ele>735</ele></trkpt>
+<trkpt lat="24.080337" lon="120.820523"><ele>737</ele></trkpt>
+<trkpt lat="24.080590" lon="120.820673"><ele>752</ele></trkpt>
+<trkpt lat="24.080741" lon="120.820713"><ele>759</ele></trkpt>
+<trkpt lat="24.081098" lon="120.820892"><ele>771</ele></trkpt>
+<trkpt lat="24.081540" lon="120.820930"><ele>780</ele></trkpt>
+<trkpt lat="24.081776" lon="120.820716"><ele>781</ele></trkpt>
+<trkpt lat="24.081933" lon="120.821162"><ele>791</ele></trkpt>
+<trkpt lat="24.081621" lon="120.821465"><ele>792</ele></trkpt>
+<trkpt lat="24.081696" lon="120.821885"><ele>802</ele></trkpt>
+<trkpt lat="24.082091" lon="120.821779"><ele>811</ele></trkpt>
+<trkpt lat="24.082512" lon="120.821791"><ele>816</ele></trkpt>
+<trkpt lat="24.082738" lon="120.822170"><ele>834</ele></trkpt>
+<trkpt lat="24.083027" lon="120.822541"><ele>841</ele></trkpt>
+<trkpt lat="24.083424" lon="120.822734"><ele>833</ele></trkpt>
+<trkpt lat="24.083851" lon="120.822865"><ele>831</ele></trkpt>
+<trkpt lat="24.083806" lon="120.823033"><ele>838</ele></trkpt>
+<trkpt lat="24.083390" lon="120.823137"><ele>849</ele></trkpt>
+<trkpt lat="24.083114" lon="120.823328"><ele>859</ele></trkpt>
+<trkpt lat="24.083412" lon="120.823675"><ele>864</ele></trkpt>
+<trkpt lat="24.083405" lon="120.823934"><ele>873</ele></trkpt>
+<trkpt lat="24.082972" lon="120.823920"><ele>883</ele></trkpt>
+<trkpt lat="24.082576" lon="120.823831"><ele>880</ele></trkpt>
+<trkpt lat="24.082192" lon="120.823979"><ele>886</ele></trkpt>
+<trkpt lat="24.082119" lon="120.824370"><ele>902</ele></trkpt>
+<trkpt lat="24.081997" lon="120.824760"><ele>916</ele></trkpt>
+<trkpt lat="24.081660" lon="120.825002"><ele>919</ele></trkpt>
+<trkpt lat="24.081713" lon="120.825435"><ele>943</ele></trkpt>
+<trkpt lat="24.081613" lon="120.825877"><ele>961</ele></trkpt>
+<trkpt lat="24.081633" lon="120.826273"><ele>979</ele></trkpt>
+<trkpt lat="24.081632" lon="120.826692"><ele>1003</ele></trkpt>
+<trkpt lat="24.081664" lon="120.827180"><ele>1032</ele></trkpt>
+<trkpt lat="24.081725" lon="120.827640"><ele>1069</ele></trkpt>
+<trkpt lat="24.081716" lon="120.828069"><ele>1104</ele></trkpt>
+<trkpt lat="24.081431" lon="120.828325"><ele>1113</ele></trkpt>
+<trkpt lat="24.081062" lon="120.828380"><ele>1113</ele></trkpt>
+<trkpt lat="24.080641" lon="120.828535"><ele>1105</ele></trkpt>
+<trkpt lat="24.080194" lon="120.828510"><ele>1099</ele></trkpt>
+<trkpt lat="24.079766" lon="120.828604"><ele>1102</ele></trkpt>
+<trkpt lat="24.079366" lon="120.828438"><ele>1089</ele></trkpt>
+<trkpt lat="24.078923" lon="120.828485"><ele>1079</ele></trkpt>
+<trkpt lat="24.078491" lon="120.828406"><ele>1068</ele></trkpt>
+<trkpt lat="24.078061" lon="120.828325"><ele>1077</ele></trkpt>
+<trkpt lat="24.077664" lon="120.828336"><ele>1080</ele></trkpt>
+<trkpt lat="24.077242" lon="120.828392"><ele>1096</ele></trkpt>
+<trkpt lat="24.076796" lon="120.828420"><ele>1120</ele></trkpt>
+<trkpt lat="24.076366" lon="120.828356"><ele>1144</ele></trkpt>
+<trkpt lat="24.075942" lon="120.828481"><ele>1159</ele></trkpt>
+<trkpt lat="24.075568" lon="120.828742"><ele>1172</ele></trkpt>
+<trkpt lat="24.075161" lon="120.828941"><ele>1189</ele></trkpt>
+<trkpt lat="24.074954" lon="120.828953"><ele>1184</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
