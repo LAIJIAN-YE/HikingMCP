@@ -988,7 +988,8 @@ live = pytest.mark.skipif(os.environ.get("HIKING_LIVE") != "1", reason="設定 H
 def test_live_forestry_calendar(page: Page, server_url: str):
     page.goto(server_url)
     page.locator('.park[data-park="林業署"]').click()
-    expect(page.locator("#status")).to_contain_text("資料時間", timeout=120_000)
+    # 官網慢時會先顯示快取資料並在背景更新（「暫時顯示…的資料」），這也是正常狀態
+    expect(page.locator("#status")).to_contain_text(re.compile("資料時間|暫時顯示"), timeout=120_000)
     assert page.locator("#grid button.cell:not(.na)").count() > 0, "林業署山屋應該至少有一天有資料"
 
 
