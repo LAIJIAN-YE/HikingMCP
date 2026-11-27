@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 外湖山：外湖山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482643469"><text>OpenStreetMap node 2482643469</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.609253" lon="120.668253"><ele>1026</ele><name>外湖山</name></wpt>
+<wpt lat="23.607438" lon="120.685970"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 外湖山：外湖山步道</name>
+<trkseg>
+<trkpt lat="23.607438" lon="120.685970"><ele>740</ele></trkpt>
+<trkpt lat="23.607259" lon="120.685520"><ele>751</ele></trkpt>
+<trkpt lat="23.607244" lon="120.685042"><ele>759</ele></trkpt>
+<trkpt lat="23.607136" lon="120.684573"><ele>764</ele></trkpt>
+<trkpt lat="23.607108" lon="120.684098"><ele>769</ele></trkpt>
+<trkpt lat="23.606931" lon="120.683662"><ele>762</ele></trkpt>
+<trkpt lat="23.607069" lon="120.683363"><ele>772</ele></trkpt>
+<trkpt lat="23.607227" lon="120.683808"><ele>786</ele></trkpt>
+<trkpt lat="23.607466" lon="120.684219"><ele>785</ele></trkpt>
+<trkpt lat="23.607620" lon="120.684665"><ele>785</ele></trkpt>
+<trkpt lat="23.607933" lon="120.684864"><ele>798</ele></trkpt>
+<trkpt lat="23.607788" lon="120.684449"><ele>800</ele></trkpt>
+<trkpt lat="23.607732" lon="120.683970"><ele>809</ele></trkpt>
+<trkpt lat="23.607938" lon="120.683538"><ele>817</ele></trkpt>
+<trkpt lat="23.608042" lon="120.683075"><ele>823</ele></trkpt>
+<trkpt lat="23.608262" lon="120.682798"><ele>833</ele></trkpt>
+<trkpt lat="23.608526" lon="120.682482"><ele>847</ele></trkpt>
+<trkpt lat="23.608520" lon="120.682026"><ele>839</ele></trkpt>
+<trkpt lat="23.608735" lon="120.681598"><ele>838</ele></trkpt>
+<trkpt lat="23.608884" lon="120.681136"><ele>841</ele></trkpt>
+<trkpt lat="23.608991" lon="120.680659"><ele>844</ele></trkpt>
+<trkpt lat="23.609226" lon="120.680245"><ele>850</ele></trkpt>
+<trkpt lat="23.609435" lon="120.679813"><ele>856</ele></trkpt>
+<trkpt lat="23.609551" lon="120.679340"><ele>862</ele></trkpt>
+<trkpt lat="23.609811" lon="120.678968"><ele>871</ele></trkpt>
+<trkpt lat="23.609944" lon="120.678504"><ele>876</ele></trkpt>
+<trkpt lat="23.610081" lon="120.678037"><ele>881</ele></trkpt>
+<trkpt lat="23.610156" lon="120.677554"><ele>891</ele></trkpt>
+<trkpt lat="23.610182" lon="120.677065"><ele>899</ele></trkpt>
+<trkpt lat="23.610135" lon="120.676580"><ele>905</ele></trkpt>
+<trkpt lat="23.610097" lon="120.676091"><ele>913</ele></trkpt>
+<trkpt lat="23.610065" lon="120.675602"><ele>918</ele></trkpt>
+<trkpt lat="23.610006" lon="120.675116"><ele>926</ele></trkpt>
+<trkpt lat="23.609834" lon="120.674664"><ele>936</ele></trkpt>
+<trkpt lat="23.609621" lon="120.674232"><ele>937</ele></trkpt>
+<trkpt lat="23.609409" lon="120.673799"><ele>953</ele></trkpt>
+<trkpt lat="23.609241" lon="120.673345"><ele>961</ele></trkpt>
+<trkpt lat="23.609224" lon="120.672865"><ele>964</ele></trkpt>
+<trkpt lat="23.609354" lon="120.672395"><ele>972</ele></trkpt>
+<trkpt lat="23.609401" lon="120.671907"><ele>972</ele></trkpt>
+<trkpt lat="23.609321" lon="120.671426"><ele>975</ele></trkpt>
+<trkpt lat="23.609273" lon="120.670938"><ele>984</ele></trkpt>
+<trkpt lat="23.609178" lon="120.670459"><ele>999</ele></trkpt>
+<trkpt lat="23.609127" lon="120.669973"><ele>1006</ele></trkpt>
+<trkpt lat="23.609040" lon="120.669495"><ele>1007</ele></trkpt>
+<trkpt lat="23.608989" lon="120.669016"><ele>1012</ele></trkpt>
+<trkpt lat="23.608847" lon="120.668552"><ele>1014</ele></trkpt>
+<trkpt lat="23.608777" lon="120.668070"><ele>1011</ele></trkpt>
+<trkpt lat="23.609065" lon="120.668232"><ele>1019</ele></trkpt>
+<trkpt lat="23.609253" lon="120.668253"><ele>1020</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

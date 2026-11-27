@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鹿寮山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4118726483"><text>OpenStreetMap node 4118726483</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.676015" lon="120.739851"><ele>1228</ele><name>鹿寮山</name></wpt>
+<wpt lat="23.676968" lon="120.741714"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 鹿寮山：路線 1</name>
+<trkseg>
+<trkpt lat="23.676968" lon="120.741714"><ele>1151</ele></trkpt>
+<trkpt lat="23.676635" lon="120.741952"><ele>1162</ele></trkpt>
+<trkpt lat="23.676309" lon="120.741673"><ele>1188</ele></trkpt>
+<trkpt lat="23.676136" lon="120.741220"><ele>1205</ele></trkpt>
+<trkpt lat="23.676034" lon="120.740748"><ele>1209</ele></trkpt>
+<trkpt lat="23.676020" lon="120.740258"><ele>1221</ele></trkpt>
+<trkpt lat="23.675974" lon="120.739783"><ele>1227</ele></trkpt>
+<trkpt lat="23.676015" lon="120.739851"><ele>1227</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

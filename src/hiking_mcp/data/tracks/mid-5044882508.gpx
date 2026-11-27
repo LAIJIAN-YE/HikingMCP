@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 魯壁山：魯壁山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5044882508"><text>OpenStreetMap node 5044882508</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.664497" lon="121.273683"><ele>1589</ele><name>魯壁山</name></wpt>
+<wpt lat="24.666339" lon="121.279280"><name>登山口（秀巒道路）</name></wpt>
+<trk><name>中級山 魯壁山：魯壁山步道</name>
+<trkseg>
+<trkpt lat="24.666339" lon="121.279280"><ele>1430</ele></trkpt>
+<trkpt lat="24.666520" lon="121.278863"><ele>1435</ele></trkpt>
+<trkpt lat="24.666286" lon="121.278441"><ele>1435</ele></trkpt>
+<trkpt lat="24.666176" lon="121.277962"><ele>1444</ele></trkpt>
+<trkpt lat="24.666013" lon="121.277506"><ele>1447</ele></trkpt>
+<trkpt lat="24.665710" lon="121.277144"><ele>1449</ele></trkpt>
+<trkpt lat="24.665450" lon="121.276743"><ele>1443</ele></trkpt>
+<trkpt lat="24.665277" lon="121.276296"><ele>1457</ele></trkpt>
+<trkpt lat="24.665088" lon="121.275852"><ele>1465</ele></trkpt>
+<trkpt lat="24.664881" lon="121.275412"><ele>1490</ele></trkpt>
+<trkpt lat="24.664841" lon="121.274926"><ele>1508</ele></trkpt>
+<trkpt lat="24.664797" lon="121.274468"><ele>1528</ele></trkpt>
+<trkpt lat="24.664649" lon="121.274015"><ele>1556</ele></trkpt>
+<trkpt lat="24.664497" lon="121.273683"><ele>1563</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

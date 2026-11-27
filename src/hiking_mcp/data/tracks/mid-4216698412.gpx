@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 對高岳：對高岳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4216698412"><text>OpenStreetMap node 4216698412</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.522183" lon="120.827428"><ele>2441</ele><name>對高岳</name></wpt>
+<wpt lat="23.510377" lon="120.823412"><name>登山口（祝山林道支線）</name></wpt>
+<trk><name>中級山 對高岳：對高岳步道</name>
+<trkseg>
+<trkpt lat="23.510377" lon="120.823412"><ele>2456</ele></trkpt>
+<trkpt lat="23.510424" lon="120.822924"><ele>2451</ele></trkpt>
+<trkpt lat="23.510639" lon="120.822559"><ele>2449</ele></trkpt>
+<trkpt lat="23.511070" lon="120.822455"><ele>2449</ele></trkpt>
+<trkpt lat="23.511461" lon="120.822213"><ele>2444</ele></trkpt>
+<trkpt lat="23.511864" lon="120.822009"><ele>2447</ele></trkpt>
+<trkpt lat="23.512279" lon="120.821907"><ele>2446</ele></trkpt>
+<trkpt lat="23.512418" lon="120.821443"><ele>2433</ele></trkpt>
+<trkpt lat="23.512818" lon="120.821373"><ele>2432</ele></trkpt>
+<trkpt lat="23.513219" lon="120.821574"><ele>2429</ele></trkpt>
+<trkpt lat="23.513662" lon="120.821512"><ele>2424</ele></trkpt>
+<trkpt lat="23.513956" lon="120.821182"><ele>2416</ele></trkpt>
+<trkpt lat="23.513939" lon="120.820694"><ele>2421</ele></trkpt>
+<trkpt lat="23.513876" lon="120.820209"><ele>2420</ele></trkpt>
+<trkpt lat="23.513828" lon="120.819727"><ele>2411</ele></trkpt>
+<trkpt lat="23.514096" lon="120.819343"><ele>2409</ele></trkpt>
+<trkpt lat="23.514437" lon="120.819030"><ele>2405</ele></trkpt>
+<trkpt lat="23.514877" lon="120.818940"><ele>2403</ele></trkpt>
+<trkpt lat="23.515306" lon="120.819032"><ele>2405</ele></trkpt>
+<trkpt lat="23.515683" lon="120.819096"><ele>2397</ele></trkpt>
+<trkpt lat="23.516100" lon="120.819280"><ele>2397</ele></trkpt>
+<trkpt lat="23.516502" lon="120.819499"><ele>2391</ele></trkpt>
+<trkpt lat="23.516905" lon="120.819717"><ele>2385</ele></trkpt>
+<trkpt lat="23.517305" lon="120.819938"><ele>2387</ele></trkpt>
+<trkpt lat="23.517745" lon="120.819895"><ele>2387</ele></trkpt>
+<trkpt lat="23.518175" lon="120.819753"><ele>2383</ele></trkpt>
+<trkpt lat="23.518598" lon="120.819586"><ele>2380</ele></trkpt>
+<trkpt lat="23.518990" lon="120.819352"><ele>2379</ele></trkpt>
+<trkpt lat="23.519427" lon="120.819359"><ele>2377</ele></trkpt>
+<trkpt lat="23.519855" lon="120.819509"><ele>2376</ele></trkpt>
+<trkpt lat="23.520226" lon="120.819764"><ele>2368</ele></trkpt>
+<trkpt lat="23.520525" lon="120.820123"><ele>2370</ele></trkpt>
+<trkpt lat="23.520849" lon="120.820375"><ele>2374</ele></trkpt>
+<trkpt lat="23.521187" lon="120.820386"><ele>2375</ele></trkpt>
+<trkpt lat="23.521290" lon="120.820650"><ele>2391</ele></trkpt>
+<trkpt lat="23.521114" lon="120.821054"><ele>2391</ele></trkpt>
+<trkpt lat="23.521227" lon="120.821490"><ele>2392</ele></trkpt>
+<trkpt lat="23.521289" lon="120.821941"><ele>2396</ele></trkpt>
+<trkpt lat="23.521122" lon="120.822374"><ele>2382</ele></trkpt>
+<trkpt lat="23.521076" lon="120.822859"><ele>2393</ele></trkpt>
+<trkpt lat="23.521092" lon="120.823314"><ele>2399</ele></trkpt>
+<trkpt lat="23.521329" lon="120.823730"><ele>2403</ele></trkpt>
+<trkpt lat="23.521747" lon="120.823889"><ele>2399</ele></trkpt>
+<trkpt lat="23.522186" lon="120.823979"><ele>2394</ele></trkpt>
+<trkpt lat="23.522524" lon="120.824243"><ele>2372</ele></trkpt>
+<trkpt lat="23.522940" lon="120.824406"><ele>2357</ele></trkpt>
+<trkpt lat="23.523209" lon="120.824721"><ele>2361</ele></trkpt>
+<trkpt lat="23.523236" lon="120.825206"><ele>2376</ele></trkpt>
+<trkpt lat="23.523225" lon="120.825680"><ele>2397</ele></trkpt>
+<trkpt lat="23.523126" lon="120.826102"><ele>2412</ele></trkpt>
+<trkpt lat="23.523011" lon="120.826573"><ele>2422</ele></trkpt>
+<trkpt lat="23.522776" lon="120.826950"><ele>2424</ele></trkpt>
+<trkpt lat="23.522444" lon="120.827256"><ele>2429</ele></trkpt>
+<trkpt lat="23.522183" lon="120.827428"><ele>2438</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

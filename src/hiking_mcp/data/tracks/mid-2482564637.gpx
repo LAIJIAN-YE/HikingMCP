@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 番子田：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482564637"><text>OpenStreetMap node 2482564637</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.650325" lon="120.727968"><ele>1137</ele><name>番子田</name></wpt>
+<wpt lat="23.644901" lon="120.727663"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 番子田：路線 1</name>
+<trkseg>
+<trkpt lat="23.644901" lon="120.727663"><ele>1241</ele></trkpt>
+<trkpt lat="23.645305" lon="120.727478"><ele>1242</ele></trkpt>
+<trkpt lat="23.645752" lon="120.727425"><ele>1234</ele></trkpt>
+<trkpt lat="23.646090" lon="120.727156"><ele>1226</ele></trkpt>
+<trkpt lat="23.646338" lon="120.726763"><ele>1228</ele></trkpt>
+<trkpt lat="23.646686" lon="120.726451"><ele>1227</ele></trkpt>
+<trkpt lat="23.647061" lon="120.726248"><ele>1216</ele></trkpt>
+<trkpt lat="23.647441" lon="120.726085"><ele>1206</ele></trkpt>
+<trkpt lat="23.647733" lon="120.725717"><ele>1215</ele></trkpt>
+<trkpt lat="23.648149" lon="120.725649"><ele>1205</ele></trkpt>
+<trkpt lat="23.648462" lon="120.725619"><ele>1192</ele></trkpt>
+<trkpt lat="23.648470" lon="120.726044"><ele>1186</ele></trkpt>
+<trkpt lat="23.648687" lon="120.725636"><ele>1181</ele></trkpt>
+<trkpt lat="23.648869" lon="120.725197"><ele>1183</ele></trkpt>
+<trkpt lat="23.649238" lon="120.724947"><ele>1170</ele></trkpt>
+<trkpt lat="23.649247" lon="120.724487"><ele>1171</ele></trkpt>
+<trkpt lat="23.649655" lon="120.724307"><ele>1160</ele></trkpt>
+<trkpt lat="23.649779" lon="120.723841"><ele>1160</ele></trkpt>
+<trkpt lat="23.650014" lon="120.723588"><ele>1169</ele></trkpt>
+<trkpt lat="23.650418" lon="120.723665"><ele>1161</ele></trkpt>
+<trkpt lat="23.650722" lon="120.723622"><ele>1150</ele></trkpt>
+<trkpt lat="23.650403" lon="120.723960"><ele>1148</ele></trkpt>
+<trkpt lat="23.650234" lon="120.724409"><ele>1135</ele></trkpt>
+<trkpt lat="23.650218" lon="120.724896"><ele>1126</ele></trkpt>
+<trkpt lat="23.650389" lon="120.725345"><ele>1121</ele></trkpt>
+<trkpt lat="23.650729" lon="120.725303"><ele>1114</ele></trkpt>
+<trkpt lat="23.651109" lon="120.725149"><ele>1106</ele></trkpt>
+<trkpt lat="23.651302" lon="120.725572"><ele>1114</ele></trkpt>
+<trkpt lat="23.651256" lon="120.726036"><ele>1106</ele></trkpt>
+<trkpt lat="23.651053" lon="120.726434"><ele>1102</ele></trkpt>
+<trkpt lat="23.650910" lon="120.726862"><ele>1100</ele></trkpt>
+<trkpt lat="23.650685" lon="120.727287"><ele>1113</ele></trkpt>
+<trkpt lat="23.650460" lon="120.727712"><ele>1128</ele></trkpt>
+<trkpt lat="23.650325" lon="120.727968"><ele>1136</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

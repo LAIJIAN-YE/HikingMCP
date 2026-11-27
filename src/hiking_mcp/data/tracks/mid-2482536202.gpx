@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 隙頂山：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482536202"><text>OpenStreetMap node 2482536202</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.436909" lon="120.657828"><ele>1469</ele><name>隙頂山</name></wpt>
+<wpt lat="23.430200" lon="120.661082"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 隙頂山：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.430200" lon="120.661082"><ele>1235</ele></trkpt>
+<trkpt lat="23.430615" lon="120.660903"><ele>1242</ele></trkpt>
+<trkpt lat="23.431048" lon="120.660969"><ele>1253</ele></trkpt>
+<trkpt lat="23.431397" lon="120.661045"><ele>1261</ele></trkpt>
+<trkpt lat="23.431489" lon="120.660570"><ele>1268</ele></trkpt>
+<trkpt lat="23.431468" lon="120.660082"><ele>1271</ele></trkpt>
+<trkpt lat="23.431547" lon="120.659736"><ele>1277</ele></trkpt>
+<trkpt lat="23.431745" lon="120.660166"><ele>1281</ele></trkpt>
+<trkpt lat="23.431989" lon="120.660557"><ele>1284</ele></trkpt>
+<trkpt lat="23.432324" lon="120.660850"><ele>1293</ele></trkpt>
+<trkpt lat="23.432589" lon="120.661127"><ele>1296</ele></trkpt>
+<trkpt lat="23.432969" lon="120.660879"><ele>1307</ele></trkpt>
+<trkpt lat="23.432975" lon="120.660437"><ele>1317</ele></trkpt>
+<trkpt lat="23.432746" lon="120.660028"><ele>1326</ele></trkpt>
+<trkpt lat="23.432729" lon="120.659573"><ele>1333</ele></trkpt>
+<trkpt lat="23.432736" lon="120.659136"><ele>1340</ele></trkpt>
+<trkpt lat="23.432774" lon="120.658663"><ele>1348</ele></trkpt>
+<trkpt lat="23.432809" lon="120.658176"><ele>1354</ele></trkpt>
+<trkpt lat="23.433037" lon="120.658260"><ele>1365</ele></trkpt>
+<trkpt lat="23.433211" lon="120.658707"><ele>1369</ele></trkpt>
+<trkpt lat="23.433582" lon="120.658956"><ele>1372</ele></trkpt>
+<trkpt lat="23.433926" lon="120.659248"><ele>1374</ele></trkpt>
+<trkpt lat="23.434329" lon="120.659459"><ele>1375</ele></trkpt>
+<trkpt lat="23.434612" lon="120.659826"><ele>1377</ele></trkpt>
+<trkpt lat="23.434942" lon="120.660154"><ele>1382</ele></trkpt>
+<trkpt lat="23.435237" lon="120.660478"><ele>1383</ele></trkpt>
+<trkpt lat="23.435678" lon="120.660461"><ele>1387</ele></trkpt>
+<trkpt lat="23.435989" lon="120.660343"><ele>1398</ele></trkpt>
+<trkpt lat="23.435821" lon="120.659892"><ele>1406</ele></trkpt>
+<trkpt lat="23.436002" lon="120.659661"><ele>1414</ele></trkpt>
+<trkpt lat="23.436337" lon="120.659968"><ele>1419</ele></trkpt>
+<trkpt lat="23.436691" lon="120.659785"><ele>1413</ele></trkpt>
+<trkpt lat="23.436379" lon="120.659446"><ele>1428</ele></trkpt>
+<trkpt lat="23.436120" lon="120.659072"><ele>1437</ele></trkpt>
+<trkpt lat="23.435979" lon="120.658610"><ele>1445</ele></trkpt>
+<trkpt lat="23.435784" lon="120.658193"><ele>1439</ele></trkpt>
+<trkpt lat="23.436192" lon="120.658137"><ele>1450</ele></trkpt>
+<trkpt lat="23.436601" lon="120.658336"><ele>1452</ele></trkpt>
+<trkpt lat="23.436749" lon="120.657986"><ele>1462</ele></trkpt>
+<trkpt lat="23.436909" lon="120.657828"><ele>1468</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

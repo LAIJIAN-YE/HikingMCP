@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 志騰山：樟子林林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5002544755"><text>OpenStreetMap node 5002544755</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.678532" lon="120.777858"><ele>1308</ele><name>志騰山</name></wpt>
+<wpt lat="23.673951" lon="120.774429"><name>登山口（羊灣巷）</name></wpt>
+<trk><name>中級山 志騰山：樟子林林道</name>
+<trkseg>
+<trkpt lat="23.673951" lon="120.774429"><ele>1395</ele></trkpt>
+<trkpt lat="23.674183" lon="120.774769"><ele>1376</ele></trkpt>
+<trkpt lat="23.674495" lon="120.775078"><ele>1383</ele></trkpt>
+<trkpt lat="23.674667" lon="120.775512"><ele>1384</ele></trkpt>
+<trkpt lat="23.675078" lon="120.775673"><ele>1361</ele></trkpt>
+<trkpt lat="23.675450" lon="120.775927"><ele>1343</ele></trkpt>
+<trkpt lat="23.675781" lon="120.776248"><ele>1354</ele></trkpt>
+<trkpt lat="23.675862" lon="120.776716"><ele>1352</ele></trkpt>
+<trkpt lat="23.675680" lon="120.776986"><ele>1346</ele></trkpt>
+<trkpt lat="23.675376" lon="120.777335"><ele>1344</ele></trkpt>
+<trkpt lat="23.675311" lon="120.777806"><ele>1336</ele></trkpt>
+<trkpt lat="23.675337" lon="120.778248"><ele>1326</ele></trkpt>
+<trkpt lat="23.675259" lon="120.778702"><ele>1317</ele></trkpt>
+<trkpt lat="23.675484" lon="120.778877"><ele>1304</ele></trkpt>
+<trkpt lat="23.675654" lon="120.778428"><ele>1316</ele></trkpt>
+<trkpt lat="23.676043" lon="120.778480"><ele>1316</ele></trkpt>
+<trkpt lat="23.676466" lon="120.778515"><ele>1295</ele></trkpt>
+<trkpt lat="23.676788" lon="120.778183"><ele>1290</ele></trkpt>
+<trkpt lat="23.677202" lon="120.778083"><ele>1291</ele></trkpt>
+<trkpt lat="23.677444" lon="120.777671"><ele>1296</ele></trkpt>
+<trkpt lat="23.677696" lon="120.777266"><ele>1301</ele></trkpt>
+<trkpt lat="23.678028" lon="120.777287"><ele>1296</ele></trkpt>
+<trkpt lat="23.678354" lon="120.777588"><ele>1300</ele></trkpt>
+<trkpt lat="23.678532" lon="120.777858"><ele>1300</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 比林山東北峰：由大鹿林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482560550"><text>OpenStreetMap node 2482560550</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.554536" lon="121.093420"><ele>1336</ele><name>比林山東北峰</name></wpt>
+<wpt lat="24.562925" lon="121.097927"><name>登山口（大鹿林道）</name></wpt>
+<trk><name>中級山 比林山東北峰：由大鹿林道</name>
+<trkseg>
+<trkpt lat="24.562925" lon="121.097927"><ele>825</ele></trkpt>
+<trkpt lat="24.563052" lon="121.098385"><ele>839</ele></trkpt>
+<trkpt lat="24.563051" lon="121.098879"><ele>845</ele></trkpt>
+<trkpt lat="24.562837" lon="121.098817"><ele>854</ele></trkpt>
+<trkpt lat="24.562409" lon="121.098724"><ele>875</ele></trkpt>
+<trkpt lat="24.562035" lon="121.098502"><ele>892</ele></trkpt>
+<trkpt lat="24.561850" lon="121.098149"><ele>896</ele></trkpt>
+<trkpt lat="24.561436" lon="121.097971"><ele>910</ele></trkpt>
+<trkpt lat="24.561103" lon="121.097640"><ele>916</ele></trkpt>
+<trkpt lat="24.560862" lon="121.097226"><ele>925</ele></trkpt>
+<trkpt lat="24.560633" lon="121.096800"><ele>933</ele></trkpt>
+<trkpt lat="24.560342" lon="121.096428"><ele>937</ele></trkpt>
+<trkpt lat="24.559986" lon="121.096126"><ele>952</ele></trkpt>
+<trkpt lat="24.559658" lon="121.095801"><ele>970</ele></trkpt>
+<trkpt lat="24.559516" lon="121.095359"><ele>986</ele></trkpt>
+<trkpt lat="24.559807" lon="121.094992"><ele>985</ele></trkpt>
+<trkpt lat="24.559710" lon="121.094923"><ele>992</ele></trkpt>
+<trkpt lat="24.559267" lon="121.094986"><ele>1003</ele></trkpt>
+<trkpt lat="24.558859" lon="121.095068"><ele>1020</ele></trkpt>
+<trkpt lat="24.558968" lon="121.094800"><ele>1026</ele></trkpt>
+<trkpt lat="24.559363" lon="121.094578"><ele>1035</ele></trkpt>
+<trkpt lat="24.558957" lon="121.094574"><ele>1046</ele></trkpt>
+<trkpt lat="24.558510" lon="121.094574"><ele>1057</ele></trkpt>
+<trkpt lat="24.558142" lon="121.094808"><ele>1075</ele></trkpt>
+<trkpt lat="24.557985" lon="121.094967"><ele>1082</ele></trkpt>
+<trkpt lat="24.557987" lon="121.094492"><ele>1087</ele></trkpt>
+<trkpt lat="24.557740" lon="121.094642"><ele>1094</ele></trkpt>
+<trkpt lat="24.557706" lon="121.095119"><ele>1100</ele></trkpt>
+<trkpt lat="24.557516" lon="121.094921"><ele>1110</ele></trkpt>
+<trkpt lat="24.557456" lon="121.094441"><ele>1121</ele></trkpt>
+<trkpt lat="24.557519" lon="121.094123"><ele>1131</ele></trkpt>
+<trkpt lat="24.557205" lon="121.094474"><ele>1138</ele></trkpt>
+<trkpt lat="24.557079" lon="121.094942"><ele>1149</ele></trkpt>
+<trkpt lat="24.557073" lon="121.095297"><ele>1154</ele></trkpt>
+<trkpt lat="24.556818" lon="121.094893"><ele>1165</ele></trkpt>
+<trkpt lat="24.556656" lon="121.094434"><ele>1174</ele></trkpt>
+<trkpt lat="24.556741" lon="121.093966"><ele>1184</ele></trkpt>
+<trkpt lat="24.557128" lon="121.093745"><ele>1175</ele></trkpt>
+<trkpt lat="24.557053" lon="121.093477"><ele>1200</ele></trkpt>
+<trkpt lat="24.556840" lon="121.093045"><ele>1222</ele></trkpt>
+<trkpt lat="24.556423" lon="121.093090"><ele>1248</ele></trkpt>
+<trkpt lat="24.556061" lon="121.092800"><ele>1277</ele></trkpt>
+<trkpt lat="24.555646" lon="121.092958"><ele>1293</ele></trkpt>
+<trkpt lat="24.555232" lon="121.093086"><ele>1307</ele></trkpt>
+<trkpt lat="24.554808" lon="121.093195"><ele>1327</ele></trkpt>
+<trkpt lat="24.554533" lon="121.093491"><ele>1328</ele></trkpt>
+<trkpt lat="24.554536" lon="121.093420"><ele>1329</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

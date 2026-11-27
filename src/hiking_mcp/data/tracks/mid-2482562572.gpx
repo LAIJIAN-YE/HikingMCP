@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西橫龍山：由八卦力聯絡道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482562572"><text>OpenStreetMap node 2482562572</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.485575" lon="120.954856"><ele>1106</ele><name>西橫龍山</name></wpt>
+<wpt lat="24.485088" lon="120.942613"><name>登山口（八卦力聯絡道路）</name></wpt>
+<trk><name>中級山 西橫龍山：由八卦力聯絡道路</name>
+<trkseg>
+<trkpt lat="24.485088" lon="120.942613"><ele>724</ele></trkpt>
+<trkpt lat="24.485315" lon="120.943039"><ele>731</ele></trkpt>
+<trkpt lat="24.485295" lon="120.943470"><ele>741</ele></trkpt>
+<trkpt lat="24.485072" lon="120.943895"><ele>756</ele></trkpt>
+<trkpt lat="24.484848" lon="120.944309"><ele>761</ele></trkpt>
+<trkpt lat="24.484470" lon="120.944523"><ele>765</ele></trkpt>
+<trkpt lat="24.484284" lon="120.944931"><ele>769</ele></trkpt>
+<trkpt lat="24.484314" lon="120.945234"><ele>774</ele></trkpt>
+<trkpt lat="24.483932" lon="120.945485"><ele>774</ele></trkpt>
+<trkpt lat="24.483806" lon="120.945951"><ele>785</ele></trkpt>
+<trkpt lat="24.483638" lon="120.946404"><ele>787</ele></trkpt>
+<trkpt lat="24.483552" lon="120.946872"><ele>787</ele></trkpt>
+<trkpt lat="24.483580" lon="120.947357"><ele>807</ele></trkpt>
+<trkpt lat="24.483417" lon="120.947817"><ele>808</ele></trkpt>
+<trkpt lat="24.483431" lon="120.948283"><ele>818</ele></trkpt>
+<trkpt lat="24.483515" lon="120.948756"><ele>840</ele></trkpt>
+<trkpt lat="24.483196" lon="120.949078"><ele>847</ele></trkpt>
+<trkpt lat="24.483454" lon="120.949121"><ele>854</ele></trkpt>
+<trkpt lat="24.483757" lon="120.949314"><ele>860</ele></trkpt>
+<trkpt lat="24.483841" lon="120.949799"><ele>866</ele></trkpt>
+<trkpt lat="24.483619" lon="120.950000"><ele>883</ele></trkpt>
+<trkpt lat="24.483274" lon="120.949718"><ele>893</ele></trkpt>
+<trkpt lat="24.483206" lon="120.950101"><ele>912</ele></trkpt>
+<trkpt lat="24.483358" lon="120.950564"><ele>924</ele></trkpt>
+<trkpt lat="24.483611" lon="120.950967"><ele>932</ele></trkpt>
+<trkpt lat="24.483431" lon="120.950909"><ele>939</ele></trkpt>
+<trkpt lat="24.483052" lon="120.950656"><ele>944</ele></trkpt>
+<trkpt lat="24.482783" lon="120.950593"><ele>949</ele></trkpt>
+<trkpt lat="24.482931" lon="120.951054"><ele>954</ele></trkpt>
+<trkpt lat="24.483046" lon="120.951480"><ele>953</ele></trkpt>
+<trkpt lat="24.483320" lon="120.951816"><ele>957</ele></trkpt>
+<trkpt lat="24.483635" lon="120.952108"><ele>970</ele></trkpt>
+<trkpt lat="24.483469" lon="120.952555"><ele>991</ele></trkpt>
+<trkpt lat="24.483138" lon="120.952878"><ele>994</ele></trkpt>
+<trkpt lat="24.482894" lon="120.953095"><ele>1003</ele></trkpt>
+<trkpt lat="24.483183" lon="120.953472"><ele>1028</ele></trkpt>
+<trkpt lat="24.483423" lon="120.953856"><ele>1052</ele></trkpt>
+<trkpt lat="24.483864" lon="120.953951"><ele>1064</ele></trkpt>
+<trkpt lat="24.484303" lon="120.953978"><ele>1075</ele></trkpt>
+<trkpt lat="24.484593" lon="120.954337"><ele>1090</ele></trkpt>
+<trkpt lat="24.484969" lon="120.954353"><ele>1098</ele></trkpt>
+<trkpt lat="24.485229" lon="120.954739"><ele>1108</ele></trkpt>
+<trkpt lat="24.485601" lon="120.955016"><ele>1108</ele></trkpt>
+<trkpt lat="24.485575" lon="120.954856"><ele>1111</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

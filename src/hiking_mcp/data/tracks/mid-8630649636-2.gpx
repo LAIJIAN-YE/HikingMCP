@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 凍子頂山：凍子頂山產道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/8630649636"><text>OpenStreetMap node 8630649636</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.342229" lon="120.547003"><ele>1177</ele><name>凍子頂山</name></wpt>
+<wpt lat="23.335321" lon="120.551636"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 凍子頂山：凍子頂山產道</name>
+<trkseg>
+<trkpt lat="23.335321" lon="120.551636"><ele>829</ele></trkpt>
+<trkpt lat="23.334953" lon="120.551379"><ele>834</ele></trkpt>
+<trkpt lat="23.334680" lon="120.551004"><ele>841</ele></trkpt>
+<trkpt lat="23.334801" lon="120.550544"><ele>855</ele></trkpt>
+<trkpt lat="23.334850" lon="120.550070"><ele>859</ele></trkpt>
+<trkpt lat="23.334968" lon="120.549665"><ele>871</ele></trkpt>
+<trkpt lat="23.335266" lon="120.549980"><ele>872</ele></trkpt>
+<trkpt lat="23.335687" lon="120.550101"><ele>879</ele></trkpt>
+<trkpt lat="23.336123" lon="120.550015"><ele>886</ele></trkpt>
+<trkpt lat="23.336005" lon="120.549723"><ele>896</ele></trkpt>
+<trkpt lat="23.335738" lon="120.549340"><ele>903</ele></trkpt>
+<trkpt lat="23.335447" lon="120.548989"><ele>905</ele></trkpt>
+<trkpt lat="23.335171" lon="120.548613"><ele>908</ele></trkpt>
+<trkpt lat="23.335082" lon="120.548193"><ele>925</ele></trkpt>
+<trkpt lat="23.335499" lon="120.548349"><ele>928</ele></trkpt>
+<trkpt lat="23.335905" lon="120.548526"><ele>944</ele></trkpt>
+<trkpt lat="23.336349" lon="120.548507"><ele>954</ele></trkpt>
+<trkpt lat="23.336744" lon="120.548530"><ele>964</ele></trkpt>
+<trkpt lat="23.336507" lon="120.548156"><ele>974</ele></trkpt>
+<trkpt lat="23.336309" lon="120.547780"><ele>980</ele></trkpt>
+<trkpt lat="23.336114" lon="120.547361"><ele>982</ele></trkpt>
+<trkpt lat="23.336492" lon="120.547465"><ele>989</ele></trkpt>
+<trkpt lat="23.336885" lon="120.547701"><ele>998</ele></trkpt>
+<trkpt lat="23.337285" lon="120.547900"><ele>1005</ele></trkpt>
+<trkpt lat="23.337720" lon="120.547802"><ele>1018</ele></trkpt>
+<trkpt lat="23.338131" lon="120.547906"><ele>1026</ele></trkpt>
+<trkpt lat="23.338387" lon="120.547559"><ele>1038</ele></trkpt>
+<trkpt lat="23.338067" lon="120.547283"><ele>1047</ele></trkpt>
+<trkpt lat="23.337729" lon="120.546978"><ele>1057</ele></trkpt>
+<trkpt lat="23.337585" lon="120.546615"><ele>1062</ele></trkpt>
+<trkpt lat="23.337187" lon="120.546451"><ele>1061</ele></trkpt>
+<trkpt lat="23.337120" lon="120.546000"><ele>1074</ele></trkpt>
+<trkpt lat="23.337062" lon="120.545557"><ele>1083</ele></trkpt>
+<trkpt lat="23.337325" lon="120.545385"><ele>1099</ele></trkpt>
+<trkpt lat="23.337679" lon="120.545667"><ele>1096</ele></trkpt>
+<trkpt lat="23.338090" lon="120.545865"><ele>1100</ele></trkpt>
+<trkpt lat="23.338466" lon="120.546108"><ele>1094</ele></trkpt>
+<trkpt lat="23.338809" lon="120.546400"><ele>1094</ele></trkpt>
+<trkpt lat="23.339063" lon="120.546803"><ele>1084</ele></trkpt>
+<trkpt lat="23.339479" lon="120.546947"><ele>1083</ele></trkpt>
+<trkpt lat="23.339913" lon="120.547044"><ele>1085</ele></trkpt>
+<trkpt lat="23.340351" lon="120.547135"><ele>1095</ele></trkpt>
+<trkpt lat="23.340733" lon="120.547389"><ele>1105</ele></trkpt>
+<trkpt lat="23.341096" lon="120.547673"><ele>1102</ele></trkpt>
+<trkpt lat="23.341469" lon="120.547879"><ele>1109</ele></trkpt>
+<trkpt lat="23.341774" lon="120.548222"><ele>1114</ele></trkpt>
+<trkpt lat="23.342139" lon="120.548497"><ele>1117</ele></trkpt>
+<trkpt lat="23.342481" lon="120.548810"><ele>1117</ele></trkpt>
+<trkpt lat="23.342420" lon="120.548504"><ele>1127</ele></trkpt>
+<trkpt lat="23.342386" lon="120.548017"><ele>1149</ele></trkpt>
+<trkpt lat="23.342327" lon="120.547532"><ele>1159</ele></trkpt>
+<trkpt lat="23.342285" lon="120.547050"><ele>1170</ele></trkpt>
+<trkpt lat="23.342229" lon="120.547003"><ele>1172</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

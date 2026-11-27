@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 雙子山：杜仔湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4461128794"><text>OpenStreetMap node 4461128794</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.519097" lon="120.724422"><ele>1477</ele><name>雙子山</name></wpt>
+<wpt lat="23.507199" lon="120.721894"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 雙子山：杜仔湖步道</name>
+<trkseg>
+<trkpt lat="23.507199" lon="120.721894"><ele>1480</ele></trkpt>
+<trkpt lat="23.507646" lon="120.721843"><ele>1484</ele></trkpt>
+<trkpt lat="23.508014" lon="120.722014"><ele>1476</ele></trkpt>
+<trkpt lat="23.508360" lon="120.722326"><ele>1471</ele></trkpt>
+<trkpt lat="23.508758" lon="120.722551"><ele>1461</ele></trkpt>
+<trkpt lat="23.509192" lon="120.722538"><ele>1467</ele></trkpt>
+<trkpt lat="23.509629" lon="120.722424"><ele>1470</ele></trkpt>
+<trkpt lat="23.510033" lon="120.722617"><ele>1457</ele></trkpt>
+<trkpt lat="23.510432" lon="120.722842"><ele>1449</ele></trkpt>
+<trkpt lat="23.510866" lon="120.722961"><ele>1445</ele></trkpt>
+<trkpt lat="23.511250" lon="120.723116"><ele>1429</ele></trkpt>
+<trkpt lat="23.511572" lon="120.723457"><ele>1428</ele></trkpt>
+<trkpt lat="23.511809" lon="120.723873"><ele>1434</ele></trkpt>
+<trkpt lat="23.512108" lon="120.724236"><ele>1429</ele></trkpt>
+<trkpt lat="23.512371" lon="120.724565"><ele>1413</ele></trkpt>
+<trkpt lat="23.512622" lon="120.724164"><ele>1415</ele></trkpt>
+<trkpt lat="23.512922" lon="120.723809"><ele>1403</ele></trkpt>
+<trkpt lat="23.513191" lon="120.723481"><ele>1393</ele></trkpt>
+<trkpt lat="23.513577" lon="120.723324"><ele>1400</ele></trkpt>
+<trkpt lat="23.513910" lon="120.723633"><ele>1395</ele></trkpt>
+<trkpt lat="23.514163" lon="120.724038"><ele>1398</ele></trkpt>
+<trkpt lat="23.514489" lon="120.724316"><ele>1397</ele></trkpt>
+<trkpt lat="23.514929" lon="120.724418"><ele>1385</ele></trkpt>
+<trkpt lat="23.515371" lon="120.724504"><ele>1374</ele></trkpt>
+<trkpt lat="23.515794" lon="120.724512"><ele>1372</ele></trkpt>
+<trkpt lat="23.516106" lon="120.724163"><ele>1388</ele></trkpt>
+<trkpt lat="23.516433" lon="120.724011"><ele>1401</ele></trkpt>
+<trkpt lat="23.516858" lon="120.724166"><ele>1408</ele></trkpt>
+<trkpt lat="23.517254" lon="120.724398"><ele>1413</ele></trkpt>
+<trkpt lat="23.517636" lon="120.724656"><ele>1427</ele></trkpt>
+<trkpt lat="23.518035" lon="120.724881"><ele>1446</ele></trkpt>
+<trkpt lat="23.518362" lon="120.725164"><ele>1455</ele></trkpt>
+<trkpt lat="23.518682" lon="120.724873"><ele>1470</ele></trkpt>
+<trkpt lat="23.518929" lon="120.724558"><ele>1480</ele></trkpt>
+<trkpt lat="23.519097" lon="120.724422"><ele>1468</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

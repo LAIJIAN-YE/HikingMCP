@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 凸龜山：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4556968973"><text>OpenStreetMap node 4556968973</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.486195" lon="120.742591"><ele>1746</ele><name>凸龜山</name></wpt>
+<wpt lat="23.479720" lon="120.746744"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 凸龜山：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.479720" lon="120.746744"><ele>1592</ele></trkpt>
+<trkpt lat="23.480076" lon="120.746445"><ele>1607</ele></trkpt>
+<trkpt lat="23.480432" lon="120.746145"><ele>1617</ele></trkpt>
+<trkpt lat="23.480819" lon="120.745900"><ele>1622</ele></trkpt>
+<trkpt lat="23.481226" lon="120.745694"><ele>1635</ele></trkpt>
+<trkpt lat="23.481517" lon="120.745326"><ele>1637</ele></trkpt>
+<trkpt lat="23.481795" lon="120.744940"><ele>1646</ele></trkpt>
+<trkpt lat="23.482019" lon="120.744516"><ele>1655</ele></trkpt>
+<trkpt lat="23.482268" lon="120.744141"><ele>1652</ele></trkpt>
+<trkpt lat="23.482717" lon="120.744117"><ele>1669</ele></trkpt>
+<trkpt lat="23.483135" lon="120.743952"><ele>1670</ele></trkpt>
+<trkpt lat="23.483490" lon="120.743651"><ele>1662</ele></trkpt>
+<trkpt lat="23.483835" lon="120.743337"><ele>1670</ele></trkpt>
+<trkpt lat="23.484192" lon="120.743095"><ele>1671</ele></trkpt>
+<trkpt lat="23.484636" lon="120.743170"><ele>1696</ele></trkpt>
+<trkpt lat="23.485077" lon="120.743135"><ele>1707</ele></trkpt>
+<trkpt lat="23.485515" lon="120.743023"><ele>1720</ele></trkpt>
+<trkpt lat="23.485905" lon="120.742780"><ele>1728</ele></trkpt>
+<trkpt lat="23.486195" lon="120.742591"><ele>1720</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

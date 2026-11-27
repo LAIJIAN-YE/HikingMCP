@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 圓潭巃山：圓潭巃山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4317300957"><text>OpenStreetMap node 4317300957</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.506867" lon="120.667403"><ele>1433</ele><name>圓潭巃山</name></wpt>
+<wpt lat="23.502830" lon="120.666939"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 圓潭巃山：圓潭巃山步道</name>
+<trkseg>
+<trkpt lat="23.502830" lon="120.666939"><ele>1239</ele></trkpt>
+<trkpt lat="23.503227" lon="120.666862"><ele>1254</ele></trkpt>
+<trkpt lat="23.503575" lon="120.666825"><ele>1274</ele></trkpt>
+<trkpt lat="23.503953" lon="120.666637"><ele>1291</ele></trkpt>
+<trkpt lat="23.504356" lon="120.666818"><ele>1311</ele></trkpt>
+<trkpt lat="23.504717" lon="120.667107"><ele>1328</ele></trkpt>
+<trkpt lat="23.505136" lon="120.667230"><ele>1336</ele></trkpt>
+<trkpt lat="23.505542" lon="120.667060"><ele>1364</ele></trkpt>
+<trkpt lat="23.505967" lon="120.667005"><ele>1387</ele></trkpt>
+<trkpt lat="23.506267" lon="120.667285"><ele>1406</ele></trkpt>
+<trkpt lat="23.506608" lon="120.667533"><ele>1429</ele></trkpt>
+<trkpt lat="23.506867" lon="120.667403"><ele>1433</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

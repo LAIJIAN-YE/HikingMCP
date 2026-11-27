@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 三角峰：由仁和路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2299317957"><text>OpenStreetMap node 2299317957</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.097622" lon="121.191776"><ele>2372</ele><name>三角峰</name></wpt>
+<wpt lat="24.102202" lon="121.193356"><name>登山口（仁和路）</name></wpt>
+<trk><name>中級山 三角峰：由仁和路</name>
+<trkseg>
+<trkpt lat="24.102202" lon="121.193356"><ele>2287</ele></trkpt>
+<trkpt lat="24.101759" lon="121.193284"><ele>2290</ele></trkpt>
+<trkpt lat="24.101383" lon="121.193019"><ele>2294</ele></trkpt>
+<trkpt lat="24.101032" lon="121.192723"><ele>2298</ele></trkpt>
+<trkpt lat="24.100703" lon="121.192440"><ele>2302</ele></trkpt>
+<trkpt lat="24.100528" lon="121.192343"><ele>2307</ele></trkpt>
+<trkpt lat="24.100147" lon="121.192274"><ele>2309</ele></trkpt>
+<trkpt lat="24.099757" lon="121.192192"><ele>2310</ele></trkpt>
+<trkpt lat="24.099444" lon="121.191908"><ele>2327</ele></trkpt>
+<trkpt lat="24.099285" lon="121.191551"><ele>2343</ele></trkpt>
+<trkpt lat="24.099009" lon="121.191163"><ele>2351</ele></trkpt>
+<trkpt lat="24.098618" lon="121.191198"><ele>2348</ele></trkpt>
+<trkpt lat="24.098209" lon="121.191399"><ele>2355</ele></trkpt>
+<trkpt lat="24.097857" lon="121.191625"><ele>2356</ele></trkpt>
+<trkpt lat="24.097622" lon="121.191776"><ele>2362</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

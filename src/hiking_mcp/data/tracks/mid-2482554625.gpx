@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 規那山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482554625"><text>OpenStreetMap node 2482554625</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.632208" lon="120.941280"><ele>1396</ele><name>規那山</name></wpt>
+<wpt lat="22.637067" lon="120.953092"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 規那山：路線 1</name>
+<trkseg>
+<trkpt lat="22.637067" lon="120.953092"><ele>1166</ele></trkpt>
+<trkpt lat="22.637481" lon="120.952911"><ele>1160</ele></trkpt>
+<trkpt lat="22.637625" lon="120.952559"><ele>1155</ele></trkpt>
+<trkpt lat="22.637570" lon="120.952078"><ele>1157</ele></trkpt>
+<trkpt lat="22.637696" lon="120.951624"><ele>1160</ele></trkpt>
+<trkpt lat="22.637562" lon="120.951188"><ele>1157</ele></trkpt>
+<trkpt lat="22.637430" lon="120.950730"><ele>1159</ele></trkpt>
+<trkpt lat="22.637218" lon="120.950322"><ele>1157</ele></trkpt>
+<trkpt lat="22.637040" lon="120.949980"><ele>1149</ele></trkpt>
+<trkpt lat="22.636593" lon="120.949938"><ele>1140</ele></trkpt>
+<trkpt lat="22.636479" lon="120.949586"><ele>1144</ele></trkpt>
+<trkpt lat="22.636804" lon="120.949250"><ele>1162</ele></trkpt>
+<trkpt lat="22.636979" lon="120.948807"><ele>1168</ele></trkpt>
+<trkpt lat="22.637178" lon="120.948372"><ele>1179</ele></trkpt>
+<trkpt lat="22.637406" lon="120.947954"><ele>1186</ele></trkpt>
+<trkpt lat="22.637687" lon="120.948224"><ele>1197</ele></trkpt>
+<trkpt lat="22.637886" lon="120.948340"><ele>1205</ele></trkpt>
+<trkpt lat="22.637768" lon="120.947886"><ele>1202</ele></trkpt>
+<trkpt lat="22.637571" lon="120.947452"><ele>1201</ele></trkpt>
+<trkpt lat="22.637377" lon="120.947039"><ele>1204</ele></trkpt>
+<trkpt lat="22.636979" lon="120.946847"><ele>1196</ele></trkpt>
+<trkpt lat="22.636667" lon="120.946502"><ele>1207</ele></trkpt>
+<trkpt lat="22.636521" lon="120.946093"><ele>1213</ele></trkpt>
+<trkpt lat="22.636462" lon="120.945617"><ele>1222</ele></trkpt>
+<trkpt lat="22.636196" lon="120.945246"><ele>1229</ele></trkpt>
+<trkpt lat="22.635835" lon="120.944971"><ele>1229</ele></trkpt>
+<trkpt lat="22.635446" lon="120.944741"><ele>1216</ele></trkpt>
+<trkpt lat="22.635009" lon="120.944641"><ele>1211</ele></trkpt>
+<trkpt lat="22.634600" lon="120.944510"><ele>1212</ele></trkpt>
+<trkpt lat="22.634511" lon="120.944129"><ele>1230</ele></trkpt>
+<trkpt lat="22.634120" lon="120.943907"><ele>1225</ele></trkpt>
+<trkpt lat="22.633705" lon="120.943745"><ele>1229</ele></trkpt>
+<trkpt lat="22.633272" lon="120.943663"><ele>1227</ele></trkpt>
+<trkpt lat="22.632970" lon="120.943438"><ele>1243</ele></trkpt>
+<trkpt lat="22.633398" lon="120.943354"><ele>1247</ele></trkpt>
+<trkpt lat="22.633348" lon="120.943233"><ele>1252</ele></trkpt>
+<trkpt lat="22.632978" lon="120.942973"><ele>1271</ele></trkpt>
+<trkpt lat="22.632601" lon="120.943021"><ele>1267</ele></trkpt>
+<trkpt lat="22.632493" lon="120.942627"><ele>1276</ele></trkpt>
+<trkpt lat="22.632393" lon="120.942153"><ele>1329</ele></trkpt>
+<trkpt lat="22.632292" lon="120.941678"><ele>1370</ele></trkpt>
+<trkpt lat="22.632208" lon="120.941280"><ele>1392</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

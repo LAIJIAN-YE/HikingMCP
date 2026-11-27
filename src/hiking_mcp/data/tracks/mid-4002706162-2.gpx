@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 大巃頂：大巃頂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4002706162"><text>OpenStreetMap node 4002706162</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.553285" lon="120.606373"><ele>1169</ele><name>大巃頂</name></wpt>
+<wpt lat="23.548842" lon="120.610514"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 大巃頂：大巃頂步道</name>
+<trkseg>
+<trkpt lat="23.548842" lon="120.610514"><ele>884</ele></trkpt>
+<trkpt lat="23.549032" lon="120.610117"><ele>896</ele></trkpt>
+<trkpt lat="23.549398" lon="120.609853"><ele>905</ele></trkpt>
+<trkpt lat="23.549793" lon="120.609675"><ele>922</ele></trkpt>
+<trkpt lat="23.550036" lon="120.609290"><ele>939</ele></trkpt>
+<trkpt lat="23.549981" lon="120.608821"><ele>962</ele></trkpt>
+<trkpt lat="23.549764" lon="120.608418"><ele>976</ele></trkpt>
+<trkpt lat="23.549855" lon="120.607955"><ele>996</ele></trkpt>
+<trkpt lat="23.549973" lon="120.607526"><ele>1011</ele></trkpt>
+<trkpt lat="23.550370" lon="120.607500"><ele>1026</ele></trkpt>
+<trkpt lat="23.550679" lon="120.607224"><ele>1044</ele></trkpt>
+<trkpt lat="23.550975" lon="120.606855"><ele>1071</ele></trkpt>
+<trkpt lat="23.551378" lon="120.606815"><ele>1083</ele></trkpt>
+<trkpt lat="23.551668" lon="120.607173"><ele>1082</ele></trkpt>
+<trkpt lat="23.551910" lon="120.607127"><ele>1102</ele></trkpt>
+<trkpt lat="23.552103" lon="120.606689"><ele>1126</ele></trkpt>
+<trkpt lat="23.552457" lon="120.606403"><ele>1131</ele></trkpt>
+<trkpt lat="23.552841" lon="120.606255"><ele>1142</ele></trkpt>
+<trkpt lat="23.553083" lon="120.606649"><ele>1154</ele></trkpt>
+<trkpt lat="23.553364" lon="120.606588"><ele>1165</ele></trkpt>
+<trkpt lat="23.553285" lon="120.606373"><ele>1165</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

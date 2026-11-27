@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 船型山：由雪山路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2575970213"><text>OpenStreetMap node 2575970213</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.256747" lon="120.985097"><ele>2274</ele><name>船型山</name></wpt>
+<wpt lat="24.245477" lon="120.976999"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 船型山：由雪山路</name>
+<trkseg>
+<trkpt lat="24.245477" lon="120.976999"><ele>2018</ele></trkpt>
+<trkpt lat="24.245486" lon="120.976599"><ele>2029</ele></trkpt>
+<trkpt lat="24.245911" lon="120.976531"><ele>2050</ele></trkpt>
+<trkpt lat="24.246219" lon="120.976325"><ele>2049</ele></trkpt>
+<trkpt lat="24.246580" lon="120.976451"><ele>2050</ele></trkpt>
+<trkpt lat="24.246835" lon="120.976856"><ele>2037</ele></trkpt>
+<trkpt lat="24.246874" lon="120.977297"><ele>2049</ele></trkpt>
+<trkpt lat="24.247129" lon="120.977700"><ele>2050</ele></trkpt>
+<trkpt lat="24.247444" lon="120.978033"><ele>2034</ele></trkpt>
+<trkpt lat="24.247299" lon="120.978475"><ele>2063</ele></trkpt>
+<trkpt lat="24.247323" lon="120.978886"><ele>2070</ele></trkpt>
+<trkpt lat="24.247697" lon="120.978952"><ele>2078</ele></trkpt>
+<trkpt lat="24.247353" lon="120.979261"><ele>2095</ele></trkpt>
+<trkpt lat="24.247531" lon="120.979423"><ele>2104</ele></trkpt>
+<trkpt lat="24.247943" lon="120.979540"><ele>2102</ele></trkpt>
+<trkpt lat="24.248237" lon="120.979904"><ele>2113</ele></trkpt>
+<trkpt lat="24.248606" lon="120.980178"><ele>2125</ele></trkpt>
+<trkpt lat="24.248720" lon="120.980634"><ele>2140</ele></trkpt>
+<trkpt lat="24.248778" lon="120.981092"><ele>2139</ele></trkpt>
+<trkpt lat="24.249181" lon="120.981144"><ele>2132</ele></trkpt>
+<trkpt lat="24.249554" lon="120.980879"><ele>2124</ele></trkpt>
+<trkpt lat="24.249952" lon="120.980846"><ele>2118</ele></trkpt>
+<trkpt lat="24.250239" lon="120.980920"><ele>2126</ele></trkpt>
+<trkpt lat="24.250544" lon="120.980563"><ele>2127</ele></trkpt>
+<trkpt lat="24.250968" lon="120.980603"><ele>2121</ele></trkpt>
+<trkpt lat="24.251315" lon="120.980820"><ele>2106</ele></trkpt>
+<trkpt lat="24.251742" lon="120.980968"><ele>2124</ele></trkpt>
+<trkpt lat="24.252128" lon="120.981187"><ele>2136</ele></trkpt>
+<trkpt lat="24.252564" lon="120.981237"><ele>2141</ele></trkpt>
+<trkpt lat="24.252982" lon="120.981414"><ele>2148</ele></trkpt>
+<trkpt lat="24.253339" lon="120.981708"><ele>2160</ele></trkpt>
+<trkpt lat="24.253673" lon="120.982006"><ele>2175</ele></trkpt>
+<trkpt lat="24.253835" lon="120.982393"><ele>2183</ele></trkpt>
+<trkpt lat="24.254279" lon="120.982381"><ele>2189</ele></trkpt>
+<trkpt lat="24.254642" lon="120.982664"><ele>2197</ele></trkpt>
+<trkpt lat="24.255005" lon="120.982949"><ele>2199</ele></trkpt>
+<trkpt lat="24.255363" lon="120.983235"><ele>2208</ele></trkpt>
+<trkpt lat="24.255671" lon="120.983592"><ele>2214</ele></trkpt>
+<trkpt lat="24.256065" lon="120.983821"><ele>2219</ele></trkpt>
+<trkpt lat="24.256398" lon="120.984139"><ele>2235</ele></trkpt>
+<trkpt lat="24.256762" lon="120.984323"><ele>2249</ele></trkpt>
+<trkpt lat="24.256670" lon="120.984793"><ele>2260</ele></trkpt>
+<trkpt lat="24.256747" lon="120.985097"><ele>2268</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

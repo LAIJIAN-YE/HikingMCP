@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 拉比嶺山：由表湖產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482567466"><text>OpenStreetMap node 2482567466</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.260708" lon="120.677943"><ele>1171</ele><name>拉比嶺山</name></wpt>
+<wpt lat="23.261752" lon="120.673053"><name>登山口（表湖產業道路）</name></wpt>
+<trk><name>中級山 拉比嶺山：由表湖產業道路</name>
+<trkseg>
+<trkpt lat="23.261752" lon="120.673053"><ele>1002</ele></trkpt>
+<trkpt lat="23.262064" lon="120.673405"><ele>1006</ele></trkpt>
+<trkpt lat="23.262202" lon="120.673836"><ele>1011</ele></trkpt>
+<trkpt lat="23.262206" lon="120.674315"><ele>1022</ele></trkpt>
+<trkpt lat="23.262017" lon="120.674715"><ele>1032</ele></trkpt>
+<trkpt lat="23.261814" lon="120.674813"><ele>1045</ele></trkpt>
+<trkpt lat="23.261717" lon="120.674340"><ele>1049</ele></trkpt>
+<trkpt lat="23.261435" lon="120.674578"><ele>1057</ele></trkpt>
+<trkpt lat="23.261285" lon="120.674883"><ele>1062</ele></trkpt>
+<trkpt lat="23.261580" lon="120.675251"><ele>1062</ele></trkpt>
+<trkpt lat="23.261957" lon="120.675489"><ele>1067</ele></trkpt>
+<trkpt lat="23.262388" lon="120.675562"><ele>1063</ele></trkpt>
+<trkpt lat="23.262072" lon="120.675739"><ele>1081</ele></trkpt>
+<trkpt lat="23.261654" lon="120.675830"><ele>1090</ele></trkpt>
+<trkpt lat="23.261317" lon="120.675686"><ele>1091</ele></trkpt>
+<trkpt lat="23.261088" lon="120.675566"><ele>1102</ele></trkpt>
+<trkpt lat="23.261192" lon="120.676017"><ele>1107</ele></trkpt>
+<trkpt lat="23.261495" lon="120.676361"><ele>1116</ele></trkpt>
+<trkpt lat="23.261222" lon="120.676494"><ele>1124</ele></trkpt>
+<trkpt lat="23.261206" lon="120.676964"><ele>1130</ele></trkpt>
+<trkpt lat="23.260904" lon="120.677314"><ele>1125</ele></trkpt>
+<trkpt lat="23.260585" lon="120.677481"><ele>1128</ele></trkpt>
+<trkpt lat="23.261027" lon="120.677530"><ele>1140</ele></trkpt>
+<trkpt lat="23.261280" lon="120.677734"><ele>1147</ele></trkpt>
+<trkpt lat="23.260910" lon="120.677880"><ele>1157</ele></trkpt>
+<trkpt lat="23.260708" lon="120.677943"><ele>1159</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

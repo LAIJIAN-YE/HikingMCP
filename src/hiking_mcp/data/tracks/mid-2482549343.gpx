@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 良羽鳥山：嘎色鬧登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549343"><text>OpenStreetMap node 2482549343</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.778148" lon="121.344047"><ele>1038</ele><name>良羽鳥山</name></wpt>
+<wpt lat="24.767426" lon="121.351065"><name>登山口（復興路六段）</name></wpt>
+<trk><name>中級山 良羽鳥山：嘎色鬧登山路線</name>
+<trkseg>
+<trkpt lat="24.767426" lon="121.351065"><ele>466</ele></trkpt>
+<trkpt lat="24.767523" lon="121.350632"><ele>468</ele></trkpt>
+<trkpt lat="24.767704" lon="121.350281"><ele>487</ele></trkpt>
+<trkpt lat="24.767946" lon="121.349964"><ele>507</ele></trkpt>
+<trkpt lat="24.767752" lon="121.349520"><ele>516</ele></trkpt>
+<trkpt lat="24.767421" lon="121.349186"><ele>520</ele></trkpt>
+<trkpt lat="24.767051" lon="121.348915"><ele>532</ele></trkpt>
+<trkpt lat="24.766826" lon="121.348606"><ele>557</ele></trkpt>
+<trkpt lat="24.767206" lon="121.348369"><ele>595</ele></trkpt>
+<trkpt lat="24.767561" lon="121.348113"><ele>617</ele></trkpt>
+<trkpt lat="24.768011" lon="121.348102"><ele>644</ele></trkpt>
+<trkpt lat="24.768459" lon="121.348132"><ele>650</ele></trkpt>
+<trkpt lat="24.768901" lon="121.348080"><ele>656</ele></trkpt>
+<trkpt lat="24.769307" lon="121.347882"><ele>669</ele></trkpt>
+<trkpt lat="24.769381" lon="121.347406"><ele>668</ele></trkpt>
+<trkpt lat="24.769461" lon="121.347007"><ele>691</ele></trkpt>
+<trkpt lat="24.769911" lon="121.346993"><ele>714</ele></trkpt>
+<trkpt lat="24.770353" lon="121.346909"><ele>730</ele></trkpt>
+<trkpt lat="24.770703" lon="121.346604"><ele>735</ele></trkpt>
+<trkpt lat="24.770908" lon="121.346166"><ele>750</ele></trkpt>
+<trkpt lat="24.771277" lon="121.345894"><ele>770</ele></trkpt>
+<trkpt lat="24.771686" lon="121.345687"><ele>781</ele></trkpt>
+<trkpt lat="24.772056" lon="121.345409"><ele>802</ele></trkpt>
+<trkpt lat="24.772377" lon="121.345065"><ele>823</ele></trkpt>
+<trkpt lat="24.772743" lon="121.344796"><ele>846</ele></trkpt>
+<trkpt lat="24.773163" lon="121.344622"><ele>857</ele></trkpt>
+<trkpt lat="24.773604" lon="121.344540"><ele>879</ele></trkpt>
+<trkpt lat="24.774027" lon="121.344376"><ele>895</ele></trkpt>
+<trkpt lat="24.774471" lon="121.344310"><ele>923</ele></trkpt>
+<trkpt lat="24.774894" lon="121.344219"><ele>935</ele></trkpt>
+<trkpt lat="24.775026" lon="121.343772"><ele>949</ele></trkpt>
+<trkpt lat="24.775166" lon="121.343332"><ele>958</ele></trkpt>
+<trkpt lat="24.775616" lon="121.343325"><ele>976</ele></trkpt>
+<trkpt lat="24.776059" lon="121.343269"><ele>987</ele></trkpt>
+<trkpt lat="24.776479" lon="121.343115"><ele>1010</ele></trkpt>
+<trkpt lat="24.776845" lon="121.343146"><ele>1023</ele></trkpt>
+<trkpt lat="24.777215" lon="121.343428"><ele>1026</ele></trkpt>
+<trkpt lat="24.777587" lon="121.343707"><ele>1030</ele></trkpt>
+<trkpt lat="24.777981" lon="121.343946"><ele>1032</ele></trkpt>
+<trkpt lat="24.778148" lon="121.344047"><ele>1033</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

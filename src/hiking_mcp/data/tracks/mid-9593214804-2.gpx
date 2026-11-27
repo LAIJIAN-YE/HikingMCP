@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 真笠山東南峰：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9593214804"><text>OpenStreetMap node 9593214804</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.665010" lon="120.677961"><ele>1252</ele><name>真笠山東南峰</name></wpt>
+<wpt lat="22.674125" lon="120.670854"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 真笠山東南峰：路線 2</name>
+<trkseg>
+<trkpt lat="22.674125" lon="120.670854"><ele>1116</ele></trkpt>
+<trkpt lat="22.673700" lon="120.670741"><ele>1121</ele></trkpt>
+<trkpt lat="22.673255" lon="120.670706"><ele>1126</ele></trkpt>
+<trkpt lat="22.672811" lon="120.670678"><ele>1125</ele></trkpt>
+<trkpt lat="22.672366" lon="120.670616"><ele>1135</ele></trkpt>
+<trkpt lat="22.672048" lon="120.670350"><ele>1144</ele></trkpt>
+<trkpt lat="22.671677" lon="120.670135"><ele>1158</ele></trkpt>
+<trkpt lat="22.671319" lon="120.669894"><ele>1179</ele></trkpt>
+<trkpt lat="22.671232" lon="120.669492"><ele>1183</ele></trkpt>
+<trkpt lat="22.670809" lon="120.669624"><ele>1201</ele></trkpt>
+<trkpt lat="22.670471" lon="120.669804"><ele>1198</ele></trkpt>
+<trkpt lat="22.670429" lon="120.670268"><ele>1199</ele></trkpt>
+<trkpt lat="22.670313" lon="120.670727"><ele>1203</ele></trkpt>
+<trkpt lat="22.670329" lon="120.671207"><ele>1209</ele></trkpt>
+<trkpt lat="22.670135" lon="120.671646"><ele>1207</ele></trkpt>
+<trkpt lat="22.669879" lon="120.672044"><ele>1208</ele></trkpt>
+<trkpt lat="22.669698" lon="120.672477"><ele>1222</ele></trkpt>
+<trkpt lat="22.669499" lon="120.672844"><ele>1236</ele></trkpt>
+<trkpt lat="22.669244" lon="120.673176"><ele>1239</ele></trkpt>
+<trkpt lat="22.668954" lon="120.673545"><ele>1231</ele></trkpt>
+<trkpt lat="22.668693" lon="120.673938"><ele>1233</ele></trkpt>
+<trkpt lat="22.668504" lon="120.674358"><ele>1233</ele></trkpt>
+<trkpt lat="22.668245" lon="120.674754"><ele>1231</ele></trkpt>
+<trkpt lat="22.668038" lon="120.675187"><ele>1233</ele></trkpt>
+<trkpt lat="22.667793" lon="120.675592"><ele>1222</ele></trkpt>
+<trkpt lat="22.667557" lon="120.675996"><ele>1217</ele></trkpt>
+<trkpt lat="22.667213" lon="120.676287"><ele>1206</ele></trkpt>
+<trkpt lat="22.666867" lon="120.676337"><ele>1200</ele></trkpt>
+<trkpt lat="22.666879" lon="120.676760"><ele>1202</ele></trkpt>
+<trkpt lat="22.666594" lon="120.677099"><ele>1195</ele></trkpt>
+<trkpt lat="22.666356" lon="120.677440"><ele>1211</ele></trkpt>
+<trkpt lat="22.665939" lon="120.677467"><ele>1203</ele></trkpt>
+<trkpt lat="22.665577" lon="120.677723"><ele>1223</ele></trkpt>
+<trkpt lat="22.665197" lon="120.677938"><ele>1234</ele></trkpt>
+<trkpt lat="22.665010" lon="120.677961"><ele>1236</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 蘭崁山：由安平坑林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482523282"><text>OpenStreetMap node 2482523282</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.537602" lon="121.760661"><ele>1476</ele><name>蘭崁山</name></wpt>
+<wpt lat="24.547338" lon="121.753624"><name>登山口（安平坑林道）</name></wpt>
+<trk><name>中級山 蘭崁山：由安平坑林道</name>
+<trkseg>
+<trkpt lat="24.547338" lon="121.753624"><ele>1191</ele></trkpt>
+<trkpt lat="24.547104" lon="121.754007"><ele>1198</ele></trkpt>
+<trkpt lat="24.546841" lon="121.753925"><ele>1199</ele></trkpt>
+<trkpt lat="24.546725" lon="121.753501"><ele>1199</ele></trkpt>
+<trkpt lat="24.546372" lon="121.753218"><ele>1210</ele></trkpt>
+<trkpt lat="24.545982" lon="121.752988"><ele>1214</ele></trkpt>
+<trkpt lat="24.545657" lon="121.752647"><ele>1212</ele></trkpt>
+<trkpt lat="24.545505" lon="121.752199"><ele>1212</ele></trkpt>
+<trkpt lat="24.545180" lon="121.751877"><ele>1219</ele></trkpt>
+<trkpt lat="24.544788" lon="121.751650"><ele>1223</ele></trkpt>
+<trkpt lat="24.544437" lon="121.751355"><ele>1215</ele></trkpt>
+<trkpt lat="24.543993" lon="121.751327"><ele>1222</ele></trkpt>
+<trkpt lat="24.543628" lon="121.751053"><ele>1212</ele></trkpt>
+<trkpt lat="24.543358" lon="121.751393"><ele>1218</ele></trkpt>
+<trkpt lat="24.543244" lon="121.751866"><ele>1219</ele></trkpt>
+<trkpt lat="24.543132" lon="121.752342"><ele>1218</ele></trkpt>
+<trkpt lat="24.543181" lon="121.752832"><ele>1220</ele></trkpt>
+<trkpt lat="24.543099" lon="121.753316"><ele>1215</ele></trkpt>
+<trkpt lat="24.543168" lon="121.753792"><ele>1216</ele></trkpt>
+<trkpt lat="24.543157" lon="121.754279"><ele>1212</ele></trkpt>
+<trkpt lat="24.543239" lon="121.754764"><ele>1214</ele></trkpt>
+<trkpt lat="24.543128" lon="121.755223"><ele>1214</ele></trkpt>
+<trkpt lat="24.542994" lon="121.755690"><ele>1217</ele></trkpt>
+<trkpt lat="24.542969" lon="121.756178"><ele>1223</ele></trkpt>
+<trkpt lat="24.543121" lon="121.756623"><ele>1232</ele></trkpt>
+<trkpt lat="24.543020" lon="121.757100"><ele>1235</ele></trkpt>
+<trkpt lat="24.543074" lon="121.757591"><ele>1244</ele></trkpt>
+<trkpt lat="24.543039" lon="121.758082"><ele>1250</ele></trkpt>
+<trkpt lat="24.543040" lon="121.758576"><ele>1255</ele></trkpt>
+<trkpt lat="24.542815" lon="121.758675"><ele>1260</ele></trkpt>
+<trkpt lat="24.542423" lon="121.758792"><ele>1288</ele></trkpt>
+<trkpt lat="24.542032" lon="121.758957"><ele>1307</ele></trkpt>
+<trkpt lat="24.541656" lon="121.759214"><ele>1336</ele></trkpt>
+<trkpt lat="24.541306" lon="121.759521"><ele>1361</ele></trkpt>
+<trkpt lat="24.540959" lon="121.759834"><ele>1378</ele></trkpt>
+<trkpt lat="24.540816" lon="121.760280"><ele>1393</ele></trkpt>
+<trkpt lat="24.540571" lon="121.760666"><ele>1405</ele></trkpt>
+<trkpt lat="24.540482" lon="121.761120"><ele>1414</ele></trkpt>
+<trkpt lat="24.540153" lon="121.761446"><ele>1425</ele></trkpt>
+<trkpt lat="24.539715" lon="121.761551"><ele>1432</ele></trkpt>
+<trkpt lat="24.539267" lon="121.761522"><ele>1444</ele></trkpt>
+<trkpt lat="24.538853" lon="121.761346"><ele>1450</ele></trkpt>
+<trkpt lat="24.538414" lon="121.761237"><ele>1456</ele></trkpt>
+<trkpt lat="24.538014" lon="121.761031"><ele>1465</ele></trkpt>
+<trkpt lat="24.537647" lon="121.760912"><ele>1471</ele></trkpt>
+<trkpt lat="24.537602" lon="121.760661"><ele>1470</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鳥嘴山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/1979420354"><text>OpenStreetMap node 1979420354</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.580864" lon="121.075250"><ele>1549</ele><name>鳥嘴山</name></wpt>
+<wpt lat="24.584395" lon="121.081437"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 鳥嘴山：路線 2</name>
+<trkseg>
+<trkpt lat="24.584395" lon="121.081437"><ele>1309</ele></trkpt>
+<trkpt lat="24.584822" lon="121.081332"><ele>1319</ele></trkpt>
+<trkpt lat="24.585183" lon="121.081231"><ele>1326</ele></trkpt>
+<trkpt lat="24.585389" lon="121.081580"><ele>1323</ele></trkpt>
+<trkpt lat="24.585671" lon="121.081283"><ele>1333</ele></trkpt>
+<trkpt lat="24.585869" lon="121.080846"><ele>1348</ele></trkpt>
+<trkpt lat="24.586077" lon="121.080505"><ele>1356</ele></trkpt>
+<trkpt lat="24.586255" lon="121.080183"><ele>1372</ele></trkpt>
+<trkpt lat="24.586501" lon="121.079861"><ele>1395</ele></trkpt>
+<trkpt lat="24.586769" lon="121.079677"><ele>1407</ele></trkpt>
+<trkpt lat="24.586613" lon="121.079398"><ele>1417</ele></trkpt>
+<trkpt lat="24.586174" lon="121.079345"><ele>1422</ele></trkpt>
+<trkpt lat="24.585729" lon="121.079316"><ele>1422</ele></trkpt>
+<trkpt lat="24.585290" lon="121.079207"><ele>1427</ele></trkpt>
+<trkpt lat="24.584851" lon="121.079101"><ele>1422</ele></trkpt>
+<trkpt lat="24.584408" lon="121.079017"><ele>1413</ele></trkpt>
+<trkpt lat="24.584037" lon="121.078898"><ele>1417</ele></trkpt>
+<trkpt lat="24.583638" lon="121.078671"><ele>1429</ele></trkpt>
+<trkpt lat="24.583316" lon="121.078336"><ele>1445</ele></trkpt>
+<trkpt lat="24.583169" lon="121.077876"><ele>1450</ele></trkpt>
+<trkpt lat="24.582921" lon="121.077477"><ele>1444</ele></trkpt>
+<trkpt lat="24.582582" lon="121.077153"><ele>1448</ele></trkpt>
+<trkpt lat="24.582262" lon="121.076807"><ele>1456</ele></trkpt>
+<trkpt lat="24.581937" lon="121.076477"><ele>1477</ele></trkpt>
+<trkpt lat="24.581695" lon="121.076060"><ele>1498</ele></trkpt>
+<trkpt lat="24.581374" lon="121.075719"><ele>1524</ele></trkpt>
+<trkpt lat="24.581049" lon="121.075392"><ele>1535</ele></trkpt>
+<trkpt lat="24.580864" lon="121.075250"><ele>1538</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

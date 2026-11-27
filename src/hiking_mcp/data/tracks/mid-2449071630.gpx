@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 千兩山：千兩山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2449071630"><text>OpenStreetMap node 2449071630</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.368469" lon="120.949102"><ele>1126</ele><name>千兩山</name></wpt>
+<wpt lat="24.360743" lon="120.950817"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 千兩山：千兩山步道</name>
+<trkseg>
+<trkpt lat="24.360743" lon="120.950817"><ele>731</ele></trkpt>
+<trkpt lat="24.360902" lon="120.951251"><ele>758</ele></trkpt>
+<trkpt lat="24.361312" lon="120.951351"><ele>777</ele></trkpt>
+<trkpt lat="24.361735" lon="120.951184"><ele>795</ele></trkpt>
+<trkpt lat="24.362166" lon="120.951043"><ele>810</ele></trkpt>
+<trkpt lat="24.362591" lon="120.950884"><ele>834</ele></trkpt>
+<trkpt lat="24.362992" lon="120.950969"><ele>856</ele></trkpt>
+<trkpt lat="24.363425" lon="120.950896"><ele>872</ele></trkpt>
+<trkpt lat="24.363860" lon="120.950776"><ele>905</ele></trkpt>
+<trkpt lat="24.364305" lon="120.950806"><ele>927</ele></trkpt>
+<trkpt lat="24.364722" lon="120.950663"><ele>951</ele></trkpt>
+<trkpt lat="24.365158" lon="120.950552"><ele>975</ele></trkpt>
+<trkpt lat="24.365544" lon="120.950388"><ele>989</ele></trkpt>
+<trkpt lat="24.365915" lon="120.950207"><ele>1015</ele></trkpt>
+<trkpt lat="24.366292" lon="120.950081"><ele>1049</ele></trkpt>
+<trkpt lat="24.366717" lon="120.950170"><ele>1071</ele></trkpt>
+<trkpt lat="24.367093" lon="120.949918"><ele>1085</ele></trkpt>
+<trkpt lat="24.367505" lon="120.949725"><ele>1094</ele></trkpt>
+<trkpt lat="24.367833" lon="120.949391"><ele>1108</ele></trkpt>
+<trkpt lat="24.368215" lon="120.949136"><ele>1110</ele></trkpt>
+<trkpt lat="24.368469" lon="120.949102"><ele>1115</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

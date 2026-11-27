@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 烏來山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549171"><text>OpenStreetMap node 2482549171</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.667642" lon="121.310017"><ele>1432</ele><name>烏來山</name></wpt>
+<wpt lat="24.686138" lon="121.309476"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 烏來山：路線 1</name>
+<trkseg>
+<trkpt lat="24.686138" lon="121.309476"><ele>1537</ele></trkpt>
+<trkpt lat="24.685797" lon="121.309794"><ele>1525</ele></trkpt>
+<trkpt lat="24.685374" lon="121.309961"><ele>1525</ele></trkpt>
+<trkpt lat="24.684933" lon="121.309946"><ele>1521</ele></trkpt>
+<trkpt lat="24.684504" lon="121.310084"><ele>1523</ele></trkpt>
+<trkpt lat="24.684061" lon="121.310160"><ele>1520</ele></trkpt>
+<trkpt lat="24.683617" lon="121.310226"><ele>1511</ele></trkpt>
+<trkpt lat="24.683172" lon="121.310294"><ele>1505</ele></trkpt>
+<trkpt lat="24.682757" lon="121.310462"><ele>1513</ele></trkpt>
+<trkpt lat="24.682387" lon="121.310725"><ele>1510</ele></trkpt>
+<trkpt lat="24.681940" lon="121.310692"><ele>1497</ele></trkpt>
+<trkpt lat="24.681503" lon="121.310580"><ele>1487</ele></trkpt>
+<trkpt lat="24.681082" lon="121.310412"><ele>1477</ele></trkpt>
+<trkpt lat="24.680675" lon="121.310595"><ele>1478</ele></trkpt>
+<trkpt lat="24.680330" lon="121.310859"><ele>1476</ele></trkpt>
+<trkpt lat="24.680060" lon="121.311248"><ele>1471</ele></trkpt>
+<trkpt lat="24.679711" lon="121.311549"><ele>1462</ele></trkpt>
+<trkpt lat="24.679270" lon="121.311625"><ele>1454</ele></trkpt>
+<trkpt lat="24.678855" lon="121.311485"><ele>1451</ele></trkpt>
+<trkpt lat="24.678470" lon="121.311230"><ele>1448</ele></trkpt>
+<trkpt lat="24.678091" lon="121.311081"><ele>1441</ele></trkpt>
+<trkpt lat="24.677799" lon="121.310739"><ele>1437</ele></trkpt>
+<trkpt lat="24.677393" lon="121.310793"><ele>1442</ele></trkpt>
+<trkpt lat="24.676950" lon="121.310865"><ele>1436</ele></trkpt>
+<trkpt lat="24.676534" lon="121.310701"><ele>1432</ele></trkpt>
+<trkpt lat="24.676268" lon="121.311039"><ele>1444</ele></trkpt>
+<trkpt lat="24.675890" lon="121.311254"><ele>1439</ele></trkpt>
+<trkpt lat="24.675463" lon="121.311395"><ele>1452</ele></trkpt>
+<trkpt lat="24.675068" lon="121.311628"><ele>1464</ele></trkpt>
+<trkpt lat="24.674657" lon="121.311829"><ele>1469</ele></trkpt>
+<trkpt lat="24.674226" lon="121.311965"><ele>1472</ele></trkpt>
+<trkpt lat="24.673808" lon="121.312125"><ele>1467</ele></trkpt>
+<trkpt lat="24.673403" lon="121.312329"><ele>1466</ele></trkpt>
+<trkpt lat="24.672958" lon="121.312328"><ele>1464</ele></trkpt>
+<trkpt lat="24.672514" lon="121.312266"><ele>1456</ele></trkpt>
+<trkpt lat="24.672080" lon="121.312393"><ele>1451</ele></trkpt>
+<trkpt lat="24.671691" lon="121.312212"><ele>1445</ele></trkpt>
+<trkpt lat="24.671249" lon="121.312154"><ele>1453</ele></trkpt>
+<trkpt lat="24.670896" lon="121.311877"><ele>1454</ele></trkpt>
+<trkpt lat="24.670638" lon="121.311473"><ele>1433</ele></trkpt>
+<trkpt lat="24.670257" lon="121.311239"><ele>1422</ele></trkpt>
+<trkpt lat="24.669957" lon="121.310930"><ele>1421</ele></trkpt>
+<trkpt lat="24.669674" lon="121.310565"><ele>1415</ele></trkpt>
+<trkpt lat="24.669256" lon="121.310404"><ele>1414</ele></trkpt>
+<trkpt lat="24.668860" lon="121.310224"><ele>1414</ele></trkpt>
+<trkpt lat="24.668420" lon="121.310128"><ele>1419</ele></trkpt>
+<trkpt lat="24.668021" lon="121.309931"><ele>1416</ele></trkpt>
+<trkpt lat="24.667642" lon="121.310017"><ele>1428</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 細道邦山(經建版地圖)：由中象道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9436992459"><text>OpenStreetMap node 9436992459</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.374798" lon="120.932158"><ele>1299</ele><name>細道邦山(經建版地圖)</name></wpt>
+<wpt lat="24.377429" lon="120.937383"><name>登山口（中象道路）</name></wpt>
+<trk><name>中級山 細道邦山(經建版地圖)：由中象道路</name>
+<trkseg>
+<trkpt lat="24.377429" lon="120.937383"><ele>1119</ele></trkpt>
+<trkpt lat="24.377279" lon="120.936917"><ele>1118</ele></trkpt>
+<trkpt lat="24.377125" lon="120.936454"><ele>1111</ele></trkpt>
+<trkpt lat="24.376831" lon="120.936103"><ele>1131</ele></trkpt>
+<trkpt lat="24.376418" lon="120.935911"><ele>1158</ele></trkpt>
+<trkpt lat="24.376266" lon="120.935471"><ele>1184</ele></trkpt>
+<trkpt lat="24.376018" lon="120.935069"><ele>1212</ele></trkpt>
+<trkpt lat="24.375953" lon="120.934604"><ele>1235</ele></trkpt>
+<trkpt lat="24.375789" lon="120.934172"><ele>1251</ele></trkpt>
+<trkpt lat="24.375633" lon="120.933720"><ele>1264</ele></trkpt>
+<trkpt lat="24.375309" lon="120.933382"><ele>1282</ele></trkpt>
+<trkpt lat="24.374903" lon="120.933188"><ele>1284</ele></trkpt>
+<trkpt lat="24.374663" lon="120.932858"><ele>1285</ele></trkpt>
+<trkpt lat="24.374727" lon="120.932370"><ele>1292</ele></trkpt>
+<trkpt lat="24.374798" lon="120.932158"><ele>1290</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

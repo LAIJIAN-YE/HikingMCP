@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 崩棚山：瑞水步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10673782295"><text>OpenStreetMap node 10673782295</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.518197" lon="120.664442"><ele>1126</ele><name>崩棚山</name></wpt>
+<wpt lat="23.517082" lon="120.659603"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 崩棚山：瑞水步道</name>
+<trkseg>
+<trkpt lat="23.517082" lon="120.659603"><ele>1022</ele></trkpt>
+<trkpt lat="23.516647" lon="120.659708"><ele>1016</ele></trkpt>
+<trkpt lat="23.516231" lon="120.659826"><ele>1014</ele></trkpt>
+<trkpt lat="23.516642" lon="120.659909"><ele>1009</ele></trkpt>
+<trkpt lat="23.516839" lon="120.660222"><ele>990</ele></trkpt>
+<trkpt lat="23.516472" lon="120.660418"><ele>987</ele></trkpt>
+<trkpt lat="23.516409" lon="120.660759"><ele>979</ele></trkpt>
+<trkpt lat="23.516058" lon="120.661028"><ele>988</ele></trkpt>
+<trkpt lat="23.515704" lon="120.661317"><ele>993</ele></trkpt>
+<trkpt lat="23.515575" lon="120.661701"><ele>985</ele></trkpt>
+<trkpt lat="23.515475" lon="120.662128"><ele>992</ele></trkpt>
+<trkpt lat="23.515212" lon="120.662500"><ele>1002</ele></trkpt>
+<trkpt lat="23.515387" lon="120.662804"><ele>998</ele></trkpt>
+<trkpt lat="23.515523" lon="120.662998"><ele>996</ele></trkpt>
+<trkpt lat="23.515887" lon="120.662782"><ele>998</ele></trkpt>
+<trkpt lat="23.516223" lon="120.662500"><ele>1017</ele></trkpt>
+<trkpt lat="23.516374" lon="120.662243"><ele>1030</ele></trkpt>
+<trkpt lat="23.516499" lon="120.661851"><ele>1031</ele></trkpt>
+<trkpt lat="23.516867" lon="120.662108"><ele>1039</ele></trkpt>
+<trkpt lat="23.517176" lon="120.662438"><ele>1047</ele></trkpt>
+<trkpt lat="23.517262" lon="120.662887"><ele>1059</ele></trkpt>
+<trkpt lat="23.517600" lon="120.663133"><ele>1047</ele></trkpt>
+<trkpt lat="23.518036" lon="120.663177"><ele>1040</ele></trkpt>
+<trkpt lat="23.518273" lon="120.663260"><ele>1045</ele></trkpt>
+<trkpt lat="23.518620" lon="120.663397"><ele>1051</ele></trkpt>
+<trkpt lat="23.519023" lon="120.663478"><ele>1037</ele></trkpt>
+<trkpt lat="23.519077" lon="120.663943"><ele>1051</ele></trkpt>
+<trkpt lat="23.518876" lon="120.664263"><ele>1058</ele></trkpt>
+<trkpt lat="23.518439" lon="120.664378"><ele>1108</ele></trkpt>
+<trkpt lat="23.518197" lon="120.664442"><ele>1115</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

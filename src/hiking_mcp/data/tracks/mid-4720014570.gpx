@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 斛南山：大里仙山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4720014570"><text>OpenStreetMap node 4720014570</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.316335" lon="121.234698"><ele>1120</ele><name>斛南山</name></wpt>
+<wpt lat="23.320593" lon="121.250740"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 斛南山：大里仙山登山步道</name>
+<trkseg>
+<trkpt lat="23.320593" lon="121.250740"><ele>318</ele></trkpt>
+<trkpt lat="23.320367" lon="121.250399"><ele>354</ele></trkpt>
+<trkpt lat="23.320194" lon="121.249978"><ele>380</ele></trkpt>
+<trkpt lat="23.319863" lon="121.249687"><ele>402</ele></trkpt>
+<trkpt lat="23.319603" lon="121.249318"><ele>419</ele></trkpt>
+<trkpt lat="23.319261" lon="121.249045"><ele>436</ele></trkpt>
+<trkpt lat="23.319087" lon="121.248638"><ele>453</ele></trkpt>
+<trkpt lat="23.318886" lon="121.248245"><ele>475</ele></trkpt>
+<trkpt lat="23.318594" lon="121.247879"><ele>508</ele></trkpt>
+<trkpt lat="23.318325" lon="121.247547"><ele>551</ele></trkpt>
+<trkpt lat="23.317985" lon="121.247341"><ele>575</ele></trkpt>
+<trkpt lat="23.317760" lon="121.246940"><ele>600</ele></trkpt>
+<trkpt lat="23.317473" lon="121.246662"><ele>647</ele></trkpt>
+<trkpt lat="23.317115" lon="121.246491"><ele>671</ele></trkpt>
+<trkpt lat="23.317016" lon="121.246026"><ele>698</ele></trkpt>
+<trkpt lat="23.316955" lon="121.245557"><ele>711</ele></trkpt>
+<trkpt lat="23.317038" lon="121.245161"><ele>744</ele></trkpt>
+<trkpt lat="23.317086" lon="121.244726"><ele>773</ele></trkpt>
+<trkpt lat="23.317159" lon="121.244250"><ele>787</ele></trkpt>
+<trkpt lat="23.317063" lon="121.243773"><ele>808</ele></trkpt>
+<trkpt lat="23.317001" lon="121.243297"><ele>824</ele></trkpt>
+<trkpt lat="23.316929" lon="121.242835"><ele>834</ele></trkpt>
+<trkpt lat="23.316788" lon="121.242402"><ele>846</ele></trkpt>
+<trkpt lat="23.316614" lon="121.241966"><ele>835</ele></trkpt>
+<trkpt lat="23.316388" lon="121.241547"><ele>839</ele></trkpt>
+<trkpt lat="23.316335" lon="121.241096"><ele>858</ele></trkpt>
+<trkpt lat="23.316246" lon="121.240653"><ele>879</ele></trkpt>
+<trkpt lat="23.316043" lon="121.240233"><ele>888</ele></trkpt>
+<trkpt lat="23.315915" lon="121.239770"><ele>901</ele></trkpt>
+<trkpt lat="23.315826" lon="121.239301"><ele>910</ele></trkpt>
+<trkpt lat="23.315795" lon="121.238819"><ele>923</ele></trkpt>
+<trkpt lat="23.315692" lon="121.238404"><ele>945</ele></trkpt>
+<trkpt lat="23.315805" lon="121.238068"><ele>972</ele></trkpt>
+<trkpt lat="23.315925" lon="121.237639"><ele>996</ele></trkpt>
+<trkpt lat="23.315987" lon="121.237165"><ele>1013</ele></trkpt>
+<trkpt lat="23.316175" lon="121.236727"><ele>1034</ele></trkpt>
+<trkpt lat="23.316076" lon="121.236255"><ele>1047</ele></trkpt>
+<trkpt lat="23.316074" lon="121.235776"><ele>1071</ele></trkpt>
+<trkpt lat="23.316160" lon="121.235383"><ele>1082</ele></trkpt>
+<trkpt lat="23.316400" lon="121.234991"><ele>1097</ele></trkpt>
+<trkpt lat="23.316335" lon="121.234698"><ele>1110</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

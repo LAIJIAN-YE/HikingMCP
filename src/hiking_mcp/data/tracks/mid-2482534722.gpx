@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 更孟山：由力行產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482534722"><text>OpenStreetMap node 2482534722</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.224090" lon="121.230282"><ele>2527</ele><name>更孟山</name></wpt>
+<wpt lat="24.221077" lon="121.241448"><name>登山口（力行產業道路）</name></wpt>
+<trk><name>中級山 更孟山：由力行產業道路</name>
+<trkseg>
+<trkpt lat="24.221077" lon="121.241448"><ele>2536</ele></trkpt>
+<trkpt lat="24.220817" lon="121.241067"><ele>2541</ele></trkpt>
+<trkpt lat="24.220475" lon="121.240746"><ele>2539</ele></trkpt>
+<trkpt lat="24.220134" lon="121.240425"><ele>2544</ele></trkpt>
+<trkpt lat="24.219814" lon="121.240083"><ele>2543</ele></trkpt>
+<trkpt lat="24.219596" lon="121.239652"><ele>2546</ele></trkpt>
+<trkpt lat="24.219359" lon="121.239237"><ele>2549</ele></trkpt>
+<trkpt lat="24.219143" lon="121.238857"><ele>2552</ele></trkpt>
+<trkpt lat="24.219568" lon="121.238860"><ele>2555</ele></trkpt>
+<trkpt lat="24.220011" lon="121.238933"><ele>2557</ele></trkpt>
+<trkpt lat="24.220402" lon="121.238692"><ele>2560</ele></trkpt>
+<trkpt lat="24.220456" lon="121.238341"><ele>2568</ele></trkpt>
+<trkpt lat="24.220096" lon="121.238045"><ele>2569</ele></trkpt>
+<trkpt lat="24.219783" lon="121.237698"><ele>2578</ele></trkpt>
+<trkpt lat="24.219640" lon="121.237260"><ele>2578</ele></trkpt>
+<trkpt lat="24.220051" lon="121.237130"><ele>2582</ele></trkpt>
+<trkpt lat="24.220499" lon="121.237079"><ele>2585</ele></trkpt>
+<trkpt lat="24.220946" lon="121.237041"><ele>2584</ele></trkpt>
+<trkpt lat="24.221081" lon="121.236633"><ele>2567</ele></trkpt>
+<trkpt lat="24.221405" lon="121.236294"><ele>2562</ele></trkpt>
+<trkpt lat="24.221748" lon="121.235987"><ele>2557</ele></trkpt>
+<trkpt lat="24.221848" lon="121.235507"><ele>2530</ele></trkpt>
+<trkpt lat="24.221970" lon="121.235048"><ele>2508</ele></trkpt>
+<trkpt lat="24.222269" lon="121.234679"><ele>2501</ele></trkpt>
+<trkpt lat="24.222422" lon="121.234239"><ele>2513</ele></trkpt>
+<trkpt lat="24.222470" lon="121.233749"><ele>2506</ele></trkpt>
+<trkpt lat="24.222560" lon="121.233267"><ele>2502</ele></trkpt>
+<trkpt lat="24.222704" lon="121.232801"><ele>2499</ele></trkpt>
+<trkpt lat="24.222900" lon="121.232358"><ele>2493</ele></trkpt>
+<trkpt lat="24.223161" lon="121.231957"><ele>2496</ele></trkpt>
+<trkpt lat="24.223434" lon="121.231566"><ele>2501</ele></trkpt>
+<trkpt lat="24.223706" lon="121.231187"><ele>2505</ele></trkpt>
+<trkpt lat="24.223781" lon="121.230701"><ele>2508</ele></trkpt>
+<trkpt lat="24.223910" lon="121.230230"><ele>2523</ele></trkpt>
+<trkpt lat="24.224090" lon="121.230282"><ele>2527</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

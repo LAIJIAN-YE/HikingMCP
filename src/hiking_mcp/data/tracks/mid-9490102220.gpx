@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 高義蘭山：高義蘭山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9490102220"><text>OpenStreetMap node 9490102220</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.704688" lon="121.332639"><ele>1615</ele><name>高義蘭山</name></wpt>
+<wpt lat="24.700800" lon="121.337373"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 高義蘭山：高義蘭山登山路線</name>
+<trkseg>
+<trkpt lat="24.700800" lon="121.337373"><ele>1278</ele></trkpt>
+<trkpt lat="24.700559" lon="121.337458"><ele>1293</ele></trkpt>
+<trkpt lat="24.700654" lon="121.336975"><ele>1298</ele></trkpt>
+<trkpt lat="24.700841" lon="121.336528"><ele>1312</ele></trkpt>
+<trkpt lat="24.701203" lon="121.336240"><ele>1324</ele></trkpt>
+<trkpt lat="24.701604" lon="121.336141"><ele>1332</ele></trkpt>
+<trkpt lat="24.701993" lon="121.336369"><ele>1346</ele></trkpt>
+<trkpt lat="24.702342" lon="121.336638"><ele>1337</ele></trkpt>
+<trkpt lat="24.702790" lon="121.336606"><ele>1333</ele></trkpt>
+<trkpt lat="24.703221" lon="121.336491"><ele>1335</ele></trkpt>
+<trkpt lat="24.703624" lon="121.336550"><ele>1341</ele></trkpt>
+<trkpt lat="24.704007" lon="121.336807"><ele>1344</ele></trkpt>
+<trkpt lat="24.704366" lon="121.337058"><ele>1353</ele></trkpt>
+<trkpt lat="24.704093" lon="121.337409"><ele>1352</ele></trkpt>
+<trkpt lat="24.704470" lon="121.337508"><ele>1362</ele></trkpt>
+<trkpt lat="24.704720" lon="121.337806"><ele>1366</ele></trkpt>
+<trkpt lat="24.705169" lon="121.337826"><ele>1378</ele></trkpt>
+<trkpt lat="24.705575" lon="121.337999"><ele>1380</ele></trkpt>
+<trkpt lat="24.706018" lon="121.338013"><ele>1382</ele></trkpt>
+<trkpt lat="24.706201" lon="121.337598"><ele>1393</ele></trkpt>
+<trkpt lat="24.706303" lon="121.337122"><ele>1397</ele></trkpt>
+<trkpt lat="24.706498" lon="121.336764"><ele>1398</ele></trkpt>
+<trkpt lat="24.706702" lon="121.336360"><ele>1394</ele></trkpt>
+<trkpt lat="24.706694" lon="121.335867"><ele>1400</ele></trkpt>
+<trkpt lat="24.706456" lon="121.336001"><ele>1414</ele></trkpt>
+<trkpt lat="24.706346" lon="121.335839"><ele>1423</ele></trkpt>
+<trkpt lat="24.705979" lon="121.335893"><ele>1443</ele></trkpt>
+<trkpt lat="24.705690" lon="121.335523"><ele>1474</ele></trkpt>
+<trkpt lat="24.705398" lon="121.335150"><ele>1486</ele></trkpt>
+<trkpt lat="24.705247" lon="121.334686"><ele>1510</ele></trkpt>
+<trkpt lat="24.705193" lon="121.334197"><ele>1531</ele></trkpt>
+<trkpt lat="24.705231" lon="121.333707"><ele>1545</ele></trkpt>
+<trkpt lat="24.705323" lon="121.333223"><ele>1553</ele></trkpt>
+<trkpt lat="24.704987" lon="121.332915"><ele>1585</ele></trkpt>
+<trkpt lat="24.704688" lon="121.332639"><ele>1597</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

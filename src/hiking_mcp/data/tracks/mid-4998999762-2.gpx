@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 金甘樹山主峰：牛亭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4998999762"><text>OpenStreetMap node 4998999762</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.635491" lon="120.814490"><ele>2119</ele><name>金甘樹山主峰</name></wpt>
+<wpt lat="23.619840" lon="120.802196"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 金甘樹山主峰：牛亭步道</name>
+<trkseg>
+<trkpt lat="23.619840" lon="120.802196"><ele>1692</ele></trkpt>
+<trkpt lat="23.619600" lon="120.802449"><ele>1695</ele></trkpt>
+<trkpt lat="23.620008" lon="120.802545"><ele>1699</ele></trkpt>
+<trkpt lat="23.620306" lon="120.802185"><ele>1706</ele></trkpt>
+<trkpt lat="23.620644" lon="120.801866"><ele>1708</ele></trkpt>
+<trkpt lat="23.621044" lon="120.801763"><ele>1711</ele></trkpt>
+<trkpt lat="23.621488" lon="120.801820"><ele>1714</ele></trkpt>
+<trkpt lat="23.621936" lon="120.801788"><ele>1701</ele></trkpt>
+<trkpt lat="23.622371" lon="120.801806"><ele>1685</ele></trkpt>
+<trkpt lat="23.622753" lon="120.801913"><ele>1706</ele></trkpt>
+<trkpt lat="23.623180" lon="120.801835"><ele>1695</ele></trkpt>
+<trkpt lat="23.623351" lon="120.801654"><ele>1692</ele></trkpt>
+<trkpt lat="23.623366" lon="120.801412"><ele>1720</ele></trkpt>
+<trkpt lat="23.623798" lon="120.801385"><ele>1743</ele></trkpt>
+<trkpt lat="23.624098" lon="120.801247"><ele>1755</ele></trkpt>
+<trkpt lat="23.624347" lon="120.801204"><ele>1765</ele></trkpt>
+<trkpt lat="23.624774" lon="120.801165"><ele>1771</ele></trkpt>
+<trkpt lat="23.625178" lon="120.801378"><ele>1796</ele></trkpt>
+<trkpt lat="23.625479" lon="120.801689"><ele>1799</ele></trkpt>
+<trkpt lat="23.625730" lon="120.802004"><ele>1813</ele></trkpt>
+<trkpt lat="23.625956" lon="120.802399"><ele>1820</ele></trkpt>
+<trkpt lat="23.626346" lon="120.802624"><ele>1823</ele></trkpt>
+<trkpt lat="23.626761" lon="120.802808"><ele>1838</ele></trkpt>
+<trkpt lat="23.627154" lon="120.803016"><ele>1844</ele></trkpt>
+<trkpt lat="23.627515" lon="120.803305"><ele>1836</ele></trkpt>
+<trkpt lat="23.627801" lon="120.803676"><ele>1835</ele></trkpt>
+<trkpt lat="23.628065" lon="120.804070"><ele>1832</ele></trkpt>
+<trkpt lat="23.628323" lon="120.804470"><ele>1851</ele></trkpt>
+<trkpt lat="23.628614" lon="120.804836"><ele>1861</ele></trkpt>
+<trkpt lat="23.628606" lon="120.805296"><ele>1856</ele></trkpt>
+<trkpt lat="23.628491" lon="120.805748"><ele>1861</ele></trkpt>
+<trkpt lat="23.628651" lon="120.806203"><ele>1864</ele></trkpt>
+<trkpt lat="23.628869" lon="120.806630"><ele>1865</ele></trkpt>
+<trkpt lat="23.629200" lon="120.806957"><ele>1876</ele></trkpt>
+<trkpt lat="23.629443" lon="120.807345"><ele>1882</ele></trkpt>
+<trkpt lat="23.629541" lon="120.807777"><ele>1886</ele></trkpt>
+<trkpt lat="23.629437" lon="120.808254"><ele>1888</ele></trkpt>
+<trkpt lat="23.629344" lon="120.808731"><ele>1901</ele></trkpt>
+<trkpt lat="23.629580" lon="120.809109"><ele>1913</ele></trkpt>
+<trkpt lat="23.629656" lon="120.809531"><ele>1918</ele></trkpt>
+<trkpt lat="23.629478" lon="120.809981"><ele>1928</ele></trkpt>
+<trkpt lat="23.629393" lon="120.810458"><ele>1944</ele></trkpt>
+<trkpt lat="23.629414" lon="120.810944"><ele>1965</ele></trkpt>
+<trkpt lat="23.629431" lon="120.811434"><ele>1969</ele></trkpt>
+<trkpt lat="23.629392" lon="120.811922"><ele>1978</ele></trkpt>
+<trkpt lat="23.629404" lon="120.812394"><ele>1998</ele></trkpt>
+<trkpt lat="23.629616" lon="120.812823"><ele>2011</ele></trkpt>
+<trkpt lat="23.629760" lon="120.813283"><ele>2012</ele></trkpt>
+<trkpt lat="23.629967" lon="120.813719"><ele>2033</ele></trkpt>
+<trkpt lat="23.630178" lon="120.814153"><ele>2039</ele></trkpt>
+<trkpt lat="23.630409" lon="120.814569"><ele>2048</ele></trkpt>
+<trkpt lat="23.630852" lon="120.814624"><ele>2040</ele></trkpt>
+<trkpt lat="23.631289" lon="120.814508"><ele>2052</ele></trkpt>
+<trkpt lat="23.631712" lon="120.814343"><ele>2076</ele></trkpt>
+<trkpt lat="23.632127" lon="120.814154"><ele>2085</ele></trkpt>
+<trkpt lat="23.632571" lon="120.814081"><ele>2088</ele></trkpt>
+<trkpt lat="23.633010" lon="120.814132"><ele>2087</ele></trkpt>
+<trkpt lat="23.633459" lon="120.814157"><ele>2086</ele></trkpt>
+<trkpt lat="23.633826" lon="120.814414"><ele>2093</ele></trkpt>
+<trkpt lat="23.634250" lon="120.814396"><ele>2096</ele></trkpt>
+<trkpt lat="23.634670" lon="120.814437"><ele>2108</ele></trkpt>
+<trkpt lat="23.635089" lon="120.814360"><ele>2118</ele></trkpt>
+<trkpt lat="23.635458" lon="120.814521"><ele>2119</ele></trkpt>
+<trkpt lat="23.635491" lon="120.814490"><ele>2119</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 烏夫冬山西南峰：由拉芙蘭路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10926460561"><text>OpenStreetMap node 10926460561</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.233207" lon="120.819026"><ele>1167</ele><name>烏夫冬山西南峰</name></wpt>
+<wpt lat="23.239112" lon="120.812586"><name>登山口（拉芙蘭路）</name></wpt>
+<trk><name>中級山 烏夫冬山西南峰：由拉芙蘭路</name>
+<trkseg>
+<trkpt lat="23.239112" lon="120.812586"><ele>769</ele></trkpt>
+<trkpt lat="23.238751" lon="120.812798"><ele>776</ele></trkpt>
+<trkpt lat="23.238313" lon="120.812891"><ele>781</ele></trkpt>
+<trkpt lat="23.237906" lon="120.813095"><ele>786</ele></trkpt>
+<trkpt lat="23.237523" lon="120.813323"><ele>788</ele></trkpt>
+<trkpt lat="23.237279" lon="120.813617"><ele>796</ele></trkpt>
+<trkpt lat="23.237054" lon="120.813917"><ele>807</ele></trkpt>
+<trkpt lat="23.236863" lon="120.813943"><ele>809</ele></trkpt>
+<trkpt lat="23.237169" lon="120.814280"><ele>819</ele></trkpt>
+<trkpt lat="23.237523" lon="120.814489"><ele>824</ele></trkpt>
+<trkpt lat="23.237944" lon="120.814635"><ele>823</ele></trkpt>
+<trkpt lat="23.238297" lon="120.814751"><ele>828</ele></trkpt>
+<trkpt lat="23.238234" lon="120.814862"><ele>831</ele></trkpt>
+<trkpt lat="23.237848" lon="120.815083"><ele>838</ele></trkpt>
+<trkpt lat="23.237730" lon="120.815195"><ele>846</ele></trkpt>
+<trkpt lat="23.238141" lon="120.815294"><ele>853</ele></trkpt>
+<trkpt lat="23.238516" lon="120.815554"><ele>869</ele></trkpt>
+<trkpt lat="23.238157" lon="120.815727"><ele>876</ele></trkpt>
+<trkpt lat="23.238054" lon="120.816157"><ele>904</ele></trkpt>
+<trkpt lat="23.238225" lon="120.816591"><ele>913</ele></trkpt>
+<trkpt lat="23.237852" lon="120.816542"><ele>929</ele></trkpt>
+<trkpt lat="23.237450" lon="120.816412"><ele>935</ele></trkpt>
+<trkpt lat="23.237097" lon="120.816141"><ele>926</ele></trkpt>
+<trkpt lat="23.236718" lon="120.816088"><ele>940</ele></trkpt>
+<trkpt lat="23.236309" lon="120.816172"><ele>951</ele></trkpt>
+<trkpt lat="23.235897" lon="120.816367"><ele>963</ele></trkpt>
+<trkpt lat="23.235474" lon="120.816468"><ele>973</ele></trkpt>
+<trkpt lat="23.235068" lon="120.816338"><ele>980</ele></trkpt>
+<trkpt lat="23.234627" lon="120.816265"><ele>984</ele></trkpt>
+<trkpt lat="23.234290" lon="120.816470"><ele>991</ele></trkpt>
+<trkpt lat="23.233885" lon="120.816384"><ele>988</ele></trkpt>
+<trkpt lat="23.233514" lon="120.816188"><ele>984</ele></trkpt>
+<trkpt lat="23.233078" lon="120.816125"><ele>985</ele></trkpt>
+<trkpt lat="23.232837" lon="120.816157"><ele>995</ele></trkpt>
+<trkpt lat="23.233163" lon="120.816481"><ele>1010</ele></trkpt>
+<trkpt lat="23.233430" lon="120.816865"><ele>1032</ele></trkpt>
+<trkpt lat="23.233772" lon="120.817143"><ele>1030</ele></trkpt>
+<trkpt lat="23.234120" lon="120.817451"><ele>1039</ele></trkpt>
+<trkpt lat="23.234464" lon="120.817764"><ele>1056</ele></trkpt>
+<trkpt lat="23.234318" lon="120.817880"><ele>1064</ele></trkpt>
+<trkpt lat="23.233877" lon="120.817801"><ele>1074</ele></trkpt>
+<trkpt lat="23.233453" lon="120.817654"><ele>1079</ele></trkpt>
+<trkpt lat="23.233010" lon="120.817591"><ele>1086</ele></trkpt>
+<trkpt lat="23.233092" lon="120.817739"><ele>1094</ele></trkpt>
+<trkpt lat="23.233437" lon="120.818050"><ele>1108</ele></trkpt>
+<trkpt lat="23.233793" lon="120.818340"><ele>1116</ele></trkpt>
+<trkpt lat="23.233996" lon="120.818543"><ele>1120</ele></trkpt>
+<trkpt lat="23.233554" lon="120.818458"><ele>1127</ele></trkpt>
+<trkpt lat="23.233248" lon="120.818414"><ele>1130</ele></trkpt>
+<trkpt lat="23.233283" lon="120.818857"><ele>1164</ele></trkpt>
+<trkpt lat="23.233207" lon="120.819026"><ele>1167</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

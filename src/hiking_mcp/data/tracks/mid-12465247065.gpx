@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 公田：油車寮步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12465247065"><text>OpenStreetMap node 12465247065</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.541751" lon="120.712704"><ele>1290</ele><name>公田</name></wpt>
+<wpt lat="23.536179" lon="120.709479"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 公田：油車寮步道</name>
+<trkseg>
+<trkpt lat="23.536179" lon="120.709479"><ele>1192</ele></trkpt>
+<trkpt lat="23.536210" lon="120.709961"><ele>1199</ele></trkpt>
+<trkpt lat="23.536511" lon="120.710106"><ele>1205</ele></trkpt>
+<trkpt lat="23.536957" lon="120.710098"><ele>1217</ele></trkpt>
+<trkpt lat="23.537325" lon="120.709841"><ele>1230</ele></trkpt>
+<trkpt lat="23.537516" lon="120.709416"><ele>1236</ele></trkpt>
+<trkpt lat="23.537690" lon="120.709053"><ele>1245</ele></trkpt>
+<trkpt lat="23.538074" lon="120.708860"><ele>1257</ele></trkpt>
+<trkpt lat="23.538473" lon="120.708983"><ele>1277</ele></trkpt>
+<trkpt lat="23.538650" lon="120.709225"><ele>1283</ele></trkpt>
+<trkpt lat="23.538757" lon="120.709700"><ele>1274</ele></trkpt>
+<trkpt lat="23.539073" lon="120.710038"><ele>1262</ele></trkpt>
+<trkpt lat="23.539433" lon="120.710274"><ele>1258</ele></trkpt>
+<trkpt lat="23.539805" lon="120.710524"><ele>1254</ele></trkpt>
+<trkpt lat="23.540186" lon="120.710719"><ele>1258</ele></trkpt>
+<trkpt lat="23.540582" lon="120.710939"><ele>1260</ele></trkpt>
+<trkpt lat="23.540966" lon="120.711185"><ele>1260</ele></trkpt>
+<trkpt lat="23.541241" lon="120.711545"><ele>1265</ele></trkpt>
+<trkpt lat="23.541429" lon="120.711989"><ele>1269</ele></trkpt>
+<trkpt lat="23.541701" lon="120.712284"><ele>1268</ele></trkpt>
+<trkpt lat="23.541751" lon="120.712704"><ele>1285</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

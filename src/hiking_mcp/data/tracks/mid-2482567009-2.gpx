@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 祝山：祝山林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482567009"><text>OpenStreetMap node 2482567009</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.511301" lon="120.823194"><ele>2491</ele><name>祝山</name></wpt>
+<wpt lat="23.512234" lon="120.811748"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 祝山：祝山林道</name>
+<trkseg>
+<trkpt lat="23.512234" lon="120.811748"><ele>2293</ele></trkpt>
+<trkpt lat="23.512293" lon="120.812232"><ele>2292</ele></trkpt>
+<trkpt lat="23.512502" lon="120.812622"><ele>2286</ele></trkpt>
+<trkpt lat="23.512949" lon="120.812635"><ele>2281</ele></trkpt>
+<trkpt lat="23.513385" lon="120.812628"><ele>2279</ele></trkpt>
+<trkpt lat="23.513700" lon="120.812933"><ele>2276</ele></trkpt>
+<trkpt lat="23.513507" lon="120.813106"><ele>2279</ele></trkpt>
+<trkpt lat="23.513135" lon="120.813294"><ele>2285</ele></trkpt>
+<trkpt lat="23.513185" lon="120.813773"><ele>2291</ele></trkpt>
+<trkpt lat="23.513342" lon="120.814223"><ele>2298</ele></trkpt>
+<trkpt lat="23.513575" lon="120.814635"><ele>2303</ele></trkpt>
+<trkpt lat="23.513690" lon="120.815090"><ele>2312</ele></trkpt>
+<trkpt lat="23.513305" lon="120.815233"><ele>2320</ele></trkpt>
+<trkpt lat="23.512939" lon="120.814975"><ele>2318</ele></trkpt>
+<trkpt lat="23.512554" lon="120.815052"><ele>2328</ele></trkpt>
+<trkpt lat="23.512515" lon="120.815535"><ele>2342</ele></trkpt>
+<trkpt lat="23.512674" lon="120.815991"><ele>2347</ele></trkpt>
+<trkpt lat="23.512956" lon="120.816369"><ele>2351</ele></trkpt>
+<trkpt lat="23.513277" lon="120.816709"><ele>2354</ele></trkpt>
+<trkpt lat="23.513643" lon="120.816989"><ele>2356</ele></trkpt>
+<trkpt lat="23.513958" lon="120.817295"><ele>2364</ele></trkpt>
+<trkpt lat="23.514363" lon="120.817470"><ele>2369</ele></trkpt>
+<trkpt lat="23.514246" lon="120.817769"><ele>2374</ele></trkpt>
+<trkpt lat="23.513816" lon="120.817670"><ele>2378</ele></trkpt>
+<trkpt lat="23.513561" lon="120.818064"><ele>2389</ele></trkpt>
+<trkpt lat="23.513896" lon="120.818354"><ele>2390</ele></trkpt>
+<trkpt lat="23.514125" lon="120.818768"><ele>2390</ele></trkpt>
+<trkpt lat="23.514567" lon="120.818775"><ele>2391</ele></trkpt>
+<trkpt lat="23.515016" lon="120.818743"><ele>2391</ele></trkpt>
+<trkpt lat="23.515343" lon="120.818968"><ele>2403</ele></trkpt>
+<trkpt lat="23.514947" lon="120.818941"><ele>2403</ele></trkpt>
+<trkpt lat="23.514502" lon="120.819003"><ele>2404</ele></trkpt>
+<trkpt lat="23.514145" lon="120.819289"><ele>2410</ele></trkpt>
+<trkpt lat="23.513848" lon="120.819655"><ele>2409</ele></trkpt>
+<trkpt lat="23.513858" lon="120.820135"><ele>2418</ele></trkpt>
+<trkpt lat="23.513932" lon="120.820618"><ele>2421</ele></trkpt>
+<trkpt lat="23.513964" lon="120.821107"><ele>2417</ele></trkpt>
+<trkpt lat="23.513727" lon="120.821484"><ele>2423</ele></trkpt>
+<trkpt lat="23.513289" lon="120.821574"><ele>2428</ele></trkpt>
+<trkpt lat="23.512877" lon="120.821414"><ele>2433</ele></trkpt>
+<trkpt lat="23.512455" lon="120.821379"><ele>2432</ele></trkpt>
+<trkpt lat="23.512302" lon="120.821836"><ele>2443</ele></trkpt>
+<trkpt lat="23.511927" lon="120.821978"><ele>2447</ele></trkpt>
+<trkpt lat="23.511700" lon="120.822294"><ele>2452</ele></trkpt>
+<trkpt lat="23.511592" lon="120.822535"><ele>2464</ele></trkpt>
+<trkpt lat="23.511859" lon="120.822915"><ele>2474</ele></trkpt>
+<trkpt lat="23.511533" lon="120.822878"><ele>2479</ele></trkpt>
+<trkpt lat="23.511299" lon="120.823078"><ele>2486</ele></trkpt>
+<trkpt lat="23.511301" lon="120.823194"><ele>2488</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

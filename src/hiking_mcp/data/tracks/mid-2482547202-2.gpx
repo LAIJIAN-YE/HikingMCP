@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 芙蓉山：由焙仔桶林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482547202"><text>OpenStreetMap node 2482547202</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.480675" lon="120.729996"><ele>1967</ele><name>芙蓉山</name></wpt>
+<wpt lat="23.489612" lon="120.721568"><name>登山口（焙仔桶林道）</name></wpt>
+<trk><name>中級山 芙蓉山：由焙仔桶林道</name>
+<trkseg>
+<trkpt lat="23.489612" lon="120.721568"><ele>1650</ele></trkpt>
+<trkpt lat="23.489583" lon="120.722057"><ele>1658</ele></trkpt>
+<trkpt lat="23.489522" lon="120.722539"><ele>1661</ele></trkpt>
+<trkpt lat="23.489469" lon="120.723017"><ele>1663</ele></trkpt>
+<trkpt lat="23.489206" lon="120.723413"><ele>1666</ele></trkpt>
+<trkpt lat="23.488925" lon="120.723794"><ele>1667</ele></trkpt>
+<trkpt lat="23.488615" lon="120.724143"><ele>1665</ele></trkpt>
+<trkpt lat="23.488235" lon="120.724406"><ele>1660</ele></trkpt>
+<trkpt lat="23.487816" lon="120.724583"><ele>1656</ele></trkpt>
+<trkpt lat="23.487387" lon="120.724731"><ele>1650</ele></trkpt>
+<trkpt lat="23.487053" lon="120.725011"><ele>1646</ele></trkpt>
+<trkpt lat="23.486884" lon="120.725464"><ele>1658</ele></trkpt>
+<trkpt lat="23.486783" lon="120.725941"><ele>1663</ele></trkpt>
+<trkpt lat="23.486711" lon="120.726425"><ele>1667</ele></trkpt>
+<trkpt lat="23.486535" lon="120.726806"><ele>1672</ele></trkpt>
+<trkpt lat="23.486191" lon="120.726896"><ele>1678</ele></trkpt>
+<trkpt lat="23.486357" lon="120.727208"><ele>1688</ele></trkpt>
+<trkpt lat="23.485912" lon="120.727229"><ele>1699</ele></trkpt>
+<trkpt lat="23.485509" lon="120.727291"><ele>1726</ele></trkpt>
+<trkpt lat="23.485191" lon="120.727638"><ele>1751</ele></trkpt>
+<trkpt lat="23.484838" lon="120.727921"><ele>1780</ele></trkpt>
+<trkpt lat="23.484407" lon="120.728057"><ele>1805</ele></trkpt>
+<trkpt lat="23.484170" lon="120.728472"><ele>1825</ele></trkpt>
+<trkpt lat="23.483826" lon="120.728749"><ele>1838</ele></trkpt>
+<trkpt lat="23.483402" lon="120.728911"><ele>1854</ele></trkpt>
+<trkpt lat="23.482956" lon="120.728936"><ele>1862</ele></trkpt>
+<trkpt lat="23.482514" lon="120.728858"><ele>1864</ele></trkpt>
+<trkpt lat="23.482067" lon="120.728904"><ele>1876</ele></trkpt>
+<trkpt lat="23.481620" lon="120.728876"><ele>1877</ele></trkpt>
+<trkpt lat="23.481190" lon="120.728962"><ele>1884</ele></trkpt>
+<trkpt lat="23.480930" lon="120.729108"><ele>1900</ele></trkpt>
+<trkpt lat="23.480793" lon="120.729567"><ele>1931</ele></trkpt>
+<trkpt lat="23.480676" lon="120.730004"><ele>1955</ele></trkpt>
+<trkpt lat="23.480675" lon="120.729996"><ele>1955</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

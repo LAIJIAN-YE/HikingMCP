@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 南勢山北峰：南勢山北峰登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9430271616"><text>OpenStreetMap node 9430271616</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.415336" lon="120.923607"><ele>1039</ele><name>南勢山北峰</name></wpt>
+<wpt lat="24.416285" lon="120.927356"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 南勢山北峰：南勢山北峰登山路線</name>
+<trkseg>
+<trkpt lat="24.416285" lon="120.927356"><ele>944</ele></trkpt>
+<trkpt lat="24.416047" lon="120.926967"><ele>949</ele></trkpt>
+<trkpt lat="24.416163" lon="120.926492"><ele>957</ele></trkpt>
+<trkpt lat="24.416250" lon="120.926008"><ele>960</ele></trkpt>
+<trkpt lat="24.416320" lon="120.925528"><ele>965</ele></trkpt>
+<trkpt lat="24.416038" lon="120.925164"><ele>975</ele></trkpt>
+<trkpt lat="24.415803" lon="120.924749"><ele>992</ele></trkpt>
+<trkpt lat="24.415850" lon="120.924269"><ele>1002</ele></trkpt>
+<trkpt lat="24.415899" lon="120.923797"><ele>1019</ele></trkpt>
+<trkpt lat="24.415628" lon="120.923574"><ele>1037</ele></trkpt>
+<trkpt lat="24.415336" lon="120.923607"><ele>1037</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

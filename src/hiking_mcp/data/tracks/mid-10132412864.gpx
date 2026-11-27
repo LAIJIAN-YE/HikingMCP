@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 井步山西北峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10132412864"><text>OpenStreetMap node 10132412864</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.733562" lon="120.729926"><ele>1313</ele><name>井步山西北峰</name></wpt>
+<wpt lat="22.740650" lon="120.730746"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 井步山西北峰：路線 1</name>
+<trkseg>
+<trkpt lat="22.740650" lon="120.730746"><ele>937</ele></trkpt>
+<trkpt lat="22.740470" lon="120.731100"><ele>951</ele></trkpt>
+<trkpt lat="22.740042" lon="120.731015"><ele>971</ele></trkpt>
+<trkpt lat="22.740253" lon="120.730851"><ele>975</ele></trkpt>
+<trkpt lat="22.740187" lon="120.730610"><ele>982</ele></trkpt>
+<trkpt lat="22.740242" lon="120.730299"><ele>979</ele></trkpt>
+<trkpt lat="22.739861" lon="120.730232"><ele>1001</ele></trkpt>
+<trkpt lat="22.739420" lon="120.730265"><ele>1012</ele></trkpt>
+<trkpt lat="22.739542" lon="120.729841"><ele>1028</ele></trkpt>
+<trkpt lat="22.739263" lon="120.729468"><ele>1033</ele></trkpt>
+<trkpt lat="22.738855" lon="120.729543"><ele>1045</ele></trkpt>
+<trkpt lat="22.738548" lon="120.729898"><ele>1051</ele></trkpt>
+<trkpt lat="22.738363" lon="120.730331"><ele>1051</ele></trkpt>
+<trkpt lat="22.738152" lon="120.730754"><ele>1059</ele></trkpt>
+<trkpt lat="22.737753" lon="120.730976"><ele>1068</ele></trkpt>
+<trkpt lat="22.737645" lon="120.731412"><ele>1045</ele></trkpt>
+<trkpt lat="22.737227" lon="120.731494"><ele>1075</ele></trkpt>
+<trkpt lat="22.736848" lon="120.731616"><ele>1073</ele></trkpt>
+<trkpt lat="22.736486" lon="120.731338"><ele>1091</ele></trkpt>
+<trkpt lat="22.736236" lon="120.730939"><ele>1125</ele></trkpt>
+<trkpt lat="22.736013" lon="120.730540"><ele>1154</ele></trkpt>
+<trkpt lat="22.735695" lon="120.730196"><ele>1179</ele></trkpt>
+<trkpt lat="22.735498" lon="120.729764"><ele>1208</ele></trkpt>
+<trkpt lat="22.735120" lon="120.729534"><ele>1235</ele></trkpt>
+<trkpt lat="22.734687" lon="120.729434"><ele>1250</ele></trkpt>
+<trkpt lat="22.734257" lon="120.729493"><ele>1255</ele></trkpt>
+<trkpt lat="22.733941" lon="120.729836"><ele>1283</ele></trkpt>
+<trkpt lat="22.733562" lon="120.729926"><ele>1301</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

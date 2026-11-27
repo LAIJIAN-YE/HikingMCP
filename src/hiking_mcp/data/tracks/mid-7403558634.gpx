@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 觀音石山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/7403558634"><text>OpenStreetMap node 7403558634</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.547428" lon="120.594717"><ele>1017</ele><name>觀音石山</name></wpt>
+<wpt lat="23.546608" lon="120.598034"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 觀音石山：路線 1</name>
+<trkseg>
+<trkpt lat="23.546608" lon="120.598034"><ele>955</ele></trkpt>
+<trkpt lat="23.546806" lon="120.597611"><ele>953</ele></trkpt>
+<trkpt lat="23.546530" lon="120.597617"><ele>948</ele></trkpt>
+<trkpt lat="23.546279" lon="120.597288"><ele>952</ele></trkpt>
+<trkpt lat="23.546204" lon="120.596808"><ele>963</ele></trkpt>
+<trkpt lat="23.546381" lon="120.596363"><ele>962</ele></trkpt>
+<trkpt lat="23.546220" lon="120.595915"><ele>966</ele></trkpt>
+<trkpt lat="23.546169" lon="120.595525"><ele>975</ele></trkpt>
+<trkpt lat="23.546360" lon="120.595091"><ele>998</ele></trkpt>
+<trkpt lat="23.546775" lon="120.594962"><ele>1003</ele></trkpt>
+<trkpt lat="23.547196" lon="120.594796"><ele>1010</ele></trkpt>
+<trkpt lat="23.547428" lon="120.594717"><ele>1016</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

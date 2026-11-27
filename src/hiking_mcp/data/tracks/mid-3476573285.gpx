@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 羊頭崙：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3476573285"><text>OpenStreetMap node 3476573285</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.668727" lon="120.768292"><ele>1583</ele><name>羊頭崙</name></wpt>
+<wpt lat="23.663151" lon="120.771537"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 羊頭崙：路線 1</name>
+<trkseg>
+<trkpt lat="23.663151" lon="120.771537"><ele>1619</ele></trkpt>
+<trkpt lat="23.663493" lon="120.771308"><ele>1623</ele></trkpt>
+<trkpt lat="23.663866" lon="120.771087"><ele>1623</ele></trkpt>
+<trkpt lat="23.664233" lon="120.770877"><ele>1624</ele></trkpt>
+<trkpt lat="23.664426" lon="120.770436"><ele>1632</ele></trkpt>
+<trkpt lat="23.664683" lon="120.770046"><ele>1627</ele></trkpt>
+<trkpt lat="23.664856" lon="120.769637"><ele>1634</ele></trkpt>
+<trkpt lat="23.665245" lon="120.769800"><ele>1617</ele></trkpt>
+<trkpt lat="23.665661" lon="120.769984"><ele>1592</ele></trkpt>
+<trkpt lat="23.665884" lon="120.769722"><ele>1594</ele></trkpt>
+<trkpt lat="23.666294" lon="120.769547"><ele>1590</ele></trkpt>
+<trkpt lat="23.666712" lon="120.769379"><ele>1587</ele></trkpt>
+<trkpt lat="23.667064" lon="120.769172"><ele>1587</ele></trkpt>
+<trkpt lat="23.667449" lon="120.768925"><ele>1587</ele></trkpt>
+<trkpt lat="23.667829" lon="120.768797"><ele>1589</ele></trkpt>
+<trkpt lat="23.668271" lon="120.768757"><ele>1581</ele></trkpt>
+<trkpt lat="23.668641" lon="120.768514"><ele>1581</ele></trkpt>
+<trkpt lat="23.668727" lon="120.768292"><ele>1580</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

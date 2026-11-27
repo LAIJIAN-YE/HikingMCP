@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 大肚關山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482570783"><text>OpenStreetMap node 2482570783</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.134306" lon="120.750564"><ele>1021</ele><name>大肚關山</name></wpt>
+<wpt lat="23.141031" lon="120.755735"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 大肚關山：路線 1</name>
+<trkseg>
+<trkpt lat="23.141031" lon="120.755735"><ele>613</ele></trkpt>
+<trkpt lat="23.140935" lon="120.755272"><ele>620</ele></trkpt>
+<trkpt lat="23.141031" lon="120.754805"><ele>634</ele></trkpt>
+<trkpt lat="23.141308" lon="120.754423"><ele>649</ele></trkpt>
+<trkpt lat="23.141689" lon="120.754198"><ele>649</ele></trkpt>
+<trkpt lat="23.141942" lon="120.753921"><ele>642</ele></trkpt>
+<trkpt lat="23.141688" lon="120.753519"><ele>645</ele></trkpt>
+<trkpt lat="23.141285" lon="120.753563"><ele>652</ele></trkpt>
+<trkpt lat="23.140989" lon="120.753861"><ele>668</ele></trkpt>
+<trkpt lat="23.140779" lon="120.754287"><ele>680</ele></trkpt>
+<trkpt lat="23.140656" lon="120.753841"><ele>692</ele></trkpt>
+<trkpt lat="23.140529" lon="120.753375"><ele>692</ele></trkpt>
+<trkpt lat="23.140353" lon="120.753718"><ele>708</ele></trkpt>
+<trkpt lat="23.140215" lon="120.754183"><ele>715</ele></trkpt>
+<trkpt lat="23.140015" lon="120.754590"><ele>728</ele></trkpt>
+<trkpt lat="23.139871" lon="120.754129"><ele>738</ele></trkpt>
+<trkpt lat="23.139705" lon="120.754118"><ele>747</ele></trkpt>
+<trkpt lat="23.139442" lon="120.754504"><ele>759</ele></trkpt>
+<trkpt lat="23.139069" lon="120.754746"><ele>767</ele></trkpt>
+<trkpt lat="23.138795" lon="120.755128"><ele>771</ele></trkpt>
+<trkpt lat="23.138548" lon="120.755524"><ele>778</ele></trkpt>
+<trkpt lat="23.138341" lon="120.755936"><ele>789</ele></trkpt>
+<trkpt lat="23.138429" lon="120.756354"><ele>778</ele></trkpt>
+<trkpt lat="23.138186" lon="120.756109"><ele>796</ele></trkpt>
+<trkpt lat="23.138214" lon="120.755675"><ele>800</ele></trkpt>
+<trkpt lat="23.138023" lon="120.755745"><ele>798</ele></trkpt>
+<trkpt lat="23.137649" lon="120.755979"><ele>802</ele></trkpt>
+<trkpt lat="23.137272" lon="120.755731"><ele>802</ele></trkpt>
+<trkpt lat="23.137109" lon="120.755911"><ele>809</ele></trkpt>
+<trkpt lat="23.137343" lon="120.756284"><ele>821</ele></trkpt>
+<trkpt lat="23.136951" lon="120.756269"><ele>829</ele></trkpt>
+<trkpt lat="23.136549" lon="120.756322"><ele>840</ele></trkpt>
+<trkpt lat="23.136437" lon="120.755893"><ele>841</ele></trkpt>
+<trkpt lat="23.136052" lon="120.755685"><ele>850</ele></trkpt>
+<trkpt lat="23.135628" lon="120.755740"><ele>859</ele></trkpt>
+<trkpt lat="23.135395" lon="120.755600"><ele>861</ele></trkpt>
+<trkpt lat="23.135084" lon="120.755280"><ele>860</ele></trkpt>
+<trkpt lat="23.134687" lon="120.755408"><ele>867</ele></trkpt>
+<trkpt lat="23.134600" lon="120.754996"><ele>863</ele></trkpt>
+<trkpt lat="23.134678" lon="120.754549"><ele>869</ele></trkpt>
+<trkpt lat="23.134869" lon="120.754212"><ele>868</ele></trkpt>
+<trkpt lat="23.134860" lon="120.753726"><ele>875</ele></trkpt>
+<trkpt lat="23.134797" lon="120.753291"><ele>883</ele></trkpt>
+<trkpt lat="23.134510" lon="120.753658"><ele>896</ele></trkpt>
+<trkpt lat="23.134398" lon="120.753488"><ele>903</ele></trkpt>
+<trkpt lat="23.134443" lon="120.753001"><ele>908</ele></trkpt>
+<trkpt lat="23.134513" lon="120.752532"><ele>922</ele></trkpt>
+<trkpt lat="23.134818" lon="120.752185"><ele>926</ele></trkpt>
+<trkpt lat="23.134777" lon="120.751711"><ele>930</ele></trkpt>
+<trkpt lat="23.134594" lon="120.751265"><ele>949</ele></trkpt>
+<trkpt lat="23.134410" lon="120.750818"><ele>988</ele></trkpt>
+<trkpt lat="23.134306" lon="120.750564"><ele>1000</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

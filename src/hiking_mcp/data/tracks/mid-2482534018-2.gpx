@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 番子田山：杉林步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482534018"><text>OpenStreetMap node 2482534018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.627991" lon="120.711561"><ele>1649</ele><name>番子田山</name></wpt>
+<wpt lat="23.624735" lon="120.712279"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 番子田山：杉林步道</name>
+<trkseg>
+<trkpt lat="23.624735" lon="120.712279"><ele>1552</ele></trkpt>
+<trkpt lat="23.625082" lon="120.712543"><ele>1551</ele></trkpt>
+<trkpt lat="23.625531" lon="120.712534"><ele>1556</ele></trkpt>
+<trkpt lat="23.625975" lon="120.712541"><ele>1564</ele></trkpt>
+<trkpt lat="23.626280" lon="120.712714"><ele>1579</ele></trkpt>
+<trkpt lat="23.626498" lon="120.713072"><ele>1586</ele></trkpt>
+<trkpt lat="23.626818" lon="120.713269"><ele>1591</ele></trkpt>
+<trkpt lat="23.626994" lon="120.713554"><ele>1590</ele></trkpt>
+<trkpt lat="23.627087" lon="120.713840"><ele>1599</ele></trkpt>
+<trkpt lat="23.627423" lon="120.714042"><ele>1617</ele></trkpt>
+<trkpt lat="23.627270" lon="120.713631"><ele>1606</ele></trkpt>
+<trkpt lat="23.627327" lon="120.713170"><ele>1606</ele></trkpt>
+<trkpt lat="23.627586" lon="120.712806"><ele>1617</ele></trkpt>
+<trkpt lat="23.627378" lon="120.712692"><ele>1613</ele></trkpt>
+<trkpt lat="23.626952" lon="120.712599"><ele>1609</ele></trkpt>
+<trkpt lat="23.626824" lon="120.712170"><ele>1619</ele></trkpt>
+<trkpt lat="23.627020" lon="120.712348"><ele>1621</ele></trkpt>
+<trkpt lat="23.627325" lon="120.712263"><ele>1632</ele></trkpt>
+<trkpt lat="23.627754" lon="120.712218"><ele>1633</ele></trkpt>
+<trkpt lat="23.628183" lon="120.712128"><ele>1634</ele></trkpt>
+<trkpt lat="23.627862" lon="120.711953"><ele>1640</ele></trkpt>
+<trkpt lat="23.628029" lon="120.711639"><ele>1646</ele></trkpt>
+<trkpt lat="23.627991" lon="120.711561"><ele>1647</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

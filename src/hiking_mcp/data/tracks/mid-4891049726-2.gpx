@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 勝光山：由中興路一段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4891049726"><text>OpenStreetMap node 4891049726</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.375130" lon="121.350125"><ele>2285</ele><name>勝光山</name></wpt>
+<wpt lat="24.369893" lon="121.340590"><name>登山口（中興路一段）</name></wpt>
+<trk><name>中級山 勝光山：由中興路一段</name>
+<trkseg>
+<trkpt lat="24.369893" lon="121.340590"><ele>1847</ele></trkpt>
+<trkpt lat="24.370132" lon="121.340198"><ele>1852</ele></trkpt>
+<trkpt lat="24.370329" lon="121.340239"><ele>1860</ele></trkpt>
+<trkpt lat="24.370699" lon="121.340087"><ele>1881</ele></trkpt>
+<trkpt lat="24.370905" lon="121.340254"><ele>1884</ele></trkpt>
+<trkpt lat="24.370604" lon="121.340603"><ele>1884</ele></trkpt>
+<trkpt lat="24.370484" lon="121.341049"><ele>1883</ele></trkpt>
+<trkpt lat="24.370778" lon="121.341411"><ele>1901</ele></trkpt>
+<trkpt lat="24.370876" lon="121.341882"><ele>1913</ele></trkpt>
+<trkpt lat="24.370784" lon="121.342336"><ele>1926</ele></trkpt>
+<trkpt lat="24.370591" lon="121.342737"><ele>1935</ele></trkpt>
+<trkpt lat="24.370377" lon="121.343018"><ele>1923</ele></trkpt>
+<trkpt lat="24.370458" lon="121.343497"><ele>1933</ele></trkpt>
+<trkpt lat="24.370610" lon="121.343168"><ele>1938</ele></trkpt>
+<trkpt lat="24.370800" lon="121.343066"><ele>1948</ele></trkpt>
+<trkpt lat="24.370834" lon="121.343559"><ele>1956</ele></trkpt>
+<trkpt lat="24.370794" lon="121.344048"><ele>1958</ele></trkpt>
+<trkpt lat="24.370951" lon="121.344260"><ele>1969</ele></trkpt>
+<trkpt lat="24.371093" lon="121.343802"><ele>1976</ele></trkpt>
+<trkpt lat="24.371245" lon="121.343599"><ele>1982</ele></trkpt>
+<trkpt lat="24.371299" lon="121.344086"><ele>1991</ele></trkpt>
+<trkpt lat="24.371633" lon="121.344081"><ele>2000</ele></trkpt>
+<trkpt lat="24.371862" lon="121.344380"><ele>2010</ele></trkpt>
+<trkpt lat="24.372093" lon="121.344030"><ele>2017</ele></trkpt>
+<trkpt lat="24.372322" lon="121.344337"><ele>2032</ele></trkpt>
+<trkpt lat="24.372664" lon="121.344562"><ele>2047</ele></trkpt>
+<trkpt lat="24.373043" lon="121.344658"><ele>2050</ele></trkpt>
+<trkpt lat="24.373277" lon="121.345070"><ele>2074</ele></trkpt>
+<trkpt lat="24.373491" lon="121.345490"><ele>2104</ele></trkpt>
+<trkpt lat="24.373746" lon="121.345820"><ele>2124</ele></trkpt>
+<trkpt lat="24.374110" lon="121.346082"><ele>2146</ele></trkpt>
+<trkpt lat="24.374525" lon="121.346254"><ele>2173</ele></trkpt>
+<trkpt lat="24.374970" lon="121.346301"><ele>2184</ele></trkpt>
+<trkpt lat="24.375298" lon="121.346492"><ele>2196</ele></trkpt>
+<trkpt lat="24.375672" lon="121.346729"><ele>2209</ele></trkpt>
+<trkpt lat="24.375737" lon="121.347186"><ele>2214</ele></trkpt>
+<trkpt lat="24.375583" lon="121.347647"><ele>2216</ele></trkpt>
+<trkpt lat="24.375450" lon="121.348117"><ele>2226</ele></trkpt>
+<trkpt lat="24.375396" lon="121.348606"><ele>2241</ele></trkpt>
+<trkpt lat="24.375389" lon="121.349095"><ele>2258</ele></trkpt>
+<trkpt lat="24.375297" lon="121.349578"><ele>2265</ele></trkpt>
+<trkpt lat="24.375182" lon="121.350053"><ele>2265</ele></trkpt>
+<trkpt lat="24.375130" lon="121.350125"><ele>2265</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 食指峰：五指山橫向步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3363345368"><text>OpenStreetMap node 3363345368</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.639287" lon="121.093147"><ele>1059</ele><name>食指峰</name></wpt>
+<wpt lat="24.638621" lon="121.086234"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 食指峰：五指山橫向步道</name>
+<trkseg>
+<trkpt lat="24.638621" lon="121.086234"><ele>737</ele></trkpt>
+<trkpt lat="24.638284" lon="121.086469"><ele>734</ele></trkpt>
+<trkpt lat="24.637912" lon="121.086698"><ele>749</ele></trkpt>
+<trkpt lat="24.637569" lon="121.086979"><ele>775</ele></trkpt>
+<trkpt lat="24.637396" lon="121.087212"><ele>792</ele></trkpt>
+<trkpt lat="24.637502" lon="121.087662"><ele>803</ele></trkpt>
+<trkpt lat="24.637925" lon="121.087764"><ele>797</ele></trkpt>
+<trkpt lat="24.638154" lon="121.088183"><ele>813</ele></trkpt>
+<trkpt lat="24.638423" lon="121.088575"><ele>813</ele></trkpt>
+<trkpt lat="24.638660" lon="121.088995"><ele>814</ele></trkpt>
+<trkpt lat="24.638935" lon="121.089385"><ele>818</ele></trkpt>
+<trkpt lat="24.639224" lon="121.089750"><ele>826</ele></trkpt>
+<trkpt lat="24.639540" lon="121.090090"><ele>814</ele></trkpt>
+<trkpt lat="24.639902" lon="121.090370"><ele>804</ele></trkpt>
+<trkpt lat="24.640303" lon="121.090564"><ele>789</ele></trkpt>
+<trkpt lat="24.640399" lon="121.090879"><ele>802</ele></trkpt>
+<trkpt lat="24.640147" lon="121.091267"><ele>837</ele></trkpt>
+<trkpt lat="24.640008" lon="121.091704"><ele>874</ele></trkpt>
+<trkpt lat="24.640304" lon="121.092047"><ele>876</ele></trkpt>
+<trkpt lat="24.640534" lon="121.092460"><ele>904</ele></trkpt>
+<trkpt lat="24.640797" lon="121.092828"><ele>903</ele></trkpt>
+<trkpt lat="24.640894" lon="121.093176"><ele>923</ele></trkpt>
+<trkpt lat="24.640569" lon="121.093205"><ele>965</ele></trkpt>
+<trkpt lat="24.640379" lon="121.093599"><ele>941</ele></trkpt>
+<trkpt lat="24.640037" lon="121.093647"><ele>980</ele></trkpt>
+<trkpt lat="24.639732" lon="121.093602"><ele>1011</ele></trkpt>
+<trkpt lat="24.639422" lon="121.093715"><ele>1033</ele></trkpt>
+<trkpt lat="24.639322" lon="121.093553"><ele>1048</ele></trkpt>
+<trkpt lat="24.639369" lon="121.093200"><ele>1058</ele></trkpt>
+<trkpt lat="24.639287" lon="121.093147"><ele>1054</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

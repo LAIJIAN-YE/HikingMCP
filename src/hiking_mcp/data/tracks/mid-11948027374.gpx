@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東埔國小後山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11948027374"><text>OpenStreetMap node 11948027374</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.564017" lon="120.924875"><ele>1278</ele><name>東埔國小後山</name></wpt>
+<wpt lat="23.561451" lon="120.926644"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 東埔國小後山：路線 1</name>
+<trkseg>
+<trkpt lat="23.561451" lon="120.926644"><ele>1145</ele></trkpt>
+<trkpt lat="23.561897" lon="120.926632"><ele>1160</ele></trkpt>
+<trkpt lat="23.562048" lon="120.926210"><ele>1166</ele></trkpt>
+<trkpt lat="23.562388" lon="120.926090"><ele>1178</ele></trkpt>
+<trkpt lat="23.562592" lon="120.925725"><ele>1190</ele></trkpt>
+<trkpt lat="23.562702" lon="120.926198"><ele>1203</ele></trkpt>
+<trkpt lat="23.562834" lon="120.926651"><ele>1211</ele></trkpt>
+<trkpt lat="23.563211" lon="120.926913"><ele>1220</ele></trkpt>
+<trkpt lat="23.563513" lon="120.927041"><ele>1226</ele></trkpt>
+<trkpt lat="23.563402" lon="120.926571"><ele>1240</ele></trkpt>
+<trkpt lat="23.563225" lon="120.926120"><ele>1247</ele></trkpt>
+<trkpt lat="23.563216" lon="120.925637"><ele>1256</ele></trkpt>
+<trkpt lat="23.563335" lon="120.925164"><ele>1257</ele></trkpt>
+<trkpt lat="23.563495" lon="120.924712"><ele>1254</ele></trkpt>
+<trkpt lat="23.563620" lon="120.924637"><ele>1256</ele></trkpt>
+<trkpt lat="23.563685" lon="120.925088"><ele>1267</ele></trkpt>
+<trkpt lat="23.564017" lon="120.924875"><ele>1265</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 德文山：觀望山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5582288234"><text>OpenStreetMap node 5582288234</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.763907" lon="120.692047"><ele>1245</ele><name>德文山</name></wpt>
+<wpt lat="22.764621" lon="120.703126"><name>登山口（三德道路）</name></wpt>
+<trk><name>中級山 德文山：觀望山登山步道</name>
+<trkseg>
+<trkpt lat="22.764621" lon="120.703126"><ele>838</ele></trkpt>
+<trkpt lat="22.764943" lon="120.702808"><ele>844</ele></trkpt>
+<trkpt lat="22.765056" lon="120.702376"><ele>849</ele></trkpt>
+<trkpt lat="22.765148" lon="120.701929"><ele>863</ele></trkpt>
+<trkpt lat="22.765583" lon="120.701902"><ele>868</ele></trkpt>
+<trkpt lat="22.766006" lon="120.701806"><ele>874</ele></trkpt>
+<trkpt lat="22.766397" lon="120.701588"><ele>877</ele></trkpt>
+<trkpt lat="22.766737" lon="120.701269"><ele>885</ele></trkpt>
+<trkpt lat="22.767069" lon="120.700940"><ele>882</ele></trkpt>
+<trkpt lat="22.766804" lon="120.700770"><ele>895</ele></trkpt>
+<trkpt lat="22.766356" lon="120.700755"><ele>899</ele></trkpt>
+<trkpt lat="22.765912" lon="120.700730"><ele>906</ele></trkpt>
+<trkpt lat="22.766018" lon="120.700493"><ele>914</ele></trkpt>
+<trkpt lat="22.766316" lon="120.700141"><ele>930</ele></trkpt>
+<trkpt lat="22.766647" lon="120.699820"><ele>947</ele></trkpt>
+<trkpt lat="22.767049" lon="120.699603"><ele>952</ele></trkpt>
+<trkpt lat="22.767412" lon="120.699326"><ele>950</ele></trkpt>
+<trkpt lat="22.767705" lon="120.698958"><ele>961</ele></trkpt>
+<trkpt lat="22.768091" lon="120.698718"><ele>974</ele></trkpt>
+<trkpt lat="22.767924" lon="120.698567"><ele>978</ele></trkpt>
+<trkpt lat="22.767495" lon="120.698529"><ele>985</ele></trkpt>
+<trkpt lat="22.767078" lon="120.698682"><ele>994</ele></trkpt>
+<trkpt lat="22.766633" lon="120.698711"><ele>1004</ele></trkpt>
+<trkpt lat="22.766187" lon="120.698703"><ele>1011</ele></trkpt>
+<trkpt lat="22.765754" lon="120.698600"><ele>1015</ele></trkpt>
+<trkpt lat="22.765313" lon="120.698511"><ele>1012</ele></trkpt>
+<trkpt lat="22.765475" lon="120.698203"><ele>1023</ele></trkpt>
+<trkpt lat="22.765861" lon="120.697959"><ele>1036</ele></trkpt>
+<trkpt lat="22.766278" lon="120.697778"><ele>1044</ele></trkpt>
+<trkpt lat="22.766458" lon="120.697408"><ele>1065</ele></trkpt>
+<trkpt lat="22.766362" lon="120.696933"><ele>1081</ele></trkpt>
+<trkpt lat="22.766331" lon="120.696490"><ele>1104</ele></trkpt>
+<trkpt lat="22.766237" lon="120.696214"><ele>1120</ele></trkpt>
+<trkpt lat="22.766402" lon="120.695870"><ele>1135</ele></trkpt>
+<trkpt lat="22.766698" lon="120.695551"><ele>1152</ele></trkpt>
+<trkpt lat="22.766880" lon="120.695116"><ele>1177</ele></trkpt>
+<trkpt lat="22.766986" lon="120.694642"><ele>1194</ele></trkpt>
+<trkpt lat="22.767011" lon="120.694178"><ele>1200</ele></trkpt>
+<trkpt lat="22.766812" lon="120.693750"><ele>1194</ele></trkpt>
+<trkpt lat="22.766458" lon="120.693885"><ele>1203</ele></trkpt>
+<trkpt lat="22.766035" lon="120.693790"><ele>1205</ele></trkpt>
+<trkpt lat="22.765606" lon="120.693646"><ele>1213</ele></trkpt>
+<trkpt lat="22.765222" lon="120.693400"><ele>1219</ele></trkpt>
+<trkpt lat="22.764927" lon="120.693033"><ele>1222</ele></trkpt>
+<trkpt lat="22.764555" lon="120.692794"><ele>1225</ele></trkpt>
+<trkpt lat="22.764220" lon="120.692482"><ele>1228</ele></trkpt>
+<trkpt lat="22.763927" lon="120.692115"><ele>1236</ele></trkpt>
+<trkpt lat="22.763907" lon="120.692047"><ele>1233</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

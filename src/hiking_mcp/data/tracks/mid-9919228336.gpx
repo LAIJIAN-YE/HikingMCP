@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 盡尾山東北峰：司馬限林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9919228336"><text>OpenStreetMap node 9919228336</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.428551" lon="121.013518"><ele>1936</ele><name>盡尾山東北峰</name></wpt>
+<wpt lat="24.424706" lon="121.013427"><name>登山口（司馬限林道）</name></wpt>
+<trk><name>中級山 盡尾山東北峰：司馬限林道</name>
+<trkseg>
+<trkpt lat="24.424706" lon="121.013427"><ele>1881</ele></trkpt>
+<trkpt lat="24.424695" lon="121.013887"><ele>1883</ele></trkpt>
+<trkpt lat="24.424991" lon="121.014210"><ele>1883</ele></trkpt>
+<trkpt lat="24.425432" lon="121.014294"><ele>1879</ele></trkpt>
+<trkpt lat="24.425867" lon="121.014415"><ele>1883</ele></trkpt>
+<trkpt lat="24.426302" lon="121.014534"><ele>1880</ele></trkpt>
+<trkpt lat="24.426736" lon="121.014494"><ele>1883</ele></trkpt>
+<trkpt lat="24.427180" lon="121.014448"><ele>1890</ele></trkpt>
+<trkpt lat="24.427625" lon="121.014496"><ele>1892</ele></trkpt>
+<trkpt lat="24.427718" lon="121.014199"><ele>1910</ele></trkpt>
+<trkpt lat="24.427685" lon="121.013838"><ele>1920</ele></trkpt>
+<trkpt lat="24.428009" lon="121.013540"><ele>1933</ele></trkpt>
+<trkpt lat="24.428414" lon="121.013462"><ele>1935</ele></trkpt>
+<trkpt lat="24.428551" lon="121.013518"><ele>1936</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

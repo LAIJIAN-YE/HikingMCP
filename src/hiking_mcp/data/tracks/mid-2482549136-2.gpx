@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 十字路山：鳩之澤登十字路山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549136"><text>OpenStreetMap node 2482549136</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.545575" lon="121.488927"><ele>1106</ele><name>十字路山</name></wpt>
+<wpt lat="24.545625" lon="121.507464"><name>登山口（燒水巷）</name></wpt>
+<trk><name>中級山 十字路山：鳩之澤登十字路山路線</name>
+<trkseg>
+<trkpt lat="24.545625" lon="121.507464"><ele>517</ele></trkpt>
+<trkpt lat="24.546075" lon="121.507457"><ele>511</ele></trkpt>
+<trkpt lat="24.546524" lon="121.507448"><ele>510</ele></trkpt>
+<trkpt lat="24.546704" lon="121.507143"><ele>526</ele></trkpt>
+<trkpt lat="24.546657" lon="121.506720"><ele>527</ele></trkpt>
+<trkpt lat="24.546729" lon="121.506264"><ele>536</ele></trkpt>
+<trkpt lat="24.546814" lon="121.506101"><ele>549</ele></trkpt>
+<trkpt lat="24.546949" lon="121.506123"><ele>565</ele></trkpt>
+<trkpt lat="24.547045" lon="121.506578"><ele>563</ele></trkpt>
+<trkpt lat="24.547445" lon="121.506708"><ele>568</ele></trkpt>
+<trkpt lat="24.547709" lon="121.506403"><ele>577</ele></trkpt>
+<trkpt lat="24.547390" lon="121.506279"><ele>583</ele></trkpt>
+<trkpt lat="24.547358" lon="121.505884"><ele>586</ele></trkpt>
+<trkpt lat="24.547748" lon="121.505702"><ele>600</ele></trkpt>
+<trkpt lat="24.548048" lon="121.505360"><ele>606</ele></trkpt>
+<trkpt lat="24.548026" lon="121.504948"><ele>619</ele></trkpt>
+<trkpt lat="24.547946" lon="121.504549"><ele>627</ele></trkpt>
+<trkpt lat="24.548058" lon="121.504071"><ele>645</ele></trkpt>
+<trkpt lat="24.548130" lon="121.503591"><ele>667</ele></trkpt>
+<trkpt lat="24.548105" lon="121.503100"><ele>703</ele></trkpt>
+<trkpt lat="24.548211" lon="121.502620"><ele>733</ele></trkpt>
+<trkpt lat="24.548277" lon="121.502131"><ele>759</ele></trkpt>
+<trkpt lat="24.548366" lon="121.501713"><ele>785</ele></trkpt>
+<trkpt lat="24.548136" lon="121.501321"><ele>799</ele></trkpt>
+<trkpt lat="24.548344" lon="121.500884"><ele>818</ele></trkpt>
+<trkpt lat="24.548357" lon="121.500399"><ele>836</ele></trkpt>
+<trkpt lat="24.548254" lon="121.499931"><ele>842</ele></trkpt>
+<trkpt lat="24.547912" lon="121.499623"><ele>839</ele></trkpt>
+<trkpt lat="24.547865" lon="121.499160"><ele>856</ele></trkpt>
+<trkpt lat="24.547742" lon="121.498695"><ele>862</ele></trkpt>
+<trkpt lat="24.547857" lon="121.498238"><ele>880</ele></trkpt>
+<trkpt lat="24.547763" lon="121.497757"><ele>886</ele></trkpt>
+<trkpt lat="24.547470" lon="121.497395"><ele>885</ele></trkpt>
+<trkpt lat="24.547150" lon="121.497086"><ele>878</ele></trkpt>
+<trkpt lat="24.546964" lon="121.496641"><ele>866</ele></trkpt>
+<trkpt lat="24.546895" lon="121.496156"><ele>857</ele></trkpt>
+<trkpt lat="24.546644" lon="121.495753"><ele>865</ele></trkpt>
+<trkpt lat="24.546521" lon="121.495293"><ele>877</ele></trkpt>
+<trkpt lat="24.546469" lon="121.494802"><ele>886</ele></trkpt>
+<trkpt lat="24.546114" lon="121.494528"><ele>892</ele></trkpt>
+<trkpt lat="24.545723" lon="121.494303"><ele>899</ele></trkpt>
+<trkpt lat="24.545491" lon="121.494046"><ele>909</ele></trkpt>
+<trkpt lat="24.545556" lon="121.493636"><ele>925</ele></trkpt>
+<trkpt lat="24.545554" lon="121.493151"><ele>944</ele></trkpt>
+<trkpt lat="24.545536" lon="121.492663"><ele>972</ele></trkpt>
+<trkpt lat="24.545460" lon="121.492189"><ele>1000</ele></trkpt>
+<trkpt lat="24.545289" lon="121.491735"><ele>1013</ele></trkpt>
+<trkpt lat="24.545046" lon="121.491332"><ele>1031</ele></trkpt>
+<trkpt lat="24.545083" lon="121.490845"><ele>1049</ele></trkpt>
+<trkpt lat="24.545219" lon="121.490376"><ele>1059</ele></trkpt>
+<trkpt lat="24.545424" lon="121.489941"><ele>1084</ele></trkpt>
+<trkpt lat="24.545490" lon="121.489467"><ele>1099</ele></trkpt>
+<trkpt lat="24.545603" lon="121.489009"><ele>1112</ele></trkpt>
+<trkpt lat="24.545575" lon="121.488927"><ele>1112</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 太平山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4129372626"><text>OpenStreetMap node 4129372626</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.563908" lon="120.602401"><ele>1106</ele><name>太平山</name></wpt>
+<wpt lat="23.562982" lon="120.603555"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 太平山：路線 1</name>
+<trkseg>
+<trkpt lat="23.562982" lon="120.603555"><ele>1042</ele></trkpt>
+<trkpt lat="23.562890" lon="120.603076"><ele>1050</ele></trkpt>
+<trkpt lat="23.562931" lon="120.602614"><ele>1057</ele></trkpt>
+<trkpt lat="23.563250" lon="120.602959"><ele>1069</ele></trkpt>
+<trkpt lat="23.563616" lon="120.603236"><ele>1074</ele></trkpt>
+<trkpt lat="23.563952" lon="120.603491"><ele>1079</ele></trkpt>
+<trkpt lat="23.563818" lon="120.603106"><ele>1085</ele></trkpt>
+<trkpt lat="23.563915" lon="120.602802"><ele>1094</ele></trkpt>
+<trkpt lat="23.563912" lon="120.602447"><ele>1096</ele></trkpt>
+<trkpt lat="23.563908" lon="120.602401"><ele>1096</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

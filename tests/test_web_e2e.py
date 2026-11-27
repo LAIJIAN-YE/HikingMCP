@@ -1038,3 +1038,29 @@ def test_live_yushan_api(page: Page, server_url: str):
         "park": "玉山", "cabin": "排雲山莊", "year": nxt.year, "month": nxt.month}, timeout=120_000)
     assert r.ok
     assert r.json()["cabin"] == "排雲山莊"
+
+
+def test_mid_peaks_tab(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="郊山步道").click()
+    page.locator("#trKindSeg button[data-kind=mid]").click()
+    expect(page.locator("#trSummary")).to_contain_text("中級山", timeout=15_000)
+    rows = page.locator("#trList tbody tr")
+    total = rows.count()
+    assert total >= 200
+    # 標高篩選
+    page.locator("#trBand").select_option("2500")
+    expect(page.locator("#trList tbody tr").first.locator("td").nth(2)).to_contain_text(re.compile(r"2,[5-9]\d\d m"))
+    assert page.locator("#trList tbody tr").count() < total
+    # 取消「只看有登頂路線的」會列出更多
+    page.locator("#trBand").select_option("0")
+    page.locator("#trRouted").uncheck()
+    expect(page.locator("#trSummary")).to_contain_text("列出")
+    assert page.locator("#trList tbody tr").count() > total
+    page.locator("#trRouted").check()
+    # 點山名開面板：路線卡、登山口導航、GPX
+    page.locator("#trList button[data-mid]").first.click()
+    sheet = page.locator("#peakSheet")
+    expect(sheet.locator(".routecards li").first).to_be_visible()
+    expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/mid-\d+(-\d)?\.gpx$"))
+    expect(sheet).to_contain_text("入山申請")

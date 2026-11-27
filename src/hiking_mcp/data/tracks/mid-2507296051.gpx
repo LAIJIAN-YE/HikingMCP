@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 外鳥嘴山：元氣步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2507296051"><text>OpenStreetMap node 2507296051</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.765400" lon="121.292829"><ele>1350</ele><name>外鳥嘴山</name></wpt>
+<wpt lat="24.767829" lon="121.281167"><name>登山口（楓林大道）</name></wpt>
+<trk><name>中級山 外鳥嘴山：元氣步道</name>
+<trkseg>
+<trkpt lat="24.767829" lon="121.281167"><ele>725</ele></trkpt>
+<trkpt lat="24.767474" lon="121.281465"><ele>728</ele></trkpt>
+<trkpt lat="24.767182" lon="121.281829"><ele>730</ele></trkpt>
+<trkpt lat="24.766762" lon="121.282005"><ele>734</ele></trkpt>
+<trkpt lat="24.766326" lon="121.282120"><ele>733</ele></trkpt>
+<trkpt lat="24.765877" lon="121.282141"><ele>733</ele></trkpt>
+<trkpt lat="24.765436" lon="121.282219"><ele>736</ele></trkpt>
+<trkpt lat="24.765211" lon="121.282637"><ele>752</ele></trkpt>
+<trkpt lat="24.764882" lon="121.282974"><ele>756</ele></trkpt>
+<trkpt lat="24.764510" lon="121.283215"><ele>772</ele></trkpt>
+<trkpt lat="24.764300" lon="121.283069"><ele>786</ele></trkpt>
+<trkpt lat="24.764124" lon="121.283205"><ele>795</ele></trkpt>
+<trkpt lat="24.764015" lon="121.283412"><ele>796</ele></trkpt>
+<trkpt lat="24.763941" lon="121.283423"><ele>798</ele></trkpt>
+<trkpt lat="24.763885" lon="121.283361"><ele>801</ele></trkpt>
+<trkpt lat="24.763620" lon="121.283411"><ele>819</ele></trkpt>
+<trkpt lat="24.763232" lon="121.283450"><ele>841</ele></trkpt>
+<trkpt lat="24.762842" lon="121.283456"><ele>851</ele></trkpt>
+<trkpt lat="24.762555" lon="121.283828"><ele>872</ele></trkpt>
+<trkpt lat="24.762308" lon="121.284241"><ele>899</ele></trkpt>
+<trkpt lat="24.762063" lon="121.284644"><ele>921</ele></trkpt>
+<trkpt lat="24.761676" lon="121.284878"><ele>947</ele></trkpt>
+<trkpt lat="24.761252" lon="121.284978"><ele>962</ele></trkpt>
+<trkpt lat="24.761014" lon="121.285388"><ele>995</ele></trkpt>
+<trkpt lat="24.760905" lon="121.285866"><ele>1017</ele></trkpt>
+<trkpt lat="24.760982" lon="121.286351"><ele>1050</ele></trkpt>
+<trkpt lat="24.761269" lon="121.286718"><ele>1083</ele></trkpt>
+<trkpt lat="24.761700" lon="121.286860"><ele>1089</ele></trkpt>
+<trkpt lat="24.761908" lon="121.287298"><ele>1104</ele></trkpt>
+<trkpt lat="24.762075" lon="121.287747"><ele>1120</ele></trkpt>
+<trkpt lat="24.762270" lon="121.288186"><ele>1129</ele></trkpt>
+<trkpt lat="24.762250" lon="121.288671"><ele>1143</ele></trkpt>
+<trkpt lat="24.762523" lon="121.289028"><ele>1152</ele></trkpt>
+<trkpt lat="24.762822" lon="121.289385"><ele>1167</ele></trkpt>
+<trkpt lat="24.763244" lon="121.289554"><ele>1177</ele></trkpt>
+<trkpt lat="24.763591" lon="121.289852"><ele>1176</ele></trkpt>
+<trkpt lat="24.763854" lon="121.290225"><ele>1208</ele></trkpt>
+<trkpt lat="24.764243" lon="121.290464"><ele>1224</ele></trkpt>
+<trkpt lat="24.764591" lon="121.290769"><ele>1250</ele></trkpt>
+<trkpt lat="24.764937" lon="121.291038"><ele>1270</ele></trkpt>
+<trkpt lat="24.765188" lon="121.291441"><ele>1282</ele></trkpt>
+<trkpt lat="24.765237" lon="121.291931"><ele>1308</ele></trkpt>
+<trkpt lat="24.765306" lon="121.292418"><ele>1324</ele></trkpt>
+<trkpt lat="24.765400" lon="121.292829"><ele>1330</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

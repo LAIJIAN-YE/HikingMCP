@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 佐得寒山：由泰雅路七段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482550726"><text>OpenStreetMap node 2482550726</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.438606" lon="121.356413"><ele>2081</ele><name>佐得寒山</name></wpt>
+<wpt lat="24.430515" lon="121.364338"><name>登山口（泰雅路七段）</name></wpt>
+<trk><name>中級山 佐得寒山：由泰雅路七段</name>
+<trkseg>
+<trkpt lat="24.430515" lon="121.364338"><ele>1309</ele></trkpt>
+<trkpt lat="24.430955" lon="121.364232"><ele>1328</ele></trkpt>
+<trkpt lat="24.431375" lon="121.364272"><ele>1349</ele></trkpt>
+<trkpt lat="24.431320" lon="121.364679"><ele>1360</ele></trkpt>
+<trkpt lat="24.431388" lon="121.365066"><ele>1392</ele></trkpt>
+<trkpt lat="24.431726" lon="121.365366"><ele>1428</ele></trkpt>
+<trkpt lat="24.432095" lon="121.365619"><ele>1454</ele></trkpt>
+<trkpt lat="24.432217" lon="121.366051"><ele>1466</ele></trkpt>
+<trkpt lat="24.432296" lon="121.366517"><ele>1482</ele></trkpt>
+<trkpt lat="24.432663" lon="121.366803"><ele>1518</ele></trkpt>
+<trkpt lat="24.432998" lon="121.367127"><ele>1546</ele></trkpt>
+<trkpt lat="24.433304" lon="121.367476"><ele>1574</ele></trkpt>
+<trkpt lat="24.433753" lon="121.367476"><ele>1590</ele></trkpt>
+<trkpt lat="24.434190" lon="121.367406"><ele>1607</ele></trkpt>
+<trkpt lat="24.434605" lon="121.367215"><ele>1629</ele></trkpt>
+<trkpt lat="24.435005" lon="121.366990"><ele>1654</ele></trkpt>
+<trkpt lat="24.435403" lon="121.366761"><ele>1683</ele></trkpt>
+<trkpt lat="24.435823" lon="121.366587"><ele>1704</ele></trkpt>
+<trkpt lat="24.436154" lon="121.366318"><ele>1725</ele></trkpt>
+<trkpt lat="24.436324" lon="121.365861"><ele>1733</ele></trkpt>
+<trkpt lat="24.436324" lon="121.365367"><ele>1730</ele></trkpt>
+<trkpt lat="24.436547" lon="121.364949"><ele>1728</ele></trkpt>
+<trkpt lat="24.436700" lon="121.364496"><ele>1737</ele></trkpt>
+<trkpt lat="24.436659" lon="121.364018"><ele>1742</ele></trkpt>
+<trkpt lat="24.436617" lon="121.363531"><ele>1763</ele></trkpt>
+<trkpt lat="24.436658" lon="121.363040"><ele>1790</ele></trkpt>
+<trkpt lat="24.436775" lon="121.362572"><ele>1809</ele></trkpt>
+<trkpt lat="24.436992" lon="121.362139"><ele>1836</ele></trkpt>
+<trkpt lat="24.437222" lon="121.361715"><ele>1862</ele></trkpt>
+<trkpt lat="24.437482" lon="121.361316"><ele>1886</ele></trkpt>
+<trkpt lat="24.437807" lon="121.360975"><ele>1906</ele></trkpt>
+<trkpt lat="24.437940" lon="121.360512"><ele>1929</ele></trkpt>
+<trkpt lat="24.437928" lon="121.360031"><ele>1939</ele></trkpt>
+<trkpt lat="24.437894" lon="121.359546"><ele>1953</ele></trkpt>
+<trkpt lat="24.437999" lon="121.359070"><ele>1976</ele></trkpt>
+<trkpt lat="24.438183" lon="121.358622"><ele>1998</ele></trkpt>
+<trkpt lat="24.438233" lon="121.358131"><ele>2028</ele></trkpt>
+<trkpt lat="24.438239" lon="121.357637"><ele>2047</ele></trkpt>
+<trkpt lat="24.438337" lon="121.357163"><ele>2074</ele></trkpt>
+<trkpt lat="24.438492" lon="121.356699"><ele>2078</ele></trkpt>
+<trkpt lat="24.438606" lon="121.356413"><ele>2077</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

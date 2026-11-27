@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 拇指峰：五指山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3363324945"><text>OpenStreetMap node 3363324945</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.637216" lon="121.090854"><ele>1022</ele><name>拇指峰</name></wpt>
+<wpt lat="24.629867" lon="121.085451"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 拇指峰：五指山登山步道</name>
+<trkseg>
+<trkpt lat="24.629867" lon="121.085451"><ele>837</ele></trkpt>
+<trkpt lat="24.630243" lon="121.085298"><ele>847</ele></trkpt>
+<trkpt lat="24.630689" lon="121.085264"><ele>849</ele></trkpt>
+<trkpt lat="24.631126" lon="121.085363"><ele>862</ele></trkpt>
+<trkpt lat="24.631575" lon="121.085369"><ele>875</ele></trkpt>
+<trkpt lat="24.631773" lon="121.085808"><ele>857</ele></trkpt>
+<trkpt lat="24.631923" lon="121.086274"><ele>862</ele></trkpt>
+<trkpt lat="24.632256" lon="121.086598"><ele>879</ele></trkpt>
+<trkpt lat="24.632481" lon="121.086941"><ele>885</ele></trkpt>
+<trkpt lat="24.632375" lon="121.087418"><ele>866</ele></trkpt>
+<trkpt lat="24.632509" lon="121.087884"><ele>865</ele></trkpt>
+<trkpt lat="24.632581" lon="121.088328"><ele>868</ele></trkpt>
+<trkpt lat="24.632950" lon="121.088552"><ele>857</ele></trkpt>
+<trkpt lat="24.633324" lon="121.088815"><ele>862</ele></trkpt>
+<trkpt lat="24.633765" lon="121.088777"><ele>877</ele></trkpt>
+<trkpt lat="24.634104" lon="121.089001"><ele>892</ele></trkpt>
+<trkpt lat="24.634466" lon="121.089280"><ele>903</ele></trkpt>
+<trkpt lat="24.634763" lon="121.089644"><ele>932</ele></trkpt>
+<trkpt lat="24.635133" lon="121.089888"><ele>938</ele></trkpt>
+<trkpt lat="24.635216" lon="121.090341"><ele>946</ele></trkpt>
+<trkpt lat="24.635601" lon="121.090583"><ele>958</ele></trkpt>
+<trkpt lat="24.635982" lon="121.090844"><ele>977</ele></trkpt>
+<trkpt lat="24.636402" lon="121.090995"><ele>992</ele></trkpt>
+<trkpt lat="24.636844" lon="121.090999"><ele>1007</ele></trkpt>
+<trkpt lat="24.637216" lon="121.090854"><ele>1016</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

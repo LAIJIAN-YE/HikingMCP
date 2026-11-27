@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 四天王山：四天王山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4122490947"><text>OpenStreetMap node 4122490947</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.508257" lon="120.653967"><ele>1458</ele><name>四天王山</name></wpt>
+<wpt lat="23.505481" lon="120.661236"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 四天王山：四天王山步道</name>
+<trkseg>
+<trkpt lat="23.505481" lon="120.661236"><ele>1161</ele></trkpt>
+<trkpt lat="23.505677" lon="120.660846"><ele>1165</ele></trkpt>
+<trkpt lat="23.506047" lon="120.660669"><ele>1167</ele></trkpt>
+<trkpt lat="23.505616" lon="120.660548"><ele>1186</ele></trkpt>
+<trkpt lat="23.505704" lon="120.660281"><ele>1193</ele></trkpt>
+<trkpt lat="23.505936" lon="120.659875"><ele>1215</ele></trkpt>
+<trkpt lat="23.505921" lon="120.659388"><ele>1233</ele></trkpt>
+<trkpt lat="23.505852" lon="120.658910"><ele>1259</ele></trkpt>
+<trkpt lat="23.505961" lon="120.658484"><ele>1276</ele></trkpt>
+<trkpt lat="23.506064" lon="120.658218"><ele>1277</ele></trkpt>
+<trkpt lat="23.505809" lon="120.657821"><ele>1293</ele></trkpt>
+<trkpt lat="23.505511" lon="120.657461"><ele>1319</ele></trkpt>
+<trkpt lat="23.505567" lon="120.657018"><ele>1328</ele></trkpt>
+<trkpt lat="23.505959" lon="120.656809"><ele>1331</ele></trkpt>
+<trkpt lat="23.506152" lon="120.656384"><ele>1338</ele></trkpt>
+<trkpt lat="23.506223" lon="120.655905"><ele>1347</ele></trkpt>
+<trkpt lat="23.506416" lon="120.655514"><ele>1353</ele></trkpt>
+<trkpt lat="23.506583" lon="120.655121"><ele>1357</ele></trkpt>
+<trkpt lat="23.506607" lon="120.654636"><ele>1381</ele></trkpt>
+<trkpt lat="23.506793" lon="120.654363"><ele>1385</ele></trkpt>
+<trkpt lat="23.507190" lon="120.654158"><ele>1406</ele></trkpt>
+<trkpt lat="23.507405" lon="120.653735"><ele>1413</ele></trkpt>
+<trkpt lat="23.507659" lon="120.653363"><ele>1433</ele></trkpt>
+<trkpt lat="23.507836" lon="120.653530"><ele>1445</ele></trkpt>
+<trkpt lat="23.508135" lon="120.653841"><ele>1460</ele></trkpt>
+<trkpt lat="23.508257" lon="120.653967"><ele>1452</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

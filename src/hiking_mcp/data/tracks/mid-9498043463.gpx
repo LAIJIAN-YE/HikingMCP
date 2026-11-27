@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 南東眼山東北峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9498043463"><text>OpenStreetMap node 9498043463</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.050139" lon="121.104291"><ele>1828</ele><name>南東眼山東北峰</name></wpt>
+<wpt lat="24.037055" lon="121.100408"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 南東眼山東北峰：路線 1</name>
+<trkseg>
+<trkpt lat="24.037055" lon="121.100408"><ele>1550</ele></trkpt>
+<trkpt lat="24.037373" lon="121.100406"><ele>1555</ele></trkpt>
+<trkpt lat="24.037773" lon="121.100601"><ele>1562</ele></trkpt>
+<trkpt lat="24.038085" lon="121.100880"><ele>1559</ele></trkpt>
+<trkpt lat="24.038530" lon="121.100887"><ele>1558</ele></trkpt>
+<trkpt lat="24.038971" lon="121.100939"><ele>1561</ele></trkpt>
+<trkpt lat="24.039418" lon="121.100985"><ele>1561</ele></trkpt>
+<trkpt lat="24.039817" lon="121.101175"><ele>1556</ele></trkpt>
+<trkpt lat="24.040231" lon="121.101149"><ele>1561</ele></trkpt>
+<trkpt lat="24.040604" lon="121.101127"><ele>1563</ele></trkpt>
+<trkpt lat="24.040852" lon="121.100760"><ele>1591</ele></trkpt>
+<trkpt lat="24.041093" lon="121.100377"><ele>1608</ele></trkpt>
+<trkpt lat="24.041208" lon="121.100026"><ele>1635</ele></trkpt>
+<trkpt lat="24.041387" lon="121.099715"><ele>1653</ele></trkpt>
+<trkpt lat="24.041603" lon="121.099516"><ele>1666</ele></trkpt>
+<trkpt lat="24.041900" lon="121.099282"><ele>1673</ele></trkpt>
+<trkpt lat="24.042243" lon="121.099030"><ele>1680</ele></trkpt>
+<trkpt lat="24.042568" lon="121.098960"><ele>1683</ele></trkpt>
+<trkpt lat="24.042908" lon="121.098880"><ele>1684</ele></trkpt>
+<trkpt lat="24.043291" lon="121.098677"><ele>1678</ele></trkpt>
+<trkpt lat="24.043394" lon="121.098297"><ele>1710</ele></trkpt>
+<trkpt lat="24.043794" lon="121.098186"><ele>1718</ele></trkpt>
+<trkpt lat="24.044184" lon="121.098063"><ele>1723</ele></trkpt>
+<trkpt lat="24.044297" lon="121.097685"><ele>1734</ele></trkpt>
+<trkpt lat="24.044495" lon="121.097384"><ele>1751</ele></trkpt>
+<trkpt lat="24.044773" lon="121.097144"><ele>1769</ele></trkpt>
+<trkpt lat="24.045041" lon="121.096861"><ele>1785</ele></trkpt>
+<trkpt lat="24.045161" lon="121.096593"><ele>1801</ele></trkpt>
+<trkpt lat="24.045102" lon="121.096238"><ele>1810</ele></trkpt>
+<trkpt lat="24.045451" lon="121.096189"><ele>1823</ele></trkpt>
+<trkpt lat="24.045845" lon="121.096228"><ele>1835</ele></trkpt>
+<trkpt lat="24.046100" lon="121.096579"><ele>1834</ele></trkpt>
+<trkpt lat="24.046369" lon="121.096863"><ele>1831</ele></trkpt>
+<trkpt lat="24.046431" lon="121.097342"><ele>1819</ele></trkpt>
+<trkpt lat="24.046393" lon="121.097821"><ele>1805</ele></trkpt>
+<trkpt lat="24.046285" lon="121.098276"><ele>1794</ele></trkpt>
+<trkpt lat="24.046228" lon="121.098751"><ele>1781</ele></trkpt>
+<trkpt lat="24.046461" lon="121.099155"><ele>1775</ele></trkpt>
+<trkpt lat="24.046355" lon="121.099614"><ele>1771</ele></trkpt>
+<trkpt lat="24.046488" lon="121.100064"><ele>1769</ele></trkpt>
+<trkpt lat="24.046748" lon="121.100438"><ele>1773</ele></trkpt>
+<trkpt lat="24.046943" lon="121.100880"><ele>1769</ele></trkpt>
+<trkpt lat="24.047057" lon="121.101356"><ele>1762</ele></trkpt>
+<trkpt lat="24.047084" lon="121.101845"><ele>1760</ele></trkpt>
+<trkpt lat="24.047084" lon="121.102338"><ele>1753</ele></trkpt>
+<trkpt lat="24.047011" lon="121.102819"><ele>1741</ele></trkpt>
+<trkpt lat="24.047327" lon="121.103128"><ele>1746</ele></trkpt>
+<trkpt lat="24.047750" lon="121.103292"><ele>1771</ele></trkpt>
+<trkpt lat="24.048145" lon="121.103525"><ele>1793</ele></trkpt>
+<trkpt lat="24.048571" lon="121.103501"><ele>1803</ele></trkpt>
+<trkpt lat="24.048990" lon="121.103342"><ele>1806</ele></trkpt>
+<trkpt lat="24.049250" lon="121.103691"><ele>1815</ele></trkpt>
+<trkpt lat="24.049485" lon="121.104087"><ele>1825</ele></trkpt>
+<trkpt lat="24.049867" lon="121.104333"><ele>1823</ele></trkpt>
+<trkpt lat="24.050139" lon="121.104291"><ele>1823</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

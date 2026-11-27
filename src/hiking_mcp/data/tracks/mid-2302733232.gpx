@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 立鷹山：立鷹山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2302733232"><text>OpenStreetMap node 2302733232</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.080875" lon="121.171407"><ele>2220</ele><name>立鷹山</name></wpt>
+<wpt lat="24.075074" lon="121.168816"><name>登山口（仁和路）</name></wpt>
+<trk><name>中級山 立鷹山：立鷹山步道</name>
+<trkseg>
+<trkpt lat="24.075074" lon="121.168816"><ele>2044</ele></trkpt>
+<trkpt lat="24.074739" lon="121.168880"><ele>2041</ele></trkpt>
+<trkpt lat="24.075110" lon="121.169148"><ele>2049</ele></trkpt>
+<trkpt lat="24.075454" lon="121.169447"><ele>2065</ele></trkpt>
+<trkpt lat="24.075820" lon="121.169714"><ele>2076</ele></trkpt>
+<trkpt lat="24.076227" lon="121.169921"><ele>2096</ele></trkpt>
+<trkpt lat="24.076634" lon="121.170037"><ele>2100</ele></trkpt>
+<trkpt lat="24.077050" lon="121.170161"><ele>2108</ele></trkpt>
+<trkpt lat="24.077477" lon="121.170021"><ele>2118</ele></trkpt>
+<trkpt lat="24.077908" lon="121.170037"><ele>2128</ele></trkpt>
+<trkpt lat="24.078354" lon="121.170067"><ele>2133</ele></trkpt>
+<trkpt lat="24.078766" lon="121.170250"><ele>2147</ele></trkpt>
+<trkpt lat="24.079209" lon="121.170313"><ele>2162</ele></trkpt>
+<trkpt lat="24.079616" lon="121.170124"><ele>2164</ele></trkpt>
+<trkpt lat="24.080038" lon="121.169960"><ele>2177</ele></trkpt>
+<trkpt lat="24.080472" lon="121.170066"><ele>2188</ele></trkpt>
+<trkpt lat="24.080891" lon="121.170130"><ele>2202</ele></trkpt>
+<trkpt lat="24.081152" lon="121.170359"><ele>2208</ele></trkpt>
+<trkpt lat="24.080763" lon="121.170486"><ele>2212</ele></trkpt>
+<trkpt lat="24.080381" lon="121.170671"><ele>2211</ele></trkpt>
+<trkpt lat="24.080615" lon="121.171076"><ele>2214</ele></trkpt>
+<trkpt lat="24.080779" lon="121.171508"><ele>2219</ele></trkpt>
+<trkpt lat="24.080875" lon="121.171407"><ele>2218</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

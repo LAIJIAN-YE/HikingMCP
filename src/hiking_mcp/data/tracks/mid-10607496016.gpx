@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東過坑山：卓社林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10607496016"><text>OpenStreetMap node 10607496016</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.886401" lon="121.003418"><ele>1510</ele><name>東過坑山</name></wpt>
+<wpt lat="23.898780" lon="121.007483"><name>登山口（卓社林道）</name></wpt>
+<trk><name>中級山 東過坑山：卓社林道</name>
+<trkseg>
+<trkpt lat="23.898780" lon="121.007483"><ele>1304</ele></trkpt>
+<trkpt lat="23.898346" lon="121.007606"><ele>1307</ele></trkpt>
+<trkpt lat="23.897914" lon="121.007742"><ele>1308</ele></trkpt>
+<trkpt lat="23.897475" lon="121.007846"><ele>1315</ele></trkpt>
+<trkpt lat="23.897032" lon="121.007920"><ele>1319</ele></trkpt>
+<trkpt lat="23.896604" lon="121.008046"><ele>1322</ele></trkpt>
+<trkpt lat="23.896323" lon="121.008426"><ele>1323</ele></trkpt>
+<trkpt lat="23.895959" lon="121.008692"><ele>1320</ele></trkpt>
+<trkpt lat="23.895517" lon="121.008762"><ele>1319</ele></trkpt>
+<trkpt lat="23.895069" lon="121.008768"><ele>1322</ele></trkpt>
+<trkpt lat="23.894661" lon="121.008931"><ele>1337</ele></trkpt>
+<trkpt lat="23.894215" lon="121.008939"><ele>1337</ele></trkpt>
+<trkpt lat="23.893768" lon="121.008941"><ele>1343</ele></trkpt>
+<trkpt lat="23.893324" lon="121.008866"><ele>1349</ele></trkpt>
+<trkpt lat="23.892879" lon="121.008797"><ele>1356</ele></trkpt>
+<trkpt lat="23.892480" lon="121.008582"><ele>1361</ele></trkpt>
+<trkpt lat="23.892121" lon="121.008302"><ele>1376</ele></trkpt>
+<trkpt lat="23.891843" lon="121.007920"><ele>1370</ele></trkpt>
+<trkpt lat="23.891416" lon="121.007781"><ele>1382</ele></trkpt>
+<trkpt lat="23.891022" lon="121.007589"><ele>1379</ele></trkpt>
+<trkpt lat="23.890589" lon="121.007513"><ele>1389</ele></trkpt>
+<trkpt lat="23.890143" lon="121.007489"><ele>1404</ele></trkpt>
+<trkpt lat="23.889694" lon="121.007459"><ele>1419</ele></trkpt>
+<trkpt lat="23.889268" lon="121.007352"><ele>1414</ele></trkpt>
+<trkpt lat="23.889089" lon="121.006904"><ele>1409</ele></trkpt>
+<trkpt lat="23.889152" lon="121.006425"><ele>1413</ele></trkpt>
+<trkpt lat="23.888993" lon="121.006036"><ele>1415</ele></trkpt>
+<trkpt lat="23.888644" lon="121.006281"><ele>1414</ele></trkpt>
+<trkpt lat="23.888405" lon="121.005971"><ele>1427</ele></trkpt>
+<trkpt lat="23.888016" lon="121.006200"><ele>1425</ele></trkpt>
+<trkpt lat="23.887744" lon="121.006088"><ele>1429</ele></trkpt>
+<trkpt lat="23.887467" lon="121.005885"><ele>1433</ele></trkpt>
+<trkpt lat="23.887043" lon="121.006023"><ele>1439</ele></trkpt>
+<trkpt lat="23.887060" lon="121.005742"><ele>1450</ele></trkpt>
+<trkpt lat="23.886907" lon="121.005381"><ele>1465</ele></trkpt>
+<trkpt lat="23.886841" lon="121.004956"><ele>1479</ele></trkpt>
+<trkpt lat="23.886967" lon="121.004584"><ele>1487</ele></trkpt>
+<trkpt lat="23.887030" lon="121.004127"><ele>1497</ele></trkpt>
+<trkpt lat="23.886824" lon="121.003725"><ele>1494</ele></trkpt>
+<trkpt lat="23.886453" lon="121.003500"><ele>1514</ele></trkpt>
+<trkpt lat="23.886401" lon="121.003418"><ele>1511</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

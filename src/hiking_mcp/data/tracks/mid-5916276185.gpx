@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鵝公髻東北峰：鵝公髻山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5916276185"><text>OpenStreetMap node 5916276185</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.618751" lon="121.084293"><ele>1179</ele><name>鵝公髻東北峰</name></wpt>
+<wpt lat="24.617147" lon="121.093366"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 鵝公髻東北峰：鵝公髻山步道</name>
+<trkseg>
+<trkpt lat="24.617147" lon="121.093366"><ele>894</ele></trkpt>
+<trkpt lat="24.617476" lon="121.093035"><ele>906</ele></trkpt>
+<trkpt lat="24.617559" lon="121.092553"><ele>917</ele></trkpt>
+<trkpt lat="24.617531" lon="121.092063"><ele>936</ele></trkpt>
+<trkpt lat="24.617876" lon="121.091790"><ele>944</ele></trkpt>
+<trkpt lat="24.618048" lon="121.091340"><ele>942</ele></trkpt>
+<trkpt lat="24.618042" lon="121.090846"><ele>953</ele></trkpt>
+<trkpt lat="24.618060" lon="121.090352"><ele>964</ele></trkpt>
+<trkpt lat="24.618213" lon="121.089900"><ele>967</ele></trkpt>
+<trkpt lat="24.618361" lon="121.089458"><ele>973</ele></trkpt>
+<trkpt lat="24.618194" lon="121.089002"><ele>985</ele></trkpt>
+<trkpt lat="24.617985" lon="121.088564"><ele>999</ele></trkpt>
+<trkpt lat="24.618090" lon="121.088151"><ele>1008</ele></trkpt>
+<trkpt lat="24.618311" lon="121.087859"><ele>1021</ele></trkpt>
+<trkpt lat="24.617935" lon="121.087590"><ele>1042</ele></trkpt>
+<trkpt lat="24.617607" lon="121.087263"><ele>1062</ele></trkpt>
+<trkpt lat="24.617274" lon="121.086941"><ele>1076</ele></trkpt>
+<trkpt lat="24.617145" lon="121.086573"><ele>1087</ele></trkpt>
+<trkpt lat="24.617334" lon="121.086152"><ele>1096</ele></trkpt>
+<trkpt lat="24.617402" lon="121.085670"><ele>1106</ele></trkpt>
+<trkpt lat="24.617373" lon="121.085176"><ele>1118</ele></trkpt>
+<trkpt lat="24.617274" lon="121.084713"><ele>1139</ele></trkpt>
+<trkpt lat="24.617456" lon="121.084407"><ele>1148</ele></trkpt>
+<trkpt lat="24.617891" lon="121.084302"><ele>1155</ele></trkpt>
+<trkpt lat="24.618252" lon="121.084055"><ele>1169</ele></trkpt>
+<trkpt lat="24.618661" lon="121.084227"><ele>1175</ele></trkpt>
+<trkpt lat="24.618751" lon="121.084293"><ele>1179</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

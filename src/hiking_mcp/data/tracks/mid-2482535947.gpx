@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 烏夫冬山：由台20臨105線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482535947"><text>OpenStreetMap node 2482535947</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.248721" lon="120.838020"><ele>1822</ele><name>烏夫冬山</name></wpt>
+<wpt lat="23.260838" lon="120.844735"><name>登山口（台20臨105線）</name></wpt>
+<trk><name>中級山 烏夫冬山：由台20臨105線</name>
+<trkseg>
+<trkpt lat="23.260838" lon="120.844735"><ele>1047</ele></trkpt>
+<trkpt lat="23.260461" lon="120.844997"><ele>1069</ele></trkpt>
+<trkpt lat="23.260236" lon="120.845286"><ele>1099</ele></trkpt>
+<trkpt lat="23.259859" lon="120.845417"><ele>1115</ele></trkpt>
+<trkpt lat="23.259688" lon="120.845842"><ele>1135</ele></trkpt>
+<trkpt lat="23.259419" lon="120.846156"><ele>1154</ele></trkpt>
+<trkpt lat="23.259026" lon="120.845920"><ele>1183</ele></trkpt>
+<trkpt lat="23.258643" lon="120.845675"><ele>1211</ele></trkpt>
+<trkpt lat="23.258223" lon="120.845521"><ele>1236</ele></trkpt>
+<trkpt lat="23.257797" lon="120.845493"><ele>1257</ele></trkpt>
+<trkpt lat="23.257427" lon="120.845266"><ele>1284</ele></trkpt>
+<trkpt lat="23.257016" lon="120.845067"><ele>1307</ele></trkpt>
+<trkpt lat="23.256766" lon="120.844671"><ele>1323</ele></trkpt>
+<trkpt lat="23.256563" lon="120.844236"><ele>1328</ele></trkpt>
+<trkpt lat="23.256344" lon="120.843815"><ele>1339</ele></trkpt>
+<trkpt lat="23.256002" lon="120.843504"><ele>1359</ele></trkpt>
+<trkpt lat="23.255643" lon="120.843226"><ele>1378</ele></trkpt>
+<trkpt lat="23.255365" lon="120.842842"><ele>1393</ele></trkpt>
+<trkpt lat="23.255082" lon="120.842461"><ele>1422</ele></trkpt>
+<trkpt lat="23.254785" lon="120.842102"><ele>1449</ele></trkpt>
+<trkpt lat="23.254391" lon="120.841890"><ele>1485</ele></trkpt>
+<trkpt lat="23.254091" lon="120.841526"><ele>1499</ele></trkpt>
+<trkpt lat="23.253810" lon="120.841144"><ele>1524</ele></trkpt>
+<trkpt lat="23.253542" lon="120.840751"><ele>1537</ele></trkpt>
+<trkpt lat="23.253441" lon="120.840275"><ele>1553</ele></trkpt>
+<trkpt lat="23.253347" lon="120.839797"><ele>1573</ele></trkpt>
+<trkpt lat="23.253287" lon="120.839312"><ele>1592</ele></trkpt>
+<trkpt lat="23.253049" lon="120.838899"><ele>1620</ele></trkpt>
+<trkpt lat="23.252854" lon="120.838458"><ele>1641</ele></trkpt>
+<trkpt lat="23.252630" lon="120.838036"><ele>1666</ele></trkpt>
+<trkpt lat="23.252311" lon="120.837699"><ele>1704</ele></trkpt>
+<trkpt lat="23.251892" lon="120.837581"><ele>1722</ele></trkpt>
+<trkpt lat="23.251453" lon="120.837650"><ele>1727</ele></trkpt>
+<trkpt lat="23.251012" lon="120.837624"><ele>1739</ele></trkpt>
+<trkpt lat="23.250575" lon="120.837738"><ele>1751</ele></trkpt>
+<trkpt lat="23.250137" lon="120.837846"><ele>1761</ele></trkpt>
+<trkpt lat="23.249702" lon="120.837946"><ele>1773</ele></trkpt>
+<trkpt lat="23.249254" lon="120.837910"><ele>1797</ele></trkpt>
+<trkpt lat="23.248815" lon="120.837965"><ele>1811</ele></trkpt>
+<trkpt lat="23.248721" lon="120.838020"><ele>1812</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

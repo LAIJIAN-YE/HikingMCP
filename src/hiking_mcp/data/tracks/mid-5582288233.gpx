@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 真笠山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5582288233"><text>OpenStreetMap node 5582288233</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.669771" lon="120.666795"><ele>1165</ele><name>真笠山</name></wpt>
+<wpt lat="22.672875" lon="120.669031"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 真笠山：路線 1</name>
+<trkseg>
+<trkpt lat="22.672875" lon="120.669031"><ele>1094</ele></trkpt>
+<trkpt lat="22.672446" lon="120.668885"><ele>1100</ele></trkpt>
+<trkpt lat="22.672083" lon="120.668600"><ele>1099</ele></trkpt>
+<trkpt lat="22.671729" lon="120.668301"><ele>1092</ele></trkpt>
+<trkpt lat="22.671379" lon="120.668003"><ele>1094</ele></trkpt>
+<trkpt lat="22.671161" lon="120.667603"><ele>1101</ele></trkpt>
+<trkpt lat="22.670913" lon="120.667202"><ele>1115</ele></trkpt>
+<trkpt lat="22.670638" lon="120.666838"><ele>1111</ele></trkpt>
+<trkpt lat="22.670561" lon="120.666358"><ele>1110</ele></trkpt>
+<trkpt lat="22.670417" lon="120.665912"><ele>1121</ele></trkpt>
+<trkpt lat="22.670305" lon="120.666283"><ele>1127</ele></trkpt>
+<trkpt lat="22.670353" lon="120.666767"><ele>1129</ele></trkpt>
+<trkpt lat="22.670446" lon="120.667242"><ele>1133</ele></trkpt>
+<trkpt lat="22.670397" lon="120.667657"><ele>1146</ele></trkpt>
+<trkpt lat="22.670022" lon="120.667437"><ele>1153</ele></trkpt>
+<trkpt lat="22.669797" lon="120.667332"><ele>1150</ele></trkpt>
+<trkpt lat="22.669759" lon="120.666847"><ele>1145</ele></trkpt>
+<trkpt lat="22.669771" lon="120.666795"><ele>1144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

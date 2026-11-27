@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 集集大山南峰：由富山產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2349661220"><text>OpenStreetMap node 2349661220</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.842601" lon="120.847181"><ele>1067</ele><name>集集大山南峰</name></wpt>
+<wpt lat="23.842796" lon="120.843310"><name>登山口（富山產業道路）</name></wpt>
+<trk><name>中級山 集集大山南峰：由富山產業道路</name>
+<trkseg>
+<trkpt lat="23.842796" lon="120.843310"><ele>957</ele></trkpt>
+<trkpt lat="23.843221" lon="120.843473"><ele>966</ele></trkpt>
+<trkpt lat="23.843656" lon="120.843571"><ele>973</ele></trkpt>
+<trkpt lat="23.843942" lon="120.843919"><ele>992</ele></trkpt>
+<trkpt lat="23.843817" lon="120.844366"><ele>996</ele></trkpt>
+<trkpt lat="23.843695" lon="120.844778"><ele>1000</ele></trkpt>
+<trkpt lat="23.843535" lon="120.845121"><ele>1003</ele></trkpt>
+<trkpt lat="23.843109" lon="120.845152"><ele>1016</ele></trkpt>
+<trkpt lat="23.842891" lon="120.845519"><ele>1018</ele></trkpt>
+<trkpt lat="23.842644" lon="120.845925"><ele>1029</ele></trkpt>
+<trkpt lat="23.842360" lon="120.846283"><ele>1037</ele></trkpt>
+<trkpt lat="23.842704" lon="120.846381"><ele>1041</ele></trkpt>
+<trkpt lat="23.843129" lon="120.846508"><ele>1046</ele></trkpt>
+<trkpt lat="23.842815" lon="120.846677"><ele>1057</ele></trkpt>
+<trkpt lat="23.842630" lon="120.847099"><ele>1058</ele></trkpt>
+<trkpt lat="23.842601" lon="120.847181"><ele>1054</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

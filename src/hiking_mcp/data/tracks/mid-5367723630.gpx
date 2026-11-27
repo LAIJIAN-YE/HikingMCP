@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 烏松坑西北峰：烏松坑山西北稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5367723630"><text>OpenStreetMap node 5367723630</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.614282" lon="120.806210"><ele>1868</ele><name>烏松坑西北峰</name></wpt>
+<wpt lat="23.619840" lon="120.802196"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 烏松坑西北峰：烏松坑山西北稜線</name>
+<trkseg>
+<trkpt lat="23.619840" lon="120.802196"><ele>1692</ele></trkpt>
+<trkpt lat="23.619591" lon="120.802449"><ele>1695</ele></trkpt>
+<trkpt lat="23.619198" lon="120.802674"><ele>1723</ele></trkpt>
+<trkpt lat="23.618807" lon="120.802918"><ele>1739</ele></trkpt>
+<trkpt lat="23.618482" lon="120.803247"><ele>1752</ele></trkpt>
+<trkpt lat="23.618129" lon="120.803551"><ele>1753</ele></trkpt>
+<trkpt lat="23.617812" lon="120.803898"><ele>1749</ele></trkpt>
+<trkpt lat="23.617432" lon="120.804056"><ele>1753</ele></trkpt>
+<trkpt lat="23.617012" lon="120.804094"><ele>1756</ele></trkpt>
+<trkpt lat="23.616669" lon="120.804410"><ele>1762</ele></trkpt>
+<trkpt lat="23.616351" lon="120.804754"><ele>1773</ele></trkpt>
+<trkpt lat="23.615912" lon="120.804845"><ele>1766</ele></trkpt>
+<trkpt lat="23.615626" lon="120.805157"><ele>1771</ele></trkpt>
+<trkpt lat="23.615355" lon="120.805544"><ele>1772</ele></trkpt>
+<trkpt lat="23.614947" lon="120.805606"><ele>1768</ele></trkpt>
+<trkpt lat="23.614573" lon="120.805804"><ele>1793</ele></trkpt>
+<trkpt lat="23.614248" lon="120.805980"><ele>1825</ele></trkpt>
+<trkpt lat="23.614282" lon="120.806210"><ele>1823</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

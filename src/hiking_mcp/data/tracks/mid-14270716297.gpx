@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 大關山駐在所：塔關山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/14270716297"><text>OpenStreetMap node 14270716297</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.263226" lon="120.937867"><ele>2683</ele><name>大關山駐在所</name></wpt>
+<wpt lat="23.266313" lon="120.939439"><name>登山口（台20臨105線）</name></wpt>
+<trk><name>中級山 大關山駐在所：塔關山登山路線</name>
+<trkseg>
+<trkpt lat="23.266313" lon="120.939439"><ele>2572</ele></trkpt>
+<trkpt lat="23.266132" lon="120.939005"><ele>2598</ele></trkpt>
+<trkpt lat="23.265799" lon="120.938677"><ele>2619</ele></trkpt>
+<trkpt lat="23.265437" lon="120.938401"><ele>2635</ele></trkpt>
+<trkpt lat="23.265013" lon="120.938312"><ele>2644</ele></trkpt>
+<trkpt lat="23.264708" lon="120.938003"><ele>2657</ele></trkpt>
+<trkpt lat="23.264291" lon="120.937965"><ele>2669</ele></trkpt>
+<trkpt lat="23.263924" lon="120.938219"><ele>2673</ele></trkpt>
+<trkpt lat="23.263569" lon="120.938314"><ele>2682</ele></trkpt>
+<trkpt lat="23.263266" lon="120.938238"><ele>2688</ele></trkpt>
+<trkpt lat="23.263226" lon="120.937867"><ele>2686</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

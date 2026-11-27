@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 大津山：沙溪林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3800212664"><text>OpenStreetMap node 3800212664</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.865565" lon="120.690946"><ele>1344</ele><name>大津山</name></wpt>
+<wpt lat="22.861416" lon="120.688161"><name>登山口（沙溪林道）</name></wpt>
+<trk><name>中級山 大津山：沙溪林道</name>
+<trkseg>
+<trkpt lat="22.861416" lon="120.688161"><ele>1138</ele></trkpt>
+<trkpt lat="22.861499" lon="120.688620"><ele>1146</ele></trkpt>
+<trkpt lat="22.861212" lon="120.688784"><ele>1136</ele></trkpt>
+<trkpt lat="22.860805" lon="120.688914"><ele>1137</ele></trkpt>
+<trkpt lat="22.860492" lon="120.689263"><ele>1133</ele></trkpt>
+<trkpt lat="22.860348" lon="120.689723"><ele>1138</ele></trkpt>
+<trkpt lat="22.860501" lon="120.690168"><ele>1139</ele></trkpt>
+<trkpt lat="22.860811" lon="120.690514"><ele>1146</ele></trkpt>
+<trkpt lat="22.860675" lon="120.690876"><ele>1124</ele></trkpt>
+<trkpt lat="22.860225" lon="120.690886"><ele>1111</ele></trkpt>
+<trkpt lat="22.859967" lon="120.691224"><ele>1131</ele></trkpt>
+<trkpt lat="22.859636" lon="120.691550"><ele>1129</ele></trkpt>
+<trkpt lat="22.859303" lon="120.691838"><ele>1119</ele></trkpt>
+<trkpt lat="22.859013" lon="120.692179"><ele>1124</ele></trkpt>
+<trkpt lat="22.858817" lon="120.692610"><ele>1117</ele></trkpt>
+<trkpt lat="22.858698" lon="120.693071"><ele>1114</ele></trkpt>
+<trkpt lat="22.858957" lon="120.693152"><ele>1126</ele></trkpt>
+<trkpt lat="22.859336" lon="120.692903"><ele>1148</ele></trkpt>
+<trkpt lat="22.859728" lon="120.692679"><ele>1161</ele></trkpt>
+<trkpt lat="22.860160" lon="120.692702"><ele>1174</ele></trkpt>
+<trkpt lat="22.860565" lon="120.692576"><ele>1195</ele></trkpt>
+<trkpt lat="22.860988" lon="120.692444"><ele>1214</ele></trkpt>
+<trkpt lat="22.861397" lon="120.692243"><ele>1225</ele></trkpt>
+<trkpt lat="22.861803" lon="120.692127"><ele>1236</ele></trkpt>
+<trkpt lat="22.862249" lon="120.692094"><ele>1249</ele></trkpt>
+<trkpt lat="22.862687" lon="120.691998"><ele>1253</ele></trkpt>
+<trkpt lat="22.863095" lon="120.691806"><ele>1275</ele></trkpt>
+<trkpt lat="22.863520" lon="120.691694"><ele>1289</ele></trkpt>
+<trkpt lat="22.863919" lon="120.691481"><ele>1301</ele></trkpt>
+<trkpt lat="22.864312" lon="120.691265"><ele>1318</ele></trkpt>
+<trkpt lat="22.864709" lon="120.691037"><ele>1334</ele></trkpt>
+<trkpt lat="22.865115" lon="120.690832"><ele>1334</ele></trkpt>
+<trkpt lat="22.865548" lon="120.690955"><ele>1318</ele></trkpt>
+<trkpt lat="22.865565" lon="120.690946"><ele>1316</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

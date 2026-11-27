@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 焦土山：由中部橫貫公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482550950"><text>OpenStreetMap node 2482550950</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.173208" lon="121.425719"><ele>1610</ele><name>焦土山</name></wpt>
+<wpt lat="24.180466" lon="121.403452"><name>登山口（中部橫貫公路）</name></wpt>
+<trk><name>中級山 焦土山：由中部橫貫公路</name>
+<trkseg>
+<trkpt lat="24.180466" lon="121.403452"><ele>2179</ele></trkpt>
+<trkpt lat="24.180068" lon="121.403605"><ele>2181</ele></trkpt>
+<trkpt lat="24.179700" lon="121.403724"><ele>2175</ele></trkpt>
+<trkpt lat="24.179316" lon="121.403967"><ele>2173</ele></trkpt>
+<trkpt lat="24.178902" lon="121.404064"><ele>2177</ele></trkpt>
+<trkpt lat="24.178455" lon="121.404063"><ele>2177</ele></trkpt>
+<trkpt lat="24.178015" lon="121.403992"><ele>2180</ele></trkpt>
+<trkpt lat="24.177612" lon="121.404174"><ele>2177</ele></trkpt>
+<trkpt lat="24.177597" lon="121.404618"><ele>2163</ele></trkpt>
+<trkpt lat="24.177339" lon="121.404974"><ele>2175</ele></trkpt>
+<trkpt lat="24.177459" lon="121.405347"><ele>2174</ele></trkpt>
+<trkpt lat="24.177566" lon="121.405679"><ele>2162</ele></trkpt>
+<trkpt lat="24.177673" lon="121.406152"><ele>2150</ele></trkpt>
+<trkpt lat="24.177592" lon="121.406628"><ele>2152</ele></trkpt>
+<trkpt lat="24.177752" lon="121.407071"><ele>2150</ele></trkpt>
+<trkpt lat="24.177971" lon="121.407501"><ele>2158</ele></trkpt>
+<trkpt lat="24.178116" lon="121.407961"><ele>2151</ele></trkpt>
+<trkpt lat="24.178177" lon="121.408446"><ele>2150</ele></trkpt>
+<trkpt lat="24.178307" lon="121.408917"><ele>2151</ele></trkpt>
+<trkpt lat="24.178172" lon="121.409386"><ele>2148</ele></trkpt>
+<trkpt lat="24.177922" lon="121.409783"><ele>2147</ele></trkpt>
+<trkpt lat="24.177805" lon="121.410257"><ele>2099</ele></trkpt>
+<trkpt lat="24.177747" lon="121.410746"><ele>2065</ele></trkpt>
+<trkpt lat="24.177677" lon="121.411232"><ele>2059</ele></trkpt>
+<trkpt lat="24.177493" lon="121.411665"><ele>2042</ele></trkpt>
+<trkpt lat="24.177136" lon="121.411952"><ele>2037</ele></trkpt>
+<trkpt lat="24.177054" lon="121.412393"><ele>2026</ele></trkpt>
+<trkpt lat="24.177123" lon="121.412880"><ele>2003</ele></trkpt>
+<trkpt lat="24.176919" lon="121.413253"><ele>1974</ele></trkpt>
+<trkpt lat="24.176886" lon="121.413720"><ele>1946</ele></trkpt>
+<trkpt lat="24.176920" lon="121.414210"><ele>1935</ele></trkpt>
+<trkpt lat="24.176917" lon="121.414703"><ele>1937</ele></trkpt>
+<trkpt lat="24.176943" lon="121.415194"><ele>1929</ele></trkpt>
+<trkpt lat="24.176977" lon="121.415685"><ele>1935</ele></trkpt>
+<trkpt lat="24.176963" lon="121.416177"><ele>1931</ele></trkpt>
+<trkpt lat="24.176876" lon="121.416628"><ele>1914</ele></trkpt>
+<trkpt lat="24.176939" lon="121.417111"><ele>1887</ele></trkpt>
+<trkpt lat="24.176899" lon="121.417601"><ele>1870</ele></trkpt>
+<trkpt lat="24.176918" lon="121.418066"><ele>1844</ele></trkpt>
+<trkpt lat="24.176709" lon="121.418472"><ele>1817</ele></trkpt>
+<trkpt lat="24.176423" lon="121.418852"><ele>1796</ele></trkpt>
+<trkpt lat="24.176185" lon="121.419263"><ele>1775</ele></trkpt>
+<trkpt lat="24.176014" lon="121.419719"><ele>1764</ele></trkpt>
+<trkpt lat="24.176154" lon="121.420174"><ele>1753</ele></trkpt>
+<trkpt lat="24.176067" lon="121.420646"><ele>1739</ele></trkpt>
+<trkpt lat="24.175972" lon="121.421128"><ele>1726</ele></trkpt>
+<trkpt lat="24.175974" lon="121.421604"><ele>1733</ele></trkpt>
+<trkpt lat="24.175783" lon="121.422049"><ele>1738</ele></trkpt>
+<trkpt lat="24.175531" lon="121.422457"><ele>1721</ele></trkpt>
+<trkpt lat="24.175400" lon="121.422927"><ele>1708</ele></trkpt>
+<trkpt lat="24.175086" lon="121.423243"><ele>1689</ele></trkpt>
+<trkpt lat="24.174918" lon="121.423632"><ele>1676</ele></trkpt>
+<trkpt lat="24.174696" lon="121.424057"><ele>1661</ele></trkpt>
+<trkpt lat="24.174468" lon="121.424481"><ele>1640</ele></trkpt>
+<trkpt lat="24.174155" lon="121.424781"><ele>1630</ele></trkpt>
+<trkpt lat="24.173838" lon="121.425107"><ele>1626</ele></trkpt>
+<trkpt lat="24.173560" lon="121.425494"><ele>1624</ele></trkpt>
+<trkpt lat="24.173240" lon="121.425836"><ele>1609</ele></trkpt>
+<trkpt lat="24.173208" lon="121.425719"><ele>1609</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 摩天嶺：糕仔崁古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4322757595"><text>OpenStreetMap node 4322757595</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.511603" lon="120.692552"><ele>1816</ele><name>摩天嶺</name></wpt>
+<wpt lat="23.507344" lon="120.695070"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 摩天嶺：糕仔崁古道</name>
+<trkseg>
+<trkpt lat="23.507344" lon="120.695070"><ele>1447</ele></trkpt>
+<trkpt lat="23.507699" lon="120.695151"><ele>1461</ele></trkpt>
+<trkpt lat="23.508069" lon="120.695394"><ele>1478</ele></trkpt>
+<trkpt lat="23.508511" lon="120.695418"><ele>1503</ele></trkpt>
+<trkpt lat="23.508951" lon="120.695376"><ele>1519</ele></trkpt>
+<trkpt lat="23.509360" lon="120.695550"><ele>1538</ele></trkpt>
+<trkpt lat="23.509764" lon="120.695759"><ele>1570</ele></trkpt>
+<trkpt lat="23.510132" lon="120.695821"><ele>1584</ele></trkpt>
+<trkpt lat="23.510556" lon="120.695811"><ele>1606</ele></trkpt>
+<trkpt lat="23.510825" lon="120.695597"><ele>1617</ele></trkpt>
+<trkpt lat="23.510650" lon="120.695148"><ele>1639</ele></trkpt>
+<trkpt lat="23.510574" lon="120.694674"><ele>1660</ele></trkpt>
+<trkpt lat="23.510685" lon="120.694479"><ele>1674</ele></trkpt>
+<trkpt lat="23.511076" lon="120.694429"><ele>1683</ele></trkpt>
+<trkpt lat="23.511483" lon="120.694229"><ele>1687</ele></trkpt>
+<trkpt lat="23.511831" lon="120.693920"><ele>1705</ele></trkpt>
+<trkpt lat="23.512123" lon="120.693637"><ele>1725</ele></trkpt>
+<trkpt lat="23.512403" lon="120.693293"><ele>1743</ele></trkpt>
+<trkpt lat="23.512672" lon="120.692907"><ele>1746</ele></trkpt>
+<trkpt lat="23.512834" lon="120.692478"><ele>1783</ele></trkpt>
+<trkpt lat="23.512470" lon="120.692315"><ele>1808</ele></trkpt>
+<trkpt lat="23.512101" lon="120.692331"><ele>1811</ele></trkpt>
+<trkpt lat="23.511675" lon="120.692279"><ele>1813</ele></trkpt>
+<trkpt lat="23.511603" lon="120.692552"><ele>1810</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

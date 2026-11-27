@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 盡尾山東南峰：由司馬限林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11513817295"><text>OpenStreetMap node 11513817295</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.398458" lon="121.011697"><ele>1370</ele><name>盡尾山東南峰</name></wpt>
+<wpt lat="24.404753" lon="121.007144"><name>登山口（司馬限林道）</name></wpt>
+<trk><name>中級山 盡尾山東南峰：由司馬限林道</name>
+<trkseg>
+<trkpt lat="24.404753" lon="121.007144"><ele>1744</ele></trkpt>
+<trkpt lat="24.404492" lon="121.007514"><ele>1728</ele></trkpt>
+<trkpt lat="24.404287" lon="121.007883"><ele>1722</ele></trkpt>
+<trkpt lat="24.403855" lon="121.007951"><ele>1708</ele></trkpt>
+<trkpt lat="24.403473" lon="121.008192"><ele>1699</ele></trkpt>
+<trkpt lat="24.403145" lon="121.008516"><ele>1692</ele></trkpt>
+<trkpt lat="24.402790" lon="121.008811"><ele>1678</ele></trkpt>
+<trkpt lat="24.402381" lon="121.009012"><ele>1655</ele></trkpt>
+<trkpt lat="24.401941" lon="121.009017"><ele>1635</ele></trkpt>
+<trkpt lat="24.401494" lon="121.009024"><ele>1613</ele></trkpt>
+<trkpt lat="24.401141" lon="121.009274"><ele>1592</ele></trkpt>
+<trkpt lat="24.400742" lon="121.009448"><ele>1565</ele></trkpt>
+<trkpt lat="24.400794" lon="121.009740"><ele>1550</ele></trkpt>
+<trkpt lat="24.400606" lon="121.010105"><ele>1533</ele></trkpt>
+<trkpt lat="24.400337" lon="121.010381"><ele>1512</ele></trkpt>
+<trkpt lat="24.399922" lon="121.010566"><ele>1489</ele></trkpt>
+<trkpt lat="24.399551" lon="121.010757"><ele>1471</ele></trkpt>
+<trkpt lat="24.399178" lon="121.011011"><ele>1453</ele></trkpt>
+<trkpt lat="24.398933" lon="121.011383"><ele>1422</ele></trkpt>
+<trkpt lat="24.398558" lon="121.011612"><ele>1380</ele></trkpt>
+<trkpt lat="24.398458" lon="121.011697"><ele>1368</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 祝山：祝山林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482567009"><text>OpenStreetMap node 2482567009</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.511301" lon="120.823194"><ele>2491</ele><name>祝山</name></wpt>
+<wpt lat="23.510369" lon="120.823635"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 祝山：祝山林道</name>
+<trkseg>
+<trkpt lat="23.510369" lon="120.823635"><ele>2455</ele></trkpt>
+<trkpt lat="23.510549" lon="120.823381"><ele>2463</ele></trkpt>
+<trkpt lat="23.510591" lon="120.822902"><ele>2459</ele></trkpt>
+<trkpt lat="23.511004" lon="120.822784"><ele>2465</ele></trkpt>
+<trkpt lat="23.511411" lon="120.822600"><ele>2465</ele></trkpt>
+<trkpt lat="23.511775" lon="120.822805"><ele>2474</ele></trkpt>
+<trkpt lat="23.511639" lon="120.822962"><ele>2480</ele></trkpt>
+<trkpt lat="23.511309" lon="120.822936"><ele>2481</ele></trkpt>
+<trkpt lat="23.511301" lon="120.823194"><ele>2488</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

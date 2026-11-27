@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 薩匹基山：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10943564515"><text>OpenStreetMap node 10943564515</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.399483" lon="120.668649"><ele>1190</ele><name>薩匹基山</name></wpt>
+<wpt lat="23.409619" lon="120.656472"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 薩匹基山：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.409619" lon="120.656472"><ele>1185</ele></trkpt>
+<trkpt lat="23.409639" lon="120.656959"><ele>1180</ele></trkpt>
+<trkpt lat="23.409619" lon="120.657448"><ele>1173</ele></trkpt>
+<trkpt lat="23.409316" lon="120.657794"><ele>1168</ele></trkpt>
+<trkpt lat="23.409102" lon="120.658218"><ele>1158</ele></trkpt>
+<trkpt lat="23.409086" lon="120.658687"><ele>1151</ele></trkpt>
+<trkpt lat="23.409134" lon="120.659174"><ele>1140</ele></trkpt>
+<trkpt lat="23.409173" lon="120.659662"><ele>1141</ele></trkpt>
+<trkpt lat="23.409162" lon="120.660151"><ele>1134</ele></trkpt>
+<trkpt lat="23.409005" lon="120.660601"><ele>1134</ele></trkpt>
+<trkpt lat="23.408764" lon="120.661000"><ele>1137</ele></trkpt>
+<trkpt lat="23.408550" lon="120.661404"><ele>1141</ele></trkpt>
+<trkpt lat="23.408266" lon="120.661782"><ele>1135</ele></trkpt>
+<trkpt lat="23.408187" lon="120.662263"><ele>1133</ele></trkpt>
+<trkpt lat="23.408250" lon="120.662747"><ele>1129</ele></trkpt>
+<trkpt lat="23.408331" lon="120.663229"><ele>1135</ele></trkpt>
+<trkpt lat="23.408398" lon="120.663689"><ele>1145</ele></trkpt>
+<trkpt lat="23.407985" lon="120.663610"><ele>1147</ele></trkpt>
+<trkpt lat="23.407537" lon="120.663638"><ele>1131</ele></trkpt>
+<trkpt lat="23.407159" lon="120.663895"><ele>1119</ele></trkpt>
+<trkpt lat="23.406847" lon="120.664233"><ele>1113</ele></trkpt>
+<trkpt lat="23.406711" lon="120.664685"><ele>1100</ele></trkpt>
+<trkpt lat="23.406392" lon="120.664985"><ele>1100</ele></trkpt>
+<trkpt lat="23.405989" lon="120.665117"><ele>1106</ele></trkpt>
+<trkpt lat="23.405731" lon="120.665510"><ele>1083</ele></trkpt>
+<trkpt lat="23.405328" lon="120.665648"><ele>1092</ele></trkpt>
+<trkpt lat="23.405009" lon="120.665377"><ele>1094</ele></trkpt>
+<trkpt lat="23.404706" lon="120.665029"><ele>1086</ele></trkpt>
+<trkpt lat="23.404367" lon="120.664716"><ele>1087</ele></trkpt>
+<trkpt lat="23.404017" lon="120.664804"><ele>1067</ele></trkpt>
+<trkpt lat="23.403701" lon="120.665126"><ele>1065</ele></trkpt>
+<trkpt lat="23.403755" lon="120.665544"><ele>1064</ele></trkpt>
+<trkpt lat="23.403697" lon="120.665972"><ele>1075</ele></trkpt>
+<trkpt lat="23.403634" lon="120.666430"><ele>1085</ele></trkpt>
+<trkpt lat="23.403314" lon="120.666714"><ele>1083</ele></trkpt>
+<trkpt lat="23.402955" lon="120.666991"><ele>1069</ele></trkpt>
+<trkpt lat="23.402519" lon="120.667076"><ele>1073</ele></trkpt>
+<trkpt lat="23.402119" lon="120.667297"><ele>1065</ele></trkpt>
+<trkpt lat="23.401689" lon="120.667414"><ele>1067</ele></trkpt>
+<trkpt lat="23.401290" lon="120.667293"><ele>1083</ele></trkpt>
+<trkpt lat="23.400857" lon="120.667414"><ele>1091</ele></trkpt>
+<trkpt lat="23.400408" lon="120.667404"><ele>1105</ele></trkpt>
+<trkpt lat="23.399960" lon="120.667446"><ele>1120</ele></trkpt>
+<trkpt lat="23.399611" lon="120.667681"><ele>1136</ele></trkpt>
+<trkpt lat="23.399350" lon="120.668058"><ele>1174</ele></trkpt>
+<trkpt lat="23.399251" lon="120.668519"><ele>1192</ele></trkpt>
+<trkpt lat="23.399483" lon="120.668649"><ele>1191</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

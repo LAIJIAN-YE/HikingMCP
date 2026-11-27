@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小觀音山西南峰：小觀音山西峰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11826431458"><text>OpenStreetMap node 11826431458</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.186765" lon="121.535186"><ele>1033</ele><name>小觀音山西南峰</name></wpt>
+<wpt lat="25.186258" lon="121.525715"><name>登山口（百拉卡公路）</name></wpt>
+<trk><name>中級山 小觀音山西南峰：小觀音山西峰步道</name>
+<trkseg>
+<trkpt lat="25.186258" lon="121.525715"><ele>838</ele></trkpt>
+<trkpt lat="25.186537" lon="121.525935"><ele>837</ele></trkpt>
+<trkpt lat="25.186504" lon="121.526420"><ele>833</ele></trkpt>
+<trkpt lat="25.186632" lon="121.526872"><ele>823</ele></trkpt>
+<trkpt lat="25.186771" lon="121.527344"><ele>806</ele></trkpt>
+<trkpt lat="25.186594" lon="121.527768"><ele>799</ele></trkpt>
+<trkpt lat="25.186245" lon="121.528060"><ele>798</ele></trkpt>
+<trkpt lat="25.185959" lon="121.528423"><ele>801</ele></trkpt>
+<trkpt lat="25.185656" lon="121.528756"><ele>804</ele></trkpt>
+<trkpt lat="25.185342" lon="121.529101"><ele>809</ele></trkpt>
+<trkpt lat="25.185022" lon="121.529449"><ele>815</ele></trkpt>
+<trkpt lat="25.185089" lon="121.529841"><ele>823</ele></trkpt>
+<trkpt lat="25.185406" lon="121.530099"><ele>829</ele></trkpt>
+<trkpt lat="25.185347" lon="121.530578"><ele>841</ele></trkpt>
+<trkpt lat="25.185393" lon="121.531053"><ele>849</ele></trkpt>
+<trkpt lat="25.185735" lon="121.531302"><ele>862</ele></trkpt>
+<trkpt lat="25.185842" lon="121.531741"><ele>879</ele></trkpt>
+<trkpt lat="25.186043" lon="121.532186"><ele>896</ele></trkpt>
+<trkpt lat="25.186320" lon="121.532559"><ele>913</ele></trkpt>
+<trkpt lat="25.186413" lon="121.533042"><ele>936</ele></trkpt>
+<trkpt lat="25.186584" lon="121.533492"><ele>959</ele></trkpt>
+<trkpt lat="25.186881" lon="121.533862"><ele>984</ele></trkpt>
+<trkpt lat="25.187151" lon="121.534214"><ele>1007</ele></trkpt>
+<trkpt lat="25.186813" lon="121.534517"><ele>999</ele></trkpt>
+<trkpt lat="25.186443" lon="121.534787"><ele>991</ele></trkpt>
+<trkpt lat="25.186132" lon="121.535121"><ele>1002</ele></trkpt>
+<trkpt lat="25.185895" lon="121.535480"><ele>997</ele></trkpt>
+<trkpt lat="25.186005" lon="121.535946"><ele>1002</ele></trkpt>
+<trkpt lat="25.185927" lon="121.536432"><ele>1003</ele></trkpt>
+<trkpt lat="25.186138" lon="121.536257"><ele>1010</ele></trkpt>
+<trkpt lat="25.186258" lon="121.535780"><ele>1011</ele></trkpt>
+<trkpt lat="25.186320" lon="121.535298"><ele>1009</ele></trkpt>
+<trkpt lat="25.186632" lon="121.535115"><ele>1013</ele></trkpt>
+<trkpt lat="25.186765" lon="121.535186"><ele>1023</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

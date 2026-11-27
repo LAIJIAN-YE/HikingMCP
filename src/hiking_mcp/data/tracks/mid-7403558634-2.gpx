@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 觀音石山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/7403558634"><text>OpenStreetMap node 7403558634</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.547428" lon="120.594717"><ele>1017</ele><name>觀音石山</name></wpt>
+<wpt lat="23.533701" lon="120.602115"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 觀音石山：路線 2</name>
+<trkseg>
+<trkpt lat="23.533701" lon="120.602115"><ele>557</ele></trkpt>
+<trkpt lat="23.533969" lon="120.601775"><ele>570</ele></trkpt>
+<trkpt lat="23.534007" lon="120.601503"><ele>580</ele></trkpt>
+<trkpt lat="23.533681" lon="120.601217"><ele>590</ele></trkpt>
+<trkpt lat="23.533393" lon="120.600840"><ele>589</ele></trkpt>
+<trkpt lat="23.533120" lon="120.600473"><ele>600</ele></trkpt>
+<trkpt lat="23.532710" lon="120.600492"><ele>598</ele></trkpt>
+<trkpt lat="23.532954" lon="120.600095"><ele>613</ele></trkpt>
+<trkpt lat="23.533333" lon="120.600028"><ele>621</ele></trkpt>
+<trkpt lat="23.532978" lon="120.599820"><ele>627</ele></trkpt>
+<trkpt lat="23.532826" lon="120.599602"><ele>632</ele></trkpt>
+<trkpt lat="23.533150" lon="120.599382"><ele>641</ele></trkpt>
+<trkpt lat="23.532735" lon="120.599236"><ele>647</ele></trkpt>
+<trkpt lat="23.532973" lon="120.598973"><ele>649</ele></trkpt>
+<trkpt lat="23.533405" lon="120.598898"><ele>667</ele></trkpt>
+<trkpt lat="23.533785" lon="120.598643"><ele>690</ele></trkpt>
+<trkpt lat="23.534217" lon="120.598656"><ele>699</ele></trkpt>
+<trkpt lat="23.534659" lon="120.598706"><ele>714</ele></trkpt>
+<trkpt lat="23.535104" lon="120.598731"><ele>730</ele></trkpt>
+<trkpt lat="23.535545" lon="120.598776"><ele>745</ele></trkpt>
+<trkpt lat="23.535990" lon="120.598780"><ele>766</ele></trkpt>
+<trkpt lat="23.536411" lon="120.598785"><ele>797</ele></trkpt>
+<trkpt lat="23.536736" lon="120.599061"><ele>810</ele></trkpt>
+<trkpt lat="23.537153" lon="120.599240"><ele>828</ele></trkpt>
+<trkpt lat="23.537585" lon="120.599339"><ele>837</ele></trkpt>
+<trkpt lat="23.538016" lon="120.599339"><ele>848</ele></trkpt>
+<trkpt lat="23.538449" lon="120.599206"><ele>868</ele></trkpt>
+<trkpt lat="23.538890" lon="120.599162"><ele>882</ele></trkpt>
+<trkpt lat="23.539306" lon="120.598990"><ele>885</ele></trkpt>
+<trkpt lat="23.539720" lon="120.598828"><ele>904</ele></trkpt>
+<trkpt lat="23.540155" lon="120.598719"><ele>919</ele></trkpt>
+<trkpt lat="23.540603" lon="120.598696"><ele>933</ele></trkpt>
+<trkpt lat="23.541045" lon="120.598661"><ele>954</ele></trkpt>
+<trkpt lat="23.541452" lon="120.598499"><ele>965</ele></trkpt>
+<trkpt lat="23.541823" lon="120.598245"><ele>962</ele></trkpt>
+<trkpt lat="23.542123" lon="120.597893"><ele>966</ele></trkpt>
+<trkpt lat="23.542538" lon="120.597717"><ele>971</ele></trkpt>
+<trkpt lat="23.542962" lon="120.597554"><ele>981</ele></trkpt>
+<trkpt lat="23.543376" lon="120.597368"><ele>1001</ele></trkpt>
+<trkpt lat="23.543765" lon="120.597136"><ele>1008</ele></trkpt>
+<trkpt lat="23.544180" lon="120.597054"><ele>1007</ele></trkpt>
+<trkpt lat="23.544593" lon="120.596924"><ele>1010</ele></trkpt>
+<trkpt lat="23.544904" lon="120.596603"><ele>1013</ele></trkpt>
+<trkpt lat="23.545200" lon="120.596240"><ele>1000</ele></trkpt>
+<trkpt lat="23.545462" lon="120.595908"><ele>985</ele></trkpt>
+<trkpt lat="23.545664" lon="120.595551"><ele>976</ele></trkpt>
+<trkpt lat="23.546085" lon="120.595711"><ele>969</ele></trkpt>
+<trkpt lat="23.546177" lon="120.595447"><ele>977</ele></trkpt>
+<trkpt lat="23.546407" lon="120.595034"><ele>1001</ele></trkpt>
+<trkpt lat="23.546843" lon="120.594939"><ele>1003</ele></trkpt>
+<trkpt lat="23.547262" lon="120.594763"><ele>1012</ele></trkpt>
+<trkpt lat="23.547428" lon="120.594717"><ele>1016</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

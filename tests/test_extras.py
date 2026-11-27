@@ -415,3 +415,35 @@ def test_desserts(monkeypatch, tmp_path):
     with TestClient(web.app) as c:
         res = c.get("/api/desserts")
     assert res.status_code == 200 and res.headers["cache-control"] == "public, max-age=86400"
+
+
+def test_mid_peaks(monkeypatch, tmp_path):
+    d = extras.mid_peaks()
+    peaks = d["peaks"]
+    assert len(peaks) >= 800 and "OpenStreetMap" in d["source"]
+    small_names = {p["name"] for p in extras.small100()["peaks"]}
+    routed = [p for p in peaks if p["track"]]
+    assert len(routed) >= 200
+    for p in peaks:
+        assert 1000 <= p["ele"] < 3000 and p["county"] and p["band"] in (1000, 1500, 2000, 2500)
+        assert 21.8 < p["lat"] < 25.4 and 119.9 < p["lon"] < 122.1
+        assert p["map_url"].startswith("https://www.google.com/maps/") and p["osm_url"].startswith("https://www.openstreetmap.org/node/")
+        for x in p["tracks"]:
+            assert x["file"].startswith("mid-") and x["distance_km"] > 0 and x["ascent_m"] >= 0
+            assert x["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/")
+            # 登山口在山下：路線最高點不低於登山口
+            if x["start_ele_m"] is not None and x["max_ele_m"] is not None:
+                assert x["max_ele_m"] >= x["start_ele_m"]
+    # 同一座小百岳不會重複列在中級山（同名而且靠近的已排除）
+    assert sum(1 for p in peaks if p["name"] in small_names) < 30
+    hits = extras.search_mid_peaks(county="新竹", min_ele=2000, with_route=True)
+    assert all(p["ele"] >= 2000 and "新竹" in p["county"] and p["track"] for p in hits)
+    r = server.search_mid_peaks(with_route_only=True, limit=5)
+    assert len(r["peaks"]) == 5 and r["total_matches"] >= 200
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        res = c.get("/api/mid")
+        assert res.status_code == 200 and res.headers["cache-control"] == "public, max-age=86400"
+        f = routed[0]["track"]["file"]
+        assert c.get(f"/tracks/{f}").status_code == 200
+        assert c.get("/tracks/mid-..%2F1.gpx").status_code == 404

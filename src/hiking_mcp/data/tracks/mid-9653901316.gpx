@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 嶺頭山東峰：枯水期限定</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9653901316"><text>OpenStreetMap node 9653901316</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.649151" lon="120.803934"><ele>1990</ele><name>嶺頭山東峰</name></wpt>
+<wpt lat="23.649503" lon="120.793560"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 嶺頭山東峰：枯水期限定</name>
+<trkseg>
+<trkpt lat="23.649503" lon="120.793560"><ele>1948</ele></trkpt>
+<trkpt lat="23.649639" lon="120.794010"><ele>1964</ele></trkpt>
+<trkpt lat="23.649237" lon="120.794177"><ele>1955</ele></trkpt>
+<trkpt lat="23.648843" lon="120.794405"><ele>1955</ele></trkpt>
+<trkpt lat="23.648656" lon="120.794773"><ele>1958</ele></trkpt>
+<trkpt lat="23.648375" lon="120.795120"><ele>1964</ele></trkpt>
+<trkpt lat="23.648332" lon="120.795565"><ele>1969</ele></trkpt>
+<trkpt lat="23.648141" lon="120.795993"><ele>1960</ele></trkpt>
+<trkpt lat="23.647999" lon="120.796457"><ele>1965</ele></trkpt>
+<trkpt lat="23.647888" lon="120.796926"><ele>1965</ele></trkpt>
+<trkpt lat="23.647792" lon="120.797394"><ele>1964</ele></trkpt>
+<trkpt lat="23.648056" lon="120.797765"><ele>1971</ele></trkpt>
+<trkpt lat="23.648240" lon="120.798177"><ele>1975</ele></trkpt>
+<trkpt lat="23.648068" lon="120.798599"><ele>1976</ele></trkpt>
+<trkpt lat="23.648090" lon="120.799072"><ele>1976</ele></trkpt>
+<trkpt lat="23.648191" lon="120.799540"><ele>1980</ele></trkpt>
+<trkpt lat="23.648387" lon="120.799978"><ele>1978</ele></trkpt>
+<trkpt lat="23.648675" lon="120.800348"><ele>1976</ele></trkpt>
+<trkpt lat="23.649026" lon="120.800553"><ele>1982</ele></trkpt>
+<trkpt lat="23.649219" lon="120.800903"><ele>1989</ele></trkpt>
+<trkpt lat="23.649574" lon="120.801104"><ele>1993</ele></trkpt>
+<trkpt lat="23.649828" lon="120.801465"><ele>2004</ele></trkpt>
+<trkpt lat="23.649849" lon="120.801937"><ele>1991</ele></trkpt>
+<trkpt lat="23.649659" lon="120.802364"><ele>1990</ele></trkpt>
+<trkpt lat="23.649594" lon="120.802844"><ele>1956</ele></trkpt>
+<trkpt lat="23.649374" lon="120.803238"><ele>1978</ele></trkpt>
+<trkpt lat="23.649222" lon="120.803692"><ele>1989</ele></trkpt>
+<trkpt lat="23.649151" lon="120.803934"><ele>1994</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

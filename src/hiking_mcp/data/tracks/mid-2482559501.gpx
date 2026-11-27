@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 萱源山：庫魯山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482559501"><text>OpenStreetMap node 2482559501</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.660319" lon="121.421177"><ele>1571</ele><name>萱源山</name></wpt>
+<wpt lat="24.645794" lon="121.419568"><name>登山口（復興路十段）</name></wpt>
+<trk><name>中級山 萱源山：庫魯山登山路線</name>
+<trkseg>
+<trkpt lat="24.645794" lon="121.419568"><ele>1049</ele></trkpt>
+<trkpt lat="24.645414" lon="121.419484"><ele>1053</ele></trkpt>
+<trkpt lat="24.645019" lon="121.419280"><ele>1063</ele></trkpt>
+<trkpt lat="24.644808" lon="121.418884"><ele>1067</ele></trkpt>
+<trkpt lat="24.645118" lon="121.418841"><ele>1075</ele></trkpt>
+<trkpt lat="24.645561" lon="121.418757"><ele>1089</ele></trkpt>
+<trkpt lat="24.645912" lon="121.418568"><ele>1089</ele></trkpt>
+<trkpt lat="24.645892" lon="121.418083"><ele>1099</ele></trkpt>
+<trkpt lat="24.646163" lon="121.417716"><ele>1099</ele></trkpt>
+<trkpt lat="24.646535" lon="121.417579"><ele>1105</ele></trkpt>
+<trkpt lat="24.646327" lon="121.417969"><ele>1113</ele></trkpt>
+<trkpt lat="24.646606" lon="121.418301"><ele>1127</ele></trkpt>
+<trkpt lat="24.647022" lon="121.418445"><ele>1135</ele></trkpt>
+<trkpt lat="24.647442" lon="121.418445"><ele>1140</ele></trkpt>
+<trkpt lat="24.647786" lon="121.418263"><ele>1153</ele></trkpt>
+<trkpt lat="24.647867" lon="121.417782"><ele>1157</ele></trkpt>
+<trkpt lat="24.648121" lon="121.417601"><ele>1157</ele></trkpt>
+<trkpt lat="24.648251" lon="121.418050"><ele>1175</ele></trkpt>
+<trkpt lat="24.648449" lon="121.417844"><ele>1175</ele></trkpt>
+<trkpt lat="24.648847" lon="121.417681"><ele>1178</ele></trkpt>
+<trkpt lat="24.649234" lon="121.417453"><ele>1186</ele></trkpt>
+<trkpt lat="24.649144" lon="121.417789"><ele>1191</ele></trkpt>
+<trkpt lat="24.648953" lon="121.418217"><ele>1204</ele></trkpt>
+<trkpt lat="24.649204" lon="121.418495"><ele>1219</ele></trkpt>
+<trkpt lat="24.649557" lon="121.418210"><ele>1223</ele></trkpt>
+<trkpt lat="24.649835" lon="121.417827"><ele>1227</ele></trkpt>
+<trkpt lat="24.650179" lon="121.417654"><ele>1235</ele></trkpt>
+<trkpt lat="24.650571" lon="121.417476"><ele>1251</ele></trkpt>
+<trkpt lat="24.650974" lon="121.417504"><ele>1266</ele></trkpt>
+<trkpt lat="24.651264" lon="121.417831"><ele>1279</ele></trkpt>
+<trkpt lat="24.651712" lon="121.417825"><ele>1296</ele></trkpt>
+<trkpt lat="24.652135" lon="121.417775"><ele>1318</ele></trkpt>
+<trkpt lat="24.652523" lon="121.417979"><ele>1332</ele></trkpt>
+<trkpt lat="24.652897" lon="121.418254"><ele>1341</ele></trkpt>
+<trkpt lat="24.653306" lon="121.418458"><ele>1357</ele></trkpt>
+<trkpt lat="24.653726" lon="121.418634"><ele>1379</ele></trkpt>
+<trkpt lat="24.654121" lon="121.418850"><ele>1392</ele></trkpt>
+<trkpt lat="24.654567" lon="121.418897"><ele>1413</ele></trkpt>
+<trkpt lat="24.655015" lon="121.418873"><ele>1423</ele></trkpt>
+<trkpt lat="24.655462" lon="121.418829"><ele>1434</ele></trkpt>
+<trkpt lat="24.655860" lon="121.418612"><ele>1445</ele></trkpt>
+<trkpt lat="24.656295" lon="121.418578"><ele>1451</ele></trkpt>
+<trkpt lat="24.656733" lon="121.418537"><ele>1456</ele></trkpt>
+<trkpt lat="24.657088" lon="121.418783"><ele>1471</ele></trkpt>
+<trkpt lat="24.657401" lon="121.419131"><ele>1478</ele></trkpt>
+<trkpt lat="24.657815" lon="121.419324"><ele>1485</ele></trkpt>
+<trkpt lat="24.658182" lon="121.419604"><ele>1492</ele></trkpt>
+<trkpt lat="24.658490" lon="121.419961"><ele>1509</ele></trkpt>
+<trkpt lat="24.658846" lon="121.420264"><ele>1526</ele></trkpt>
+<trkpt lat="24.659188" lon="121.420584"><ele>1538</ele></trkpt>
+<trkpt lat="24.659517" lon="121.420918"><ele>1550</ele></trkpt>
+<trkpt lat="24.659898" lon="121.421179"><ele>1558</ele></trkpt>
+<trkpt lat="24.660315" lon="121.421135"><ele>1559</ele></trkpt>
+<trkpt lat="24.660319" lon="121.421177"><ele>1560</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

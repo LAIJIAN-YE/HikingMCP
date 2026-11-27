@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 拉比嶺山：由表湖產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482567466"><text>OpenStreetMap node 2482567466</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.260708" lon="120.677943"><ele>1171</ele><name>拉比嶺山</name></wpt>
+<wpt lat="23.258528" lon="120.675152"><name>登山口（表湖產業道路）</name></wpt>
+<trk><name>中級山 拉比嶺山：由表湖產業道路</name>
+<trkseg>
+<trkpt lat="23.258528" lon="120.675152"><ele>1042</ele></trkpt>
+<trkpt lat="23.258718" lon="120.675458"><ele>1050</ele></trkpt>
+<trkpt lat="23.259004" lon="120.675785"><ele>1060</ele></trkpt>
+<trkpt lat="23.259311" lon="120.676122"><ele>1068</ele></trkpt>
+<trkpt lat="23.259720" lon="120.676192"><ele>1081</ele></trkpt>
+<trkpt lat="23.259751" lon="120.676578"><ele>1086</ele></trkpt>
+<trkpt lat="23.259516" lon="120.676955"><ele>1086</ele></trkpt>
+<trkpt lat="23.259944" lon="120.676956"><ele>1099</ele></trkpt>
+<trkpt lat="23.260269" lon="120.676624"><ele>1101</ele></trkpt>
+<trkpt lat="23.260653" lon="120.676470"><ele>1101</ele></trkpt>
+<trkpt lat="23.260638" lon="120.676908"><ele>1108</ele></trkpt>
+<trkpt lat="23.261015" lon="120.677076"><ele>1121</ele></trkpt>
+<trkpt lat="23.260922" lon="120.677302"><ele>1125</ele></trkpt>
+<trkpt lat="23.260564" lon="120.677475"><ele>1127</ele></trkpt>
+<trkpt lat="23.261005" lon="120.677532"><ele>1140</ele></trkpt>
+<trkpt lat="23.261285" lon="120.677711"><ele>1146</ele></trkpt>
+<trkpt lat="23.260928" lon="120.677867"><ele>1157</ele></trkpt>
+<trkpt lat="23.260708" lon="120.677943"><ele>1159</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

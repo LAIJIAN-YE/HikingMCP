@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西梅蘭山東南峰：由南橫公路五段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10905309335"><text>OpenStreetMap node 10905309335</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.236799" lon="120.805106"><ele>1018</ele><name>西梅蘭山東南峰</name></wpt>
+<wpt lat="23.232792" lon="120.811195"><name>登山口（南橫公路五段）</name></wpt>
+<trk><name>中級山 西梅蘭山東南峰：由南橫公路五段</name>
+<trkseg>
+<trkpt lat="23.232792" lon="120.811195"><ele>732</ele></trkpt>
+<trkpt lat="23.232690" lon="120.810741"><ele>710</ele></trkpt>
+<trkpt lat="23.232653" lon="120.810264"><ele>680</ele></trkpt>
+<trkpt lat="23.232661" lon="120.809775"><ele>677</ele></trkpt>
+<trkpt lat="23.232709" lon="120.809295"><ele>713</ele></trkpt>
+<trkpt lat="23.232928" lon="120.808929"><ele>716</ele></trkpt>
+<trkpt lat="23.232798" lon="120.808463"><ele>719</ele></trkpt>
+<trkpt lat="23.232722" lon="120.808142"><ele>728</ele></trkpt>
+<trkpt lat="23.233152" lon="120.808277"><ele>736</ele></trkpt>
+<trkpt lat="23.233566" lon="120.808461"><ele>733</ele></trkpt>
+<trkpt lat="23.234001" lon="120.808537"><ele>738</ele></trkpt>
+<trkpt lat="23.234436" lon="120.808635"><ele>744</ele></trkpt>
+<trkpt lat="23.234867" lon="120.808774"><ele>746</ele></trkpt>
+<trkpt lat="23.235305" lon="120.808842"><ele>751</ele></trkpt>
+<trkpt lat="23.235318" lon="120.808723"><ele>757</ele></trkpt>
+<trkpt lat="23.234907" lon="120.808549"><ele>757</ele></trkpt>
+<trkpt lat="23.234841" lon="120.808334"><ele>776</ele></trkpt>
+<trkpt lat="23.235289" lon="120.808314"><ele>785</ele></trkpt>
+<trkpt lat="23.235728" lon="120.808262"><ele>788</ele></trkpt>
+<trkpt lat="23.235363" lon="120.808073"><ele>806</ele></trkpt>
+<trkpt lat="23.234985" lon="120.807822"><ele>823</ele></trkpt>
+<trkpt lat="23.234679" lon="120.807576"><ele>836</ele></trkpt>
+<trkpt lat="23.234762" lon="120.807102"><ele>846</ele></trkpt>
+<trkpt lat="23.234862" lon="120.806761"><ele>852</ele></trkpt>
+<trkpt lat="23.235216" lon="120.807056"><ele>868</ele></trkpt>
+<trkpt lat="23.235463" lon="120.807305"><ele>868</ele></trkpt>
+<trkpt lat="23.235505" lon="120.806824"><ele>892</ele></trkpt>
+<trkpt lat="23.235523" lon="120.806455"><ele>900</ele></trkpt>
+<trkpt lat="23.235738" lon="120.806883"><ele>895</ele></trkpt>
+<trkpt lat="23.236022" lon="120.806945"><ele>885</ele></trkpt>
+<trkpt lat="23.236187" lon="120.806523"><ele>920</ele></trkpt>
+<trkpt lat="23.236404" lon="120.806140"><ele>934</ele></trkpt>
+<trkpt lat="23.236601" lon="120.805735"><ele>974</ele></trkpt>
+<trkpt lat="23.236695" lon="120.805277"><ele>1010</ele></trkpt>
+<trkpt lat="23.236799" lon="120.805106"><ele>1020</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 斷岩山：斷岩山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12022103280"><text>OpenStreetMap node 12022103280</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.410235" lon="121.374895"><ele>1589</ele><name>斷岩山</name></wpt>
+<wpt lat="24.398710" lon="121.369179"><name>登山口（中橫公路宜蘭支線）</name></wpt>
+<trk><name>中級山 斷岩山：斷岩山登山路線</name>
+<trkseg>
+<trkpt lat="24.398710" lon="121.369179"><ele>1862</ele></trkpt>
+<trkpt lat="24.398578" lon="121.369626"><ele>1879</ele></trkpt>
+<trkpt lat="24.398420" lon="121.370049"><ele>1914</ele></trkpt>
+<trkpt lat="24.398841" lon="121.370206"><ele>1910</ele></trkpt>
+<trkpt lat="24.399274" lon="121.370338"><ele>1907</ele></trkpt>
+<trkpt lat="24.399719" lon="121.370385"><ele>1909</ele></trkpt>
+<trkpt lat="24.400129" lon="121.370481"><ele>1905</ele></trkpt>
+<trkpt lat="24.400487" lon="121.370191"><ele>1887</ele></trkpt>
+<trkpt lat="24.400912" lon="121.370068"><ele>1865</ele></trkpt>
+<trkpt lat="24.401301" lon="121.370288"><ele>1863</ele></trkpt>
+<trkpt lat="24.401642" lon="121.370610"><ele>1860</ele></trkpt>
+<trkpt lat="24.402053" lon="121.370789"><ele>1852</ele></trkpt>
+<trkpt lat="24.402499" lon="121.370825"><ele>1830</ele></trkpt>
+<trkpt lat="24.402879" lon="121.371074"><ele>1809</ele></trkpt>
+<trkpt lat="24.403207" lon="121.371405"><ele>1798</ele></trkpt>
+<trkpt lat="24.403584" lon="121.371676"><ele>1783</ele></trkpt>
+<trkpt lat="24.403960" lon="121.371946"><ele>1764</ele></trkpt>
+<trkpt lat="24.404390" lon="121.372058"><ele>1754</ele></trkpt>
+<trkpt lat="24.404791" lon="121.372277"><ele>1748</ele></trkpt>
+<trkpt lat="24.405190" lon="121.372506"><ele>1737</ele></trkpt>
+<trkpt lat="24.405615" lon="121.372635"><ele>1729</ele></trkpt>
+<trkpt lat="24.406054" lon="121.372686"><ele>1717</ele></trkpt>
+<trkpt lat="24.406476" lon="121.372853"><ele>1699</ele></trkpt>
+<trkpt lat="24.406906" lon="121.372934"><ele>1688</ele></trkpt>
+<trkpt lat="24.407338" lon="121.372882"><ele>1672</ele></trkpt>
+<trkpt lat="24.407731" lon="121.373115"><ele>1661</ele></trkpt>
+<trkpt lat="24.408066" lon="121.373444"><ele>1649</ele></trkpt>
+<trkpt lat="24.408367" lon="121.373806"><ele>1636</ele></trkpt>
+<trkpt lat="24.408638" lon="121.374196"><ele>1626</ele></trkpt>
+<trkpt lat="24.409066" lon="121.374205"><ele>1614</ele></trkpt>
+<trkpt lat="24.409495" lon="121.374283"><ele>1602</ele></trkpt>
+<trkpt lat="24.409862" lon="121.374568"><ele>1589</ele></trkpt>
+<trkpt lat="24.410226" lon="121.374857"><ele>1585</ele></trkpt>
+<trkpt lat="24.410235" lon="121.374895"><ele>1583</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 比麟山：尖石山比麟山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9419715917"><text>OpenStreetMap node 9419715917</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.701523" lon="121.241085"><ele>1173</ele><name>比麟山</name></wpt>
+<wpt lat="24.704164" lon="121.235925"><name>登山口（比麟道路）</name></wpt>
+<trk><name>中級山 比麟山：尖石山比麟山步道</name>
+<trkseg>
+<trkpt lat="24.704164" lon="121.235925"><ele>1061</ele></trkpt>
+<trkpt lat="24.704546" lon="121.235678"><ele>1055</ele></trkpt>
+<trkpt lat="24.704919" lon="121.235532"><ele>1074</ele></trkpt>
+<trkpt lat="24.704809" lon="121.235092"><ele>1067</ele></trkpt>
+<trkpt lat="24.704767" lon="121.234620"><ele>1068</ele></trkpt>
+<trkpt lat="24.704879" lon="121.234145"><ele>1069</ele></trkpt>
+<trkpt lat="24.705232" lon="121.233926"><ele>1089</ele></trkpt>
+<trkpt lat="24.705510" lon="121.234029"><ele>1102</ele></trkpt>
+<trkpt lat="24.705789" lon="121.233687"><ele>1104</ele></trkpt>
+<trkpt lat="24.706037" lon="121.233875"><ele>1097</ele></trkpt>
+<trkpt lat="24.705974" lon="121.234365"><ele>1092</ele></trkpt>
+<trkpt lat="24.705950" lon="121.234854"><ele>1098</ele></trkpt>
+<trkpt lat="24.705768" lon="121.235304"><ele>1110</ele></trkpt>
+<trkpt lat="24.705704" lon="121.235793"><ele>1105</ele></trkpt>
+<trkpt lat="24.705708" lon="121.236287"><ele>1112</ele></trkpt>
+<trkpt lat="24.705638" lon="121.236774"><ele>1115</ele></trkpt>
+<trkpt lat="24.705512" lon="121.237234"><ele>1123</ele></trkpt>
+<trkpt lat="24.705248" lon="121.237634"><ele>1131</ele></trkpt>
+<trkpt lat="24.704929" lon="121.237981"><ele>1136</ele></trkpt>
+<trkpt lat="24.704582" lon="121.238296"><ele>1130</ele></trkpt>
+<trkpt lat="24.704223" lon="121.238595"><ele>1127</ele></trkpt>
+<trkpt lat="24.703855" lon="121.238879"><ele>1132</ele></trkpt>
+<trkpt lat="24.703468" lon="121.239130"><ele>1138</ele></trkpt>
+<trkpt lat="24.703093" lon="121.239387"><ele>1141</ele></trkpt>
+<trkpt lat="24.702844" lon="121.239796"><ele>1140</ele></trkpt>
+<trkpt lat="24.702556" lon="121.240170"><ele>1141</ele></trkpt>
+<trkpt lat="24.702259" lon="121.240538"><ele>1145</ele></trkpt>
+<trkpt lat="24.701873" lon="121.240749"><ele>1157</ele></trkpt>
+<trkpt lat="24.701501" lon="121.240903"><ele>1170</ele></trkpt>
+<trkpt lat="24.701523" lon="121.241085"><ele>1170</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

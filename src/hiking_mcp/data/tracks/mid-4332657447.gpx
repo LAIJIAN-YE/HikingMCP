@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 長山：奮瑞古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4332657447"><text>OpenStreetMap node 4332657447</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.521812" lon="120.697056"><ele>1763</ele><name>長山</name></wpt>
+<wpt lat="23.516859" lon="120.694715"><name>登山口（奮瑞古道）</name></wpt>
+<trk><name>中級山 長山：奮瑞古道</name>
+<trkseg>
+<trkpt lat="23.516859" lon="120.694715"><ele>1555</ele></trkpt>
+<trkpt lat="23.517068" lon="120.694978"><ele>1556</ele></trkpt>
+<trkpt lat="23.517488" lon="120.694817"><ele>1569</ele></trkpt>
+<trkpt lat="23.517920" lon="120.694864"><ele>1576</ele></trkpt>
+<trkpt lat="23.518298" lon="120.695117"><ele>1576</ele></trkpt>
+<trkpt lat="23.518557" lon="120.695352"><ele>1574</ele></trkpt>
+<trkpt lat="23.518830" lon="120.695526"><ele>1585</ele></trkpt>
+<trkpt lat="23.518808" lon="120.695046"><ele>1590</ele></trkpt>
+<trkpt lat="23.518573" lon="120.694633"><ele>1601</ele></trkpt>
+<trkpt lat="23.518424" lon="120.694188"><ele>1606</ele></trkpt>
+<trkpt lat="23.518385" lon="120.693708"><ele>1616</ele></trkpt>
+<trkpt lat="23.518549" lon="120.693285"><ele>1628</ele></trkpt>
+<trkpt lat="23.518649" lon="120.693462"><ele>1628</ele></trkpt>
+<trkpt lat="23.518880" lon="120.693834"><ele>1630</ele></trkpt>
+<trkpt lat="23.519250" lon="120.694111"><ele>1627</ele></trkpt>
+<trkpt lat="23.519679" lon="120.694205"><ele>1629</ele></trkpt>
+<trkpt lat="23.520086" lon="120.694409"><ele>1632</ele></trkpt>
+<trkpt lat="23.520404" lon="120.694733"><ele>1650</ele></trkpt>
+<trkpt lat="23.520416" lon="120.695205"><ele>1675</ele></trkpt>
+<trkpt lat="23.520244" lon="120.695658"><ele>1684</ele></trkpt>
+<trkpt lat="23.520164" lon="120.696140"><ele>1691</ele></trkpt>
+<trkpt lat="23.520385" lon="120.696478"><ele>1719</ele></trkpt>
+<trkpt lat="23.520819" lon="120.696409"><ele>1741</ele></trkpt>
+<trkpt lat="23.521254" lon="120.696435"><ele>1749</ele></trkpt>
+<trkpt lat="23.521596" lon="120.696747"><ele>1757</ele></trkpt>
+<trkpt lat="23.521812" lon="120.697056"><ele>1761</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

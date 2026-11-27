@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 旗山東峰：由北部橫貫公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9557532690"><text>OpenStreetMap node 9557532690</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.617029" lon="121.501070"><ele>1116</ele><name>旗山東峰</name></wpt>
+<wpt lat="24.618001" lon="121.492120"><name>登山口（北部橫貫公路）</name></wpt>
+<trk><name>中級山 旗山東峰：由北部橫貫公路</name>
+<trkseg>
+<trkpt lat="24.618001" lon="121.492120"><ele>1180</ele></trkpt>
+<trkpt lat="24.617843" lon="121.492581"><ele>1172</ele></trkpt>
+<trkpt lat="24.617549" lon="121.492949"><ele>1177</ele></trkpt>
+<trkpt lat="24.617229" lon="121.493295"><ele>1178</ele></trkpt>
+<trkpt lat="24.617143" lon="121.493757"><ele>1167</ele></trkpt>
+<trkpt lat="24.617061" lon="121.494242"><ele>1155</ele></trkpt>
+<trkpt lat="24.617050" lon="121.494695"><ele>1160</ele></trkpt>
+<trkpt lat="24.617364" lon="121.495042"><ele>1158</ele></trkpt>
+<trkpt lat="24.617488" lon="121.495517"><ele>1156</ele></trkpt>
+<trkpt lat="24.617587" lon="121.495993"><ele>1151</ele></trkpt>
+<trkpt lat="24.617542" lon="121.496478"><ele>1146</ele></trkpt>
+<trkpt lat="24.617440" lon="121.496956"><ele>1126</ele></trkpt>
+<trkpt lat="24.617341" lon="121.497437"><ele>1126</ele></trkpt>
+<trkpt lat="24.617316" lon="121.497929"><ele>1128</ele></trkpt>
+<trkpt lat="24.617434" lon="121.498402"><ele>1122</ele></trkpt>
+<trkpt lat="24.617465" lon="121.498886"><ele>1117</ele></trkpt>
+<trkpt lat="24.617457" lon="121.499381"><ele>1116</ele></trkpt>
+<trkpt lat="24.617352" lon="121.499853"><ele>1124</ele></trkpt>
+<trkpt lat="24.617368" lon="121.500293"><ele>1129</ele></trkpt>
+<trkpt lat="24.617142" lon="121.500716"><ele>1123</ele></trkpt>
+<trkpt lat="24.617029" lon="121.501070"><ele>1114</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

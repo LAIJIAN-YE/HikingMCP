@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 涼山：雲霧步道下線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9695036603"><text>OpenStreetMap node 9695036603</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.606546" lon="121.087680"><ele>1180</ele><name>涼山</name></wpt>
+<wpt lat="24.613809" lon="121.092149"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 涼山：雲霧步道下線</name>
+<trkseg>
+<trkpt lat="24.613809" lon="121.092149"><ele>861</ele></trkpt>
+<trkpt lat="24.613537" lon="121.091818"><ele>866</ele></trkpt>
+<trkpt lat="24.613169" lon="121.091631"><ele>871</ele></trkpt>
+<trkpt lat="24.612775" lon="121.091625"><ele>875</ele></trkpt>
+<trkpt lat="24.612514" lon="121.091688"><ele>876</ele></trkpt>
+<trkpt lat="24.612410" lon="121.091216"><ele>894</ele></trkpt>
+<trkpt lat="24.612119" lon="121.091193"><ele>903</ele></trkpt>
+<trkpt lat="24.612216" lon="121.090736"><ele>934</ele></trkpt>
+<trkpt lat="24.612292" lon="121.090269"><ele>957</ele></trkpt>
+<trkpt lat="24.612012" lon="121.089935"><ele>979</ele></trkpt>
+<trkpt lat="24.611927" lon="121.089456"><ele>987</ele></trkpt>
+<trkpt lat="24.611817" lon="121.088995"><ele>1005</ele></trkpt>
+<trkpt lat="24.611480" lon="121.088965"><ele>1009</ele></trkpt>
+<trkpt lat="24.611074" lon="121.088817"><ele>1010</ele></trkpt>
+<trkpt lat="24.610668" lon="121.088961"><ele>994</ele></trkpt>
+<trkpt lat="24.610315" lon="121.088680"><ele>1008</ele></trkpt>
+<trkpt lat="24.609932" lon="121.088494"><ele>1004</ele></trkpt>
+<trkpt lat="24.609713" lon="121.088893"><ele>986</ele></trkpt>
+<trkpt lat="24.609447" lon="121.088928"><ele>1008</ele></trkpt>
+<trkpt lat="24.609204" lon="121.088549"><ele>1004</ele></trkpt>
+<trkpt lat="24.608879" lon="121.088220"><ele>1001</ele></trkpt>
+<trkpt lat="24.608553" lon="121.087943"><ele>1022</ele></trkpt>
+<trkpt lat="24.608161" lon="121.087967"><ele>1061</ele></trkpt>
+<trkpt lat="24.608028" lon="121.088301"><ele>1069</ele></trkpt>
+<trkpt lat="24.607595" lon="121.088348"><ele>1096</ele></trkpt>
+<trkpt lat="24.607289" lon="121.088693"><ele>1116</ele></trkpt>
+<trkpt lat="24.606997" lon="121.088436"><ele>1143</ele></trkpt>
+<trkpt lat="24.606728" lon="121.088139"><ele>1164</ele></trkpt>
+<trkpt lat="24.606557" lon="121.087691"><ele>1171</ele></trkpt>
+<trkpt lat="24.606546" lon="121.087680"><ele>1172</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

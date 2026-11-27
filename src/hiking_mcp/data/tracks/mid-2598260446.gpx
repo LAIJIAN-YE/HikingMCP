@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 合流點：合流點路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2598260446"><text>OpenStreetMap node 2598260446</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.950618" lon="121.193280"><ele>1654</ele><name>合流點</name></wpt>
+<wpt lat="23.953270" lon="121.177648"><name>登山口（大安路）</name></wpt>
+<trk><name>中級山 合流點：合流點路線</name>
+<trkseg>
+<trkpt lat="23.953270" lon="121.177648"><ele>1251</ele></trkpt>
+<trkpt lat="23.952954" lon="121.177467"><ele>1244</ele></trkpt>
+<trkpt lat="23.952622" lon="121.177459"><ele>1225</ele></trkpt>
+<trkpt lat="23.952415" lon="121.177895"><ele>1226</ele></trkpt>
+<trkpt lat="23.952216" lon="121.178333"><ele>1238</ele></trkpt>
+<trkpt lat="23.952205" lon="121.178824"><ele>1240</ele></trkpt>
+<trkpt lat="23.952116" lon="121.179284"><ele>1239</ele></trkpt>
+<trkpt lat="23.951744" lon="121.179560"><ele>1226</ele></trkpt>
+<trkpt lat="23.951544" lon="121.179976"><ele>1245</ele></trkpt>
+<trkpt lat="23.951279" lon="121.180365"><ele>1229</ele></trkpt>
+<trkpt lat="23.951216" lon="121.180767"><ele>1222</ele></trkpt>
+<trkpt lat="23.951281" lon="121.181246"><ele>1200</ele></trkpt>
+<trkpt lat="23.951672" lon="121.181440"><ele>1203</ele></trkpt>
+<trkpt lat="23.951951" lon="121.181825"><ele>1200</ele></trkpt>
+<trkpt lat="23.952140" lon="121.182271"><ele>1201</ele></trkpt>
+<trkpt lat="23.951760" lon="121.182470"><ele>1180</ele></trkpt>
+<trkpt lat="23.951341" lon="121.182415"><ele>1184</ele></trkpt>
+<trkpt lat="23.951060" lon="121.182742"><ele>1204</ele></trkpt>
+<trkpt lat="23.950805" lon="121.182908"><ele>1213</ele></trkpt>
+<trkpt lat="23.950908" lon="121.183105"><ele>1219</ele></trkpt>
+<trkpt lat="23.951162" lon="121.183462"><ele>1239</ele></trkpt>
+<trkpt lat="23.951068" lon="121.183730"><ele>1268</ele></trkpt>
+<trkpt lat="23.950833" lon="121.183813"><ele>1288</ele></trkpt>
+<trkpt lat="23.950940" lon="121.184264"><ele>1314</ele></trkpt>
+<trkpt lat="23.951016" lon="121.184613"><ele>1320</ele></trkpt>
+<trkpt lat="23.950966" lon="121.184993"><ele>1329</ele></trkpt>
+<trkpt lat="23.950774" lon="121.185432"><ele>1358</ele></trkpt>
+<trkpt lat="23.950854" lon="121.185794"><ele>1354</ele></trkpt>
+<trkpt lat="23.950810" lon="121.186248"><ele>1379</ele></trkpt>
+<trkpt lat="23.950751" lon="121.186734"><ele>1397</ele></trkpt>
+<trkpt lat="23.950813" lon="121.187205"><ele>1398</ele></trkpt>
+<trkpt lat="23.950834" lon="121.187694"><ele>1412</ele></trkpt>
+<trkpt lat="23.950798" lon="121.188174"><ele>1426</ele></trkpt>
+<trkpt lat="23.951099" lon="121.188376"><ele>1423</ele></trkpt>
+<trkpt lat="23.951088" lon="121.188831"><ele>1435</ele></trkpt>
+<trkpt lat="23.951003" lon="121.189308"><ele>1446</ele></trkpt>
+<trkpt lat="23.951024" lon="121.189768"><ele>1455</ele></trkpt>
+<trkpt lat="23.951087" lon="121.190204"><ele>1465</ele></trkpt>
+<trkpt lat="23.951131" lon="121.190653"><ele>1486</ele></trkpt>
+<trkpt lat="23.950994" lon="121.191101"><ele>1518</ele></trkpt>
+<trkpt lat="23.950861" lon="121.191561"><ele>1545</ele></trkpt>
+<trkpt lat="23.950963" lon="121.191957"><ele>1567</ele></trkpt>
+<trkpt lat="23.950783" lon="121.192332"><ele>1590</ele></trkpt>
+<trkpt lat="23.950811" lon="121.192792"><ele>1603</ele></trkpt>
+<trkpt lat="23.950671" lon="121.193235"><ele>1643</ele></trkpt>
+<trkpt lat="23.950618" lon="121.193280"><ele>1646</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

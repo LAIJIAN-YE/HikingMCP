@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 巃頭坪山：龍銀山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482566333"><text>OpenStreetMap node 2482566333</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.450263" lon="120.674231"><ele>1439</ele><name>巃頭坪山</name></wpt>
+<wpt lat="23.455948" lon="120.683063"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 巃頭坪山：龍銀山步道</name>
+<trkseg>
+<trkpt lat="23.455948" lon="120.683063"><ele>1184</ele></trkpt>
+<trkpt lat="23.455941" lon="120.682595"><ele>1188</ele></trkpt>
+<trkpt lat="23.455819" lon="120.682145"><ele>1199</ele></trkpt>
+<trkpt lat="23.455570" lon="120.681753"><ele>1223</ele></trkpt>
+<trkpt lat="23.455430" lon="120.681297"><ele>1233</ele></trkpt>
+<trkpt lat="23.455470" lon="120.680842"><ele>1233</ele></trkpt>
+<trkpt lat="23.455287" lon="120.680398"><ele>1254</ele></trkpt>
+<trkpt lat="23.455054" lon="120.679991"><ele>1266</ele></trkpt>
+<trkpt lat="23.454979" lon="120.679520"><ele>1271</ele></trkpt>
+<trkpt lat="23.454928" lon="120.679038"><ele>1283</ele></trkpt>
+<trkpt lat="23.455073" lon="120.678601"><ele>1283</ele></trkpt>
+<trkpt lat="23.455102" lon="120.678137"><ele>1280</ele></trkpt>
+<trkpt lat="23.454876" lon="120.677785"><ele>1301</ele></trkpt>
+<trkpt lat="23.454801" lon="120.677324"><ele>1307</ele></trkpt>
+<trkpt lat="23.454714" lon="120.676877"><ele>1329</ele></trkpt>
+<trkpt lat="23.454400" lon="120.676584"><ele>1345</ele></trkpt>
+<trkpt lat="23.454112" lon="120.676225"><ele>1338</ele></trkpt>
+<trkpt lat="23.453681" lon="120.676154"><ele>1325</ele></trkpt>
+<trkpt lat="23.453328" lon="120.675903"><ele>1325</ele></trkpt>
+<trkpt lat="23.453060" lon="120.675542"><ele>1336</ele></trkpt>
+<trkpt lat="23.452692" lon="120.675260"><ele>1355</ele></trkpt>
+<trkpt lat="23.452338" lon="120.675007"><ele>1377</ele></trkpt>
+<trkpt lat="23.452065" lon="120.674669"><ele>1390</ele></trkpt>
+<trkpt lat="23.451643" lon="120.674523"><ele>1411</ele></trkpt>
+<trkpt lat="23.451228" lon="120.674458"><ele>1421</ele></trkpt>
+<trkpt lat="23.450853" lon="120.674259"><ele>1425</ele></trkpt>
+<trkpt lat="23.450442" lon="120.674176"><ele>1425</ele></trkpt>
+<trkpt lat="23.450263" lon="120.674231"><ele>1424</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

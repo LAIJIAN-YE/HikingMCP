@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 那羅山：那羅山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549170"><text>OpenStreetMap node 2482549170</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.688673" lon="121.239901"><ele>1154</ele><name>那羅山</name></wpt>
+<wpt lat="24.681868" lon="121.244902"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 那羅山：那羅山登山路線</name>
+<trkseg>
+<trkpt lat="24.681868" lon="121.244902"><ele>653</ele></trkpt>
+<trkpt lat="24.681650" lon="121.244545"><ele>665</ele></trkpt>
+<trkpt lat="24.681337" lon="121.244190"><ele>663</ele></trkpt>
+<trkpt lat="24.681504" lon="121.243879"><ele>677</ele></trkpt>
+<trkpt lat="24.681950" lon="121.243908"><ele>693</ele></trkpt>
+<trkpt lat="24.682389" lon="121.243831"><ele>721</ele></trkpt>
+<trkpt lat="24.682804" lon="121.243917"><ele>750</ele></trkpt>
+<trkpt lat="24.683206" lon="121.243723"><ele>754</ele></trkpt>
+<trkpt lat="24.683587" lon="121.243460"><ele>769</ele></trkpt>
+<trkpt lat="24.683970" lon="121.243201"><ele>797</ele></trkpt>
+<trkpt lat="24.684220" lon="121.242804"><ele>816</ele></trkpt>
+<trkpt lat="24.684612" lon="121.242619"><ele>850</ele></trkpt>
+<trkpt lat="24.685055" lon="121.242575"><ele>877</ele></trkpt>
+<trkpt lat="24.685418" lon="121.242566"><ele>897</ele></trkpt>
+<trkpt lat="24.685762" lon="121.242382"><ele>923</ele></trkpt>
+<trkpt lat="24.686083" lon="121.242103"><ele>958</ele></trkpt>
+<trkpt lat="24.686501" lon="121.242066"><ele>977</ele></trkpt>
+<trkpt lat="24.686899" lon="121.241851"><ele>1008</ele></trkpt>
+<trkpt lat="24.687085" lon="121.241435"><ele>1023</ele></trkpt>
+<trkpt lat="24.687103" lon="121.240957"><ele>1060</ele></trkpt>
+<trkpt lat="24.687426" lon="121.240690"><ele>1069</ele></trkpt>
+<trkpt lat="24.687861" lon="121.240618"><ele>1080</ele></trkpt>
+<trkpt lat="24.688262" lon="121.240394"><ele>1117</ele></trkpt>
+<trkpt lat="24.688556" lon="121.240109"><ele>1144</ele></trkpt>
+<trkpt lat="24.688673" lon="121.239901"><ele>1125</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

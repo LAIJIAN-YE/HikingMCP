@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東穗山：東穗山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549180"><text>OpenStreetMap node 2482549180</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.653657" lon="121.266903"><ele>1723</ele><name>東穗山</name></wpt>
+<wpt lat="24.666339" lon="121.279280"><name>登山口（秀巒道路）</name></wpt>
+<trk><name>中級山 東穗山：東穗山登山路線</name>
+<trkseg>
+<trkpt lat="24.666339" lon="121.279280"><ele>1430</ele></trkpt>
+<trkpt lat="24.666520" lon="121.278863"><ele>1435</ele></trkpt>
+<trkpt lat="24.666286" lon="121.278441"><ele>1435</ele></trkpt>
+<trkpt lat="24.666176" lon="121.277962"><ele>1444</ele></trkpt>
+<trkpt lat="24.666013" lon="121.277506"><ele>1447</ele></trkpt>
+<trkpt lat="24.665710" lon="121.277144"><ele>1449</ele></trkpt>
+<trkpt lat="24.665450" lon="121.276743"><ele>1443</ele></trkpt>
+<trkpt lat="24.665277" lon="121.276296"><ele>1457</ele></trkpt>
+<trkpt lat="24.665088" lon="121.275852"><ele>1465</ele></trkpt>
+<trkpt lat="24.664881" lon="121.275412"><ele>1490</ele></trkpt>
+<trkpt lat="24.664841" lon="121.274926"><ele>1508</ele></trkpt>
+<trkpt lat="24.664797" lon="121.274468"><ele>1528</ele></trkpt>
+<trkpt lat="24.664649" lon="121.274015"><ele>1556</ele></trkpt>
+<trkpt lat="24.664402" lon="121.273743"><ele>1569</ele></trkpt>
+<trkpt lat="24.663981" lon="121.273620"><ele>1544</ele></trkpt>
+<trkpt lat="24.663762" lon="121.273981"><ele>1532</ele></trkpt>
+<trkpt lat="24.663382" lon="121.274148"><ele>1533</ele></trkpt>
+<trkpt lat="24.662952" lon="121.274015"><ele>1520</ele></trkpt>
+<trkpt lat="24.662532" lon="121.273849"><ele>1505</ele></trkpt>
+<trkpt lat="24.662202" lon="121.273534"><ele>1502</ele></trkpt>
+<trkpt lat="24.661829" lon="121.273266"><ele>1507</ele></trkpt>
+<trkpt lat="24.661471" lon="121.272988"><ele>1526</ele></trkpt>
+<trkpt lat="24.661227" lon="121.272576"><ele>1533</ele></trkpt>
+<trkpt lat="24.660839" lon="121.272426"><ele>1525</ele></trkpt>
+<trkpt lat="24.660555" lon="121.272055"><ele>1519</ele></trkpt>
+<trkpt lat="24.660184" lon="121.271790"><ele>1520</ele></trkpt>
+<trkpt lat="24.659769" lon="121.271697"><ele>1532</ele></trkpt>
+<trkpt lat="24.659353" lon="121.271510"><ele>1521</ele></trkpt>
+<trkpt lat="24.658996" lon="121.271272"><ele>1537</ele></trkpt>
+<trkpt lat="24.658567" lon="121.271210"><ele>1544</ele></trkpt>
+<trkpt lat="24.658138" lon="121.271357"><ele>1547</ele></trkpt>
+<trkpt lat="24.657737" lon="121.271334"><ele>1535</ele></trkpt>
+<trkpt lat="24.657346" lon="121.271091"><ele>1526</ele></trkpt>
+<trkpt lat="24.656937" lon="121.270930"><ele>1531</ele></trkpt>
+<trkpt lat="24.656580" lon="121.270726"><ele>1526</ele></trkpt>
+<trkpt lat="24.656361" lon="121.270312"><ele>1528</ele></trkpt>
+<trkpt lat="24.656069" lon="121.269956"><ele>1554</ele></trkpt>
+<trkpt lat="24.655805" lon="121.269640"><ele>1567</ele></trkpt>
+<trkpt lat="24.655371" lon="121.269631"><ele>1591</ele></trkpt>
+<trkpt lat="24.655204" lon="121.269220"><ele>1606</ele></trkpt>
+<trkpt lat="24.655158" lon="121.268739"><ele>1625</ele></trkpt>
+<trkpt lat="24.655052" lon="121.268271"><ele>1646</ele></trkpt>
+<trkpt lat="24.654976" lon="121.267793"><ele>1664</ele></trkpt>
+<trkpt lat="24.654907" lon="121.267322"><ele>1674</ele></trkpt>
+<trkpt lat="24.654479" lon="121.267202"><ele>1698</ele></trkpt>
+<trkpt lat="24.654043" lon="121.267107"><ele>1718</ele></trkpt>
+<trkpt lat="24.653647" lon="121.266910"><ele>1719</ele></trkpt>
+<trkpt lat="24.653657" lon="121.266903"><ele>1719</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小坂田山西北：由深坑林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482643468"><text>OpenStreetMap node 2482643468</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.699421" lon="120.763413"><ele>1180</ele><name>小坂田山西北</name></wpt>
+<wpt lat="23.691334" lon="120.768057"><name>登山口（深坑林道）</name></wpt>
+<trk><name>中級山 小坂田山西北：由深坑林道</name>
+<trkseg>
+<trkpt lat="23.691334" lon="120.768057"><ele>1175</ele></trkpt>
+<trkpt lat="23.691580" lon="120.767653"><ele>1178</ele></trkpt>
+<trkpt lat="23.691955" lon="120.767449"><ele>1188</ele></trkpt>
+<trkpt lat="23.692384" lon="120.767327"><ele>1201</ele></trkpt>
+<trkpt lat="23.692597" lon="120.766916"><ele>1210</ele></trkpt>
+<trkpt lat="23.692985" lon="120.766673"><ele>1211</ele></trkpt>
+<trkpt lat="23.693327" lon="120.766395"><ele>1197</ele></trkpt>
+<trkpt lat="23.693749" lon="120.766433"><ele>1188</ele></trkpt>
+<trkpt lat="23.694017" lon="120.766085"><ele>1189</ele></trkpt>
+<trkpt lat="23.694337" lon="120.765771"><ele>1192</ele></trkpt>
+<trkpt lat="23.694770" lon="120.765702"><ele>1192</ele></trkpt>
+<trkpt lat="23.695217" lon="120.765751"><ele>1189</ele></trkpt>
+<trkpt lat="23.695612" lon="120.765663"><ele>1204</ele></trkpt>
+<trkpt lat="23.695562" lon="120.765191"><ele>1211</ele></trkpt>
+<trkpt lat="23.695857" lon="120.764832"><ele>1210</ele></trkpt>
+<trkpt lat="23.696269" lon="120.764991"><ele>1215</ele></trkpt>
+<trkpt lat="23.696713" lon="120.764924"><ele>1212</ele></trkpt>
+<trkpt lat="23.697146" lon="120.764798"><ele>1210</ele></trkpt>
+<trkpt lat="23.697538" lon="120.764883"><ele>1201</ele></trkpt>
+<trkpt lat="23.697938" lon="120.765059"><ele>1188</ele></trkpt>
+<trkpt lat="23.698382" lon="120.765134"><ele>1178</ele></trkpt>
+<trkpt lat="23.698818" lon="120.765032"><ele>1186</ele></trkpt>
+<trkpt lat="23.698996" lon="120.764592"><ele>1178</ele></trkpt>
+<trkpt lat="23.699246" lon="120.764192"><ele>1166</ele></trkpt>
+<trkpt lat="23.699399" lon="120.763742"><ele>1174</ele></trkpt>
+<trkpt lat="23.699323" lon="120.763289"><ele>1179</ele></trkpt>
+<trkpt lat="23.699421" lon="120.763413"><ele>1179</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

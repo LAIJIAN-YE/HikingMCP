@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鳶嘴山：鳶嘴稍來山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2306474971"><text>OpenStreetMap node 2306474971</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.241075" lon="120.954974"><ele>2180</ele><name>鳶嘴山</name></wpt>
+<wpt lat="24.234273" lon="120.952778"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 鳶嘴山：鳶嘴稍來山步道</name>
+<trkseg>
+<trkpt lat="24.234273" lon="120.952778"><ele>1794</ele></trkpt>
+<trkpt lat="24.234207" lon="120.952332"><ele>1809</ele></trkpt>
+<trkpt lat="24.234485" lon="120.951952"><ele>1854</ele></trkpt>
+<trkpt lat="24.234629" lon="120.951487"><ele>1893</ele></trkpt>
+<trkpt lat="24.234904" lon="120.951492"><ele>1907</ele></trkpt>
+<trkpt lat="24.235245" lon="120.951791"><ele>1931</ele></trkpt>
+<trkpt lat="24.235668" lon="120.951809"><ele>1934</ele></trkpt>
+<trkpt lat="24.236108" lon="120.951831"><ele>1930</ele></trkpt>
+<trkpt lat="24.236485" lon="120.951668"><ele>1933</ele></trkpt>
+<trkpt lat="24.236841" lon="120.951749"><ele>1943</ele></trkpt>
+<trkpt lat="24.237110" lon="120.952122"><ele>1956</ele></trkpt>
+<trkpt lat="24.237459" lon="120.952356"><ele>1980</ele></trkpt>
+<trkpt lat="24.237809" lon="120.952603"><ele>2008</ele></trkpt>
+<trkpt lat="24.238217" lon="120.952670"><ele>2027</ele></trkpt>
+<trkpt lat="24.238602" lon="120.952853"><ele>2052</ele></trkpt>
+<trkpt lat="24.238974" lon="120.953120"><ele>2073</ele></trkpt>
+<trkpt lat="24.239277" lon="120.953467"><ele>2069</ele></trkpt>
+<trkpt lat="24.239568" lon="120.953837"><ele>2076</ele></trkpt>
+<trkpt lat="24.239948" lon="120.954097"><ele>2103</ele></trkpt>
+<trkpt lat="24.240331" lon="120.954329"><ele>2124</ele></trkpt>
+<trkpt lat="24.240698" lon="120.954605"><ele>2154</ele></trkpt>
+<trkpt lat="24.241035" lon="120.954895"><ele>2166</ele></trkpt>
+<trkpt lat="24.241075" lon="120.954974"><ele>2161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

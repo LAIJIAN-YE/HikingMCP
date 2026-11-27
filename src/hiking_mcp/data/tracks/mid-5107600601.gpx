@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 水頭谷山東南峰：由武界產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5107600601"><text>OpenStreetMap node 5107600601</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.894489" lon="121.041195"><ele>1010</ele><name>水頭谷山東南峰</name></wpt>
+<wpt lat="23.902388" lon="121.039982"><name>登山口（武界產業道路）</name></wpt>
+<trk><name>中級山 水頭谷山東南峰：由武界產業道路</name>
+<trkseg>
+<trkpt lat="23.902388" lon="121.039982"><ele>909</ele></trkpt>
+<trkpt lat="23.902065" lon="121.039639"><ele>902</ele></trkpt>
+<trkpt lat="23.901717" lon="121.039335"><ele>897</ele></trkpt>
+<trkpt lat="23.901322" lon="121.039098"><ele>916</ele></trkpt>
+<trkpt lat="23.900888" lon="121.038989"><ele>919</ele></trkpt>
+<trkpt lat="23.900463" lon="121.038889"><ele>918</ele></trkpt>
+<trkpt lat="23.900616" lon="121.038532"><ele>921</ele></trkpt>
+<trkpt lat="23.900837" lon="121.038121"><ele>930</ele></trkpt>
+<trkpt lat="23.900613" lon="121.037732"><ele>934</ele></trkpt>
+<trkpt lat="23.900581" lon="121.037242"><ele>940</ele></trkpt>
+<trkpt lat="23.900547" lon="121.036751"><ele>938</ele></trkpt>
+<trkpt lat="23.900337" lon="121.036416"><ele>954</ele></trkpt>
+<trkpt lat="23.899912" lon="121.036538"><ele>947</ele></trkpt>
+<trkpt lat="23.899528" lon="121.036779"><ele>946</ele></trkpt>
+<trkpt lat="23.899239" lon="121.037156"><ele>944</ele></trkpt>
+<trkpt lat="23.898950" lon="121.037533"><ele>957</ele></trkpt>
+<trkpt lat="23.898667" lon="121.037915"><ele>955</ele></trkpt>
+<trkpt lat="23.898387" lon="121.038295"><ele>967</ele></trkpt>
+<trkpt lat="23.898010" lon="121.038541"><ele>971</ele></trkpt>
+<trkpt lat="23.897603" lon="121.038680"><ele>974</ele></trkpt>
+<trkpt lat="23.897294" lon="121.039037"><ele>962</ele></trkpt>
+<trkpt lat="23.896996" lon="121.039406"><ele>969</ele></trkpt>
+<trkpt lat="23.896583" lon="121.039569"><ele>1003</ele></trkpt>
+<trkpt lat="23.896322" lon="121.039969"><ele>1005</ele></trkpt>
+<trkpt lat="23.896026" lon="121.040303"><ele>994</ele></trkpt>
+<trkpt lat="23.895578" lon="121.040349"><ele>1001</ele></trkpt>
+<trkpt lat="23.895181" lon="121.040541"><ele>1013</ele></trkpt>
+<trkpt lat="23.894877" lon="121.040901"><ele>1003</ele></trkpt>
+<trkpt lat="23.894521" lon="121.041101"><ele>1002</ele></trkpt>
+<trkpt lat="23.894489" lon="121.041195"><ele>1002</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 唐麻丹山：唐麻丹山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2303333681"><text>OpenStreetMap node 2303333681</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.159128" lon="120.969411"><ele>1305</ele><name>唐麻丹山</name></wpt>
+<wpt lat="24.167385" lon="120.968822"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 唐麻丹山：唐麻丹山步道</name>
+<trkseg>
+<trkpt lat="24.167385" lon="120.968822"><ele>804</ele></trkpt>
+<trkpt lat="24.167087" lon="120.969179"><ele>803</ele></trkpt>
+<trkpt lat="24.166763" lon="120.969517"><ele>819</ele></trkpt>
+<trkpt lat="24.166327" lon="120.969545"><ele>845</ele></trkpt>
+<trkpt lat="24.166262" lon="120.969897"><ele>853</ele></trkpt>
+<trkpt lat="24.165904" lon="120.969653"><ele>861</ele></trkpt>
+<trkpt lat="24.165791" lon="120.969977"><ele>876</ele></trkpt>
+<trkpt lat="24.165860" lon="120.970376"><ele>882</ele></trkpt>
+<trkpt lat="24.165839" lon="120.970717"><ele>882</ele></trkpt>
+<trkpt lat="24.165448" lon="120.970690"><ele>913</ele></trkpt>
+<trkpt lat="24.165012" lon="120.970662"><ele>939</ele></trkpt>
+<trkpt lat="24.164583" lon="120.970607"><ele>958</ele></trkpt>
+<trkpt lat="24.164172" lon="120.970579"><ele>978</ele></trkpt>
+<trkpt lat="24.163802" lon="120.970364"><ele>990</ele></trkpt>
+<trkpt lat="24.163402" lon="120.970253"><ele>1021</ele></trkpt>
+<trkpt lat="24.163039" lon="120.970065"><ele>1045</ele></trkpt>
+<trkpt lat="24.162668" lon="120.969869"><ele>1064</ele></trkpt>
+<trkpt lat="24.162351" lon="120.969991"><ele>1092</ele></trkpt>
+<trkpt lat="24.161920" lon="120.969982"><ele>1125</ele></trkpt>
+<trkpt lat="24.161568" lon="120.969957"><ele>1151</ele></trkpt>
+<trkpt lat="24.161196" lon="120.969954"><ele>1166</ele></trkpt>
+<trkpt lat="24.160762" lon="120.969856"><ele>1195</ele></trkpt>
+<trkpt lat="24.160457" lon="120.969693"><ele>1219</ele></trkpt>
+<trkpt lat="24.160311" lon="120.969325"><ele>1235</ele></trkpt>
+<trkpt lat="24.160062" lon="120.968948"><ele>1244</ele></trkpt>
+<trkpt lat="24.159654" lon="120.968938"><ele>1265</ele></trkpt>
+<trkpt lat="24.159543" lon="120.969380"><ele>1283</ele></trkpt>
+<trkpt lat="24.159128" lon="120.969411"><ele>1295</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 油羅山北峰：羅山林道北線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12442675808"><text>OpenStreetMap node 12442675808</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.659359" lon="121.193444"><ele>1060</ele><name>油羅山北峰</name></wpt>
+<wpt lat="24.656181" lon="121.183286"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 油羅山北峰：羅山林道北線</name>
+<trkseg>
+<trkpt lat="24.656181" lon="121.183286"><ele>1102</ele></trkpt>
+<trkpt lat="24.656096" lon="121.183772"><ele>1112</ele></trkpt>
+<trkpt lat="24.655861" lon="121.184182"><ele>1112</ele></trkpt>
+<trkpt lat="24.655453" lon="121.184390"><ele>1121</ele></trkpt>
+<trkpt lat="24.655046" lon="121.184601"><ele>1126</ele></trkpt>
+<trkpt lat="24.654738" lon="121.184961"><ele>1132</ele></trkpt>
+<trkpt lat="24.654424" lon="121.185315"><ele>1137</ele></trkpt>
+<trkpt lat="24.654085" lon="121.185640"><ele>1146</ele></trkpt>
+<trkpt lat="24.653752" lon="121.185972"><ele>1149</ele></trkpt>
+<trkpt lat="24.653439" lon="121.186327"><ele>1158</ele></trkpt>
+<trkpt lat="24.653256" lon="121.186757"><ele>1164</ele></trkpt>
+<trkpt lat="24.653171" lon="121.187242"><ele>1168</ele></trkpt>
+<trkpt lat="24.653036" lon="121.187712"><ele>1174</ele></trkpt>
+<trkpt lat="24.652738" lon="121.188050"><ele>1177</ele></trkpt>
+<trkpt lat="24.652352" lon="121.188304"><ele>1182</ele></trkpt>
+<trkpt lat="24.651915" lon="121.188376"><ele>1202</ele></trkpt>
+<trkpt lat="24.651549" lon="121.188619"><ele>1218</ele></trkpt>
+<trkpt lat="24.651207" lon="121.188938"><ele>1232</ele></trkpt>
+<trkpt lat="24.650815" lon="121.189180"><ele>1251</ele></trkpt>
+<trkpt lat="24.650406" lon="121.189383"><ele>1268</ele></trkpt>
+<trkpt lat="24.650101" lon="121.189644"><ele>1279</ele></trkpt>
+<trkpt lat="24.650151" lon="121.190130"><ele>1280</ele></trkpt>
+<trkpt lat="24.650099" lon="121.190587"><ele>1290</ele></trkpt>
+<trkpt lat="24.650258" lon="121.190950"><ele>1292</ele></trkpt>
+<trkpt lat="24.650708" lon="121.190930"><ele>1274</ele></trkpt>
+<trkpt lat="24.651150" lon="121.190957"><ele>1251</ele></trkpt>
+<trkpt lat="24.651574" lon="121.191092"><ele>1241</ele></trkpt>
+<trkpt lat="24.651993" lon="121.190967"><ele>1225</ele></trkpt>
+<trkpt lat="24.652408" lon="121.191084"><ele>1203</ele></trkpt>
+<trkpt lat="24.652823" lon="121.190943"><ele>1194</ele></trkpt>
+<trkpt lat="24.653219" lon="121.190715"><ele>1185</ele></trkpt>
+<trkpt lat="24.653665" lon="121.190740"><ele>1156</ele></trkpt>
+<trkpt lat="24.654092" lon="121.190896"><ele>1140</ele></trkpt>
+<trkpt lat="24.654476" lon="121.191124"><ele>1122</ele></trkpt>
+<trkpt lat="24.654855" lon="121.191359"><ele>1113</ele></trkpt>
+<trkpt lat="24.655289" lon="121.191489"><ele>1107</ele></trkpt>
+<trkpt lat="24.655713" lon="121.191649"><ele>1102</ele></trkpt>
+<trkpt lat="24.656131" lon="121.191831"><ele>1095</ele></trkpt>
+<trkpt lat="24.656539" lon="121.192038"><ele>1089</ele></trkpt>
+<trkpt lat="24.656944" lon="121.192253"><ele>1086</ele></trkpt>
+<trkpt lat="24.657329" lon="121.192506"><ele>1084</ele></trkpt>
+<trkpt lat="24.657743" lon="121.192689"><ele>1081</ele></trkpt>
+<trkpt lat="24.658160" lon="121.192857"><ele>1073</ele></trkpt>
+<trkpt lat="24.658587" lon="121.193008"><ele>1074</ele></trkpt>
+<trkpt lat="24.658980" lon="121.193247"><ele>1073</ele></trkpt>
+<trkpt lat="24.659360" lon="121.193446"><ele>1071</ele></trkpt>
+<trkpt lat="24.659359" lon="121.193444"><ele>1071</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

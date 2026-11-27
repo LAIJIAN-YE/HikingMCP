@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小觀音山：小觀音山戰備道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3448493705"><text>OpenStreetMap node 3448493705</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.188772" lon="121.542895"><ele>1067</ele><name>小觀音山</name></wpt>
+<wpt lat="25.188357" lon="121.524071"><name>登山口（巴拉卡公路）</name></wpt>
+<trk><name>中級山 小觀音山：小觀音山戰備道路</name>
+<trkseg>
+<trkpt lat="25.188357" lon="121.524071"><ele>819</ele></trkpt>
+<trkpt lat="25.188591" lon="121.524432"><ele>819</ele></trkpt>
+<trkpt lat="25.188230" lon="121.524637"><ele>824</ele></trkpt>
+<trkpt lat="25.188078" lon="121.525101"><ele>824</ele></trkpt>
+<trkpt lat="25.187963" lon="121.525579"><ele>824</ele></trkpt>
+<trkpt lat="25.187952" lon="121.526068"><ele>812</ele></trkpt>
+<trkpt lat="25.187808" lon="121.526537"><ele>813</ele></trkpt>
+<trkpt lat="25.187547" lon="121.526935"><ele>810</ele></trkpt>
+<trkpt lat="25.187167" lon="121.527187"><ele>806</ele></trkpt>
+<trkpt lat="25.186766" lon="121.527409"><ele>805</ele></trkpt>
+<trkpt lat="25.186555" lon="121.527842"><ele>797</ele></trkpt>
+<trkpt lat="25.186181" lon="121.528108"><ele>798</ele></trkpt>
+<trkpt lat="25.185924" lon="121.528498"><ele>800</ele></trkpt>
+<trkpt lat="25.185621" lon="121.528832"><ele>804</ele></trkpt>
+<trkpt lat="25.185288" lon="121.529161"><ele>811</ele></trkpt>
+<trkpt lat="25.184965" lon="121.529507"><ele>816</ele></trkpt>
+<trkpt lat="25.185165" lon="121.529857"><ele>823</ele></trkpt>
+<trkpt lat="25.185393" lon="121.530183"><ele>831</ele></trkpt>
+<trkpt lat="25.185352" lon="121.530662"><ele>842</ele></trkpt>
+<trkpt lat="25.185420" lon="121.531133"><ele>852</ele></trkpt>
+<trkpt lat="25.185750" lon="121.531382"><ele>865</ele></trkpt>
+<trkpt lat="25.185876" lon="121.531817"><ele>883</ele></trkpt>
+<trkpt lat="25.186089" lon="121.532252"><ele>898</ele></trkpt>
+<trkpt lat="25.186345" lon="121.532640"><ele>916</ele></trkpt>
+<trkpt lat="25.186422" lon="121.533127"><ele>940</ele></trkpt>
+<trkpt lat="25.186624" lon="121.533564"><ele>961</ele></trkpt>
+<trkpt lat="25.186939" lon="121.533919"><ele>990</ele></trkpt>
+<trkpt lat="25.187079" lon="121.534248"><ele>1005</ele></trkpt>
+<trkpt lat="25.186756" lon="121.534573"><ele>998</ele></trkpt>
+<trkpt lat="25.186386" lon="121.534845"><ele>993</ele></trkpt>
+<trkpt lat="25.186076" lon="121.535178"><ele>1001</ele></trkpt>
+<trkpt lat="25.185948" lon="121.535540"><ele>999</ele></trkpt>
+<trkpt lat="25.186004" lon="121.536031"><ele>1002</ele></trkpt>
+<trkpt lat="25.185917" lon="121.536516"><ele>1004</ele></trkpt>
+<trkpt lat="25.186071" lon="121.536958"><ele>1014</ele></trkpt>
+<trkpt lat="25.186431" lon="121.537246"><ele>1021</ele></trkpt>
+<trkpt lat="25.186721" lon="121.537615"><ele>1024</ele></trkpt>
+<trkpt lat="25.186760" lon="121.538107"><ele>1019</ele></trkpt>
+<trkpt lat="25.186799" lon="121.538598"><ele>1023</ele></trkpt>
+<trkpt lat="25.186921" lon="121.539069"><ele>1031</ele></trkpt>
+<trkpt lat="25.186941" lon="121.539564"><ele>1038</ele></trkpt>
+<trkpt lat="25.186938" lon="121.540060"><ele>1040</ele></trkpt>
+<trkpt lat="25.186978" lon="121.540549"><ele>1041</ele></trkpt>
+<trkpt lat="25.187145" lon="121.540972"><ele>1039</ele></trkpt>
+<trkpt lat="25.187211" lon="121.541430"><ele>1034</ele></trkpt>
+<trkpt lat="25.187460" lon="121.541814"><ele>1037</ele></trkpt>
+<trkpt lat="25.187855" lon="121.541992"><ele>1039</ele></trkpt>
+<trkpt lat="25.188214" lon="121.542287"><ele>1043</ele></trkpt>
+<trkpt lat="25.188435" lon="121.542683"><ele>1043</ele></trkpt>
+<trkpt lat="25.188772" lon="121.542895"><ele>1062</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

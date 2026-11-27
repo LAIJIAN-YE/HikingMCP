@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 母安山：由富貴路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482644342"><text>OpenStreetMap node 2482644342</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.033170" lon="121.181400"><ele>1527</ele><name>母安山</name></wpt>
+<wpt lat="24.030166" lon="121.184310"><name>登山口（富貴路）</name></wpt>
+<trk><name>中級山 母安山：由富貴路</name>
+<trkseg>
+<trkpt lat="24.030166" lon="121.184310"><ele>1386</ele></trkpt>
+<trkpt lat="24.030572" lon="121.184100"><ele>1395</ele></trkpt>
+<trkpt lat="24.030940" lon="121.183932"><ele>1403</ele></trkpt>
+<trkpt lat="24.030724" lon="121.183616"><ele>1414</ele></trkpt>
+<trkpt lat="24.030277" lon="121.183609"><ele>1418</ele></trkpt>
+<trkpt lat="24.030246" lon="121.183379"><ele>1426</ele></trkpt>
+<trkpt lat="24.030237" lon="121.182957"><ele>1439</ele></trkpt>
+<trkpt lat="24.030340" lon="121.182767"><ele>1444</ele></trkpt>
+<trkpt lat="24.029928" lon="121.182791"><ele>1445</ele></trkpt>
+<trkpt lat="24.029514" lon="121.182977"><ele>1446</ele></trkpt>
+<trkpt lat="24.029423" lon="121.182581"><ele>1456</ele></trkpt>
+<trkpt lat="24.029716" lon="121.182251"><ele>1467</ele></trkpt>
+<trkpt lat="24.030132" lon="121.182173"><ele>1469</ele></trkpt>
+<trkpt lat="24.030557" lon="121.182324"><ele>1467</ele></trkpt>
+<trkpt lat="24.030863" lon="121.181990"><ele>1481</ele></trkpt>
+<trkpt lat="24.030669" lon="121.181672"><ele>1482</ele></trkpt>
+<trkpt lat="24.030361" lon="121.181356"><ele>1479</ele></trkpt>
+<trkpt lat="24.030450" lon="121.180934"><ele>1481</ele></trkpt>
+<trkpt lat="24.030882" lon="121.180808"><ele>1494</ele></trkpt>
+<trkpt lat="24.031321" lon="121.180881"><ele>1496</ele></trkpt>
+<trkpt lat="24.031733" lon="121.181056"><ele>1502</ele></trkpt>
+<trkpt lat="24.032169" lon="121.181178"><ele>1503</ele></trkpt>
+<trkpt lat="24.032605" lon="121.181297"><ele>1510</ele></trkpt>
+<trkpt lat="24.033019" lon="121.181468"><ele>1521</ele></trkpt>
+<trkpt lat="24.033170" lon="121.181400"><ele>1524</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

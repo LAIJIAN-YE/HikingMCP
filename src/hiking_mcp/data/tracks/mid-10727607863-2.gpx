@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 大橫屏山北峰：大橫屏山北稜</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10727607863"><text>OpenStreetMap node 10727607863</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.083385" lon="120.828757"><ele>1164</ele><name>大橫屏山北峰</name></wpt>
+<wpt lat="24.081556" lon="120.818788"><name>登山口（長龍路四段）</name></wpt>
+<trk><name>中級山 大橫屏山北峰：大橫屏山北稜</name>
+<trkseg>
+<trkpt lat="24.081556" lon="120.818788"><ele>696</ele></trkpt>
+<trkpt lat="24.081127" lon="120.818925"><ele>700</ele></trkpt>
+<trkpt lat="24.080754" lon="120.819198"><ele>706</ele></trkpt>
+<trkpt lat="24.080490" lon="120.819572"><ele>710</ele></trkpt>
+<trkpt lat="24.080363" lon="120.820042"><ele>721</ele></trkpt>
+<trkpt lat="24.080337" lon="120.820523"><ele>727</ele></trkpt>
+<trkpt lat="24.080590" lon="120.820673"><ele>740</ele></trkpt>
+<trkpt lat="24.080741" lon="120.820713"><ele>750</ele></trkpt>
+<trkpt lat="24.081098" lon="120.820892"><ele>766</ele></trkpt>
+<trkpt lat="24.081540" lon="120.820930"><ele>768</ele></trkpt>
+<trkpt lat="24.081776" lon="120.820716"><ele>774</ele></trkpt>
+<trkpt lat="24.081933" lon="120.821162"><ele>782</ele></trkpt>
+<trkpt lat="24.081621" lon="120.821465"><ele>787</ele></trkpt>
+<trkpt lat="24.081696" lon="120.821885"><ele>802</ele></trkpt>
+<trkpt lat="24.082091" lon="120.821779"><ele>808</ele></trkpt>
+<trkpt lat="24.082512" lon="120.821791"><ele>814</ele></trkpt>
+<trkpt lat="24.082738" lon="120.822170"><ele>822</ele></trkpt>
+<trkpt lat="24.083027" lon="120.822541"><ele>822</ele></trkpt>
+<trkpt lat="24.083424" lon="120.822734"><ele>820</ele></trkpt>
+<trkpt lat="24.083851" lon="120.822865"><ele>824</ele></trkpt>
+<trkpt lat="24.083806" lon="120.823033"><ele>830</ele></trkpt>
+<trkpt lat="24.083390" lon="120.823137"><ele>843</ele></trkpt>
+<trkpt lat="24.083114" lon="120.823328"><ele>856</ele></trkpt>
+<trkpt lat="24.083412" lon="120.823675"><ele>856</ele></trkpt>
+<trkpt lat="24.083405" lon="120.823934"><ele>869</ele></trkpt>
+<trkpt lat="24.082972" lon="120.823920"><ele>873</ele></trkpt>
+<trkpt lat="24.083269" lon="120.824058"><ele>878</ele></trkpt>
+<trkpt lat="24.083213" lon="120.824420"><ele>895</ele></trkpt>
+<trkpt lat="24.082901" lon="120.824564"><ele>911</ele></trkpt>
+<trkpt lat="24.082938" lon="120.825022"><ele>931</ele></trkpt>
+<trkpt lat="24.083199" lon="120.825298"><ele>940</ele></trkpt>
+<trkpt lat="24.083042" lon="120.825719"><ele>965</ele></trkpt>
+<trkpt lat="24.083054" lon="120.826110"><ele>986</ele></trkpt>
+<trkpt lat="24.082921" lon="120.826454"><ele>1002</ele></trkpt>
+<trkpt lat="24.082809" lon="120.826857"><ele>1029</ele></trkpt>
+<trkpt lat="24.082496" lon="120.827143"><ele>1056</ele></trkpt>
+<trkpt lat="24.082543" lon="120.827589"><ele>1089</ele></trkpt>
+<trkpt lat="24.082610" lon="120.828034"><ele>1109</ele></trkpt>
+<trkpt lat="24.082545" lon="120.828418"><ele>1147</ele></trkpt>
+<trkpt lat="24.082726" lon="120.828628"><ele>1151</ele></trkpt>
+<trkpt lat="24.083160" lon="120.828740"><ele>1158</ele></trkpt>
+<trkpt lat="24.083385" lon="120.828757"><ele>1159</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

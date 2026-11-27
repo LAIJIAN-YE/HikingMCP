@@ -89,7 +89,7 @@ def data_version() -> str:
     global _DATA_VERSION
     if _DATA_VERSION is None:
         h = hashlib.sha256()
-        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json", "planner.json", "desserts.json"):
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json", "planner.json", "desserts.json", "mid_peaks.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
@@ -418,6 +418,11 @@ async def api_desserts(_: Request) -> Response:
     return _static_json("desserts", extras.desserts)
 
 
+async def api_mid(_: Request) -> Response:
+    """全台中級山與登頂路線（靜態資料）。"""
+    return _static_json("mid", extras.mid_peaks)
+
+
 async def api_poi(_: Request) -> Response:
     """登山口周邊便利商店與下山順路美食（靜態資料）。"""
     return _static_json("poi", extras.poi)
@@ -636,7 +641,7 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft|ap)-\d{1,12}(?:-\d)?\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft|ap|mid)-\d{1,12}(?:-\d)?\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:
@@ -666,6 +671,7 @@ _routes = [
     Route("/api/poi", api_poi),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),
+    Route("/api/mid", api_mid),
     Route("/api/progress", api_progress, methods=["GET", "PUT"]),
     Route("/api/users", api_users, methods=["POST"]),
 ]

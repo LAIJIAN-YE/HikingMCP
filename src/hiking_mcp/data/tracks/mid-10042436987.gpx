@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西馬縫山北峰：由樂水路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10042436987"><text>OpenStreetMap node 10042436987</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.575226" lon="121.523516"><ele>1060</ele><name>西馬縫山北峰</name></wpt>
+<wpt lat="24.577707" lon="121.506121"><name>登山口（樂水路）</name></wpt>
+<trk><name>中級山 西馬縫山北峰：由樂水路</name>
+<trkseg>
+<trkpt lat="24.577707" lon="121.506121"><ele>396</ele></trkpt>
+<trkpt lat="24.577367" lon="121.506086"><ele>405</ele></trkpt>
+<trkpt lat="24.576970" lon="121.506303"><ele>414</ele></trkpt>
+<trkpt lat="24.576599" lon="121.506473"><ele>428</ele></trkpt>
+<trkpt lat="24.576277" lon="121.506704"><ele>441</ele></trkpt>
+<trkpt lat="24.575943" lon="121.507023"><ele>455</ele></trkpt>
+<trkpt lat="24.575678" lon="121.507420"><ele>488</ele></trkpt>
+<trkpt lat="24.575295" lon="121.507482"><ele>523</ele></trkpt>
+<trkpt lat="24.574849" lon="121.507467"><ele>547</ele></trkpt>
+<trkpt lat="24.574488" lon="121.507739"><ele>573</ele></trkpt>
+<trkpt lat="24.574310" lon="121.508133"><ele>587</ele></trkpt>
+<trkpt lat="24.574261" lon="121.508605"><ele>600</ele></trkpt>
+<trkpt lat="24.574205" lon="121.509079"><ele>605</ele></trkpt>
+<trkpt lat="24.573998" lon="121.509508"><ele>619</ele></trkpt>
+<trkpt lat="24.573860" lon="121.509971"><ele>631</ele></trkpt>
+<trkpt lat="24.573749" lon="121.510444"><ele>651</ele></trkpt>
+<trkpt lat="24.573682" lon="121.510923"><ele>665</ele></trkpt>
+<trkpt lat="24.573695" lon="121.511410"><ele>686</ele></trkpt>
+<trkpt lat="24.573521" lon="121.511863"><ele>706</ele></trkpt>
+<trkpt lat="24.573266" lon="121.512202"><ele>720</ele></trkpt>
+<trkpt lat="24.573105" lon="121.512575"><ele>740</ele></trkpt>
+<trkpt lat="24.573269" lon="121.513027"><ele>748</ele></trkpt>
+<trkpt lat="24.573247" lon="121.513499"><ele>750</ele></trkpt>
+<trkpt lat="24.573269" lon="121.513990"><ele>764</ele></trkpt>
+<trkpt lat="24.573212" lon="121.514428"><ele>782</ele></trkpt>
+<trkpt lat="24.573015" lon="121.514847"><ele>788</ele></trkpt>
+<trkpt lat="24.572931" lon="121.515322"><ele>804</ele></trkpt>
+<trkpt lat="24.572927" lon="121.515809"><ele>824</ele></trkpt>
+<trkpt lat="24.572865" lon="121.516299"><ele>842</ele></trkpt>
+<trkpt lat="24.572844" lon="121.516791"><ele>871</ele></trkpt>
+<trkpt lat="24.572967" lon="121.517250"><ele>883</ele></trkpt>
+<trkpt lat="24.572703" lon="121.517641"><ele>880</ele></trkpt>
+<trkpt lat="24.572891" lon="121.518056"><ele>885</ele></trkpt>
+<trkpt lat="24.573128" lon="121.518466"><ele>891</ele></trkpt>
+<trkpt lat="24.573074" lon="121.518953"><ele>890</ele></trkpt>
+<trkpt lat="24.573233" lon="121.519406"><ele>900</ele></trkpt>
+<trkpt lat="24.573159" lon="121.519874"><ele>902</ele></trkpt>
+<trkpt lat="24.573426" lon="121.520236"><ele>920</ele></trkpt>
+<trkpt lat="24.573751" lon="121.520539"><ele>931</ele></trkpt>
+<trkpt lat="24.574183" lon="121.520458"><ele>946</ele></trkpt>
+<trkpt lat="24.574575" lon="121.520504"><ele>963</ele></trkpt>
+<trkpt lat="24.574850" lon="121.520837"><ele>976</ele></trkpt>
+<trkpt lat="24.575146" lon="121.521195"><ele>989</ele></trkpt>
+<trkpt lat="24.575356" lon="121.521633"><ele>1001</ele></trkpt>
+<trkpt lat="24.575424" lon="121.522091"><ele>1018</ele></trkpt>
+<trkpt lat="24.575281" lon="121.522541"><ele>1030</ele></trkpt>
+<trkpt lat="24.574983" lon="121.522887"><ele>1038</ele></trkpt>
+<trkpt lat="24.575022" lon="121.523344"><ele>1062</ele></trkpt>
+<trkpt lat="24.575226" lon="121.523516"><ele>1068</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鬼澤山：由羅平道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549489"><text>OpenStreetMap node 2482549489</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.614636" lon="121.122701"><ele>1039</ele><name>鬼澤山</name></wpt>
+<wpt lat="24.618873" lon="121.114641"><name>登山口（羅平道路）</name></wpt>
+<trk><name>中級山 鬼澤山：由羅平道路</name>
+<trkseg>
+<trkpt lat="24.618873" lon="121.114641"><ele>654</ele></trkpt>
+<trkpt lat="24.618473" lon="121.114731"><ele>656</ele></trkpt>
+<trkpt lat="24.618337" lon="121.115202"><ele>660</ele></trkpt>
+<trkpt lat="24.618081" lon="121.115606"><ele>676</ele></trkpt>
+<trkpt lat="24.618187" lon="121.116022"><ele>674</ele></trkpt>
+<trkpt lat="24.618186" lon="121.116513"><ele>681</ele></trkpt>
+<trkpt lat="24.617961" lon="121.116905"><ele>690</ele></trkpt>
+<trkpt lat="24.617905" lon="121.116425"><ele>690</ele></trkpt>
+<trkpt lat="24.617707" lon="121.116596"><ele>698</ele></trkpt>
+<trkpt lat="24.617615" lon="121.117074"><ele>710</ele></trkpt>
+<trkpt lat="24.617824" lon="121.117510"><ele>716</ele></trkpt>
+<trkpt lat="24.617853" lon="121.117978"><ele>720</ele></trkpt>
+<trkpt lat="24.617522" lon="121.118306"><ele>725</ele></trkpt>
+<trkpt lat="24.617317" lon="121.118658"><ele>725</ele></trkpt>
+<trkpt lat="24.617007" lon="121.118300"><ele>728</ele></trkpt>
+<trkpt lat="24.616740" lon="121.117903"><ele>732</ele></trkpt>
+<trkpt lat="24.616375" lon="121.117659"><ele>742</ele></trkpt>
+<trkpt lat="24.616030" lon="121.117393"><ele>752</ele></trkpt>
+<trkpt lat="24.615924" lon="121.116944"><ele>757</ele></trkpt>
+<trkpt lat="24.615759" lon="121.116486"><ele>766</ele></trkpt>
+<trkpt lat="24.615410" lon="121.116323"><ele>773</ele></trkpt>
+<trkpt lat="24.615318" lon="121.116786"><ele>785</ele></trkpt>
+<trkpt lat="24.615244" lon="121.117270"><ele>798</ele></trkpt>
+<trkpt lat="24.615133" lon="121.117749"><ele>819</ele></trkpt>
+<trkpt lat="24.614973" lon="121.118175"><ele>838</ele></trkpt>
+<trkpt lat="24.615008" lon="121.118638"><ele>860</ele></trkpt>
+<trkpt lat="24.614896" lon="121.119113"><ele>876</ele></trkpt>
+<trkpt lat="24.614903" lon="121.119580"><ele>898</ele></trkpt>
+<trkpt lat="24.614653" lon="121.119791"><ele>924</ele></trkpt>
+<trkpt lat="24.614615" lon="121.120265"><ele>957</ele></trkpt>
+<trkpt lat="24.614681" lon="121.120746"><ele>971</ele></trkpt>
+<trkpt lat="24.614705" lon="121.121237"><ele>992</ele></trkpt>
+<trkpt lat="24.614689" lon="121.121730"><ele>1013</ele></trkpt>
+<trkpt lat="24.614695" lon="121.122220"><ele>1029</ele></trkpt>
+<trkpt lat="24.614640" lon="121.122708"><ele>1031</ele></trkpt>
+<trkpt lat="24.614636" lon="121.122701"><ele>1031</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

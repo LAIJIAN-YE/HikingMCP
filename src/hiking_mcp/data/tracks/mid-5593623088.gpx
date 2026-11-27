@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 馬武督山：由水田道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5593623088"><text>OpenStreetMap node 5593623088</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.754163" lon="121.261371"><ele>1022</ele><name>馬武督山</name></wpt>
+<wpt lat="24.750133" lon="121.263632"><name>登山口（水田道路）</name></wpt>
+<trk><name>中級山 馬武督山：由水田道路</name>
+<trkseg>
+<trkpt lat="24.750133" lon="121.263632"><ele>762</ele></trkpt>
+<trkpt lat="24.749879" lon="121.263505"><ele>767</ele></trkpt>
+<trkpt lat="24.750196" lon="121.263235"><ele>776</ele></trkpt>
+<trkpt lat="24.750550" lon="121.262993"><ele>793</ele></trkpt>
+<trkpt lat="24.750921" lon="121.262724"><ele>806</ele></trkpt>
+<trkpt lat="24.751235" lon="121.262414"><ele>834</ele></trkpt>
+<trkpt lat="24.751468" lon="121.262091"><ele>854</ele></trkpt>
+<trkpt lat="24.751659" lon="121.261693"><ele>876</ele></trkpt>
+<trkpt lat="24.752100" lon="121.261721"><ele>881</ele></trkpt>
+<trkpt lat="24.752349" lon="121.261458"><ele>895</ele></trkpt>
+<trkpt lat="24.752265" lon="121.261016"><ele>923</ele></trkpt>
+<trkpt lat="24.752159" lon="121.260648"><ele>933</ele></trkpt>
+<trkpt lat="24.752370" lon="121.260300"><ele>950</ele></trkpt>
+<trkpt lat="24.752761" lon="121.260362"><ele>956</ele></trkpt>
+<trkpt lat="24.753051" lon="121.260737"><ele>973</ele></trkpt>
+<trkpt lat="24.753460" lon="121.260926"><ele>978</ele></trkpt>
+<trkpt lat="24.753859" lon="121.261146"><ele>1000</ele></trkpt>
+<trkpt lat="24.754163" lon="121.261371"><ele>1016</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 塚呂馬布山西北峰：由泰雅路六段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12119454691"><text>OpenStreetMap node 12119454691</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.466884" lon="121.426157"><ele>1520</ele><name>塚呂馬布山西北峰</name></wpt>
+<wpt lat="24.470244" lon="121.413166"><name>登山口（泰雅路六段）</name></wpt>
+<trk><name>中級山 塚呂馬布山西北峰：由泰雅路六段</name>
+<trkseg>
+<trkpt lat="24.470244" lon="121.413166"><ele>815</ele></trkpt>
+<trkpt lat="24.470056" lon="121.413601"><ele>822</ele></trkpt>
+<trkpt lat="24.469924" lon="121.414066"><ele>835</ele></trkpt>
+<trkpt lat="24.469552" lon="121.414286"><ele>852</ele></trkpt>
+<trkpt lat="24.469196" lon="121.414549"><ele>886</ele></trkpt>
+<trkpt lat="24.468790" lon="121.414701"><ele>917</ele></trkpt>
+<trkpt lat="24.468434" lon="121.414950"><ele>944</ele></trkpt>
+<trkpt lat="24.468096" lon="121.415220"><ele>979</ele></trkpt>
+<trkpt lat="24.467725" lon="121.415210"><ele>1009</ele></trkpt>
+<trkpt lat="24.467386" lon="121.415315"><ele>1047</ele></trkpt>
+<trkpt lat="24.467097" lon="121.415321"><ele>1057</ele></trkpt>
+<trkpt lat="24.466979" lon="121.415684"><ele>1087</ele></trkpt>
+<trkpt lat="24.466999" lon="121.416148"><ele>1106</ele></trkpt>
+<trkpt lat="24.466889" lon="121.416573"><ele>1131</ele></trkpt>
+<trkpt lat="24.466808" lon="121.416990"><ele>1156</ele></trkpt>
+<trkpt lat="24.466668" lon="121.417452"><ele>1175</ele></trkpt>
+<trkpt lat="24.466766" lon="121.417914"><ele>1190</ele></trkpt>
+<trkpt lat="24.466744" lon="121.418403"><ele>1214</ele></trkpt>
+<trkpt lat="24.466554" lon="121.418831"><ele>1222</ele></trkpt>
+<trkpt lat="24.466593" lon="121.419242"><ele>1241</ele></trkpt>
+<trkpt lat="24.466617" lon="121.419714"><ele>1269</ele></trkpt>
+<trkpt lat="24.466747" lon="121.420157"><ele>1288</ele></trkpt>
+<trkpt lat="24.466930" lon="121.420590"><ele>1298</ele></trkpt>
+<trkpt lat="24.467075" lon="121.421010"><ele>1307</ele></trkpt>
+<trkpt lat="24.467207" lon="121.421414"><ele>1321</ele></trkpt>
+<trkpt lat="24.467080" lon="121.421801"><ele>1337</ele></trkpt>
+<trkpt lat="24.466769" lon="121.421994"><ele>1355</ele></trkpt>
+<trkpt lat="24.466722" lon="121.422392"><ele>1384</ele></trkpt>
+<trkpt lat="24.466662" lon="121.422853"><ele>1403</ele></trkpt>
+<trkpt lat="24.466477" lon="121.423186"><ele>1410</ele></trkpt>
+<trkpt lat="24.466323" lon="121.423628"><ele>1426</ele></trkpt>
+<trkpt lat="24.466279" lon="121.424066"><ele>1434</ele></trkpt>
+<trkpt lat="24.466338" lon="121.424516"><ele>1451</ele></trkpt>
+<trkpt lat="24.466560" lon="121.424879"><ele>1469</ele></trkpt>
+<trkpt lat="24.466777" lon="121.425219"><ele>1482</ele></trkpt>
+<trkpt lat="24.466958" lon="121.425604"><ele>1492</ele></trkpt>
+<trkpt lat="24.466946" lon="121.426015"><ele>1520</ele></trkpt>
+<trkpt lat="24.466884" lon="121.426157"><ele>1526</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

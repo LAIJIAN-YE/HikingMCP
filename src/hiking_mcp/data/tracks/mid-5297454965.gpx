@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 三叉崙山：由龍鳳巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5297454965"><text>OpenStreetMap node 5297454965</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.658073" lon="120.776527"><ele>1820</ele><name>三叉崙山</name></wpt>
+<wpt lat="23.654969" lon="120.778500"><name>登山口（龍鳳巷）</name></wpt>
+<trk><name>中級山 三叉崙山：由龍鳳巷</name>
+<trkseg>
+<trkpt lat="23.654969" lon="120.778500"><ele>1703</ele></trkpt>
+<trkpt lat="23.655416" lon="120.778457"><ele>1724</ele></trkpt>
+<trkpt lat="23.655762" lon="120.778249"><ele>1753</ele></trkpt>
+<trkpt lat="23.655858" lon="120.777818"><ele>1751</ele></trkpt>
+<trkpt lat="23.656220" lon="120.777533"><ele>1757</ele></trkpt>
+<trkpt lat="23.656449" lon="120.777143"><ele>1754</ele></trkpt>
+<trkpt lat="23.656641" lon="120.776712"><ele>1764</ele></trkpt>
+<trkpt lat="23.656696" lon="120.776806"><ele>1770</ele></trkpt>
+<trkpt lat="23.656661" lon="120.777285"><ele>1774</ele></trkpt>
+<trkpt lat="23.656494" lon="120.777728"><ele>1778</ele></trkpt>
+<trkpt lat="23.656720" lon="120.778062"><ele>1788</ele></trkpt>
+<trkpt lat="23.657066" lon="120.777750"><ele>1801</ele></trkpt>
+<trkpt lat="23.657412" lon="120.777436"><ele>1813</ele></trkpt>
+<trkpt lat="23.657758" lon="120.777123"><ele>1825</ele></trkpt>
+<trkpt lat="23.657872" lon="120.776727"><ele>1832</ele></trkpt>
+<trkpt lat="23.658073" lon="120.776527"><ele>1828</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

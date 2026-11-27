@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 霹靂山：由中湖部落聯絡道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4344911139"><text>OpenStreetMap node 4344911139</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.494977" lon="120.711402"><ele>1865</ele><name>霹靂山</name></wpt>
+<wpt lat="23.490295" lon="120.718718"><name>登山口（中湖部落聯絡道）</name></wpt>
+<trk><name>中級山 霹靂山：由中湖部落聯絡道</name>
+<trkseg>
+<trkpt lat="23.490295" lon="120.718718"><ele>1639</ele></trkpt>
+<trkpt lat="23.490713" lon="120.718753"><ele>1640</ele></trkpt>
+<trkpt lat="23.491144" lon="120.718827"><ele>1647</ele></trkpt>
+<trkpt lat="23.491576" lon="120.718828"><ele>1655</ele></trkpt>
+<trkpt lat="23.491848" lon="120.719195"><ele>1670</ele></trkpt>
+<trkpt lat="23.492073" lon="120.719593"><ele>1676</ele></trkpt>
+<trkpt lat="23.492225" lon="120.720030"><ele>1682</ele></trkpt>
+<trkpt lat="23.492528" lon="120.720116"><ele>1692</ele></trkpt>
+<trkpt lat="23.492879" lon="120.720108"><ele>1707</ele></trkpt>
+<trkpt lat="23.492899" lon="120.719683"><ele>1711</ele></trkpt>
+<trkpt lat="23.492903" lon="120.719196"><ele>1704</ele></trkpt>
+<trkpt lat="23.493214" lon="120.718932"><ele>1698</ele></trkpt>
+<trkpt lat="23.493632" lon="120.718803"><ele>1706</ele></trkpt>
+<trkpt lat="23.494064" lon="120.718691"><ele>1715</ele></trkpt>
+<trkpt lat="23.494405" lon="120.718392"><ele>1723</ele></trkpt>
+<trkpt lat="23.494806" lon="120.718308"><ele>1736</ele></trkpt>
+<trkpt lat="23.495050" lon="120.718006"><ele>1736</ele></trkpt>
+<trkpt lat="23.495384" lon="120.717685"><ele>1741</ele></trkpt>
+<trkpt lat="23.495681" lon="120.717345"><ele>1749</ele></trkpt>
+<trkpt lat="23.495800" lon="120.716874"><ele>1749</ele></trkpt>
+<trkpt lat="23.496089" lon="120.716531"><ele>1758</ele></trkpt>
+<trkpt lat="23.496365" lon="120.716170"><ele>1761</ele></trkpt>
+<trkpt lat="23.496580" lon="120.715764"><ele>1774</ele></trkpt>
+<trkpt lat="23.496499" lon="120.715285"><ele>1777</ele></trkpt>
+<trkpt lat="23.496430" lon="120.714808"><ele>1788</ele></trkpt>
+<trkpt lat="23.496208" lon="120.714388"><ele>1789</ele></trkpt>
+<trkpt lat="23.496150" lon="120.713937"><ele>1788</ele></trkpt>
+<trkpt lat="23.496427" lon="120.713655"><ele>1791</ele></trkpt>
+<trkpt lat="23.496316" lon="120.713197"><ele>1795</ele></trkpt>
+<trkpt lat="23.496172" lon="120.712752"><ele>1803</ele></trkpt>
+<trkpt lat="23.495948" lon="120.712330"><ele>1812</ele></trkpt>
+<trkpt lat="23.495523" lon="120.712229"><ele>1833</ele></trkpt>
+<trkpt lat="23.495333" lon="120.711857"><ele>1848</ele></trkpt>
+<trkpt lat="23.495015" lon="120.711527"><ele>1859</ele></trkpt>
+<trkpt lat="23.494977" lon="120.711402"><ele>1859</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

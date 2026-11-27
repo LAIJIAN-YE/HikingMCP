@@ -591,10 +591,13 @@
         <button data-kind="forest" aria-pressed="false" data-i18n="trForest">林業署步道</button>
         <button data-kind="osm" aria-pressed="false" data-i18n="trOsm">更多步道</button>
         <button data-kind="hot" aria-pressed="false" data-i18n="trHot">野溪溫泉</button>
+        <button data-kind="mid" aria-pressed="false" data-i18n="trMid">中級山</button>
       </div>
       <input type="search" class="search" id="trSearch" data-i18n-ph="trSearch" data-i18n-aria="trSearch">
       <select class="area" id="trCounty" data-i18n-aria="trCounty"></select>
       <select class="area" id="trLevel" data-i18n-aria="trLevel" hidden></select>
+      <select class="area" id="trBand" data-i18n-aria="trBand" hidden></select>
+      <label class="check" id="trRoutedBox" hidden><input type="checkbox" id="trRouted" checked> <span data-i18n="trRouted">只看有登頂路線的</span></label>
       <span class="status summary" id="trSummary" aria-live="polite"></span>
     </div>
     <div id="trList"></div>
@@ -741,6 +744,7 @@
       <li>行程時間公式：DIN 33466（<a href="https://de.wikipedia.org/wiki/Marschzeitberechnung" target="_blank" rel="noopener">Marschzeitberechnung</a>）、<a href="https://en.wikipedia.org/wiki/Tobler%27s_hiking_function" target="_blank" rel="noopener">Tobler 健行函數</a></li>
       <li>野溪溫泉位置、便利商店（7-ELEVEN、全家、萊爾富）、下山順路美食：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors（ODbL）</a>（群眾標記，不代表可以進入或仍在營業）</li>
       <li>冰品豆花店：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors（ODbL）</a>（冰品店與名稱／料理類型為豆花、冰品、傳統甜品的店，縣市依 OSM 行政界）</li>
+      <li>中級山：山頭、縣市界與路網 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors（ODbL）</a>；海拔：內政部 20 公尺 DEM（<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權</a>，經 <a href="https://github.com/osmhacktw/terrain-rgb" target="_blank" rel="noopener">osmhacktw terrain-rgb</a> 圖磚）</li>
       <li>美食地圖：<a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> 圖磚、<a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre GL</a></li>
       <li>導航與地圖連結：<a href="https://developers.google.com/maps/documentation/urls/get-started" target="_blank" rel="noopener">Google Maps URLs</a></li>
       <li>英文山名、地名：依漢語拼音音譯（pypinyin），官方英文名稱可能不同</li>
@@ -1055,6 +1059,12 @@
     hm: (h) => { const m = Math.round(h * 60); return m < 60 ? `${m} 分鐘` : `${Math.floor(m / 60)} 小時${m % 60 ? ` ${m % 60} 分` : ""}`; },
     oneWay: "單程", roundTrip: "來回", aboutTime: (a) => `預估 ${a}`, yourPace: (a) => `依你的速度 ${a}`,
     routesN: (n) => `${n} 條路線`, routeNo: (i) => `路線 ${i}`, colTimeEst: "預估時間",
+    trMid: "中級山", trCountMid: (a, n) => `中級山 ${num(a)} 座，列出 ${num(n)} 座`, trBand: "標高", trAllBand: "全部標高",
+    trBandOpt: (n) => `${num(n)}～${num(n + 499)} 公尺`, trRouted: "只看有登頂路線的", midNoRoute: "無路線資料",
+    midNoRouteLong: "OpenStreetMap 上沒有從車道連到山頂的路（可能路跡不明、需要探勘，或只是還沒人標記）。請參考最新的登山記錄與正式地圖。",
+    midTrackNote: "路線由 OpenStreetMap 路網自動算出「可開車抵達的道路 → 山頂」的最短步行路徑（單程，最多 2 條），不一定是最常走的一條；海拔用內政部 20 公尺 DEM。中級山常有路跡不明、倒木、溪溝與迷途風險，請具備讀圖與定位能力，並搭配正式地圖與最新記錄。© OpenStreetMap contributors（ODbL）。",
+    midPermit: "多數中級山不需入山申請，但位於國家公園、自然保護區或山地管制區的路線仍要申請；出發前請在「臺灣登山申請一站式服務網」確認。",
+    midNote: "中級山：OpenStreetMap 上有名稱與標高、海拔 1,000～2,999 公尺的山頭（不含小百岳、百岳）。路線、上升與時間由開放資料自動估算，僅供規劃參考。資料來源：© OpenStreetMap contributors（ODbL）、內政部 20 公尺 DEM。",
     trOsm: "更多步道", trCountOsm: (a, n) => `OpenStreetMap 步道 ${a} 條，列出 ${n} 條`,
     osmNote: "步道來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）具名的步道、古道與登山路線，同名相連路段自動合併；長度、上升為估算，登山口取兩端中海拔較低的一端。部分步道可能已封閉或改道，出發前請查當地公告。",
     estShort: "估", oneWayUpDown: (u, d) => `去程：上升 ${u} 公尺、下降 ${d} 公尺；來回總上升＝總下降`, ascentCompare: "上升比對", src_official: "官方軌跡", src_osm: "OSM", src_estimate: "海拔估計",
@@ -1097,6 +1107,12 @@
     hm: (h) => { const m = Math.round(h * 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`; },
     oneWay: "one way", roundTrip: "round trip", aboutTime: (a) => `about ${a}`, yourPace: (a) => `${a} at your pace`,
     routesN: (n) => `${n} routes`, routeNo: (i) => `Route ${i}`, colTimeEst: "Est. time",
+    trMid: "Mid-elevation", trCountMid: (a, n) => `${num(a)} mid-elevation peaks, showing ${num(n)}`, trBand: "Elevation", trAllBand: "Any elevation",
+    trBandOpt: (n) => `${num(n)}–${num(n + 499)} m`, trRouted: "Only peaks with a summit route", midNoRoute: "No route data",
+    midNoRouteLong: "OpenStreetMap has no path linking a road to this summit (the trail may be faint, need route-finding, or just isn't mapped yet). Check recent trip reports and proper maps.",
+    midTrackNote: "Routes are computed from the OpenStreetMap path network as the shortest walk from a drivable road to the summit (one way, up to 2). It may not be the usual route. Elevation uses the MOI 20 m DEM. Mid-elevation trails are often faint, with fallen trees, gullies and a real risk of getting lost: bring map-reading and navigation skills, proper maps and recent reports. © OpenStreetMap contributors (ODbL).",
+    midPermit: "Most mid-elevation peaks need no permit, but routes inside national parks, nature reserves or mountain-restricted areas still do. Check the Taiwan mountain permit portal before you go.",
+    midNote: "Mid-elevation peaks: named summits on OpenStreetMap at 1,000–2,999 m with a recorded height (Small 100 and Top 100 excluded). Routes, climb and times are estimated automatically from open data, for planning only. Sources: © OpenStreetMap contributors (ODbL), MOI 20 m DEM.",
     trOsm: "More trails", trCountOsm: (a, n) => `${a} OpenStreetMap trails, showing ${n}`,
     osmNote: "Trails come from named paths, historic trails and hiking routes on OpenStreetMap (© OpenStreetMap contributors, ODbL); connected segments with the same name are merged automatically. Length and climb are estimates, and the trailhead is the lower end. Some trails may be closed or rerouted; check local notices before you go.",
     estShort: "est.", oneWayUpDown: (u, d) => `Way in: ${u} m up, ${d} m down; round trip climb = descent`, ascentCompare: "Climb by source", src_official: "Official track", src_osm: "OSM", src_estimate: "Elevation estimate",
@@ -1821,7 +1837,7 @@
   // ---------------------------------------------------------------- 郊山步道（小百岳＋林業署步道）
   const EFFORT_ZH = { 1: "輕鬆", 2: "簡單", 3: "中等", 4: "稍難", 5: "困難", 6: "很困難" };
   const EFFORT_EN = { 1: "Easy", 2: "Light", 3: "Moderate", 4: "Challenging", 5: "Hard", 6: "Very hard" };
-  const trState = { data: null, kind: "small", q: "", county: "", level: 6 };
+  const trState = { data: null, mid: null, kind: "small", q: "", county: "", level: 6, band: 0, routed: true };
   const COUNTIES = ["基隆市", "臺北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "臺中市", "彰化縣", "南投縣", "雲林縣",
     "嘉義市", "嘉義縣", "臺南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣", "澎湖縣", "金門縣", "連江縣"];
   const tw = (s) => String(s || "").replace(/台/g, "臺");
@@ -1842,6 +1858,14 @@
     renderTrails();
     try { trState.data = await getJSON(`/api/extras?v=${DATA_VER}`); } catch (e) { trState.data = { error: friendly(e) }; }
     await loadPoi();
+    if (trState.kind === "mid") return loadMid();
+    renderTrails();
+  }
+  // 中級山資料較大，切到這個分類才載入
+  async function loadMid() {
+    if (trState.mid) return renderTrails();
+    renderTrails();
+    try { trState.mid = await getJSON(`/api/mid?v=${DATA_VER}`); } catch (e) { trState.mid = { error: friendly(e), peaks: [] }; }
     renderTrails();
   }
 
@@ -1850,6 +1874,11 @@
     const q = tw(trState.q.trim()), c = trState.county;
     if (trState.kind === "small") {
       return d.small100.filter((p) => (!q || matchQ(q, tw(p.name + p.alias + p.note), p.name, ...p.alias.split("、"))) && (!c || tw(p.district).includes(c)));
+    }
+    if (trState.kind === "mid") {
+      return (trState.mid?.peaks || []).filter((p) => (!q || matchQ(q, tw(p.name + p.alias), p.name, ...String(p.alias || "").split("、")))
+        && (!c || tw(p.county) === c) && (!trState.band || p.band === trState.band) && (!trState.routed || p.track)
+        && (trState.level >= 6 || (p.track && p.track.effort_level != null && p.track.effort_level <= trState.level)));
     }
     if (trState.kind === "osm") {
       return (d.osm_trails || []).filter((x) => (!q || matchQ(q, tw(x.name), x.name)) && (!c || tw(x.county) === c)
@@ -1867,7 +1896,8 @@
     const d = trState.data;
     const src = trState.kind === "small" ? d.small100.flatMap((p) => tw(p.district).split("、"))
       : trState.kind === "hot" ? (d.hot_springs || []).map((x) => tw(x.county))
-      : trState.kind === "osm" ? (d.osm_trails || []).map((x) => tw(x.county)) : d.trails.map((x) => tw(x.location).slice(0, 3));
+      : trState.kind === "osm" ? (d.osm_trails || []).map((x) => tw(x.county))
+      : trState.kind === "mid" ? (trState.mid?.peaks || []).map((x) => tw(x.county)) : d.trails.map((x) => tw(x.location).slice(0, 3));
     const have = new Set(src);
     const list = COUNTIES.filter((c) => have.has(c));
     if (!list.includes(trState.county)) trState.county = "";
@@ -1877,6 +1907,11 @@
     lv.hidden = trState.kind === "small";
     lv.innerHTML = `<option value="6">${esc(t("trAllLevel"))}</option>` +
       [1, 2, 3, 4, 5].map((n) => `<option value="${n}"${n === trState.level ? " selected" : ""}>${esc(t("trLevelOpt", n))}</option>`).join("");
+    const bd = $("#trBand");
+    bd.hidden = $("#trRoutedBox").hidden = trState.kind !== "mid";
+    bd.innerHTML = `<option value="0">${esc(t("trAllBand"))}</option>` +
+      [1000, 1500, 2000, 2500].map((n) => `<option value="${n}"${n === trState.band ? " selected" : ""}>${esc(t("trBandOpt", n))}</option>`).join("");
+    $("#trRouted").checked = trState.routed;
     document.querySelectorAll("#trKindSeg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.kind === trState.kind)));
     // 還沒有 OSM 步道資料時，不顯示「更多步道」
     const ob = $("#trKindSeg button[data-kind=osm]");
@@ -1887,19 +1922,23 @@
     const list = $("#trList");
     if (!list) return;
     const d = trState.data;
-    $("#trNote").textContent = t({ small: "smallNote", forest: "forestNote", hot: "hotNote", osm: "osmNote" }[trState.kind]);
+    $("#trNote").textContent = t({ small: "smallNote", forest: "forestNote", hot: "hotNote", osm: "osmNote", mid: "midNote" }[trState.kind]);
+    if (trState.kind === "mid" && d && !d.error && !trState.mid) { list.innerHTML = `<p class="empty">${esc(t("trLoading"))}</p>`; $("#trSummary").textContent = ""; fillTrailFilters(); return; }
+    if (trState.kind === "mid" && trState.mid?.error) { list.innerHTML = `<p class="empty">${esc(t("trFail", trState.mid.error))}</p>`; return; }
     if (!d) { list.innerHTML = `<p class="empty">${esc(t("trLoading"))}</p>`; $("#trSummary").textContent = ""; return; }
     if (d.error) { list.innerHTML = `<p class="empty">${esc(t("trFail", d.error))}</p>`; return; }
     fillTrailFilters();
     const items = trItems();
     $("#trSummary").textContent = trState.kind === "small" ? t("trCountSmall", items.length)
       : trState.kind === "hot" ? t("trCountHot", items.length)
-      : trState.kind === "osm" ? t("trCountOsm", (d.osm_trails || []).length, items.length) : t("trCountForest", d.trails.length, items.length);
+      : trState.kind === "osm" ? t("trCountOsm", (d.osm_trails || []).length, items.length)
+      : trState.kind === "mid" ? t("trCountMid", trState.mid.peaks.length, items.length) : t("trCountForest", d.trails.length, items.length);
     if (!items.length) { list.innerHTML = `<p class="empty">${esc(t("trEmpty"))}</p>`; return; }
     const desktop = device() === "desktop";
     list.innerHTML = trState.kind === "small" ? (desktop ? smallTable(items) : smallRows(items))
       : trState.kind === "hot" ? (desktop ? hotTable(items) : hotRows(items))
       : trState.kind === "osm" ? (desktop ? osmTable(items) : osmRows(items))
+      : trState.kind === "mid" ? (desktop ? midTable(items) : midRows(items))
       : (desktop ? forestTable(items) : forestRows(items));
   }
 
@@ -1930,6 +1969,43 @@
         `<span class="pmeta">${(p.tracks || []).length > 1 ? `<span class="hint">${esc(t("routesN", p.tracks.length))}</span>` : ""}</span>` +
         `<span class="go" aria-hidden="true">›</span></button>`;
     }).join("");
+  }
+  // 中級山：名稱、縣市、標高、登頂路線長度、上升／下降、體力、來回時間、GPX
+  function midTable(items) {
+    const cols = ["colName", "colLoc", "colAlt", "colLen", "colUpDown", "colEffort", "colTime", "colGpx"];
+    return `<div class="lwrap"><table class="ltable"><thead><tr>${cols.map((c) => `<th>${esc(t(c))}</th>`).join("")}</tr></thead><tbody>` +
+      items.map((p) => {
+        const b = p.track;
+        return `<tr><td><button class="nm" data-mid="${Number(p.id)}" aria-haspopup="dialog">${esc(nm(p.name))}</button>` +
+          `${p.alias ? `<span class="alias">${esc(p.alias)}</span>` : ""}</td>` +
+          `<td class="nowrap">${esc(nm(p.county))}</td><td class="num">${esc(`${num(p.ele)} m`)}</td>` +
+          `<td class="num">${b ? esc(t("km", b.distance_km)) : "—"}</td><td class="nowrap">${upDown(b)}</td>` +
+          `<td class="nowrap">${b ? (b.road_to_summit ? esc(t("roadSummit")) : effBadge(b)) : esc(t("midNoRoute"))}${altBadge(p)}</td>` +
+          `<td class="nowrap">${b && b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h))) : "—"}</td>` +
+          `<td class="nowrap gpxlinks">${gpxLinks(p)}</td></tr>`;
+      }).join("") + `</tbody></table></div>`;
+  }
+  function midRows(items) {
+    return items.map((p) => {
+      const b = p.track;
+      const meta = [`${num(p.ele)} m`, b ? t("km", b.distance_km) : t("midNoRoute"), b && b.round_trip_h != null ? t("rtHours", hrs(b.round_trip_h)) : "", nm(p.county)];
+      return `<button class="peak" data-mid="${Number(p.id)}" aria-haspopup="dialog"><span class="rank">${b && !b.road_to_summit ? effBadge(b) : "—"}</span>` +
+        `<span class="pname"><b>${esc(nm(p.name))}</b><span>${meta.filter(Boolean).map(esc).join("・")}</span></span>` +
+        `<span class="pmeta">${(p.tracks || []).length > 1 ? `<span class="hint">${esc(t("routesN", p.tracks.length))}</span>` : ""}</span>` +
+        `<span class="go" aria-hidden="true">›</span></button>`;
+    }).join("");
+  }
+  function openMid(id) {
+    const p = trState.mid?.peaks?.find((x) => String(x.id) === String(id));
+    if (!p) return;
+    const rs = p.tracks || [];
+    const route = rs.length ? `<ul class="routecards">${rs.map((x, i) => routeCard(x, i, rs.length)).join("")}</ul>` : `<p class="pnote">${esc(t("midNoRouteLong"))}</p>`;
+    openSheet(sheetShell(esc(nm(p.name)), [p.name_en && lang === "en" ? p.name_en : "", t("height", num(p.ele)), nm(p.county), p.alias].filter(Boolean).join("・"),
+      `<div class="linkrow ytrow">${ytLink(p.name)}</div>` +
+      `<section><h3>${esc(rs.length > 1 ? t("secSmallTracks", rs.length) : t("secSmallTrack"))}</h3>${route}` +
+      `<div class="linkrow">${ext(p.map_url, t("summitMap"))}${ext(p.osm_url, "OpenStreetMap")}</div>` +
+      `<p class="pnote">${esc(t("midTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
+      `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("midPermit"))}</p></section>`));
   }
   function forestTable(items) {
     const cols = ["colName", "colLoc", "colLen", "colAlt", "colUpDown", "colEffort", "colTime", "colSeason", "colEntry", "colGpx"];
@@ -2358,6 +2434,8 @@
           const b = document.createElement("b"); b.textContent = x.name; box.appendChild(b);
           const p = document.createElement("div"); p.textContent = [t("sw_" + x.kind), nm(x.county), x.hours].filter(Boolean).join("・"); box.appendChild(p);
           const a = document.createElement("a"); a.href = safeUrl(x.nav_url); a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = t("foodNav"); box.appendChild(a);
+          box.appendChild(document.createTextNode("　"));
+          const r = document.createElement("a"); r.href = safeUrl(gReview(x)); r.target = "_blank"; r.rel = "noopener noreferrer"; r.textContent = t("foodReview"); box.appendChild(r);
           new maplibregl.Popup({ offset: 8 }).setLngLat(e.lngLat).setDOMContent(box).addTo(sw.map);
         });
         sw.map.on("mouseenter", "sw", () => { sw.map.getCanvas().style.cursor = "pointer"; });
@@ -3060,14 +3138,19 @@
   });
 
   document.querySelectorAll("#trKindSeg button").forEach((b) => b.addEventListener("click", () => {
-    trState.kind = b.dataset.kind; renderTrails();
+    trState.kind = b.dataset.kind;
+    if (trState.kind === "mid") loadMid(); else renderTrails();
   }));
+  $("#trBand").addEventListener("change", (e) => { trState.band = Number(e.target.value) || 0; renderTrails(); });
+  $("#trRouted").addEventListener("change", (e) => { trState.routed = e.target.checked; renderTrails(); });
   $("#trSearch").addEventListener("input", (e) => { trState.q = e.target.value; renderTrails(); });
   $("#trCounty").addEventListener("change", (e) => { trState.county = e.target.value; renderTrails(); });
   $("#trLevel").addEventListener("change", (e) => { trState.level = Number(e.target.value) || 6; renderTrails(); });
   $("#trList").addEventListener("click", (e) => {
     const s = e.target.closest("[data-small]");
     if (s) { openSmall(s.dataset.small); return; }
+    const md = e.target.closest("[data-mid]");
+    if (md) { openMid(md.dataset.mid); return; }
     const ot = e.target.closest("[data-osm]");
     if (ot) { openOsm(ot.dataset.osm); return; }
     const hs = e.target.closest("[data-hot]");

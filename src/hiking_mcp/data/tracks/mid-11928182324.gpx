@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東山寮山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11928182324"><text>OpenStreetMap node 11928182324</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.632154" lon="120.693661"><ele>1326</ele><name>東山寮山</name></wpt>
+<wpt lat="23.630909" lon="120.687353"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 東山寮山：路線 1</name>
+<trkseg>
+<trkpt lat="23.630909" lon="120.687353"><ele>1138</ele></trkpt>
+<trkpt lat="23.630949" lon="120.687836"><ele>1151</ele></trkpt>
+<trkpt lat="23.630923" lon="120.688312"><ele>1154</ele></trkpt>
+<trkpt lat="23.630528" lon="120.688221"><ele>1147</ele></trkpt>
+<trkpt lat="23.630192" lon="120.688195"><ele>1158</ele></trkpt>
+<trkpt lat="23.630348" lon="120.688645"><ele>1170</ele></trkpt>
+<trkpt lat="23.630467" lon="120.689117"><ele>1175</ele></trkpt>
+<trkpt lat="23.630750" lon="120.689477"><ele>1179</ele></trkpt>
+<trkpt lat="23.630859" lon="120.689939"><ele>1200</ele></trkpt>
+<trkpt lat="23.630958" lon="120.690417"><ele>1208</ele></trkpt>
+<trkpt lat="23.631092" lon="120.690876"><ele>1213</ele></trkpt>
+<trkpt lat="23.631157" lon="120.691269"><ele>1221</ele></trkpt>
+<trkpt lat="23.630813" lon="120.691417"><ele>1231</ele></trkpt>
+<trkpt lat="23.630759" lon="120.691686"><ele>1237</ele></trkpt>
+<trkpt lat="23.631105" lon="120.691986"><ele>1245</ele></trkpt>
+<trkpt lat="23.631176" lon="120.692388"><ele>1261</ele></trkpt>
+<trkpt lat="23.630755" lon="120.692472"><ele>1280</ele></trkpt>
+<trkpt lat="23.630921" lon="120.692871"><ele>1289</ele></trkpt>
+<trkpt lat="23.631312" lon="120.693089"><ele>1288</ele></trkpt>
+<trkpt lat="23.631739" lon="120.693154"><ele>1299</ele></trkpt>
+<trkpt lat="23.632047" lon="120.693130"><ele>1305</ele></trkpt>
+<trkpt lat="23.631990" lon="120.693571"><ele>1318</ele></trkpt>
+<trkpt lat="23.632154" lon="120.693661"><ele>1317</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 盆盆山：由202線林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482545848"><text>OpenStreetMap node 2482545848</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.638141" lon="121.521419"><ele>1019</ele><name>盆盆山</name></wpt>
+<wpt lat="24.631051" lon="121.519374"><name>登山口（202線林道）</name></wpt>
+<trk><name>中級山 盆盆山：由202線林道</name>
+<trkseg>
+<trkpt lat="24.631051" lon="121.519374"><ele>834</ele></trkpt>
+<trkpt lat="24.630988" lon="121.519862"><ele>843</ele></trkpt>
+<trkpt lat="24.630901" lon="121.520343"><ele>850</ele></trkpt>
+<trkpt lat="24.631262" lon="121.520565"><ele>862</ele></trkpt>
+<trkpt lat="24.631682" lon="121.520475"><ele>876</ele></trkpt>
+<trkpt lat="24.632093" lon="121.520312"><ele>884</ele></trkpt>
+<trkpt lat="24.632421" lon="121.520603"><ele>900</ele></trkpt>
+<trkpt lat="24.632778" lon="121.520876"><ele>915</ele></trkpt>
+<trkpt lat="24.633190" lon="121.521076"><ele>927</ele></trkpt>
+<trkpt lat="24.633601" lon="121.521275"><ele>936</ele></trkpt>
+<trkpt lat="24.634027" lon="121.521421"><ele>954</ele></trkpt>
+<trkpt lat="24.634471" lon="121.521500"><ele>963</ele></trkpt>
+<trkpt lat="24.634899" lon="121.521482"><ele>970</ele></trkpt>
+<trkpt lat="24.635319" lon="121.521357"><ele>976</ele></trkpt>
+<trkpt lat="24.635769" lon="121.521357"><ele>981</ele></trkpt>
+<trkpt lat="24.636219" lon="121.521352"><ele>991</ele></trkpt>
+<trkpt lat="24.636655" lon="121.521372"><ele>999</ele></trkpt>
+<trkpt lat="24.636945" lon="121.521749"><ele>1007</ele></trkpt>
+<trkpt lat="24.637331" lon="121.521798"><ele>1014</ele></trkpt>
+<trkpt lat="24.637729" lon="121.521570"><ele>1021</ele></trkpt>
+<trkpt lat="24.638157" lon="121.521436"><ele>1024</ele></trkpt>
+<trkpt lat="24.638141" lon="121.521419"><ele>1024</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

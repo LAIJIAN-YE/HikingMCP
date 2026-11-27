@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 雙林山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482566108"><text>OpenStreetMap node 2482566108</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.510422" lon="120.708835"><ele>1845</ele><name>雙林山</name></wpt>
+<wpt lat="23.503667" lon="120.707050"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 雙林山：路線 1</name>
+<trkseg>
+<trkpt lat="23.503667" lon="120.707050"><ele>1586</ele></trkpt>
+<trkpt lat="23.504092" lon="120.707208"><ele>1595</ele></trkpt>
+<trkpt lat="23.504308" lon="120.706818"><ele>1600</ele></trkpt>
+<trkpt lat="23.504526" lon="120.706419"><ele>1607</ele></trkpt>
+<trkpt lat="23.504629" lon="120.706524"><ele>1614</ele></trkpt>
+<trkpt lat="23.504788" lon="120.706970"><ele>1623</ele></trkpt>
+<trkpt lat="23.504961" lon="120.707349"><ele>1630</ele></trkpt>
+<trkpt lat="23.505298" lon="120.707115"><ele>1639</ele></trkpt>
+<trkpt lat="23.505602" lon="120.706838"><ele>1644</ele></trkpt>
+<trkpt lat="23.506019" lon="120.706665"><ele>1647</ele></trkpt>
+<trkpt lat="23.506450" lon="120.706545"><ele>1656</ele></trkpt>
+<trkpt lat="23.506876" lon="120.706400"><ele>1671</ele></trkpt>
+<trkpt lat="23.507286" lon="120.706219"><ele>1680</ele></trkpt>
+<trkpt lat="23.507726" lon="120.706147"><ele>1690</ele></trkpt>
+<trkpt lat="23.508156" lon="120.706020"><ele>1700</ele></trkpt>
+<trkpt lat="23.508563" lon="120.705892"><ele>1703</ele></trkpt>
+<trkpt lat="23.508849" lon="120.706251"><ele>1716</ele></trkpt>
+<trkpt lat="23.508874" lon="120.706631"><ele>1721</ele></trkpt>
+<trkpt lat="23.508867" lon="120.707049"><ele>1736</ele></trkpt>
+<trkpt lat="23.509301" lon="120.707017"><ele>1747</ele></trkpt>
+<trkpt lat="23.509722" lon="120.706854"><ele>1758</ele></trkpt>
+<trkpt lat="23.509714" lon="120.707228"><ele>1771</ele></trkpt>
+<trkpt lat="23.509423" lon="120.707571"><ele>1774</ele></trkpt>
+<trkpt lat="23.509277" lon="120.708028"><ele>1781</ele></trkpt>
+<trkpt lat="23.509670" lon="120.707970"><ele>1796</ele></trkpt>
+<trkpt lat="23.510065" lon="120.707775"><ele>1800</ele></trkpt>
+<trkpt lat="23.510292" lon="120.707872"><ele>1810</ele></trkpt>
+<trkpt lat="23.510018" lon="120.708248"><ele>1815</ele></trkpt>
+<trkpt lat="23.510186" lon="120.708536"><ele>1834</ele></trkpt>
+<trkpt lat="23.510459" lon="120.708838"><ele>1839</ele></trkpt>
+<trkpt lat="23.510422" lon="120.708835"><ele>1840</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

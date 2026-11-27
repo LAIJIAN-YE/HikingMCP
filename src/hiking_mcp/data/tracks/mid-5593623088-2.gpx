@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 馬武督山：由水田道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5593623088"><text>OpenStreetMap node 5593623088</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.754163" lon="121.261371"><ele>1022</ele><name>馬武督山</name></wpt>
+<wpt lat="24.746717" lon="121.254819"><name>登山口（水田道路）</name></wpt>
+<trk><name>中級山 馬武督山：由水田道路</name>
+<trkseg>
+<trkpt lat="24.746717" lon="121.254819"><ele>748</ele></trkpt>
+<trkpt lat="24.747151" lon="121.254782"><ele>758</ele></trkpt>
+<trkpt lat="24.747568" lon="121.254955"><ele>768</ele></trkpt>
+<trkpt lat="24.747979" lon="121.255113"><ele>778</ele></trkpt>
+<trkpt lat="24.748388" lon="121.255318"><ele>794</ele></trkpt>
+<trkpt lat="24.748806" lon="121.255488"><ele>808</ele></trkpt>
+<trkpt lat="24.748643" lon="121.255754"><ele>814</ele></trkpt>
+<trkpt lat="24.748892" lon="121.256149"><ele>826</ele></trkpt>
+<trkpt lat="24.749051" lon="121.256600"><ele>829</ele></trkpt>
+<trkpt lat="24.749461" lon="121.256795"><ele>831</ele></trkpt>
+<trkpt lat="24.749578" lon="121.257174"><ele>840</ele></trkpt>
+<trkpt lat="24.749807" lon="121.257409"><ele>845</ele></trkpt>
+<trkpt lat="24.750141" lon="121.257710"><ele>860</ele></trkpt>
+<trkpt lat="24.750571" lon="121.257854"><ele>870</ele></trkpt>
+<trkpt lat="24.750931" lon="121.258147"><ele>878</ele></trkpt>
+<trkpt lat="24.751202" lon="121.258540"><ele>893</ele></trkpt>
+<trkpt lat="24.751531" lon="121.258877"><ele>905</ele></trkpt>
+<trkpt lat="24.751893" lon="121.259165"><ele>912</ele></trkpt>
+<trkpt lat="24.752245" lon="121.259466"><ele>932</ele></trkpt>
+<trkpt lat="24.752532" lon="121.259847"><ele>946</ele></trkpt>
+<trkpt lat="24.752718" lon="121.260293"><ele>956</ele></trkpt>
+<trkpt lat="24.752995" lon="121.260680"><ele>970</ele></trkpt>
+<trkpt lat="24.753388" lon="121.260899"><ele>975</ele></trkpt>
+<trkpt lat="24.753795" lon="121.261101"><ele>999</ele></trkpt>
+<trkpt lat="24.754163" lon="121.261371"><ele>1016</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

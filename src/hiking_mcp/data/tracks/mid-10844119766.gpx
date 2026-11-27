@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小斯拉巴庫山西北：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10844119766"><text>OpenStreetMap node 10844119766</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.143693" lon="120.770064"><ele>1089</ele><name>小斯拉巴庫山西北</name></wpt>
+<wpt lat="23.150574" lon="120.764543"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 小斯拉巴庫山西北：路線 1</name>
+<trkseg>
+<trkpt lat="23.150574" lon="120.764543"><ele>609</ele></trkpt>
+<trkpt lat="23.150558" lon="120.764859"><ele>615</ele></trkpt>
+<trkpt lat="23.150860" lon="120.765222"><ele>623</ele></trkpt>
+<trkpt lat="23.150774" lon="120.765328"><ele>632</ele></trkpt>
+<trkpt lat="23.150350" lon="120.765233"><ele>647</ele></trkpt>
+<trkpt lat="23.150018" lon="120.765235"><ele>657</ele></trkpt>
+<trkpt lat="23.149895" lon="120.765287"><ele>665</ele></trkpt>
+<trkpt lat="23.150049" lon="120.765645"><ele>676</ele></trkpt>
+<trkpt lat="23.150252" lon="120.765779"><ele>667</ele></trkpt>
+<trkpt lat="23.149921" lon="120.766095"><ele>670</ele></trkpt>
+<trkpt lat="23.149644" lon="120.765954"><ele>688</ele></trkpt>
+<trkpt lat="23.149326" lon="120.765667"><ele>690</ele></trkpt>
+<trkpt lat="23.148910" lon="120.765489"><ele>693</ele></trkpt>
+<trkpt lat="23.148542" lon="120.765211"><ele>697</ele></trkpt>
+<trkpt lat="23.148211" lon="120.765476"><ele>703</ele></trkpt>
+<trkpt lat="23.147863" lon="120.765785"><ele>711</ele></trkpt>
+<trkpt lat="23.147502" lon="120.766076"><ele>720</ele></trkpt>
+<trkpt lat="23.147111" lon="120.766300"><ele>726</ele></trkpt>
+<trkpt lat="23.146803" lon="120.766109"><ele>742</ele></trkpt>
+<trkpt lat="23.146478" lon="120.765893"><ele>742</ele></trkpt>
+<trkpt lat="23.146036" lon="120.765942"><ele>753</ele></trkpt>
+<trkpt lat="23.145713" lon="120.766272"><ele>762</ele></trkpt>
+<trkpt lat="23.145625" lon="120.766422"><ele>766</ele></trkpt>
+<trkpt lat="23.146044" lon="120.766427"><ele>776</ele></trkpt>
+<trkpt lat="23.146355" lon="120.766738"><ele>787</ele></trkpt>
+<trkpt lat="23.146145" lon="120.766800"><ele>801</ele></trkpt>
+<trkpt lat="23.145732" lon="120.766874"><ele>810</ele></trkpt>
+<trkpt lat="23.145337" lon="120.767066"><ele>827</ele></trkpt>
+<trkpt lat="23.145135" lon="120.767294"><ele>849</ele></trkpt>
+<trkpt lat="23.145559" lon="120.767395"><ele>851</ele></trkpt>
+<trkpt lat="23.145968" lon="120.767549"><ele>860</ele></trkpt>
+<trkpt lat="23.146195" lon="120.767652"><ele>864</ele></trkpt>
+<trkpt lat="23.145808" lon="120.767825"><ele>878</ele></trkpt>
+<trkpt lat="23.145903" lon="120.767938"><ele>888</ele></trkpt>
+<trkpt lat="23.146071" lon="120.768057"><ele>890</ele></trkpt>
+<trkpt lat="23.145641" lon="120.768187"><ele>918</ele></trkpt>
+<trkpt lat="23.145988" lon="120.768313"><ele>908</ele></trkpt>
+<trkpt lat="23.145939" lon="120.768795"><ele>923</ele></trkpt>
+<trkpt lat="23.145740" lon="120.768626"><ele>938</ele></trkpt>
+<trkpt lat="23.145316" lon="120.768621"><ele>959</ele></trkpt>
+<trkpt lat="23.145260" lon="120.768748"><ele>967</ele></trkpt>
+<trkpt lat="23.145275" lon="120.768936"><ele>967</ele></trkpt>
+<trkpt lat="23.144854" lon="120.768795"><ele>994</ele></trkpt>
+<trkpt lat="23.144453" lon="120.768876"><ele>1009</ele></trkpt>
+<trkpt lat="23.144495" lon="120.769019"><ele>1014</ele></trkpt>
+<trkpt lat="23.144843" lon="120.769285"><ele>1009</ele></trkpt>
+<trkpt lat="23.144868" lon="120.769765"><ele>1020</ele></trkpt>
+<trkpt lat="23.144756" lon="120.770207"><ele>1026</ele></trkpt>
+<trkpt lat="23.144448" lon="120.770501"><ele>1038</ele></trkpt>
+<trkpt lat="23.144180" lon="120.770279"><ele>1053</ele></trkpt>
+<trkpt lat="23.144340" lon="120.769953"><ele>1061</ele></trkpt>
+<trkpt lat="23.143941" lon="120.769960"><ele>1074</ele></trkpt>
+<trkpt lat="23.143693" lon="120.770064"><ele>1085</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

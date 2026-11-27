@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 水沖礦山：三合路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12669503612"><text>OpenStreetMap node 12669503612</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.891521" lon="120.853270"><ele>1215</ele><name>水沖礦山</name></wpt>
+<wpt lat="23.897882" lon="120.848858"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 水沖礦山：三合路</name>
+<trkseg>
+<trkpt lat="23.897882" lon="120.848858"><ele>1116</ele></trkpt>
+<trkpt lat="23.898036" lon="120.849320"><ele>1119</ele></trkpt>
+<trkpt lat="23.898312" lon="120.849628"><ele>1129</ele></trkpt>
+<trkpt lat="23.898594" lon="120.849986"><ele>1122</ele></trkpt>
+<trkpt lat="23.898960" lon="120.850248"><ele>1123</ele></trkpt>
+<trkpt lat="23.899330" lon="120.850500"><ele>1129</ele></trkpt>
+<trkpt lat="23.899491" lon="120.850926"><ele>1112</ele></trkpt>
+<trkpt lat="23.899084" lon="120.851070"><ele>1109</ele></trkpt>
+<trkpt lat="23.898646" lon="120.851176"><ele>1104</ele></trkpt>
+<trkpt lat="23.898230" lon="120.851012"><ele>1099</ele></trkpt>
+<trkpt lat="23.897795" lon="120.850940"><ele>1087</ele></trkpt>
+<trkpt lat="23.897716" lon="120.851379"><ele>1091</ele></trkpt>
+<trkpt lat="23.897372" lon="120.851361"><ele>1093</ele></trkpt>
+<trkpt lat="23.897178" lon="120.850945"><ele>1085</ele></trkpt>
+<trkpt lat="23.896924" lon="120.850635"><ele>1093</ele></trkpt>
+<trkpt lat="23.896625" lon="120.850277"><ele>1096</ele></trkpt>
+<trkpt lat="23.896251" lon="120.850408"><ele>1089</ele></trkpt>
+<trkpt lat="23.895847" lon="120.850527"><ele>1094</ele></trkpt>
+<trkpt lat="23.895421" lon="120.850387"><ele>1097</ele></trkpt>
+<trkpt lat="23.894993" lon="120.850277"><ele>1092</ele></trkpt>
+<trkpt lat="23.894733" lon="120.850623"><ele>1093</ele></trkpt>
+<trkpt lat="23.894317" lon="120.850763"><ele>1102</ele></trkpt>
+<trkpt lat="23.893956" lon="120.850849"><ele>1112</ele></trkpt>
+<trkpt lat="23.893564" lon="120.851080"><ele>1120</ele></trkpt>
+<trkpt lat="23.893125" lon="120.851083"><ele>1129</ele></trkpt>
+<trkpt lat="23.892695" lon="120.851175"><ele>1131</ele></trkpt>
+<trkpt lat="23.892440" lon="120.851495"><ele>1142</ele></trkpt>
+<trkpt lat="23.892199" lon="120.851243"><ele>1144</ele></trkpt>
+<trkpt lat="23.892399" lon="120.850806"><ele>1150</ele></trkpt>
+<trkpt lat="23.892267" lon="120.850650"><ele>1150</ele></trkpt>
+<trkpt lat="23.891953" lon="120.851001"><ele>1159</ele></trkpt>
+<trkpt lat="23.891607" lon="120.851012"><ele>1169</ele></trkpt>
+<trkpt lat="23.891178" lon="120.851109"><ele>1174</ele></trkpt>
+<trkpt lat="23.891262" lon="120.851446"><ele>1180</ele></trkpt>
+<trkpt lat="23.891378" lon="120.851887"><ele>1184</ele></trkpt>
+<trkpt lat="23.891302" lon="120.852354"><ele>1191</ele></trkpt>
+<trkpt lat="23.891158" lon="120.852780"><ele>1192</ele></trkpt>
+<trkpt lat="23.891481" lon="120.852940"><ele>1200</ele></trkpt>
+<trkpt lat="23.891514" lon="120.853307"><ele>1207</ele></trkpt>
+<trkpt lat="23.891521" lon="120.853270"><ele>1207</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 光崙山南峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12019610554"><text>OpenStreetMap node 12019610554</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.490681" lon="120.688286"><ele>1180</ele><name>光崙山南峰</name></wpt>
+<wpt lat="23.489625" lon="120.685251"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 光崙山南峰：路線 1</name>
+<trkseg>
+<trkpt lat="23.489625" lon="120.685251"><ele>1016</ele></trkpt>
+<trkpt lat="23.489324" lon="120.685615"><ele>1011</ele></trkpt>
+<trkpt lat="23.489091" lon="120.685919"><ele>1018</ele></trkpt>
+<trkpt lat="23.489478" lon="120.686163"><ele>1032</ele></trkpt>
+<trkpt lat="23.489911" lon="120.686291"><ele>1043</ele></trkpt>
+<trkpt lat="23.489647" lon="120.686579"><ele>1052</ele></trkpt>
+<trkpt lat="23.489263" lon="120.686820"><ele>1064</ele></trkpt>
+<trkpt lat="23.488884" lon="120.686600"><ele>1056</ele></trkpt>
+<trkpt lat="23.488464" lon="120.686439"><ele>1061</ele></trkpt>
+<trkpt lat="23.488042" lon="120.686543"><ele>1069</ele></trkpt>
+<trkpt lat="23.487671" lon="120.686409"><ele>1068</ele></trkpt>
+<trkpt lat="23.487371" lon="120.686726"><ele>1078</ele></trkpt>
+<trkpt lat="23.487170" lon="120.687154"><ele>1090</ele></trkpt>
+<trkpt lat="23.487442" lon="120.687516"><ele>1113</ele></trkpt>
+<trkpt lat="23.487787" lon="120.687818"><ele>1129</ele></trkpt>
+<trkpt lat="23.488106" lon="120.688159"><ele>1130</ele></trkpt>
+<trkpt lat="23.488468" lon="120.688451"><ele>1137</ele></trkpt>
+<trkpt lat="23.488911" lon="120.688527"><ele>1154</ele></trkpt>
+<trkpt lat="23.489230" lon="120.688674"><ele>1157</ele></trkpt>
+<trkpt lat="23.489571" lon="120.688501"><ele>1166</ele></trkpt>
+<trkpt lat="23.490010" lon="120.688420"><ele>1175</ele></trkpt>
+<trkpt lat="23.490414" lon="120.688607"><ele>1183</ele></trkpt>
+<trkpt lat="23.490539" lon="120.688304"><ele>1178</ele></trkpt>
+<trkpt lat="23.490681" lon="120.688286"><ele>1174</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 內樹皮山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3476573107"><text>OpenStreetMap node 3476573107</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.660717" lon="120.769922"><ele>1776</ele><name>內樹皮山</name></wpt>
+<wpt lat="23.663151" lon="120.771537"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 內樹皮山：路線 2</name>
+<trkseg>
+<trkpt lat="23.663151" lon="120.771537"><ele>1619</ele></trkpt>
+<trkpt lat="23.663493" lon="120.771308"><ele>1623</ele></trkpt>
+<trkpt lat="23.663866" lon="120.771087"><ele>1623</ele></trkpt>
+<trkpt lat="23.664233" lon="120.770877"><ele>1624</ele></trkpt>
+<trkpt lat="23.664226" lon="120.770585"><ele>1637</ele></trkpt>
+<trkpt lat="23.663986" lon="120.770259"><ele>1658</ele></trkpt>
+<trkpt lat="23.663758" lon="120.769863"><ele>1677</ele></trkpt>
+<trkpt lat="23.663426" lon="120.769590"><ele>1693</ele></trkpt>
+<trkpt lat="23.663059" lon="120.769468"><ele>1710</ele></trkpt>
+<trkpt lat="23.662650" lon="120.769420"><ele>1726</ele></trkpt>
+<trkpt lat="23.662227" lon="120.769471"><ele>1738</ele></trkpt>
+<trkpt lat="23.661844" lon="120.769646"><ele>1741</ele></trkpt>
+<trkpt lat="23.661458" lon="120.769786"><ele>1758</ele></trkpt>
+<trkpt lat="23.661027" lon="120.769794"><ele>1766</ele></trkpt>
+<trkpt lat="23.660717" lon="120.769922"><ele>1764</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

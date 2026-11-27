@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 雲載山：奮瑞古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4308165890"><text>OpenStreetMap node 4308165890</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.532665" lon="120.692900"><ele>1634</ele><name>雲載山</name></wpt>
+<wpt lat="23.516859" lon="120.694715"><name>登山口（奮瑞古道）</name></wpt>
+<trk><name>中級山 雲載山：奮瑞古道</name>
+<trkseg>
+<trkpt lat="23.516859" lon="120.694715"><ele>1555</ele></trkpt>
+<trkpt lat="23.517068" lon="120.694978"><ele>1556</ele></trkpt>
+<trkpt lat="23.517488" lon="120.694817"><ele>1569</ele></trkpt>
+<trkpt lat="23.517920" lon="120.694864"><ele>1576</ele></trkpt>
+<trkpt lat="23.518298" lon="120.695117"><ele>1576</ele></trkpt>
+<trkpt lat="23.518557" lon="120.695352"><ele>1574</ele></trkpt>
+<trkpt lat="23.518830" lon="120.695526"><ele>1585</ele></trkpt>
+<trkpt lat="23.518808" lon="120.695046"><ele>1590</ele></trkpt>
+<trkpt lat="23.518573" lon="120.694633"><ele>1601</ele></trkpt>
+<trkpt lat="23.518424" lon="120.694188"><ele>1606</ele></trkpt>
+<trkpt lat="23.518385" lon="120.693708"><ele>1616</ele></trkpt>
+<trkpt lat="23.518549" lon="120.693285"><ele>1628</ele></trkpt>
+<trkpt lat="23.518649" lon="120.693462"><ele>1628</ele></trkpt>
+<trkpt lat="23.518880" lon="120.693834"><ele>1630</ele></trkpt>
+<trkpt lat="23.519250" lon="120.694111"><ele>1627</ele></trkpt>
+<trkpt lat="23.519679" lon="120.694205"><ele>1629</ele></trkpt>
+<trkpt lat="23.520094" lon="120.694374"><ele>1632</ele></trkpt>
+<trkpt lat="23.520541" lon="120.694323"><ele>1637</ele></trkpt>
+<trkpt lat="23.520875" lon="120.694599"><ele>1639</ele></trkpt>
+<trkpt lat="23.521171" lon="120.694962"><ele>1649</ele></trkpt>
+<trkpt lat="23.521526" lon="120.695262"><ele>1639</ele></trkpt>
+<trkpt lat="23.521931" lon="120.695474"><ele>1647</ele></trkpt>
+<trkpt lat="23.522346" lon="120.695590"><ele>1643</ele></trkpt>
+<trkpt lat="23.522786" lon="120.695507"><ele>1637</ele></trkpt>
+<trkpt lat="23.523215" lon="120.695608"><ele>1647</ele></trkpt>
+<trkpt lat="23.523564" lon="120.695299"><ele>1626</ele></trkpt>
+<trkpt lat="23.523983" lon="120.695175"><ele>1631</ele></trkpt>
+<trkpt lat="23.524409" lon="120.695052"><ele>1634</ele></trkpt>
+<trkpt lat="23.524847" lon="120.695149"><ele>1626</ele></trkpt>
+<trkpt lat="23.525293" lon="120.695104"><ele>1628</ele></trkpt>
+<trkpt lat="23.525723" lon="120.694975"><ele>1631</ele></trkpt>
+<trkpt lat="23.526103" lon="120.694714"><ele>1624</ele></trkpt>
+<trkpt lat="23.526547" lon="120.694658"><ele>1605</ele></trkpt>
+<trkpt lat="23.526988" lon="120.694753"><ele>1598</ele></trkpt>
+<trkpt lat="23.527416" lon="120.694898"><ele>1600</ele></trkpt>
+<trkpt lat="23.527861" lon="120.694935"><ele>1601</ele></trkpt>
+<trkpt lat="23.528245" lon="120.694762"><ele>1602</ele></trkpt>
+<trkpt lat="23.528566" lon="120.694451"><ele>1614</ele></trkpt>
+<trkpt lat="23.528977" lon="120.694276"><ele>1601</ele></trkpt>
+<trkpt lat="23.529354" lon="120.694010"><ele>1600</ele></trkpt>
+<trkpt lat="23.529752" lon="120.693782"><ele>1600</ele></trkpt>
+<trkpt lat="23.530157" lon="120.693571"><ele>1601</ele></trkpt>
+<trkpt lat="23.530563" lon="120.693359"><ele>1596</ele></trkpt>
+<trkpt lat="23.530992" lon="120.693399"><ele>1598</ele></trkpt>
+<trkpt lat="23.531409" lon="120.693409"><ele>1596</ele></trkpt>
+<trkpt lat="23.531817" lon="120.693257"><ele>1595</ele></trkpt>
+<trkpt lat="23.532231" lon="120.693240"><ele>1616</ele></trkpt>
+<trkpt lat="23.532584" lon="120.692938"><ele>1627</ele></trkpt>
+<trkpt lat="23.532665" lon="120.692900"><ele>1631</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

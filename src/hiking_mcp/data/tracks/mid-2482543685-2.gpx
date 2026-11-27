@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 樟空倫山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482543685"><text>OpenStreetMap node 2482543685</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.678421" lon="120.760162"><ele>1516</ele><name>樟空倫山</name></wpt>
+<wpt lat="23.678635" lon="120.747367"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 樟空倫山：路線 2</name>
+<trkseg>
+<trkpt lat="23.678635" lon="120.747367"><ele>1193</ele></trkpt>
+<trkpt lat="23.679081" lon="120.747435"><ele>1212</ele></trkpt>
+<trkpt lat="23.679524" lon="120.747515"><ele>1226</ele></trkpt>
+<trkpt lat="23.679967" lon="120.747600"><ele>1244</ele></trkpt>
+<trkpt lat="23.680412" lon="120.747672"><ele>1250</ele></trkpt>
+<trkpt lat="23.680791" lon="120.747929"><ele>1261</ele></trkpt>
+<trkpt lat="23.681088" lon="120.748298"><ele>1279</ele></trkpt>
+<trkpt lat="23.681359" lon="120.748690"><ele>1280</ele></trkpt>
+<trkpt lat="23.681661" lon="120.749053"><ele>1293</ele></trkpt>
+<trkpt lat="23.681967" lon="120.749414"><ele>1314</ele></trkpt>
+<trkpt lat="23.682273" lon="120.749773"><ele>1341</ele></trkpt>
+<trkpt lat="23.682579" lon="120.750132"><ele>1369</ele></trkpt>
+<trkpt lat="23.682886" lon="120.750492"><ele>1396</ele></trkpt>
+<trkpt lat="23.683192" lon="120.750851"><ele>1424</ele></trkpt>
+<trkpt lat="23.683251" lon="120.751254"><ele>1431</ele></trkpt>
+<trkpt lat="23.683062" lon="120.751699"><ele>1441</ele></trkpt>
+<trkpt lat="23.682762" lon="120.751824"><ele>1445</ele></trkpt>
+<trkpt lat="23.682581" lon="120.752273"><ele>1443</ele></trkpt>
+<trkpt lat="23.682343" lon="120.752674"><ele>1446</ele></trkpt>
+<trkpt lat="23.682074" lon="120.753061"><ele>1458</ele></trkpt>
+<trkpt lat="23.681832" lon="120.753475"><ele>1464</ele></trkpt>
+<trkpt lat="23.681590" lon="120.753889"><ele>1470</ele></trkpt>
+<trkpt lat="23.681348" lon="120.754302"><ele>1474</ele></trkpt>
+<trkpt lat="23.681148" lon="120.754736"><ele>1473</ele></trkpt>
+<trkpt lat="23.681047" lon="120.755214"><ele>1455</ele></trkpt>
+<trkpt lat="23.680878" lon="120.755663"><ele>1454</ele></trkpt>
+<trkpt lat="23.680794" lon="120.756098"><ele>1448</ele></trkpt>
+<trkpt lat="23.680584" lon="120.756451"><ele>1452</ele></trkpt>
+<trkpt lat="23.680472" lon="120.756916"><ele>1451</ele></trkpt>
+<trkpt lat="23.680157" lon="120.757265"><ele>1457</ele></trkpt>
+<trkpt lat="23.679726" lon="120.757379"><ele>1457</ele></trkpt>
+<trkpt lat="23.679392" lon="120.757672"><ele>1468</ele></trkpt>
+<trkpt lat="23.679159" lon="120.758091"><ele>1478</ele></trkpt>
+<trkpt lat="23.678814" lon="120.758369"><ele>1487</ele></trkpt>
+<trkpt lat="23.678549" lon="120.758759"><ele>1491</ele></trkpt>
+<trkpt lat="23.678469" lon="120.759242"><ele>1503</ele></trkpt>
+<trkpt lat="23.678405" lon="120.759728"><ele>1511</ele></trkpt>
+<trkpt lat="23.678421" lon="120.760162"><ele>1514</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

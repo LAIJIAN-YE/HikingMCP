@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 尖凍山：由大華公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4129461712"><text>OpenStreetMap node 4129461712</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.477762" lon="120.612018"><ele>1073</ele><name>尖凍山</name></wpt>
+<wpt lat="23.472287" lon="120.617335"><name>登山口（大華公路）</name></wpt>
+<trk><name>中級山 尖凍山：由大華公路</name>
+<trkseg>
+<trkpt lat="23.472287" lon="120.617335"><ele>700</ele></trkpt>
+<trkpt lat="23.472652" lon="120.617117"><ele>703</ele></trkpt>
+<trkpt lat="23.473062" lon="120.617241"><ele>708</ele></trkpt>
+<trkpt lat="23.473385" lon="120.616934"><ele>728</ele></trkpt>
+<trkpt lat="23.473827" lon="120.616924"><ele>749</ele></trkpt>
+<trkpt lat="23.474268" lon="120.616866"><ele>760</ele></trkpt>
+<trkpt lat="23.474596" lon="120.616645"><ele>760</ele></trkpt>
+<trkpt lat="23.474852" lon="120.616251"><ele>786</ele></trkpt>
+<trkpt lat="23.474845" lon="120.616045"><ele>795</ele></trkpt>
+<trkpt lat="23.474452" lon="120.616209"><ele>811</ele></trkpt>
+<trkpt lat="23.474031" lon="120.616108"><ele>822</ele></trkpt>
+<trkpt lat="23.473842" lon="120.615827"><ele>834</ele></trkpt>
+<trkpt lat="23.474246" lon="120.615820"><ele>842</ele></trkpt>
+<trkpt lat="23.473882" lon="120.615533"><ele>851</ele></trkpt>
+<trkpt lat="23.473710" lon="120.615127"><ele>856</ele></trkpt>
+<trkpt lat="23.473666" lon="120.614664"><ele>852</ele></trkpt>
+<trkpt lat="23.473625" lon="120.614213"><ele>856</ele></trkpt>
+<trkpt lat="23.473659" lon="120.613742"><ele>875</ele></trkpt>
+<trkpt lat="23.473603" lon="120.613262"><ele>890</ele></trkpt>
+<trkpt lat="23.473412" lon="120.612819"><ele>889</ele></trkpt>
+<trkpt lat="23.473220" lon="120.612383"><ele>903</ele></trkpt>
+<trkpt lat="23.473537" lon="120.612484"><ele>910</ele></trkpt>
+<trkpt lat="23.473887" lon="120.612686"><ele>924</ele></trkpt>
+<trkpt lat="23.473938" lon="120.612280"><ele>940</ele></trkpt>
+<trkpt lat="23.473922" lon="120.611818"><ele>953</ele></trkpt>
+<trkpt lat="23.474343" lon="120.611854"><ele>965</ele></trkpt>
+<trkpt lat="23.474728" lon="120.612070"><ele>973</ele></trkpt>
+<trkpt lat="23.474831" lon="120.612414"><ele>988</ele></trkpt>
+<trkpt lat="23.475253" lon="120.612448"><ele>1005</ele></trkpt>
+<trkpt lat="23.475630" lon="120.612342"><ele>1016</ele></trkpt>
+<trkpt lat="23.476033" lon="120.612354"><ele>1028</ele></trkpt>
+<trkpt lat="23.476239" lon="120.612151"><ele>1022</ele></trkpt>
+<trkpt lat="23.476682" lon="120.612114"><ele>1028</ele></trkpt>
+<trkpt lat="23.477070" lon="120.611944"><ele>1037</ele></trkpt>
+<trkpt lat="23.477231" lon="120.611540"><ele>1041</ele></trkpt>
+<trkpt lat="23.477613" lon="120.611383"><ele>1048</ele></trkpt>
+<trkpt lat="23.477512" lon="120.611812"><ele>1057</ele></trkpt>
+<trkpt lat="23.477762" lon="120.612018"><ele>1059</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

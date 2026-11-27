@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 獅凸魯山：橫屏山步道(武界線)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2370992988"><text>OpenStreetMap node 2370992988</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.940900" lon="121.029376"><ele>1587</ele><name>獅凸魯山</name></wpt>
+<wpt lat="23.930707" lon="121.030059"><name>登山口（武界林道）</name></wpt>
+<trk><name>中級山 獅凸魯山：橫屏山步道(武界線)</name>
+<trkseg>
+<trkpt lat="23.930707" lon="121.030059"><ele>1390</ele></trkpt>
+<trkpt lat="23.930589" lon="121.029592"><ele>1387</ele></trkpt>
+<trkpt lat="23.930540" lon="121.029104"><ele>1390</ele></trkpt>
+<trkpt lat="23.930785" lon="121.029291"><ele>1405</ele></trkpt>
+<trkpt lat="23.930988" lon="121.029728"><ele>1417</ele></trkpt>
+<trkpt lat="23.931083" lon="121.029285"><ele>1426</ele></trkpt>
+<trkpt lat="23.931188" lon="121.028893"><ele>1429</ele></trkpt>
+<trkpt lat="23.931358" lon="121.029268"><ele>1448</ele></trkpt>
+<trkpt lat="23.931455" lon="121.028838"><ele>1447</ele></trkpt>
+<trkpt lat="23.931605" lon="121.029299"><ele>1466</ele></trkpt>
+<trkpt lat="23.931621" lon="121.029790"><ele>1469</ele></trkpt>
+<trkpt lat="23.931753" lon="121.029946"><ele>1474</ele></trkpt>
+<trkpt lat="23.931891" lon="121.029495"><ele>1480</ele></trkpt>
+<trkpt lat="23.932106" lon="121.029082"><ele>1482</ele></trkpt>
+<trkpt lat="23.932536" lon="121.028976"><ele>1488</ele></trkpt>
+<trkpt lat="23.932913" lon="121.029062"><ele>1490</ele></trkpt>
+<trkpt lat="23.933285" lon="121.028865"><ele>1484</ele></trkpt>
+<trkpt lat="23.933721" lon="121.028944"><ele>1487</ele></trkpt>
+<trkpt lat="23.934104" lon="121.028702"><ele>1484</ele></trkpt>
+<trkpt lat="23.934438" lon="121.028382"><ele>1488</ele></trkpt>
+<trkpt lat="23.934822" lon="121.028158"><ele>1487</ele></trkpt>
+<trkpt lat="23.935122" lon="121.027854"><ele>1485</ele></trkpt>
+<trkpt lat="23.935516" lon="121.027711"><ele>1487</ele></trkpt>
+<trkpt lat="23.935942" lon="121.027843"><ele>1491</ele></trkpt>
+<trkpt lat="23.936390" lon="121.027832"><ele>1491</ele></trkpt>
+<trkpt lat="23.936834" lon="121.027794"><ele>1490</ele></trkpt>
+<trkpt lat="23.937284" lon="121.027783"><ele>1492</ele></trkpt>
+<trkpt lat="23.937709" lon="121.027927"><ele>1501</ele></trkpt>
+<trkpt lat="23.938127" lon="121.028106"><ele>1513</ele></trkpt>
+<trkpt lat="23.938570" lon="121.028062"><ele>1515</ele></trkpt>
+<trkpt lat="23.938989" lon="121.028239"><ele>1531</ele></trkpt>
+<trkpt lat="23.939436" lon="121.028280"><ele>1544</ele></trkpt>
+<trkpt lat="23.939796" lon="121.028547"><ele>1557</ele></trkpt>
+<trkpt lat="23.940203" lon="121.028757"><ele>1566</ele></trkpt>
+<trkpt lat="23.940575" lon="121.028906"><ele>1572</ele></trkpt>
+<trkpt lat="23.940888" lon="121.029206"><ele>1572</ele></trkpt>
+<trkpt lat="23.940900" lon="121.029376"><ele>1576</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

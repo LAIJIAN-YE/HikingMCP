@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 文峰山：大坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4175074118"><text>OpenStreetMap node 4175074118</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.495047" lon="120.634379"><ele>1256</ele><name>文峰山</name></wpt>
+<wpt lat="23.501060" lon="120.625855"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 文峰山：大坑步道</name>
+<trkseg>
+<trkpt lat="23.501060" lon="120.625855"><ele>767</ele></trkpt>
+<trkpt lat="23.501493" lon="120.625747"><ele>771</ele></trkpt>
+<trkpt lat="23.501934" lon="120.625804"><ele>776</ele></trkpt>
+<trkpt lat="23.502253" lon="120.626122"><ele>790</ele></trkpt>
+<trkpt lat="23.502493" lon="120.626536"><ele>809</ele></trkpt>
+<trkpt lat="23.502727" lon="120.626953"><ele>818</ele></trkpt>
+<trkpt lat="23.502727" lon="120.627443"><ele>842</ele></trkpt>
+<trkpt lat="23.502620" lon="120.627914"><ele>868</ele></trkpt>
+<trkpt lat="23.502253" lon="120.628135"><ele>881</ele></trkpt>
+<trkpt lat="23.501948" lon="120.628485"><ele>901</ele></trkpt>
+<trkpt lat="23.501821" lon="120.628955"><ele>932</ele></trkpt>
+<trkpt lat="23.501967" lon="120.629388"><ele>941</ele></trkpt>
+<trkpt lat="23.501698" lon="120.629771"><ele>973</ele></trkpt>
+<trkpt lat="23.501336" lon="120.630062"><ele>994</ele></trkpt>
+<trkpt lat="23.500973" lon="120.630352"><ele>1014</ele></trkpt>
+<trkpt lat="23.500589" lon="120.630604"><ele>1023</ele></trkpt>
+<trkpt lat="23.500391" lon="120.631004"><ele>1044</ele></trkpt>
+<trkpt lat="23.500138" lon="120.631406"><ele>1072</ele></trkpt>
+<trkpt lat="23.500104" lon="120.631826"><ele>1094</ele></trkpt>
+<trkpt lat="23.500118" lon="120.632261"><ele>1091</ele></trkpt>
+<trkpt lat="23.499982" lon="120.632729"><ele>1090</ele></trkpt>
+<trkpt lat="23.499580" lon="120.632706"><ele>1127</ele></trkpt>
+<trkpt lat="23.499402" lon="120.632835"><ele>1135</ele></trkpt>
+<trkpt lat="23.499141" lon="120.632617"><ele>1138</ele></trkpt>
+<trkpt lat="23.498731" lon="120.632672"><ele>1150</ele></trkpt>
+<trkpt lat="23.498300" lon="120.632577"><ele>1162</ele></trkpt>
+<trkpt lat="23.497945" lon="120.632363"><ele>1164</ele></trkpt>
+<trkpt lat="23.497605" lon="120.632060"><ele>1194</ele></trkpt>
+<trkpt lat="23.497341" lon="120.631891"><ele>1208</ele></trkpt>
+<trkpt lat="23.497065" lon="120.632252"><ele>1217</ele></trkpt>
+<trkpt lat="23.496915" lon="120.632713"><ele>1223</ele></trkpt>
+<trkpt lat="23.496802" lon="120.633183"><ele>1226</ele></trkpt>
+<trkpt lat="23.496599" lon="120.633510"><ele>1235</ele></trkpt>
+<trkpt lat="23.496210" lon="120.633754"><ele>1248</ele></trkpt>
+<trkpt lat="23.495811" lon="120.633599"><ele>1255</ele></trkpt>
+<trkpt lat="23.495448" lon="120.633828"><ele>1264</ele></trkpt>
+<trkpt lat="23.495269" lon="120.634220"><ele>1269</ele></trkpt>
+<trkpt lat="23.495047" lon="120.634379"><ele>1268</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

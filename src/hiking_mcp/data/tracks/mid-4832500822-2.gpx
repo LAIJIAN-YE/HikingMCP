@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 二延平山：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4832500822"><text>OpenStreetMap node 4832500822</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.425556" lon="120.652944"><ele>1454</ele><name>二延平山</name></wpt>
+<wpt lat="23.427471" lon="120.657719"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 二延平山：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.427471" lon="120.657719"><ele>1241</ele></trkpt>
+<trkpt lat="23.427910" lon="120.657630"><ele>1258</ele></trkpt>
+<trkpt lat="23.427714" lon="120.657424"><ele>1260</ele></trkpt>
+<trkpt lat="23.427913" lon="120.657367"><ele>1266</ele></trkpt>
+<trkpt lat="23.428048" lon="120.657194"><ele>1276</ele></trkpt>
+<trkpt lat="23.427662" lon="120.657055"><ele>1276</ele></trkpt>
+<trkpt lat="23.427733" lon="120.656575"><ele>1290</ele></trkpt>
+<trkpt lat="23.427768" lon="120.656343"><ele>1297</ele></trkpt>
+<trkpt lat="23.427867" lon="120.656813"><ele>1287</ele></trkpt>
+<trkpt lat="23.428294" lon="120.656864"><ele>1287</ele></trkpt>
+<trkpt lat="23.428387" lon="120.656682"><ele>1287</ele></trkpt>
+<trkpt lat="23.428199" lon="120.656239"><ele>1301</ele></trkpt>
+<trkpt lat="23.428093" lon="120.655768"><ele>1310</ele></trkpt>
+<trkpt lat="23.427816" lon="120.655419"><ele>1316</ele></trkpt>
+<trkpt lat="23.427531" lon="120.655171"><ele>1326</ele></trkpt>
+<trkpt lat="23.427547" lon="120.654837"><ele>1325</ele></trkpt>
+<trkpt lat="23.427163" lon="120.654626"><ele>1357</ele></trkpt>
+<trkpt lat="23.427029" lon="120.654202"><ele>1374</ele></trkpt>
+<trkpt lat="23.427122" lon="120.653862"><ele>1385</ele></trkpt>
+<trkpt lat="23.427084" lon="120.653390"><ele>1389</ele></trkpt>
+<trkpt lat="23.427071" lon="120.652936"><ele>1391</ele></trkpt>
+<trkpt lat="23.426945" lon="120.652468"><ele>1407</ele></trkpt>
+<trkpt lat="23.426887" lon="120.652050"><ele>1421</ele></trkpt>
+<trkpt lat="23.426709" lon="120.652496"><ele>1424</ele></trkpt>
+<trkpt lat="23.426362" lon="120.652610"><ele>1438</ele></trkpt>
+<trkpt lat="23.425922" lon="120.652696"><ele>1449</ele></trkpt>
+<trkpt lat="23.425567" lon="120.652817"><ele>1450</ele></trkpt>
+<trkpt lat="23.425556" lon="120.652944"><ele>1448</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

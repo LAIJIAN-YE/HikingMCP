@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 橫嶺山：橫嶺山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482551243"><text>OpenStreetMap node 2482551243</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.229069" lon="120.940556"><ele>2025</ele><name>橫嶺山</name></wpt>
+<wpt lat="24.234273" lon="120.952778"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 橫嶺山：橫嶺山步道</name>
+<trkseg>
+<trkpt lat="24.234273" lon="120.952778"><ele>1794</ele></trkpt>
+<trkpt lat="24.234207" lon="120.952332"><ele>1809</ele></trkpt>
+<trkpt lat="24.234485" lon="120.951952"><ele>1854</ele></trkpt>
+<trkpt lat="24.234629" lon="120.951487"><ele>1893</ele></trkpt>
+<trkpt lat="24.234453" lon="120.951165"><ele>1895</ele></trkpt>
+<trkpt lat="24.234122" lon="120.950856"><ele>1885</ele></trkpt>
+<trkpt lat="24.233942" lon="120.950412"><ele>1902</ele></trkpt>
+<trkpt lat="24.233940" lon="120.949927"><ele>1918</ele></trkpt>
+<trkpt lat="24.234043" lon="120.949447"><ele>1945</ele></trkpt>
+<trkpt lat="24.234097" lon="120.948959"><ele>1963</ele></trkpt>
+<trkpt lat="24.234012" lon="120.948490"><ele>1965</ele></trkpt>
+<trkpt lat="24.233785" lon="120.948064"><ele>1954</ele></trkpt>
+<trkpt lat="24.233501" lon="120.947684"><ele>1955</ele></trkpt>
+<trkpt lat="24.233158" lon="120.947374"><ele>1946</ele></trkpt>
+<trkpt lat="24.232828" lon="120.947049"><ele>1921</ele></trkpt>
+<trkpt lat="24.232421" lon="120.946850"><ele>1893</ele></trkpt>
+<trkpt lat="24.232138" lon="120.946489"><ele>1895</ele></trkpt>
+<trkpt lat="24.231891" lon="120.946083"><ele>1903</ele></trkpt>
+<trkpt lat="24.231706" lon="120.945635"><ele>1899</ele></trkpt>
+<trkpt lat="24.231331" lon="120.945383"><ele>1888</ele></trkpt>
+<trkpt lat="24.231098" lon="120.944970"><ele>1887</ele></trkpt>
+<trkpt lat="24.230999" lon="120.944496"><ele>1875</ele></trkpt>
+<trkpt lat="24.230880" lon="120.944024"><ele>1876</ele></trkpt>
+<trkpt lat="24.230722" lon="120.943563"><ele>1869</ele></trkpt>
+<trkpt lat="24.230656" lon="120.943077"><ele>1881</ele></trkpt>
+<trkpt lat="24.230719" lon="120.942592"><ele>1902</ele></trkpt>
+<trkpt lat="24.230526" lon="120.942160"><ele>1905</ele></trkpt>
+<trkpt lat="24.230216" lon="120.941806"><ele>1917</ele></trkpt>
+<trkpt lat="24.229877" lon="120.941529"><ele>1946</ele></trkpt>
+<trkpt lat="24.229589" lon="120.941214"><ele>1980</ele></trkpt>
+<trkpt lat="24.229399" lon="120.940773"><ele>2012</ele></trkpt>
+<trkpt lat="24.229069" lon="120.940556"><ele>2018</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

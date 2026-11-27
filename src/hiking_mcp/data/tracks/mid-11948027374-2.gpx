@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東埔國小後山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11948027374"><text>OpenStreetMap node 11948027374</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.564017" lon="120.924875"><ele>1278</ele><name>東埔國小後山</name></wpt>
+<wpt lat="23.566341" lon="120.922823"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 東埔國小後山：路線 2</name>
+<trkseg>
+<trkpt lat="23.566341" lon="120.922823"><ele>1109</ele></trkpt>
+<trkpt lat="23.566221" lon="120.923283"><ele>1121</ele></trkpt>
+<trkpt lat="23.566061" lon="120.923736"><ele>1129</ele></trkpt>
+<trkpt lat="23.566128" lon="120.924183"><ele>1141</ele></trkpt>
+<trkpt lat="23.566533" lon="120.924314"><ele>1149</ele></trkpt>
+<trkpt lat="23.566900" lon="120.924490"><ele>1161</ele></trkpt>
+<trkpt lat="23.566839" lon="120.924810"><ele>1165</ele></trkpt>
+<trkpt lat="23.567076" lon="120.925224"><ele>1176</ele></trkpt>
+<trkpt lat="23.567494" lon="120.925279"><ele>1178</ele></trkpt>
+<trkpt lat="23.567445" lon="120.925466"><ele>1188</ele></trkpt>
+<trkpt lat="23.567729" lon="120.925643"><ele>1191</ele></trkpt>
+<trkpt lat="23.567515" lon="120.925884"><ele>1213</ele></trkpt>
+<trkpt lat="23.567922" lon="120.926087"><ele>1215</ele></trkpt>
+<trkpt lat="23.567796" lon="120.926381"><ele>1234</ele></trkpt>
+<trkpt lat="23.567378" lon="120.926547"><ele>1245</ele></trkpt>
+<trkpt lat="23.567085" lon="120.926670"><ele>1256</ele></trkpt>
+<trkpt lat="23.566879" lon="120.926828"><ele>1269</ele></trkpt>
+<trkpt lat="23.566872" lon="120.926974"><ele>1278</ele></trkpt>
+<trkpt lat="23.566746" lon="120.927403"><ele>1306</ele></trkpt>
+<trkpt lat="23.566353" lon="120.927610"><ele>1308</ele></trkpt>
+<trkpt lat="23.565915" lon="120.927569"><ele>1305</ele></trkpt>
+<trkpt lat="23.565522" lon="120.927332"><ele>1298</ele></trkpt>
+<trkpt lat="23.565112" lon="120.927138"><ele>1289</ele></trkpt>
+<trkpt lat="23.564916" lon="120.926725"><ele>1283</ele></trkpt>
+<trkpt lat="23.564630" lon="120.926358"><ele>1268</ele></trkpt>
+<trkpt lat="23.564438" lon="120.925918"><ele>1265</ele></trkpt>
+<trkpt lat="23.564425" lon="120.925430"><ele>1254</ele></trkpt>
+<trkpt lat="23.564317" lon="120.924968"><ele>1250</ele></trkpt>
+<trkpt lat="23.564265" lon="120.924491"><ele>1249</ele></trkpt>
+<trkpt lat="23.563861" lon="120.924437"><ele>1256</ele></trkpt>
+<trkpt lat="23.563575" lon="120.924735"><ele>1257</ele></trkpt>
+<trkpt lat="23.563764" lon="120.925086"><ele>1270</ele></trkpt>
+<trkpt lat="23.564017" lon="120.924875"><ele>1265</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

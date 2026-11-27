@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 真笠山東南峰：鱈葉根山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9593214804"><text>OpenStreetMap node 9593214804</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.665010" lon="120.677961"><ele>1252</ele><name>真笠山東南峰</name></wpt>
+<wpt lat="22.662931" lon="120.682212"><name>登山口（瑪家產業林道）</name></wpt>
+<trk><name>中級山 真笠山東南峰：鱈葉根山登山路線</name>
+<trkseg>
+<trkpt lat="22.662931" lon="120.682212"><ele>1185</ele></trkpt>
+<trkpt lat="22.662720" lon="120.681813"><ele>1212</ele></trkpt>
+<trkpt lat="22.662338" lon="120.681631"><ele>1238</ele></trkpt>
+<trkpt lat="22.661902" lon="120.681677"><ele>1243</ele></trkpt>
+<trkpt lat="22.661510" lon="120.681500"><ele>1260</ele></trkpt>
+<trkpt lat="22.661120" lon="120.681650"><ele>1263</ele></trkpt>
+<trkpt lat="22.661355" lon="120.681422"><ele>1256</ele></trkpt>
+<trkpt lat="22.661693" lon="120.681128"><ele>1263</ele></trkpt>
+<trkpt lat="22.662105" lon="120.681220"><ele>1254</ele></trkpt>
+<trkpt lat="22.662456" lon="120.680924"><ele>1255</ele></trkpt>
+<trkpt lat="22.662808" lon="120.680665"><ele>1250</ele></trkpt>
+<trkpt lat="22.663051" lon="120.680323"><ele>1246</ele></trkpt>
+<trkpt lat="22.663302" lon="120.679949"><ele>1240</ele></trkpt>
+<trkpt lat="22.663650" lon="120.679657"><ele>1237</ele></trkpt>
+<trkpt lat="22.664023" lon="120.679533"><ele>1235</ele></trkpt>
+<trkpt lat="22.664262" lon="120.679147"><ele>1240</ele></trkpt>
+<trkpt lat="22.664371" lon="120.678679"><ele>1231</ele></trkpt>
+<trkpt lat="22.664686" lon="120.678366"><ele>1234</ele></trkpt>
+<trkpt lat="22.664967" lon="120.677987"><ele>1238</ele></trkpt>
+<trkpt lat="22.665010" lon="120.677961"><ele>1236</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

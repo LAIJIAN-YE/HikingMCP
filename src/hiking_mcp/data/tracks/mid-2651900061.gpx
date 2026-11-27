@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鞍馬山：木馬古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2651900061"><text>OpenStreetMap node 2651900061</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.269949" lon="121.013200"><ele>2666</ele><name>鞍馬山</name></wpt>
+<wpt lat="24.255731" lon="121.009403"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 鞍馬山：木馬古道</name>
+<trkseg>
+<trkpt lat="24.255731" lon="121.009403"><ele>2286</ele></trkpt>
+<trkpt lat="24.255532" lon="121.009033"><ele>2292</ele></trkpt>
+<trkpt lat="24.255940" lon="121.009128"><ele>2306</ele></trkpt>
+<trkpt lat="24.256305" lon="121.009395"><ele>2311</ele></trkpt>
+<trkpt lat="24.256612" lon="121.009753"><ele>2324</ele></trkpt>
+<trkpt lat="24.256914" lon="121.010069"><ele>2335</ele></trkpt>
+<trkpt lat="24.257182" lon="121.010457"><ele>2349</ele></trkpt>
+<trkpt lat="24.257519" lon="121.010776"><ele>2361</ele></trkpt>
+<trkpt lat="24.257905" lon="121.011027"><ele>2373</ele></trkpt>
+<trkpt lat="24.258298" lon="121.011253"><ele>2390</ele></trkpt>
+<trkpt lat="24.258727" lon="121.011303"><ele>2401</ele></trkpt>
+<trkpt lat="24.259033" lon="121.011610"><ele>2411</ele></trkpt>
+<trkpt lat="24.259453" lon="121.011673"><ele>2428</ele></trkpt>
+<trkpt lat="24.259838" lon="121.011893"><ele>2452</ele></trkpt>
+<trkpt lat="24.260109" lon="121.012273"><ele>2467</ele></trkpt>
+<trkpt lat="24.260475" lon="121.012544"><ele>2489</ele></trkpt>
+<trkpt lat="24.260897" lon="121.012710"><ele>2505</ele></trkpt>
+<trkpt lat="24.261319" lon="121.012781"><ele>2510</ele></trkpt>
+<trkpt lat="24.261749" lon="121.012841"><ele>2519</ele></trkpt>
+<trkpt lat="24.262180" lon="121.012701"><ele>2514</ele></trkpt>
+<trkpt lat="24.262611" lon="121.012567"><ele>2513</ele></trkpt>
+<trkpt lat="24.263047" lon="121.012449"><ele>2500</ele></trkpt>
+<trkpt lat="24.263462" lon="121.012288"><ele>2499</ele></trkpt>
+<trkpt lat="24.263904" lon="121.012255"><ele>2502</ele></trkpt>
+<trkpt lat="24.264348" lon="121.012230"><ele>2503</ele></trkpt>
+<trkpt lat="24.264713" lon="121.012206"><ele>2506</ele></trkpt>
+<trkpt lat="24.265049" lon="121.011894"><ele>2533</ele></trkpt>
+<trkpt lat="24.265337" lon="121.011650"><ele>2579</ele></trkpt>
+<trkpt lat="24.265591" lon="121.011325"><ele>2608</ele></trkpt>
+<trkpt lat="24.266007" lon="121.011504"><ele>2612</ele></trkpt>
+<trkpt lat="24.266242" lon="121.011907"><ele>2612</ele></trkpt>
+<trkpt lat="24.266665" lon="121.012020"><ele>2616</ele></trkpt>
+<trkpt lat="24.267064" lon="121.012223"><ele>2615</ele></trkpt>
+<trkpt lat="24.267477" lon="121.012411"><ele>2615</ele></trkpt>
+<trkpt lat="24.267838" lon="121.012430"><ele>2622</ele></trkpt>
+<trkpt lat="24.268263" lon="121.012364"><ele>2639</ele></trkpt>
+<trkpt lat="24.268584" lon="121.012686"><ele>2645</ele></trkpt>
+<trkpt lat="24.268932" lon="121.012961"><ele>2650</ele></trkpt>
+<trkpt lat="24.269268" lon="121.013267"><ele>2646</ele></trkpt>
+<trkpt lat="24.269526" lon="121.013217"><ele>2653</ele></trkpt>
+<trkpt lat="24.269880" lon="121.013207"><ele>2660</ele></trkpt>
+<trkpt lat="24.269949" lon="121.013200"><ele>2662</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

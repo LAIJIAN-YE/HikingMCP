@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 九龍山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/6236218043"><text>OpenStreetMap node 6236218043</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.321934" lon="120.533529"><ele>1219</ele><name>九龍山</name></wpt>
+<wpt lat="23.318095" lon="120.533403"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 九龍山：路線 1</name>
+<trkseg>
+<trkpt lat="23.318095" lon="120.533403"><ele>1083</ele></trkpt>
+<trkpt lat="23.317654" lon="120.533371"><ele>1087</ele></trkpt>
+<trkpt lat="23.317348" lon="120.533022"><ele>1090</ele></trkpt>
+<trkpt lat="23.317157" lon="120.532603"><ele>1094</ele></trkpt>
+<trkpt lat="23.316809" lon="120.532323"><ele>1094</ele></trkpt>
+<trkpt lat="23.316704" lon="120.531847"><ele>1094</ele></trkpt>
+<trkpt lat="23.316499" lon="120.531425"><ele>1097</ele></trkpt>
+<trkpt lat="23.316509" lon="120.530937"><ele>1107</ele></trkpt>
+<trkpt lat="23.316381" lon="120.530472"><ele>1110</ele></trkpt>
+<trkpt lat="23.316632" lon="120.530258"><ele>1110</ele></trkpt>
+<trkpt lat="23.317063" lon="120.530178"><ele>1118</ele></trkpt>
+<trkpt lat="23.317274" lon="120.530020"><ele>1113</ele></trkpt>
+<trkpt lat="23.317123" lon="120.530437"><ele>1131</ele></trkpt>
+<trkpt lat="23.317260" lon="120.530889"><ele>1136</ele></trkpt>
+<trkpt lat="23.317626" lon="120.531163"><ele>1129</ele></trkpt>
+<trkpt lat="23.317970" lon="120.531465"><ele>1145</ele></trkpt>
+<trkpt lat="23.318408" lon="120.531525"><ele>1146</ele></trkpt>
+<trkpt lat="23.318849" lon="120.531457"><ele>1145</ele></trkpt>
+<trkpt lat="23.319232" lon="120.531539"><ele>1148</ele></trkpt>
+<trkpt lat="23.319641" lon="120.531674"><ele>1143</ele></trkpt>
+<trkpt lat="23.320079" lon="120.531592"><ele>1147</ele></trkpt>
+<trkpt lat="23.320507" lon="120.531712"><ele>1152</ele></trkpt>
+<trkpt lat="23.320925" lon="120.531802"><ele>1150</ele></trkpt>
+<trkpt lat="23.321311" lon="120.532004"><ele>1141</ele></trkpt>
+<trkpt lat="23.321532" lon="120.532385"><ele>1165</ele></trkpt>
+<trkpt lat="23.321810" lon="120.532760"><ele>1193</ele></trkpt>
+<trkpt lat="23.321834" lon="120.533237"><ele>1203</ele></trkpt>
+<trkpt lat="23.321934" lon="120.533529"><ele>1209</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 竹崙山：竹崙、志騰步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5002544238"><text>OpenStreetMap node 5002544238</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.680693" lon="120.779840"><ele>1256</ele><name>竹崙山</name></wpt>
+<wpt lat="23.690514" lon="120.784428"><name>登山口（溪坪橋）</name></wpt>
+<trk><name>中級山 竹崙山：竹崙、志騰步道</name>
+<trkseg>
+<trkpt lat="23.690514" lon="120.784428"><ele>842</ele></trkpt>
+<trkpt lat="23.690099" lon="120.784275"><ele>848</ele></trkpt>
+<trkpt lat="23.689762" lon="120.784024"><ele>856</ele></trkpt>
+<trkpt lat="23.689466" lon="120.783657"><ele>860</ele></trkpt>
+<trkpt lat="23.689419" lon="120.783993"><ele>872</ele></trkpt>
+<trkpt lat="23.689559" lon="120.784459"><ele>879</ele></trkpt>
+<trkpt lat="23.689336" lon="120.784718"><ele>878</ele></trkpt>
+<trkpt lat="23.688928" lon="120.784919"><ele>888</ele></trkpt>
+<trkpt lat="23.688489" lon="120.785004"><ele>904</ele></trkpt>
+<trkpt lat="23.688040" lon="120.785025"><ele>930</ele></trkpt>
+<trkpt lat="23.687726" lon="120.784712"><ele>944</ele></trkpt>
+<trkpt lat="23.687301" lon="120.784613"><ele>968</ele></trkpt>
+<trkpt lat="23.686855" lon="120.784593"><ele>983</ele></trkpt>
+<trkpt lat="23.686532" lon="120.784287"><ele>998</ele></trkpt>
+<trkpt lat="23.686097" lon="120.784196"><ele>1022</ele></trkpt>
+<trkpt lat="23.685678" lon="120.784114"><ele>1038</ele></trkpt>
+<trkpt lat="23.685258" lon="120.784013"><ele>1049</ele></trkpt>
+<trkpt lat="23.684808" lon="120.784021"><ele>1074</ele></trkpt>
+<trkpt lat="23.684417" lon="120.783808"><ele>1094</ele></trkpt>
+<trkpt lat="23.684130" lon="120.783439"><ele>1105</ele></trkpt>
+<trkpt lat="23.683765" lon="120.783259"><ele>1124</ele></trkpt>
+<trkpt lat="23.683348" lon="120.783132"><ele>1144</ele></trkpt>
+<trkpt lat="23.683022" lon="120.782819"><ele>1164</ele></trkpt>
+<trkpt lat="23.682767" lon="120.782415"><ele>1176</ele></trkpt>
+<trkpt lat="23.682432" lon="120.782122"><ele>1191</ele></trkpt>
+<trkpt lat="23.682110" lon="120.781799"><ele>1207</ele></trkpt>
+<trkpt lat="23.681717" lon="120.781565"><ele>1220</ele></trkpt>
+<trkpt lat="23.681675" lon="120.781128"><ele>1233</ele></trkpt>
+<trkpt lat="23.681541" lon="120.780698"><ele>1238</ele></trkpt>
+<trkpt lat="23.681232" lon="120.780341"><ele>1246</ele></trkpt>
+<trkpt lat="23.680897" lon="120.780014"><ele>1248</ele></trkpt>
+<trkpt lat="23.680693" lon="120.779840"><ele>1248</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

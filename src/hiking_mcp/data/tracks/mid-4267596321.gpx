@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 馬鞍山：由嘉151</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4267596321"><text>OpenStreetMap node 4267596321</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.573342" lon="120.615991"><ele>1265</ele><name>馬鞍山</name></wpt>
+<wpt lat="23.570916" lon="120.617932"><name>登山口（嘉151）</name></wpt>
+<trk><name>中級山 馬鞍山：由嘉151</name>
+<trkseg>
+<trkpt lat="23.570916" lon="120.617932"><ele>1092</ele></trkpt>
+<trkpt lat="23.570636" lon="120.617625"><ele>1101</ele></trkpt>
+<trkpt lat="23.570595" lon="120.617137"><ele>1113</ele></trkpt>
+<trkpt lat="23.570627" lon="120.616665"><ele>1128</ele></trkpt>
+<trkpt lat="23.570609" lon="120.616224"><ele>1127</ele></trkpt>
+<trkpt lat="23.570830" lon="120.616563"><ele>1139</ele></trkpt>
+<trkpt lat="23.570911" lon="120.617034"><ele>1130</ele></trkpt>
+<trkpt lat="23.571269" lon="120.617304"><ele>1133</ele></trkpt>
+<trkpt lat="23.571700" lon="120.617404"><ele>1140</ele></trkpt>
+<trkpt lat="23.571997" lon="120.617630"><ele>1146</ele></trkpt>
+<trkpt lat="23.572084" lon="120.617477"><ele>1154</ele></trkpt>
+<trkpt lat="23.571844" lon="120.617192"><ele>1153</ele></trkpt>
+<trkpt lat="23.571538" lon="120.616846"><ele>1164</ele></trkpt>
+<trkpt lat="23.571874" lon="120.616620"><ele>1185</ele></trkpt>
+<trkpt lat="23.571831" lon="120.616289"><ele>1176</ele></trkpt>
+<trkpt lat="23.571717" lon="120.615881"><ele>1186</ele></trkpt>
+<trkpt lat="23.571508" lon="120.615526"><ele>1186</ele></trkpt>
+<trkpt lat="23.571620" lon="120.615246"><ele>1194</ele></trkpt>
+<trkpt lat="23.571972" lon="120.615026"><ele>1205</ele></trkpt>
+<trkpt lat="23.572181" lon="120.614686"><ele>1218</ele></trkpt>
+<trkpt lat="23.572543" lon="120.614930"><ele>1232</ele></trkpt>
+<trkpt lat="23.572940" lon="120.615130"><ele>1239</ele></trkpt>
+<trkpt lat="23.573192" lon="120.615460"><ele>1253</ele></trkpt>
+<trkpt lat="23.573366" lon="120.615896"><ele>1254</ele></trkpt>
+<trkpt lat="23.573342" lon="120.615991"><ele>1254</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

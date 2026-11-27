@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東藤枝山：秋海棠步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3929769749"><text>OpenStreetMap node 3929769749</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.074754" lon="120.765265"><ele>1804</ele><name>東藤枝山</name></wpt>
+<wpt lat="23.071367" lon="120.757737"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 東藤枝山：秋海棠步道</name>
+<trkseg>
+<trkpt lat="23.071367" lon="120.757737"><ele>1544</ele></trkpt>
+<trkpt lat="23.070966" lon="120.757950"><ele>1565</ele></trkpt>
+<trkpt lat="23.070606" lon="120.758243"><ele>1582</ele></trkpt>
+<trkpt lat="23.070381" lon="120.758617"><ele>1584</ele></trkpt>
+<trkpt lat="23.070196" lon="120.759057"><ele>1592</ele></trkpt>
+<trkpt lat="23.069998" lon="120.759491"><ele>1604</ele></trkpt>
+<trkpt lat="23.069831" lon="120.759936"><ele>1625</ele></trkpt>
+<trkpt lat="23.069855" lon="120.760414"><ele>1628</ele></trkpt>
+<trkpt lat="23.069931" lon="120.760896"><ele>1642</ele></trkpt>
+<trkpt lat="23.070097" lon="120.761328"><ele>1650</ele></trkpt>
+<trkpt lat="23.070331" lon="120.761723"><ele>1655</ele></trkpt>
+<trkpt lat="23.070344" lon="120.762210"><ele>1661</ele></trkpt>
+<trkpt lat="23.070408" lon="120.762685"><ele>1666</ele></trkpt>
+<trkpt lat="23.070507" lon="120.763151"><ele>1683</ele></trkpt>
+<trkpt lat="23.070776" lon="120.763493"><ele>1685</ele></trkpt>
+<trkpt lat="23.071181" lon="120.763704"><ele>1695</ele></trkpt>
+<trkpt lat="23.071622" lon="120.763783"><ele>1703</ele></trkpt>
+<trkpt lat="23.072048" lon="120.763861"><ele>1713</ele></trkpt>
+<trkpt lat="23.072344" lon="120.764083"><ele>1736</ele></trkpt>
+<trkpt lat="23.072673" lon="120.763773"><ele>1742</ele></trkpt>
+<trkpt lat="23.073081" lon="120.763919"><ele>1755</ele></trkpt>
+<trkpt lat="23.073167" lon="120.764123"><ele>1765</ele></trkpt>
+<trkpt lat="23.072969" lon="120.764551"><ele>1779</ele></trkpt>
+<trkpt lat="23.073261" lon="120.764862"><ele>1788</ele></trkpt>
+<trkpt lat="23.073701" lon="120.764958"><ele>1797</ele></trkpt>
+<trkpt lat="23.074149" lon="120.764996"><ele>1800</ele></trkpt>
+<trkpt lat="23.074576" lon="120.765143"><ele>1799</ele></trkpt>
+<trkpt lat="23.074754" lon="120.765265"><ele>1801</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 阿冷山北峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2694563510"><text>OpenStreetMap node 2694563510</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.159236" lon="120.948254"><ele>1137</ele><name>阿冷山北峰</name></wpt>
+<wpt lat="24.161562" lon="120.953941"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 阿冷山北峰：路線 1</name>
+<trkseg>
+<trkpt lat="24.161562" lon="120.953941"><ele>818</ele></trkpt>
+<trkpt lat="24.161950" lon="120.953793"><ele>817</ele></trkpt>
+<trkpt lat="24.161804" lon="120.953560"><ele>829</ele></trkpt>
+<trkpt lat="24.161368" lon="120.953655"><ele>838</ele></trkpt>
+<trkpt lat="24.161323" lon="120.953434"><ele>849</ele></trkpt>
+<trkpt lat="24.161122" lon="120.953360"><ele>861</ele></trkpt>
+<trkpt lat="24.160755" lon="120.953414"><ele>876</ele></trkpt>
+<trkpt lat="24.160548" lon="120.953285"><ele>879</ele></trkpt>
+<trkpt lat="24.160605" lon="120.952903"><ele>895</ele></trkpt>
+<trkpt lat="24.160708" lon="120.952660"><ele>904</ele></trkpt>
+<trkpt lat="24.160703" lon="120.952341"><ele>916</ele></trkpt>
+<trkpt lat="24.160484" lon="120.951953"><ele>929</ele></trkpt>
+<trkpt lat="24.160527" lon="120.951686"><ele>944</ele></trkpt>
+<trkpt lat="24.160606" lon="120.951286"><ele>958</ele></trkpt>
+<trkpt lat="24.160535" lon="120.950806"><ele>977</ele></trkpt>
+<trkpt lat="24.160488" lon="120.950324"><ele>1006</ele></trkpt>
+<trkpt lat="24.160295" lon="120.949888"><ele>1029</ele></trkpt>
+<trkpt lat="24.160028" lon="120.949503"><ele>1052</ele></trkpt>
+<trkpt lat="24.159653" lon="120.949244"><ele>1090</ele></trkpt>
+<trkpt lat="24.159359" lon="120.948970"><ele>1115</ele></trkpt>
+<trkpt lat="24.159324" lon="120.948490"><ele>1121</ele></trkpt>
+<trkpt lat="24.159236" lon="120.948254"><ele>1123</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

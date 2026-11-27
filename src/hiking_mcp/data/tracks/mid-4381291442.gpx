@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 聖觀音峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4381291442"><text>OpenStreetMap node 4381291442</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.552998" lon="120.755845"><ele>1550</ele><name>聖觀音峰</name></wpt>
+<wpt lat="23.555153" lon="120.746133"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 聖觀音峰：路線 1</name>
+<trkseg>
+<trkpt lat="23.555153" lon="120.746133"><ele>1167</ele></trkpt>
+<trkpt lat="23.554926" lon="120.746549"><ele>1171</ele></trkpt>
+<trkpt lat="23.554699" lon="120.746927"><ele>1172</ele></trkpt>
+<trkpt lat="23.554387" lon="120.747261"><ele>1190</ele></trkpt>
+<trkpt lat="23.554338" lon="120.747710"><ele>1190</ele></trkpt>
+<trkpt lat="23.554480" lon="120.748162"><ele>1184</ele></trkpt>
+<trkpt lat="23.554161" lon="120.748473"><ele>1207</ele></trkpt>
+<trkpt lat="23.554018" lon="120.748907"><ele>1204</ele></trkpt>
+<trkpt lat="23.553717" lon="120.749203"><ele>1206</ele></trkpt>
+<trkpt lat="23.553521" lon="120.749642"><ele>1196</ele></trkpt>
+<trkpt lat="23.553774" lon="120.749993"><ele>1194</ele></trkpt>
+<trkpt lat="23.554032" lon="120.750350"><ele>1204</ele></trkpt>
+<trkpt lat="23.553747" lon="120.750283"><ele>1215</ele></trkpt>
+<trkpt lat="23.553330" lon="120.750143"><ele>1223</ele></trkpt>
+<trkpt lat="23.553040" lon="120.750025"><ele>1232</ele></trkpt>
+<trkpt lat="23.553015" lon="120.750512"><ele>1251</ele></trkpt>
+<trkpt lat="23.553173" lon="120.750887"><ele>1276</ele></trkpt>
+<trkpt lat="23.553352" lon="120.751210"><ele>1286</ele></trkpt>
+<trkpt lat="23.553025" lon="120.751435"><ele>1327</ele></trkpt>
+<trkpt lat="23.552730" lon="120.751730"><ele>1355</ele></trkpt>
+<trkpt lat="23.552780" lon="120.752149"><ele>1381</ele></trkpt>
+<trkpt lat="23.552934" lon="120.752567"><ele>1400</ele></trkpt>
+<trkpt lat="23.552937" lon="120.753030"><ele>1433</ele></trkpt>
+<trkpt lat="23.552910" lon="120.753479"><ele>1455</ele></trkpt>
+<trkpt lat="23.552679" lon="120.753883"><ele>1492</ele></trkpt>
+<trkpt lat="23.552347" lon="120.754156"><ele>1515</ele></trkpt>
+<trkpt lat="23.552094" lon="120.754481"><ele>1539</ele></trkpt>
+<trkpt lat="23.552275" lon="120.754811"><ele>1598</ele></trkpt>
+<trkpt lat="23.552507" lon="120.755217"><ele>1649</ele></trkpt>
+<trkpt lat="23.552780" lon="120.755585"><ele>1680</ele></trkpt>
+<trkpt lat="23.552998" lon="120.755845"><ele>1699</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

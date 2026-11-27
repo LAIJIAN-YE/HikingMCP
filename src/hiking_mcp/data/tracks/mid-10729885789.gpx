@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 岬山：由大安路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10729885789"><text>OpenStreetMap node 10729885789</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.979802" lon="121.131937"><ele>1144</ele><name>岬山</name></wpt>
+<wpt lat="23.979365" lon="121.135442"><name>登山口（大安路）</name></wpt>
+<trk><name>中級山 岬山：由大安路</name>
+<trkseg>
+<trkpt lat="23.979365" lon="121.135442"><ele>1049</ele></trkpt>
+<trkpt lat="23.979338" lon="121.134956"><ele>1055</ele></trkpt>
+<trkpt lat="23.979334" lon="121.134465"><ele>1060</ele></trkpt>
+<trkpt lat="23.979314" lon="121.133973"><ele>1070</ele></trkpt>
+<trkpt lat="23.979309" lon="121.133481"><ele>1080</ele></trkpt>
+<trkpt lat="23.979445" lon="121.133026"><ele>1099</ele></trkpt>
+<trkpt lat="23.979637" lon="121.132584"><ele>1118</ele></trkpt>
+<trkpt lat="23.979736" lon="121.132104"><ele>1135</ele></trkpt>
+<trkpt lat="23.979802" lon="121.131937"><ele>1142</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

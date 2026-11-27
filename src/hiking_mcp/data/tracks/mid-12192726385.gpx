@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 三星山西南峰：三星山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12192726385"><text>OpenStreetMap node 12192726385</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.496643" lon="121.547732"><ele>2181</ele><name>三星山西南峰</name></wpt>
+<wpt lat="24.497664" lon="121.534911"><name>登山口（宜專一線）</name></wpt>
+<trk><name>中級山 三星山西南峰：三星山步道</name>
+<trkseg>
+<trkpt lat="24.497664" lon="121.534911"><ele>1916</ele></trkpt>
+<trkpt lat="24.497434" lon="121.535333"><ele>1912</ele></trkpt>
+<trkpt lat="24.497065" lon="121.535604"><ele>1911</ele></trkpt>
+<trkpt lat="24.496650" lon="121.535783"><ele>1904</ele></trkpt>
+<trkpt lat="24.496409" lon="121.536199"><ele>1903</ele></trkpt>
+<trkpt lat="24.496237" lon="121.536654"><ele>1908</ele></trkpt>
+<trkpt lat="24.496112" lon="121.537129"><ele>1916</ele></trkpt>
+<trkpt lat="24.495900" lon="121.537559"><ele>1910</ele></trkpt>
+<trkpt lat="24.495649" lon="121.537955"><ele>1909</ele></trkpt>
+<trkpt lat="24.495409" lon="121.538366"><ele>1918</ele></trkpt>
+<trkpt lat="24.495305" lon="121.538845"><ele>1927</ele></trkpt>
+<trkpt lat="24.495254" lon="121.539334"><ele>1940</ele></trkpt>
+<trkpt lat="24.495139" lon="121.539806"><ele>1962</ele></trkpt>
+<trkpt lat="24.494984" lon="121.540258"><ele>1974</ele></trkpt>
+<trkpt lat="24.494993" lon="121.540727"><ele>1986</ele></trkpt>
+<trkpt lat="24.494913" lon="121.541100"><ele>1997</ele></trkpt>
+<trkpt lat="24.494956" lon="121.541562"><ele>2005</ele></trkpt>
+<trkpt lat="24.494807" lon="121.541996"><ele>2026</ele></trkpt>
+<trkpt lat="24.494777" lon="121.542429"><ele>2051</ele></trkpt>
+<trkpt lat="24.494940" lon="121.542885"><ele>2061</ele></trkpt>
+<trkpt lat="24.495042" lon="121.543363"><ele>2082</ele></trkpt>
+<trkpt lat="24.495257" lon="121.543795"><ele>2086</ele></trkpt>
+<trkpt lat="24.495505" lon="121.544199"><ele>2090</ele></trkpt>
+<trkpt lat="24.495672" lon="121.544635"><ele>2089</ele></trkpt>
+<trkpt lat="24.495723" lon="121.545121"><ele>2099</ele></trkpt>
+<trkpt lat="24.495680" lon="121.545563"><ele>2107</ele></trkpt>
+<trkpt lat="24.495775" lon="121.546019"><ele>2125</ele></trkpt>
+<trkpt lat="24.495869" lon="121.546482"><ele>2145</ele></trkpt>
+<trkpt lat="24.496241" lon="121.546695"><ele>2149</ele></trkpt>
+<trkpt lat="24.496497" lon="121.547019"><ele>2159</ele></trkpt>
+<trkpt lat="24.496596" lon="121.547501"><ele>2167</ele></trkpt>
+<trkpt lat="24.496643" lon="121.547732"><ele>2173</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

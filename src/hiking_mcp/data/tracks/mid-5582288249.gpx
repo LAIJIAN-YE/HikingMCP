@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 人倫山：由民生巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5582288249"><text>OpenStreetMap node 5582288249</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.753960" lon="120.880264"><ele>1196</ele><name>人倫山</name></wpt>
+<wpt lat="23.754109" lon="120.883755"><name>登山口（民生巷）</name></wpt>
+<trk><name>中級山 人倫山：由民生巷</name>
+<trkseg>
+<trkpt lat="23.754109" lon="120.883755"><ele>1037</ele></trkpt>
+<trkpt lat="23.754420" lon="120.883406"><ele>1031</ele></trkpt>
+<trkpt lat="23.754797" lon="120.883137"><ele>1040</ele></trkpt>
+<trkpt lat="23.754525" lon="120.883006"><ele>1051</ele></trkpt>
+<trkpt lat="23.754086" lon="120.883005"><ele>1057</ele></trkpt>
+<trkpt lat="23.753971" lon="120.882775"><ele>1057</ele></trkpt>
+<trkpt lat="23.754390" lon="120.882608"><ele>1068</ele></trkpt>
+<trkpt lat="23.754790" lon="120.882383"><ele>1076</ele></trkpt>
+<trkpt lat="23.755168" lon="120.882117"><ele>1082</ele></trkpt>
+<trkpt lat="23.755555" lon="120.881868"><ele>1083</ele></trkpt>
+<trkpt lat="23.755963" lon="120.881665"><ele>1085</ele></trkpt>
+<trkpt lat="23.756283" lon="120.881508"><ele>1097</ele></trkpt>
+<trkpt lat="23.755839" lon="120.881427"><ele>1103</ele></trkpt>
+<trkpt lat="23.755955" lon="120.881230"><ele>1116</ele></trkpt>
+<trkpt lat="23.755827" lon="120.881125"><ele>1127</ele></trkpt>
+<trkpt lat="23.755380" lon="120.881137"><ele>1136</ele></trkpt>
+<trkpt lat="23.754946" lon="120.881264"><ele>1151</ele></trkpt>
+<trkpt lat="23.754665" lon="120.880955"><ele>1177</ele></trkpt>
+<trkpt lat="23.754324" lon="120.880653"><ele>1188</ele></trkpt>
+<trkpt lat="23.754052" lon="120.880261"><ele>1202</ele></trkpt>
+<trkpt lat="23.753960" lon="120.880264"><ele>1203</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

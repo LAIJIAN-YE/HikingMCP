@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 向天湖山：由天湖產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549655"><text>OpenStreetMap node 2482549655</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.668101" lon="121.166244"><ele>1145</ele><name>向天湖山</name></wpt>
+<wpt lat="24.661285" lon="121.172677"><name>登山口（天湖產業道路）</name></wpt>
+<trk><name>中級山 向天湖山：由天湖產業道路</name>
+<trkseg>
+<trkpt lat="24.661285" lon="121.172677"><ele>975</ele></trkpt>
+<trkpt lat="24.661553" lon="121.172299"><ele>974</ele></trkpt>
+<trkpt lat="24.661782" lon="121.171881"><ele>980</ele></trkpt>
+<trkpt lat="24.661563" lon="121.171468"><ele>999</ele></trkpt>
+<trkpt lat="24.661584" lon="121.170977"><ele>998</ele></trkpt>
+<trkpt lat="24.661660" lon="121.170489"><ele>999</ele></trkpt>
+<trkpt lat="24.661798" lon="121.170025"><ele>1001</ele></trkpt>
+<trkpt lat="24.662218" lon="121.170040"><ele>1003</ele></trkpt>
+<trkpt lat="24.662508" lon="121.169756"><ele>1003</ele></trkpt>
+<trkpt lat="24.662925" lon="121.169776"><ele>1006</ele></trkpt>
+<trkpt lat="24.663347" lon="121.169689"><ele>1011</ele></trkpt>
+<trkpt lat="24.663752" lon="121.169823"><ele>1014</ele></trkpt>
+<trkpt lat="24.664163" lon="121.169658"><ele>1019</ele></trkpt>
+<trkpt lat="24.664520" lon="121.169484"><ele>1023</ele></trkpt>
+<trkpt lat="24.664771" lon="121.169137"><ele>1024</ele></trkpt>
+<trkpt lat="24.665214" lon="121.169051"><ele>1033</ele></trkpt>
+<trkpt lat="24.665586" lon="121.169187"><ele>1042</ele></trkpt>
+<trkpt lat="24.665843" lon="121.169587"><ele>1052</ele></trkpt>
+<trkpt lat="24.666268" lon="121.169621"><ele>1043</ele></trkpt>
+<trkpt lat="24.666667" lon="121.169396"><ele>1053</ele></trkpt>
+<trkpt lat="24.666719" lon="121.169092"><ele>1053</ele></trkpt>
+<trkpt lat="24.666595" lon="121.168624"><ele>1052</ele></trkpt>
+<trkpt lat="24.666531" lon="121.168163"><ele>1056</ele></trkpt>
+<trkpt lat="24.666545" lon="121.167674"><ele>1060</ele></trkpt>
+<trkpt lat="24.666615" lon="121.167192"><ele>1066</ele></trkpt>
+<trkpt lat="24.666928" lon="121.167189"><ele>1085</ele></trkpt>
+<trkpt lat="24.667349" lon="121.167155"><ele>1100</ele></trkpt>
+<trkpt lat="24.667747" lon="121.167140"><ele>1118</ele></trkpt>
+<trkpt lat="24.668173" lon="121.167297"><ele>1125</ele></trkpt>
+<trkpt lat="24.668538" lon="121.167341"><ele>1132</ele></trkpt>
+<trkpt lat="24.668455" lon="121.166857"><ele>1126</ele></trkpt>
+<trkpt lat="24.668297" lon="121.166397"><ele>1135</ele></trkpt>
+<trkpt lat="24.668101" lon="121.166244"><ele>1138</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

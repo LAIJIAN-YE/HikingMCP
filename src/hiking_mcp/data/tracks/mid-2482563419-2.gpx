@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 內茅埔山：內茅埔山登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482563419"><text>OpenStreetMap node 2482563419</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.697779" lon="120.866279"><ele>1145</ele><name>內茅埔山</name></wpt>
+<wpt lat="23.697383" lon="120.874848"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 內茅埔山：內茅埔山登山路徑</name>
+<trkseg>
+<trkpt lat="23.697383" lon="120.874848"><ele>946</ele></trkpt>
+<trkpt lat="23.697253" lon="120.874381"><ele>959</ele></trkpt>
+<trkpt lat="23.697076" lon="120.873933"><ele>967</ele></trkpt>
+<trkpt lat="23.696817" lon="120.873595"><ele>984</ele></trkpt>
+<trkpt lat="23.696776" lon="120.873112"><ele>986</ele></trkpt>
+<trkpt lat="23.697070" lon="120.872782"><ele>994</ele></trkpt>
+<trkpt lat="23.697297" lon="120.872361"><ele>1002</ele></trkpt>
+<trkpt lat="23.697555" lon="120.872278"><ele>1008</ele></trkpt>
+<trkpt lat="23.697880" lon="120.872246"><ele>1008</ele></trkpt>
+<trkpt lat="23.697969" lon="120.871805"><ele>1007</ele></trkpt>
+<trkpt lat="23.697922" lon="120.871331"><ele>1016</ele></trkpt>
+<trkpt lat="23.698070" lon="120.870872"><ele>1036</ele></trkpt>
+<trkpt lat="23.698110" lon="120.870420"><ele>1042</ele></trkpt>
+<trkpt lat="23.697959" lon="120.869961"><ele>1056</ele></trkpt>
+<trkpt lat="23.697875" lon="120.869485"><ele>1076</ele></trkpt>
+<trkpt lat="23.697886" lon="120.868995"><ele>1094</ele></trkpt>
+<trkpt lat="23.697951" lon="120.868510"><ele>1107</ele></trkpt>
+<trkpt lat="23.697874" lon="120.868096"><ele>1109</ele></trkpt>
+<trkpt lat="23.697529" lon="120.867926"><ele>1112</ele></trkpt>
+<trkpt lat="23.697503" lon="120.867452"><ele>1112</ele></trkpt>
+<trkpt lat="23.697265" lon="120.867037"><ele>1127</ele></trkpt>
+<trkpt lat="23.697384" lon="120.866605"><ele>1139</ele></trkpt>
+<trkpt lat="23.697782" lon="120.866376"><ele>1137</ele></trkpt>
+<trkpt lat="23.697779" lon="120.866279"><ele>1136</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

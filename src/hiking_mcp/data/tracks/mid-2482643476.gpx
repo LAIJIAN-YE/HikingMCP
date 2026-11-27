@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 掘沓山：掘沓山山徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482643476"><text>OpenStreetMap node 2482643476</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.590830" lon="120.669122"><ele>1163</ele><name>掘沓山</name></wpt>
+<wpt lat="23.595003" lon="120.676350"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 掘沓山：掘沓山山徑</name>
+<trkseg>
+<trkpt lat="23.595003" lon="120.676350"><ele>794</ele></trkpt>
+<trkpt lat="23.595326" lon="120.676072"><ele>794</ele></trkpt>
+<trkpt lat="23.595578" lon="120.675823"><ele>790</ele></trkpt>
+<trkpt lat="23.595553" lon="120.675380"><ele>789</ele></trkpt>
+<trkpt lat="23.595191" lon="120.675100"><ele>791</ele></trkpt>
+<trkpt lat="23.594968" lon="120.675318"><ele>796</ele></trkpt>
+<trkpt lat="23.594807" lon="120.675739"><ele>805</ele></trkpt>
+<trkpt lat="23.594449" lon="120.675535"><ele>810</ele></trkpt>
+<trkpt lat="23.594047" lon="120.675700"><ele>818</ele></trkpt>
+<trkpt lat="23.593826" lon="120.675569"><ele>822</ele></trkpt>
+<trkpt lat="23.593598" lon="120.675258"><ele>830</ele></trkpt>
+<trkpt lat="23.593332" lon="120.674874"><ele>853</ele></trkpt>
+<trkpt lat="23.593511" lon="120.674464"><ele>861</ele></trkpt>
+<trkpt lat="23.593320" lon="120.674069"><ele>899</ele></trkpt>
+<trkpt lat="23.593019" lon="120.673737"><ele>948</ele></trkpt>
+<trkpt lat="23.592591" lon="120.673598"><ele>1002</ele></trkpt>
+<trkpt lat="23.592197" lon="120.673434"><ele>1037</ele></trkpt>
+<trkpt lat="23.591852" lon="120.673124"><ele>1060</ele></trkpt>
+<trkpt lat="23.591728" lon="120.672674"><ele>1066</ele></trkpt>
+<trkpt lat="23.591454" lon="120.672301"><ele>1096</ele></trkpt>
+<trkpt lat="23.591211" lon="120.671970"><ele>1125</ele></trkpt>
+<trkpt lat="23.591251" lon="120.671482"><ele>1133</ele></trkpt>
+<trkpt lat="23.591122" lon="120.671035"><ele>1135</ele></trkpt>
+<trkpt lat="23.590986" lon="120.670582"><ele>1141</ele></trkpt>
+<trkpt lat="23.590970" lon="120.670120"><ele>1143</ele></trkpt>
+<trkpt lat="23.590873" lon="120.669646"><ele>1150</ele></trkpt>
+<trkpt lat="23.590885" lon="120.669157"><ele>1157</ele></trkpt>
+<trkpt lat="23.590830" lon="120.669122"><ele>1156</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

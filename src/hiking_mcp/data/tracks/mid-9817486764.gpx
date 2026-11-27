@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 戒茂斯山前峰：由南部橫貫公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9817486764"><text>OpenStreetMap node 9817486764</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.229792" lon="121.009107"><ele>2077</ele><name>戒茂斯山前峰</name></wpt>
+<wpt lat="23.227260" lon="121.007890"><name>登山口（南部橫貫公路）</name></wpt>
+<trk><name>中級山 戒茂斯山前峰：由南部橫貫公路</name>
+<trkseg>
+<trkpt lat="23.227260" lon="121.007890"><ele>1918</ele></trkpt>
+<trkpt lat="23.227611" lon="121.008000"><ele>1949</ele></trkpt>
+<trkpt lat="23.227990" lon="121.008216"><ele>1982</ele></trkpt>
+<trkpt lat="23.228416" lon="121.008254"><ele>2001</ele></trkpt>
+<trkpt lat="23.228830" lon="121.008408"><ele>2029</ele></trkpt>
+<trkpt lat="23.229252" lon="121.008529"><ele>2036</ele></trkpt>
+<trkpt lat="23.229617" lon="121.008808"><ele>2060</ele></trkpt>
+<trkpt lat="23.229792" lon="121.009107"><ele>2082</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 雲載山：長山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4308165890"><text>OpenStreetMap node 4308165890</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.532665" lon="120.692900"><ele>1634</ele><name>雲載山</name></wpt>
+<wpt lat="23.533120" lon="120.700369"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 雲載山：長山步道</name>
+<trkseg>
+<trkpt lat="23.533120" lon="120.700369"><ele>1195</ele></trkpt>
+<trkpt lat="23.532757" lon="120.700080"><ele>1202</ele></trkpt>
+<trkpt lat="23.532357" lon="120.699862"><ele>1207</ele></trkpt>
+<trkpt lat="23.531955" lon="120.699647"><ele>1219</ele></trkpt>
+<trkpt lat="23.531513" lon="120.699586"><ele>1226</ele></trkpt>
+<trkpt lat="23.531120" lon="120.699354"><ele>1231</ele></trkpt>
+<trkpt lat="23.530703" lon="120.699173"><ele>1249</ele></trkpt>
+<trkpt lat="23.530556" lon="120.698779"><ele>1264</ele></trkpt>
+<trkpt lat="23.530115" lon="120.698793"><ele>1276</ele></trkpt>
+<trkpt lat="23.529681" lon="120.698665"><ele>1298</ele></trkpt>
+<trkpt lat="23.529261" lon="120.698682"><ele>1305</ele></trkpt>
+<trkpt lat="23.528865" lon="120.698672"><ele>1317</ele></trkpt>
+<trkpt lat="23.528485" lon="120.698651"><ele>1326</ele></trkpt>
+<trkpt lat="23.528071" lon="120.698468"><ele>1338</ele></trkpt>
+<trkpt lat="23.527719" lon="120.698427"><ele>1349</ele></trkpt>
+<trkpt lat="23.527565" lon="120.697970"><ele>1379</ele></trkpt>
+<trkpt lat="23.527273" lon="120.697600"><ele>1417</ele></trkpt>
+<trkpt lat="23.526866" lon="120.697421"><ele>1439</ele></trkpt>
+<trkpt lat="23.526477" lon="120.697242"><ele>1452</ele></trkpt>
+<trkpt lat="23.526365" lon="120.696797"><ele>1483</ele></trkpt>
+<trkpt lat="23.526710" lon="120.696543"><ele>1508</ele></trkpt>
+<trkpt lat="23.527146" lon="120.696658"><ele>1501</ele></trkpt>
+<trkpt lat="23.527563" lon="120.696557"><ele>1517</ele></trkpt>
+<trkpt lat="23.527972" lon="120.696369"><ele>1518</ele></trkpt>
+<trkpt lat="23.528344" lon="120.696143"><ele>1537</ele></trkpt>
+<trkpt lat="23.528733" lon="120.696305"><ele>1534</ele></trkpt>
+<trkpt lat="23.528727" lon="120.695845"><ele>1562</ele></trkpt>
+<trkpt lat="23.528575" lon="120.695402"><ele>1586</ele></trkpt>
+<trkpt lat="23.528295" lon="120.695019"><ele>1602</ele></trkpt>
+<trkpt lat="23.528322" lon="120.694634"><ele>1606</ele></trkpt>
+<trkpt lat="23.528703" lon="120.694423"><ele>1609</ele></trkpt>
+<trkpt lat="23.529094" lon="120.694193"><ele>1601</ele></trkpt>
+<trkpt lat="23.529472" lon="120.693928"><ele>1601</ele></trkpt>
+<trkpt lat="23.529878" lon="120.693716"><ele>1601</ele></trkpt>
+<trkpt lat="23.530284" lon="120.693505"><ele>1597</ele></trkpt>
+<trkpt lat="23.530699" lon="120.693330"><ele>1596</ele></trkpt>
+<trkpt lat="23.531121" lon="120.693458"><ele>1599</ele></trkpt>
+<trkpt lat="23.531549" lon="120.693403"><ele>1596</ele></trkpt>
+<trkpt lat="23.531949" lon="120.693219"><ele>1596</ele></trkpt>
+<trkpt lat="23.532335" lon="120.693138"><ele>1622</ele></trkpt>
+<trkpt lat="23.532665" lon="120.692900"><ele>1631</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

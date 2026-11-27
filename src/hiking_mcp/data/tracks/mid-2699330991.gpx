@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 桑留守山：由良武巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2699330991"><text>OpenStreetMap node 2699330991</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.596884" lon="120.679678"><ele>1040</ele><name>桑留守山</name></wpt>
+<wpt lat="22.602910" lon="120.688176"><name>登山口（良武巷）</name></wpt>
+<trk><name>中級山 桑留守山：由良武巷</name>
+<trkseg>
+<trkpt lat="22.602910" lon="120.688176"><ele>896</ele></trkpt>
+<trkpt lat="22.602767" lon="120.687737"><ele>901</ele></trkpt>
+<trkpt lat="22.602647" lon="120.687306"><ele>902</ele></trkpt>
+<trkpt lat="22.602446" lon="120.686874"><ele>902</ele></trkpt>
+<trkpt lat="22.602286" lon="120.686428"><ele>906</ele></trkpt>
+<trkpt lat="22.601999" lon="120.686061"><ele>906</ele></trkpt>
+<trkpt lat="22.601883" lon="120.685593"><ele>913</ele></trkpt>
+<trkpt lat="22.601709" lon="120.685146"><ele>916</ele></trkpt>
+<trkpt lat="22.601423" lon="120.684779"><ele>917</ele></trkpt>
+<trkpt lat="22.601043" lon="120.684519"><ele>915</ele></trkpt>
+<trkpt lat="22.600635" lon="120.684320"><ele>921</ele></trkpt>
+<trkpt lat="22.600187" lon="120.684298"><ele>918</ele></trkpt>
+<trkpt lat="22.599772" lon="120.684126"><ele>912</ele></trkpt>
+<trkpt lat="22.599356" lon="120.684008"><ele>908</ele></trkpt>
+<trkpt lat="22.598935" lon="120.683873"><ele>909</ele></trkpt>
+<trkpt lat="22.598507" lon="120.683728"><ele>907</ele></trkpt>
+<trkpt lat="22.598076" lon="120.683590"><ele>905</ele></trkpt>
+<trkpt lat="22.597631" lon="120.683535"><ele>905</ele></trkpt>
+<trkpt lat="22.597188" lon="120.683506"><ele>908</ele></trkpt>
+<trkpt lat="22.596748" lon="120.683470"><ele>910</ele></trkpt>
+<trkpt lat="22.596302" lon="120.683433"><ele>907</ele></trkpt>
+<trkpt lat="22.595857" lon="120.683426"><ele>906</ele></trkpt>
+<trkpt lat="22.595448" lon="120.683241"><ele>912</ele></trkpt>
+<trkpt lat="22.595006" lon="120.683184"><ele>906</ele></trkpt>
+<trkpt lat="22.594651" lon="120.682986"><ele>908</ele></trkpt>
+<trkpt lat="22.594210" lon="120.682953"><ele>906</ele></trkpt>
+<trkpt lat="22.593786" lon="120.682849"><ele>905</ele></trkpt>
+<trkpt lat="22.594097" lon="120.682696"><ele>924</ele></trkpt>
+<trkpt lat="22.594304" lon="120.682603"><ele>934</ele></trkpt>
+<trkpt lat="22.593895" lon="120.682415"><ele>936</ele></trkpt>
+<trkpt lat="22.593949" lon="120.682276"><ele>940</ele></trkpt>
+<trkpt lat="22.594396" lon="120.682228"><ele>947</ele></trkpt>
+<trkpt lat="22.594816" lon="120.682185"><ele>953</ele></trkpt>
+<trkpt lat="22.594761" lon="120.681984"><ele>962</ele></trkpt>
+<trkpt lat="22.594688" lon="120.681798"><ele>966</ele></trkpt>
+<trkpt lat="22.595133" lon="120.681726"><ele>979</ele></trkpt>
+<trkpt lat="22.595566" lon="120.681665"><ele>990</ele></trkpt>
+<trkpt lat="22.595999" lon="120.681682"><ele>989</ele></trkpt>
+<trkpt lat="22.596349" lon="120.681437"><ele>995</ele></trkpt>
+<trkpt lat="22.596255" lon="120.681151"><ele>1005</ele></trkpt>
+<trkpt lat="22.595977" lon="120.680914"><ele>1006</ele></trkpt>
+<trkpt lat="22.596037" lon="120.680432"><ele>1016</ele></trkpt>
+<trkpt lat="22.596366" lon="120.680176"><ele>1028</ele></trkpt>
+<trkpt lat="22.596695" lon="120.679856"><ele>1034</ele></trkpt>
+<trkpt lat="22.596884" lon="120.679678"><ele>1035</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

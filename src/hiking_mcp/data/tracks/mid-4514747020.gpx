@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 馬馬宇頓山：班道房五號農路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4514747020"><text>OpenStreetMap node 4514747020</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.281606" lon="120.854704"><ele>2031</ele><name>馬馬宇頓山</name></wpt>
+<wpt lat="23.285096" lon="120.846345"><name>登山口（台20臨105線）</name></wpt>
+<trk><name>中級山 馬馬宇頓山：班道房五號農路</name>
+<trkseg>
+<trkpt lat="23.285096" lon="120.846345"><ele>1402</ele></trkpt>
+<trkpt lat="23.285051" lon="120.845874"><ele>1410</ele></trkpt>
+<trkpt lat="23.284908" lon="120.845771"><ele>1417</ele></trkpt>
+<trkpt lat="23.284626" lon="120.846142"><ele>1424</ele></trkpt>
+<trkpt lat="23.284533" lon="120.845983"><ele>1431</ele></trkpt>
+<trkpt lat="23.284615" lon="120.845506"><ele>1445</ele></trkpt>
+<trkpt lat="23.284340" lon="120.845791"><ele>1450</ele></trkpt>
+<trkpt lat="23.284358" lon="120.845433"><ele>1468</ele></trkpt>
+<trkpt lat="23.284436" lon="120.845175"><ele>1476</ele></trkpt>
+<trkpt lat="23.284050" lon="120.845375"><ele>1483</ele></trkpt>
+<trkpt lat="23.283720" lon="120.845709"><ele>1487</ele></trkpt>
+<trkpt lat="23.283441" lon="120.846063"><ele>1492</ele></trkpt>
+<trkpt lat="23.283111" lon="120.846388"><ele>1503</ele></trkpt>
+<trkpt lat="23.282703" lon="120.846513"><ele>1519</ele></trkpt>
+<trkpt lat="23.282307" lon="120.846660"><ele>1536</ele></trkpt>
+<trkpt lat="23.282194" lon="120.846828"><ele>1541</ele></trkpt>
+<trkpt lat="23.281947" lon="120.846825"><ele>1566</ele></trkpt>
+<trkpt lat="23.281825" lon="120.846589"><ele>1577</ele></trkpt>
+<trkpt lat="23.281623" lon="120.846174"><ele>1605</ele></trkpt>
+<trkpt lat="23.281299" lon="120.846162"><ele>1634</ele></trkpt>
+<trkpt lat="23.281092" lon="120.846553"><ele>1648</ele></trkpt>
+<trkpt lat="23.281049" lon="120.846984"><ele>1654</ele></trkpt>
+<trkpt lat="23.281064" lon="120.847359"><ele>1658</ele></trkpt>
+<trkpt lat="23.280991" lon="120.847829"><ele>1670</ele></trkpt>
+<trkpt lat="23.280973" lon="120.848222"><ele>1688</ele></trkpt>
+<trkpt lat="23.280927" lon="120.848421"><ele>1699</ele></trkpt>
+<trkpt lat="23.280941" lon="120.848797"><ele>1721</ele></trkpt>
+<trkpt lat="23.281035" lon="120.849208"><ele>1734</ele></trkpt>
+<trkpt lat="23.281093" lon="120.849658"><ele>1762</ele></trkpt>
+<trkpt lat="23.281212" lon="120.850014"><ele>1787</ele></trkpt>
+<trkpt lat="23.281261" lon="120.850476"><ele>1805</ele></trkpt>
+<trkpt lat="23.281416" lon="120.850890"><ele>1819</ele></trkpt>
+<trkpt lat="23.281404" lon="120.851338"><ele>1847</ele></trkpt>
+<trkpt lat="23.281491" lon="120.851776"><ele>1862</ele></trkpt>
+<trkpt lat="23.281606" lon="120.852236"><ele>1895</ele></trkpt>
+<trkpt lat="23.281798" lon="120.852631"><ele>1908</ele></trkpt>
+<trkpt lat="23.281741" lon="120.853108"><ele>1939</ele></trkpt>
+<trkpt lat="23.281884" lon="120.853378"><ele>1957</ele></trkpt>
+<trkpt lat="23.282032" lon="120.853672"><ele>1975</ele></trkpt>
+<trkpt lat="23.282066" lon="120.854021"><ele>1997</ele></trkpt>
+<trkpt lat="23.281982" lon="120.854360"><ele>2004</ele></trkpt>
+<trkpt lat="23.281994" lon="120.854694"><ele>1999</ele></trkpt>
+<trkpt lat="23.281606" lon="120.854704"><ele>2022</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

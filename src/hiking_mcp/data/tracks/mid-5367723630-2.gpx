@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 烏松坑西北峰：樂山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5367723630"><text>OpenStreetMap node 5367723630</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.614282" lon="120.806210"><ele>1868</ele><name>烏松坑西北峰</name></wpt>
+<wpt lat="23.627343" lon="120.798558"><name>登山口（青年一橋）</name></wpt>
+<trk><name>中級山 烏松坑西北峰：樂山步道</name>
+<trkseg>
+<trkpt lat="23.627343" lon="120.798558"><ele>1675</ele></trkpt>
+<trkpt lat="23.627237" lon="120.799031"><ele>1691</ele></trkpt>
+<trkpt lat="23.626928" lon="120.799350"><ele>1706</ele></trkpt>
+<trkpt lat="23.626524" lon="120.799565"><ele>1697</ele></trkpt>
+<trkpt lat="23.626203" lon="120.799886"><ele>1695</ele></trkpt>
+<trkpt lat="23.625816" lon="120.800092"><ele>1688</ele></trkpt>
+<trkpt lat="23.625422" lon="120.799917"><ele>1690</ele></trkpt>
+<trkpt lat="23.624975" lon="120.799892"><ele>1692</ele></trkpt>
+<trkpt lat="23.624559" lon="120.800076"><ele>1702</ele></trkpt>
+<trkpt lat="23.624126" lon="120.800187"><ele>1705</ele></trkpt>
+<trkpt lat="23.623837" lon="120.800523"><ele>1710</ele></trkpt>
+<trkpt lat="23.623557" lon="120.800907"><ele>1708</ele></trkpt>
+<trkpt lat="23.623303" lon="120.801304"><ele>1715</ele></trkpt>
+<trkpt lat="23.623374" lon="120.801682"><ele>1689</ele></trkpt>
+<trkpt lat="23.623149" lon="120.801852"><ele>1697</ele></trkpt>
+<trkpt lat="23.622718" lon="120.801905"><ele>1705</ele></trkpt>
+<trkpt lat="23.622337" lon="120.801816"><ele>1685</ele></trkpt>
+<trkpt lat="23.621901" lon="120.801788"><ele>1701</ele></trkpt>
+<trkpt lat="23.621453" lon="120.801823"><ele>1716</ele></trkpt>
+<trkpt lat="23.621010" lon="120.801756"><ele>1710</ele></trkpt>
+<trkpt lat="23.620617" lon="120.801889"><ele>1709</ele></trkpt>
+<trkpt lat="23.620284" lon="120.802215"><ele>1705</ele></trkpt>
+<trkpt lat="23.619977" lon="120.802564"><ele>1698</ele></trkpt>
+<trkpt lat="23.619565" lon="120.802451"><ele>1696</ele></trkpt>
+<trkpt lat="23.619176" lon="120.802688"><ele>1724</ele></trkpt>
+<trkpt lat="23.618785" lon="120.802931"><ele>1740</ele></trkpt>
+<trkpt lat="23.618465" lon="120.803268"><ele>1753</ele></trkpt>
+<trkpt lat="23.618112" lon="120.803571"><ele>1753</ele></trkpt>
+<trkpt lat="23.617793" lon="120.803917"><ele>1749</ele></trkpt>
+<trkpt lat="23.617407" lon="120.804052"><ele>1753</ele></trkpt>
+<trkpt lat="23.616991" lon="120.804110"><ele>1756</ele></trkpt>
+<trkpt lat="23.616652" lon="120.804429"><ele>1763</ele></trkpt>
+<trkpt lat="23.616326" lon="120.804761"><ele>1773</ele></trkpt>
+<trkpt lat="23.615886" lon="120.804847"><ele>1766</ele></trkpt>
+<trkpt lat="23.615613" lon="120.805181"><ele>1772</ele></trkpt>
+<trkpt lat="23.615337" lon="120.805564"><ele>1772</ele></trkpt>
+<trkpt lat="23.614922" lon="120.805602"><ele>1769</ele></trkpt>
+<trkpt lat="23.614550" lon="120.805816"><ele>1795</ele></trkpt>
+<trkpt lat="23.614262" lon="120.806003"><ele>1824</ele></trkpt>
+<trkpt lat="23.614282" lon="120.806210"><ele>1823</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 平岩山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9272097965"><text>OpenStreetMap node 9272097965</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.322603" lon="121.304425"><ele>1922</ele><name>平岩山</name></wpt>
+<wpt lat="24.317379" lon="121.298096"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 平岩山：路線 2</name>
+<trkseg>
+<trkpt lat="24.317379" lon="121.298096"><ele>1742</ele></trkpt>
+<trkpt lat="24.317553" lon="121.298523"><ele>1748</ele></trkpt>
+<trkpt lat="24.317833" lon="121.298910"><ele>1755</ele></trkpt>
+<trkpt lat="24.318201" lon="121.299191"><ele>1759</ele></trkpt>
+<trkpt lat="24.318576" lon="121.299464"><ele>1758</ele></trkpt>
+<trkpt lat="24.318811" lon="121.299870"><ele>1760</ele></trkpt>
+<trkpt lat="24.319133" lon="121.300188"><ele>1753</ele></trkpt>
+<trkpt lat="24.319413" lon="121.300557"><ele>1749</ele></trkpt>
+<trkpt lat="24.319656" lon="121.300972"><ele>1772</ele></trkpt>
+<trkpt lat="24.319467" lon="121.301381"><ele>1748</ele></trkpt>
+<trkpt lat="24.319561" lon="121.301837"><ele>1755</ele></trkpt>
+<trkpt lat="24.319703" lon="121.302292"><ele>1748</ele></trkpt>
+<trkpt lat="24.319971" lon="121.302633"><ele>1754</ele></trkpt>
+<trkpt lat="24.319773" lon="121.303061"><ele>1737</ele></trkpt>
+<trkpt lat="24.319592" lon="121.303477"><ele>1728</ele></trkpt>
+<trkpt lat="24.319277" lon="121.303684"><ele>1708</ele></trkpt>
+<trkpt lat="24.318890" lon="121.303893"><ele>1710</ele></trkpt>
+<trkpt lat="24.318874" lon="121.304343"><ele>1723</ele></trkpt>
+<trkpt lat="24.318668" lon="121.304735"><ele>1707</ele></trkpt>
+<trkpt lat="24.318378" lon="121.305097"><ele>1699</ele></trkpt>
+<trkpt lat="24.318131" lon="121.305488"><ele>1704</ele></trkpt>
+<trkpt lat="24.318015" lon="121.305965"><ele>1714</ele></trkpt>
+<trkpt lat="24.318313" lon="121.306291"><ele>1721</ele></trkpt>
+<trkpt lat="24.318549" lon="121.306702"><ele>1719</ele></trkpt>
+<trkpt lat="24.318897" lon="121.306858"><ele>1728</ele></trkpt>
+<trkpt lat="24.319294" lon="121.306627"><ele>1741</ele></trkpt>
+<trkpt lat="24.319657" lon="121.306383"><ele>1755</ele></trkpt>
+<trkpt lat="24.320045" lon="121.306153"><ele>1776</ele></trkpt>
+<trkpt lat="24.319822" lon="121.305852"><ele>1793</ele></trkpt>
+<trkpt lat="24.319776" lon="121.305655"><ele>1803</ele></trkpt>
+<trkpt lat="24.319681" lon="121.305453"><ele>1804</ele></trkpt>
+<trkpt lat="24.319933" lon="121.305477"><ele>1811</ele></trkpt>
+<trkpt lat="24.319990" lon="121.305354"><ele>1816</ele></trkpt>
+<trkpt lat="24.320417" lon="121.305260"><ele>1821</ele></trkpt>
+<trkpt lat="24.320101" lon="121.305049"><ele>1821</ele></trkpt>
+<trkpt lat="24.320508" lon="121.304968"><ele>1828</ele></trkpt>
+<trkpt lat="24.320949" lon="121.305014"><ele>1847</ele></trkpt>
+<trkpt lat="24.321392" lon="121.304964"><ele>1868</ele></trkpt>
+<trkpt lat="24.321481" lon="121.304830"><ele>1877</ele></trkpt>
+<trkpt lat="24.321853" lon="121.304897"><ele>1884</ele></trkpt>
+<trkpt lat="24.322160" lon="121.304757"><ele>1899</ele></trkpt>
+<trkpt lat="24.322344" lon="121.305180"><ele>1897</ele></trkpt>
+<trkpt lat="24.322631" lon="121.305445"><ele>1904</ele></trkpt>
+<trkpt lat="24.322888" lon="121.305819"><ele>1905</ele></trkpt>
+<trkpt lat="24.323332" lon="121.305895"><ele>1907</ele></trkpt>
+<trkpt lat="24.323056" lon="121.305623"><ele>1907</ele></trkpt>
+<trkpt lat="24.322848" lon="121.305218"><ele>1908</ele></trkpt>
+<trkpt lat="24.322721" lon="121.304816"><ele>1909</ele></trkpt>
+<trkpt lat="24.322575" lon="121.304375"><ele>1909</ele></trkpt>
+<trkpt lat="24.322603" lon="121.304425"><ele>1909</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

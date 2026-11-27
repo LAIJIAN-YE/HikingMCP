@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 石桌山西峰：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482565975"><text>OpenStreetMap node 2482565975</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.468584" lon="120.691569"><ele>1378</ele><name>石桌山西峰</name></wpt>
+<wpt lat="23.466713" lon="120.695509"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 石桌山西峰：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.466713" lon="120.695509"><ele>1312</ele></trkpt>
+<trkpt lat="23.467052" lon="120.695201"><ele>1316</ele></trkpt>
+<trkpt lat="23.467460" lon="120.694994"><ele>1325</ele></trkpt>
+<trkpt lat="23.467845" lon="120.694741"><ele>1336</ele></trkpt>
+<trkpt lat="23.468230" lon="120.694487"><ele>1343</ele></trkpt>
+<trkpt lat="23.468525" lon="120.694130"><ele>1350</ele></trkpt>
+<trkpt lat="23.468761" lon="120.693715"><ele>1352</ele></trkpt>
+<trkpt lat="23.469026" lon="120.693321"><ele>1352</ele></trkpt>
+<trkpt lat="23.469288" lon="120.692924"><ele>1342</ele></trkpt>
+<trkpt lat="23.469399" lon="120.692451"><ele>1321</ele></trkpt>
+<trkpt lat="23.469208" lon="120.692022"><ele>1327</ele></trkpt>
+<trkpt lat="23.469046" lon="120.691576"><ele>1337</ele></trkpt>
+<trkpt lat="23.468854" lon="120.691134"><ele>1354</ele></trkpt>
+<trkpt lat="23.468656" lon="120.691099"><ele>1365</ele></trkpt>
+<trkpt lat="23.468584" lon="120.691569"><ele>1371</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

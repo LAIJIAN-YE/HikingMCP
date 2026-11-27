@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 煤源山：煤源山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482560750"><text>OpenStreetMap node 2482560750</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.704564" lon="121.252070"><ele>1314</ele><name>煤源山</name></wpt>
+<wpt lat="24.704779" lon="121.262858"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 煤源山：煤源山登山路線</name>
+<trkseg>
+<trkpt lat="24.704779" lon="121.262858"><ele>1034</ele></trkpt>
+<trkpt lat="24.705215" lon="121.262965"><ele>1040</ele></trkpt>
+<trkpt lat="24.705664" lon="121.262958"><ele>1054</ele></trkpt>
+<trkpt lat="24.706084" lon="121.262799"><ele>1056</ele></trkpt>
+<trkpt lat="24.706443" lon="121.262502"><ele>1069</ele></trkpt>
+<trkpt lat="24.706267" lon="121.262244"><ele>1076</ele></trkpt>
+<trkpt lat="24.705995" lon="121.261923"><ele>1086</ele></trkpt>
+<trkpt lat="24.705773" lon="121.261510"><ele>1095</ele></trkpt>
+<trkpt lat="24.705610" lon="121.261095"><ele>1096</ele></trkpt>
+<trkpt lat="24.705426" lon="121.261543"><ele>1107</ele></trkpt>
+<trkpt lat="24.705176" lon="121.261947"><ele>1112</ele></trkpt>
+<trkpt lat="24.705020" lon="121.261929"><ele>1117</ele></trkpt>
+<trkpt lat="24.704970" lon="121.261440"><ele>1129</ele></trkpt>
+<trkpt lat="24.704924" lon="121.260968"><ele>1144</ele></trkpt>
+<trkpt lat="24.704495" lon="121.260980"><ele>1155</ele></trkpt>
+<trkpt lat="24.704220" lon="121.260615"><ele>1165</ele></trkpt>
+<trkpt lat="24.704526" lon="121.260706"><ele>1163</ele></trkpt>
+<trkpt lat="24.704739" lon="121.260288"><ele>1171</ele></trkpt>
+<trkpt lat="24.704812" lon="121.259806"><ele>1182</ele></trkpt>
+<trkpt lat="24.705074" lon="121.259424"><ele>1191</ele></trkpt>
+<trkpt lat="24.705394" lon="121.259112"><ele>1196</ele></trkpt>
+<trkpt lat="24.705676" lon="121.258761"><ele>1205</ele></trkpt>
+<trkpt lat="24.706101" lon="121.258678"><ele>1202</ele></trkpt>
+<trkpt lat="24.706056" lon="121.258328"><ele>1211</ele></trkpt>
+<trkpt lat="24.705624" lon="121.258340"><ele>1223</ele></trkpt>
+<trkpt lat="24.705198" lon="121.258310"><ele>1228</ele></trkpt>
+<trkpt lat="24.704901" lon="121.257980"><ele>1238</ele></trkpt>
+<trkpt lat="24.704464" lon="121.258009"><ele>1251</ele></trkpt>
+<trkpt lat="24.704383" lon="121.258081"><ele>1257</ele></trkpt>
+<trkpt lat="24.704621" lon="121.258385"><ele>1265</ele></trkpt>
+<trkpt lat="24.704400" lon="121.258815"><ele>1260</ele></trkpt>
+<trkpt lat="24.703995" lon="121.258767"><ele>1267</ele></trkpt>
+<trkpt lat="24.703583" lon="121.258693"><ele>1274</ele></trkpt>
+<trkpt lat="24.703241" lon="121.258876"><ele>1277</ele></trkpt>
+<trkpt lat="24.702923" lon="121.259194"><ele>1285</ele></trkpt>
+<trkpt lat="24.702780" lon="121.259118"><ele>1295</ele></trkpt>
+<trkpt lat="24.702973" lon="121.258688"><ele>1296</ele></trkpt>
+<trkpt lat="24.702963" lon="121.258233"><ele>1301</ele></trkpt>
+<trkpt lat="24.702886" lon="121.257755"><ele>1302</ele></trkpt>
+<trkpt lat="24.702840" lon="121.257263"><ele>1295</ele></trkpt>
+<trkpt lat="24.702861" lon="121.256772"><ele>1296</ele></trkpt>
+<trkpt lat="24.703041" lon="121.256322"><ele>1296</ele></trkpt>
+<trkpt lat="24.703263" lon="121.255892"><ele>1288</ele></trkpt>
+<trkpt lat="24.703607" lon="121.255578"><ele>1308</ele></trkpt>
+<trkpt lat="24.703847" lon="121.255170"><ele>1301</ele></trkpt>
+<trkpt lat="24.703982" lon="121.254700"><ele>1303</ele></trkpt>
+<trkpt lat="24.704112" lon="121.254230"><ele>1298</ele></trkpt>
+<trkpt lat="24.704317" lon="121.253798"><ele>1298</ele></trkpt>
+<trkpt lat="24.704427" lon="121.253320"><ele>1297</ele></trkpt>
+<trkpt lat="24.704657" lon="121.252899"><ele>1294</ele></trkpt>
+<trkpt lat="24.704723" lon="121.252415"><ele>1295</ele></trkpt>
+<trkpt lat="24.704564" lon="121.252070"><ele>1308</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 井步山西北峰：由霧台公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10132412864"><text>OpenStreetMap node 10132412864</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.733562" lon="120.729926"><ele>1313</ele><name>井步山西北峰</name></wpt>
+<wpt lat="22.738991" lon="120.735054"><name>登山口（霧台公路）</name></wpt>
+<trk><name>中級山 井步山西北峰：由霧台公路</name>
+<trkseg>
+<trkpt lat="22.738991" lon="120.735054"><ele>967</ele></trkpt>
+<trkpt lat="22.738995" lon="120.734576"><ele>967</ele></trkpt>
+<trkpt lat="22.738801" lon="120.734146"><ele>977</ele></trkpt>
+<trkpt lat="22.738755" lon="120.734245"><ele>981</ele></trkpt>
+<trkpt lat="22.738769" lon="120.734600"><ele>985</ele></trkpt>
+<trkpt lat="22.738534" lon="120.734202"><ele>994</ele></trkpt>
+<trkpt lat="22.738421" lon="120.733873"><ele>999</ele></trkpt>
+<trkpt lat="22.738486" lon="120.733453"><ele>992</ele></trkpt>
+<trkpt lat="22.738410" lon="120.733004"><ele>1008</ele></trkpt>
+<trkpt lat="22.738599" lon="120.732677"><ele>1005</ele></trkpt>
+<trkpt lat="22.738705" lon="120.732456"><ele>992</ele></trkpt>
+<trkpt lat="22.738347" lon="120.732749"><ele>1021</ele></trkpt>
+<trkpt lat="22.738110" lon="120.733128"><ele>1020</ele></trkpt>
+<trkpt lat="22.738113" lon="120.733576"><ele>1012</ele></trkpt>
+<trkpt lat="22.737933" lon="120.733167"><ele>1027</ele></trkpt>
+<trkpt lat="22.738075" lon="120.732752"><ele>1030</ele></trkpt>
+<trkpt lat="22.738014" lon="120.732382"><ele>1007</ele></trkpt>
+<trkpt lat="22.737633" lon="120.732572"><ele>1041</ele></trkpt>
+<trkpt lat="22.737212" lon="120.732520"><ele>1054</ele></trkpt>
+<trkpt lat="22.737041" lon="120.732351"><ele>1057</ele></trkpt>
+<trkpt lat="22.737176" lon="120.732795"><ele>1062</ele></trkpt>
+<trkpt lat="22.737184" lon="120.733270"><ele>1065</ele></trkpt>
+<trkpt lat="22.737048" lon="120.732932"><ele>1069</ele></trkpt>
+<trkpt lat="22.736804" lon="120.732537"><ele>1068</ele></trkpt>
+<trkpt lat="22.736509" lon="120.732192"><ele>1074</ele></trkpt>
+<trkpt lat="22.736283" lon="120.731834"><ele>1084</ele></trkpt>
+<trkpt lat="22.736278" lon="120.731538"><ele>1090</ele></trkpt>
+<trkpt lat="22.736712" lon="120.731666"><ele>1075</ele></trkpt>
+<trkpt lat="22.737096" lon="120.731744"><ele>1067</ele></trkpt>
+<trkpt lat="22.737531" lon="120.731673"><ele>1053</ele></trkpt>
+<trkpt lat="22.737378" lon="120.731504"><ele>1074</ele></trkpt>
+<trkpt lat="22.736971" lon="120.731521"><ele>1075</ele></trkpt>
+<trkpt lat="22.736610" lon="120.731440"><ele>1083</ele></trkpt>
+<trkpt lat="22.736320" lon="120.731081"><ele>1112</ele></trkpt>
+<trkpt lat="22.736124" lon="120.730659"><ele>1145</ele></trkpt>
+<trkpt lat="22.735805" lon="120.730315"><ele>1169</ele></trkpt>
+<trkpt lat="22.735568" lon="120.729913"><ele>1201</ele></trkpt>
+<trkpt lat="22.735272" lon="120.729573"><ele>1227</ele></trkpt>
+<trkpt lat="22.734843" lon="120.729444"><ele>1248</ele></trkpt>
+<trkpt lat="22.734395" lon="120.729434"><ele>1251</ele></trkpt>
+<trkpt lat="22.734053" lon="120.729722"><ele>1270</ele></trkpt>
+<trkpt lat="22.733662" lon="120.729906"><ele>1298</ele></trkpt>
+<trkpt lat="22.733562" lon="120.729926"><ele>1301</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

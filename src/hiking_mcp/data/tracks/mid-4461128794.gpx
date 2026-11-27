@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 雙子山：杜仔湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4461128794"><text>OpenStreetMap node 4461128794</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.519097" lon="120.724422"><ele>1477</ele><name>雙子山</name></wpt>
+<wpt lat="23.513942" lon="120.724931"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 雙子山：杜仔湖步道</name>
+<trkseg>
+<trkpt lat="23.513942" lon="120.724931"><ele>1343</ele></trkpt>
+<trkpt lat="23.514392" lon="120.724905"><ele>1355</ele></trkpt>
+<trkpt lat="23.514810" lon="120.724948"><ele>1356</ele></trkpt>
+<trkpt lat="23.515221" lon="120.724897"><ele>1359</ele></trkpt>
+<trkpt lat="23.515662" lon="120.724819"><ele>1358</ele></trkpt>
+<trkpt lat="23.515742" lon="120.724577"><ele>1369</ele></trkpt>
+<trkpt lat="23.515900" lon="120.724418"><ele>1376</ele></trkpt>
+<trkpt lat="23.516164" lon="120.724027"><ele>1393</ele></trkpt>
+<trkpt lat="23.516565" lon="120.724053"><ele>1403</ele></trkpt>
+<trkpt lat="23.516978" lon="120.724238"><ele>1410</ele></trkpt>
+<trkpt lat="23.517373" lon="120.724472"><ele>1418</ele></trkpt>
+<trkpt lat="23.517756" lon="120.724729"><ele>1433</ele></trkpt>
+<trkpt lat="23.518130" lon="120.724988"><ele>1450</ele></trkpt>
+<trkpt lat="23.518496" lon="120.725129"><ele>1459</ele></trkpt>
+<trkpt lat="23.518708" lon="120.724726"><ele>1474</ele></trkpt>
+<trkpt lat="23.519004" lon="120.724433"><ele>1473</ele></trkpt>
+<trkpt lat="23.519097" lon="120.724422"><ele>1468</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

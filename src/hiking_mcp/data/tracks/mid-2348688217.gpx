@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 巴蘭山：由高峰巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2348688217"><text>OpenStreetMap node 2348688217</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.012929" lon="121.126768"><ele>1242</ele><name>巴蘭山</name></wpt>
+<wpt lat="24.012284" lon="121.127894"><name>登山口（高峰巷）</name></wpt>
+<trk><name>中級山 巴蘭山：由高峰巷</name>
+<trkseg>
+<trkpt lat="24.012284" lon="121.127894"><ele>1223</ele></trkpt>
+<trkpt lat="24.012363" lon="121.127467"><ele>1232</ele></trkpt>
+<trkpt lat="24.012131" lon="121.127052"><ele>1230</ele></trkpt>
+<trkpt lat="24.012419" lon="121.126909"><ele>1230</ele></trkpt>
+<trkpt lat="24.012851" lon="121.127003"><ele>1233</ele></trkpt>
+<trkpt lat="24.012929" lon="121.126768"><ele>1226</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

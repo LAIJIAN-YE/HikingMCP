@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 庫魯山：庫魯山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9311615675"><text>OpenStreetMap node 9311615675</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.658522" lon="121.433786"><ele>1680</ele><name>庫魯山</name></wpt>
+<wpt lat="24.645387" lon="121.434963"><name>登山口（復興路十段）</name></wpt>
+<trk><name>中級山 庫魯山：庫魯山登山路線</name>
+<trkseg>
+<trkpt lat="24.645387" lon="121.434963"><ele>1135</ele></trkpt>
+<trkpt lat="24.645712" lon="121.435168"><ele>1158</ele></trkpt>
+<trkpt lat="24.646129" lon="121.435338"><ele>1192</ele></trkpt>
+<trkpt lat="24.646577" lon="121.435367"><ele>1206</ele></trkpt>
+<trkpt lat="24.646995" lon="121.435548"><ele>1233</ele></trkpt>
+<trkpt lat="24.647406" lon="121.435514"><ele>1270</ele></trkpt>
+<trkpt lat="24.647840" lon="121.435439"><ele>1287</ele></trkpt>
+<trkpt lat="24.648271" lon="121.435475"><ele>1323</ele></trkpt>
+<trkpt lat="24.648704" lon="121.435468"><ele>1325</ele></trkpt>
+<trkpt lat="24.649122" lon="121.435357"><ele>1317</ele></trkpt>
+<trkpt lat="24.649502" lon="121.435092"><ele>1324</ele></trkpt>
+<trkpt lat="24.649942" lon="121.435030"><ele>1335</ele></trkpt>
+<trkpt lat="24.650077" lon="121.434576"><ele>1360</ele></trkpt>
+<trkpt lat="24.650421" lon="121.434280"><ele>1379</ele></trkpt>
+<trkpt lat="24.650765" lon="121.433961"><ele>1407</ele></trkpt>
+<trkpt lat="24.651090" lon="121.433622"><ele>1427</ele></trkpt>
+<trkpt lat="24.651459" lon="121.433433"><ele>1439</ele></trkpt>
+<trkpt lat="24.651896" lon="121.433415"><ele>1457</ele></trkpt>
+<trkpt lat="24.652311" lon="121.433594"><ele>1471</ele></trkpt>
+<trkpt lat="24.652672" lon="121.433885"><ele>1481</ele></trkpt>
+<trkpt lat="24.653062" lon="121.433908"><ele>1493</ele></trkpt>
+<trkpt lat="24.653487" lon="121.433774"><ele>1508</ele></trkpt>
+<trkpt lat="24.653846" lon="121.433974"><ele>1522</ele></trkpt>
+<trkpt lat="24.654231" lon="121.434203"><ele>1531</ele></trkpt>
+<trkpt lat="24.654651" lon="121.434102"><ele>1549</ele></trkpt>
+<trkpt lat="24.655032" lon="121.433880"><ele>1555</ele></trkpt>
+<trkpt lat="24.655467" lon="121.433836"><ele>1571</ele></trkpt>
+<trkpt lat="24.655907" lon="121.433818"><ele>1591</ele></trkpt>
+<trkpt lat="24.656352" lon="121.433847"><ele>1609</ele></trkpt>
+<trkpt lat="24.656782" lon="121.433756"><ele>1632</ele></trkpt>
+<trkpt lat="24.657213" lon="121.433695"><ele>1651</ele></trkpt>
+<trkpt lat="24.657605" lon="121.433596"><ele>1664</ele></trkpt>
+<trkpt lat="24.657978" lon="121.433640"><ele>1677</ele></trkpt>
+<trkpt lat="24.658247" lon="121.433467"><ele>1680</ele></trkpt>
+<trkpt lat="24.658507" lon="121.433763"><ele>1685</ele></trkpt>
+<trkpt lat="24.658522" lon="121.433786"><ele>1684</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

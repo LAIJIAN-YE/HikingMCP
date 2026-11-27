@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 埔沙山：由新中橫公路水里玉山線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482625213"><text>OpenStreetMap node 2482625213</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.536436" lon="120.891153"><ele>2282</ele><name>埔沙山</name></wpt>
+<wpt lat="23.534448" lon="120.895196"><name>登山口（新中橫公路水里玉山線）</name></wpt>
+<trk><name>中級山 埔沙山：由新中橫公路水里玉山線</name>
+<trkseg>
+<trkpt lat="23.534448" lon="120.895196"><ele>2113</ele></trkpt>
+<trkpt lat="23.534091" lon="120.894898"><ele>2130</ele></trkpt>
+<trkpt lat="23.533915" lon="120.894534"><ele>2149</ele></trkpt>
+<trkpt lat="23.533851" lon="120.894190"><ele>2149</ele></trkpt>
+<trkpt lat="23.534185" lon="120.893881"><ele>2147</ele></trkpt>
+<trkpt lat="23.534623" lon="120.893770"><ele>2171</ele></trkpt>
+<trkpt lat="23.535035" lon="120.893572"><ele>2182</ele></trkpt>
+<trkpt lat="23.535452" lon="120.893390"><ele>2199</ele></trkpt>
+<trkpt lat="23.535704" lon="120.893017"><ele>2214</ele></trkpt>
+<trkpt lat="23.536011" lon="120.892695"><ele>2233</ele></trkpt>
+<trkpt lat="23.536405" lon="120.892483"><ele>2254</ele></trkpt>
+<trkpt lat="23.536596" lon="120.892064"><ele>2273</ele></trkpt>
+<trkpt lat="23.536636" lon="120.891577"><ele>2273</ele></trkpt>
+<trkpt lat="23.536443" lon="120.891161"><ele>2279</ele></trkpt>
+<trkpt lat="23.536436" lon="120.891153"><ele>2279</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 醜崠山：鳶嘴西稜線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4452738323"><text>OpenStreetMap node 4452738323</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.247353" lon="120.942829"><ele>1989</ele><name>醜崠山</name></wpt>
+<wpt lat="24.242346" lon="120.936564"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 醜崠山：鳶嘴西稜線</name>
+<trkseg>
+<trkpt lat="24.242346" lon="120.936564"><ele>1623</ele></trkpt>
+<trkpt lat="24.242724" lon="120.936508"><ele>1630</ele></trkpt>
+<trkpt lat="24.243161" lon="120.936590"><ele>1635</ele></trkpt>
+<trkpt lat="24.243237" lon="120.937034"><ele>1655</ele></trkpt>
+<trkpt lat="24.243027" lon="120.937438"><ele>1685</ele></trkpt>
+<trkpt lat="24.243273" lon="120.937799"><ele>1710</ele></trkpt>
+<trkpt lat="24.243462" lon="120.938246"><ele>1720</ele></trkpt>
+<trkpt lat="24.243371" lon="120.938656"><ele>1747</ele></trkpt>
+<trkpt lat="24.243401" lon="120.939071"><ele>1777</ele></trkpt>
+<trkpt lat="24.243684" lon="120.939453"><ele>1805</ele></trkpt>
+<trkpt lat="24.243979" lon="120.939772"><ele>1817</ele></trkpt>
+<trkpt lat="24.244306" lon="120.940044"><ele>1838</ele></trkpt>
+<trkpt lat="24.244676" lon="120.940301"><ele>1860</ele></trkpt>
+<trkpt lat="24.244976" lon="120.940665"><ele>1884</ele></trkpt>
+<trkpt lat="24.245211" lon="120.941066"><ele>1905</ele></trkpt>
+<trkpt lat="24.245378" lon="120.941375"><ele>1918</ele></trkpt>
+<trkpt lat="24.245569" lon="120.941787"><ele>1942</ele></trkpt>
+<trkpt lat="24.245842" lon="120.942110"><ele>1952</ele></trkpt>
+<trkpt lat="24.246249" lon="120.942260"><ele>1958</ele></trkpt>
+<trkpt lat="24.246643" lon="120.942459"><ele>1970</ele></trkpt>
+<trkpt lat="24.247018" lon="120.942640"><ele>1975</ele></trkpt>
+<trkpt lat="24.247271" lon="120.942907"><ele>1975</ele></trkpt>
+<trkpt lat="24.247353" lon="120.942829"><ele>1979</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

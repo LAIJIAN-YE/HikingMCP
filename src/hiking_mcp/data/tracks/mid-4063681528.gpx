@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 梯子板山：特富野古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4063681528"><text>OpenStreetMap node 4063681528</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.474583" lon="120.785833"><ele>1859</ele><name>梯子板山</name></wpt>
+<wpt lat="23.471246" lon="120.793808"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 梯子板山：特富野古道</name>
+<trkseg>
+<trkpt lat="23.471246" lon="120.793808"><ele>1760</ele></trkpt>
+<trkpt lat="23.471689" lon="120.793793"><ele>1778</ele></trkpt>
+<trkpt lat="23.472091" lon="120.793691"><ele>1789</ele></trkpt>
+<trkpt lat="23.472483" lon="120.793911"><ele>1804</ele></trkpt>
+<trkpt lat="23.472742" lon="120.794307"><ele>1814</ele></trkpt>
+<trkpt lat="23.473124" lon="120.794558"><ele>1827</ele></trkpt>
+<trkpt lat="23.473565" lon="120.794526"><ele>1851</ele></trkpt>
+<trkpt lat="23.473913" lon="120.794658"><ele>1872</ele></trkpt>
+<trkpt lat="23.474118" lon="120.794691"><ele>1888</ele></trkpt>
+<trkpt lat="23.474153" lon="120.794205"><ele>1889</ele></trkpt>
+<trkpt lat="23.474306" lon="120.793797"><ele>1901</ele></trkpt>
+<trkpt lat="23.474298" lon="120.793310"><ele>1905</ele></trkpt>
+<trkpt lat="23.474348" lon="120.792836"><ele>1908</ele></trkpt>
+<trkpt lat="23.474278" lon="120.792355"><ele>1905</ele></trkpt>
+<trkpt lat="23.474062" lon="120.791927"><ele>1901</ele></trkpt>
+<trkpt lat="23.473902" lon="120.791473"><ele>1909</ele></trkpt>
+<trkpt lat="23.473789" lon="120.790998"><ele>1897</ele></trkpt>
+<trkpt lat="23.473664" lon="120.790532"><ele>1891</ele></trkpt>
+<trkpt lat="23.473323" lon="120.790213"><ele>1902</ele></trkpt>
+<trkpt lat="23.473241" lon="120.789732"><ele>1901</ele></trkpt>
+<trkpt lat="23.473172" lon="120.789250"><ele>1906</ele></trkpt>
+<trkpt lat="23.473258" lon="120.788770"><ele>1902</ele></trkpt>
+<trkpt lat="23.473343" lon="120.788290"><ele>1900</ele></trkpt>
+<trkpt lat="23.473505" lon="120.787836"><ele>1886</ele></trkpt>
+<trkpt lat="23.473754" lon="120.787429"><ele>1871</ele></trkpt>
+<trkpt lat="23.473875" lon="120.786962"><ele>1855</ele></trkpt>
+<trkpt lat="23.474128" lon="120.786558"><ele>1844</ele></trkpt>
+<trkpt lat="23.474442" lon="120.786213"><ele>1835</ele></trkpt>
+<trkpt lat="23.474583" lon="120.785833"><ele>1832</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

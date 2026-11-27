@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 光天高山：光天高山水管路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4812447721"><text>OpenStreetMap node 4812447721</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.571776" lon="121.021194"><ele>1123</ele><name>光天高山</name></wpt>
+<wpt lat="24.583163" lon="121.030490"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 光天高山：光天高山水管路</name>
+<trkseg>
+<trkpt lat="24.583163" lon="121.030490"><ele>799</ele></trkpt>
+<trkpt lat="24.582861" lon="121.030836"><ele>803</ele></trkpt>
+<trkpt lat="24.582434" lon="121.030821"><ele>802</ele></trkpt>
+<trkpt lat="24.581989" lon="121.030763"><ele>803</ele></trkpt>
+<trkpt lat="24.581566" lon="121.030608"><ele>809</ele></trkpt>
+<trkpt lat="24.581131" lon="121.030641"><ele>805</ele></trkpt>
+<trkpt lat="24.580765" lon="121.030567"><ele>808</ele></trkpt>
+<trkpt lat="24.580359" lon="121.030643"><ele>807</ele></trkpt>
+<trkpt lat="24.580187" lon="121.030880"><ele>806</ele></trkpt>
+<trkpt lat="24.579907" lon="121.031190"><ele>802</ele></trkpt>
+<trkpt lat="24.579466" lon="121.031135"><ele>804</ele></trkpt>
+<trkpt lat="24.579350" lon="121.030720"><ele>811</ele></trkpt>
+<trkpt lat="24.579238" lon="121.030246"><ele>821</ele></trkpt>
+<trkpt lat="24.578883" lon="121.029997"><ele>833</ele></trkpt>
+<trkpt lat="24.578448" lon="121.029919"><ele>837</ele></trkpt>
+<trkpt lat="24.578037" lon="121.029736"><ele>845</ele></trkpt>
+<trkpt lat="24.577636" lon="121.029513"><ele>850</ele></trkpt>
+<trkpt lat="24.577271" lon="121.029227"><ele>850</ele></trkpt>
+<trkpt lat="24.576897" lon="121.028959"><ele>860</ele></trkpt>
+<trkpt lat="24.576492" lon="121.028746"><ele>869</ele></trkpt>
+<trkpt lat="24.576086" lon="121.028533"><ele>876</ele></trkpt>
+<trkpt lat="24.575737" lon="121.028224"><ele>883</ele></trkpt>
+<trkpt lat="24.575444" lon="121.027850"><ele>886</ele></trkpt>
+<trkpt lat="24.575159" lon="121.027467"><ele>893</ele></trkpt>
+<trkpt lat="24.574813" lon="121.027157"><ele>898</ele></trkpt>
+<trkpt lat="24.574534" lon="121.026769"><ele>903</ele></trkpt>
+<trkpt lat="24.574220" lon="121.026420"><ele>903</ele></trkpt>
+<trkpt lat="24.573807" lon="121.026265"><ele>903</ele></trkpt>
+<trkpt lat="24.573573" lon="121.025873"><ele>914</ele></trkpt>
+<trkpt lat="24.573458" lon="121.025440"><ele>922</ele></trkpt>
+<trkpt lat="24.573203" lon="121.025051"><ele>930</ele></trkpt>
+<trkpt lat="24.573215" lon="121.024590"><ele>932</ele></trkpt>
+<trkpt lat="24.573008" lon="121.024202"><ele>954</ele></trkpt>
+<trkpt lat="24.573095" lon="121.023803"><ele>954</ele></trkpt>
+<trkpt lat="24.572923" lon="121.023516"><ele>969</ele></trkpt>
+<trkpt lat="24.572924" lon="121.023086"><ele>974</ele></trkpt>
+<trkpt lat="24.572668" lon="121.022745"><ele>999</ele></trkpt>
+<trkpt lat="24.572327" lon="121.022578"><ele>1020</ele></trkpt>
+<trkpt lat="24.571964" lon="121.022706"><ele>1040</ele></trkpt>
+<trkpt lat="24.571522" lon="121.022714"><ele>1064</ele></trkpt>
+<trkpt lat="24.571164" lon="121.022516"><ele>1075</ele></trkpt>
+<trkpt lat="24.571099" lon="121.022075"><ele>1092</ele></trkpt>
+<trkpt lat="24.571393" lon="121.021711"><ele>1091</ele></trkpt>
+<trkpt lat="24.571658" lon="121.021327"><ele>1102</ele></trkpt>
+<trkpt lat="24.571776" lon="121.021194"><ele>1104</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

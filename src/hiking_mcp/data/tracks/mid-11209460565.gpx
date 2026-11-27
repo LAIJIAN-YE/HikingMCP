@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 櫻櫻峰東北峰：櫻櫻峰東北峰登山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11209460565"><text>OpenStreetMap node 11209460565</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.119354" lon="121.246377"><ele>2864</ele><name>櫻櫻峰東北峰</name></wpt>
+<wpt lat="24.118197" lon="121.246509"><name>登山口（仁和路）</name></wpt>
+<trk><name>中級山 櫻櫻峰東北峰：櫻櫻峰東北峰登山路徑</name>
+<trkseg>
+<trkpt lat="24.118197" lon="121.246509"><ele>2800</ele></trkpt>
+<trkpt lat="24.118505" lon="121.246209"><ele>2825</ele></trkpt>
+<trkpt lat="24.118933" lon="121.246070"><ele>2846</ele></trkpt>
+<trkpt lat="24.119357" lon="121.246113"><ele>2862</ele></trkpt>
+<trkpt lat="24.119354" lon="121.246377"><ele>2863</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

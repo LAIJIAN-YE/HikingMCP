@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 二集團山：荖濃溪林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482568501"><text>OpenStreetMap node 2482568501</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.058322" lon="120.726754"><ele>1510</ele><name>二集團山</name></wpt>
+<wpt lat="23.055702" lon="120.728086"><name>登山口（藤枝林道）</name></wpt>
+<trk><name>中級山 二集團山：荖濃溪林道</name>
+<trkseg>
+<trkpt lat="23.055702" lon="120.728086"><ele>1406</ele></trkpt>
+<trkpt lat="23.055924" lon="120.727705"><ele>1407</ele></trkpt>
+<trkpt lat="23.056245" lon="120.727622"><ele>1412</ele></trkpt>
+<trkpt lat="23.056112" lon="120.728054"><ele>1420</ele></trkpt>
+<trkpt lat="23.056280" lon="120.728263"><ele>1433</ele></trkpt>
+<trkpt lat="23.056596" lon="120.727973"><ele>1436</ele></trkpt>
+<trkpt lat="23.056992" lon="120.727754"><ele>1445</ele></trkpt>
+<trkpt lat="23.056947" lon="120.728140"><ele>1454</ele></trkpt>
+<trkpt lat="23.056782" lon="120.728585"><ele>1463</ele></trkpt>
+<trkpt lat="23.057061" lon="120.728552"><ele>1468</ele></trkpt>
+<trkpt lat="23.057437" lon="120.728298"><ele>1479</ele></trkpt>
+<trkpt lat="23.057566" lon="120.728400"><ele>1488</ele></trkpt>
+<trkpt lat="23.057503" lon="120.728882"><ele>1493</ele></trkpt>
+<trkpt lat="23.057721" lon="120.728881"><ele>1502</ele></trkpt>
+<trkpt lat="23.057980" lon="120.728488"><ele>1508</ele></trkpt>
+<trkpt lat="23.058222" lon="120.728127"><ele>1515</ele></trkpt>
+<trkpt lat="23.058279" lon="120.727645"><ele>1515</ele></trkpt>
+<trkpt lat="23.058598" lon="120.727638"><ele>1508</ele></trkpt>
+<trkpt lat="23.058787" lon="120.728068"><ele>1506</ele></trkpt>
+<trkpt lat="23.058961" lon="120.728489"><ele>1505</ele></trkpt>
+<trkpt lat="23.059077" lon="120.728117"><ele>1492</ele></trkpt>
+<trkpt lat="23.058794" lon="120.727755"><ele>1500</ele></trkpt>
+<trkpt lat="23.058620" lon="120.727313"><ele>1500</ele></trkpt>
+<trkpt lat="23.058500" lon="120.726847"><ele>1504</ele></trkpt>
+<trkpt lat="23.058322" lon="120.726754"><ele>1514</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

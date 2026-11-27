@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 巃頭山：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10943562220"><text>OpenStreetMap node 10943562220</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.440726" lon="120.681840"><ele>1246</ele><name>巃頭山</name></wpt>
+<wpt lat="23.446662" lon="120.677353"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 巃頭山：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.446662" lon="120.677353"><ele>1263</ele></trkpt>
+<trkpt lat="23.446873" lon="120.677748"><ele>1246</ele></trkpt>
+<trkpt lat="23.446438" lon="120.677793"><ele>1244</ele></trkpt>
+<trkpt lat="23.446078" lon="120.678078"><ele>1227</ele></trkpt>
+<trkpt lat="23.445863" lon="120.678505"><ele>1223</ele></trkpt>
+<trkpt lat="23.445440" lon="120.678614"><ele>1229</ele></trkpt>
+<trkpt lat="23.444999" lon="120.678695"><ele>1221</ele></trkpt>
+<trkpt lat="23.444581" lon="120.678823"><ele>1215</ele></trkpt>
+<trkpt lat="23.444178" lon="120.679040"><ele>1216</ele></trkpt>
+<trkpt lat="23.443730" lon="120.679057"><ele>1206</ele></trkpt>
+<trkpt lat="23.443290" lon="120.679115"><ele>1201</ele></trkpt>
+<trkpt lat="23.442873" lon="120.679271"><ele>1186</ele></trkpt>
+<trkpt lat="23.442542" lon="120.679551"><ele>1180</ele></trkpt>
+<trkpt lat="23.442378" lon="120.679977"><ele>1164</ele></trkpt>
+<trkpt lat="23.442126" lon="120.680253"><ele>1160</ele></trkpt>
+<trkpt lat="23.441832" lon="120.680535"><ele>1172</ele></trkpt>
+<trkpt lat="23.441463" lon="120.680765"><ele>1174</ele></trkpt>
+<trkpt lat="23.441156" lon="120.681095"><ele>1186</ele></trkpt>
+<trkpt lat="23.440975" lon="120.681527"><ele>1189</ele></trkpt>
+<trkpt lat="23.440696" lon="120.681867"><ele>1239</ele></trkpt>
+<trkpt lat="23.440726" lon="120.681840"><ele>1239</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西關刀山北峰：由石坑路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482563541"><text>OpenStreetMap node 2482563541</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.016910" lon="121.005668"><ele>1456</ele><name>西關刀山北峰</name></wpt>
+<wpt lat="24.019475" lon="121.012583"><name>登山口（石坑路）</name></wpt>
+<trk><name>中級山 西關刀山北峰：由石坑路</name>
+<trkseg>
+<trkpt lat="24.019475" lon="121.012583"><ele>1420</ele></trkpt>
+<trkpt lat="24.019318" lon="121.012122"><ele>1426</ele></trkpt>
+<trkpt lat="24.019225" lon="121.011641"><ele>1428</ele></trkpt>
+<trkpt lat="24.019236" lon="121.011153"><ele>1431</ele></trkpt>
+<trkpt lat="24.019202" lon="121.010666"><ele>1437</ele></trkpt>
+<trkpt lat="24.019198" lon="121.010182"><ele>1441</ele></trkpt>
+<trkpt lat="24.019214" lon="121.009693"><ele>1445</ele></trkpt>
+<trkpt lat="24.019064" lon="121.009237"><ele>1455</ele></trkpt>
+<trkpt lat="24.018755" lon="121.008879"><ele>1461</ele></trkpt>
+<trkpt lat="24.018385" lon="121.008612"><ele>1455</ele></trkpt>
+<trkpt lat="24.018029" lon="121.008316"><ele>1446</ele></trkpt>
+<trkpt lat="24.017942" lon="121.007838"><ele>1448</ele></trkpt>
+<trkpt lat="24.017931" lon="121.007353"><ele>1441</ele></trkpt>
+<trkpt lat="24.018173" lon="121.006949"><ele>1436</ele></trkpt>
+<trkpt lat="24.017914" lon="121.007060"><ele>1435</ele></trkpt>
+<trkpt lat="24.017516" lon="121.007034"><ele>1427</ele></trkpt>
+<trkpt lat="24.017837" lon="121.006711"><ele>1425</ele></trkpt>
+<trkpt lat="24.017730" lon="121.006344"><ele>1413</ele></trkpt>
+<trkpt lat="24.017437" lon="121.006028"><ele>1425</ele></trkpt>
+<trkpt lat="24.017121" lon="121.005696"><ele>1450</ele></trkpt>
+<trkpt lat="24.016910" lon="121.005668"><ele>1451</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

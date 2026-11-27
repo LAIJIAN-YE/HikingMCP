@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 頭剪山：由藤枝林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482556747"><text>OpenStreetMap node 2482556747</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.051337" lon="120.717412"><ele>1527</ele><name>頭剪山</name></wpt>
+<wpt lat="23.048330" lon="120.721176"><name>登山口（藤枝林道）</name></wpt>
+<trk><name>中級山 頭剪山：由藤枝林道</name>
+<trkseg>
+<trkpt lat="23.048330" lon="120.721176"><ele>1278</ele></trkpt>
+<trkpt lat="23.048225" lon="120.720720"><ele>1280</ele></trkpt>
+<trkpt lat="23.047812" lon="120.720557"><ele>1282</ele></trkpt>
+<trkpt lat="23.047374" lon="120.720560"><ele>1288</ele></trkpt>
+<trkpt lat="23.047011" lon="120.720427"><ele>1302</ele></trkpt>
+<trkpt lat="23.046896" lon="120.719971"><ele>1317</ele></trkpt>
+<trkpt lat="23.047236" lon="120.720155"><ele>1316</ele></trkpt>
+<trkpt lat="23.047192" lon="120.719960"><ele>1326</ele></trkpt>
+<trkpt lat="23.047345" lon="120.719521"><ele>1334</ele></trkpt>
+<trkpt lat="23.047563" lon="120.719095"><ele>1345</ele></trkpt>
+<trkpt lat="23.047776" lon="120.718665"><ele>1344</ele></trkpt>
+<trkpt lat="23.048017" lon="120.718465"><ele>1357</ele></trkpt>
+<trkpt lat="23.048029" lon="120.718941"><ele>1368</ele></trkpt>
+<trkpt lat="23.048067" lon="120.719214"><ele>1367</ele></trkpt>
+<trkpt lat="23.048503" lon="120.719203"><ele>1378</ele></trkpt>
+<trkpt lat="23.048931" lon="120.719352"><ele>1385</ele></trkpt>
+<trkpt lat="23.049127" lon="120.719287"><ele>1393</ele></trkpt>
+<trkpt lat="23.048802" lon="120.718949"><ele>1402</ele></trkpt>
+<trkpt lat="23.048923" lon="120.718679"><ele>1409</ele></trkpt>
+<trkpt lat="23.049286" lon="120.718920"><ele>1414</ele></trkpt>
+<trkpt lat="23.049383" lon="120.718586"><ele>1428</ele></trkpt>
+<trkpt lat="23.049608" lon="120.718178"><ele>1437</ele></trkpt>
+<trkpt lat="23.049688" lon="120.717734"><ele>1442</ele></trkpt>
+<trkpt lat="23.049813" lon="120.718177"><ele>1443</ele></trkpt>
+<trkpt lat="23.049944" lon="120.718625"><ele>1448</ele></trkpt>
+<trkpt lat="23.050340" lon="120.718851"><ele>1451</ele></trkpt>
+<trkpt lat="23.050318" lon="120.718717"><ele>1459</ele></trkpt>
+<trkpt lat="23.050273" lon="120.718518"><ele>1464</ele></trkpt>
+<trkpt lat="23.050489" lon="120.718484"><ele>1473</ele></trkpt>
+<trkpt lat="23.050368" lon="120.718018"><ele>1475</ele></trkpt>
+<trkpt lat="23.050516" lon="120.717683"><ele>1493</ele></trkpt>
+<trkpt lat="23.050947" lon="120.717541"><ele>1519</ele></trkpt>
+<trkpt lat="23.051337" lon="120.717412"><ele>1512</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

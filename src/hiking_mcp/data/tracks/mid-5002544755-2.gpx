@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 志騰山：溪頭山新路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5002544755"><text>OpenStreetMap node 5002544755</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.678532" lon="120.777858"><ele>1308</ele><name>志騰山</name></wpt>
+<wpt lat="23.678293" lon="120.787068"><name>登山口（樟子林林道）</name></wpt>
+<trk><name>中級山 志騰山：溪頭山新路徑</name>
+<trkseg>
+<trkpt lat="23.678293" lon="120.787068"><ele>1062</ele></trkpt>
+<trkpt lat="23.678741" lon="120.787028"><ele>1072</ele></trkpt>
+<trkpt lat="23.678985" lon="120.787394"><ele>1073</ele></trkpt>
+<trkpt lat="23.679352" lon="120.787613"><ele>1084</ele></trkpt>
+<trkpt lat="23.679625" lon="120.787261"><ele>1099</ele></trkpt>
+<trkpt lat="23.679649" lon="120.786829"><ele>1118</ele></trkpt>
+<trkpt lat="23.679939" lon="120.786520"><ele>1135</ele></trkpt>
+<trkpt lat="23.680257" lon="120.786306"><ele>1146</ele></trkpt>
+<trkpt lat="23.680535" lon="120.786105"><ele>1163</ele></trkpt>
+<trkpt lat="23.680529" lon="120.785734"><ele>1180</ele></trkpt>
+<trkpt lat="23.680290" lon="120.785438"><ele>1186</ele></trkpt>
+<trkpt lat="23.679850" lon="120.785422"><ele>1188</ele></trkpt>
+<trkpt lat="23.679405" lon="120.785363"><ele>1203</ele></trkpt>
+<trkpt lat="23.679013" lon="120.785138"><ele>1221</ele></trkpt>
+<trkpt lat="23.678811" lon="120.784704"><ele>1219</ele></trkpt>
+<trkpt lat="23.678592" lon="120.784286"><ele>1232</ele></trkpt>
+<trkpt lat="23.678310" lon="120.783905"><ele>1235</ele></trkpt>
+<trkpt lat="23.677985" lon="120.783566"><ele>1236</ele></trkpt>
+<trkpt lat="23.677863" lon="120.783094"><ele>1233</ele></trkpt>
+<trkpt lat="23.677793" lon="120.782619"><ele>1238</ele></trkpt>
+<trkpt lat="23.678079" lon="120.782244"><ele>1236</ele></trkpt>
+<trkpt lat="23.678170" lon="120.781788"><ele>1237</ele></trkpt>
+<trkpt lat="23.678101" lon="120.781305"><ele>1243</ele></trkpt>
+<trkpt lat="23.678062" lon="120.780831"><ele>1246</ele></trkpt>
+<trkpt lat="23.678137" lon="120.780407"><ele>1249</ele></trkpt>
+<trkpt lat="23.678371" lon="120.780016"><ele>1249</ele></trkpt>
+<trkpt lat="23.678647" lon="120.779635"><ele>1245</ele></trkpt>
+<trkpt lat="23.679057" lon="120.779442"><ele>1239</ele></trkpt>
+<trkpt lat="23.679438" lon="120.779219"><ele>1244</ele></trkpt>
+<trkpt lat="23.679861" lon="120.779181"><ele>1243</ele></trkpt>
+<trkpt lat="23.680121" lon="120.779085"><ele>1244</ele></trkpt>
+<trkpt lat="23.680082" lon="120.778620"><ele>1266</ele></trkpt>
+<trkpt lat="23.679797" lon="120.778328"><ele>1286</ele></trkpt>
+<trkpt lat="23.679349" lon="120.778339"><ele>1297</ele></trkpt>
+<trkpt lat="23.678937" lon="120.778173"><ele>1295</ele></trkpt>
+<trkpt lat="23.678579" lon="120.777880"><ele>1300</ele></trkpt>
+<trkpt lat="23.678532" lon="120.777858"><ele>1300</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

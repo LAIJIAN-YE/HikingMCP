@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鱈葉根山：鱈葉根山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3785687782"><text>OpenStreetMap node 3785687782</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.656941" lon="120.692105"><ele>1553</ele><name>鱈葉根山</name></wpt>
+<wpt lat="22.663217" lon="120.684764"><name>登山口（瑪家產業林道）</name></wpt>
+<trk><name>中級山 鱈葉根山：鱈葉根山登山路線</name>
+<trkseg>
+<trkpt lat="22.663217" lon="120.684764"><ele>1163</ele></trkpt>
+<trkpt lat="22.663380" lon="120.685219"><ele>1159</ele></trkpt>
+<trkpt lat="22.663474" lon="120.685691"><ele>1155</ele></trkpt>
+<trkpt lat="22.663407" lon="120.686170"><ele>1161</ele></trkpt>
+<trkpt lat="22.663320" lon="120.686647"><ele>1164</ele></trkpt>
+<trkpt lat="22.663033" lon="120.686985"><ele>1163</ele></trkpt>
+<trkpt lat="22.662682" lon="120.687284"><ele>1163</ele></trkpt>
+<trkpt lat="22.662420" lon="120.687676"><ele>1171</ele></trkpt>
+<trkpt lat="22.662230" lon="120.688107"><ele>1174</ele></trkpt>
+<trkpt lat="22.662071" lon="120.688497"><ele>1170</ele></trkpt>
+<trkpt lat="22.661856" lon="120.688711"><ele>1185</ele></trkpt>
+<trkpt lat="22.661409" lon="120.688702"><ele>1210</ele></trkpt>
+<trkpt lat="22.660969" lon="120.688607"><ele>1236</ele></trkpt>
+<trkpt lat="22.660559" lon="120.688701"><ele>1247</ele></trkpt>
+<trkpt lat="22.660277" lon="120.689073"><ele>1251</ele></trkpt>
+<trkpt lat="22.659884" lon="120.689232"><ele>1266</ele></trkpt>
+<trkpt lat="22.659621" lon="120.688906"><ele>1289</ele></trkpt>
+<trkpt lat="22.659443" lon="120.688465"><ele>1316</ele></trkpt>
+<trkpt lat="22.659344" lon="120.687996"><ele>1348</ele></trkpt>
+<trkpt lat="22.659205" lon="120.687536"><ele>1384</ele></trkpt>
+<trkpt lat="22.658826" lon="120.687610"><ele>1387</ele></trkpt>
+<trkpt lat="22.658456" lon="120.687883"><ele>1379</ele></trkpt>
+<trkpt lat="22.658096" lon="120.688165"><ele>1383</ele></trkpt>
+<trkpt lat="22.658106" lon="120.688617"><ele>1376</ele></trkpt>
+<trkpt lat="22.657976" lon="120.689056"><ele>1387</ele></trkpt>
+<trkpt lat="22.657743" lon="120.689473"><ele>1382</ele></trkpt>
+<trkpt lat="22.657478" lon="120.689866"><ele>1386</ele></trkpt>
+<trkpt lat="22.657320" lon="120.690314"><ele>1411</ele></trkpt>
+<trkpt lat="22.657248" lon="120.690692"><ele>1446</ele></trkpt>
+<trkpt lat="22.657046" lon="120.691082"><ele>1488</ele></trkpt>
+<trkpt lat="22.657094" lon="120.691548"><ele>1527</ele></trkpt>
+<trkpt lat="22.656991" lon="120.692009"><ele>1542</ele></trkpt>
+<trkpt lat="22.656941" lon="120.692105"><ele>1547</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

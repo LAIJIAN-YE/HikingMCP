@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 竹墓山：由台16線臨29便道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4116471626"><text>OpenStreetMap node 4116471626</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.804971" lon="120.958797"><ele>1295</ele><name>竹墓山</name></wpt>
+<wpt lat="23.792953" lon="120.952392"><name>登山口（台16線臨29便道）</name></wpt>
+<trk><name>中級山 竹墓山：由台16線臨29便道</name>
+<trkseg>
+<trkpt lat="23.792953" lon="120.952392"><ele>445</ele></trkpt>
+<trkpt lat="23.792770" lon="120.952826"><ele>453</ele></trkpt>
+<trkpt lat="23.793160" lon="120.952704"><ele>460</ele></trkpt>
+<trkpt lat="23.793154" lon="120.953119"><ele>482</ele></trkpt>
+<trkpt lat="23.793193" lon="120.953451"><ele>510</ele></trkpt>
+<trkpt lat="23.793277" lon="120.953727"><ele>534</ele></trkpt>
+<trkpt lat="23.793211" lon="120.954077"><ele>544</ele></trkpt>
+<trkpt lat="23.793180" lon="120.954413"><ele>562</ele></trkpt>
+<trkpt lat="23.793523" lon="120.954533"><ele>592</ele></trkpt>
+<trkpt lat="23.793919" lon="120.954586"><ele>612</ele></trkpt>
+<trkpt lat="23.794353" lon="120.954711"><ele>638</ele></trkpt>
+<trkpt lat="23.794750" lon="120.954927"><ele>676</ele></trkpt>
+<trkpt lat="23.795152" lon="120.955140"><ele>701</ele></trkpt>
+<trkpt lat="23.795574" lon="120.955284"><ele>726</ele></trkpt>
+<trkpt lat="23.795978" lon="120.955431"><ele>746</ele></trkpt>
+<trkpt lat="23.796421" lon="120.955351"><ele>763</ele></trkpt>
+<trkpt lat="23.796853" lon="120.955216"><ele>793</ele></trkpt>
+<trkpt lat="23.797294" lon="120.955136"><ele>836</ele></trkpt>
+<trkpt lat="23.797726" lon="120.955009"><ele>861</ele></trkpt>
+<trkpt lat="23.798113" lon="120.955146"><ele>884</ele></trkpt>
+<trkpt lat="23.798475" lon="120.955437"><ele>895</ele></trkpt>
+<trkpt lat="23.798805" lon="120.955754"><ele>932</ele></trkpt>
+<trkpt lat="23.799140" lon="120.955948"><ele>956</ele></trkpt>
+<trkpt lat="23.799555" lon="120.956132"><ele>987</ele></trkpt>
+<trkpt lat="23.799968" lon="120.956278"><ele>1018</ele></trkpt>
+<trkpt lat="23.800417" lon="120.956287"><ele>1027</ele></trkpt>
+<trkpt lat="23.800803" lon="120.956521"><ele>1062</ele></trkpt>
+<trkpt lat="23.801211" lon="120.956721"><ele>1085</ele></trkpt>
+<trkpt lat="23.801603" lon="120.956959"><ele>1096</ele></trkpt>
+<trkpt lat="23.801992" lon="120.957188"><ele>1116</ele></trkpt>
+<trkpt lat="23.802381" lon="120.957427"><ele>1135</ele></trkpt>
+<trkpt lat="23.802758" lon="120.957692"><ele>1150</ele></trkpt>
+<trkpt lat="23.803167" lon="120.957894"><ele>1172</ele></trkpt>
+<trkpt lat="23.803577" lon="120.958094"><ele>1188</ele></trkpt>
+<trkpt lat="23.804021" lon="120.958149"><ele>1209</ele></trkpt>
+<trkpt lat="23.804412" lon="120.958359"><ele>1235</ele></trkpt>
+<trkpt lat="23.804764" lon="120.958665"><ele>1282</ele></trkpt>
+<trkpt lat="23.804971" lon="120.958797"><ele>1288</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

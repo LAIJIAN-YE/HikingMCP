@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 卓武山：艱難路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5582288236"><text>OpenStreetMap node 5582288236</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.307261" lon="120.709492"><ele>1596</ele><name>卓武山</name></wpt>
+<wpt lat="23.309529" lon="120.698765"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 卓武山：艱難路線</name>
+<trkseg>
+<trkpt lat="23.309529" lon="120.698765"><ele>1213</ele></trkpt>
+<trkpt lat="23.309574" lon="120.699253"><ele>1218</ele></trkpt>
+<trkpt lat="23.309716" lon="120.699716"><ele>1221</ele></trkpt>
+<trkpt lat="23.309865" lon="120.699891"><ele>1232</ele></trkpt>
+<trkpt lat="23.310203" lon="120.699579"><ele>1240</ele></trkpt>
+<trkpt lat="23.310367" lon="120.699242"><ele>1244</ele></trkpt>
+<trkpt lat="23.310699" lon="120.699362"><ele>1244</ele></trkpt>
+<trkpt lat="23.310562" lon="120.699806"><ele>1255</ele></trkpt>
+<trkpt lat="23.310358" lon="120.700238"><ele>1271</ele></trkpt>
+<trkpt lat="23.310701" lon="120.700266"><ele>1279</ele></trkpt>
+<trkpt lat="23.311008" lon="120.700508"><ele>1289</ele></trkpt>
+<trkpt lat="23.311120" lon="120.700937"><ele>1300</ele></trkpt>
+<trkpt lat="23.310952" lon="120.701374"><ele>1312</ele></trkpt>
+<trkpt lat="23.310794" lon="120.701830"><ele>1325</ele></trkpt>
+<trkpt lat="23.310705" lon="120.702298"><ele>1335</ele></trkpt>
+<trkpt lat="23.310543" lon="120.702751"><ele>1346</ele></trkpt>
+<trkpt lat="23.310379" lon="120.703199"><ele>1358</ele></trkpt>
+<trkpt lat="23.310144" lon="120.703617"><ele>1379</ele></trkpt>
+<trkpt lat="23.310178" lon="120.704032"><ele>1389</ele></trkpt>
+<trkpt lat="23.310244" lon="120.704494"><ele>1401</ele></trkpt>
+<trkpt lat="23.309980" lon="120.704890"><ele>1405</ele></trkpt>
+<trkpt lat="23.309716" lon="120.705284"><ele>1409</ele></trkpt>
+<trkpt lat="23.309470" lon="120.705694"><ele>1424</ele></trkpt>
+<trkpt lat="23.309231" lon="120.706109"><ele>1418</ele></trkpt>
+<trkpt lat="23.309010" lon="120.706535"><ele>1421</ele></trkpt>
+<trkpt lat="23.308839" lon="120.706986"><ele>1424</ele></trkpt>
+<trkpt lat="23.308541" lon="120.707344"><ele>1442</ele></trkpt>
+<trkpt lat="23.308208" lon="120.707663"><ele>1467</ele></trkpt>
+<trkpt lat="23.308030" lon="120.708081"><ele>1493</ele></trkpt>
+<trkpt lat="23.307985" lon="120.708544"><ele>1537</ele></trkpt>
+<trkpt lat="23.307966" lon="120.709015"><ele>1576</ele></trkpt>
+<trkpt lat="23.307633" lon="120.709273"><ele>1583</ele></trkpt>
+<trkpt lat="23.307261" lon="120.709492"><ele>1583</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

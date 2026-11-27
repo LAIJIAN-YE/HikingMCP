@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 二尖山：華山4-2號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2939071346"><text>OpenStreetMap node 2939071346</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.584003" lon="120.618936"><ele>1275</ele><name>二尖山</name></wpt>
+<wpt lat="23.583150" lon="120.608447"><name>登山口（山豬湖步道）</name></wpt>
+<trk><name>中級山 二尖山：華山4-2號步道</name>
+<trkseg>
+<trkpt lat="23.583150" lon="120.608447"><ele>801</ele></trkpt>
+<trkpt lat="23.583036" lon="120.608918"><ele>816</ele></trkpt>
+<trkpt lat="23.582849" lon="120.609361"><ele>824</ele></trkpt>
+<trkpt lat="23.582753" lon="120.609807"><ele>840</ele></trkpt>
+<trkpt lat="23.582737" lon="120.610287"><ele>872</ele></trkpt>
+<trkpt lat="23.582852" lon="120.610757"><ele>890</ele></trkpt>
+<trkpt lat="23.583132" lon="120.611128"><ele>897</ele></trkpt>
+<trkpt lat="23.583473" lon="120.611422"><ele>906</ele></trkpt>
+<trkpt lat="23.583690" lon="120.611834"><ele>920</ele></trkpt>
+<trkpt lat="23.583804" lon="120.612286"><ele>950</ele></trkpt>
+<trkpt lat="23.584188" lon="120.612518"><ele>968</ele></trkpt>
+<trkpt lat="23.584509" lon="120.612832"><ele>976</ele></trkpt>
+<trkpt lat="23.584583" lon="120.613267"><ele>999</ele></trkpt>
+<trkpt lat="23.584441" lon="120.613723"><ele>1025</ele></trkpt>
+<trkpt lat="23.584249" lon="120.614145"><ele>1026</ele></trkpt>
+<trkpt lat="23.584150" lon="120.614585"><ele>1034</ele></trkpt>
+<trkpt lat="23.584532" lon="120.614358"><ele>1058</ele></trkpt>
+<trkpt lat="23.584909" lon="120.614263"><ele>1090</ele></trkpt>
+<trkpt lat="23.585186" lon="120.614595"><ele>1101</ele></trkpt>
+<trkpt lat="23.585569" lon="120.614838"><ele>1121</ele></trkpt>
+<trkpt lat="23.585742" lon="120.615153"><ele>1126</ele></trkpt>
+<trkpt lat="23.585421" lon="120.615472"><ele>1150</ele></trkpt>
+<trkpt lat="23.585127" lon="120.615827"><ele>1158</ele></trkpt>
+<trkpt lat="23.584918" lon="120.616238"><ele>1174</ele></trkpt>
+<trkpt lat="23.584769" lon="120.616692"><ele>1189</ele></trkpt>
+<trkpt lat="23.584622" lon="120.617134"><ele>1212</ele></trkpt>
+<trkpt lat="23.584597" lon="120.617597"><ele>1225</ele></trkpt>
+<trkpt lat="23.584533" lon="120.618082"><ele>1242</ele></trkpt>
+<trkpt lat="23.584450" lon="120.618564"><ele>1256</ele></trkpt>
+<trkpt lat="23.584050" lon="120.618521"><ele>1268</ele></trkpt>
+<trkpt lat="23.584118" lon="120.618857"><ele>1273</ele></trkpt>
+<trkpt lat="23.584003" lon="120.618936"><ele>1275</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

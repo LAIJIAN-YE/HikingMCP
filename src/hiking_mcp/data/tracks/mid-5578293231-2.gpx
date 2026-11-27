@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 凱達格蘭山：由竹子湖路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5578293231"><text>OpenStreetMap node 5578293231</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.168482" lon="121.553051"><ele>1049</ele><name>凱達格蘭山</name></wpt>
+<wpt lat="25.170382" lon="121.540624"><name>登山口（竹子湖路）</name></wpt>
+<trk><name>中級山 凱達格蘭山：由竹子湖路</name>
+<trkseg>
+<trkpt lat="25.170382" lon="121.540624"><ele>679</ele></trkpt>
+<trkpt lat="25.170043" lon="121.540859"><ele>687</ele></trkpt>
+<trkpt lat="25.169724" lon="121.541208"><ele>695</ele></trkpt>
+<trkpt lat="25.169400" lon="121.541546"><ele>699</ele></trkpt>
+<trkpt lat="25.169080" lon="121.541873"><ele>708</ele></trkpt>
+<trkpt lat="25.168817" lon="121.542276"><ele>718</ele></trkpt>
+<trkpt lat="25.168463" lon="121.542529"><ele>724</ele></trkpt>
+<trkpt lat="25.168172" lon="121.542667"><ele>730</ele></trkpt>
+<trkpt lat="25.168235" lon="121.543050"><ele>739</ele></trkpt>
+<trkpt lat="25.167896" lon="121.543202"><ele>744</ele></trkpt>
+<trkpt lat="25.167693" lon="121.543623"><ele>758</ele></trkpt>
+<trkpt lat="25.167566" lon="121.544097"><ele>769</ele></trkpt>
+<trkpt lat="25.167303" lon="121.544499"><ele>774</ele></trkpt>
+<trkpt lat="25.167028" lon="121.544889"><ele>784</ele></trkpt>
+<trkpt lat="25.166845" lon="121.545337"><ele>784</ele></trkpt>
+<trkpt lat="25.166577" lon="121.545730"><ele>785</ele></trkpt>
+<trkpt lat="25.166492" lon="121.546214"><ele>792</ele></trkpt>
+<trkpt lat="25.166384" lon="121.546695"><ele>791</ele></trkpt>
+<trkpt lat="25.166299" lon="121.547166"><ele>792</ele></trkpt>
+<trkpt lat="25.166549" lon="121.547511"><ele>803</ele></trkpt>
+<trkpt lat="25.166889" lon="121.547661"><ele>823</ele></trkpt>
+<trkpt lat="25.167170" lon="121.547931"><ele>847</ele></trkpt>
+<trkpt lat="25.167433" lon="121.548267"><ele>865</ele></trkpt>
+<trkpt lat="25.167457" lon="121.548657"><ele>885</ele></trkpt>
+<trkpt lat="25.167324" lon="121.549104"><ele>900</ele></trkpt>
+<trkpt lat="25.167249" lon="121.549590"><ele>910</ele></trkpt>
+<trkpt lat="25.167082" lon="121.550048"><ele>923</ele></trkpt>
+<trkpt lat="25.166979" lon="121.550530"><ele>938</ele></trkpt>
+<trkpt lat="25.166891" lon="121.551002"><ele>946</ele></trkpt>
+<trkpt lat="25.166912" lon="121.551494"><ele>960</ele></trkpt>
+<trkpt lat="25.167003" lon="121.551941"><ele>973</ele></trkpt>
+<trkpt lat="25.167020" lon="121.552410"><ele>978</ele></trkpt>
+<trkpt lat="25.167240" lon="121.552553"><ele>989</ele></trkpt>
+<trkpt lat="25.167609" lon="121.552601"><ele>1018</ele></trkpt>
+<trkpt lat="25.167976" lon="121.552672"><ele>1037</ele></trkpt>
+<trkpt lat="25.168318" lon="121.552879"><ele>1040</ele></trkpt>
+<trkpt lat="25.168482" lon="121.553051"><ele>1040</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

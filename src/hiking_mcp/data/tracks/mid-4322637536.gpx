@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 細道邦山：細道邦山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4322637536"><text>OpenStreetMap node 4322637536</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.388486" lon="120.908941"><ele>1076</ele><name>細道邦山</name></wpt>
+<wpt lat="24.379627" lon="120.911884"><name>登山口（珠湖農路）</name></wpt>
+<trk><name>中級山 細道邦山：細道邦山步道</name>
+<trkseg>
+<trkpt lat="24.379627" lon="120.911884"><ele>916</ele></trkpt>
+<trkpt lat="24.379704" lon="120.911410"><ele>919</ele></trkpt>
+<trkpt lat="24.379820" lon="120.910982"><ele>922</ele></trkpt>
+<trkpt lat="24.379566" lon="120.910607"><ele>932</ele></trkpt>
+<trkpt lat="24.379630" lon="120.910122"><ele>938</ele></trkpt>
+<trkpt lat="24.379259" lon="120.910264"><ele>955</ele></trkpt>
+<trkpt lat="24.378859" lon="120.910480"><ele>967</ele></trkpt>
+<trkpt lat="24.378585" lon="120.910233"><ele>992</ele></trkpt>
+<trkpt lat="24.378802" lon="120.909809"><ele>1001</ele></trkpt>
+<trkpt lat="24.379058" lon="120.909460"><ele>1009</ele></trkpt>
+<trkpt lat="24.379465" lon="120.909259"><ele>1009</ele></trkpt>
+<trkpt lat="24.379645" lon="120.908846"><ele>1016</ele></trkpt>
+<trkpt lat="24.379835" lon="120.908593"><ele>1014</ele></trkpt>
+<trkpt lat="24.380274" lon="120.908520"><ele>1013</ele></trkpt>
+<trkpt lat="24.380693" lon="120.908347"><ele>1009</ele></trkpt>
+<trkpt lat="24.381125" lon="120.908210"><ele>1017</ele></trkpt>
+<trkpt lat="24.381463" lon="120.907900"><ele>1029</ele></trkpt>
+<trkpt lat="24.381780" lon="120.907556"><ele>1040</ele></trkpt>
+<trkpt lat="24.382077" lon="120.907712"><ele>1055</ele></trkpt>
+<trkpt lat="24.382505" lon="120.907579"><ele>1056</ele></trkpt>
+<trkpt lat="24.382953" lon="120.907609"><ele>1043</ele></trkpt>
+<trkpt lat="24.383261" lon="120.907942"><ele>1034</ele></trkpt>
+<trkpt lat="24.383678" lon="120.908086"><ele>1030</ele></trkpt>
+<trkpt lat="24.384081" lon="120.908231"><ele>1028</ele></trkpt>
+<trkpt lat="24.384486" lon="120.908403"><ele>1015</ele></trkpt>
+<trkpt lat="24.384883" lon="120.908188"><ele>1029</ele></trkpt>
+<trkpt lat="24.385299" lon="120.908095"><ele>1005</ele></trkpt>
+<trkpt lat="24.385608" lon="120.907779"><ele>1002</ele></trkpt>
+<trkpt lat="24.385910" lon="120.907484"><ele>1017</ele></trkpt>
+<trkpt lat="24.386334" lon="120.907636"><ele>1023</ele></trkpt>
+<trkpt lat="24.386627" lon="120.907930"><ele>1026</ele></trkpt>
+<trkpt lat="24.386933" lon="120.907917"><ele>1028</ele></trkpt>
+<trkpt lat="24.387236" lon="120.907973"><ele>1033</ele></trkpt>
+<trkpt lat="24.387345" lon="120.907506"><ele>1022</ele></trkpt>
+<trkpt lat="24.387782" lon="120.907458"><ele>1002</ele></trkpt>
+<trkpt lat="24.388214" lon="120.907550"><ele>1006</ele></trkpt>
+<trkpt lat="24.388517" lon="120.907912"><ele>1022</ele></trkpt>
+<trkpt lat="24.388705" lon="120.908342"><ele>1048</ele></trkpt>
+<trkpt lat="24.388538" lon="120.908800"><ele>1065</ele></trkpt>
+<trkpt lat="24.388486" lon="120.908941"><ele>1060</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

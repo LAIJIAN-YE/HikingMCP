@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 大巃頂：大巃頂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4002706162"><text>OpenStreetMap node 4002706162</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.553285" lon="120.606373"><ele>1169</ele><name>大巃頂</name></wpt>
+<wpt lat="23.555284" lon="120.602404"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 大巃頂：大巃頂步道</name>
+<trkseg>
+<trkpt lat="23.555284" lon="120.602404"><ele>1018</ele></trkpt>
+<trkpt lat="23.555551" lon="120.602728"><ele>1033</ele></trkpt>
+<trkpt lat="23.555835" lon="120.603043"><ele>1050</ele></trkpt>
+<trkpt lat="23.556049" lon="120.603431"><ele>1063</ele></trkpt>
+<trkpt lat="23.556109" lon="120.603915"><ele>1074</ele></trkpt>
+<trkpt lat="23.555986" lon="120.604340"><ele>1080</ele></trkpt>
+<trkpt lat="23.555671" lon="120.604670"><ele>1084</ele></trkpt>
+<trkpt lat="23.555300" lon="120.604929"><ele>1103</ele></trkpt>
+<trkpt lat="23.554979" lon="120.605270"><ele>1119</ele></trkpt>
+<trkpt lat="23.554637" lon="120.605570"><ele>1123</ele></trkpt>
+<trkpt lat="23.554192" lon="120.605538"><ele>1116</ele></trkpt>
+<trkpt lat="23.553835" lon="120.605787"><ele>1135</ele></trkpt>
+<trkpt lat="23.553515" lon="120.606113"><ele>1153</ele></trkpt>
+<trkpt lat="23.553285" lon="120.606373"><ele>1165</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

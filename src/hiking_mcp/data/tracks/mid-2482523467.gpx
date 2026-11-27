@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 頭櫃山：頭櫃山好路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482523467"><text>OpenStreetMap node 2482523467</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.129376" lon="120.858835"><ele>1128</ele><name>頭櫃山</name></wpt>
+<wpt lat="24.131169" lon="120.859823"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 頭櫃山：頭櫃山好路徑</name>
+<trkseg>
+<trkpt lat="24.131169" lon="120.859823"><ele>1094</ele></trkpt>
+<trkpt lat="24.130815" lon="120.859578"><ele>1096</ele></trkpt>
+<trkpt lat="24.130462" lon="120.859313"><ele>1101</ele></trkpt>
+<trkpt lat="24.130026" lon="120.859238"><ele>1102</ele></trkpt>
+<trkpt lat="24.129690" lon="120.859166"><ele>1112</ele></trkpt>
+<trkpt lat="24.129349" lon="120.858884"><ele>1121</ele></trkpt>
+<trkpt lat="24.129376" lon="120.858835"><ele>1120</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

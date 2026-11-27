@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 立鷹山：由仁和路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2302733232"><text>OpenStreetMap node 2302733232</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.080875" lon="121.171407"><ele>2220</ele><name>立鷹山</name></wpt>
+<wpt lat="24.089751" lon="121.173496"><name>登山口（仁和路）</name></wpt>
+<trk><name>中級山 立鷹山：由仁和路</name>
+<trkseg>
+<trkpt lat="24.089751" lon="121.173496"><ele>2114</ele></trkpt>
+<trkpt lat="24.089724" lon="121.173946"><ele>2113</ele></trkpt>
+<trkpt lat="24.089580" lon="121.173732"><ele>2117</ele></trkpt>
+<trkpt lat="24.089197" lon="121.173649"><ele>2130</ele></trkpt>
+<trkpt lat="24.088756" lon="121.173557"><ele>2135</ele></trkpt>
+<trkpt lat="24.088481" lon="121.173265"><ele>2140</ele></trkpt>
+<trkpt lat="24.088136" lon="121.173036"><ele>2142</ele></trkpt>
+<trkpt lat="24.087721" lon="121.172846"><ele>2148</ele></trkpt>
+<trkpt lat="24.087320" lon="121.172623"><ele>2153</ele></trkpt>
+<trkpt lat="24.086919" lon="121.172400"><ele>2153</ele></trkpt>
+<trkpt lat="24.086489" lon="121.172277"><ele>2150</ele></trkpt>
+<trkpt lat="24.086039" lon="121.172274"><ele>2152</ele></trkpt>
+<trkpt lat="24.085591" lon="121.172299"><ele>2153</ele></trkpt>
+<trkpt lat="24.085144" lon="121.172355"><ele>2155</ele></trkpt>
+<trkpt lat="24.084703" lon="121.172306"><ele>2159</ele></trkpt>
+<trkpt lat="24.084269" lon="121.172178"><ele>2168</ele></trkpt>
+<trkpt lat="24.083891" lon="121.171916"><ele>2180</ele></trkpt>
+<trkpt lat="24.083527" lon="121.171820"><ele>2186</ele></trkpt>
+<trkpt lat="24.083411" lon="121.172295"><ele>2185</ele></trkpt>
+<trkpt lat="24.083178" lon="121.172708"><ele>2189</ele></trkpt>
+<trkpt lat="24.082846" lon="121.173038"><ele>2197</ele></trkpt>
+<trkpt lat="24.082605" lon="121.173440"><ele>2199</ele></trkpt>
+<trkpt lat="24.082209" lon="121.173401"><ele>2200</ele></trkpt>
+<trkpt lat="24.081958" lon="121.173000"><ele>2205</ele></trkpt>
+<trkpt lat="24.081556" lon="121.172812"><ele>2209</ele></trkpt>
+<trkpt lat="24.081361" lon="121.172394"><ele>2215</ele></trkpt>
+<trkpt lat="24.081258" lon="121.171932"><ele>2218</ele></trkpt>
+<trkpt lat="24.080943" lon="121.171586"><ele>2219</ele></trkpt>
+<trkpt lat="24.080875" lon="121.171407"><ele>2218</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

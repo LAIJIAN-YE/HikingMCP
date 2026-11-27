@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 笛吹山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/7623947946"><text>OpenStreetMap node 7623947946</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.227236" lon="120.926701"><ele>1714</ele><name>笛吹山</name></wpt>
+<wpt lat="24.215990" lon="120.925535"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 笛吹山：路線 1</name>
+<trkseg>
+<trkpt lat="24.215990" lon="120.925535"><ele>1391</ele></trkpt>
+<trkpt lat="24.216307" lon="120.925222"><ele>1429</ele></trkpt>
+<trkpt lat="24.216685" lon="120.925339"><ele>1437</ele></trkpt>
+<trkpt lat="24.217065" lon="120.925247"><ele>1450</ele></trkpt>
+<trkpt lat="24.217403" lon="120.925420"><ele>1459</ele></trkpt>
+<trkpt lat="24.217480" lon="120.925888"><ele>1464</ele></trkpt>
+<trkpt lat="24.217536" lon="120.926359"><ele>1469</ele></trkpt>
+<trkpt lat="24.217928" lon="120.926407"><ele>1474</ele></trkpt>
+<trkpt lat="24.218322" lon="120.926169"><ele>1480</ele></trkpt>
+<trkpt lat="24.218722" lon="120.925962"><ele>1491</ele></trkpt>
+<trkpt lat="24.219100" lon="120.925810"><ele>1514</ele></trkpt>
+<trkpt lat="24.219482" lon="120.926068"><ele>1526</ele></trkpt>
+<trkpt lat="24.219756" lon="120.926406"><ele>1533</ele></trkpt>
+<trkpt lat="24.220031" lon="120.926721"><ele>1542</ele></trkpt>
+<trkpt lat="24.220284" lon="120.927024"><ele>1552</ele></trkpt>
+<trkpt lat="24.220463" lon="120.927437"><ele>1569</ele></trkpt>
+<trkpt lat="24.220862" lon="120.927303"><ele>1601</ele></trkpt>
+<trkpt lat="24.221290" lon="120.927159"><ele>1609</ele></trkpt>
+<trkpt lat="24.221656" lon="120.926874"><ele>1627</ele></trkpt>
+<trkpt lat="24.222081" lon="120.926832"><ele>1640</ele></trkpt>
+<trkpt lat="24.222497" lon="120.927000"><ele>1637</ele></trkpt>
+<trkpt lat="24.222927" lon="120.926872"><ele>1646</ele></trkpt>
+<trkpt lat="24.223362" lon="120.926956"><ele>1649</ele></trkpt>
+<trkpt lat="24.223418" lon="120.927327"><ele>1644</ele></trkpt>
+<trkpt lat="24.223434" lon="120.927804"><ele>1643</ele></trkpt>
+<trkpt lat="24.223833" lon="120.927924"><ele>1650</ele></trkpt>
+<trkpt lat="24.224158" lon="120.927856"><ele>1653</ele></trkpt>
+<trkpt lat="24.224534" lon="120.927697"><ele>1656</ele></trkpt>
+<trkpt lat="24.224951" lon="120.927833"><ele>1673</ele></trkpt>
+<trkpt lat="24.225228" lon="120.928081"><ele>1681</ele></trkpt>
+<trkpt lat="24.225570" lon="120.928287"><ele>1689</ele></trkpt>
+<trkpt lat="24.225992" lon="120.928384"><ele>1690</ele></trkpt>
+<trkpt lat="24.226394" lon="120.928474"><ele>1701</ele></trkpt>
+<trkpt lat="24.226822" lon="120.928498"><ele>1716</ele></trkpt>
+<trkpt lat="24.227209" lon="120.928569"><ele>1722</ele></trkpt>
+<trkpt lat="24.227409" lon="120.928191"><ele>1720</ele></trkpt>
+<trkpt lat="24.227369" lon="120.927744"><ele>1717</ele></trkpt>
+<trkpt lat="24.227306" lon="120.927266"><ele>1720</ele></trkpt>
+<trkpt lat="24.227264" lon="120.926778"><ele>1721</ele></trkpt>
+<trkpt lat="24.227236" lon="120.926701"><ele>1720</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

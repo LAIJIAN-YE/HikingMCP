@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 知鳥山：四天王山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4297717662"><text>OpenStreetMap node 4297717662</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.513428" lon="120.650811"><ele>1446</ele><name>知鳥山</name></wpt>
+<wpt lat="23.505481" lon="120.661236"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 知鳥山：四天王山步道</name>
+<trkseg>
+<trkpt lat="23.505481" lon="120.661236"><ele>1161</ele></trkpt>
+<trkpt lat="23.505677" lon="120.660846"><ele>1165</ele></trkpt>
+<trkpt lat="23.506047" lon="120.660669"><ele>1167</ele></trkpt>
+<trkpt lat="23.505616" lon="120.660548"><ele>1186</ele></trkpt>
+<trkpt lat="23.505704" lon="120.660281"><ele>1193</ele></trkpt>
+<trkpt lat="23.505936" lon="120.659875"><ele>1215</ele></trkpt>
+<trkpt lat="23.506243" lon="120.659650"><ele>1213</ele></trkpt>
+<trkpt lat="23.506683" lon="120.659622"><ele>1207</ele></trkpt>
+<trkpt lat="23.507121" lon="120.659731"><ele>1222</ele></trkpt>
+<trkpt lat="23.507560" lon="120.659840"><ele>1214</ele></trkpt>
+<trkpt lat="23.507876" lon="120.659564"><ele>1199</ele></trkpt>
+<trkpt lat="23.508093" lon="120.659173"><ele>1205</ele></trkpt>
+<trkpt lat="23.508518" lon="120.659025"><ele>1197</ele></trkpt>
+<trkpt lat="23.508887" lon="120.658745"><ele>1203</ele></trkpt>
+<trkpt lat="23.508940" lon="120.658339"><ele>1224</ele></trkpt>
+<trkpt lat="23.509389" lon="120.658329"><ele>1226</ele></trkpt>
+<trkpt lat="23.509839" lon="120.658319"><ele>1214</ele></trkpt>
+<trkpt lat="23.510185" lon="120.658020"><ele>1208</ele></trkpt>
+<trkpt lat="23.510210" lon="120.657542"><ele>1228</ele></trkpt>
+<trkpt lat="23.510459" lon="120.657398"><ele>1239</ele></trkpt>
+<trkpt lat="23.510895" lon="120.657515"><ele>1242</ele></trkpt>
+<trkpt lat="23.511332" lon="120.657632"><ele>1236</ele></trkpt>
+<trkpt lat="23.511777" lon="120.657689"><ele>1213</ele></trkpt>
+<trkpt lat="23.512021" lon="120.657367"><ele>1191</ele></trkpt>
+<trkpt lat="23.512124" lon="120.656904"><ele>1194</ele></trkpt>
+<trkpt lat="23.512218" lon="120.656501"><ele>1204</ele></trkpt>
+<trkpt lat="23.512167" lon="120.656023"><ele>1233</ele></trkpt>
+<trkpt lat="23.511792" lon="120.655765"><ele>1238</ele></trkpt>
+<trkpt lat="23.511404" lon="120.655578"><ele>1256</ele></trkpt>
+<trkpt lat="23.511308" lon="120.655099"><ele>1268</ele></trkpt>
+<trkpt lat="23.511343" lon="120.654640"><ele>1286</ele></trkpt>
+<trkpt lat="23.511315" lon="120.654162"><ele>1290</ele></trkpt>
+<trkpt lat="23.511209" lon="120.653685"><ele>1300</ele></trkpt>
+<trkpt lat="23.511061" lon="120.653225"><ele>1308</ele></trkpt>
+<trkpt lat="23.510810" lon="120.652838"><ele>1319</ele></trkpt>
+<trkpt lat="23.510441" lon="120.652608"><ele>1328</ele></trkpt>
+<trkpt lat="23.510666" lon="120.652308"><ele>1334</ele></trkpt>
+<trkpt lat="23.511049" lon="120.652072"><ele>1353</ele></trkpt>
+<trkpt lat="23.511297" lon="120.651680"><ele>1359</ele></trkpt>
+<trkpt lat="23.511583" lon="120.651325"><ele>1377</ele></trkpt>
+<trkpt lat="23.511924" lon="120.651017"><ele>1390</ele></trkpt>
+<trkpt lat="23.512360" lon="120.650947"><ele>1386</ele></trkpt>
+<trkpt lat="23.512786" lon="120.650838"><ele>1402</ele></trkpt>
+<trkpt lat="23.513178" lon="120.650800"><ele>1449</ele></trkpt>
+<trkpt lat="23.513428" lon="120.650811"><ele>1450</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

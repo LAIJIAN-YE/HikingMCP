@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 武界山：由武界林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2370992987"><text>OpenStreetMap node 2370992987</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.932524" lon="121.029111"><ele>1497</ele><name>武界山</name></wpt>
+<wpt lat="23.929851" lon="121.033565"><name>登山口（武界林道）</name></wpt>
+<trk><name>中級山 武界山：由武界林道</name>
+<trkseg>
+<trkpt lat="23.929851" lon="121.033565"><ele>1393</ele></trkpt>
+<trkpt lat="23.929908" lon="121.034040"><ele>1400</ele></trkpt>
+<trkpt lat="23.930185" lon="121.034419"><ele>1406</ele></trkpt>
+<trkpt lat="23.930340" lon="121.034394"><ele>1412</ele></trkpt>
+<trkpt lat="23.930297" lon="121.034104"><ele>1426</ele></trkpt>
+<trkpt lat="23.930377" lon="121.033986"><ele>1430</ele></trkpt>
+<trkpt lat="23.930416" lon="121.033553"><ele>1436</ele></trkpt>
+<trkpt lat="23.930580" lon="121.033099"><ele>1440</ele></trkpt>
+<trkpt lat="23.930755" lon="121.032653"><ele>1446</ele></trkpt>
+<trkpt lat="23.930958" lon="121.032217"><ele>1457</ele></trkpt>
+<trkpt lat="23.931171" lon="121.031795"><ele>1462</ele></trkpt>
+<trkpt lat="23.931601" lon="121.031903"><ele>1470</ele></trkpt>
+<trkpt lat="23.931983" lon="121.031758"><ele>1464</ele></trkpt>
+<trkpt lat="23.932196" lon="121.031325"><ele>1465</ele></trkpt>
+<trkpt lat="23.932295" lon="121.030846"><ele>1467</ele></trkpt>
+<trkpt lat="23.932272" lon="121.030368"><ele>1478</ele></trkpt>
+<trkpt lat="23.932488" lon="121.030011"><ele>1483</ele></trkpt>
+<trkpt lat="23.932618" lon="121.029569"><ele>1487</ele></trkpt>
+<trkpt lat="23.932530" lon="121.029118"><ele>1490</ele></trkpt>
+<trkpt lat="23.932524" lon="121.029111"><ele>1490</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

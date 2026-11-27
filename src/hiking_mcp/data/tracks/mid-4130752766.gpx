@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 戒茂斯山：戒茂斯步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4130752766"><text>OpenStreetMap node 4130752766</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.242437" lon="121.012489"><ele>2508</ele><name>戒茂斯山</name></wpt>
+<wpt lat="23.227260" lon="121.007890"><name>登山口（南部橫貫公路）</name></wpt>
+<trk><name>中級山 戒茂斯山：戒茂斯步道</name>
+<trkseg>
+<trkpt lat="23.227260" lon="121.007890"><ele>1918</ele></trkpt>
+<trkpt lat="23.227611" lon="121.008000"><ele>1949</ele></trkpt>
+<trkpt lat="23.227990" lon="121.008216"><ele>1982</ele></trkpt>
+<trkpt lat="23.228416" lon="121.008254"><ele>2001</ele></trkpt>
+<trkpt lat="23.228830" lon="121.008408"><ele>2029</ele></trkpt>
+<trkpt lat="23.229252" lon="121.008529"><ele>2036</ele></trkpt>
+<trkpt lat="23.229617" lon="121.008808"><ele>2060</ele></trkpt>
+<trkpt lat="23.230016" lon="121.008903"><ele>2073</ele></trkpt>
+<trkpt lat="23.230448" lon="121.008885"><ele>2079</ele></trkpt>
+<trkpt lat="23.230849" lon="121.008713"><ele>2081</ele></trkpt>
+<trkpt lat="23.231264" lon="121.008564"><ele>2079</ele></trkpt>
+<trkpt lat="23.231705" lon="121.008592"><ele>2085</ele></trkpt>
+<trkpt lat="23.232146" lon="121.008501"><ele>2088</ele></trkpt>
+<trkpt lat="23.232584" lon="121.008607"><ele>2094</ele></trkpt>
+<trkpt lat="23.233025" lon="121.008559"><ele>2100</ele></trkpt>
+<trkpt lat="23.233469" lon="121.008493"><ele>2106</ele></trkpt>
+<trkpt lat="23.233879" lon="121.008332"><ele>2112</ele></trkpt>
+<trkpt lat="23.234212" lon="121.008276"><ele>2125</ele></trkpt>
+<trkpt lat="23.234606" lon="121.008478"><ele>2152</ele></trkpt>
+<trkpt lat="23.235016" lon="121.008437"><ele>2159</ele></trkpt>
+<trkpt lat="23.235410" lon="121.008206"><ele>2151</ele></trkpt>
+<trkpt lat="23.235848" lon="121.008127"><ele>2158</ele></trkpt>
+<trkpt lat="23.236267" lon="121.007964"><ele>2165</ele></trkpt>
+<trkpt lat="23.236611" lon="121.007667"><ele>2176</ele></trkpt>
+<trkpt lat="23.236840" lon="121.007246"><ele>2181</ele></trkpt>
+<trkpt lat="23.237213" lon="121.007182"><ele>2193</ele></trkpt>
+<trkpt lat="23.237639" lon="121.007327"><ele>2221</ele></trkpt>
+<trkpt lat="23.238085" lon="121.007387"><ele>2251</ele></trkpt>
+<trkpt lat="23.238522" lon="121.007489"><ele>2266</ele></trkpt>
+<trkpt lat="23.238925" lon="121.007694"><ele>2296</ele></trkpt>
+<trkpt lat="23.239125" lon="121.008075"><ele>2329</ele></trkpt>
+<trkpt lat="23.239505" lon="121.008110"><ele>2350</ele></trkpt>
+<trkpt lat="23.239924" lon="121.007940"><ele>2356</ele></trkpt>
+<trkpt lat="23.240360" lon="121.007926"><ele>2369</ele></trkpt>
+<trkpt lat="23.240734" lon="121.008185"><ele>2402</ele></trkpt>
+<trkpt lat="23.241163" lon="121.008245"><ele>2424</ele></trkpt>
+<trkpt lat="23.241601" lon="121.008179"><ele>2445</ele></trkpt>
+<trkpt lat="23.242034" lon="121.008207"><ele>2462</ele></trkpt>
+<trkpt lat="23.242468" lon="121.008290"><ele>2496</ele></trkpt>
+<trkpt lat="23.242503" lon="121.008764"><ele>2498</ele></trkpt>
+<trkpt lat="23.242395" lon="121.009239"><ele>2496</ele></trkpt>
+<trkpt lat="23.242342" lon="121.009724"><ele>2497</ele></trkpt>
+<trkpt lat="23.242248" lon="121.010199"><ele>2499</ele></trkpt>
+<trkpt lat="23.242200" lon="121.010659"><ele>2500</ele></trkpt>
+<trkpt lat="23.242219" lon="121.011142"><ele>2491</ele></trkpt>
+<trkpt lat="23.242255" lon="121.011587"><ele>2487</ele></trkpt>
+<trkpt lat="23.242265" lon="121.012018"><ele>2498</ele></trkpt>
+<trkpt lat="23.242418" lon="121.012442"><ele>2500</ele></trkpt>
+<trkpt lat="23.242437" lon="121.012489"><ele>2501</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 寺蕃山：安平坑林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/7660578022"><text>OpenStreetMap node 7660578022</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.542653" lon="121.739781"><ele>1095</ele><name>寺蕃山</name></wpt>
+<wpt lat="24.544435" lon="121.741318"><name>登山口（安平坑林道）</name></wpt>
+<trk><name>中級山 寺蕃山：安平坑林道</name>
+<trkseg>
+<trkpt lat="24.544435" lon="121.741318"><ele>987</ele></trkpt>
+<trkpt lat="24.544560" lon="121.740856"><ele>987</ele></trkpt>
+<trkpt lat="24.544400" lon="121.740496"><ele>996</ele></trkpt>
+<trkpt lat="24.543979" lon="121.740324"><ele>1024</ele></trkpt>
+<trkpt lat="24.543557" lon="121.740151"><ele>1060</ele></trkpt>
+<trkpt lat="24.543136" lon="121.739979"><ele>1089</ele></trkpt>
+<trkpt lat="24.542715" lon="121.739806"><ele>1099</ele></trkpt>
+<trkpt lat="24.542653" lon="121.739781"><ele>1100</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

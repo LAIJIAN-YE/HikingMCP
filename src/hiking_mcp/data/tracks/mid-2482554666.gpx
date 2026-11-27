@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 肯都爾山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482554666"><text>OpenStreetMap node 2482554666</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.770923" lon="120.969463"><ele>1943</ele><name>肯都爾山</name></wpt>
+<wpt lat="22.760238" lon="121.001457"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 肯都爾山：路線 1</name>
+<trkseg>
+<trkpt lat="22.760238" lon="121.001457"><ele>964</ele></trkpt>
+<trkpt lat="22.760442" lon="121.001046"><ele>975</ele></trkpt>
+<trkpt lat="22.760715" lon="121.000671"><ele>994</ele></trkpt>
+<trkpt lat="22.761060" lon="121.000384"><ele>1015</ele></trkpt>
+<trkpt lat="22.761435" lon="121.000122"><ele>1032</ele></trkpt>
+<trkpt lat="22.761695" lon="120.999743"><ele>1042</ele></trkpt>
+<trkpt lat="22.761967" lon="120.999380"><ele>1055</ele></trkpt>
+<trkpt lat="22.762216" lon="120.999000"><ele>1054</ele></trkpt>
+<trkpt lat="22.762382" lon="120.998551"><ele>1058</ele></trkpt>
+<trkpt lat="22.762750" lon="120.998304"><ele>1057</ele></trkpt>
+<trkpt lat="22.762982" lon="120.997893"><ele>1064</ele></trkpt>
+<trkpt lat="22.763200" lon="120.997496"><ele>1057</ele></trkpt>
+<trkpt lat="22.763253" lon="120.997030"><ele>1061</ele></trkpt>
+<trkpt lat="22.763618" lon="120.996850"><ele>1070</ele></trkpt>
+<trkpt lat="22.763918" lon="120.996527"><ele>1069</ele></trkpt>
+<trkpt lat="22.764194" lon="120.996203"><ele>1052</ele></trkpt>
+<trkpt lat="22.764146" lon="120.995719"><ele>1071</ele></trkpt>
+<trkpt lat="22.764416" lon="120.995374"><ele>1075</ele></trkpt>
+<trkpt lat="22.764713" lon="120.995030"><ele>1057</ele></trkpt>
+<trkpt lat="22.764713" lon="120.994567"><ele>1069</ele></trkpt>
+<trkpt lat="22.764671" lon="120.994114"><ele>1084</ele></trkpt>
+<trkpt lat="22.764864" lon="120.993677"><ele>1093</ele></trkpt>
+<trkpt lat="22.765082" lon="120.993251"><ele>1107</ele></trkpt>
+<trkpt lat="22.765300" lon="120.992824"><ele>1112</ele></trkpt>
+<trkpt lat="22.765555" lon="120.992424"><ele>1113</ele></trkpt>
+<trkpt lat="22.765816" lon="120.992027"><ele>1111</ele></trkpt>
+<trkpt lat="22.766048" lon="120.991614"><ele>1110</ele></trkpt>
+<trkpt lat="22.766170" lon="120.991145"><ele>1102</ele></trkpt>
+<trkpt lat="22.766370" lon="120.990712"><ele>1083</ele></trkpt>
+<trkpt lat="22.766597" lon="120.990290"><ele>1080</ele></trkpt>
+<trkpt lat="22.766823" lon="120.989869"><ele>1100</ele></trkpt>
+<trkpt lat="22.767090" lon="120.989479"><ele>1111</ele></trkpt>
+<trkpt lat="22.767382" lon="120.989107"><ele>1118</ele></trkpt>
+<trkpt lat="22.767626" lon="120.988701"><ele>1120</ele></trkpt>
+<trkpt lat="22.767843" lon="120.988274"><ele>1104</ele></trkpt>
+<trkpt lat="22.768242" lon="120.988065"><ele>1109</ele></trkpt>
+<trkpt lat="22.768625" lon="120.987815"><ele>1130</ele></trkpt>
+<trkpt lat="22.768987" lon="120.987526"><ele>1145</ele></trkpt>
+<trkpt lat="22.769376" lon="120.987281"><ele>1170</ele></trkpt>
+<trkpt lat="22.769752" lon="120.987020"><ele>1199</ele></trkpt>
+<trkpt lat="22.770036" lon="120.986650"><ele>1184</ele></trkpt>
+<trkpt lat="22.770250" lon="120.986221"><ele>1191</ele></trkpt>
+<trkpt lat="22.770174" lon="120.985762"><ele>1204</ele></trkpt>
+<trkpt lat="22.770109" lon="120.985281"><ele>1227</ele></trkpt>
+<trkpt lat="22.770126" lon="120.984806"><ele>1240</ele></trkpt>
+<trkpt lat="22.770467" lon="120.984622"><ele>1245</ele></trkpt>
+<trkpt lat="22.770775" lon="120.984279"><ele>1235</ele></trkpt>
+<trkpt lat="22.770845" lon="120.983797"><ele>1243</ele></trkpt>
+<trkpt lat="22.770806" lon="120.983322"><ele>1269</ele></trkpt>
+<trkpt lat="22.770693" lon="120.982850"><ele>1310</ele></trkpt>
+<trkpt lat="22.770579" lon="120.982378"><ele>1341</ele></trkpt>
+<trkpt lat="22.770689" lon="120.981908"><ele>1357</ele></trkpt>
+<trkpt lat="22.770811" lon="120.981439"><ele>1383</ele></trkpt>
+<trkpt lat="22.770856" lon="120.980956"><ele>1413</ele></trkpt>
+<trkpt lat="22.770884" lon="120.980469"><ele>1431</ele></trkpt>
+<trkpt lat="22.770904" lon="120.979982"><ele>1456</ele></trkpt>
+<trkpt lat="22.770914" lon="120.979494"><ele>1479</ele></trkpt>
+<trkpt lat="22.770924" lon="120.979007"><ele>1503</ele></trkpt>
+<trkpt lat="22.770853" lon="120.978526"><ele>1524</ele></trkpt>
+<trkpt lat="22.770769" lon="120.978047"><ele>1556</ele></trkpt>
+<trkpt lat="22.770684" lon="120.977568"><ele>1587</ele></trkpt>
+<trkpt lat="22.770691" lon="120.977110"><ele>1628</ele></trkpt>
+<trkpt lat="22.770990" lon="120.976776"><ele>1657</ele></trkpt>
+<trkpt lat="22.771432" lon="120.976723"><ele>1665</ele></trkpt>
+<trkpt lat="22.771882" lon="120.976733"><ele>1682</ele></trkpt>
+<trkpt lat="22.772330" lon="120.976710"><ele>1695</ele></trkpt>
+<trkpt lat="22.772619" lon="120.976414"><ele>1714</ele></trkpt>
+<trkpt lat="22.772723" lon="120.975945"><ele>1733</ele></trkpt>
+<trkpt lat="22.772720" lon="120.975458"><ele>1731</ele></trkpt>
+<trkpt lat="22.772473" lon="120.975050"><ele>1739</ele></trkpt>
+<trkpt lat="22.772187" lon="120.974676"><ele>1751</ele></trkpt>
+<trkpt lat="22.771896" lon="120.974305"><ele>1767</ele></trkpt>
+<trkpt lat="22.771655" lon="120.973898"><ele>1780</ele></trkpt>
+<trkpt lat="22.771506" lon="120.973438"><ele>1790</ele></trkpt>
+<trkpt lat="22.771421" lon="120.972962"><ele>1802</ele></trkpt>
+<trkpt lat="22.771391" lon="120.972476"><ele>1824</ele></trkpt>
+<trkpt lat="22.771377" lon="120.971989"><ele>1860</ele></trkpt>
+<trkpt lat="22.771353" lon="120.971502"><ele>1878</ele></trkpt>
+<trkpt lat="22.771247" lon="120.971033"><ele>1865</ele></trkpt>
+<trkpt lat="22.771097" lon="120.970573"><ele>1848</ele></trkpt>
+<trkpt lat="22.770957" lon="120.970118"><ele>1861</ele></trkpt>
+<trkpt lat="22.770918" lon="120.969633"><ele>1918</ele></trkpt>
+<trkpt lat="22.770923" lon="120.969463"><ele>1927</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

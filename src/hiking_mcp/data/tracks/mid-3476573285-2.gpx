@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 羊頭崙：由羊灣巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3476573285"><text>OpenStreetMap node 3476573285</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.668727" lon="120.768292"><ele>1583</ele><name>羊頭崙</name></wpt>
+<wpt lat="23.673948" lon="120.773659"><name>登山口（羊灣巷）</name></wpt>
+<trk><name>中級山 羊頭崙：由羊灣巷</name>
+<trkseg>
+<trkpt lat="23.673948" lon="120.773659"><ele>1409</ele></trkpt>
+<trkpt lat="23.673533" lon="120.773470"><ele>1429</ele></trkpt>
+<trkpt lat="23.673159" lon="120.773257"><ele>1440</ele></trkpt>
+<trkpt lat="23.672955" lon="120.772823"><ele>1441</ele></trkpt>
+<trkpt lat="23.672669" lon="120.772446"><ele>1449</ele></trkpt>
+<trkpt lat="23.672353" lon="120.772112"><ele>1468</ele></trkpt>
+<trkpt lat="23.671952" lon="120.771896"><ele>1485</ele></trkpt>
+<trkpt lat="23.671546" lon="120.771709"><ele>1499</ele></trkpt>
+<trkpt lat="23.671404" lon="120.771260"><ele>1512</ele></trkpt>
+<trkpt lat="23.671198" lon="120.770827"><ele>1517</ele></trkpt>
+<trkpt lat="23.671133" lon="120.770345"><ele>1523</ele></trkpt>
+<trkpt lat="23.670935" lon="120.769913"><ele>1527</ele></trkpt>
+<trkpt lat="23.670729" lon="120.769497"><ele>1531</ele></trkpt>
+<trkpt lat="23.670477" lon="120.769103"><ele>1542</ele></trkpt>
+<trkpt lat="23.670160" lon="120.768859"><ele>1553</ele></trkpt>
+<trkpt lat="23.669818" lon="120.768544"><ele>1560</ele></trkpt>
+<trkpt lat="23.669399" lon="120.768373"><ele>1573</ele></trkpt>
+<trkpt lat="23.668994" lon="120.768167"><ele>1578</ele></trkpt>
+<trkpt lat="23.668727" lon="120.768292"><ele>1580</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

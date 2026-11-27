@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 真笠山：由瑪家產業林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5582288233"><text>OpenStreetMap node 5582288233</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.669771" lon="120.666795"><ele>1165</ele><name>真笠山</name></wpt>
+<wpt lat="22.671407" lon="120.677694"><name>登山口（瑪家產業林道）</name></wpt>
+<trk><name>中級山 真笠山：由瑪家產業林道</name>
+<trkseg>
+<trkpt lat="22.671407" lon="120.677694"><ele>1091</ele></trkpt>
+<trkpt lat="22.671599" lon="120.677288"><ele>1098</ele></trkpt>
+<trkpt lat="22.671800" lon="120.676882"><ele>1099</ele></trkpt>
+<trkpt lat="22.672227" lon="120.676770"><ele>1098</ele></trkpt>
+<trkpt lat="22.672443" lon="120.676357"><ele>1108</ele></trkpt>
+<trkpt lat="22.672209" lon="120.676330"><ele>1120</ele></trkpt>
+<trkpt lat="22.671766" lon="120.676409"><ele>1125</ele></trkpt>
+<trkpt lat="22.671326" lon="120.676464"><ele>1126</ele></trkpt>
+<trkpt lat="22.670928" lon="120.676640"><ele>1131</ele></trkpt>
+<trkpt lat="22.670483" lon="120.676702"><ele>1133</ele></trkpt>
+<trkpt lat="22.670266" lon="120.676633"><ele>1143</ele></trkpt>
+<trkpt lat="22.670686" lon="120.676468"><ele>1147</ele></trkpt>
+<trkpt lat="22.670993" lon="120.676125"><ele>1156</ele></trkpt>
+<trkpt lat="22.671273" lon="120.675809"><ele>1151</ele></trkpt>
+<trkpt lat="22.671168" lon="120.675428"><ele>1152</ele></trkpt>
+<trkpt lat="22.670894" lon="120.675055"><ele>1153</ele></trkpt>
+<trkpt lat="22.670716" lon="120.674641"><ele>1159</ele></trkpt>
+<trkpt lat="22.670617" lon="120.674172"><ele>1158</ele></trkpt>
+<trkpt lat="22.670685" lon="120.673735"><ele>1159</ele></trkpt>
+<trkpt lat="22.671072" lon="120.673505"><ele>1158</ele></trkpt>
+<trkpt lat="22.671224" lon="120.673050"><ele>1162</ele></trkpt>
+<trkpt lat="22.671296" lon="120.672578"><ele>1164</ele></trkpt>
+<trkpt lat="22.671216" lon="120.672115"><ele>1171</ele></trkpt>
+<trkpt lat="22.671420" lon="120.671703"><ele>1162</ele></trkpt>
+<trkpt lat="22.671269" lon="120.671257"><ele>1168</ele></trkpt>
+<trkpt lat="22.671423" lon="120.670816"><ele>1158</ele></trkpt>
+<trkpt lat="22.671706" lon="120.670475"><ele>1151</ele></trkpt>
+<trkpt lat="22.671794" lon="120.670260"><ele>1151</ele></trkpt>
+<trkpt lat="22.671426" lon="120.670023"><ele>1172</ele></trkpt>
+<trkpt lat="22.671301" lon="120.669604"><ele>1183</ele></trkpt>
+<trkpt lat="22.670973" lon="120.669598"><ele>1196</ele></trkpt>
+<trkpt lat="22.670546" lon="120.669716"><ele>1202</ele></trkpt>
+<trkpt lat="22.670326" lon="120.669457"><ele>1187</ele></trkpt>
+<trkpt lat="22.670355" lon="120.668993"><ele>1178</ele></trkpt>
+<trkpt lat="22.670117" lon="120.668584"><ele>1164</ele></trkpt>
+<trkpt lat="22.669926" lon="120.668157"><ele>1153</ele></trkpt>
+<trkpt lat="22.669796" lon="120.667742"><ele>1146</ele></trkpt>
+<trkpt lat="22.669788" lon="120.667258"><ele>1152</ele></trkpt>
+<trkpt lat="22.669771" lon="120.666795"><ele>1144</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

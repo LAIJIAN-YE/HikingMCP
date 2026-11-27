@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 紅南坑山：大巃頂步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9826787822"><text>OpenStreetMap node 9826787822</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.549449" lon="120.602558"><ele>1109</ele><name>紅南坑山</name></wpt>
+<wpt lat="23.552502" lon="120.603787"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 紅南坑山：大巃頂步道</name>
+<trkseg>
+<trkpt lat="23.552502" lon="120.603787"><ele>1031</ele></trkpt>
+<trkpt lat="23.552228" lon="120.604176"><ele>1049</ele></trkpt>
+<trkpt lat="23.551854" lon="120.604357"><ele>1070</ele></trkpt>
+<trkpt lat="23.551416" lon="120.604278"><ele>1079</ele></trkpt>
+<trkpt lat="23.550969" lon="120.604242"><ele>1091</ele></trkpt>
+<trkpt lat="23.550524" lon="120.604180"><ele>1106</ele></trkpt>
+<trkpt lat="23.550085" lon="120.604080"><ele>1112</ele></trkpt>
+<trkpt lat="23.549857" lon="120.603758"><ele>1103</ele></trkpt>
+<trkpt lat="23.549754" lon="120.603284"><ele>1098</ele></trkpt>
+<trkpt lat="23.549584" lon="120.602832"><ele>1104</ele></trkpt>
+<trkpt lat="23.549449" lon="120.602558"><ele>1103</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

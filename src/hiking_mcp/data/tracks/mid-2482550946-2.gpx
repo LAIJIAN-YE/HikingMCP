@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 魯翁山：蕨山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482550946"><text>OpenStreetMap node 2482550946</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.199791" lon="121.411411"><ele>2253</ele><name>魯翁山</name></wpt>
+<wpt lat="24.195614" lon="121.420569"><name>登山口（中部橫貫公路）</name></wpt>
+<trk><name>中級山 魯翁山：蕨山登山路線</name>
+<trkseg>
+<trkpt lat="24.195614" lon="121.420569"><ele>1720</ele></trkpt>
+<trkpt lat="24.195796" lon="121.420590"><ele>1744</ele></trkpt>
+<trkpt lat="24.196018" lon="121.420950"><ele>1777</ele></trkpt>
+<trkpt lat="24.196399" lon="121.421078"><ele>1827</ele></trkpt>
+<trkpt lat="24.196823" lon="121.421115"><ele>1837</ele></trkpt>
+<trkpt lat="24.197227" lon="121.421065"><ele>1877</ele></trkpt>
+<trkpt lat="24.197399" lon="121.421136"><ele>1890</ele></trkpt>
+<trkpt lat="24.197639" lon="121.420842"><ele>1919</ele></trkpt>
+<trkpt lat="24.198033" lon="121.420747"><ele>1944</ele></trkpt>
+<trkpt lat="24.198448" lon="121.420803"><ele>1965</ele></trkpt>
+<trkpt lat="24.198600" lon="121.420346"><ele>1985</ele></trkpt>
+<trkpt lat="24.198751" lon="121.419908"><ele>1991</ele></trkpt>
+<trkpt lat="24.198985" lon="121.419500"><ele>2005</ele></trkpt>
+<trkpt lat="24.199217" lon="121.419103"><ele>2040</ele></trkpt>
+<trkpt lat="24.199229" lon="121.418611"><ele>2052</ele></trkpt>
+<trkpt lat="24.199358" lon="121.418375"><ele>2049</ele></trkpt>
+<trkpt lat="24.199739" lon="121.418241"><ele>2028</ele></trkpt>
+<trkpt lat="24.200165" lon="121.418196"><ele>1998</ele></trkpt>
+<trkpt lat="24.200558" lon="121.418224"><ele>1985</ele></trkpt>
+<trkpt lat="24.200792" lon="121.418019"><ele>2004</ele></trkpt>
+<trkpt lat="24.200630" lon="121.417593"><ele>2039</ele></trkpt>
+<trkpt lat="24.200750" lon="121.417120"><ele>2054</ele></trkpt>
+<trkpt lat="24.200722" lon="121.416872"><ele>2073</ele></trkpt>
+<trkpt lat="24.200333" lon="121.416987"><ele>2088</ele></trkpt>
+<trkpt lat="24.199970" lon="121.416853"><ele>2108</ele></trkpt>
+<trkpt lat="24.199804" lon="121.416401"><ele>2131</ele></trkpt>
+<trkpt lat="24.199978" lon="121.416037"><ele>2136</ele></trkpt>
+<trkpt lat="24.199988" lon="121.415547"><ele>2155</ele></trkpt>
+<trkpt lat="24.199897" lon="121.415065"><ele>2168</ele></trkpt>
+<trkpt lat="24.199940" lon="121.414577"><ele>2168</ele></trkpt>
+<trkpt lat="24.199950" lon="121.414085"><ele>2177</ele></trkpt>
+<trkpt lat="24.199891" lon="121.413599"><ele>2196</ele></trkpt>
+<trkpt lat="24.199846" lon="121.413114"><ele>2207</ele></trkpt>
+<trkpt lat="24.199940" lon="121.412635"><ele>2218</ele></trkpt>
+<trkpt lat="24.199977" lon="121.412148"><ele>2225</ele></trkpt>
+<trkpt lat="24.199883" lon="121.411673"><ele>2242</ele></trkpt>
+<trkpt lat="24.199791" lon="121.411411"><ele>2245</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

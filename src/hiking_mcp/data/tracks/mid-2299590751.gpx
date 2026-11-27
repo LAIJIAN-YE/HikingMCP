@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 七星山南峰：由竹子湖路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2299590751"><text>OpenStreetMap node 2299590751</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.168830" lon="121.551967"><ele>1088</ele><name>七星山南峰</name></wpt>
+<wpt lat="25.165115" lon="121.543668"><name>登山口（竹子湖路）</name></wpt>
+<trk><name>中級山 七星山南峰：由竹子湖路</name>
+<trkseg>
+<trkpt lat="25.165115" lon="121.543668"><ele>628</ele></trkpt>
+<trkpt lat="25.165465" lon="121.543896"><ele>652</ele></trkpt>
+<trkpt lat="25.165634" lon="121.544204"><ele>678</ele></trkpt>
+<trkpt lat="25.165781" lon="121.544405"><ele>691</ele></trkpt>
+<trkpt lat="25.165907" lon="121.544638"><ele>710</ele></trkpt>
+<trkpt lat="25.165854" lon="121.545120"><ele>730</ele></trkpt>
+<trkpt lat="25.165972" lon="121.545595"><ele>743</ele></trkpt>
+<trkpt lat="25.166052" lon="121.546065"><ele>759</ele></trkpt>
+<trkpt lat="25.166290" lon="121.546482"><ele>783</ele></trkpt>
+<trkpt lat="25.166373" lon="121.546880"><ele>792</ele></trkpt>
+<trkpt lat="25.166342" lon="121.547342"><ele>798</ele></trkpt>
+<trkpt lat="25.166673" lon="121.547616"><ele>814</ele></trkpt>
+<trkpt lat="25.167026" lon="121.547754"><ele>834</ele></trkpt>
+<trkpt lat="25.167273" lon="121.548067"><ele>856</ele></trkpt>
+<trkpt lat="25.167487" lon="121.548431"><ele>875</ele></trkpt>
+<trkpt lat="25.167382" lon="121.548819"><ele>889</ele></trkpt>
+<trkpt lat="25.167443" lon="121.549279"><ele>912</ele></trkpt>
+<trkpt lat="25.167532" lon="121.549758"><ele>929</ele></trkpt>
+<trkpt lat="25.167733" lon="121.550173"><ele>957</ele></trkpt>
+<trkpt lat="25.167501" lon="121.550594"><ele>964</ele></trkpt>
+<trkpt lat="25.167798" lon="121.550802"><ele>983</ele></trkpt>
+<trkpt lat="25.167945" lon="121.551054"><ele>1005</ele></trkpt>
+<trkpt lat="25.168245" lon="121.551370"><ele>1039</ele></trkpt>
+<trkpt lat="25.168578" lon="121.551659"><ele>1068</ele></trkpt>
+<trkpt lat="25.168830" lon="121.551967"><ele>1081</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西關刀山北北峰：由石坑路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10869729089"><text>OpenStreetMap node 10869729089</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.020612" lon="121.002528"><ele>1397</ele><name>西關刀山北北峰</name></wpt>
+<wpt lat="24.019475" lon="121.012583"><name>登山口（石坑路）</name></wpt>
+<trk><name>中級山 西關刀山北北峰：由石坑路</name>
+<trkseg>
+<trkpt lat="24.019475" lon="121.012583"><ele>1420</ele></trkpt>
+<trkpt lat="24.019318" lon="121.012122"><ele>1426</ele></trkpt>
+<trkpt lat="24.019225" lon="121.011641"><ele>1428</ele></trkpt>
+<trkpt lat="24.019236" lon="121.011153"><ele>1431</ele></trkpt>
+<trkpt lat="24.019202" lon="121.010666"><ele>1437</ele></trkpt>
+<trkpt lat="24.019198" lon="121.010182"><ele>1441</ele></trkpt>
+<trkpt lat="24.019214" lon="121.009693"><ele>1445</ele></trkpt>
+<trkpt lat="24.019064" lon="121.009237"><ele>1455</ele></trkpt>
+<trkpt lat="24.018755" lon="121.008879"><ele>1461</ele></trkpt>
+<trkpt lat="24.018385" lon="121.008612"><ele>1455</ele></trkpt>
+<trkpt lat="24.018029" lon="121.008316"><ele>1446</ele></trkpt>
+<trkpt lat="24.017942" lon="121.007838"><ele>1448</ele></trkpt>
+<trkpt lat="24.017931" lon="121.007353"><ele>1441</ele></trkpt>
+<trkpt lat="24.018173" lon="121.006949"><ele>1436</ele></trkpt>
+<trkpt lat="24.017914" lon="121.007060"><ele>1435</ele></trkpt>
+<trkpt lat="24.017516" lon="121.007034"><ele>1427</ele></trkpt>
+<trkpt lat="24.017837" lon="121.006711"><ele>1425</ele></trkpt>
+<trkpt lat="24.017740" lon="121.006305"><ele>1411</ele></trkpt>
+<trkpt lat="24.017515" lon="121.005879"><ele>1421</ele></trkpt>
+<trkpt lat="24.017747" lon="121.005521"><ele>1411</ele></trkpt>
+<trkpt lat="24.018104" lon="121.005221"><ele>1410</ele></trkpt>
+<trkpt lat="24.018375" lon="121.004845"><ele>1406</ele></trkpt>
+<trkpt lat="24.018762" lon="121.004625"><ele>1400</ele></trkpt>
+<trkpt lat="24.019108" lon="121.004311"><ele>1396</ele></trkpt>
+<trkpt lat="24.019412" lon="121.003960"><ele>1398</ele></trkpt>
+<trkpt lat="24.019773" lon="121.003670"><ele>1398</ele></trkpt>
+<trkpt lat="24.020132" lon="121.003393"><ele>1388</ele></trkpt>
+<trkpt lat="24.020436" lon="121.003041"><ele>1383</ele></trkpt>
+<trkpt lat="24.020638" lon="121.002613"><ele>1393</ele></trkpt>
+<trkpt lat="24.020612" lon="121.002528"><ele>1395</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 面托油山：民都有山登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482534867"><text>OpenStreetMap node 2482534867</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.567709" lon="121.134192"><ele>1796</ele><name>面托油山</name></wpt>
+<wpt lat="24.564104" lon="121.136517"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 面托油山：民都有山登山步道</name>
+<trkseg>
+<trkpt lat="24.564104" lon="121.136517"><ele>1589</ele></trkpt>
+<trkpt lat="24.564300" lon="121.136956"><ele>1596</ele></trkpt>
+<trkpt lat="24.564441" lon="121.137422"><ele>1596</ele></trkpt>
+<trkpt lat="24.564602" lon="121.137873"><ele>1603</ele></trkpt>
+<trkpt lat="24.565012" lon="121.138011"><ele>1623</ele></trkpt>
+<trkpt lat="24.565451" lon="121.138072"><ele>1632</ele></trkpt>
+<trkpt lat="24.565722" lon="121.138012"><ele>1648</ele></trkpt>
+<trkpt lat="24.565388" lon="121.137681"><ele>1646</ele></trkpt>
+<trkpt lat="24.565130" lon="121.137299"><ele>1655</ele></trkpt>
+<trkpt lat="24.565296" lon="121.137360"><ele>1658</ele></trkpt>
+<trkpt lat="24.565463" lon="121.137038"><ele>1673</ele></trkpt>
+<trkpt lat="24.565712" lon="121.137319"><ele>1681</ele></trkpt>
+<trkpt lat="24.566096" lon="121.137527"><ele>1687</ele></trkpt>
+<trkpt lat="24.566033" lon="121.137172"><ele>1694</ele></trkpt>
+<trkpt lat="24.566359" lon="121.136940"><ele>1711</ele></trkpt>
+<trkpt lat="24.566077" lon="121.136587"><ele>1711</ele></trkpt>
+<trkpt lat="24.565965" lon="121.136295"><ele>1711</ele></trkpt>
+<trkpt lat="24.566368" lon="121.136435"><ele>1727</ele></trkpt>
+<trkpt lat="24.566718" lon="121.136732"><ele>1732</ele></trkpt>
+<trkpt lat="24.566543" lon="121.136323"><ele>1734</ele></trkpt>
+<trkpt lat="24.566506" lon="121.135887"><ele>1737</ele></trkpt>
+<trkpt lat="24.566885" lon="121.136121"><ele>1754</ele></trkpt>
+<trkpt lat="24.567239" lon="121.136261"><ele>1774</ele></trkpt>
+<trkpt lat="24.567114" lon="121.135804"><ele>1773</ele></trkpt>
+<trkpt lat="24.567196" lon="121.135404"><ele>1783</ele></trkpt>
+<trkpt lat="24.567503" lon="121.135421"><ele>1793</ele></trkpt>
+<trkpt lat="24.567601" lon="121.134942"><ele>1795</ele></trkpt>
+<trkpt lat="24.567671" lon="121.134463"><ele>1795</ele></trkpt>
+<trkpt lat="24.567709" lon="121.134192"><ele>1794</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

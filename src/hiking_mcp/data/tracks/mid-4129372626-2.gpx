@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 太平山：學生古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4129372626"><text>OpenStreetMap node 4129372626</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.563908" lon="120.602401"><ele>1106</ele><name>太平山</name></wpt>
+<wpt lat="23.571931" lon="120.608095"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 太平山：學生古道</name>
+<trkseg>
+<trkpt lat="23.571931" lon="120.608095"><ele>901</ele></trkpt>
+<trkpt lat="23.571501" lon="120.607996"><ele>925</ele></trkpt>
+<trkpt lat="23.571075" lon="120.607844"><ele>932</ele></trkpt>
+<trkpt lat="23.570652" lon="120.607693"><ele>941</ele></trkpt>
+<trkpt lat="23.570230" lon="120.607525"><ele>953</ele></trkpt>
+<trkpt lat="23.569803" lon="120.607372"><ele>961</ele></trkpt>
+<trkpt lat="23.569366" lon="120.607418"><ele>970</ele></trkpt>
+<trkpt lat="23.569128" lon="120.607015"><ele>968</ele></trkpt>
+<trkpt lat="23.568844" lon="120.606666"><ele>980</ele></trkpt>
+<trkpt lat="23.568476" lon="120.606422"><ele>994</ele></trkpt>
+<trkpt lat="23.568054" lon="120.606258"><ele>1014</ele></trkpt>
+<trkpt lat="23.567623" lon="120.606119"><ele>1021</ele></trkpt>
+<trkpt lat="23.567208" lon="120.605946"><ele>1038</ele></trkpt>
+<trkpt lat="23.566824" lon="120.605691"><ele>1052</ele></trkpt>
+<trkpt lat="23.566484" lon="120.605416"><ele>1064</ele></trkpt>
+<trkpt lat="23.566277" lon="120.605054"><ele>1075</ele></trkpt>
+<trkpt lat="23.565930" lon="120.604743"><ele>1078</ele></trkpt>
+<trkpt lat="23.565573" lon="120.604542"><ele>1080</ele></trkpt>
+<trkpt lat="23.565272" lon="120.604188"><ele>1087</ele></trkpt>
+<trkpt lat="23.564977" lon="120.603819"><ele>1093</ele></trkpt>
+<trkpt lat="23.564604" lon="120.603572"><ele>1096</ele></trkpt>
+<trkpt lat="23.564278" lon="120.603250"><ele>1093</ele></trkpt>
+<trkpt lat="23.564074" lon="120.602817"><ele>1093</ele></trkpt>
+<trkpt lat="23.563894" lon="120.602378"><ele>1097</ele></trkpt>
+<trkpt lat="23.563908" lon="120.602401"><ele>1096</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

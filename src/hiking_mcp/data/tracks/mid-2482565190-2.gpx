@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 兒玉山：阿里山舊鐵道(石山線)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482565190"><text>OpenStreetMap node 2482565190</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.474915" lon="120.832305"><ele>2606</ele><name>兒玉山</name></wpt>
+<wpt lat="23.473305" lon="120.845796"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 兒玉山：阿里山舊鐵道(石山線)</name>
+<trkseg>
+<trkpt lat="23.473305" lon="120.845796"><ele>2310</ele></trkpt>
+<trkpt lat="23.472911" lon="120.845786"><ele>2318</ele></trkpt>
+<trkpt lat="23.472844" lon="120.845543"><ele>2325</ele></trkpt>
+<trkpt lat="23.472772" lon="120.845066"><ele>2345</ele></trkpt>
+<trkpt lat="23.472848" lon="120.844659"><ele>2353</ele></trkpt>
+<trkpt lat="23.472910" lon="120.844201"><ele>2351</ele></trkpt>
+<trkpt lat="23.473139" lon="120.843783"><ele>2356</ele></trkpt>
+<trkpt lat="23.473439" lon="120.843417"><ele>2363</ele></trkpt>
+<trkpt lat="23.473257" lon="120.843037"><ele>2356</ele></trkpt>
+<trkpt lat="23.473422" lon="120.842624"><ele>2352</ele></trkpt>
+<trkpt lat="23.473530" lon="120.842165"><ele>2353</ele></trkpt>
+<trkpt lat="23.473669" lon="120.841704"><ele>2353</ele></trkpt>
+<trkpt lat="23.473553" lon="120.841319"><ele>2370</ele></trkpt>
+<trkpt lat="23.473208" lon="120.841043"><ele>2399</ele></trkpt>
+<trkpt lat="23.472907" lon="120.840718"><ele>2411</ele></trkpt>
+<trkpt lat="23.472654" lon="120.840339"><ele>2420</ele></trkpt>
+<trkpt lat="23.472273" lon="120.840178"><ele>2440</ele></trkpt>
+<trkpt lat="23.471856" lon="120.840196"><ele>2463</ele></trkpt>
+<trkpt lat="23.471565" lon="120.839919"><ele>2477</ele></trkpt>
+<trkpt lat="23.471401" lon="120.839550"><ele>2496</ele></trkpt>
+<trkpt lat="23.471439" lon="120.839065"><ele>2513</ele></trkpt>
+<trkpt lat="23.471654" lon="120.838683"><ele>2511</ele></trkpt>
+<trkpt lat="23.471772" lon="120.838269"><ele>2501</ele></trkpt>
+<trkpt lat="23.471785" lon="120.837791"><ele>2500</ele></trkpt>
+<trkpt lat="23.471948" lon="120.837360"><ele>2496</ele></trkpt>
+<trkpt lat="23.472105" lon="120.836907"><ele>2509</ele></trkpt>
+<trkpt lat="23.472330" lon="120.836514"><ele>2528</ele></trkpt>
+<trkpt lat="23.472393" lon="120.836067"><ele>2546</ele></trkpt>
+<trkpt lat="23.472713" lon="120.835751"><ele>2545</ele></trkpt>
+<trkpt lat="23.473061" lon="120.835453"><ele>2548</ele></trkpt>
+<trkpt lat="23.473230" lon="120.835022"><ele>2551</ele></trkpt>
+<trkpt lat="23.473501" lon="120.834705"><ele>2553</ele></trkpt>
+<trkpt lat="23.473812" lon="120.834461"><ele>2561</ele></trkpt>
+<trkpt lat="23.474039" lon="120.834126"><ele>2569</ele></trkpt>
+<trkpt lat="23.474110" lon="120.833650"><ele>2577</ele></trkpt>
+<trkpt lat="23.474108" lon="120.833264"><ele>2587</ele></trkpt>
+<trkpt lat="23.474303" lon="120.832861"><ele>2587</ele></trkpt>
+<trkpt lat="23.474677" lon="120.832593"><ele>2589</ele></trkpt>
+<trkpt lat="23.474915" lon="120.832305"><ele>2595</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

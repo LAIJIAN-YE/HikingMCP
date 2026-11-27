@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 頂笨子山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5582288239"><text>OpenStreetMap node 5582288239</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.415683" lon="120.715852"><ele>1676</ele><name>頂笨子山</name></wpt>
+<wpt lat="23.416195" lon="120.720815"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 頂笨子山：路線 1</name>
+<trkseg>
+<trkpt lat="23.416195" lon="120.720815"><ele>1403</ele></trkpt>
+<trkpt lat="23.415894" lon="120.720486"><ele>1410</ele></trkpt>
+<trkpt lat="23.415500" lon="120.720301"><ele>1417</ele></trkpt>
+<trkpt lat="23.415601" lon="120.719882"><ele>1423</ele></trkpt>
+<trkpt lat="23.415986" lon="120.719760"><ele>1429</ele></trkpt>
+<trkpt lat="23.416415" lon="120.719821"><ele>1435</ele></trkpt>
+<trkpt lat="23.416744" lon="120.719654"><ele>1450</ele></trkpt>
+<trkpt lat="23.417047" lon="120.719905"><ele>1457</ele></trkpt>
+<trkpt lat="23.417074" lon="120.719507"><ele>1461</ele></trkpt>
+<trkpt lat="23.417266" lon="120.719444"><ele>1471</ele></trkpt>
+<trkpt lat="23.417442" lon="120.719543"><ele>1479</ele></trkpt>
+<trkpt lat="23.417461" lon="120.719054"><ele>1491</ele></trkpt>
+<trkpt lat="23.417502" lon="120.718746"><ele>1510</ele></trkpt>
+<trkpt lat="23.417883" lon="120.718896"><ele>1522</ele></trkpt>
+<trkpt lat="23.418296" lon="120.718970"><ele>1539</ele></trkpt>
+<trkpt lat="23.418315" lon="120.718480"><ele>1562</ele></trkpt>
+<trkpt lat="23.418258" lon="120.718006"><ele>1568</ele></trkpt>
+<trkpt lat="23.417916" lon="120.717713"><ele>1565</ele></trkpt>
+<trkpt lat="23.417696" lon="120.717304"><ele>1579</ele></trkpt>
+<trkpt lat="23.417528" lon="120.716850"><ele>1604</ele></trkpt>
+<trkpt lat="23.417393" lon="120.716382"><ele>1626</ele></trkpt>
+<trkpt lat="23.417107" lon="120.716064"><ele>1661</ele></trkpt>
+<trkpt lat="23.416693" lon="120.715874"><ele>1673</ele></trkpt>
+<trkpt lat="23.416253" lon="120.715838"><ele>1678</ele></trkpt>
+<trkpt lat="23.415804" lon="120.715858"><ele>1680</ele></trkpt>
+<trkpt lat="23.415683" lon="120.715852"><ele>1680</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

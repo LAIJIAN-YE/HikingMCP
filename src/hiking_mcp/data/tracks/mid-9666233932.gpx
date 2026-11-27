@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 暗影山東北峰：暗影山西北稜步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9666233932"><text>OpenStreetMap node 9666233932</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.142065" lon="120.823729"><ele>1016</ele><name>暗影山東北峰</name></wpt>
+<wpt lat="24.139967" lon="120.813904"><name>登山口（山田路長青巷）</name></wpt>
+<trk><name>中級山 暗影山東北峰：暗影山西北稜步道</name>
+<trkseg>
+<trkpt lat="24.139967" lon="120.813904"><ele>721</ele></trkpt>
+<trkpt lat="24.139768" lon="120.814333"><ele>733</ele></trkpt>
+<trkpt lat="24.139641" lon="120.814804"><ele>740</ele></trkpt>
+<trkpt lat="24.139299" lon="120.815097"><ele>745</ele></trkpt>
+<trkpt lat="24.139049" lon="120.815450"><ele>767</ele></trkpt>
+<trkpt lat="24.139021" lon="120.815781"><ele>772</ele></trkpt>
+<trkpt lat="24.139123" lon="120.816234"><ele>764</ele></trkpt>
+<trkpt lat="24.138984" lon="120.815835"><ele>776</ele></trkpt>
+<trkpt lat="24.138645" lon="120.815878"><ele>815</ele></trkpt>
+<trkpt lat="24.138310" lon="120.816078"><ele>862</ele></trkpt>
+<trkpt lat="24.138147" lon="120.816489"><ele>900</ele></trkpt>
+<trkpt lat="24.138070" lon="120.816903"><ele>915</ele></trkpt>
+<trkpt lat="24.137801" lon="120.817192"><ele>968</ele></trkpt>
+<trkpt lat="24.137860" lon="120.817594"><ele>980</ele></trkpt>
+<trkpt lat="24.138104" lon="120.817984"><ele>956</ele></trkpt>
+<trkpt lat="24.138387" lon="120.818349"><ele>969</ele></trkpt>
+<trkpt lat="24.138672" lon="120.818722"><ele>958</ele></trkpt>
+<trkpt lat="24.138847" lon="120.819159"><ele>936</ele></trkpt>
+<trkpt lat="24.138846" lon="120.819628"><ele>922</ele></trkpt>
+<trkpt lat="24.138859" lon="120.820093"><ele>897</ele></trkpt>
+<trkpt lat="24.138998" lon="120.820484"><ele>880</ele></trkpt>
+<trkpt lat="24.139190" lon="120.820912"><ele>883</ele></trkpt>
+<trkpt lat="24.139459" lon="120.821231"><ele>906</ele></trkpt>
+<trkpt lat="24.139827" lon="120.821436"><ele>920</ele></trkpt>
+<trkpt lat="24.140241" lon="120.821581"><ele>952</ele></trkpt>
+<trkpt lat="24.140548" lon="120.821816"><ele>929</ele></trkpt>
+<trkpt lat="24.140560" lon="120.822286"><ele>936</ele></trkpt>
+<trkpt lat="24.140855" lon="120.822641"><ele>960</ele></trkpt>
+<trkpt lat="24.141162" lon="120.822978"><ele>985</ele></trkpt>
+<trkpt lat="24.141532" lon="120.823244"><ele>999</ele></trkpt>
+<trkpt lat="24.141905" lon="120.823397"><ele>1017</ele></trkpt>
+<trkpt lat="24.142065" lon="120.823729"><ele>1012</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

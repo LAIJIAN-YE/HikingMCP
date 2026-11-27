@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 紅香山：由仁盛路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10607496012"><text>OpenStreetMap node 10607496012</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.168533" lon="121.180784"><ele>1412</ele><name>紅香山</name></wpt>
+<wpt lat="24.160741" lon="121.176560"><name>登山口（仁盛路）</name></wpt>
+<trk><name>中級山 紅香山：由仁盛路</name>
+<trkseg>
+<trkpt lat="24.160741" lon="121.176560"><ele>1170</ele></trkpt>
+<trkpt lat="24.161168" lon="121.176709"><ele>1176</ele></trkpt>
+<trkpt lat="24.161587" lon="121.176872"><ele>1174</ele></trkpt>
+<trkpt lat="24.162017" lon="121.176760"><ele>1183</ele></trkpt>
+<trkpt lat="24.162448" lon="121.176627"><ele>1189</ele></trkpt>
+<trkpt lat="24.162836" lon="121.176470"><ele>1190</ele></trkpt>
+<trkpt lat="24.163177" lon="121.176344"><ele>1198</ele></trkpt>
+<trkpt lat="24.163507" lon="121.176667"><ele>1179</ele></trkpt>
+<trkpt lat="24.163840" lon="121.176443"><ele>1182</ele></trkpt>
+<trkpt lat="24.164285" lon="121.176447"><ele>1183</ele></trkpt>
+<trkpt lat="24.164726" lon="121.176542"><ele>1194</ele></trkpt>
+<trkpt lat="24.165111" lon="121.176703"><ele>1189</ele></trkpt>
+<trkpt lat="24.165552" lon="121.176623"><ele>1186</ele></trkpt>
+<trkpt lat="24.165820" lon="121.177008"><ele>1211</ele></trkpt>
+<trkpt lat="24.166019" lon="121.177444"><ele>1245</ele></trkpt>
+<trkpt lat="24.166308" lon="121.177820"><ele>1266</ele></trkpt>
+<trkpt lat="24.166615" lon="121.178174"><ele>1283</ele></trkpt>
+<trkpt lat="24.166977" lon="121.178467"><ele>1304</ele></trkpt>
+<trkpt lat="24.167295" lon="121.178812"><ele>1331</ele></trkpt>
+<trkpt lat="24.167596" lon="121.179178"><ele>1353</ele></trkpt>
+<trkpt lat="24.167790" lon="121.179606"><ele>1375</ele></trkpt>
+<trkpt lat="24.167837" lon="121.180086"><ele>1397</ele></trkpt>
+<trkpt lat="24.168142" lon="121.180443"><ele>1406</ele></trkpt>
+<trkpt lat="24.168503" lon="121.180734"><ele>1404</ele></trkpt>
+<trkpt lat="24.168533" lon="121.180784"><ele>1404</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

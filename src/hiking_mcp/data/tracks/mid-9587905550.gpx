@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 平石山西北峰：平石山西北峰路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9587905550"><text>OpenStreetMap node 9587905550</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.266172" lon="121.033788"><ele>2662</ele><name>平石山西北峰</name></wpt>
+<wpt lat="24.269120" lon="121.030514"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 平石山西北峰：平石山西北峰路徑</name>
+<trkseg>
+<trkpt lat="24.269120" lon="121.030514"><ele>2574</ele></trkpt>
+<trkpt lat="24.268701" lon="121.030689"><ele>2572</ele></trkpt>
+<trkpt lat="24.268475" lon="121.031066"><ele>2572</ele></trkpt>
+<trkpt lat="24.268232" lon="121.031479"><ele>2572</ele></trkpt>
+<trkpt lat="24.267901" lon="121.031812"><ele>2570</ele></trkpt>
+<trkpt lat="24.267533" lon="121.032031"><ele>2578</ele></trkpt>
+<trkpt lat="24.267242" lon="121.032398"><ele>2578</ele></trkpt>
+<trkpt lat="24.266970" lon="121.032706"><ele>2583</ele></trkpt>
+<trkpt lat="24.266920" lon="121.033146"><ele>2596</ele></trkpt>
+<trkpt lat="24.266884" lon="121.033617"><ele>2611</ele></trkpt>
+<trkpt lat="24.267075" lon="121.034009"><ele>2616</ele></trkpt>
+<trkpt lat="24.266816" lon="121.033947"><ele>2623</ele></trkpt>
+<trkpt lat="24.266494" lon="121.034031"><ele>2641</ele></trkpt>
+<trkpt lat="24.266144" lon="121.034023"><ele>2646</ele></trkpt>
+<trkpt lat="24.266033" lon="121.033828"><ele>2648</ele></trkpt>
+<trkpt lat="24.266172" lon="121.033788"><ele>2651</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 二萬平山：由阿里山公路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4464889249"><text>OpenStreetMap node 4464889249</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.502373" lon="120.788022"><ele>2195</ele><name>二萬平山</name></wpt>
+<wpt lat="23.500322" lon="120.793457"><name>登山口（阿里山公路）</name></wpt>
+<trk><name>中級山 二萬平山：由阿里山公路</name>
+<trkseg>
+<trkpt lat="23.500322" lon="120.793457"><ele>2014</ele></trkpt>
+<trkpt lat="23.500456" lon="120.792990"><ele>2016</ele></trkpt>
+<trkpt lat="23.500403" lon="120.792530"><ele>2013</ele></trkpt>
+<trkpt lat="23.500135" lon="120.792136"><ele>2008</ele></trkpt>
+<trkpt lat="23.499941" lon="120.791710"><ele>2011</ele></trkpt>
+<trkpt lat="23.499648" lon="120.791419"><ele>2001</ele></trkpt>
+<trkpt lat="23.499324" lon="120.791079"><ele>1999</ele></trkpt>
+<trkpt lat="23.499132" lon="120.790637"><ele>1999</ele></trkpt>
+<trkpt lat="23.498920" lon="120.790206"><ele>1997</ele></trkpt>
+<trkpt lat="23.498679" lon="120.789794"><ele>2002</ele></trkpt>
+<trkpt lat="23.498658" lon="120.789339"><ele>1994</ele></trkpt>
+<trkpt lat="23.498950" lon="120.788990"><ele>1981</ele></trkpt>
+<trkpt lat="23.499137" lon="120.788547"><ele>1986</ele></trkpt>
+<trkpt lat="23.499305" lon="120.788092"><ele>1981</ele></trkpt>
+<trkpt lat="23.499462" lon="120.787633"><ele>1980</ele></trkpt>
+<trkpt lat="23.499411" lon="120.787163"><ele>1982</ele></trkpt>
+<trkpt lat="23.499250" lon="120.786708"><ele>1973</ele></trkpt>
+<trkpt lat="23.499183" lon="120.786224"><ele>1968</ele></trkpt>
+<trkpt lat="23.499074" lon="120.785752"><ele>1968</ele></trkpt>
+<trkpt lat="23.498873" lon="120.785314"><ele>1968</ele></trkpt>
+<trkpt lat="23.498873" lon="120.784828"><ele>1965</ele></trkpt>
+<trkpt lat="23.498946" lon="120.784369"><ele>1956</ele></trkpt>
+<trkpt lat="23.499048" lon="120.783903"><ele>1950</ele></trkpt>
+<trkpt lat="23.499369" lon="120.783566"><ele>1958</ele></trkpt>
+<trkpt lat="23.499606" lon="120.783707"><ele>1970</ele></trkpt>
+<trkpt lat="23.499619" lon="120.784175"><ele>1991</ele></trkpt>
+<trkpt lat="23.499545" lon="120.784659"><ele>2012</ele></trkpt>
+<trkpt lat="23.499813" lon="120.785023"><ele>2043</ele></trkpt>
+<trkpt lat="23.500160" lon="120.785333"><ele>2061</ele></trkpt>
+<trkpt lat="23.500523" lon="120.785622"><ele>2090</ele></trkpt>
+<trkpt lat="23.500942" lon="120.785789"><ele>2116</ele></trkpt>
+<trkpt lat="23.501337" lon="120.786003"><ele>2136</ele></trkpt>
+<trkpt lat="23.501675" lon="120.786326"><ele>2156</ele></trkpt>
+<trkpt lat="23.502069" lon="120.786563"><ele>2162</ele></trkpt>
+<trkpt lat="23.502239" lon="120.787016"><ele>2177</ele></trkpt>
+<trkpt lat="23.502318" lon="120.787496"><ele>2183</ele></trkpt>
+<trkpt lat="23.502401" lon="120.787978"><ele>2188</ele></trkpt>
+<trkpt lat="23.502379" lon="120.788039"><ele>2190</ele></trkpt>
+<trkpt lat="23.502373" lon="120.788022"><ele>2190</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

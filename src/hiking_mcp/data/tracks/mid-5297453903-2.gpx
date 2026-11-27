@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 水桶寮山：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5297453903"><text>OpenStreetMap node 5297453903</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.666777" lon="120.769214"><ele>1580</ele><name>水桶寮山</name></wpt>
+<wpt lat="23.667741" lon="120.766961"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 水桶寮山：路線 2</name>
+<trkseg>
+<trkpt lat="23.667741" lon="120.766961"><ele>1466</ele></trkpt>
+<trkpt lat="23.667320" lon="120.767134"><ele>1502</ele></trkpt>
+<trkpt lat="23.667213" lon="120.767549"><ele>1511</ele></trkpt>
+<trkpt lat="23.666996" lon="120.767964"><ele>1520</ele></trkpt>
+<trkpt lat="23.666627" lon="120.768230"><ele>1537</ele></trkpt>
+<trkpt lat="23.666565" lon="120.768570"><ele>1548</ele></trkpt>
+<trkpt lat="23.666144" lon="120.768739"><ele>1565</ele></trkpt>
+<trkpt lat="23.665748" lon="120.768688"><ele>1581</ele></trkpt>
+<trkpt lat="23.665373" lon="120.768418"><ele>1613</ele></trkpt>
+<trkpt lat="23.665029" lon="120.768297"><ele>1640</ele></trkpt>
+<trkpt lat="23.664936" lon="120.768771"><ele>1645</ele></trkpt>
+<trkpt lat="23.664902" lon="120.769237"><ele>1644</ele></trkpt>
+<trkpt lat="23.664747" lon="120.769655"><ele>1636</ele></trkpt>
+<trkpt lat="23.665046" lon="120.769653"><ele>1632</ele></trkpt>
+<trkpt lat="23.665437" lon="120.769889"><ele>1595</ele></trkpt>
+<trkpt lat="23.665838" lon="120.769968"><ele>1591</ele></trkpt>
+<trkpt lat="23.666066" lon="120.769630"><ele>1592</ele></trkpt>
+<trkpt lat="23.666493" lon="120.769475"><ele>1589</ele></trkpt>
+<trkpt lat="23.666841" lon="120.769199"><ele>1584</ele></trkpt>
+<trkpt lat="23.666777" lon="120.769214"><ele>1583</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

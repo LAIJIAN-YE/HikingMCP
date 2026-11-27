@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 天通山：由藤枝林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11414616473"><text>OpenStreetMap node 11414616473</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.057895" lon="120.753610"><ele>1547</ele><name>天通山</name></wpt>
+<wpt lat="23.067243" lon="120.752803"><name>登山口（藤枝林道）</name></wpt>
+<trk><name>中級山 天通山：由藤枝林道</name>
+<trkseg>
+<trkpt lat="23.067243" lon="120.752803"><ele>1558</ele></trkpt>
+<trkpt lat="23.067262" lon="120.753291"><ele>1546</ele></trkpt>
+<trkpt lat="23.067287" lon="120.753778"><ele>1548</ele></trkpt>
+<trkpt lat="23.067100" lon="120.754193"><ele>1537</ele></trkpt>
+<trkpt lat="23.066760" lon="120.754513"><ele>1528</ele></trkpt>
+<trkpt lat="23.066534" lon="120.754910"><ele>1535</ele></trkpt>
+<trkpt lat="23.066429" lon="120.755379"><ele>1533</ele></trkpt>
+<trkpt lat="23.066460" lon="120.755845"><ele>1542</ele></trkpt>
+<trkpt lat="23.066660" lon="120.756205"><ele>1554</ele></trkpt>
+<trkpt lat="23.066795" lon="120.756626"><ele>1548</ele></trkpt>
+<trkpt lat="23.066544" lon="120.757015"><ele>1519</ele></trkpt>
+<trkpt lat="23.066369" lon="120.757404"><ele>1529</ele></trkpt>
+<trkpt lat="23.066334" lon="120.757835"><ele>1537</ele></trkpt>
+<trkpt lat="23.065904" lon="120.757974"><ele>1513</ele></trkpt>
+<trkpt lat="23.065486" lon="120.758116"><ele>1514</ele></trkpt>
+<trkpt lat="23.065128" lon="120.757865"><ele>1496</ele></trkpt>
+<trkpt lat="23.064780" lon="120.757841"><ele>1504</ele></trkpt>
+<trkpt lat="23.064455" lon="120.757802"><ele>1497</ele></trkpt>
+<trkpt lat="23.064156" lon="120.757444"><ele>1480</ele></trkpt>
+<trkpt lat="23.063877" lon="120.757060"><ele>1485</ele></trkpt>
+<trkpt lat="23.063472" lon="120.756969"><ele>1497</ele></trkpt>
+<trkpt lat="23.063055" lon="120.756842"><ele>1495</ele></trkpt>
+<trkpt lat="23.062786" lon="120.756463"><ele>1505</ele></trkpt>
+<trkpt lat="23.062958" lon="120.756059"><ele>1485</ele></trkpt>
+<trkpt lat="23.062879" lon="120.755638"><ele>1472</ele></trkpt>
+<trkpt lat="23.062541" lon="120.755316"><ele>1477</ele></trkpt>
+<trkpt lat="23.062170" lon="120.755052"><ele>1477</ele></trkpt>
+<trkpt lat="23.061825" lon="120.754748"><ele>1468</ele></trkpt>
+<trkpt lat="23.061379" lon="120.754769"><ele>1468</ele></trkpt>
+<trkpt lat="23.060963" lon="120.754861"><ele>1461</ele></trkpt>
+<trkpt lat="23.060643" lon="120.754519"><ele>1443</ele></trkpt>
+<trkpt lat="23.060324" lon="120.754176"><ele>1448</ele></trkpt>
+<trkpt lat="23.059926" lon="120.754137"><ele>1461</ele></trkpt>
+<trkpt lat="23.059570" lon="120.754401"><ele>1459</ele></trkpt>
+<trkpt lat="23.059142" lon="120.754401"><ele>1449</ele></trkpt>
+<trkpt lat="23.058787" lon="120.754122"><ele>1450</ele></trkpt>
+<trkpt lat="23.058647" lon="120.753671"><ele>1444</ele></trkpt>
+<trkpt lat="23.058530" lon="120.753218"><ele>1449</ele></trkpt>
+<trkpt lat="23.058169" lon="120.753354"><ele>1487</ele></trkpt>
+<trkpt lat="23.057895" lon="120.753610"><ele>1527</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

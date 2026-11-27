@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 東穗山：東穗山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549180"><text>OpenStreetMap node 2482549180</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.653657" lon="121.266903"><ele>1723</ele><name>東穗山</name></wpt>
+<wpt lat="24.657445" lon="121.275122"><name>登山口（秀巒道路）</name></wpt>
+<trk><name>中級山 東穗山：東穗山登山路線</name>
+<trkseg>
+<trkpt lat="24.657445" lon="121.275122"><ele>1316</ele></trkpt>
+<trkpt lat="24.657104" lon="121.274810"><ele>1335</ele></trkpt>
+<trkpt lat="24.656720" lon="121.274999"><ele>1337</ele></trkpt>
+<trkpt lat="24.656525" lon="121.274634"><ele>1354</ele></trkpt>
+<trkpt lat="24.656261" lon="121.274246"><ele>1366</ele></trkpt>
+<trkpt lat="24.656119" lon="121.273783"><ele>1381</ele></trkpt>
+<trkpt lat="24.656049" lon="121.273323"><ele>1399</ele></trkpt>
+<trkpt lat="24.655898" lon="121.272922"><ele>1421</ele></trkpt>
+<trkpt lat="24.655814" lon="121.272524"><ele>1435</ele></trkpt>
+<trkpt lat="24.655904" lon="121.272067"><ele>1449</ele></trkpt>
+<trkpt lat="24.656082" lon="121.271651"><ele>1469</ele></trkpt>
+<trkpt lat="24.656249" lon="121.271233"><ele>1498</ele></trkpt>
+<trkpt lat="24.656255" lon="121.270775"><ele>1519</ele></trkpt>
+<trkpt lat="24.656307" lon="121.270383"><ele>1531</ele></trkpt>
+<trkpt lat="24.656149" lon="121.270100"><ele>1548</ele></trkpt>
+<trkpt lat="24.655952" lon="121.269688"><ele>1560</ele></trkpt>
+<trkpt lat="24.655518" lon="121.269680"><ele>1584</ele></trkpt>
+<trkpt lat="24.655264" lon="121.269377"><ele>1600</ele></trkpt>
+<trkpt lat="24.655135" lon="121.268908"><ele>1619</ele></trkpt>
+<trkpt lat="24.655120" lon="121.268421"><ele>1635</ele></trkpt>
+<trkpt lat="24.655029" lon="121.267952"><ele>1653</ele></trkpt>
+<trkpt lat="24.654903" lon="121.267490"><ele>1672</ele></trkpt>
+<trkpt lat="24.654629" lon="121.267239"><ele>1688</ele></trkpt>
+<trkpt lat="24.654190" lon="121.267161"><ele>1712</ele></trkpt>
+<trkpt lat="24.653786" lon="121.266954"><ele>1718</ele></trkpt>
+<trkpt lat="24.653657" lon="121.266903"><ele>1719</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

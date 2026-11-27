@@ -214,7 +214,7 @@ def hot_springs() -> dict:
     return data
 
 
-_FILE_OK = re.compile(r"(?:osm|small|hs|ot|ft|ap)-\d{1,12}(?:-\d)?\.gpx")
+_FILE_OK = re.compile(r"(?:osm|small|hs|ot|ft|ap|mid)-\d{1,12}(?:-\d)?\.gpx")
 
 
 # 名稱太籠統（看不出是哪裡的步道）就不列在「更多步道」
@@ -270,6 +270,49 @@ def desserts() -> dict:
     for s in data["shops"]:
         s["nav_url"] = nav_url(s["lat"], s["lon"])
     return data
+
+
+@lru_cache(maxsize=1)
+def mid_peaks() -> dict:
+    """全台中級山（海拔 1,000～2,999 公尺具名山頭）與登頂路線（scripts/build_mid_peaks.py 產生）。"""
+    try:
+        data = _load("mid_peaks.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "peaks": []}
+    # 數值欄位不合格的山頭略過：一筆壞資料不該讓整個 /api/mid 回 500
+    data["peaks"] = [p for p in data["peaks"] if isinstance(p, dict) and isinstance(p.get("name"), str)
+                     and all(isinstance(p.get(k), (int, float)) and not isinstance(p.get(k), bool)
+                             for k in ("id", "ele", "lat", "lon"))]
+    for p in data["peaks"]:
+        p["map_url"] = f"{GMAPS}{p['lat']},{p['lon']}"
+        p["osm_url"] = f"https://www.openstreetmap.org/node/{int(p['id'])}"
+        p["band"] = min(2500, max(1000, int(p["ele"]) // 500 * 500))
+        p["high_altitude"] = p["ele"] >= HIGH_ALTITUDE_M
+        p["tracks"] = []
+        for r in p.pop("routes", []):
+            if not _ok_track(r):   # 檔名或數值不合格的路線略過（防建置資料被汙染）
+                continue
+            th = r["trailhead"]
+            x = {k: r[k] for k in ("file", "label", "trail_name", "road_name", "distance_km", "ascent_m", "descent_m",
+                                   "max_ele_m", "start_ele_m", "trailhead", "road_to_summit") if k in r}
+            x["trailhead_map_url"] = f"{GMAPS}{th['lat']},{th['lon']}"
+            x["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
+            x.update(effort(x["distance_km"], x["ascent_m"]) or {})
+            x.update(times(x["distance_km"], x["ascent_m"], x["descent_m"], out_and_back=True))
+            p["tracks"].append(x)
+        p["track"] = p["tracks"][0] if p["tracks"] else None
+    return data
+
+
+def search_mid_peaks(keyword: str = "", county: str = "", min_ele: int = 0, max_ele: int = 3000,
+                     max_level: int = 6, with_route: bool = False) -> list[dict]:
+    out = []
+    for p in mid_peaks()["peaks"]:
+        lvl = (p["track"] or {}).get("effort_level")
+        if (_match(keyword, p["name"] + p.get("alias", "")) and _match(county, p["county"]) and min_ele <= p["ele"] < max_ele
+                and (not with_route or p["track"]) and (max_level >= 6 or (lvl is not None and lvl <= max_level))):
+            out.append(p)
+    return out
 
 
 def search_desserts(keyword: str = "", county: str = "", kind: str = "") -> list[dict]:

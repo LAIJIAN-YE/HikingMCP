@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 稍來坑山南峰：由東關路三段崑崙巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10289741133"><text>OpenStreetMap node 10289741133</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.195222" lon="120.895028"><ele>1105</ele><name>稍來坑山南峰</name></wpt>
+<wpt lat="24.198022" lon="120.894132"><name>登山口（東關路三段崑崙巷）</name></wpt>
+<trk><name>中級山 稍來坑山南峰：由東關路三段崑崙巷</name>
+<trkseg>
+<trkpt lat="24.198022" lon="120.894132"><ele>1112</ele></trkpt>
+<trkpt lat="24.197591" lon="120.894002"><ele>1112</ele></trkpt>
+<trkpt lat="24.197285" lon="120.894083"><ele>1116</ele></trkpt>
+<trkpt lat="24.196930" lon="120.894369"><ele>1103</ele></trkpt>
+<trkpt lat="24.196600" lon="120.894622"><ele>1083</ele></trkpt>
+<trkpt lat="24.196210" lon="120.894717"><ele>1077</ele></trkpt>
+<trkpt lat="24.195805" lon="120.894760"><ele>1087</ele></trkpt>
+<trkpt lat="24.195391" lon="120.894951"><ele>1101</ele></trkpt>
+<trkpt lat="24.195222" lon="120.895028"><ele>1104</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

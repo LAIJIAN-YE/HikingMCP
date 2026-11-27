@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西關刀山南峰：路線 2</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482643464"><text>OpenStreetMap node 2482643464</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.998814" lon="120.998601"><ele>1104</ele><name>西關刀山南峰</name></wpt>
+<wpt lat="23.986617" lon="120.999378"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 西關刀山南峰：路線 2</name>
+<trkseg>
+<trkpt lat="23.986617" lon="120.999378"><ele>538</ele></trkpt>
+<trkpt lat="23.987014" lon="120.999148"><ele>549</ele></trkpt>
+<trkpt lat="23.987183" lon="120.998718"><ele>559</ele></trkpt>
+<trkpt lat="23.987602" lon="120.998598"><ele>567</ele></trkpt>
+<trkpt lat="23.988026" lon="120.998474"><ele>575</ele></trkpt>
+<trkpt lat="23.988447" lon="120.998551"><ele>587</ele></trkpt>
+<trkpt lat="23.988747" lon="120.998198"><ele>618</ele></trkpt>
+<trkpt lat="23.989037" lon="120.997822"><ele>644</ele></trkpt>
+<trkpt lat="23.989313" lon="120.997434"><ele>679</ele></trkpt>
+<trkpt lat="23.989710" lon="120.997246"><ele>711</ele></trkpt>
+<trkpt lat="23.990091" lon="120.996984"><ele>737</ele></trkpt>
+<trkpt lat="23.990509" lon="120.996812"><ele>777</ele></trkpt>
+<trkpt lat="23.990943" lon="120.996707"><ele>809</ele></trkpt>
+<trkpt lat="23.991392" lon="120.996736"><ele>828</ele></trkpt>
+<trkpt lat="23.991841" lon="120.996765"><ele>856</ele></trkpt>
+<trkpt lat="23.992291" lon="120.996757"><ele>886</ele></trkpt>
+<trkpt lat="23.992730" lon="120.996813"><ele>902</ele></trkpt>
+<trkpt lat="23.993160" lon="120.996950"><ele>924</ele></trkpt>
+<trkpt lat="23.993604" lon="120.997031"><ele>948</ele></trkpt>
+<trkpt lat="23.994041" lon="120.997139"><ele>959</ele></trkpt>
+<trkpt lat="23.994463" lon="120.997309"><ele>976</ele></trkpt>
+<trkpt lat="23.994883" lon="120.997485"><ele>997</ele></trkpt>
+<trkpt lat="23.995303" lon="120.997658"><ele>1017</ele></trkpt>
+<trkpt lat="23.995689" lon="120.997899"><ele>1038</ele></trkpt>
+<trkpt lat="23.996060" lon="120.997716"><ele>1048</ele></trkpt>
+<trkpt lat="23.996446" lon="120.997933"><ele>1064</ele></trkpt>
+<trkpt lat="23.996810" lon="120.998220"><ele>1079</ele></trkpt>
+<trkpt lat="23.997193" lon="120.998463"><ele>1091</ele></trkpt>
+<trkpt lat="23.997642" lon="120.998488"><ele>1093</ele></trkpt>
+<trkpt lat="23.998088" lon="120.998555"><ele>1098</ele></trkpt>
+<trkpt lat="23.998534" lon="120.998607"><ele>1102</ele></trkpt>
+<trkpt lat="23.998830" lon="120.998599"><ele>1103</ele></trkpt>
+<trkpt lat="23.998814" lon="120.998601"><ele>1103</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

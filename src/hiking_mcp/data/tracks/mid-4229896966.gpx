@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 內鳥嘴山西南峰：下切過溪</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4229896966"><text>OpenStreetMap node 4229896966</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.724070" lon="121.278930"><ele>1021</ele><name>內鳥嘴山西南峰</name></wpt>
+<wpt lat="24.718659" lon="121.284412"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 內鳥嘴山西南峰：下切過溪</name>
+<trkseg>
+<trkpt lat="24.718659" lon="121.284412"><ele>839</ele></trkpt>
+<trkpt lat="24.718966" lon="121.284107"><ele>837</ele></trkpt>
+<trkpt lat="24.719114" lon="121.283659"><ele>837</ele></trkpt>
+<trkpt lat="24.719432" lon="121.283333"><ele>832</ele></trkpt>
+<trkpt lat="24.719764" lon="121.283003"><ele>822</ele></trkpt>
+<trkpt lat="24.720108" lon="121.282805"><ele>794</ele></trkpt>
+<trkpt lat="24.720536" lon="121.282729"><ele>787</ele></trkpt>
+<trkpt lat="24.720947" lon="121.282571"><ele>804</ele></trkpt>
+<trkpt lat="24.721186" lon="121.282880"><ele>832</ele></trkpt>
+<trkpt lat="24.721583" lon="121.282797"><ele>852</ele></trkpt>
+<trkpt lat="24.721725" lon="121.283209"><ele>848</ele></trkpt>
+<trkpt lat="24.722149" lon="121.283324"><ele>865</ele></trkpt>
+<trkpt lat="24.722461" lon="121.283637"><ele>878</ele></trkpt>
+<trkpt lat="24.722857" lon="121.283676"><ele>902</ele></trkpt>
+<trkpt lat="24.723286" lon="121.283529"><ele>937</ele></trkpt>
+<trkpt lat="24.723693" lon="121.283472"><ele>974</ele></trkpt>
+<trkpt lat="24.724127" lon="121.283341"><ele>1004</ele></trkpt>
+<trkpt lat="24.724511" lon="121.283114"><ele>1040</ele></trkpt>
+<trkpt lat="24.724934" lon="121.283005"><ele>1064</ele></trkpt>
+<trkpt lat="24.725359" lon="121.282952"><ele>1074</ele></trkpt>
+<trkpt lat="24.725698" lon="121.282629"><ele>1071</ele></trkpt>
+<trkpt lat="24.725830" lon="121.282218"><ele>1068</ele></trkpt>
+<trkpt lat="24.725636" lon="121.281771"><ele>1051</ele></trkpt>
+<trkpt lat="24.725412" lon="121.281343"><ele>1050</ele></trkpt>
+<trkpt lat="24.725147" lon="121.280943"><ele>1036</ele></trkpt>
+<trkpt lat="24.724889" lon="121.280539"><ele>1026</ele></trkpt>
+<trkpt lat="24.724573" lon="121.280187"><ele>1023</ele></trkpt>
+<trkpt lat="24.724258" lon="121.279835"><ele>1015</ele></trkpt>
+<trkpt lat="24.724175" lon="121.279388"><ele>1011</ele></trkpt>
+<trkpt lat="24.724112" lon="121.278933"><ele>1007</ele></trkpt>
+<trkpt lat="24.724070" lon="121.278930"><ele>1008</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

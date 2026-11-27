@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 二櫃山：二櫃山路徑</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10250448855"><text>OpenStreetMap node 10250448855</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.136609" lon="120.872837"><ele>1016</ele><name>二櫃山</name></wpt>
+<wpt lat="24.137630" lon="120.875828"><name>登山口（豐埔公路）</name></wpt>
+<trk><name>中級山 二櫃山：二櫃山路徑</name>
+<trkseg>
+<trkpt lat="24.137630" lon="120.875828"><ele>862</ele></trkpt>
+<trkpt lat="24.137272" lon="120.876069"><ele>869</ele></trkpt>
+<trkpt lat="24.136979" lon="120.875767"><ele>895</ele></trkpt>
+<trkpt lat="24.137139" lon="120.875314"><ele>915</ele></trkpt>
+<trkpt lat="24.137400" lon="120.874923"><ele>927</ele></trkpt>
+<trkpt lat="24.137484" lon="120.874505"><ele>957</ele></trkpt>
+<trkpt lat="24.137340" lon="120.874063"><ele>962</ele></trkpt>
+<trkpt lat="24.136987" lon="120.873816"><ele>978</ele></trkpt>
+<trkpt lat="24.136681" lon="120.873521"><ele>981</ele></trkpt>
+<trkpt lat="24.136628" lon="120.873060"><ele>1001</ele></trkpt>
+<trkpt lat="24.136609" lon="120.872837"><ele>1006</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 三叉崙山：由龍鳳巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5297454965"><text>OpenStreetMap node 5297454965</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.658073" lon="120.776527"><ele>1820</ele><name>三叉崙山</name></wpt>
+<wpt lat="23.655345" lon="120.782790"><name>登山口（龍鳳巷）</name></wpt>
+<trk><name>中級山 三叉崙山：由龍鳳巷</name>
+<trkseg>
+<trkpt lat="23.655345" lon="120.782790"><ele>1716</ele></trkpt>
+<trkpt lat="23.655174" lon="120.782406"><ele>1728</ele></trkpt>
+<trkpt lat="23.654911" lon="120.782095"><ele>1735</ele></trkpt>
+<trkpt lat="23.655004" lon="120.781672"><ele>1726</ele></trkpt>
+<trkpt lat="23.654876" lon="120.781212"><ele>1735</ele></trkpt>
+<trkpt lat="23.654799" lon="120.780755"><ele>1754</ele></trkpt>
+<trkpt lat="23.654975" lon="120.780388"><ele>1760</ele></trkpt>
+<trkpt lat="23.654889" lon="120.779995"><ele>1769</ele></trkpt>
+<trkpt lat="23.654865" lon="120.779601"><ele>1775</ele></trkpt>
+<trkpt lat="23.655156" lon="120.779449"><ele>1771</ele></trkpt>
+<trkpt lat="23.655541" lon="120.779241"><ele>1760</ele></trkpt>
+<trkpt lat="23.655916" lon="120.778973"><ele>1759</ele></trkpt>
+<trkpt lat="23.656237" lon="120.778656"><ele>1765</ele></trkpt>
+<trkpt lat="23.656534" lon="120.778336"><ele>1780</ele></trkpt>
+<trkpt lat="23.656748" lon="120.778037"><ele>1789</ele></trkpt>
+<trkpt lat="23.657095" lon="120.777724"><ele>1802</ele></trkpt>
+<trkpt lat="23.657440" lon="120.777410"><ele>1814</ele></trkpt>
+<trkpt lat="23.657787" lon="120.777098"><ele>1826</ele></trkpt>
+<trkpt lat="23.657842" lon="120.776704"><ele>1831</ele></trkpt>
+<trkpt lat="23.658073" lon="120.776527"><ele>1828</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

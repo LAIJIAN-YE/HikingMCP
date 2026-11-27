@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 龍鳳山：由龍鳳巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5297452494"><text>OpenStreetMap node 5297452494</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.655019" lon="120.781600"><ele>1716</ele><name>龍鳳山</name></wpt>
+<wpt lat="23.654969" lon="120.778500"><name>登山口（龍鳳巷）</name></wpt>
+<trk><name>中級山 龍鳳山：由龍鳳巷</name>
+<trkseg>
+<trkpt lat="23.654969" lon="120.778500"><ele>1703</ele></trkpt>
+<trkpt lat="23.655416" lon="120.778457"><ele>1724</ele></trkpt>
+<trkpt lat="23.655698" lon="120.778623"><ele>1751</ele></trkpt>
+<trkpt lat="23.655407" lon="120.778968"><ele>1752</ele></trkpt>
+<trkpt lat="23.654964" lon="120.778993"><ele>1757</ele></trkpt>
+<trkpt lat="23.654926" lon="120.779228"><ele>1771</ele></trkpt>
+<trkpt lat="23.654841" lon="120.779642"><ele>1775</ele></trkpt>
+<trkpt lat="23.654930" lon="120.780014"><ele>1767</ele></trkpt>
+<trkpt lat="23.654965" lon="120.780434"><ele>1760</ele></trkpt>
+<trkpt lat="23.654796" lon="120.780804"><ele>1752</ele></trkpt>
+<trkpt lat="23.654881" lon="120.781260"><ele>1733</ele></trkpt>
+<trkpt lat="23.655019" lon="120.781600"><ele>1726</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

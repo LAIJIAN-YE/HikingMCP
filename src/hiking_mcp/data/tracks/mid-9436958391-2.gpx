@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 細道邦山南峰：東興產業道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9436958391"><text>OpenStreetMap node 9436958391</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.382342" lon="120.907517"><ele>1066</ele><name>細道邦山南峰</name></wpt>
+<wpt lat="24.378765" lon="120.903030"><name>登山口（東興產業道路）</name></wpt>
+<trk><name>中級山 細道邦山南峰：東興產業道路</name>
+<trkseg>
+<trkpt lat="24.378765" lon="120.903030"><ele>825</ele></trkpt>
+<trkpt lat="24.378339" lon="120.903172"><ele>828</ele></trkpt>
+<trkpt lat="24.377952" lon="120.903401"><ele>835</ele></trkpt>
+<trkpt lat="24.378298" lon="120.903628"><ele>841</ele></trkpt>
+<trkpt lat="24.378716" lon="120.903779"><ele>849</ele></trkpt>
+<trkpt lat="24.379122" lon="120.903963"><ele>858</ele></trkpt>
+<trkpt lat="24.379544" lon="120.904101"><ele>865</ele></trkpt>
+<trkpt lat="24.379929" lon="120.904327"><ele>873</ele></trkpt>
+<trkpt lat="24.379564" lon="120.904544"><ele>882</ele></trkpt>
+<trkpt lat="24.379177" lon="120.904735"><ele>889</ele></trkpt>
+<trkpt lat="24.378793" lon="120.904943"><ele>900</ele></trkpt>
+<trkpt lat="24.378463" lon="120.905257"><ele>908</ele></trkpt>
+<trkpt lat="24.378214" lon="120.905653"><ele>920</ele></trkpt>
+<trkpt lat="24.377851" lon="120.905911"><ele>927</ele></trkpt>
+<trkpt lat="24.377784" lon="120.906254"><ele>937</ele></trkpt>
+<trkpt lat="24.378203" lon="120.906425"><ele>946</ele></trkpt>
+<trkpt lat="24.378425" lon="120.906618"><ele>954</ele></trkpt>
+<trkpt lat="24.378057" lon="120.906883"><ele>962</ele></trkpt>
+<trkpt lat="24.377708" lon="120.907184"><ele>969</ele></trkpt>
+<trkpt lat="24.377294" lon="120.907355"><ele>972</ele></trkpt>
+<trkpt lat="24.376876" lon="120.907524"><ele>980</ele></trkpt>
+<trkpt lat="24.376498" lon="120.907782"><ele>990</ele></trkpt>
+<trkpt lat="24.376574" lon="120.908074"><ele>1002</ele></trkpt>
+<trkpt lat="24.377003" lon="120.908212"><ele>1007</ele></trkpt>
+<trkpt lat="24.377444" lon="120.908277"><ele>1008</ele></trkpt>
+<trkpt lat="24.377871" lon="120.908363"><ele>1011</ele></trkpt>
+<trkpt lat="24.378288" lon="120.908439"><ele>1011</ele></trkpt>
+<trkpt lat="24.378719" lon="120.908538"><ele>1015</ele></trkpt>
+<trkpt lat="24.379162" lon="120.908506"><ele>1016</ele></trkpt>
+<trkpt lat="24.379589" lon="120.908643"><ele>1016</ele></trkpt>
+<trkpt lat="24.380033" lon="120.908591"><ele>1012</ele></trkpt>
+<trkpt lat="24.380454" lon="120.908427"><ele>1013</ele></trkpt>
+<trkpt lat="24.380885" lon="120.908285"><ele>1010</ele></trkpt>
+<trkpt lat="24.381301" lon="120.908109"><ele>1024</ele></trkpt>
+<trkpt lat="24.381590" lon="120.907731"><ele>1035</ele></trkpt>
+<trkpt lat="24.381924" lon="120.907656"><ele>1050</ele></trkpt>
+<trkpt lat="24.382260" lon="120.907630"><ele>1059</ele></trkpt>
+<trkpt lat="24.382342" lon="120.907517"><ele>1062</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 桐子林山：由太平巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10271372979"><text>OpenStreetMap node 10271372979</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.582414" lon="120.895731"><ele>1060</ele><name>桐子林山</name></wpt>
+<wpt lat="23.584035" lon="120.888346"><name>登山口（太平巷）</name></wpt>
+<trk><name>中級山 桐子林山：由太平巷</name>
+<trkseg>
+<trkpt lat="23.584035" lon="120.888346"><ele>788</ele></trkpt>
+<trkpt lat="23.583912" lon="120.888770"><ele>789</ele></trkpt>
+<trkpt lat="23.584043" lon="120.889239"><ele>791</ele></trkpt>
+<trkpt lat="23.583794" lon="120.889542"><ele>798</ele></trkpt>
+<trkpt lat="23.583347" lon="120.889522"><ele>803</ele></trkpt>
+<trkpt lat="23.582991" lon="120.889618"><ele>808</ele></trkpt>
+<trkpt lat="23.582659" lon="120.889896"><ele>810</ele></trkpt>
+<trkpt lat="23.582268" lon="120.890060"><ele>813</ele></trkpt>
+<trkpt lat="23.581861" lon="120.889852"><ele>815</ele></trkpt>
+<trkpt lat="23.581454" lon="120.889810"><ele>818</ele></trkpt>
+<trkpt lat="23.581586" lon="120.890229"><ele>819</ele></trkpt>
+<trkpt lat="23.581874" lon="120.890606"><ele>819</ele></trkpt>
+<trkpt lat="23.582182" lon="120.890963"><ele>822</ele></trkpt>
+<trkpt lat="23.582495" lon="120.891315"><ele>826</ele></trkpt>
+<trkpt lat="23.582711" lon="120.891726"><ele>822</ele></trkpt>
+<trkpt lat="23.582919" lon="120.892148"><ele>834</ele></trkpt>
+<trkpt lat="23.583279" lon="120.892439"><ele>844</ele></trkpt>
+<trkpt lat="23.583041" lon="120.892553"><ele>856</ele></trkpt>
+<trkpt lat="23.583210" lon="120.892747"><ele>863</ele></trkpt>
+<trkpt lat="23.583479" lon="120.893060"><ele>874</ele></trkpt>
+<trkpt lat="23.583110" lon="120.893274"><ele>884</ele></trkpt>
+<trkpt lat="23.582670" lon="120.893253"><ele>885</ele></trkpt>
+<trkpt lat="23.582230" lon="120.893149"><ele>890</ele></trkpt>
+<trkpt lat="23.581964" lon="120.893362"><ele>898</ele></trkpt>
+<trkpt lat="23.581805" lon="120.893606"><ele>905</ele></trkpt>
+<trkpt lat="23.582247" lon="120.893562"><ele>903</ele></trkpt>
+<trkpt lat="23.582690" lon="120.893626"><ele>901</ele></trkpt>
+<trkpt lat="23.583129" lon="120.893726"><ele>907</ele></trkpt>
+<trkpt lat="23.583573" lon="120.893703"><ele>918</ele></trkpt>
+<trkpt lat="23.583897" lon="120.893387"><ele>923</ele></trkpt>
+<trkpt lat="23.584192" lon="120.893016"><ele>914</ele></trkpt>
+<trkpt lat="23.584556" lon="120.892743"><ele>920</ele></trkpt>
+<trkpt lat="23.584936" lon="120.892591"><ele>911</ele></trkpt>
+<trkpt lat="23.585348" lon="120.892772"><ele>913</ele></trkpt>
+<trkpt lat="23.585683" lon="120.893096"><ele>920</ele></trkpt>
+<trkpt lat="23.585765" lon="120.893527"><ele>930</ele></trkpt>
+<trkpt lat="23.585412" lon="120.893828"><ele>941</ele></trkpt>
+<trkpt lat="23.585241" lon="120.894270"><ele>936</ele></trkpt>
+<trkpt lat="23.585102" lon="120.894689"><ele>939</ele></trkpt>
+<trkpt lat="23.584694" lon="120.894791"><ele>968</ele></trkpt>
+<trkpt lat="23.584524" lon="120.895241"><ele>949</ele></trkpt>
+<trkpt lat="23.584221" lon="120.895593"><ele>964</ele></trkpt>
+<trkpt lat="23.583817" lon="120.895798"><ele>974</ele></trkpt>
+<trkpt lat="23.583454" lon="120.896083"><ele>970</ele></trkpt>
+<trkpt lat="23.583123" lon="120.896166"><ele>982</ele></trkpt>
+<trkpt lat="23.582867" lon="120.895914"><ele>1009</ele></trkpt>
+<trkpt lat="23.582876" lon="120.895602"><ele>1021</ele></trkpt>
+<trkpt lat="23.582513" lon="120.895734"><ele>1036</ele></trkpt>
+<trkpt lat="23.582414" lon="120.895731"><ele>1043</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 巴庫拉斯山：巴庫拉斯聯絡道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9215941375"><text>OpenStreetMap node 9215941375</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.798050" lon="121.001679"><ele>1017</ele><name>巴庫拉斯山</name></wpt>
+<wpt lat="23.794078" lon="120.994107"><name>登山口（台16線臨29便道）</name></wpt>
+<trk><name>中級山 巴庫拉斯山：巴庫拉斯聯絡道</name>
+<trkseg>
+<trkpt lat="23.794078" lon="120.994107"><ele>583</ele></trkpt>
+<trkpt lat="23.793988" lon="120.994565"><ele>583</ele></trkpt>
+<trkpt lat="23.794273" lon="120.994942"><ele>597</ele></trkpt>
+<trkpt lat="23.794537" lon="120.995335"><ele>603</ele></trkpt>
+<trkpt lat="23.794663" lon="120.995791"><ele>614</ele></trkpt>
+<trkpt lat="23.794844" lon="120.996231"><ele>620</ele></trkpt>
+<trkpt lat="23.795142" lon="120.996576"><ele>625</ele></trkpt>
+<trkpt lat="23.795495" lon="120.996826"><ele>635</ele></trkpt>
+<trkpt lat="23.795216" lon="120.996471"><ele>630</ele></trkpt>
+<trkpt lat="23.795220" lon="120.996165"><ele>634</ele></trkpt>
+<trkpt lat="23.795540" lon="120.996247"><ele>645</ele></trkpt>
+<trkpt lat="23.795523" lon="120.995772"><ele>654</ele></trkpt>
+<trkpt lat="23.795315" lon="120.995368"><ele>653</ele></trkpt>
+<trkpt lat="23.795269" lon="120.994880"><ele>656</ele></trkpt>
+<trkpt lat="23.795200" lon="120.994406"><ele>665</ele></trkpt>
+<trkpt lat="23.795340" lon="120.994791"><ele>663</ele></trkpt>
+<trkpt lat="23.795573" lon="120.995209"><ele>672</ele></trkpt>
+<trkpt lat="23.795767" lon="120.995652"><ele>677</ele></trkpt>
+<trkpt lat="23.796009" lon="120.996060"><ele>686</ele></trkpt>
+<trkpt lat="23.795976" lon="120.995708"><ele>691</ele></trkpt>
+<trkpt lat="23.795933" lon="120.995218"><ele>696</ele></trkpt>
+<trkpt lat="23.795840" lon="120.994740"><ele>698</ele></trkpt>
+<trkpt lat="23.795978" lon="120.994642"><ele>704</ele></trkpt>
+<trkpt lat="23.796300" lon="120.994983"><ele>715</ele></trkpt>
+<trkpt lat="23.796645" lon="120.995298"><ele>725</ele></trkpt>
+<trkpt lat="23.796948" lon="120.995654"><ele>739</ele></trkpt>
+<trkpt lat="23.797131" lon="120.996103"><ele>748</ele></trkpt>
+<trkpt lat="23.797463" lon="120.996393"><ele>756</ele></trkpt>
+<trkpt lat="23.797685" lon="120.996346"><ele>762</ele></trkpt>
+<trkpt lat="23.797563" lon="120.995901"><ele>775</ele></trkpt>
+<trkpt lat="23.797539" lon="120.995441"><ele>777</ele></trkpt>
+<trkpt lat="23.797705" lon="120.995686"><ele>785</ele></trkpt>
+<trkpt lat="23.798064" lon="120.995951"><ele>796</ele></trkpt>
+<trkpt lat="23.798074" lon="120.995706"><ele>804</ele></trkpt>
+<trkpt lat="23.798251" lon="120.995418"><ele>802</ele></trkpt>
+<trkpt lat="23.798370" lon="120.995876"><ele>821</ele></trkpt>
+<trkpt lat="23.798631" lon="120.996267"><ele>836</ele></trkpt>
+<trkpt lat="23.798816" lon="120.995891"><ele>844</ele></trkpt>
+<trkpt lat="23.798963" lon="120.995901"><ele>848</ele></trkpt>
+<trkpt lat="23.799201" lon="120.996257"><ele>864</ele></trkpt>
+<trkpt lat="23.799363" lon="120.995957"><ele>866</ele></trkpt>
+<trkpt lat="23.799448" lon="120.996427"><ele>888</ele></trkpt>
+<trkpt lat="23.799166" lon="120.996807"><ele>881</ele></trkpt>
+<trkpt lat="23.799015" lon="120.997266"><ele>890</ele></trkpt>
+<trkpt lat="23.798919" lon="120.997742"><ele>897</ele></trkpt>
+<trkpt lat="23.799097" lon="120.998106"><ele>898</ele></trkpt>
+<trkpt lat="23.799088" lon="120.998299"><ele>903</ele></trkpt>
+<trkpt lat="23.798994" lon="120.998738"><ele>909</ele></trkpt>
+<trkpt lat="23.798787" lon="120.999139"><ele>901</ele></trkpt>
+<trkpt lat="23.798544" lon="120.999536"><ele>903</ele></trkpt>
+<trkpt lat="23.798442" lon="120.999988"><ele>919</ele></trkpt>
+<trkpt lat="23.798408" lon="121.000460"><ele>946</ele></trkpt>
+<trkpt lat="23.798373" lon="121.000906"><ele>967</ele></trkpt>
+<trkpt lat="23.798211" lon="121.001337"><ele>995</ele></trkpt>
+<trkpt lat="23.798050" lon="121.001679"><ele>1008</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 西關刀山南峰：由石坑路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482643464"><text>OpenStreetMap node 2482643464</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.998814" lon="120.998601"><ele>1104</ele><name>西關刀山南峰</name></wpt>
+<wpt lat="24.000947" lon="121.002034"><name>登山口（石坑路）</name></wpt>
+<trk><name>中級山 西關刀山南峰：由石坑路</name>
+<trkseg>
+<trkpt lat="24.000947" lon="121.002034"><ele>1069</ele></trkpt>
+<trkpt lat="24.000605" lon="121.001724"><ele>1073</ele></trkpt>
+<trkpt lat="24.000387" lon="121.001304"><ele>1076</ele></trkpt>
+<trkpt lat="24.000334" lon="121.000815"><ele>1088</ele></trkpt>
+<trkpt lat="24.000072" lon="121.000439"><ele>1086</ele></trkpt>
+<trkpt lat="23.999805" lon="121.000044"><ele>1094</ele></trkpt>
+<trkpt lat="23.999531" lon="120.999667"><ele>1097</ele></trkpt>
+<trkpt lat="23.999132" lon="120.999489"><ele>1098</ele></trkpt>
+<trkpt lat="23.998700" lon="120.999369"><ele>1096</ele></trkpt>
+<trkpt lat="23.998287" lon="120.999176"><ele>1098</ele></trkpt>
+<trkpt lat="23.997903" lon="120.998923"><ele>1096</ele></trkpt>
+<trkpt lat="23.997525" lon="120.998657"><ele>1091</ele></trkpt>
+<trkpt lat="23.997854" lon="120.998520"><ele>1095</ele></trkpt>
+<trkpt lat="23.998300" lon="120.998587"><ele>1101</ele></trkpt>
+<trkpt lat="23.998748" lon="120.998596"><ele>1102</ele></trkpt>
+<trkpt lat="23.998814" lon="120.998601"><ele>1103</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

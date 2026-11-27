@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 良楠山：由阿其巴聯絡道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482557394"><text>OpenStreetMap node 2482557394</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.264134" lon="120.802230"><ele>1587</ele><name>良楠山</name></wpt>
+<wpt lat="23.264204" lon="120.813542"><name>登山口（阿其巴聯絡道）</name></wpt>
+<trk><name>中級山 良楠山：由阿其巴聯絡道</name>
+<trkseg>
+<trkpt lat="23.264204" lon="120.813542"><ele>991</ele></trkpt>
+<trkpt lat="23.263774" lon="120.813533"><ele>995</ele></trkpt>
+<trkpt lat="23.263375" lon="120.813387"><ele>1008</ele></trkpt>
+<trkpt lat="23.263221" lon="120.813058"><ele>1022</ele></trkpt>
+<trkpt lat="23.263615" lon="120.813139"><ele>1021</ele></trkpt>
+<trkpt lat="23.263936" lon="120.812798"><ele>1031</ele></trkpt>
+<trkpt lat="23.264363" lon="120.812738"><ele>1035</ele></trkpt>
+<trkpt lat="23.264802" lon="120.812646"><ele>1049</ele></trkpt>
+<trkpt lat="23.265251" lon="120.812646"><ele>1046</ele></trkpt>
+<trkpt lat="23.265099" lon="120.812493"><ele>1060</ele></trkpt>
+<trkpt lat="23.264675" lon="120.812337"><ele>1075</ele></trkpt>
+<trkpt lat="23.264267" lon="120.812133"><ele>1086</ele></trkpt>
+<trkpt lat="23.263878" lon="120.811895"><ele>1096</ele></trkpt>
+<trkpt lat="23.263702" lon="120.811472"><ele>1108</ele></trkpt>
+<trkpt lat="23.263784" lon="120.811041"><ele>1130</ele></trkpt>
+<trkpt lat="23.264148" lon="120.811292"><ele>1135</ele></trkpt>
+<trkpt lat="23.264535" lon="120.811506"><ele>1140</ele></trkpt>
+<trkpt lat="23.264965" lon="120.811431"><ele>1132</ele></trkpt>
+<trkpt lat="23.265004" lon="120.810962"><ele>1170</ele></trkpt>
+<trkpt lat="23.265103" lon="120.810494"><ele>1187</ele></trkpt>
+<trkpt lat="23.264980" lon="120.810036"><ele>1215</ele></trkpt>
+<trkpt lat="23.264998" lon="120.809549"><ele>1236</ele></trkpt>
+<trkpt lat="23.264894" lon="120.809094"><ele>1250</ele></trkpt>
+<trkpt lat="23.264778" lon="120.808652"><ele>1255</ele></trkpt>
+<trkpt lat="23.264871" lon="120.808179"><ele>1278</ele></trkpt>
+<trkpt lat="23.265082" lon="120.807753"><ele>1279</ele></trkpt>
+<trkpt lat="23.265120" lon="120.807295"><ele>1295</ele></trkpt>
+<trkpt lat="23.265026" lon="120.806825"><ele>1318</ele></trkpt>
+<trkpt lat="23.264913" lon="120.806362"><ele>1360</ele></trkpt>
+<trkpt lat="23.264929" lon="120.805880"><ele>1390</ele></trkpt>
+<trkpt lat="23.264940" lon="120.805461"><ele>1413</ele></trkpt>
+<trkpt lat="23.265080" lon="120.805075"><ele>1423</ele></trkpt>
+<trkpt lat="23.264851" lon="120.804671"><ele>1449</ele></trkpt>
+<trkpt lat="23.264731" lon="120.804212"><ele>1474</ele></trkpt>
+<trkpt lat="23.264759" lon="120.803744"><ele>1485</ele></trkpt>
+<trkpt lat="23.264558" lon="120.803339"><ele>1513</ele></trkpt>
+<trkpt lat="23.264344" lon="120.802912"><ele>1544</ele></trkpt>
+<trkpt lat="23.264171" lon="120.802507"><ele>1572</ele></trkpt>
+<trkpt lat="23.264134" lon="120.802230"><ele>1579</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

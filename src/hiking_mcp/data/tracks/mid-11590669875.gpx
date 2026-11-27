@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 南阿郡：南阿郡步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11590669875"><text>OpenStreetMap node 11590669875</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.394513" lon="120.647907"><ele>1163</ele><name>南阿郡</name></wpt>
+<wpt lat="23.397915" lon="120.648139"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 南阿郡：南阿郡步道</name>
+<trkseg>
+<trkpt lat="23.397915" lon="120.648139"><ele>1120</ele></trkpt>
+<trkpt lat="23.397630" lon="120.647785"><ele>1134</ele></trkpt>
+<trkpt lat="23.397301" lon="120.647494"><ele>1139</ele></trkpt>
+<trkpt lat="23.396868" lon="120.647407"><ele>1134</ele></trkpt>
+<trkpt lat="23.396421" lon="120.647462"><ele>1132</ele></trkpt>
+<trkpt lat="23.395990" lon="120.647355"><ele>1133</ele></trkpt>
+<trkpt lat="23.395551" lon="120.647455"><ele>1139</ele></trkpt>
+<trkpt lat="23.395117" lon="120.647579"><ele>1150</ele></trkpt>
+<trkpt lat="23.394753" lon="120.647799"><ele>1154</ele></trkpt>
+<trkpt lat="23.394513" lon="120.647907"><ele>1157</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

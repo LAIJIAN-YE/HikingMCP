@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 虱石山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482566498"><text>OpenStreetMap node 2482566498</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.458595" lon="120.742720"><ele>1122</ele><name>虱石山</name></wpt>
+<wpt lat="23.452067" lon="120.735197"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 虱石山：路線 1</name>
+<trkseg>
+<trkpt lat="23.452067" lon="120.735197"><ele>816</ele></trkpt>
+<trkpt lat="23.452457" lon="120.735324"><ele>810</ele></trkpt>
+<trkpt lat="23.452866" lon="120.735289"><ele>810</ele></trkpt>
+<trkpt lat="23.453244" lon="120.735095"><ele>812</ele></trkpt>
+<trkpt lat="23.453501" lon="120.734863"><ele>825</ele></trkpt>
+<trkpt lat="23.453939" lon="120.734964"><ele>827</ele></trkpt>
+<trkpt lat="23.454340" lon="120.735181"><ele>829</ele></trkpt>
+<trkpt lat="23.454741" lon="120.735360"><ele>834</ele></trkpt>
+<trkpt lat="23.455056" lon="120.735693"><ele>835</ele></trkpt>
+<trkpt lat="23.455363" lon="120.736041"><ele>846</ele></trkpt>
+<trkpt lat="23.455365" lon="120.736517"><ele>845</ele></trkpt>
+<trkpt lat="23.455647" lon="120.736895"><ele>852</ele></trkpt>
+<trkpt lat="23.456024" lon="120.736887"><ele>862</ele></trkpt>
+<trkpt lat="23.456407" lon="120.736694"><ele>869</ele></trkpt>
+<trkpt lat="23.456693" lon="120.737050"><ele>866</ele></trkpt>
+<trkpt lat="23.456870" lon="120.737454"><ele>869</ele></trkpt>
+<trkpt lat="23.457298" lon="120.737588"><ele>873</ele></trkpt>
+<trkpt lat="23.457733" lon="120.737485"><ele>892</ele></trkpt>
+<trkpt lat="23.458127" lon="120.737704"><ele>896</ele></trkpt>
+<trkpt lat="23.458454" lon="120.738004"><ele>889</ele></trkpt>
+<trkpt lat="23.458789" lon="120.738319"><ele>893</ele></trkpt>
+<trkpt lat="23.459131" lon="120.738620"><ele>903</ele></trkpt>
+<trkpt lat="23.459440" lon="120.738952"><ele>916</ele></trkpt>
+<trkpt lat="23.459860" lon="120.739121"><ele>926</ele></trkpt>
+<trkpt lat="23.460259" lon="120.739335"><ele>923</ele></trkpt>
+<trkpt lat="23.460529" lon="120.739648"><ele>935</ele></trkpt>
+<trkpt lat="23.460639" lon="120.740078"><ele>958</ele></trkpt>
+<trkpt lat="23.460674" lon="120.740513"><ele>985</ele></trkpt>
+<trkpt lat="23.460549" lon="120.740969"><ele>1020</ele></trkpt>
+<trkpt lat="23.460465" lon="120.741399"><ele>1038</ele></trkpt>
+<trkpt lat="23.460142" lon="120.741672"><ele>1056</ele></trkpt>
+<trkpt lat="23.459729" lon="120.741820"><ele>1066</ele></trkpt>
+<trkpt lat="23.459336" lon="120.742020"><ele>1089</ele></trkpt>
+<trkpt lat="23.458948" lon="120.742210"><ele>1098</ele></trkpt>
+<trkpt lat="23.458744" lon="120.742641"><ele>1110</ele></trkpt>
+<trkpt lat="23.458595" lon="120.742720"><ele>1114</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

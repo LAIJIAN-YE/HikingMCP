@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 鳥嘴下山：鳥嘴下山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/12009555098"><text>OpenStreetMap node 12009555098</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.715106" lon="121.289369"><ele>1033</ele><name>鳥嘴下山</name></wpt>
+<wpt lat="24.718659" lon="121.284412"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 鳥嘴下山：鳥嘴下山登山路線</name>
+<trkseg>
+<trkpt lat="24.718659" lon="121.284412"><ele>839</ele></trkpt>
+<trkpt lat="24.718966" lon="121.284107"><ele>837</ele></trkpt>
+<trkpt lat="24.719114" lon="121.283659"><ele>837</ele></trkpt>
+<trkpt lat="24.719252" lon="121.283918"><ele>835</ele></trkpt>
+<trkpt lat="24.719242" lon="121.284412"><ele>834</ele></trkpt>
+<trkpt lat="24.719125" lon="121.284880"><ele>834</ele></trkpt>
+<trkpt lat="24.718853" lon="121.285272"><ele>832</ele></trkpt>
+<trkpt lat="24.718715" lon="121.285737"><ele>830</ele></trkpt>
+<trkpt lat="24.718623" lon="121.286160"><ele>833</ele></trkpt>
+<trkpt lat="24.718447" lon="121.286531"><ele>836</ele></trkpt>
+<trkpt lat="24.718270" lon="121.286935"><ele>844</ele></trkpt>
+<trkpt lat="24.718243" lon="121.287409"><ele>850</ele></trkpt>
+<trkpt lat="24.718077" lon="121.287859"><ele>854</ele></trkpt>
+<trkpt lat="24.717967" lon="121.288330"><ele>861</ele></trkpt>
+<trkpt lat="24.717928" lon="121.288808"><ele>868</ele></trkpt>
+<trkpt lat="24.717843" lon="121.289203"><ele>873</ele></trkpt>
+<trkpt lat="24.717857" lon="121.289671"><ele>882</ele></trkpt>
+<trkpt lat="24.717660" lon="121.290047"><ele>890</ele></trkpt>
+<trkpt lat="24.717418" lon="121.290368"><ele>907</ele></trkpt>
+<trkpt lat="24.717053" lon="121.290573"><ele>934</ele></trkpt>
+<trkpt lat="24.716644" lon="121.290491"><ele>962</ele></trkpt>
+<trkpt lat="24.716402" lon="121.290122"><ele>975</ele></trkpt>
+<trkpt lat="24.716305" lon="121.289789"><ele>978</ele></trkpt>
+<trkpt lat="24.716141" lon="121.289339"><ele>978</ele></trkpt>
+<trkpt lat="24.715907" lon="121.289080"><ele>989</ele></trkpt>
+<trkpt lat="24.715687" lon="121.288693"><ele>1000</ele></trkpt>
+<trkpt lat="24.715804" lon="121.288227"><ele>1000</ele></trkpt>
+<trkpt lat="24.715523" lon="121.288055"><ele>998</ele></trkpt>
+<trkpt lat="24.715384" lon="121.288474"><ele>1005</ele></trkpt>
+<trkpt lat="24.715137" lon="121.288871"><ele>1007</ele></trkpt>
+<trkpt lat="24.715106" lon="121.289362"><ele>1013</ele></trkpt>
+<trkpt lat="24.715106" lon="121.289369"><ele>1013</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

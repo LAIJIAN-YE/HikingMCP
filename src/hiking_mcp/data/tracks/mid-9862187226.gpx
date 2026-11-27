@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 太里往山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9862187226"><text>OpenStreetMap node 9862187226</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.558482" lon="120.742649"><ele>1161</ele><name>太里往山</name></wpt>
+<wpt lat="23.557108" lon="120.741519"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 太里往山：路線 1</name>
+<trkseg>
+<trkpt lat="23.557108" lon="120.741519"><ele>1076</ele></trkpt>
+<trkpt lat="23.557541" lon="120.741485"><ele>1081</ele></trkpt>
+<trkpt lat="23.557983" lon="120.741558"><ele>1093</ele></trkpt>
+<trkpt lat="23.558428" lon="120.741550"><ele>1106</ele></trkpt>
+<trkpt lat="23.558763" lon="120.741396"><ele>1112</ele></trkpt>
+<trkpt lat="23.558631" lon="120.741859"><ele>1130</ele></trkpt>
+<trkpt lat="23.558265" lon="120.742123"><ele>1139</ele></trkpt>
+<trkpt lat="23.558371" lon="120.742532"><ele>1156</ele></trkpt>
+<trkpt lat="23.558482" lon="120.742649"><ele>1160</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

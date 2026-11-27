@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 稍來山南峰：由雪山路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2306474953"><text>OpenStreetMap node 2306474953</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.235498" lon="120.973075"><ele>2319</ele><name>稍來山南峰</name></wpt>
+<wpt lat="24.226517" lon="120.963904"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 稍來山南峰：由雪山路</name>
+<trkseg>
+<trkpt lat="24.226517" lon="120.963904"><ele>1955</ele></trkpt>
+<trkpt lat="24.226908" lon="120.964147"><ele>1977</ele></trkpt>
+<trkpt lat="24.227299" lon="120.964391"><ele>1991</ele></trkpt>
+<trkpt lat="24.227575" lon="120.964751"><ele>2000</ele></trkpt>
+<trkpt lat="24.227765" lon="120.965198"><ele>2012</ele></trkpt>
+<trkpt lat="24.228007" lon="120.965601"><ele>2035</ele></trkpt>
+<trkpt lat="24.228351" lon="120.965919"><ele>2048</ele></trkpt>
+<trkpt lat="24.228748" lon="120.966151"><ele>2078</ele></trkpt>
+<trkpt lat="24.229130" lon="120.966405"><ele>2103</ele></trkpt>
+<trkpt lat="24.229458" lon="120.966742"><ele>2120</ele></trkpt>
+<trkpt lat="24.229787" lon="120.967078"><ele>2128</ele></trkpt>
+<trkpt lat="24.230000" lon="120.967509"><ele>2123</ele></trkpt>
+<trkpt lat="24.230196" lon="120.967952"><ele>2104</ele></trkpt>
+<trkpt lat="24.230342" lon="120.968418"><ele>2116</ele></trkpt>
+<trkpt lat="24.230478" lon="120.968888"><ele>2123</ele></trkpt>
+<trkpt lat="24.230632" lon="120.969351"><ele>2149</ele></trkpt>
+<trkpt lat="24.230805" lon="120.969806"><ele>2169</ele></trkpt>
+<trkpt lat="24.230875" lon="120.970287"><ele>2177</ele></trkpt>
+<trkpt lat="24.230949" lon="120.970762"><ele>2190</ele></trkpt>
+<trkpt lat="24.231203" lon="120.971168"><ele>2219</ele></trkpt>
+<trkpt lat="24.231458" lon="120.971575"><ele>2242</ele></trkpt>
+<trkpt lat="24.231529" lon="120.972046"><ele>2261</ele></trkpt>
+<trkpt lat="24.231538" lon="120.972539"><ele>2295</ele></trkpt>
+<trkpt lat="24.231729" lon="120.972901"><ele>2298</ele></trkpt>
+<trkpt lat="24.232177" lon="120.972943"><ele>2300</ele></trkpt>
+<trkpt lat="24.232625" lon="120.972986"><ele>2297</ele></trkpt>
+<trkpt lat="24.233066" lon="120.972893"><ele>2295</ele></trkpt>
+<trkpt lat="24.233417" lon="120.972600"><ele>2288</ele></trkpt>
+<trkpt lat="24.233737" lon="120.972853"><ele>2290</ele></trkpt>
+<trkpt lat="24.234177" lon="120.972884"><ele>2305</ele></trkpt>
+<trkpt lat="24.234574" lon="120.973115"><ele>2305</ele></trkpt>
+<trkpt lat="24.234985" lon="120.973092"><ele>2316</ele></trkpt>
+<trkpt lat="24.235412" lon="120.973113"><ele>2316</ele></trkpt>
+<trkpt lat="24.235498" lon="120.973075"><ele>2318</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

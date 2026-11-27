@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小觀音山北北峰：小觀音山北北峰-菜頭崙</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3448493706"><text>OpenStreetMap node 3448493706</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.194049" lon="121.543353"><ele>1040</ele><name>小觀音山北北峰</name></wpt>
+<wpt lat="25.209608" lon="121.528262"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 小觀音山北北峰：小觀音山北北峰-菜頭崙</name>
+<trkseg>
+<trkpt lat="25.209608" lon="121.528262"><ele>449</ele></trkpt>
+<trkpt lat="25.209300" lon="121.528623"><ele>459</ele></trkpt>
+<trkpt lat="25.208949" lon="121.528933"><ele>463</ele></trkpt>
+<trkpt lat="25.208615" lon="121.529266"><ele>468</ele></trkpt>
+<trkpt lat="25.208376" lon="121.529681"><ele>467</ele></trkpt>
+<trkpt lat="25.208411" lon="121.530176"><ele>478</ele></trkpt>
+<trkpt lat="25.208321" lon="121.530638"><ele>488</ele></trkpt>
+<trkpt lat="25.207877" lon="121.530566"><ele>494</ele></trkpt>
+<trkpt lat="25.207433" lon="121.530620"><ele>502</ele></trkpt>
+<trkpt lat="25.207008" lon="121.530783"><ele>511</ele></trkpt>
+<trkpt lat="25.206723" lon="121.531135"><ele>517</ele></trkpt>
+<trkpt lat="25.206458" lon="121.531531"><ele>526</ele></trkpt>
+<trkpt lat="25.206158" lon="121.531898"><ele>539</ele></trkpt>
+<trkpt lat="25.205863" lon="121.532261"><ele>549</ele></trkpt>
+<trkpt lat="25.205502" lon="121.532530"><ele>558</ele></trkpt>
+<trkpt lat="25.205529" lon="121.532999"><ele>566</ele></trkpt>
+<trkpt lat="25.205699" lon="121.533447"><ele>575</ele></trkpt>
+<trkpt lat="25.205381" lon="121.533760"><ele>586</ele></trkpt>
+<trkpt lat="25.205080" lon="121.534128"><ele>604</ele></trkpt>
+<trkpt lat="25.204750" lon="121.534464"><ele>615</ele></trkpt>
+<trkpt lat="25.204457" lon="121.534840"><ele>629</ele></trkpt>
+<trkpt lat="25.204111" lon="121.535156"><ele>646</ele></trkpt>
+<trkpt lat="25.203740" lon="121.535438"><ele>665</ele></trkpt>
+<trkpt lat="25.203397" lon="121.535755"><ele>682</ele></trkpt>
+<trkpt lat="25.203132" lon="121.536155"><ele>694</ele></trkpt>
+<trkpt lat="25.202729" lon="121.536370"><ele>699</ele></trkpt>
+<trkpt lat="25.202371" lon="121.536628"><ele>703</ele></trkpt>
+<trkpt lat="25.202133" lon="121.536952"><ele>696</ele></trkpt>
+<trkpt lat="25.201732" lon="121.537138"><ele>706</ele></trkpt>
+<trkpt lat="25.201323" lon="121.537338"><ele>714</ele></trkpt>
+<trkpt lat="25.201004" lon="121.537653"><ele>724</ele></trkpt>
+<trkpt lat="25.200729" lon="121.537938"><ele>734</ele></trkpt>
+<trkpt lat="25.200308" lon="121.538111"><ele>755</ele></trkpt>
+<trkpt lat="25.199932" lon="121.538329"><ele>753</ele></trkpt>
+<trkpt lat="25.199628" lon="121.538664"><ele>753</ele></trkpt>
+<trkpt lat="25.199336" lon="121.539014"><ele>760</ele></trkpt>
+<trkpt lat="25.199124" lon="121.539421"><ele>760</ele></trkpt>
+<trkpt lat="25.198910" lon="121.539831"><ele>752</ele></trkpt>
+<trkpt lat="25.198471" lon="121.539905"><ele>765</ele></trkpt>
+<trkpt lat="25.198312" lon="121.540319"><ele>776</ele></trkpt>
+<trkpt lat="25.198052" lon="121.540685"><ele>793</ele></trkpt>
+<trkpt lat="25.197779" lon="121.541075"><ele>798</ele></trkpt>
+<trkpt lat="25.197843" lon="121.541538"><ele>806</ele></trkpt>
+<trkpt lat="25.197853" lon="121.542017"><ele>845</ele></trkpt>
+<trkpt lat="25.197541" lon="121.542373"><ele>870</ele></trkpt>
+<trkpt lat="25.197124" lon="121.542488"><ele>888</ele></trkpt>
+<trkpt lat="25.196735" lon="121.542696"><ele>912</ele></trkpt>
+<trkpt lat="25.196320" lon="121.542879"><ele>930</ele></trkpt>
+<trkpt lat="25.195947" lon="121.543157"><ele>954</ele></trkpt>
+<trkpt lat="25.195589" lon="121.543455"><ele>977</ele></trkpt>
+<trkpt lat="25.195253" lon="121.543765"><ele>1007</ele></trkpt>
+<trkpt lat="25.194857" lon="121.543982"><ele>1036</ele></trkpt>
+<trkpt lat="25.194491" lon="121.543884"><ele>1033</ele></trkpt>
+<trkpt lat="25.194203" lon="121.543547"><ele>1033</ele></trkpt>
+<trkpt lat="25.194049" lon="121.543353"><ele>1027</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

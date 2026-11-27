@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 梅山口山：由台20臨105線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10926460560"><text>OpenStreetMap node 10926460560</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.264809" lon="120.833039"><ele>1348</ele><name>梅山口山</name></wpt>
+<wpt lat="23.268954" lon="120.836150"><name>登山口（台20臨105線）</name></wpt>
+<trk><name>中級山 梅山口山：由台20臨105線</name>
+<trkseg>
+<trkpt lat="23.268954" lon="120.836150"><ele>984</ele></trkpt>
+<trkpt lat="23.269014" lon="120.835775"><ele>1005</ele></trkpt>
+<trkpt lat="23.268851" lon="120.835645"><ele>1017</ele></trkpt>
+<trkpt lat="23.269080" lon="120.835506"><ele>1012</ele></trkpt>
+<trkpt lat="23.268651" lon="120.835385"><ele>1030</ele></trkpt>
+<trkpt lat="23.268934" lon="120.835126"><ele>1029</ele></trkpt>
+<trkpt lat="23.268972" lon="120.834648"><ele>1036</ele></trkpt>
+<trkpt lat="23.268706" lon="120.834629"><ele>1047</ele></trkpt>
+<trkpt lat="23.268313" lon="120.834867"><ele>1058</ele></trkpt>
+<trkpt lat="23.268043" lon="120.835228"><ele>1069</ele></trkpt>
+<trkpt lat="23.268067" lon="120.834757"><ele>1077</ele></trkpt>
+<trkpt lat="23.268028" lon="120.834282"><ele>1086</ele></trkpt>
+<trkpt lat="23.267895" lon="120.833858"><ele>1100</ele></trkpt>
+<trkpt lat="23.267715" lon="120.834292"><ele>1102</ele></trkpt>
+<trkpt lat="23.267582" lon="120.834755"><ele>1113</ele></trkpt>
+<trkpt lat="23.267343" lon="120.835166"><ele>1126</ele></trkpt>
+<trkpt lat="23.267249" lon="120.834840"><ele>1136</ele></trkpt>
+<trkpt lat="23.267073" lon="120.834422"><ele>1146</ele></trkpt>
+<trkpt lat="23.266968" lon="120.833964"><ele>1152</ele></trkpt>
+<trkpt lat="23.266966" lon="120.833508"><ele>1161</ele></trkpt>
+<trkpt lat="23.267050" lon="120.833058"><ele>1172</ele></trkpt>
+<trkpt lat="23.267329" lon="120.832677"><ele>1167</ele></trkpt>
+<trkpt lat="23.267530" lon="120.832399"><ele>1184</ele></trkpt>
+<trkpt lat="23.267108" lon="120.832549"><ele>1193</ele></trkpt>
+<trkpt lat="23.266722" lon="120.832791"><ele>1213</ele></trkpt>
+<trkpt lat="23.266444" lon="120.833132"><ele>1213</ele></trkpt>
+<trkpt lat="23.266337" lon="120.833599"><ele>1200</ele></trkpt>
+<trkpt lat="23.266236" lon="120.834059"><ele>1204</ele></trkpt>
+<trkpt lat="23.266021" lon="120.834441"><ele>1223</ele></trkpt>
+<trkpt lat="23.265735" lon="120.834125"><ele>1253</ele></trkpt>
+<trkpt lat="23.265342" lon="120.833924"><ele>1280</ele></trkpt>
+<trkpt lat="23.265202" lon="120.833592"><ele>1298</ele></trkpt>
+<trkpt lat="23.264970" lon="120.833209"><ele>1323</ele></trkpt>
+<trkpt lat="23.264809" lon="120.833039"><ele>1332</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

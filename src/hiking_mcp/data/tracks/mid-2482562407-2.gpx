@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 熊佧山：馬都安古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482562407"><text>OpenStreetMap node 2482562407</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.419649" lon="120.937595"><ele>1036</ele><name>熊佧山</name></wpt>
+<wpt lat="24.427619" lon="120.933170"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 熊佧山：馬都安古道</name>
+<trkseg>
+<trkpt lat="24.427619" lon="120.933170"><ele>692</ele></trkpt>
+<trkpt lat="24.427631" lon="120.933655"><ele>699</ele></trkpt>
+<trkpt lat="24.427631" lon="120.934126"><ele>704</ele></trkpt>
+<trkpt lat="24.427525" lon="120.934488"><ele>712</ele></trkpt>
+<trkpt lat="24.427086" lon="120.934536"><ele>732</ele></trkpt>
+<trkpt lat="24.426970" lon="120.934090"><ele>741</ele></trkpt>
+<trkpt lat="24.426666" lon="120.933969"><ele>758</ele></trkpt>
+<trkpt lat="24.426338" lon="120.934295"><ele>770</ele></trkpt>
+<trkpt lat="24.426160" lon="120.934737"><ele>790</ele></trkpt>
+<trkpt lat="24.426022" lon="120.935201"><ele>830</ele></trkpt>
+<trkpt lat="24.425767" lon="120.935590"><ele>845</ele></trkpt>
+<trkpt lat="24.425354" lon="120.935772"><ele>844</ele></trkpt>
+<trkpt lat="24.424936" lon="120.935915"><ele>860</ele></trkpt>
+<trkpt lat="24.424682" lon="120.936063"><ele>869</ele></trkpt>
+<trkpt lat="24.424309" lon="120.936064"><ele>888</ele></trkpt>
+<trkpt lat="24.423872" lon="120.936071"><ele>919</ele></trkpt>
+<trkpt lat="24.423486" lon="120.936298"><ele>932</ele></trkpt>
+<trkpt lat="24.423058" lon="120.936420"><ele>943</ele></trkpt>
+<trkpt lat="24.422641" lon="120.936600"><ele>949</ele></trkpt>
+<trkpt lat="24.422281" lon="120.936897"><ele>949</ele></trkpt>
+<trkpt lat="24.421904" lon="120.937161"><ele>958</ele></trkpt>
+<trkpt lat="24.421556" lon="120.937465"><ele>985</ele></trkpt>
+<trkpt lat="24.421205" lon="120.937739"><ele>1012</ele></trkpt>
+<trkpt lat="24.420795" lon="120.937613"><ele>1022</ele></trkpt>
+<trkpt lat="24.420399" lon="120.937665"><ele>1024</ele></trkpt>
+<trkpt lat="24.419993" lon="120.937763"><ele>1020</ele></trkpt>
+<trkpt lat="24.419649" lon="120.937595"><ele>1013</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

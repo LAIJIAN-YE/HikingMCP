@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 屯原山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482564412"><text>OpenStreetMap node 2482564412</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.051394" lon="121.207260"><ele>2203</ele><name>屯原山</name></wpt>
+<wpt lat="24.053045" lon="121.209922"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 屯原山：路線 1</name>
+<trkseg>
+<trkpt lat="24.053045" lon="121.209922"><ele>2162</ele></trkpt>
+<trkpt lat="24.052860" lon="121.209503"><ele>2166</ele></trkpt>
+<trkpt lat="24.052556" lon="121.209141"><ele>2168</ele></trkpt>
+<trkpt lat="24.052332" lon="121.208733"><ele>2167</ele></trkpt>
+<trkpt lat="24.052204" lon="121.208264"><ele>2175</ele></trkpt>
+<trkpt lat="24.051866" lon="121.207987"><ele>2177</ele></trkpt>
+<trkpt lat="24.051426" lon="121.208005"><ele>2177</ele></trkpt>
+<trkpt lat="24.051089" lon="121.207726"><ele>2180</ele></trkpt>
+<trkpt lat="24.051351" lon="121.207326"><ele>2192</ele></trkpt>
+<trkpt lat="24.051394" lon="121.207260"><ele>2186</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

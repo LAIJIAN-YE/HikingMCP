@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 凍子頂山：凍子頂山產道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/8630649636"><text>OpenStreetMap node 8630649636</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.342229" lon="120.547003"><ele>1177</ele><name>凍子頂山</name></wpt>
+<wpt lat="23.339932" lon="120.551650"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 凍子頂山：凍子頂山產道</name>
+<trkseg>
+<trkpt lat="23.339932" lon="120.551650"><ele>909</ele></trkpt>
+<trkpt lat="23.339837" lon="120.551250"><ele>913</ele></trkpt>
+<trkpt lat="23.339521" lon="120.550929"><ele>925</ele></trkpt>
+<trkpt lat="23.339459" lon="120.550542"><ele>933</ele></trkpt>
+<trkpt lat="23.339860" lon="120.550740"><ele>941</ele></trkpt>
+<trkpt lat="23.339964" lon="120.550605"><ele>945</ele></trkpt>
+<trkpt lat="23.340101" lon="120.550384"><ele>953</ele></trkpt>
+<trkpt lat="23.340526" lon="120.550503"><ele>960</ele></trkpt>
+<trkpt lat="23.340700" lon="120.550941"><ele>968</ele></trkpt>
+<trkpt lat="23.340929" lon="120.551319"><ele>970</ele></trkpt>
+<trkpt lat="23.341342" lon="120.551435"><ele>974</ele></trkpt>
+<trkpt lat="23.341522" lon="120.551372"><ele>983</ele></trkpt>
+<trkpt lat="23.341261" lon="120.550989"><ele>990</ele></trkpt>
+<trkpt lat="23.341533" lon="120.551034"><ele>1002</ele></trkpt>
+<trkpt lat="23.341960" lon="120.551144"><ele>1015</ele></trkpt>
+<trkpt lat="23.342283" lon="120.551411"><ele>1017</ele></trkpt>
+<trkpt lat="23.342587" lon="120.551749"><ele>1015</ele></trkpt>
+<trkpt lat="23.342937" lon="120.552025"><ele>1033</ele></trkpt>
+<trkpt lat="23.342982" lon="120.551858"><ele>1040</ele></trkpt>
+<trkpt lat="23.342765" lon="120.551467"><ele>1042</ele></trkpt>
+<trkpt lat="23.342525" lon="120.551057"><ele>1043</ele></trkpt>
+<trkpt lat="23.342302" lon="120.550635"><ele>1048</ele></trkpt>
+<trkpt lat="23.342073" lon="120.550215"><ele>1055</ele></trkpt>
+<trkpt lat="23.341999" lon="120.549777"><ele>1072</ele></trkpt>
+<trkpt lat="23.341844" lon="120.549355"><ele>1072</ele></trkpt>
+<trkpt lat="23.341682" lon="120.548920"><ele>1074</ele></trkpt>
+<trkpt lat="23.341531" lon="120.548472"><ele>1086</ele></trkpt>
+<trkpt lat="23.341298" lon="120.548064"><ele>1098</ele></trkpt>
+<trkpt lat="23.341260" lon="120.547801"><ele>1104</ele></trkpt>
+<trkpt lat="23.341630" lon="120.548036"><ele>1113</ele></trkpt>
+<trkpt lat="23.341964" lon="120.548351"><ele>1115</ele></trkpt>
+<trkpt lat="23.342310" lon="120.548655"><ele>1119</ele></trkpt>
+<trkpt lat="23.342525" lon="120.548717"><ele>1122</ele></trkpt>
+<trkpt lat="23.342410" lon="120.548260"><ele>1137</ele></trkpt>
+<trkpt lat="23.342343" lon="120.547776"><ele>1153</ele></trkpt>
+<trkpt lat="23.342321" lon="120.547287"><ele>1166</ele></trkpt>
+<trkpt lat="23.342229" lon="120.547003"><ele>1172</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

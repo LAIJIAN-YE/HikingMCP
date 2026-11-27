@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 寶山南峰：由藤枝林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9917190352"><text>OpenStreetMap node 9917190352</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.028650" lon="120.699961"><ele>1136</ele><name>寶山南峰</name></wpt>
+<wpt lat="23.029447" lon="120.702702"><name>登山口（藤枝林道）</name></wpt>
+<trk><name>中級山 寶山南峰：由藤枝林道</name>
+<trkseg>
+<trkpt lat="23.029447" lon="120.702702"><ele>953</ele></trkpt>
+<trkpt lat="23.029108" lon="120.702417"><ele>951</ele></trkpt>
+<trkpt lat="23.028745" lon="120.702130"><ele>951</ele></trkpt>
+<trkpt lat="23.028309" lon="120.702044"><ele>955</ele></trkpt>
+<trkpt lat="23.027860" lon="120.702028"><ele>970</ele></trkpt>
+<trkpt lat="23.027423" lon="120.702141"><ele>968</ele></trkpt>
+<trkpt lat="23.026986" lon="120.702258"><ele>982</ele></trkpt>
+<trkpt lat="23.026553" lon="120.702322"><ele>995</ele></trkpt>
+<trkpt lat="23.026526" lon="120.701852"><ele>1015</ele></trkpt>
+<trkpt lat="23.026495" lon="120.701369"><ele>1032</ele></trkpt>
+<trkpt lat="23.026483" lon="120.700882"><ele>1041</ele></trkpt>
+<trkpt lat="23.026400" lon="120.700402"><ele>1046</ele></trkpt>
+<trkpt lat="23.026493" lon="120.699964"><ele>1052</ele></trkpt>
+<trkpt lat="23.026731" lon="120.700325"><ele>1059</ele></trkpt>
+<trkpt lat="23.026886" lon="120.699892"><ele>1068</ele></trkpt>
+<trkpt lat="23.026943" lon="120.699413"><ele>1068</ele></trkpt>
+<trkpt lat="23.026797" lon="120.699015"><ele>1074</ele></trkpt>
+<trkpt lat="23.027182" lon="120.699083"><ele>1089</ele></trkpt>
+<trkpt lat="23.027518" lon="120.699403"><ele>1088</ele></trkpt>
+<trkpt lat="23.027745" lon="120.699819"><ele>1091</ele></trkpt>
+<trkpt lat="23.028016" lon="120.700204"><ele>1106</ele></trkpt>
+<trkpt lat="23.028201" lon="120.700256"><ele>1114</ele></trkpt>
+<trkpt lat="23.028318" lon="120.699817"><ele>1115</ele></trkpt>
+<trkpt lat="23.028659" lon="120.699968"><ele>1120</ele></trkpt>
+<trkpt lat="23.028650" lon="120.699961"><ele>1120</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

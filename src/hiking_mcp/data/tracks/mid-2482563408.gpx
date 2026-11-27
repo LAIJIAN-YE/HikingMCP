@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 北潭南山：由中正路367巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482563408"><text>OpenStreetMap node 2482563408</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.838372" lon="120.933738"><ele>1082</ele><name>北潭南山</name></wpt>
+<wpt lat="23.840075" lon="120.938796"><name>登山口（中正路367巷）</name></wpt>
+<trk><name>中級山 北潭南山：由中正路367巷</name>
+<trkseg>
+<trkpt lat="23.840075" lon="120.938796"><ele>948</ele></trkpt>
+<trkpt lat="23.839676" lon="120.938585"><ele>935</ele></trkpt>
+<trkpt lat="23.839248" lon="120.938662"><ele>936</ele></trkpt>
+<trkpt lat="23.838838" lon="120.938807"><ele>930</ele></trkpt>
+<trkpt lat="23.838568" lon="120.938419"><ele>942</ele></trkpt>
+<trkpt lat="23.838754" lon="120.938033"><ele>943</ele></trkpt>
+<trkpt lat="23.838655" lon="120.937794"><ele>951</ele></trkpt>
+<trkpt lat="23.838307" lon="120.937759"><ele>976</ele></trkpt>
+<trkpt lat="23.837926" lon="120.937563"><ele>1001</ele></trkpt>
+<trkpt lat="23.837751" lon="120.937117"><ele>1009</ele></trkpt>
+<trkpt lat="23.837612" lon="120.936650"><ele>1010</ele></trkpt>
+<trkpt lat="23.837366" lon="120.936242"><ele>1021</ele></trkpt>
+<trkpt lat="23.837127" lon="120.935829"><ele>1024</ele></trkpt>
+<trkpt lat="23.837035" lon="120.935349"><ele>1034</ele></trkpt>
+<trkpt lat="23.836969" lon="120.934880"><ele>1037</ele></trkpt>
+<trkpt lat="23.837238" lon="120.934523"><ele>1051</ele></trkpt>
+<trkpt lat="23.837439" lon="120.934083"><ele>1062</ele></trkpt>
+<trkpt lat="23.837758" lon="120.933840"><ele>1073</ele></trkpt>
+<trkpt lat="23.838197" lon="120.933784"><ele>1075</ele></trkpt>
+<trkpt lat="23.838372" lon="120.933738"><ele>1073</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

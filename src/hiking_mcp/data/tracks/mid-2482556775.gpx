@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 美輪山：美輪山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482556775"><text>OpenStreetMap node 2482556775</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.073312" lon="120.708523"><ele>1334</ele><name>美輪山</name></wpt>
+<wpt lat="23.072913" lon="120.710549"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 美輪山：美輪山步道</name>
+<trkseg>
+<trkpt lat="23.072913" lon="120.710549"><ele>1309</ele></trkpt>
+<trkpt lat="23.073029" lon="120.710081"><ele>1309</ele></trkpt>
+<trkpt lat="23.073105" lon="120.709609"><ele>1312</ele></trkpt>
+<trkpt lat="23.073238" lon="120.709143"><ele>1326</ele></trkpt>
+<trkpt lat="23.073275" lon="120.708719"><ele>1329</ele></trkpt>
+<trkpt lat="23.073312" lon="120.708523"><ele>1323</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

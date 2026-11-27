@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 卯木山：820 林道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2288158541"><text>OpenStreetMap node 2288158541</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.187156" lon="121.316639"><ele>2818</ele><name>卯木山</name></wpt>
+<wpt lat="24.182045" lon="121.308307"><name>登山口（中部橫貫公路）</name></wpt>
+<trk><name>中級山 卯木山：820 林道</name>
+<trkseg>
+<trkpt lat="24.182045" lon="121.308307"><ele>2569</ele></trkpt>
+<trkpt lat="24.182441" lon="121.308520"><ele>2560</ele></trkpt>
+<trkpt lat="24.182800" lon="121.308814"><ele>2570</ele></trkpt>
+<trkpt lat="24.183239" lon="121.308878"><ele>2576</ele></trkpt>
+<trkpt lat="24.183618" lon="121.308964"><ele>2575</ele></trkpt>
+<trkpt lat="24.183820" lon="121.309334"><ele>2583</ele></trkpt>
+<trkpt lat="24.183806" lon="121.309497"><ele>2600</ele></trkpt>
+<trkpt lat="24.183365" lon="121.309498"><ele>2646</ele></trkpt>
+<trkpt lat="24.183047" lon="121.309748"><ele>2672</ele></trkpt>
+<trkpt lat="24.182651" lon="121.309698"><ele>2681</ele></trkpt>
+<trkpt lat="24.182306" lon="121.309471"><ele>2673</ele></trkpt>
+<trkpt lat="24.181975" lon="121.309172"><ele>2658</ele></trkpt>
+<trkpt lat="24.181945" lon="121.309360"><ele>2660</ele></trkpt>
+<trkpt lat="24.182031" lon="121.309830"><ele>2665</ele></trkpt>
+<trkpt lat="24.182255" lon="121.310252"><ele>2663</ele></trkpt>
+<trkpt lat="24.182458" lon="121.310671"><ele>2659</ele></trkpt>
+<trkpt lat="24.182669" lon="121.311073"><ele>2665</ele></trkpt>
+<trkpt lat="24.182691" lon="121.311565"><ele>2665</ele></trkpt>
+<trkpt lat="24.182569" lon="121.312006"><ele>2661</ele></trkpt>
+<trkpt lat="24.182487" lon="121.312479"><ele>2665</ele></trkpt>
+<trkpt lat="24.182145" lon="121.312763"><ele>2665</ele></trkpt>
+<trkpt lat="24.182360" lon="121.313157"><ele>2672</ele></trkpt>
+<trkpt lat="24.182461" lon="121.313637"><ele>2675</ele></trkpt>
+<trkpt lat="24.182670" lon="121.314017"><ele>2682</ele></trkpt>
+<trkpt lat="24.182815" lon="121.314483"><ele>2680</ele></trkpt>
+<trkpt lat="24.183114" lon="121.314796"><ele>2687</ele></trkpt>
+<trkpt lat="24.183109" lon="121.315232"><ele>2687</ele></trkpt>
+<trkpt lat="24.183017" lon="121.315713"><ele>2695</ele></trkpt>
+<trkpt lat="24.182943" lon="121.316199"><ele>2696</ele></trkpt>
+<trkpt lat="24.183211" lon="121.316488"><ele>2706</ele></trkpt>
+<trkpt lat="24.183511" lon="121.316855"><ele>2705</ele></trkpt>
+<trkpt lat="24.183755" lon="121.317251"><ele>2707</ele></trkpt>
+<trkpt lat="24.183686" lon="121.317711"><ele>2699</ele></trkpt>
+<trkpt lat="24.183877" lon="121.318036"><ele>2712</ele></trkpt>
+<trkpt lat="24.184220" lon="121.318307"><ele>2711</ele></trkpt>
+<trkpt lat="24.184647" lon="121.318460"><ele>2712</ele></trkpt>
+<trkpt lat="24.184937" lon="121.318202"><ele>2731</ele></trkpt>
+<trkpt lat="24.184912" lon="121.317784"><ele>2744</ele></trkpt>
+<trkpt lat="24.185198" lon="121.317414"><ele>2758</ele></trkpt>
+<trkpt lat="24.185450" lon="121.317116"><ele>2770</ele></trkpt>
+<trkpt lat="24.185600" lon="121.316740"><ele>2785</ele></trkpt>
+<trkpt lat="24.186032" lon="121.316709"><ele>2795</ele></trkpt>
+<trkpt lat="24.186447" lon="121.316574"><ele>2808</ele></trkpt>
+<trkpt lat="24.186860" lon="121.316750"><ele>2813</ele></trkpt>
+<trkpt lat="24.187156" lon="121.316639"><ele>2812</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

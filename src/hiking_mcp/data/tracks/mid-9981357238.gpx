@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 平石山前峰：由雪山路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9981357238"><text>OpenStreetMap node 9981357238</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.257223" lon="121.047322"><ele>2267</ele><name>平石山前峰</name></wpt>
+<wpt lat="24.269120" lon="121.030514"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 平石山前峰：由雪山路</name>
+<trkseg>
+<trkpt lat="24.269120" lon="121.030514"><ele>2574</ele></trkpt>
+<trkpt lat="24.268701" lon="121.030689"><ele>2572</ele></trkpt>
+<trkpt lat="24.268475" lon="121.031066"><ele>2572</ele></trkpt>
+<trkpt lat="24.268232" lon="121.031479"><ele>2572</ele></trkpt>
+<trkpt lat="24.267901" lon="121.031812"><ele>2570</ele></trkpt>
+<trkpt lat="24.267533" lon="121.032031"><ele>2578</ele></trkpt>
+<trkpt lat="24.267242" lon="121.032398"><ele>2578</ele></trkpt>
+<trkpt lat="24.266970" lon="121.032706"><ele>2583</ele></trkpt>
+<trkpt lat="24.266920" lon="121.033146"><ele>2596</ele></trkpt>
+<trkpt lat="24.266884" lon="121.033617"><ele>2611</ele></trkpt>
+<trkpt lat="24.267075" lon="121.034009"><ele>2616</ele></trkpt>
+<trkpt lat="24.266816" lon="121.033947"><ele>2623</ele></trkpt>
+<trkpt lat="24.266494" lon="121.034031"><ele>2641</ele></trkpt>
+<trkpt lat="24.266144" lon="121.034023"><ele>2646</ele></trkpt>
+<trkpt lat="24.265739" lon="121.033826"><ele>2643</ele></trkpt>
+<trkpt lat="24.265319" lon="121.033919"><ele>2635</ele></trkpt>
+<trkpt lat="24.265014" lon="121.034253"><ele>2626</ele></trkpt>
+<trkpt lat="24.264719" lon="121.034616"><ele>2612</ele></trkpt>
+<trkpt lat="24.264424" lon="121.034956"><ele>2603</ele></trkpt>
+<trkpt lat="24.264040" lon="121.035205"><ele>2624</ele></trkpt>
+<trkpt lat="24.263621" lon="121.035381"><ele>2611</ele></trkpt>
+<trkpt lat="24.263240" lon="121.035626"><ele>2602</ele></trkpt>
+<trkpt lat="24.262836" lon="121.035823"><ele>2602</ele></trkpt>
+<trkpt lat="24.262634" lon="121.036209"><ele>2606</ele></trkpt>
+<trkpt lat="24.262341" lon="121.036497"><ele>2611</ele></trkpt>
+<trkpt lat="24.262029" lon="121.036818"><ele>2607</ele></trkpt>
+<trkpt lat="24.261586" lon="121.036758"><ele>2592</ele></trkpt>
+<trkpt lat="24.261277" lon="121.036939"><ele>2577</ele></trkpt>
+<trkpt lat="24.261315" lon="121.037428"><ele>2554</ele></trkpt>
+<trkpt lat="24.261050" lon="121.037773"><ele>2521</ele></trkpt>
+<trkpt lat="24.260711" lon="121.038011"><ele>2502</ele></trkpt>
+<trkpt lat="24.260463" lon="121.038359"><ele>2488</ele></trkpt>
+<trkpt lat="24.260179" lon="121.038642"><ele>2474</ele></trkpt>
+<trkpt lat="24.259944" lon="121.039036"><ele>2463</ele></trkpt>
+<trkpt lat="24.259555" lon="121.039273"><ele>2460</ele></trkpt>
+<trkpt lat="24.259334" lon="121.039625"><ele>2471</ele></trkpt>
+<trkpt lat="24.259270" lon="121.040046"><ele>2450</ele></trkpt>
+<trkpt lat="24.259144" lon="121.040494"><ele>2427</ele></trkpt>
+<trkpt lat="24.259099" lon="121.040928"><ele>2399</ele></trkpt>
+<trkpt lat="24.259024" lon="121.041339"><ele>2352</ele></trkpt>
+<trkpt lat="24.258886" lon="121.041727"><ele>2313</ele></trkpt>
+<trkpt lat="24.259057" lon="121.042166"><ele>2301</ele></trkpt>
+<trkpt lat="24.259272" lon="121.042578"><ele>2288</ele></trkpt>
+<trkpt lat="24.259290" lon="121.043066"><ele>2261</ele></trkpt>
+<trkpt lat="24.259168" lon="121.043278"><ele>2245</ele></trkpt>
+<trkpt lat="24.259127" lon="121.043605"><ele>2216</ele></trkpt>
+<trkpt lat="24.259075" lon="121.044075"><ele>2176</ele></trkpt>
+<trkpt lat="24.259062" lon="121.044562"><ele>2162</ele></trkpt>
+<trkpt lat="24.258838" lon="121.044975"><ele>2161</ele></trkpt>
+<trkpt lat="24.258619" lon="121.045395"><ele>2176</ele></trkpt>
+<trkpt lat="24.258251" lon="121.045669"><ele>2199</ele></trkpt>
+<trkpt lat="24.257965" lon="121.046048"><ele>2218</ele></trkpt>
+<trkpt lat="24.257719" lon="121.046441"><ele>2227</ele></trkpt>
+<trkpt lat="24.257591" lon="121.046910"><ele>2245</ele></trkpt>
+<trkpt lat="24.257336" lon="121.047279"><ele>2270</ele></trkpt>
+<trkpt lat="24.257223" lon="121.047322"><ele>2270</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

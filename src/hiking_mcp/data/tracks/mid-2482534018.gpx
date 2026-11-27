@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 番子田山：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482534018"><text>OpenStreetMap node 2482534018</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.627991" lon="120.711561"><ele>1649</ele><name>番子田山</name></wpt>
+<wpt lat="23.627562" lon="120.709214"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 番子田山：路線 1</name>
+<trkseg>
+<trkpt lat="23.627562" lon="120.709214"><ele>1589</ele></trkpt>
+<trkpt lat="23.627995" lon="120.709227"><ele>1586</ele></trkpt>
+<trkpt lat="23.628313" lon="120.709559"><ele>1587</ele></trkpt>
+<trkpt lat="23.628668" lon="120.709847"><ele>1592</ele></trkpt>
+<trkpt lat="23.629050" lon="120.710101"><ele>1591</ele></trkpt>
+<trkpt lat="23.628851" lon="120.710238"><ele>1600</ele></trkpt>
+<trkpt lat="23.628456" lon="120.710017"><ele>1604</ele></trkpt>
+<trkpt lat="23.628013" lon="120.710056"><ele>1611</ele></trkpt>
+<trkpt lat="23.627568" lon="120.710107"><ele>1614</ele></trkpt>
+<trkpt lat="23.627129" lon="120.710164"><ele>1624</ele></trkpt>
+<trkpt lat="23.626726" lon="120.710380"><ele>1622</ele></trkpt>
+<trkpt lat="23.626502" lon="120.710738"><ele>1632</ele></trkpt>
+<trkpt lat="23.626819" lon="120.710922"><ele>1639</ele></trkpt>
+<trkpt lat="23.627146" lon="120.710843"><ele>1642</ele></trkpt>
+<trkpt lat="23.627536" lon="120.711083"><ele>1644</ele></trkpt>
+<trkpt lat="23.627910" lon="120.711354"><ele>1647</ele></trkpt>
+<trkpt lat="23.627991" lon="120.711561"><ele>1647</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

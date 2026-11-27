@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 福興山南峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11874113683"><text>OpenStreetMap node 11874113683</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.021794" lon="120.985628"><ele>1006</ele><name>福興山南峰</name></wpt>
+<wpt lat="24.022799" lon="120.975860"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 福興山南峰：路線 1</name>
+<trkseg>
+<trkpt lat="24.022799" lon="120.975860"><ele>572</ele></trkpt>
+<trkpt lat="24.022658" lon="120.976277"><ele>592</ele></trkpt>
+<trkpt lat="24.022277" lon="120.976032"><ele>599</ele></trkpt>
+<trkpt lat="24.021888" lon="120.975818"><ele>599</ele></trkpt>
+<trkpt lat="24.021451" lon="120.975747"><ele>599</ele></trkpt>
+<trkpt lat="24.021112" lon="120.976004"><ele>612</ele></trkpt>
+<trkpt lat="24.020680" lon="120.975928"><ele>609</ele></trkpt>
+<trkpt lat="24.020319" lon="120.976168"><ele>615</ele></trkpt>
+<trkpt lat="24.020505" lon="120.976512"><ele>609</ele></trkpt>
+<trkpt lat="24.020910" lon="120.976537"><ele>626</ele></trkpt>
+<trkpt lat="24.021322" lon="120.976702"><ele>643</ele></trkpt>
+<trkpt lat="24.021658" lon="120.976916"><ele>653</ele></trkpt>
+<trkpt lat="24.021659" lon="120.977376"><ele>662</ele></trkpt>
+<trkpt lat="24.021612" lon="120.977852"><ele>675</ele></trkpt>
+<trkpt lat="24.021520" lon="120.978326"><ele>693</ele></trkpt>
+<trkpt lat="24.021350" lon="120.978723"><ele>699</ele></trkpt>
+<trkpt lat="24.021112" lon="120.979110"><ele>709</ele></trkpt>
+<trkpt lat="24.020967" lon="120.979546"><ele>726</ele></trkpt>
+<trkpt lat="24.020988" lon="120.980016"><ele>752</ele></trkpt>
+<trkpt lat="24.020997" lon="120.980476"><ele>784</ele></trkpt>
+<trkpt lat="24.020894" lon="120.980887"><ele>814</ele></trkpt>
+<trkpt lat="24.020807" lon="120.981322"><ele>839</ele></trkpt>
+<trkpt lat="24.020821" lon="120.981807"><ele>866</ele></trkpt>
+<trkpt lat="24.020862" lon="120.982249"><ele>881</ele></trkpt>
+<trkpt lat="24.020969" lon="120.982657"><ele>896</ele></trkpt>
+<trkpt lat="24.021056" lon="120.983127"><ele>909</ele></trkpt>
+<trkpt lat="24.021044" lon="120.983597"><ele>922</ele></trkpt>
+<trkpt lat="24.021141" lon="120.984056"><ele>940</ele></trkpt>
+<trkpt lat="24.021060" lon="120.984514"><ele>960</ele></trkpt>
+<trkpt lat="24.021172" lon="120.984950"><ele>972</ele></trkpt>
+<trkpt lat="24.021500" lon="120.985248"><ele>990</ele></trkpt>
+<trkpt lat="24.021787" lon="120.985605"><ele>1004</ele></trkpt>
+<trkpt lat="24.021794" lon="120.985628"><ele>1004</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

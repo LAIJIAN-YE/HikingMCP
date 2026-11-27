@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 波津加山：平石山林道(220林道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2272648165"><text>OpenStreetMap node 2272648165</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.228512" lon="121.011407"><ele>1772</ele><name>波津加山</name></wpt>
+<wpt lat="24.256191" lon="121.008590"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 波津加山：平石山林道(220林道)</name>
+<trkseg>
+<trkpt lat="24.256191" lon="121.008590"><ele>2271</ele></trkpt>
+<trkpt lat="24.255993" lon="121.008231"><ele>2268</ele></trkpt>
+<trkpt lat="24.255640" lon="121.008033"><ele>2267</ele></trkpt>
+<trkpt lat="24.255250" lon="121.007924"><ele>2258</ele></trkpt>
+<trkpt lat="24.254860" lon="121.008155"><ele>2261</ele></trkpt>
+<trkpt lat="24.254646" lon="121.007935"><ele>2249</ele></trkpt>
+<trkpt lat="24.254244" lon="121.008088"><ele>2250</ele></trkpt>
+<trkpt lat="24.253983" lon="121.008295"><ele>2243</ele></trkpt>
+<trkpt lat="24.253929" lon="121.007824"><ele>2236</ele></trkpt>
+<trkpt lat="24.253660" lon="121.007429"><ele>2217</ele></trkpt>
+<trkpt lat="24.253383" lon="121.007064"><ele>2204</ele></trkpt>
+<trkpt lat="24.252954" lon="121.006929"><ele>2190</ele></trkpt>
+<trkpt lat="24.252515" lon="121.006834"><ele>2180</ele></trkpt>
+<trkpt lat="24.252067" lon="121.006814"><ele>2165</ele></trkpt>
+<trkpt lat="24.251703" lon="121.006548"><ele>2148</ele></trkpt>
+<trkpt lat="24.251281" lon="121.006377"><ele>2128</ele></trkpt>
+<trkpt lat="24.250903" lon="121.006115"><ele>2113</ele></trkpt>
+<trkpt lat="24.250472" lon="121.006011"><ele>2100</ele></trkpt>
+<trkpt lat="24.250097" lon="121.005771"><ele>2082</ele></trkpt>
+<trkpt lat="24.249689" lon="121.005572"><ele>2065</ele></trkpt>
+<trkpt lat="24.249294" lon="121.005346"><ele>2034</ele></trkpt>
+<trkpt lat="24.248919" lon="121.005095"><ele>2006</ele></trkpt>
+<trkpt lat="24.248518" lon="121.005141"><ele>2005</ele></trkpt>
+<trkpt lat="24.248105" lon="121.005328"><ele>2004</ele></trkpt>
+<trkpt lat="24.247930" lon="121.005718"><ele>2007</ele></trkpt>
+<trkpt lat="24.247723" lon="121.005939"><ele>2006</ele></trkpt>
+<trkpt lat="24.247342" lon="121.005681"><ele>1999</ele></trkpt>
+<trkpt lat="24.246901" lon="121.005643"><ele>1992</ele></trkpt>
+<trkpt lat="24.246474" lon="121.005785"><ele>1990</ele></trkpt>
+<trkpt lat="24.246087" lon="121.005717"><ele>1986</ele></trkpt>
+<trkpt lat="24.245735" lon="121.005411"><ele>1979</ele></trkpt>
+<trkpt lat="24.245318" lon="121.005279"><ele>1983</ele></trkpt>
+<trkpt lat="24.244892" lon="121.005150"><ele>1983</ele></trkpt>
+<trkpt lat="24.244443" lon="121.005168"><ele>1989</ele></trkpt>
+<trkpt lat="24.244044" lon="121.005300"><ele>1991</ele></trkpt>
+<trkpt lat="24.243732" lon="121.005643"><ele>1989</ele></trkpt>
+<trkpt lat="24.243396" lon="121.005957"><ele>1979</ele></trkpt>
+<trkpt lat="24.242953" lon="121.005978"><ele>1983</ele></trkpt>
+<trkpt lat="24.242507" lon="121.005930"><ele>1989</ele></trkpt>
+<trkpt lat="24.242058" lon="121.005952"><ele>2003</ele></trkpt>
+<trkpt lat="24.241621" lon="121.005903"><ele>2010</ele></trkpt>
+<trkpt lat="24.241181" lon="121.005810"><ele>2009</ele></trkpt>
+<trkpt lat="24.240778" lon="121.005659"><ele>2012</ele></trkpt>
+<trkpt lat="24.240383" lon="121.005781"><ele>2002</ele></trkpt>
+<trkpt lat="24.240054" lon="121.006020"><ele>1982</ele></trkpt>
+<trkpt lat="24.239804" lon="121.006416"><ele>1965</ele></trkpt>
+<trkpt lat="24.239638" lon="121.006783"><ele>1941</ele></trkpt>
+<trkpt lat="24.239340" lon="121.007121"><ele>1928</ele></trkpt>
+<trkpt lat="24.239007" lon="121.007432"><ele>1925</ele></trkpt>
+<trkpt lat="24.238735" lon="121.007762"><ele>1917</ele></trkpt>
+<trkpt lat="24.238558" lon="121.008177"><ele>1901</ele></trkpt>
+<trkpt lat="24.238124" lon="121.008229"><ele>1905</ele></trkpt>
+<trkpt lat="24.237685" lon="121.008270"><ele>1905</ele></trkpt>
+<trkpt lat="24.237248" lon="121.008236"><ele>1914</ele></trkpt>
+<trkpt lat="24.236957" lon="121.008555"><ele>1914</ele></trkpt>
+<trkpt lat="24.236533" lon="121.008711"><ele>1914</ele></trkpt>
+<trkpt lat="24.236110" lon="121.008877"><ele>1899</ele></trkpt>
+<trkpt lat="24.235734" lon="121.009147"><ele>1897</ele></trkpt>
+<trkpt lat="24.235357" lon="121.009414"><ele>1899</ele></trkpt>
+<trkpt lat="24.234929" lon="121.009565"><ele>1885</ele></trkpt>
+<trkpt lat="24.234522" lon="121.009713"><ele>1874</ele></trkpt>
+<trkpt lat="24.234122" lon="121.009917"><ele>1868</ele></trkpt>
+<trkpt lat="24.233716" lon="121.009798"><ele>1863</ele></trkpt>
+<trkpt lat="24.233326" lon="121.010038"><ele>1852</ele></trkpt>
+<trkpt lat="24.232953" lon="121.010308"><ele>1841</ele></trkpt>
+<trkpt lat="24.232544" lon="121.010480"><ele>1829</ele></trkpt>
+<trkpt lat="24.232127" lon="121.010650"><ele>1817</ele></trkpt>
+<trkpt lat="24.231694" lon="121.010783"><ele>1820</ele></trkpt>
+<trkpt lat="24.231264" lon="121.010926"><ele>1807</ele></trkpt>
+<trkpt lat="24.230818" lon="121.010968"><ele>1801</ele></trkpt>
+<trkpt lat="24.230379" lon="121.011051"><ele>1797</ele></trkpt>
+<trkpt lat="24.229952" lon="121.011203"><ele>1792</ele></trkpt>
+<trkpt lat="24.229519" lon="121.011340"><ele>1781</ele></trkpt>
+<trkpt lat="24.229077" lon="121.011400"><ele>1775</ele></trkpt>
+<trkpt lat="24.228637" lon="121.011387"><ele>1768</ele></trkpt>
+<trkpt lat="24.228512" lon="121.011407"><ele>1765</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

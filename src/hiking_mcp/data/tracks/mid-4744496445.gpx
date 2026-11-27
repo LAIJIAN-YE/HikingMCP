@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 貓冬望山：由羊灣巷(水桶寮林道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4744496445"><text>OpenStreetMap node 4744496445</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.679264" lon="120.763533"><ele>1519</ele><name>貓冬望山</name></wpt>
+<wpt lat="23.680274" lon="120.763219"><name>登山口（羊灣巷(水桶寮林道)）</name></wpt>
+<trk><name>中級山 貓冬望山：由羊灣巷(水桶寮林道)</name>
+<trkseg>
+<trkpt lat="23.680274" lon="120.763219"><ele>1478</ele></trkpt>
+<trkpt lat="23.679897" lon="120.763379"><ele>1497</ele></trkpt>
+<trkpt lat="23.679508" lon="120.763622"><ele>1512</ele></trkpt>
+<trkpt lat="23.679249" lon="120.763478"><ele>1514</ele></trkpt>
+<trkpt lat="23.679264" lon="120.763533"><ele>1514</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 沙蓮山：橫嶺山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4319020750"><text>OpenStreetMap node 4319020750</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.229542" lon="120.935711"><ele>1935</ele><name>沙蓮山</name></wpt>
+<wpt lat="24.236877" lon="120.949699"><name>登山口（雪山路）</name></wpt>
+<trk><name>中級山 沙蓮山：橫嶺山步道</name>
+<trkseg>
+<trkpt lat="24.236877" lon="120.949699"><ele>1774</ele></trkpt>
+<trkpt lat="24.236838" lon="120.949208"><ele>1788</ele></trkpt>
+<trkpt lat="24.236752" lon="120.948724"><ele>1800</ele></trkpt>
+<trkpt lat="24.236704" lon="120.948236"><ele>1793</ele></trkpt>
+<trkpt lat="24.236418" lon="120.947905"><ele>1789</ele></trkpt>
+<trkpt lat="24.236262" lon="120.947467"><ele>1783</ele></trkpt>
+<trkpt lat="24.235890" lon="120.947206"><ele>1800</ele></trkpt>
+<trkpt lat="24.235760" lon="120.946754"><ele>1800</ele></trkpt>
+<trkpt lat="24.235629" lon="120.946285"><ele>1807</ele></trkpt>
+<trkpt lat="24.235665" lon="120.945797"><ele>1803</ele></trkpt>
+<trkpt lat="24.235511" lon="120.945398"><ele>1808</ele></trkpt>
+<trkpt lat="24.235129" lon="120.945138"><ele>1802</ele></trkpt>
+<trkpt lat="24.234696" lon="120.945016"><ele>1796</ele></trkpt>
+<trkpt lat="24.234255" lon="120.945033"><ele>1796</ele></trkpt>
+<trkpt lat="24.233836" lon="120.944861"><ele>1787</ele></trkpt>
+<trkpt lat="24.233436" lon="120.945085"><ele>1794</ele></trkpt>
+<trkpt lat="24.233038" lon="120.945116"><ele>1793</ele></trkpt>
+<trkpt lat="24.232849" lon="120.944686"><ele>1798</ele></trkpt>
+<trkpt lat="24.232495" lon="120.944416"><ele>1806</ele></trkpt>
+<trkpt lat="24.232162" lon="120.944112"><ele>1804</ele></trkpt>
+<trkpt lat="24.231890" lon="120.943771"><ele>1803</ele></trkpt>
+<trkpt lat="24.231450" lon="120.943688"><ele>1826</ele></trkpt>
+<trkpt lat="24.231028" lon="120.943568"><ele>1852</ele></trkpt>
+<trkpt lat="24.230707" lon="120.943494"><ele>1870</ele></trkpt>
+<trkpt lat="24.230661" lon="120.943006"><ele>1884</ele></trkpt>
+<trkpt lat="24.230705" lon="120.942523"><ele>1905</ele></trkpt>
+<trkpt lat="24.230476" lon="120.942114"><ele>1905</ele></trkpt>
+<trkpt lat="24.230175" lon="120.941750"><ele>1919</ele></trkpt>
+<trkpt lat="24.229813" lon="120.941520"><ele>1948</ele></trkpt>
+<trkpt lat="24.229559" lon="120.941151"><ele>1984</ele></trkpt>
+<trkpt lat="24.229356" lon="120.940720"><ele>2014</ele></trkpt>
+<trkpt lat="24.229008" lon="120.940476"><ele>2020</ele></trkpt>
+<trkpt lat="24.228758" lon="120.940076"><ele>2010</ele></trkpt>
+<trkpt lat="24.228640" lon="120.939628"><ele>2008</ele></trkpt>
+<trkpt lat="24.228702" lon="120.939141"><ele>1985</ele></trkpt>
+<trkpt lat="24.228811" lon="120.938663"><ele>1953</ele></trkpt>
+<trkpt lat="24.229144" lon="120.938372"><ele>1941</ele></trkpt>
+<trkpt lat="24.229314" lon="120.937948"><ele>1940</ele></trkpt>
+<trkpt lat="24.229246" lon="120.937467"><ele>1924</ele></trkpt>
+<trkpt lat="24.229167" lon="120.936994"><ele>1911</ele></trkpt>
+<trkpt lat="24.229310" lon="120.936545"><ele>1916</ele></trkpt>
+<trkpt lat="24.229466" lon="120.936103"><ele>1929</ele></trkpt>
+<trkpt lat="24.229542" lon="120.935711"><ele>1932</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

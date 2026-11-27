@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 朗土府山：由仁和路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2348688218"><text>OpenStreetMap node 2348688218</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.041385" lon="121.154060"><ele>1762</ele><name>朗土府山</name></wpt>
+<wpt lat="24.045750" lon="121.155681"><name>登山口（仁和路）</name></wpt>
+<trk><name>中級山 朗土府山：由仁和路</name>
+<trkseg>
+<trkpt lat="24.045750" lon="121.155681"><ele>1723</ele></trkpt>
+<trkpt lat="24.045395" lon="121.155384"><ele>1725</ele></trkpt>
+<trkpt lat="24.044946" lon="121.155387"><ele>1725</ele></trkpt>
+<trkpt lat="24.044527" lon="121.155215"><ele>1725</ele></trkpt>
+<trkpt lat="24.044129" lon="121.155431"><ele>1730</ele></trkpt>
+<trkpt lat="24.043695" lon="121.155320"><ele>1738</ele></trkpt>
+<trkpt lat="24.043335" lon="121.155044"><ele>1737</ele></trkpt>
+<trkpt lat="24.042898" lon="121.154933"><ele>1735</ele></trkpt>
+<trkpt lat="24.042571" lon="121.155166"><ele>1736</ele></trkpt>
+<trkpt lat="24.042134" lon="121.155176"><ele>1740</ele></trkpt>
+<trkpt lat="24.041709" lon="121.155015"><ele>1742</ele></trkpt>
+<trkpt lat="24.041319" lon="121.154804"><ele>1744</ele></trkpt>
+<trkpt lat="24.041053" lon="121.154434"><ele>1751</ele></trkpt>
+<trkpt lat="24.040895" lon="121.154036"><ele>1749</ele></trkpt>
+<trkpt lat="24.040740" lon="121.153593"><ele>1747</ele></trkpt>
+<trkpt lat="24.040987" lon="121.153511"><ele>1751</ele></trkpt>
+<trkpt lat="24.041345" lon="121.153808"><ele>1754</ele></trkpt>
+<trkpt lat="24.041563" lon="121.154080"><ele>1756</ele></trkpt>
+<trkpt lat="24.041385" lon="121.154060"><ele>1755</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 夫婦山西峰：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482559503"><text>OpenStreetMap node 2482559503</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.725429" lon="121.378240"><ele>1485</ele><name>夫婦山西峰</name></wpt>
+<wpt lat="24.725898" lon="121.379697"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 夫婦山西峰：路線 1</name>
+<trkseg>
+<trkpt lat="24.725898" lon="121.379697"><ele>1422</ele></trkpt>
+<trkpt lat="24.725801" lon="121.380172"><ele>1424</ele></trkpt>
+<trkpt lat="24.725557" lon="121.380587"><ele>1426</ele></trkpt>
+<trkpt lat="24.725388" lon="121.380633"><ele>1431</ele></trkpt>
+<trkpt lat="24.725647" lon="121.380242"><ele>1429</ele></trkpt>
+<trkpt lat="24.725299" lon="121.380358"><ele>1440</ele></trkpt>
+<trkpt lat="24.724941" lon="121.380552"><ele>1443</ele></trkpt>
+<trkpt lat="24.724571" lon="121.380300"><ele>1448</ele></trkpt>
+<trkpt lat="24.724895" lon="121.380082"><ele>1453</ele></trkpt>
+<trkpt lat="24.725096" lon="121.379655"><ele>1460</ele></trkpt>
+<trkpt lat="24.724894" lon="121.379455"><ele>1465</ele></trkpt>
+<trkpt lat="24.725193" lon="121.379147"><ele>1474</ele></trkpt>
+<trkpt lat="24.725333" lon="121.378681"><ele>1476</ele></trkpt>
+<trkpt lat="24.725429" lon="121.378240"><ele>1475</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小觀音山西峰：採筍道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482626197"><text>OpenStreetMap node 2482626197</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.188898" lon="121.533044"><ele>1043</ele><name>小觀音山西峰</name></wpt>
+<wpt lat="25.183159" lon="121.529502"><name>登山口（百拉卡公路）</name></wpt>
+<trk><name>中級山 小觀音山西峰：採筍道</name>
+<trkseg>
+<trkpt lat="25.183159" lon="121.529502"><ele>834</ele></trkpt>
+<trkpt lat="25.183537" lon="121.529582"><ele>826</ele></trkpt>
+<trkpt lat="25.183948" lon="121.529481"><ele>821</ele></trkpt>
+<trkpt lat="25.184395" lon="121.529502"><ele>823</ele></trkpt>
+<trkpt lat="25.184838" lon="121.529571"><ele>818</ele></trkpt>
+<trkpt lat="25.185066" lon="121.529834"><ele>823</ele></trkpt>
+<trkpt lat="25.185458" lon="121.530019"><ele>826</ele></trkpt>
+<trkpt lat="25.185862" lon="121.530222"><ele>834</ele></trkpt>
+<trkpt lat="25.186130" lon="121.530619"><ele>851</ele></trkpt>
+<trkpt lat="25.186412" lon="121.530992"><ele>867</ele></trkpt>
+<trkpt lat="25.186699" lon="121.531166"><ele>887</ele></trkpt>
+<trkpt lat="25.187135" lon="121.531211"><ele>910</ele></trkpt>
+<trkpt lat="25.187558" lon="121.531196"><ele>921</ele></trkpt>
+<trkpt lat="25.187940" lon="121.531430"><ele>935</ele></trkpt>
+<trkpt lat="25.188030" lon="121.531832"><ele>960</ele></trkpt>
+<trkpt lat="25.187911" lon="121.532307"><ele>978</ele></trkpt>
+<trkpt lat="25.187952" lon="121.532788"><ele>998</ele></trkpt>
+<trkpt lat="25.188331" lon="121.532967"><ele>1029</ele></trkpt>
+<trkpt lat="25.188715" lon="121.533062"><ele>1037</ele></trkpt>
+<trkpt lat="25.188898" lon="121.533044"><ele>1030</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

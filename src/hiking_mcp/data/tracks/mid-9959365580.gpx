@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 富田山：合流吊橋</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/9959365580"><text>OpenStreetMap node 9959365580</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.165631" lon="121.520704"><ele>1183</ele><name>富田山</name></wpt>
+<wpt lat="24.176921" lon="121.514417"><name>登山口（中部橫貫公路）</name></wpt>
+<trk><name>中級山 富田山：合流吊橋</name>
+<trkseg>
+<trkpt lat="24.176921" lon="121.514417"><ele>387</ele></trkpt>
+<trkpt lat="24.176604" lon="121.514104"><ele>359</ele></trkpt>
+<trkpt lat="24.176298" lon="121.513757"><ele>364</ele></trkpt>
+<trkpt lat="24.175909" lon="121.513543"><ele>397</ele></trkpt>
+<trkpt lat="24.175526" lon="121.513663"><ele>416</ele></trkpt>
+<trkpt lat="24.175316" lon="121.513760"><ele>434</ele></trkpt>
+<trkpt lat="24.174987" lon="121.514087"><ele>481</ele></trkpt>
+<trkpt lat="24.174587" lon="121.514290"><ele>500</ele></trkpt>
+<trkpt lat="24.174644" lon="121.514585"><ele>499</ele></trkpt>
+<trkpt lat="24.174511" lon="121.514940"><ele>521</ele></trkpt>
+<trkpt lat="24.174283" lon="121.515363"><ele>545</ele></trkpt>
+<trkpt lat="24.174101" lon="121.515808"><ele>574</ele></trkpt>
+<trkpt lat="24.173880" lon="121.516184"><ele>582</ele></trkpt>
+<trkpt lat="24.173480" lon="121.516369"><ele>594</ele></trkpt>
+<trkpt lat="24.173269" lon="121.516751"><ele>617</ele></trkpt>
+<trkpt lat="24.172833" lon="121.516718"><ele>631</ele></trkpt>
+<trkpt lat="24.172393" lon="121.516710"><ele>640</ele></trkpt>
+<trkpt lat="24.171982" lon="121.516791"><ele>655</ele></trkpt>
+<trkpt lat="24.171611" lon="121.517054"><ele>681</ele></trkpt>
+<trkpt lat="24.171263" lon="121.517306"><ele>698</ele></trkpt>
+<trkpt lat="24.171017" lon="121.517714"><ele>711</ele></trkpt>
+<trkpt lat="24.170706" lon="121.518054"><ele>730</ele></trkpt>
+<trkpt lat="24.170293" lon="121.518249"><ele>750</ele></trkpt>
+<trkpt lat="24.169869" lon="121.518367"><ele>774</ele></trkpt>
+<trkpt lat="24.169435" lon="121.518236"><ele>787</ele></trkpt>
+<trkpt lat="24.168995" lon="121.518165"><ele>811</ele></trkpt>
+<trkpt lat="24.168556" lon="121.518075"><ele>831</ele></trkpt>
+<trkpt lat="24.168113" lon="121.518015"><ele>847</ele></trkpt>
+<trkpt lat="24.167851" lon="121.518295"><ele>889</ele></trkpt>
+<trkpt lat="24.167791" lon="121.518775"><ele>919</ele></trkpt>
+<trkpt lat="24.167402" lon="121.518971"><ele>951</ele></trkpt>
+<trkpt lat="24.167037" lon="121.519193"><ele>991</ele></trkpt>
+<trkpt lat="24.166627" lon="121.519094"><ele>1008</ele></trkpt>
+<trkpt lat="24.166186" lon="121.519003"><ele>1022</ele></trkpt>
+<trkpt lat="24.165859" lon="121.519252"><ele>1050</ele></trkpt>
+<trkpt lat="24.165738" lon="121.519500"><ele>1072</ele></trkpt>
+<trkpt lat="24.165314" lon="121.519559"><ele>1094</ele></trkpt>
+<trkpt lat="24.165237" lon="121.519930"><ele>1124</ele></trkpt>
+<trkpt lat="24.165457" lon="121.520361"><ele>1148</ele></trkpt>
+<trkpt lat="24.165631" lon="121.520704"><ele>1173</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

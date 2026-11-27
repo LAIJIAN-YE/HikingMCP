@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 香本山東南：由泰雅路六段</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/10103013101"><text>OpenStreetMap node 10103013101</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.478794" lon="121.394370"><ele>1521</ele><name>香本山東南</name></wpt>
+<wpt lat="24.466591" lon="121.402537"><name>登山口（泰雅路六段）</name></wpt>
+<trk><name>中級山 香本山東南：由泰雅路六段</name>
+<trkseg>
+<trkpt lat="24.466591" lon="121.402537"><ele>942</ele></trkpt>
+<trkpt lat="24.467007" lon="121.402348"><ele>941</ele></trkpt>
+<trkpt lat="24.467337" lon="121.402025"><ele>946</ele></trkpt>
+<trkpt lat="24.467658" lon="121.401694"><ele>950</ele></trkpt>
+<trkpt lat="24.468091" lon="121.401797"><ele>952</ele></trkpt>
+<trkpt lat="24.468470" lon="121.401563"><ele>955</ele></trkpt>
+<trkpt lat="24.468835" lon="121.401281"><ele>961</ele></trkpt>
+<trkpt lat="24.469209" lon="121.401015"><ele>967</ele></trkpt>
+<trkpt lat="24.469520" lon="121.400661"><ele>973</ele></trkpt>
+<trkpt lat="24.469802" lon="121.400276"><ele>977</ele></trkpt>
+<trkpt lat="24.470076" lon="121.399884"><ele>983</ele></trkpt>
+<trkpt lat="24.470345" lon="121.399489"><ele>990</ele></trkpt>
+<trkpt lat="24.470457" lon="121.399018"><ele>995</ele></trkpt>
+<trkpt lat="24.470507" lon="121.398529"><ele>999</ele></trkpt>
+<trkpt lat="24.470697" lon="121.398083"><ele>1006</ele></trkpt>
+<trkpt lat="24.470736" lon="121.397594"><ele>1013</ele></trkpt>
+<trkpt lat="24.470675" lon="121.397106"><ele>1019</ele></trkpt>
+<trkpt lat="24.470599" lon="121.396620"><ele>1025</ele></trkpt>
+<trkpt lat="24.470337" lon="121.396337"><ele>1029</ele></trkpt>
+<trkpt lat="24.470405" lon="121.395941"><ele>1033</ele></trkpt>
+<trkpt lat="24.470633" lon="121.395515"><ele>1041</ele></trkpt>
+<trkpt lat="24.470753" lon="121.395059"><ele>1050</ele></trkpt>
+<trkpt lat="24.470900" lon="121.394607"><ele>1056</ele></trkpt>
+<trkpt lat="24.470888" lon="121.394188"><ele>1064</ele></trkpt>
+<trkpt lat="24.470909" lon="121.393703"><ele>1071</ele></trkpt>
+<trkpt lat="24.470985" lon="121.393240"><ele>1078</ele></trkpt>
+<trkpt lat="24.471062" lon="121.392780"><ele>1084</ele></trkpt>
+<trkpt lat="24.471231" lon="121.392403"><ele>1089</ele></trkpt>
+<trkpt lat="24.471479" lon="121.392139"><ele>1095</ele></trkpt>
+<trkpt lat="24.471756" lon="121.391890"><ele>1102</ele></trkpt>
+<trkpt lat="24.472192" lon="121.391769"><ele>1111</ele></trkpt>
+<trkpt lat="24.472437" lon="121.392000"><ele>1114</ele></trkpt>
+<trkpt lat="24.472688" lon="121.392253"><ele>1119</ele></trkpt>
+<trkpt lat="24.472998" lon="121.392250"><ele>1125</ele></trkpt>
+<trkpt lat="24.473228" lon="121.392552"><ele>1147</ele></trkpt>
+<trkpt lat="24.473166" lon="121.392939"><ele>1183</ele></trkpt>
+<trkpt lat="24.473316" lon="121.393297"><ele>1215</ele></trkpt>
+<trkpt lat="24.473611" lon="121.393605"><ele>1234</ele></trkpt>
+<trkpt lat="24.473967" lon="121.393860"><ele>1266</ele></trkpt>
+<trkpt lat="24.474314" lon="121.394128"><ele>1299</ele></trkpt>
+<trkpt lat="24.474631" lon="121.394452"><ele>1322</ele></trkpt>
+<trkpt lat="24.475028" lon="121.394484"><ele>1342</ele></trkpt>
+<trkpt lat="24.475362" lon="121.394395"><ele>1368</ele></trkpt>
+<trkpt lat="24.475784" lon="121.394471"><ele>1383</ele></trkpt>
+<trkpt lat="24.476135" lon="121.394767"><ele>1410</ele></trkpt>
+<trkpt lat="24.476559" lon="121.394873"><ele>1430</ele></trkpt>
+<trkpt lat="24.476981" lon="121.394953"><ele>1441</ele></trkpt>
+<trkpt lat="24.477402" lon="121.395020"><ele>1471</ele></trkpt>
+<trkpt lat="24.477825" lon="121.395029"><ele>1500</ele></trkpt>
+<trkpt lat="24.478206" lon="121.394887"><ele>1518</ele></trkpt>
+<trkpt lat="24.478530" lon="121.394577"><ele>1528</ele></trkpt>
+<trkpt lat="24.478794" lon="121.394370"><ele>1543</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

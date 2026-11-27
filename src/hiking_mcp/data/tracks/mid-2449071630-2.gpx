@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 千兩山：象鼻古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2449071630"><text>OpenStreetMap node 2449071630</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.368469" lon="120.949102"><ele>1126</ele><name>千兩山</name></wpt>
+<wpt lat="24.361711" lon="120.946040"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 千兩山：象鼻古道</name>
+<trkseg>
+<trkpt lat="24.361711" lon="120.946040"><ele>709</ele></trkpt>
+<trkpt lat="24.362123" lon="120.946199"><ele>734</ele></trkpt>
+<trkpt lat="24.362566" lon="120.946225"><ele>750</ele></trkpt>
+<trkpt lat="24.363004" lon="120.946309"><ele>766</ele></trkpt>
+<trkpt lat="24.363243" lon="120.946704"><ele>779</ele></trkpt>
+<trkpt lat="24.363147" lon="120.947124"><ele>792</ele></trkpt>
+<trkpt lat="24.363516" lon="120.947393"><ele>819</ele></trkpt>
+<trkpt lat="24.363877" lon="120.947615"><ele>834</ele></trkpt>
+<trkpt lat="24.363577" lon="120.947925"><ele>832</ele></trkpt>
+<trkpt lat="24.363635" lon="120.948396"><ele>831</ele></trkpt>
+<trkpt lat="24.363622" lon="120.948882"><ele>827</ele></trkpt>
+<trkpt lat="24.363442" lon="120.949259"><ele>830</ele></trkpt>
+<trkpt lat="24.363045" lon="120.949320"><ele>818</ele></trkpt>
+<trkpt lat="24.362650" lon="120.949343"><ele>813</ele></trkpt>
+<trkpt lat="24.362407" lon="120.949725"><ele>817</ele></trkpt>
+<trkpt lat="24.362135" lon="120.950064"><ele>801</ele></trkpt>
+<trkpt lat="24.361897" lon="120.950428"><ele>793</ele></trkpt>
+<trkpt lat="24.361908" lon="120.950920"><ele>801</ele></trkpt>
+<trkpt lat="24.362136" lon="120.951051"><ele>809</ele></trkpt>
+<trkpt lat="24.362562" lon="120.950895"><ele>833</ele></trkpt>
+<trkpt lat="24.362966" lon="120.950953"><ele>856</ele></trkpt>
+<trkpt lat="24.363395" lon="120.950901"><ele>871</ele></trkpt>
+<trkpt lat="24.363830" lon="120.950783"><ele>903</ele></trkpt>
+<trkpt lat="24.364275" lon="120.950797"><ele>926</ele></trkpt>
+<trkpt lat="24.364692" lon="120.950667"><ele>949</ele></trkpt>
+<trkpt lat="24.365129" lon="120.950562"><ele>975</ele></trkpt>
+<trkpt lat="24.365515" lon="120.950382"><ele>988</ele></trkpt>
+<trkpt lat="24.365890" lon="120.950227"><ele>1013</ele></trkpt>
+<trkpt lat="24.366262" lon="120.950078"><ele>1046</ele></trkpt>
+<trkpt lat="24.366688" lon="120.950176"><ele>1069</ele></trkpt>
+<trkpt lat="24.367064" lon="120.949930"><ele>1085</ele></trkpt>
+<trkpt lat="24.367479" lon="120.949740"><ele>1093</ele></trkpt>
+<trkpt lat="24.367811" lon="120.949414"><ele>1106</ele></trkpt>
+<trkpt lat="24.368188" lon="120.949151"><ele>1109</ele></trkpt>
+<trkpt lat="24.368469" lon="120.949102"><ele>1115</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

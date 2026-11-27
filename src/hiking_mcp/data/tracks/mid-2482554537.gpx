@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 南勢山：由南清聯絡道路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482554537"><text>OpenStreetMap node 2482554537</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.407847" lon="120.923650"><ele>1037</ele><name>南勢山</name></wpt>
+<wpt lat="24.410402" lon="120.912343"><name>登山口（南清聯絡道路）</name></wpt>
+<trk><name>中級山 南勢山：由南清聯絡道路</name>
+<trkseg>
+<trkpt lat="24.410402" lon="120.912343"><ele>640</ele></trkpt>
+<trkpt lat="24.410143" lon="120.912732"><ele>651</ele></trkpt>
+<trkpt lat="24.410389" lon="120.913022"><ele>658</ele></trkpt>
+<trkpt lat="24.410239" lon="120.913398"><ele>672</ele></trkpt>
+<trkpt lat="24.409841" lon="120.913622"><ele>680</ele></trkpt>
+<trkpt lat="24.409784" lon="120.914070"><ele>688</ele></trkpt>
+<trkpt lat="24.409826" lon="120.914241"><ele>691</ele></trkpt>
+<trkpt lat="24.410206" lon="120.914444"><ele>698</ele></trkpt>
+<trkpt lat="24.410268" lon="120.914840"><ele>710</ele></trkpt>
+<trkpt lat="24.410013" lon="120.915226"><ele>725</ele></trkpt>
+<trkpt lat="24.409706" lon="120.915545"><ele>733</ele></trkpt>
+<trkpt lat="24.410094" lon="120.915785"><ele>739</ele></trkpt>
+<trkpt lat="24.410226" lon="120.916171"><ele>755</ele></trkpt>
+<trkpt lat="24.410118" lon="120.916423"><ele>763</ele></trkpt>
+<trkpt lat="24.410562" lon="120.916490"><ele>768</ele></trkpt>
+<trkpt lat="24.411002" lon="120.916499"><ele>773</ele></trkpt>
+<trkpt lat="24.410672" lon="120.916717"><ele>780</ele></trkpt>
+<trkpt lat="24.410266" lon="120.916926"><ele>783</ele></trkpt>
+<trkpt lat="24.409937" lon="120.917218"><ele>790</ele></trkpt>
+<trkpt lat="24.409860" lon="120.917702"><ele>807</ele></trkpt>
+<trkpt lat="24.410295" lon="120.917788"><ele>817</ele></trkpt>
+<trkpt lat="24.410744" lon="120.917805"><ele>822</ele></trkpt>
+<trkpt lat="24.411182" lon="120.917834"><ele>826</ele></trkpt>
+<trkpt lat="24.411377" lon="120.918167"><ele>836</ele></trkpt>
+<trkpt lat="24.410978" lon="120.918301"><ele>844</ele></trkpt>
+<trkpt lat="24.410623" lon="120.918599"><ele>850</ele></trkpt>
+<trkpt lat="24.410680" lon="120.918851"><ele>860</ele></trkpt>
+<trkpt lat="24.411119" lon="120.918813"><ele>861</ele></trkpt>
+<trkpt lat="24.411120" lon="120.919228"><ele>872</ele></trkpt>
+<trkpt lat="24.410795" lon="120.919570"><ele>878</ele></trkpt>
+<trkpt lat="24.410455" lon="120.919891"><ele>887</ele></trkpt>
+<trkpt lat="24.410179" lon="120.920198"><ele>898</ele></trkpt>
+<trkpt lat="24.410050" lon="120.920552"><ele>906</ele></trkpt>
+<trkpt lat="24.409911" lon="120.920856"><ele>910</ele></trkpt>
+<trkpt lat="24.410236" lon="120.921069"><ele>918</ele></trkpt>
+<trkpt lat="24.410677" lon="120.921000"><ele>928</ele></trkpt>
+<trkpt lat="24.411114" lon="120.920893"><ele>932</ele></trkpt>
+<trkpt lat="24.411305" lon="120.921229"><ele>936</ele></trkpt>
+<trkpt lat="24.411042" lon="120.921625"><ele>947</ele></trkpt>
+<trkpt lat="24.410643" lon="120.921842"><ele>957</ele></trkpt>
+<trkpt lat="24.410219" lon="120.921970"><ele>962</ele></trkpt>
+<trkpt lat="24.409792" lon="120.922125"><ele>965</ele></trkpt>
+<trkpt lat="24.409375" lon="120.922258"><ele>971</ele></trkpt>
+<trkpt lat="24.408928" lon="120.922252"><ele>972</ele></trkpt>
+<trkpt lat="24.408479" lon="120.922285"><ele>971</ele></trkpt>
+<trkpt lat="24.408058" lon="120.922393"><ele>976</ele></trkpt>
+<trkpt lat="24.407746" lon="120.922189"><ele>976</ele></trkpt>
+<trkpt lat="24.407435" lon="120.922265"><ele>984</ele></trkpt>
+<trkpt lat="24.407261" lon="120.922719"><ele>1000</ele></trkpt>
+<trkpt lat="24.407376" lon="120.923177"><ele>1018</ele></trkpt>
+<trkpt lat="24.407651" lon="120.923517"><ele>1028</ele></trkpt>
+<trkpt lat="24.407847" lon="120.923650"><ele>1028</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

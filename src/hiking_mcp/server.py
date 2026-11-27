@@ -551,6 +551,28 @@ def search_desserts(keyword: str = "", county: str = "", kind: str = "", limit: 
 
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def search_mid_peaks(keyword: str = "", county: str = "", min_elevation_m: int = 1000, max_elevation_m: int = 3000,
+                     max_level: int = 6, with_route_only: bool = False, limit: int = 20) -> dict:
+    """查臺灣中級山（海拔 1,000～2,999 公尺、OSM 上有名稱與標高的山頭，不含小百岳與百岳）：
+    標高、縣市，以及由 OpenStreetMap 路網算出的登頂路線（距離、上升／下降、體力等級、預估時間、登山口導航與 GPX）。
+
+    中級山路跡常不明顯、需要讀圖與探勘經驗；回答時提醒使用者搭配正式地圖與最新記錄，並注意天候。
+
+    Args:
+        keyword: 山名，例如「鳥嘴山」「那結山」。
+        county: 縣市，例如「新竹縣」「宜蘭」。
+        min_elevation_m: 最低標高（公尺）。
+        max_elevation_m: 最高標高（公尺，不含）。
+        max_level: 只列體力等級不超過此值的路線（1～6，6 表示不限）。
+        with_route_only: 只列有算出登頂路線的山。
+        limit: 最多回傳幾座（預設 20）。
+    """
+    data = extras.mid_peaks()
+    hits = extras.search_mid_peaks(keyword, county, min_elevation_m, max_elevation_m, max_level, with_route_only)
+    return {"source": data["source"], "total_matches": len(hits), "peaks": hits[: max(1, min(limit, 100))], "note": data["note"]}
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def search_hot_springs(keyword: str = "", county: str = "", wild_only: bool = True, limit: int = 20) -> dict:
     """查臺灣的野溪溫泉（與溫泉區）位置，以及由 OpenStreetMap 路網算出的步行路線：
     距離、下切／爬升、體力等級、預估時間、登山口導航與 GPX。

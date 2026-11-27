@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 魯壁山：東穗山登山路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5044882508"><text>OpenStreetMap node 5044882508</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.664497" lon="121.273683"><ele>1589</ele><name>魯壁山</name></wpt>
+<wpt lat="24.657445" lon="121.275122"><name>登山口（秀巒道路）</name></wpt>
+<trk><name>中級山 魯壁山：東穗山登山路線</name>
+<trkseg>
+<trkpt lat="24.657445" lon="121.275122"><ele>1316</ele></trkpt>
+<trkpt lat="24.657104" lon="121.274810"><ele>1335</ele></trkpt>
+<trkpt lat="24.656720" lon="121.274999"><ele>1337</ele></trkpt>
+<trkpt lat="24.656525" lon="121.274634"><ele>1354</ele></trkpt>
+<trkpt lat="24.656261" lon="121.274246"><ele>1366</ele></trkpt>
+<trkpt lat="24.656119" lon="121.273783"><ele>1381</ele></trkpt>
+<trkpt lat="24.656049" lon="121.273323"><ele>1399</ele></trkpt>
+<trkpt lat="24.655898" lon="121.272922"><ele>1421</ele></trkpt>
+<trkpt lat="24.655814" lon="121.272524"><ele>1435</ele></trkpt>
+<trkpt lat="24.655904" lon="121.272067"><ele>1449</ele></trkpt>
+<trkpt lat="24.656082" lon="121.271651"><ele>1469</ele></trkpt>
+<trkpt lat="24.656249" lon="121.271233"><ele>1498</ele></trkpt>
+<trkpt lat="24.656255" lon="121.270775"><ele>1519</ele></trkpt>
+<trkpt lat="24.656307" lon="121.270383"><ele>1531</ele></trkpt>
+<trkpt lat="24.656559" lon="121.270697"><ele>1526</ele></trkpt>
+<trkpt lat="24.656904" lon="121.270922"><ele>1532</ele></trkpt>
+<trkpt lat="24.657316" lon="121.271073"><ele>1526</ele></trkpt>
+<trkpt lat="24.657708" lon="121.271315"><ele>1533</ele></trkpt>
+<trkpt lat="24.658110" lon="121.271377"><ele>1548</ele></trkpt>
+<trkpt lat="24.658534" lon="121.271220"><ele>1545</ele></trkpt>
+<trkpt lat="24.658965" lon="121.271258"><ele>1537</ele></trkpt>
+<trkpt lat="24.659321" lon="121.271496"><ele>1522</ele></trkpt>
+<trkpt lat="24.659738" lon="121.271683"><ele>1531</ele></trkpt>
+<trkpt lat="24.660153" lon="121.271775"><ele>1523</ele></trkpt>
+<trkpt lat="24.660525" lon="121.272039"><ele>1517</ele></trkpt>
+<trkpt lat="24.660824" lon="121.272392"><ele>1524</ele></trkpt>
+<trkpt lat="24.661200" lon="121.272554"><ele>1533</ele></trkpt>
+<trkpt lat="24.661454" lon="121.272955"><ele>1526</ele></trkpt>
+<trkpt lat="24.661803" lon="121.273241"><ele>1508</ele></trkpt>
+<trkpt lat="24.662175" lon="121.273511"><ele>1502</ele></trkpt>
+<trkpt lat="24.662502" lon="121.273831"><ele>1505</ele></trkpt>
+<trkpt lat="24.662918" lon="121.274008"><ele>1518</ele></trkpt>
+<trkpt lat="24.663351" lon="121.274132"><ele>1534</ele></trkpt>
+<trkpt lat="24.663743" lon="121.274012"><ele>1531</ele></trkpt>
+<trkpt lat="24.663949" lon="121.273609"><ele>1542</ele></trkpt>
+<trkpt lat="24.664373" lon="121.273723"><ele>1569</ele></trkpt>
+<trkpt lat="24.664497" lon="121.273683"><ele>1563</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

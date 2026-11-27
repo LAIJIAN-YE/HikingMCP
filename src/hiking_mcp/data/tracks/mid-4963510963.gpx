@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 嶺頭山：嶺頭山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4963510963"><text>OpenStreetMap node 4963510963</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.649326" lon="120.799257"><ele>2025</ele><name>嶺頭山</name></wpt>
+<wpt lat="23.651415" lon="120.793585"><name>登山口（嶺頭山產業道路）</name></wpt>
+<trk><name>中級山 嶺頭山：嶺頭山步道</name>
+<trkseg>
+<trkpt lat="23.651415" lon="120.793585"><ele>1947</ele></trkpt>
+<trkpt lat="23.651763" lon="120.793853"><ele>1955</ele></trkpt>
+<trkpt lat="23.651594" lon="120.794302"><ele>1958</ele></trkpt>
+<trkpt lat="23.651304" lon="120.794674"><ele>1973</ele></trkpt>
+<trkpt lat="23.651154" lon="120.795125"><ele>1987</ele></trkpt>
+<trkpt lat="23.651276" lon="120.795575"><ele>1980</ele></trkpt>
+<trkpt lat="23.650973" lon="120.795898"><ele>1967</ele></trkpt>
+<trkpt lat="23.650666" lon="120.796231"><ele>1961</ele></trkpt>
+<trkpt lat="23.650287" lon="120.796488"><ele>1963</ele></trkpt>
+<trkpt lat="23.650035" lon="120.796864"><ele>1986</ele></trkpt>
+<trkpt lat="23.650010" lon="120.797313"><ele>1988</ele></trkpt>
+<trkpt lat="23.649733" lon="120.797680"><ele>2005</ele></trkpt>
+<trkpt lat="23.649866" lon="120.798068"><ele>2010</ele></trkpt>
+<trkpt lat="23.650270" lon="120.798255"><ele>2009</ele></trkpt>
+<trkpt lat="23.650042" lon="120.798592"><ele>1990</ele></trkpt>
+<trkpt lat="23.649806" lon="120.798999"><ele>2019</ele></trkpt>
+<trkpt lat="23.649537" lon="120.799271"><ele>2025</ele></trkpt>
+<trkpt lat="23.649326" lon="120.799257"><ele>2026</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

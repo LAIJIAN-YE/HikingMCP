@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 馬望曾呂：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/3051209410"><text>OpenStreetMap node 3051209410</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.688939" lon="121.346880"><ele>1577</ele><name>馬望曾呂</name></wpt>
+<wpt lat="24.689661" lon="121.334051"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 馬望曾呂：路線 1</name>
+<trkseg>
+<trkpt lat="24.689661" lon="121.334051"><ele>1332</ele></trkpt>
+<trkpt lat="24.689738" lon="121.334535"><ele>1352</ele></trkpt>
+<trkpt lat="24.689823" lon="121.335007"><ele>1368</ele></trkpt>
+<trkpt lat="24.689439" lon="121.335243"><ele>1359</ele></trkpt>
+<trkpt lat="24.689244" lon="121.335640"><ele>1378</ele></trkpt>
+<trkpt lat="24.689035" lon="121.336060"><ele>1380</ele></trkpt>
+<trkpt lat="24.689010" lon="121.336533"><ele>1384</ele></trkpt>
+<trkpt lat="24.689328" lon="121.336747"><ele>1402</ele></trkpt>
+<trkpt lat="24.689460" lon="121.336302"><ele>1407</ele></trkpt>
+<trkpt lat="24.689796" lon="121.336438"><ele>1427</ele></trkpt>
+<trkpt lat="24.689892" lon="121.336812"><ele>1436</ele></trkpt>
+<trkpt lat="24.690081" lon="121.336603"><ele>1443</ele></trkpt>
+<trkpt lat="24.690080" lon="121.337083"><ele>1442</ele></trkpt>
+<trkpt lat="24.690242" lon="121.337535"><ele>1445</ele></trkpt>
+<trkpt lat="24.690522" lon="121.337912"><ele>1459</ele></trkpt>
+<trkpt lat="24.690943" lon="121.337943"><ele>1477</ele></trkpt>
+<trkpt lat="24.691187" lon="121.338197"><ele>1493</ele></trkpt>
+<trkpt lat="24.691222" lon="121.338682"><ele>1503</ele></trkpt>
+<trkpt lat="24.691027" lon="121.339120"><ele>1502</ele></trkpt>
+<trkpt lat="24.690971" lon="121.339607"><ele>1510</ele></trkpt>
+<trkpt lat="24.690853" lon="121.340077"><ele>1518</ele></trkpt>
+<trkpt lat="24.690639" lon="121.340502"><ele>1510</ele></trkpt>
+<trkpt lat="24.690718" lon="121.340986"><ele>1522</ele></trkpt>
+<trkpt lat="24.690543" lon="121.341414"><ele>1526</ele></trkpt>
+<trkpt lat="24.690199" lon="121.341720"><ele>1519</ele></trkpt>
+<trkpt lat="24.689856" lon="121.342037"><ele>1522</ele></trkpt>
+<trkpt lat="24.689493" lon="121.342289"><ele>1536</ele></trkpt>
+<trkpt lat="24.689689" lon="121.342481"><ele>1538</ele></trkpt>
+<trkpt lat="24.689371" lon="121.342629"><ele>1539</ele></trkpt>
+<trkpt lat="24.688946" lon="121.342744"><ele>1542</ele></trkpt>
+<trkpt lat="24.688734" lon="121.343174"><ele>1536</ele></trkpt>
+<trkpt lat="24.688488" lon="121.343529"><ele>1533</ele></trkpt>
+<trkpt lat="24.688132" lon="121.343676"><ele>1531</ele></trkpt>
+<trkpt lat="24.687906" lon="121.344015"><ele>1533</ele></trkpt>
+<trkpt lat="24.687844" lon="121.344501"><ele>1538</ele></trkpt>
+<trkpt lat="24.688053" lon="121.344880"><ele>1544</ele></trkpt>
+<trkpt lat="24.688325" lon="121.345249"><ele>1539</ele></trkpt>
+<trkpt lat="24.688407" lon="121.345726"><ele>1550</ele></trkpt>
+<trkpt lat="24.688768" lon="121.346016"><ele>1555</ele></trkpt>
+<trkpt lat="24.688872" lon="121.346461"><ele>1567</ele></trkpt>
+<trkpt lat="24.688939" lon="121.346880"><ele>1571</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

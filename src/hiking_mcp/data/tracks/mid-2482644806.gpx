@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 虻彈山主峰：由良武巷</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482644806"><text>OpenStreetMap node 2482644806</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.596258" lon="120.660042"><ele>1007</ele><name>虻彈山主峰</name></wpt>
+<wpt lat="22.589253" lon="120.664608"><name>登山口（良武巷）</name></wpt>
+<trk><name>中級山 虻彈山主峰：由良武巷</name>
+<trkseg>
+<trkpt lat="22.589253" lon="120.664608"><ele>770</ele></trkpt>
+<trkpt lat="22.589566" lon="120.664891"><ele>774</ele></trkpt>
+<trkpt lat="22.590007" lon="120.664856"><ele>780</ele></trkpt>
+<trkpt lat="22.590116" lon="120.664706"><ele>788</ele></trkpt>
+<trkpt lat="22.590005" lon="120.664284"><ele>796</ele></trkpt>
+<trkpt lat="22.590272" lon="120.664404"><ele>801</ele></trkpt>
+<trkpt lat="22.590692" lon="120.664549"><ele>808</ele></trkpt>
+<trkpt lat="22.591136" lon="120.664480"><ele>813</ele></trkpt>
+<trkpt lat="22.591579" lon="120.664405"><ele>825</ele></trkpt>
+<trkpt lat="22.591993" lon="120.664577"><ele>825</ele></trkpt>
+<trkpt lat="22.592426" lon="120.664689"><ele>834</ele></trkpt>
+<trkpt lat="22.592870" lon="120.664755"><ele>846</ele></trkpt>
+<trkpt lat="22.593283" lon="120.664946"><ele>849</ele></trkpt>
+<trkpt lat="22.593673" lon="120.665186"><ele>862</ele></trkpt>
+<trkpt lat="22.593871" lon="120.665561"><ele>871</ele></trkpt>
+<trkpt lat="22.594008" lon="120.665946"><ele>872</ele></trkpt>
+<trkpt lat="22.594435" lon="120.665832"><ele>881</ele></trkpt>
+<trkpt lat="22.594855" lon="120.665980"><ele>885</ele></trkpt>
+<trkpt lat="22.595279" lon="120.666112"><ele>889</ele></trkpt>
+<trkpt lat="22.595621" lon="120.666414"><ele>895</ele></trkpt>
+<trkpt lat="22.595913" lon="120.666773"><ele>900</ele></trkpt>
+<trkpt lat="22.595992" lon="120.666681"><ele>905</ele></trkpt>
+<trkpt lat="22.596049" lon="120.666210"><ele>910</ele></trkpt>
+<trkpt lat="22.596173" lon="120.665771"><ele>918</ele></trkpt>
+<trkpt lat="22.596393" lon="120.665350"><ele>920</ele></trkpt>
+<trkpt lat="22.596322" lon="120.664910"><ele>925</ele></trkpt>
+<trkpt lat="22.596105" lon="120.664543"><ele>945</ele></trkpt>
+<trkpt lat="22.596060" lon="120.664083"><ele>957</ele></trkpt>
+<trkpt lat="22.596090" lon="120.663686"><ele>962</ele></trkpt>
+<trkpt lat="22.596049" lon="120.663279"><ele>956</ele></trkpt>
+<trkpt lat="22.595983" lon="120.662859"><ele>956</ele></trkpt>
+<trkpt lat="22.595996" lon="120.662376"><ele>964</ele></trkpt>
+<trkpt lat="22.596169" lon="120.661947"><ele>965</ele></trkpt>
+<trkpt lat="22.595995" lon="120.661539"><ele>975</ele></trkpt>
+<trkpt lat="22.595978" lon="120.661052"><ele>986</ele></trkpt>
+<trkpt lat="22.595959" lon="120.660602"><ele>996</ele></trkpt>
+<trkpt lat="22.596126" lon="120.660178"><ele>1001</ele></trkpt>
+<trkpt lat="22.596258" lon="120.660042"><ele>1000</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

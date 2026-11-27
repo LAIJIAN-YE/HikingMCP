@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 加卑里山：金馬路線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482550949"><text>OpenStreetMap node 2482550949</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.183669" lon="121.365780"><ele>2903</ele><name>加卑里山</name></wpt>
+<wpt lat="24.177468" lon="121.372919"><name>登山口（中部橫貫公路）</name></wpt>
+<trk><name>中級山 加卑里山：金馬路線</name>
+<trkseg>
+<trkpt lat="24.177468" lon="121.372919"><ele>2447</ele></trkpt>
+<trkpt lat="24.177590" lon="121.372444"><ele>2482</ele></trkpt>
+<trkpt lat="24.177707" lon="121.371970"><ele>2507</ele></trkpt>
+<trkpt lat="24.177887" lon="121.371533"><ele>2542</ele></trkpt>
+<trkpt lat="24.178238" lon="121.371227"><ele>2578</ele></trkpt>
+<trkpt lat="24.178564" lon="121.370888"><ele>2595</ele></trkpt>
+<trkpt lat="24.178857" lon="121.370691"><ele>2610</ele></trkpt>
+<trkpt lat="24.179197" lon="121.370568"><ele>2630</ele></trkpt>
+<trkpt lat="24.179619" lon="121.370478"><ele>2655</ele></trkpt>
+<trkpt lat="24.179978" lon="121.370198"><ele>2684</ele></trkpt>
+<trkpt lat="24.180344" lon="121.369940"><ele>2721</ele></trkpt>
+<trkpt lat="24.180767" lon="121.369936"><ele>2758</ele></trkpt>
+<trkpt lat="24.181103" lon="121.370094"><ele>2782</ele></trkpt>
+<trkpt lat="24.181271" lon="121.369757"><ele>2795</ele></trkpt>
+<trkpt lat="24.181475" lon="121.369318"><ele>2814</ele></trkpt>
+<trkpt lat="24.181653" lon="121.368866"><ele>2820</ele></trkpt>
+<trkpt lat="24.181893" lon="121.368508"><ele>2842</ele></trkpt>
+<trkpt lat="24.182182" lon="121.368140"><ele>2852</ele></trkpt>
+<trkpt lat="24.182103" lon="121.367658"><ele>2843</ele></trkpt>
+<trkpt lat="24.182231" lon="121.367199"><ele>2836</ele></trkpt>
+<trkpt lat="24.182521" lon="121.366825"><ele>2851</ele></trkpt>
+<trkpt lat="24.182863" lon="121.366506"><ele>2858</ele></trkpt>
+<trkpt lat="24.183221" lon="121.366209"><ele>2875</ele></trkpt>
+<trkpt lat="24.183567" lon="121.365905"><ele>2894</ele></trkpt>
+<trkpt lat="24.183669" lon="121.365780"><ele>2895</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

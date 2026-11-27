@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 塔曼山：塔曼山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5588811547"><text>OpenStreetMap node 5588811547</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.705990" lon="121.450408"><ele>2130</ele><name>塔曼山</name></wpt>
+<wpt lat="24.699642" lon="121.427616"><name>登山口（中心路）</name></wpt>
+<trk><name>中級山 塔曼山：塔曼山步道</name>
+<trkseg>
+<trkpt lat="24.699642" lon="121.427616"><ele>1679</ele></trkpt>
+<trkpt lat="24.699901" lon="121.428009"><ele>1687</ele></trkpt>
+<trkpt lat="24.700021" lon="121.428468"><ele>1687</ele></trkpt>
+<trkpt lat="24.699890" lon="121.428941"><ele>1700</ele></trkpt>
+<trkpt lat="24.699825" lon="121.429424"><ele>1709</ele></trkpt>
+<trkpt lat="24.699828" lon="121.429917"><ele>1723</ele></trkpt>
+<trkpt lat="24.699837" lon="121.430405"><ele>1744</ele></trkpt>
+<trkpt lat="24.699759" lon="121.430879"><ele>1758</ele></trkpt>
+<trkpt lat="24.699679" lon="121.431358"><ele>1775</ele></trkpt>
+<trkpt lat="24.699858" lon="121.431803"><ele>1785</ele></trkpt>
+<trkpt lat="24.700005" lon="121.432269"><ele>1802</ele></trkpt>
+<trkpt lat="24.700073" lon="121.432757"><ele>1817</ele></trkpt>
+<trkpt lat="24.700046" lon="121.433249"><ele>1835</ele></trkpt>
+<trkpt lat="24.699958" lon="121.433733"><ele>1855</ele></trkpt>
+<trkpt lat="24.700010" lon="121.434186"><ele>1872</ele></trkpt>
+<trkpt lat="24.700323" lon="121.434540"><ele>1877</ele></trkpt>
+<trkpt lat="24.700637" lon="121.434892"><ele>1876</ele></trkpt>
+<trkpt lat="24.700810" lon="121.435334"><ele>1888</ele></trkpt>
+<trkpt lat="24.701093" lon="121.435713"><ele>1899</ele></trkpt>
+<trkpt lat="24.701354" lon="121.436114"><ele>1904</ele></trkpt>
+<trkpt lat="24.701632" lon="121.436498"><ele>1914</ele></trkpt>
+<trkpt lat="24.701962" lon="121.436834"><ele>1921</ele></trkpt>
+<trkpt lat="24.702277" lon="121.437188"><ele>1925</ele></trkpt>
+<trkpt lat="24.702607" lon="121.437524"><ele>1938</ele></trkpt>
+<trkpt lat="24.702982" lon="121.437790"><ele>1956</ele></trkpt>
+<trkpt lat="24.703389" lon="121.437999"><ele>1971</ele></trkpt>
+<trkpt lat="24.703657" lon="121.438358"><ele>1977</ele></trkpt>
+<trkpt lat="24.703779" lon="121.438834"><ele>1975</ele></trkpt>
+<trkpt lat="24.703916" lon="121.439305"><ele>1979</ele></trkpt>
+<trkpt lat="24.704074" lon="121.439768"><ele>1986</ele></trkpt>
+<trkpt lat="24.704109" lon="121.440256"><ele>1995</ele></trkpt>
+<trkpt lat="24.704080" lon="121.440749"><ele>2012</ele></trkpt>
+<trkpt lat="24.704066" lon="121.441205"><ele>2016</ele></trkpt>
+<trkpt lat="24.703845" lon="121.441635"><ele>2021</ele></trkpt>
+<trkpt lat="24.703695" lon="121.442062"><ele>2029</ele></trkpt>
+<trkpt lat="24.703324" lon="121.442334"><ele>2035</ele></trkpt>
+<trkpt lat="24.703154" lon="121.442787"><ele>2042</ele></trkpt>
+<trkpt lat="24.702909" lon="121.443202"><ele>2049</ele></trkpt>
+<trkpt lat="24.702619" lon="121.443574"><ele>2053</ele></trkpt>
+<trkpt lat="24.702286" lon="121.443908"><ele>2052</ele></trkpt>
+<trkpt lat="24.701954" lon="121.444241"><ele>2056</ele></trkpt>
+<trkpt lat="24.701898" lon="121.444721"><ele>2064</ele></trkpt>
+<trkpt lat="24.702092" lon="121.445162"><ele>2077</ele></trkpt>
+<trkpt lat="24.702392" lon="121.445530"><ele>2079</ele></trkpt>
+<trkpt lat="24.702782" lon="121.445771"><ele>2075</ele></trkpt>
+<trkpt lat="24.703173" lon="121.446014"><ele>2073</ele></trkpt>
+<trkpt lat="24.703438" lon="121.446405"><ele>2077</ele></trkpt>
+<trkpt lat="24.703686" lon="121.446803"><ele>2076</ele></trkpt>
+<trkpt lat="24.704088" lon="121.447006"><ele>2083</ele></trkpt>
+<trkpt lat="24.704330" lon="121.447422"><ele>2101</ele></trkpt>
+<trkpt lat="24.704401" lon="121.447901"><ele>2107</ele></trkpt>
+<trkpt lat="24.704449" lon="121.448393"><ele>2115</ele></trkpt>
+<trkpt lat="24.704499" lon="121.448885"><ele>2115</ele></trkpt>
+<trkpt lat="24.704611" lon="121.449365"><ele>2116</ele></trkpt>
+<trkpt lat="24.704879" lon="121.449728"><ele>2128</ele></trkpt>
+<trkpt lat="24.705205" lon="121.450066"><ele>2128</ele></trkpt>
+<trkpt lat="24.705544" lon="121.450345"><ele>2128</ele></trkpt>
+<trkpt lat="24.705969" lon="121.450479"><ele>2129</ele></trkpt>
+<trkpt lat="24.705990" lon="121.450408"><ele>2129</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

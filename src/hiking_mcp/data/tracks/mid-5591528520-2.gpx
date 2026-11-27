@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 力里山：力里5號農路</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5591528520"><text>OpenStreetMap node 5591528520</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.422593" lon="120.682836"><ele>1166</ele><name>力里山</name></wpt>
+<wpt lat="22.417930" lon="120.679117"><name>登山口（大漢林道）</name></wpt>
+<trk><name>中級山 力里山：力里5號農路</name>
+<trkseg>
+<trkpt lat="22.417930" lon="120.679117"><ele>921</ele></trkpt>
+<trkpt lat="22.418279" lon="120.678825"><ele>935</ele></trkpt>
+<trkpt lat="22.418353" lon="120.678668"><ele>942</ele></trkpt>
+<trkpt lat="22.418038" lon="120.678360"><ele>938</ele></trkpt>
+<trkpt lat="22.418142" lon="120.677907"><ele>946</ele></trkpt>
+<trkpt lat="22.418116" lon="120.677436"><ele>945</ele></trkpt>
+<trkpt lat="22.418326" lon="120.677775"><ele>956</ele></trkpt>
+<trkpt lat="22.418554" lon="120.678152"><ele>961</ele></trkpt>
+<trkpt lat="22.418942" lon="120.678302"><ele>967</ele></trkpt>
+<trkpt lat="22.419207" lon="120.678692"><ele>974</ele></trkpt>
+<trkpt lat="22.419585" lon="120.678927"><ele>984</ele></trkpt>
+<trkpt lat="22.419392" lon="120.678551"><ele>986</ele></trkpt>
+<trkpt lat="22.419333" lon="120.678138"><ele>983</ele></trkpt>
+<trkpt lat="22.419274" lon="120.677808"><ele>989</ele></trkpt>
+<trkpt lat="22.419308" lon="120.677410"><ele>989</ele></trkpt>
+<trkpt lat="22.419568" lon="120.677038"><ele>995</ele></trkpt>
+<trkpt lat="22.419710" lon="120.676618"><ele>995</ele></trkpt>
+<trkpt lat="22.420056" lon="120.676905"><ele>996</ele></trkpt>
+<trkpt lat="22.420332" lon="120.677287"><ele>990</ele></trkpt>
+<trkpt lat="22.420449" lon="120.677746"><ele>1004</ele></trkpt>
+<trkpt lat="22.420545" lon="120.678121"><ele>1022</ele></trkpt>
+<trkpt lat="22.420890" lon="120.678352"><ele>1028</ele></trkpt>
+<trkpt lat="22.421301" lon="120.678527"><ele>1036</ele></trkpt>
+<trkpt lat="22.421633" lon="120.678855"><ele>1060</ele></trkpt>
+<trkpt lat="22.421812" lon="120.679300"><ele>1063</ele></trkpt>
+<trkpt lat="22.421902" lon="120.679775"><ele>1069</ele></trkpt>
+<trkpt lat="22.422098" lon="120.680193"><ele>1080</ele></trkpt>
+<trkpt lat="22.422218" lon="120.680638"><ele>1094</ele></trkpt>
+<trkpt lat="22.422305" lon="120.681099"><ele>1105</ele></trkpt>
+<trkpt lat="22.422514" lon="120.681513"><ele>1117</ele></trkpt>
+<trkpt lat="22.422796" lon="120.681877"><ele>1138</ele></trkpt>
+<trkpt lat="22.422777" lon="120.682352"><ele>1151</ele></trkpt>
+<trkpt lat="22.422631" lon="120.682805"><ele>1163</ele></trkpt>
+<trkpt lat="22.422593" lon="120.682836"><ele>1164</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 馬崙砲台：路線 1</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482549352"><text>OpenStreetMap node 2482549352</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.684537" lon="121.395204"><ele>1230</ele><name>馬崙砲台</name></wpt>
+<wpt lat="24.685063" lon="121.395739"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 馬崙砲台：路線 1</name>
+<trkseg>
+<trkpt lat="24.685063" lon="121.395739"><ele>1220</ele></trkpt>
+<trkpt lat="24.685058" lon="121.395478"><ele>1224</ele></trkpt>
+<trkpt lat="24.684650" lon="121.395304"><ele>1225</ele></trkpt>
+<trkpt lat="24.684537" lon="121.395204"><ele>1219</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

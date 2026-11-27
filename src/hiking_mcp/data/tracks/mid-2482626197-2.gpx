@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 小觀音山西峰：採筍道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482626197"><text>OpenStreetMap node 2482626197</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.188898" lon="121.533044"><ele>1043</ele><name>小觀音山西峰</name></wpt>
+<wpt lat="25.186258" lon="121.525715"><name>登山口（百拉卡公路）</name></wpt>
+<trk><name>中級山 小觀音山西峰：採筍道</name>
+<trkseg>
+<trkpt lat="25.186258" lon="121.525715"><ele>838</ele></trkpt>
+<trkpt lat="25.186537" lon="121.525935"><ele>837</ele></trkpt>
+<trkpt lat="25.186504" lon="121.526420"><ele>833</ele></trkpt>
+<trkpt lat="25.186632" lon="121.526872"><ele>823</ele></trkpt>
+<trkpt lat="25.186771" lon="121.527344"><ele>806</ele></trkpt>
+<trkpt lat="25.186594" lon="121.527768"><ele>799</ele></trkpt>
+<trkpt lat="25.186245" lon="121.528060"><ele>798</ele></trkpt>
+<trkpt lat="25.185959" lon="121.528423"><ele>801</ele></trkpt>
+<trkpt lat="25.185656" lon="121.528756"><ele>804</ele></trkpt>
+<trkpt lat="25.185342" lon="121.529101"><ele>809</ele></trkpt>
+<trkpt lat="25.185022" lon="121.529449"><ele>815</ele></trkpt>
+<trkpt lat="25.185089" lon="121.529841"><ele>823</ele></trkpt>
+<trkpt lat="25.185481" lon="121.530025"><ele>827</ele></trkpt>
+<trkpt lat="25.185879" lon="121.530241"><ele>835</ele></trkpt>
+<trkpt lat="25.186141" lon="121.530643"><ele>852</ele></trkpt>
+<trkpt lat="25.186415" lon="121.531019"><ele>868</ele></trkpt>
+<trkpt lat="25.186723" lon="121.531161"><ele>888</ele></trkpt>
+<trkpt lat="25.187157" lon="121.531221"><ele>912</ele></trkpt>
+<trkpt lat="25.187581" lon="121.531205"><ele>921</ele></trkpt>
+<trkpt lat="25.187963" lon="121.531439"><ele>935</ele></trkpt>
+<trkpt lat="25.188020" lon="121.531856"><ele>961</ele></trkpt>
+<trkpt lat="25.187915" lon="121.532333"><ele>979</ele></trkpt>
+<trkpt lat="25.187955" lon="121.532814"><ele>999</ele></trkpt>
+<trkpt lat="25.188347" lon="121.532987"><ele>1031</ele></trkpt>
+<trkpt lat="25.188737" lon="121.533051"><ele>1036</ele></trkpt>
+<trkpt lat="25.188898" lon="121.533044"><ele>1030</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 姑婆寮山：涉溪</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482559162"><text>OpenStreetMap node 2482559162</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.849868" lon="121.686670"><ele>1088</ele><name>姑婆寮山</name></wpt>
+<wpt lat="24.823894" lon="121.712226"><name>登山口（匏杓崙路）</name></wpt>
+<trk><name>中級山 姑婆寮山：涉溪</name>
+<trkseg>
+<trkpt lat="24.823894" lon="121.712226"><ele>633</ele></trkpt>
+<trkpt lat="24.824245" lon="121.712435"><ele>643</ele></trkpt>
+<trkpt lat="24.824592" lon="121.712431"><ele>654</ele></trkpt>
+<trkpt lat="24.824957" lon="121.712155"><ele>662</ele></trkpt>
+<trkpt lat="24.825213" lon="121.711884"><ele>672</ele></trkpt>
+<trkpt lat="24.825581" lon="121.711990"><ele>683</ele></trkpt>
+<trkpt lat="24.825960" lon="121.711825"><ele>691</ele></trkpt>
+<trkpt lat="24.826388" lon="121.711814"><ele>708</ele></trkpt>
+<trkpt lat="24.826679" lon="121.711466"><ele>717</ele></trkpt>
+<trkpt lat="24.826970" lon="121.711092"><ele>727</ele></trkpt>
+<trkpt lat="24.827181" lon="121.710693"><ele>741</ele></trkpt>
+<trkpt lat="24.827320" lon="121.710258"><ele>752</ele></trkpt>
+<trkpt lat="24.827578" lon="121.709918"><ele>759</ele></trkpt>
+<trkpt lat="24.827837" lon="121.709530"><ele>765</ele></trkpt>
+<trkpt lat="24.828138" lon="121.709170"><ele>772</ele></trkpt>
+<trkpt lat="24.828383" lon="121.708754"><ele>780</ele></trkpt>
+<trkpt lat="24.828625" lon="121.708337"><ele>795</ele></trkpt>
+<trkpt lat="24.828839" lon="121.707905"><ele>805</ele></trkpt>
+<trkpt lat="24.828955" lon="121.707427"><ele>826</ele></trkpt>
+<trkpt lat="24.829087" lon="121.706953"><ele>843</ele></trkpt>
+<trkpt lat="24.829255" lon="121.706493"><ele>854</ele></trkpt>
+<trkpt lat="24.829451" lon="121.706048"><ele>867</ele></trkpt>
+<trkpt lat="24.829423" lon="121.705581"><ele>881</ele></trkpt>
+<trkpt lat="24.829373" lon="121.705094"><ele>889</ele></trkpt>
+<trkpt lat="24.829368" lon="121.704611"><ele>896</ele></trkpt>
+<trkpt lat="24.829679" lon="121.704388"><ele>901</ele></trkpt>
+<trkpt lat="24.830011" lon="121.704084"><ele>921</ele></trkpt>
+<trkpt lat="24.830221" lon="121.703680"><ele>936</ele></trkpt>
+<trkpt lat="24.830666" lon="121.703652"><ele>951</ele></trkpt>
+<trkpt lat="24.831106" lon="121.703546"><ele>975</ele></trkpt>
+<trkpt lat="24.831471" lon="121.703260"><ele>989</ele></trkpt>
+<trkpt lat="24.831889" lon="121.703137"><ele>1002</ele></trkpt>
+<trkpt lat="24.832328" lon="121.703059"><ele>1026</ele></trkpt>
+<trkpt lat="24.832594" lon="121.702715"><ele>1046</ele></trkpt>
+<trkpt lat="24.832876" lon="121.702425"><ele>1058</ele></trkpt>
+<trkpt lat="24.833254" lon="121.702169"><ele>1076</ele></trkpt>
+<trkpt lat="24.833409" lon="121.701714"><ele>1083</ele></trkpt>
+<trkpt lat="24.833562" lon="121.701265"><ele>1093</ele></trkpt>
+<trkpt lat="24.833496" lon="121.700803"><ele>1086</ele></trkpt>
+<trkpt lat="24.833250" lon="121.700404"><ele>1077</ele></trkpt>
+<trkpt lat="24.833309" lon="121.699923"><ele>1085</ele></trkpt>
+<trkpt lat="24.833296" lon="121.699435"><ele>1091</ele></trkpt>
+<trkpt lat="24.833451" lon="121.698977"><ele>1105</ele></trkpt>
+<trkpt lat="24.833626" lon="121.698545"><ele>1112</ele></trkpt>
+<trkpt lat="24.833670" lon="121.698055"><ele>1113</ele></trkpt>
+<trkpt lat="24.833986" lon="121.697749"><ele>1119</ele></trkpt>
+<trkpt lat="24.834237" lon="121.697390"><ele>1130</ele></trkpt>
+<trkpt lat="24.834398" lon="121.696980"><ele>1133</ele></trkpt>
+<trkpt lat="24.834469" lon="121.696641"><ele>1142</ele></trkpt>
+<trkpt lat="24.834647" lon="121.696374"><ele>1158</ele></trkpt>
+<trkpt lat="24.834991" lon="121.696116"><ele>1153</ele></trkpt>
+<trkpt lat="24.835318" lon="121.695795"><ele>1140</ele></trkpt>
+<trkpt lat="24.835689" lon="121.695523"><ele>1132</ele></trkpt>
+<trkpt lat="24.836023" lon="121.695263"><ele>1132</ele></trkpt>
+<trkpt lat="24.836451" lon="121.695115"><ele>1128</ele></trkpt>
+<trkpt lat="24.836889" lon="121.695051"><ele>1130</ele></trkpt>
+<trkpt lat="24.837263" lon="121.695307"><ele>1121</ele></trkpt>
+<trkpt lat="24.837653" lon="121.695514"><ele>1108</ele></trkpt>
+<trkpt lat="24.838099" lon="121.695568"><ele>1091</ele></trkpt>
+<trkpt lat="24.838522" lon="121.695710"><ele>1086</ele></trkpt>
+<trkpt lat="24.838864" lon="121.696020"><ele>1083</ele></trkpt>
+<trkpt lat="24.839293" lon="121.696017"><ele>1071</ele></trkpt>
+<trkpt lat="24.839715" lon="121.696176"><ele>1062</ele></trkpt>
+<trkpt lat="24.840150" lon="121.696087"><ele>1065</ele></trkpt>
+<trkpt lat="24.840543" lon="121.695865"><ele>1054</ele></trkpt>
+<trkpt lat="24.840784" lon="121.695473"><ele>1049</ele></trkpt>
+<trkpt lat="24.841191" lon="121.695600"><ele>1033</ele></trkpt>
+<trkpt lat="24.841631" lon="121.695659"><ele>1017</ele></trkpt>
+<trkpt lat="24.842074" lon="121.695658"><ele>1000</ele></trkpt>
+<trkpt lat="24.842338" lon="121.695292"><ele>982</ele></trkpt>
+<trkpt lat="24.842463" lon="121.694822"><ele>970</ele></trkpt>
+<trkpt lat="24.842404" lon="121.694345"><ele>964</ele></trkpt>
+<trkpt lat="24.842618" lon="121.693916"><ele>966</ele></trkpt>
+<trkpt lat="24.843015" lon="121.693694"><ele>967</ele></trkpt>
+<trkpt lat="24.843428" lon="121.693499"><ele>982</ele></trkpt>
+<trkpt lat="24.843791" lon="121.693238"><ele>993</ele></trkpt>
+<trkpt lat="24.844106" lon="121.692937"><ele>1001</ele></trkpt>
+<trkpt lat="24.844544" lon="121.692829"><ele>1001</ele></trkpt>
+<trkpt lat="24.844949" lon="121.692615"><ele>1012</ele></trkpt>
+<trkpt lat="24.845340" lon="121.692371"><ele>1018</ele></trkpt>
+<trkpt lat="24.845726" lon="121.692122"><ele>1026</ele></trkpt>
+<trkpt lat="24.846172" lon="121.692064"><ele>1031</ele></trkpt>
+<trkpt lat="24.846474" lon="121.691813"><ele>1040</ele></trkpt>
+<trkpt lat="24.846736" lon="121.691436"><ele>1047</ele></trkpt>
+<trkpt lat="24.847121" lon="121.691188"><ele>1051</ele></trkpt>
+<trkpt lat="24.847533" lon="121.690988"><ele>1062</ele></trkpt>
+<trkpt lat="24.847939" lon="121.690909"><ele>1069</ele></trkpt>
+<trkpt lat="24.848030" lon="121.690423"><ele>1072</ele></trkpt>
+<trkpt lat="24.848120" lon="121.689938"><ele>1063</ele></trkpt>
+<trkpt lat="24.848210" lon="121.689452"><ele>1060</ele></trkpt>
+<trkpt lat="24.848498" lon="121.689113"><ele>1065</ele></trkpt>
+<trkpt lat="24.848720" lon="121.688721"><ele>1067</ele></trkpt>
+<trkpt lat="24.849095" lon="121.688669"><ele>1057</ele></trkpt>
+<trkpt lat="24.849481" lon="121.688545"><ele>1050</ele></trkpt>
+<trkpt lat="24.849569" lon="121.688059"><ele>1063</ele></trkpt>
+<trkpt lat="24.849726" lon="121.687597"><ele>1070</ele></trkpt>
+<trkpt lat="24.849771" lon="121.687132"><ele>1078</ele></trkpt>
+<trkpt lat="24.849868" lon="121.686670"><ele>1076</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

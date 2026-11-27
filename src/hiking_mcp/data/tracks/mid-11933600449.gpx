@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>中級山 南鳳凰山：鳯凰山北嶺線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/11933600449"><text>OpenStreetMap node 11933600449</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.670988" lon="120.807588"><ele>1821</ele><name>南鳳凰山</name></wpt>
+<wpt lat="23.663082" lon="120.808220"><name>登山口（鳳凰林道）</name></wpt>
+<trk><name>中級山 南鳳凰山：鳯凰山北嶺線</name>
+<trkseg>
+<trkpt lat="23.663082" lon="120.808220"><ele>1770</ele></trkpt>
+<trkpt lat="23.663484" lon="120.808020"><ele>1781</ele></trkpt>
+<trkpt lat="23.663899" lon="120.807854"><ele>1797</ele></trkpt>
+<trkpt lat="23.664349" lon="120.807843"><ele>1795</ele></trkpt>
+<trkpt lat="23.664798" lon="120.807832"><ele>1795</ele></trkpt>
+<trkpt lat="23.665192" lon="120.808020"><ele>1773</ele></trkpt>
+<trkpt lat="23.665559" lon="120.808303"><ele>1776</ele></trkpt>
+<trkpt lat="23.665986" lon="120.808446"><ele>1772</ele></trkpt>
+<trkpt lat="23.666422" lon="120.808380"><ele>1777</ele></trkpt>
+<trkpt lat="23.666858" lon="120.808342"><ele>1771</ele></trkpt>
+<trkpt lat="23.667297" lon="120.808442"><ele>1760</ele></trkpt>
+<trkpt lat="23.667745" lon="120.808485"><ele>1760</ele></trkpt>
+<trkpt lat="23.668193" lon="120.808528"><ele>1778</ele></trkpt>
+<trkpt lat="23.668603" lon="120.808711"><ele>1786</ele></trkpt>
+<trkpt lat="23.669049" lon="120.808770"><ele>1779</ele></trkpt>
+<trkpt lat="23.669489" lon="120.808675"><ele>1764</ele></trkpt>
+<trkpt lat="23.669763" lon="120.808337"><ele>1774</ele></trkpt>
+<trkpt lat="23.670079" lon="120.807998"><ele>1785</ele></trkpt>
+<trkpt lat="23.670505" lon="120.807901"><ele>1813</ele></trkpt>
+<trkpt lat="23.670870" lon="120.807614"><ele>1808</ele></trkpt>
+<trkpt lat="23.670988" lon="120.807588"><ele>1807</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
