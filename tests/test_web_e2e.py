@@ -1,0 +1,620 @@
+"""山屋缺額網頁的 Playwright 端對端測試。
+
+- 一般測試：攔截 /api/*，回傳固定假資料，並把瀏覽器時間固定在 2026-11-27（預設顯示 2026 年 12 月）。
+- 線上測試：設定環境變數 HIKING_LIVE=1 才會跑，會真的查詢一站式服務網。
+
+執行：.venv\\Scripts\\python.exe -m pytest tests\\test_web_e2e.py
+"""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+import socket
+import threading
+import time
+from urllib.parse import parse_qs, urlparse
+
+import pytest
+import uvicorn
+from playwright.sync_api import Page, Route, expect
+
+from dataclasses import asdict
+
+from hiking_mcp.schedule import RULES
+from hiking_mcp.web import app
+
+FIXED_NOW = dt.datetime(2026, 11, 27, 10, 0, 0)
+
+CABINS = {
+    "玉山": [
+        {"name": "排雲山莊", "weekday_capacity": ["136", "0"], "holiday_capacity": ["136", "0"], "note": ""},
+        {"name": "圓峰山屋/營地", "weekday_capacity": ["15", "9"], "holiday_capacity": ["15", "9"], "note": ""},
+        {"name": "荖濃溪營地", "weekday_capacity": ["0", "24"], "holiday_capacity": ["0", "24"], "note": ""},
+        {"name": "<b>測試</b>山屋", "weekday_capacity": ["10", "0"], "holiday_capacity": ["10", "0"], "note": ""},
+    ],
+    "林業署": [
+        {"name": "嘉明湖山屋/營地", "weekday_capacity": [], "holiday_capacity": []},
+    ],
+}
+
+
+def day(date, beds, tents, status=None, **extra):
+    return {
+        "date": date,
+        "status": status or ("有餘額" if (beds or 0) + (tents or 0) > 0 else "額滿"),
+        "beds": beds,
+        "tents": tents,
+        "queued": extra.get("queued", 0),
+        "reviewing": extra.get("reviewing", 0),
+        "approved": extra.get("approved", 0),
+        "foreign": "",
+        "url": f"https://hike.taiwan.gov.tw/bed_6main.aspx?sdate={date}",
+    }
+
+
+CALENDARS = {
+    "排雲山莊": [
+        day("2026-12-02", 6, 0, queued=3, reviewing=35, approved=92),
+        day("2026-12-03", 0, 0, queued=10, reviewing=22, approved=114),
+        day("2026-12-27", 136, 0, queued=128),
+    ],
+    "圓峰山屋/營地": [day("2026-12-02", 0, 5), day("2026-12-03", 2, 0)],
+    "荖濃溪營地": [day("2026-12-02", 0, 0)],  # 這個月全滿
+    "嘉明湖山屋/營地": [
+        {"date": "2026-12-02", "status": "有餘額", "beds": 39, "tents": 6, "queued": None, "reviewing": None,
+         "approved": None, "applied_beds": 31, "applied_tents": 0, "url": "https://hike.taiwan.gov.tw/bed_0.aspx"},
+    ],
+}
+
+
+def peak(rank, name, area, coverage="已對到路線", routes=(), cabins=(), permits=(), no_permit=False, note="", abc="A"):
+    return {
+        "rank": rank, "name": name, "height_m": "3000", "district": "南投縣", "range": "", "area": area,
+        "national_park": "玉山", "grade": "3", "routes": list(routes), "required_permits": list(permits),
+        "cabins": list(cabins), "note": note, "no_permit": no_permit, "coverage": coverage, "abc": abc, "abc_note": "",
+    }
+
+
+def rt(rid, name, agency="玉管處", can_apply="可申請", today="本日開放"):
+    return {"route_id": rid, "agency": agency, "name": name, "can_apply": can_apply, "today_status": today,
+            "required_permits": ["入園許可證（國家公園）"], "apply_url": f"https://hike.taiwan.gov.tw/apply_1.aspx?search={rid}"}
+
+
+BAIYUE = [
+    peak(1, "玉山", "玉山群峰", routes=[rt("4", "玉山線單日往返"), rt("2", "2~5天(塔塔加 - 玉山線 - 塔塔加)")],
+         cabins=[{"park": "玉山", "name": "排雲山莊"}], permits=["入園許可證（國家公園）", "入山許可證（警政署）"]),
+    peak(6, "秀姑巒山", "南二段", routes=[rt(str(i), f"路線{i}") for i in range(10, 16)],
+         cabins=[{"park": "林業署", "name": "嘉明湖山屋/營地"}], permits=["入園許可證（國家公園）"], abc="B"),
+    peak(37, "合歡山", "合歡群峰", coverage="不需申請", no_permit=True, note="通常不必申請入園證"),
+    peak(44, "白姑大山", "白姑山群", coverage="未找到"),
+]
+
+
+# ------------------------------------------------------------------ fixtures
+
+
+def _free_port() -> int:
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
+@pytest.fixture(scope="session")
+def server_url():
+    port = _free_port()
+    server = uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=port, log_level="warning"))
+    thread = threading.Thread(target=server.run, daemon=True)
+    thread.start()
+    for _ in range(100):
+        if server.started:
+            break
+        time.sleep(0.05)
+    yield f"http://127.0.0.1:{port}"
+    server.should_exit = True
+    thread.join(timeout=5)
+
+
+PROGRESS = {"climbed": {}}
+WATCHES: dict = {}
+
+
+@pytest.fixture
+def api_calls():
+    PROGRESS["climbed"] = {}
+    WATCHES.clear()
+    WATCHES.update({"watches": [], "events": [], "interval_minutes": 15, "next_check": "10:15"})
+    return []
+
+
+@pytest.fixture
+def mocked(page: Page, server_url: str, api_calls: list):
+    """攔截 API 與外部字型，固定時間後開啟頁面。"""
+
+    def handle_api(route: Route):
+        url = urlparse(route.request.url)
+        q = {k: v[0] for k, v in parse_qs(url.query).items()}
+        api_calls.append((url.path, q))
+        if url.path == "/api/baiyue":
+            route.fulfill(status=200, content_type="application/json",
+                          body=json.dumps({"queried_at": "2026-11-27 10:00", "peaks": BAIYUE}, ensure_ascii=False))
+            return
+        if url.path.startswith("/api/watches"):
+            m = route.request.method
+            if m == "POST" and url.path == "/api/watches":
+                body = json.loads(route.request.post_data)
+                w = {"id": f"w{len(WATCHES['watches']) + 1}", "park": body["park"], "cabin": body["cabin"],
+                     "dates": body["dates"], "active_dates": body["dates"], "need": body["need"], "kind": body["kind"],
+                     "created_at": "2026-11-27 10:00", "last_check": "2026-11-27 10:00", "last_error": "",
+                     "last_result": {d: {"remaining": 6, "queued": 3, "effective": 3, "ok": body["need"] <= 3} for d in body["dates"]},
+                     "notified": {}}
+                WATCHES["watches"].append(w)
+                new = []
+                if body["need"] <= 3:
+                    new = [{"id": f"e{len(WATCHES['events']) + 1}", "at": "2026-11-27 10:00", "watch_id": w["id"],
+                            "park": w["park"], "cabin": w["cabin"], "date": body["dates"][0], "remaining": 6, "queued": 3,
+                            "effective": 3, "need": body["need"], "url": "https://hike.taiwan.gov.tw/bed_6main.aspx"}]
+                    WATCHES["events"] = new + WATCHES["events"]
+                payload = {**WATCHES, "new_events": new, "created": w["id"]}
+            elif m == "DELETE":
+                wid = url.path.rsplit("/", 1)[1]
+                WATCHES["watches"] = [w for w in WATCHES["watches"] if w["id"] != wid]
+                payload = {**WATCHES, "new_events": []}
+            else:
+                payload = {**WATCHES, "new_events": []}
+            route.fulfill(status=200, content_type="application/json", body=json.dumps(payload, ensure_ascii=False))
+            return
+        if url.path == "/api/users":
+            route.fulfill(status=200, content_type="application/json", body=json.dumps({"code": "K7QM-3XRP-9TWD"}))
+            return
+        if url.path == "/api/progress":
+            code = route.request.headers.get("x-hike-code", "")
+            api_calls.append(("code", code))
+            if code not in ("K7QM-3XRP-9TWD", "ABCD-EFGH-JKMN"):
+                route.fulfill(status=404, content_type="application/json",
+                              body=json.dumps({"error": "找不到這組代碼，請確認有沒有打錯"}, ensure_ascii=False))
+                return
+            if code == "ABCD-EFGH-JKMN" and route.request.method == "GET":
+                PROGRESS["climbed"] = {"玉山": {"date": "2024-05-01"}}
+            if route.request.method == "PUT":
+                PROGRESS["climbed"] = json.loads(route.request.post_data)["climbed"]
+            n = len(PROGRESS["climbed"])
+            body = {"climbed": PROGRESS["climbed"], "summary": {
+                "done": n, "total": 100, "percent": float(n), "highest": "玉山" if "玉山" in PROGRESS["climbed"] else "",
+                "areas": [{"area": "玉山群峰", "done": int("玉山" in PROGRESS["climbed"]), "total": 9}],
+                "suggestions": [{"name": "玉山北峰", "rank": 5, "area": "玉山群峰", "grade": "3", "height_m": "3854.9",
+                                 "reasons": ["玉山群峰已完成 1/9 座，順路補齊"], "cabins": [{"park": "玉山", "name": "排雲山莊"}],
+                                 "routes": [], "no_permit": False}],
+            }}
+            route.fulfill(status=200, content_type="application/json", body=json.dumps(body, ensure_ascii=False))
+            return
+        if url.path == "/api/cabins":
+            rule = RULES.get(q["park"])
+            body = {"park": q["park"], "cabins": CABINS.get(q["park"], []),
+                    "rule": asdict(rule) if rule else None, "cabin_rules": {}}
+        elif url.path == "/api/calendar":
+            if q["cabin"] == "<b>測試</b>山屋":
+                route.fulfill(status=502, content_type="application/json",
+                              body=json.dumps({"error": "連線一站式服務網失敗"}, ensure_ascii=False))
+                return
+            days = CALENDARS.get(q["cabin"], []) if q["month"] == "12" else []
+            body = {"park": q["park"], "cabin": q["cabin"], "month": f"{q['year']}-{q['month']}",
+                    "queried_at": "2026-11-27 10:00", "days": days}
+        else:
+            route.continue_()
+            return
+        route.fulfill(status=200, content_type="application/json", body=json.dumps(body, ensure_ascii=False))
+
+    page.route("**/api/**", handle_api)
+    page.route(re.compile(r"https://fonts\.(googleapis|gstatic)\.com/.*"), lambda r: r.abort())
+    page.clock.set_fixed_time(FIXED_NOW)  # 每個測試都是全新的 browser context，localStorage 本來就是空的
+    page.goto(server_url)
+    expect(page.locator("#status")).to_contain_text("資料時間")
+    return page
+
+
+def cell(page: Page, cabin: str, date: str):
+    return page.locator(f'button.cell[data-cabin="{cabin}"][data-date="{date}"]')
+
+
+def row(page: Page, cabin_text: str):
+    return page.locator("#grid tbody tr").filter(has=page.locator("th.cabin", has_text=cabin_text))
+
+
+# ------------------------------------------------------------------ 測試
+
+
+def test_default_park_and_month(mocked: Page):
+    page = mocked
+    expect(page).to_have_title("山屋缺額")
+    expect(page.locator('.park[data-park="玉山"]')).to_have_attribute("aria-pressed", "true")
+    # 11/27 已過 20 日，預設顯示下個月
+    expect(page.locator("#monthLabel")).to_have_text("2026 年 12 月")
+    expect(page.locator("#grid thead th")).to_have_count(1 + 31)
+
+
+def test_cells_show_remaining_and_levels(mocked: Page):
+    page = mocked
+    c = cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02")  # 排雲山莊
+    expect(c).to_have_text("6")
+    expect(c).to_have_class(re.compile(r"\bfew\b"))
+    full = cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-03")
+    expect(full).to_have_text("滿")
+    expect(full).to_have_class(re.compile(r"\bfull\b"))
+    plenty = cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-27")
+    expect(plenty).to_have_class(re.compile(r"\bplenty\b"))
+    # 沒資料的日期顯示「—」且不能點
+    na = row(page, "排雲山莊").locator("button.cell.na").first
+    expect(na).to_have_text("—")
+    expect(na).to_be_disabled()
+
+
+def test_metric_toggle(mocked: Page):
+    page = mocked
+    yuanfeng = row(page, "圓峰山屋/營地")
+    expect(yuanfeng.locator("button.cell:not(.na)").first).to_have_text("5")  # 床 0 + 營 5
+    page.get_by_role("button", name="床位", exact=True).click()
+    expect(page.get_by_role("button", name="床位", exact=True)).to_have_attribute("aria-pressed", "true")
+    expect(yuanfeng.locator("button.cell:not(.na)").first).to_have_text("滿")  # 12/2 床位 0
+    page.get_by_role("button", name="營位", exact=True).click()
+    # 荖濃溪營地只有營位；改看營位後仍是「滿」
+    expect(row(page, "荖濃溪營地").locator("button.cell:not(.na)").first).to_have_text("滿")
+
+
+def test_only_open_filter_hides_full_rows(mocked: Page):
+    page = mocked
+    expect(row(page, "荖濃溪營地")).to_be_visible()
+    page.get_by_label("只看這個月還有缺額的").check()
+    expect(row(page, "荖濃溪營地")).to_be_hidden()
+    expect(row(page, "排雲山莊")).to_be_visible()
+
+
+def test_cell_detail_panel(mocked: Page):
+    page = mocked
+    cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
+    detail = page.locator("#detail")
+    expect(detail).to_be_visible()
+    expect(detail.locator("h2")).to_contain_text("排雲山莊")
+    expect(detail.locator("h2")).to_contain_text("12 月 2 日（三）")
+    expect(detail).to_contain_text("排隊／候補")
+    expect(detail.locator("dd")).to_contain_text(["6", "0", "3", "35", "92"])
+    expect(detail.get_by_role("link", name="到官網看這天的明細")).to_have_attribute(
+        "href", "https://hike.taiwan.gov.tw/bed_6main.aspx?sdate=2026-12-02"
+    )
+    page.keyboard.press("Escape")
+    expect(detail).to_be_hidden()
+
+
+def test_info_panel_links_follow_park(mocked: Page):
+    page = mocked
+    btn = page.get_by_role("button", name="申請須知與費用")
+    info = page.locator("#info")
+    expect(info).to_be_hidden()
+    btn.click()
+    expect(btn).to_have_attribute("aria-expanded", "true")
+    expect(info).to_be_visible()
+    expect(info.locator("h2")).to_have_text("玉山國家公園：申請須知與費用")
+    expect(info).to_contain_text("480")
+    expect(info.get_by_role("link", name="申辦規定與須知（含費用）")).to_have_attribute(
+        "href", "https://hike.taiwan.gov.tw/notice_a2.aspx"
+    )
+    page.locator('.park[data-park="林業署"]').click()
+    expect(info.locator("h2")).to_contain_text("林業及自然保育署")
+    expect(info.get_by_role("link", name="嘉明湖／向陽收費基準")).to_have_attribute(
+        "href", "https://hike.taiwan.gov.tw/notice_b6.aspx"
+    )
+    for link in info.get_by_role("link").all():
+        expect(link).to_have_attribute("target", "_blank")
+
+
+def test_switch_park_loads_forestry(mocked: Page, api_calls: list):
+    page = mocked
+    page.locator('.park[data-park="林業署"]').click()
+    expect(page.locator('.park[data-park="林業署"]')).to_have_attribute("aria-pressed", "true")
+    expect(row(page, "嘉明湖山屋/營地")).to_be_visible()
+    expect(row(page, "嘉明湖山屋/營地").locator("button.cell:not(.na)").first).to_have_text("45")
+    row(page, "嘉明湖山屋/營地").locator("button.cell:not(.na)").first.click()
+    expect(page.locator("#detail")).to_contain_text("床位申請數")
+    assert ("/api/cabins", {"park": "林業署"}) in api_calls
+
+
+def test_month_navigation_and_empty_month(mocked: Page, api_calls: list):
+    page = mocked
+    page.get_by_role("button", name="下個月").click()
+    expect(page.locator("#monthLabel")).to_have_text("2027 年 1 月")
+    expect(page.locator("#grid")).to_contain_text("這個月沒有可申請的日期")
+    assert any(p == "/api/calendar" and q["year"] == "2027" and q["month"] == "1" for p, q in api_calls)
+    page.get_by_role("button", name="上個月").click()
+    page.get_by_role("button", name="上個月").click()
+    expect(page.locator("#monthLabel")).to_have_text("2026 年 11 月")
+
+
+def test_api_error_shown_and_names_escaped(mocked: Page):
+    page = mocked
+    bad = row(page, "測試")
+    expect(bad).to_contain_text("讀取失敗")
+    expect(bad.locator("th.cabin span")).to_have_attribute("title", "連線一站式服務網失敗")
+    # 山屋名稱裡的 HTML 要原樣顯示，不能被當成標籤
+    expect(bad.locator("th.cabin")).to_contain_text("<b>測試</b>山屋")
+    expect(bad.locator("th.cabin b")).to_have_count(0)
+
+
+def test_reload_shows_cached_data_before_api_answers(mocked: Page):
+    """重新整理時，先從 localStorage 顯示上次的資料，不必等 API。"""
+    page = mocked
+    paiyun = "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A"
+    expect(cell(page, paiyun, "2026-12-02")).to_have_text("6")
+    expect(page.locator("#status")).to_contain_text("資料時間")
+
+    # 讓 API 永遠不回應，模擬官網很慢
+    page.unroute("**/api/**")
+    page.route("**/api/**", lambda route: None)
+    page.reload()
+    expect(cell(page, paiyun, "2026-12-02")).to_have_text("6", timeout=2000)
+    expect(page.locator("#status")).to_contain_text("的資料，更新中")
+
+
+def test_baiyue_view_lists_peaks(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="百岳路線").click()
+    expect(page.get_by_role("tab", name="百岳路線")).to_have_attribute("aria-selected", "true")
+    expect(page.locator("#viewCabins")).to_be_hidden()
+    expect(page.locator("#bySummary")).to_have_text("100 座中 2 座對到官方路線，1 座不需申請，1 座找不到；目前列出 4 座")
+    peaks = page.locator("article.peak")
+    expect(peaks).to_have_count(4)
+    yushan = peaks.filter(has_text="玉山")
+    expect(yushan.locator(".badge")).to_have_text(["入園許可證（國家公園）", "入山許可證（警政署）"])
+    expect(yushan.get_by_role("link", name="玉山線單日往返")).to_have_attribute(
+        "href", "https://hike.taiwan.gov.tw/apply_1.aspx?search=4")
+    expect(peaks.filter(has_text="合歡山")).to_contain_text("通常不需申請")
+    expect(peaks.filter(has_text="白姑大山")).to_contain_text("一站式找不到對應路線")
+    # 路線超過 4 條時先收起來
+    xiugu = peaks.filter(has_text="秀姑巒山")
+    expect(xiugu.locator(".routes a")).to_have_count(4)
+    xiugu.get_by_role("button", name="另外 2 條路線").click()
+    expect(xiugu.locator(".routes a")).to_have_count(6)
+
+
+def test_baiyue_filters(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="百岳路線").click()
+    view = page.locator("#viewBaiyue")
+    view.get_by_placeholder("搜尋山名").fill("秀姑")
+    expect(page.locator("article.peak")).to_have_count(1)
+    view.get_by_placeholder("搜尋山名").fill("")
+    view.get_by_label("只看需要申請的").check()
+    expect(page.locator("article.peak").filter(has_text="合歡山")).to_have_count(0)
+    page.locator("#byArea").select_option("南二段")
+    expect(page.locator("article.peak")).to_have_count(1)
+    page.locator("#byArea").select_option("")
+    view.get_by_label("只看需要申請的").uncheck()
+
+
+def test_baiyue_abc_badges_and_filter(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="百岳路線").click()
+    xiugu = page.locator("article.peak").filter(has_text="秀姑巒山")
+    expect(xiugu.locator(".abc")).to_have_text("B")
+    expect(xiugu.locator(".abc")).to_have_attribute("title", "舊制難度 B 級")
+    page.locator("#byAbc").select_option("B")
+    expect(page.locator("article.peak")).to_have_count(1)
+    page.locator("#byAbc").select_option("A")
+    expect(page.locator("article.peak")).to_have_count(3)
+    expect(page.locator("#abcLegend")).to_contain_text("C+：高級縱走，有垂降及攀岩地形")
+    expect(page.locator("#abcLegend")).to_contain_text("2021 年改用 0～6 級")
+
+
+def test_baiyue_cabin_chip_opens_vacancies(mocked: Page, api_calls: list):
+    page = mocked
+    page.get_by_role("tab", name="百岳路線").click()
+    page.locator("article.peak").filter(has_text="秀姑巒山").get_by_role("button", name="嘉明湖山屋/營地").click()
+    expect(page.locator("#viewCabins")).to_be_visible()
+    expect(page.locator('.park[data-park="林業署"]')).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("tr.focus th.cabin")).to_contain_text("嘉明湖山屋/營地")
+    assert ("/api/cabins", {"park": "林業署"}) in api_calls
+
+
+def test_language_toggle(mocked: Page):
+    page = mocked
+    page.get_by_role("button", name="Switch to English").click()
+    expect(page.locator("html")).to_have_attribute("lang", "en")
+    expect(page.get_by_role("tab", name="Cabin vacancies")).to_be_visible()
+    expect(page.locator("#monthLabel")).to_have_text("December 2026")
+    expect(page.locator('.park[data-park="雪霸"]')).to_contain_text("Shei-Pa")
+    expect(page.get_by_role("button", name="Beds", exact=True)).to_be_visible()
+    expect(page.locator("#grid thead th").nth(1)).to_contain_text("Tu")
+    expect(page.locator("#status")).to_contain_text("Data as of")
+    # 明細與須知也換成英文
+    cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
+    expect(page.locator("#detail")).to_contain_text("Waitlist")
+    page.get_by_role("button", name="Rules and fees").click()
+    expect(page.locator("#info h2")).to_have_text("Yushan National Park: rules and fees")
+    # 百岳也是英文
+    page.get_by_role("tab", name="Top 100 peaks").click()
+    expect(page.locator("article.peak").first).to_contain_text("National park entry permit")
+    # 重新整理後記得語言；再切回中文
+    page.reload()
+    expect(page.locator("html")).to_have_attribute("lang", "en")
+    page.get_by_role("button", name="切換成中文").click()
+    expect(page.locator("html")).to_have_attribute("lang", "zh-Hant-TW")
+    expect(page.get_by_role("tab", name="百岳路線")).to_be_visible()
+
+
+def test_my_peaks_tick_and_save(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="我的百岳").click()
+    expect(page.locator("#mineDone")).to_have_text("0")
+    expect(page.locator("#mineLine")).to_contain_text("還沒有記錄")
+    expect(page.locator(".mrow")).to_have_count(4)
+
+    yushan = page.locator('input[type=checkbox][data-peak="玉山"]')
+    yushan.check()
+    expect(page.locator("#mineStatus")).to_have_text("已儲存")
+    assert PROGRESS["climbed"] == {"玉山": {"date": ""}}
+    expect(page.locator("#mineDone")).to_have_text("1")
+    expect(page.locator("#mineTicks i.on")).to_have_count(1)
+    expect(page.locator("#mineLine")).to_contain_text("最高登到玉山")
+
+    # 填登頂日期
+    page.get_by_label("玉山 登頂日期").fill("2025-10-01")
+    expect(page.locator("#mineStatus")).to_have_text("已儲存")
+    assert PROGRESS["climbed"] == {"玉山": {"date": "2025-10-01"}}
+
+    # 建議卡片與分區進度
+    expect(page.locator(".sg h3").first).to_contain_text("玉山北峰")
+    expect(page.locator(".ar").first).to_contain_text("1/9")
+
+    # 只看還沒爬的
+    page.get_by_label("只看還沒爬的").check()
+    expect(page.locator(".mrow")).to_have_count(3)
+
+    # 取消勾選
+    page.get_by_label("只看還沒爬的").uncheck()
+    yushan.uncheck()
+    expect(page.locator("#mineStatus")).to_have_text("已儲存")
+    assert PROGRESS["climbed"] == {}
+
+
+def test_personal_code_created_shown_and_sent_in_header(mocked: Page, api_calls: list):
+    page = mocked
+    page.get_by_role("tab", name="我的百岳").click()
+    expect(page.locator("#codeValue")).to_have_text("K7QM-3XRP-9TWD")
+    expect(page.locator("#codeMsg")).to_have_text("已為你建立新代碼，請記下來")
+    assert ("code", "K7QM-3XRP-9TWD") in api_calls
+    assert page.evaluate("localStorage.getItem('hike-code')") == "K7QM-3XRP-9TWD"
+    # 重新整理後沿用同一組，不會再建立
+    page.reload()
+    expect(page.locator("#codeValue")).to_have_text("K7QM-3XRP-9TWD")
+    expect(page.locator("#codeMsg")).to_have_text("")
+
+
+def test_switch_to_another_code(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="我的百岳").click()
+    expect(page.locator("#codeValue")).to_have_text("K7QM-3XRP-9TWD")
+    # 打錯的代碼：保留原本的
+    page.get_by_label("在這台裝置改用另一組代碼").fill("zzzz zzzz zzzz")
+    page.get_by_role("button", name="切換").click()
+    expect(page.locator("#codeMsg")).to_contain_text("找不到")
+    expect(page.locator("#codeValue")).to_have_text("K7QM-3XRP-9TWD")
+    # 正確的代碼（小寫、沒破折號也行）：換成那組的進度
+    page.get_by_label("在這台裝置改用另一組代碼").fill("abcdefghjkmn")
+    page.get_by_role("button", name="切換").click()
+    expect(page.locator("#codeValue")).to_have_text("ABCD-EFGH-JKMN")
+    expect(page.locator("#mineDone")).to_have_text("1")
+    assert page.evaluate("localStorage.getItem('hike-code')") == "ABCD-EFGH-JKMN"
+
+
+def test_my_peaks_suggestion_cabin_jumps_to_vacancies(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="我的百岳").click()
+    page.locator(".sg").get_by_role("button", name="排雲山莊").click()
+    expect(page.locator("#viewCabins")).to_be_visible()
+    expect(page.locator("tr.focus th.cabin")).to_contain_text("排雲山莊")
+
+
+def test_booking_rule_bar_and_key_dates(mocked: Page):
+    page = mocked
+    bar = page.locator("#ruleBar")
+    expect(bar).to_contain_text("入園前 2 個月～前 5 天申請")
+    expect(bar.get_by_role("link", name="規定原文")).to_have_attribute("href", "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1147")
+    # 12/2 入住：10/2 開放、11/2 15:00 抽籤、11/27 截止；今天（固定 11/27）在抽籤之後、截止當天
+    cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
+    dates = page.locator("#dDates")
+    expect(dates).to_contain_text("開放申請 10/2")
+    expect(dates).to_contain_text("抽籤 11/2 15:00")
+    expect(dates).to_contain_text("截止申請 11/27")
+    expect(dates).to_contain_text("已抽籤，現在是候補／遞補階段")
+    page.keyboard.press("Escape")
+    # 林業署：60 天開放、30 天抽籤
+    page.locator('.park[data-park="林業署"]').click()
+    expect(bar).to_contain_text("入住前 60 天～前 5 天申請")
+    row(page, "嘉明湖山屋/營地").locator("button.cell:not(.na)").first.click()
+    expect(dates).to_contain_text("開放申請 10/3")
+    expect(dates).to_contain_text("抽籤 11/2 15:00")
+    # 英文
+    page.get_by_role("button", name="Switch to English").click()
+    expect(bar).to_contain_text("Apply 60 to 5 days before")
+
+
+def test_vacancy_alert_from_cell_detail(mocked: Page):
+    page = mocked
+    cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
+    page.get_by_label("人數").fill("2")
+    page.get_by_role("button", name="有空位時通知我").click()
+    expect(page.locator("#dWatchMsg")).to_have_text("已設定，有空位會通知你")
+    w = WATCHES["watches"][0]
+    assert (w["park"], w["cabin"], w["dates"], w["need"], w["kind"]) == ("玉山", "排雲山莊", ["2026-12-02"], 2, "any")
+    # 新增時就有空位：網頁跳出提示，分頁上的數字變 1
+    expect(page.locator("#toast")).to_contain_text("排雲山莊 12/02 有空位")
+    expect(page.locator("#watchCount")).to_have_text("1")
+
+
+def test_vacancy_alert_uses_selected_metric(mocked: Page):
+    page = mocked
+    page.get_by_role("button", name="床位", exact=True).click()
+    cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
+    page.get_by_label("人數").fill("5")
+    page.get_by_role("button", name="有空位時通知我").click()
+    expect(page.locator("#dWatchMsg")).to_have_text("已設定，有空位會通知你")
+    assert WATCHES["watches"][0]["kind"] == "beds"
+    expect(page.locator("#toast")).to_be_hidden()  # 要 5 位但只有 3 位，不通知
+
+
+def test_vacancy_alert_tab_lists_and_deletes(mocked: Page):
+    page = mocked
+    cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
+    page.get_by_role("button", name="有空位時通知我").click()
+    expect(page.locator("#watchCount")).to_have_text("1")
+    page.get_by_role("tab", name="缺額通知").click()
+    card = page.locator(".wcard")
+    expect(card).to_have_count(1)
+    expect(card).to_contain_text("排雲山莊")
+    expect(card).to_contain_text("需要 2 個床位或營位")
+    expect(card.locator(".wday.ok")).to_have_text("12/02 可用 3")
+    expect(page.locator("#watchLog li")).to_have_count(1)
+    expect(page.locator("#watchLog a")).to_have_attribute("href", "https://hike.taiwan.gov.tw/bed_6main.aspx")
+    card.get_by_role("button", name="刪除").click()
+    expect(page.locator(".wcard")).to_have_count(0)
+    expect(page.locator("#watchList")).to_contain_text("還沒有缺額通知")
+    expect(page.locator("#watchCount")).to_be_hidden()
+
+
+def test_park_choice_is_remembered(mocked: Page, server_url: str):
+    page = mocked
+    page.locator('.park[data-park="雪霸"]').click()
+    page.reload()
+    expect(page.locator('.park[data-park="雪霸"]')).to_have_attribute("aria-pressed", "true")
+
+
+def test_mobile_layout_has_no_page_overflow(mocked: Page):
+    page = mocked
+    page.set_viewport_size({"width": 375, "height": 812})
+    overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    assert overflow <= 0, f"頁面水平溢出 {overflow}px"
+    # 表格本身在容器內水平捲動
+    expect(page.locator(".grid-wrap")).to_be_visible()
+
+
+# ------------------------------------------------------------------ 線上測試
+
+live = pytest.mark.skipif(os.environ.get("HIKING_LIVE") != "1", reason="設定 HIKING_LIVE=1 才查詢真實官網")
+
+
+@live
+def test_live_forestry_calendar(page: Page, server_url: str):
+    page.goto(server_url)
+    page.locator('.park[data-park="林業署"]').click()
+    expect(page.locator("#status")).to_contain_text("資料時間", timeout=120_000)
+    assert page.locator("#grid button.cell:not(.na)").count() > 0, "林業署山屋應該至少有一天有資料"
+
+
+@live
+def test_live_yushan_api(page: Page, server_url: str):
+    nxt = (dt.date.today().replace(day=1) + dt.timedelta(days=32))
+    r = page.request.get(f"{server_url}/api/calendar", params={
+        "park": "玉山", "cabin": "排雲山莊", "year": nxt.year, "month": nxt.month}, timeout=120_000)
+    assert r.ok
+    assert r.json()["cabin"] == "排雲山莊"

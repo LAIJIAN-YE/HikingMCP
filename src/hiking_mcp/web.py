@@ -1,0 +1,607 @@
+"""山屋缺額網頁：本機執行的小型網站，後端代查一站式服務網（瀏覽器無法直接跨站讀取官網）。
+
+執行：hiking-web（預設 http://127.0.0.1:8765）
+"""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import base64
+import contextlib
+import hashlib
+import re
+import datetime as dt
+from collections import deque
+from dataclasses import asdict
+import json
+import logging
+import os
+import sys
+import time
+from importlib.resources import files
+from pathlib import Path
+
+from starlette.applications import Starlette
+from starlette.middleware import Middleware
+from starlette.requests import Request
+from starlette.responses import HTMLResponse, JSONResponse, Response
+from starlette.routing import Route
+
+from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
+from .baiyue import load_tracks
+from .notify import toast
+from .schedule import CABIN_RULES, RULES
+from .progress import create_user, load_progress, normalize_code, save_progress, summarize, user_progress_path
+from .watch import DEFAULT_INTERVAL, MIN_INTERVAL, WatchStore, check_all, describe
+
+PARKS = [*PARK_CABIN_PAGES, "林業署"]
+WORKERS = 4  # 同時對官網發出的查詢數上限，避免造成對方負擔
+QUEUE_TIMEOUT = 45.0  # 等太久就回 503，不讓請求無限排隊
+MAX_BODY = 16 * 1024  # PUT /api/progress 的請求大小上限
+
+# 每個 worker 用自己的連線（各自的 ASP.NET session cookie），但共用同一份快取
+_cache = _TTLCache()
+_shared = HikePortal(cache=_cache)  # 清單類查詢共用
+_pool: asyncio.Queue[HikePortal] | None = None
+
+
+async def _portal_pool() -> asyncio.Queue[HikePortal]:
+    global _pool
+    if _pool is None:
+        _pool = asyncio.Queue()
+        for _ in range(WORKERS):
+            _pool.put_nowait(HikePortal(cache=_cache))
+    return _pool
+
+
+def _csp_for(html: str) -> str:
+    """只允許頁面裡這段內嵌程式（以 SHA-256 雜湊指定），其餘一律不准執行。"""
+    hashes = " ".join(
+        "'sha256-" + base64.b64encode(hashlib.sha256(m.encode("utf-8")).digest()).decode() + "'"
+        for m in re.findall(r"<script>(.*?)</script>", html, flags=re.S)
+    )
+    return (
+        "default-src 'self'; "
+        f"script-src {hashes}; "
+        "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
+        "font-src https://fonts.gstatic.com; "
+        "img-src 'self' data:; "
+        "connect-src 'self'; "
+        "frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
+    )
+
+
+async def index(_: Request) -> HTMLResponse:
+    html = files("hiking_mcp").joinpath("static/index.html").read_text(encoding="utf-8")
+    if os.environ.get("HIKING_PUBLIC") == "1":
+        html = html.replace('data-public="0"', 'data-public="1"', 1)
+    return HTMLResponse(html, headers={"Content-Security-Policy": _csp_for(html)})
+
+
+SECURITY_HEADERS = {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "no-referrer",
+    "X-Frame-Options": "DENY",
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+}
+
+
+class SecurityHeaders:
+    """每個回應都加上基本安全標頭（純 ASGI，不影響串流）。"""
+
+    def __init__(self, app) -> None:
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            return await self.app(scope, receive, send)
+
+        async def send_with_headers(message):
+            if message["type"] == "http.response.start":
+                headers = list(message.get("headers", []))
+                present = {k.lower() for k, _ in headers}
+                for k, v in SECURITY_HEADERS.items():
+                    if k.lower().encode() not in present:
+                        headers.append((k.lower().encode(), v.encode()))
+                if scope.get("path", "").startswith("/api/"):
+                    headers.append((b"cache-control", b"no-store"))
+                message["headers"] = headers
+            await send(message)
+
+        await self.app(scope, receive, send_with_headers)
+
+
+async def api_cabins(request: Request) -> JSONResponse:
+    park = request.query_params.get("park", "")
+    if park not in PARKS:
+        return JSONResponse({"error": f"park 必須是：{'、'.join(PARKS)}"}, status_code=400)
+    try:
+        if park == "林業署":
+            names = await _shared.forestry_cabin_names()
+            cabins = [{"name": n, "weekday_capacity": [], "holiday_capacity": []} for n in names]
+        else:
+            cabins = [c.to_dict() for c in await _shared.cabins(park)]
+    except PortalError as e:
+        return JSONResponse({"error": str(e)}, status_code=502)
+    park_rule = RULES.get(park)
+    return JSONResponse({
+        "park": park,
+        "cabins": cabins,
+        "rule": asdict(park_rule) if park_rule else None,
+        "cabin_rules": {c["name"]: asdict(CABIN_RULES[c["name"]]) for c in cabins if c["name"] in CABIN_RULES},
+    })
+
+
+def _normalize_forestry(days: list[dict]) -> list[dict]:
+    out = []
+    for d in days:
+        beds = tents = None
+        beds_applied = tents_applied = None
+        for f in d["facilities"]:
+            if "營地" in f["facility"]:
+                tents, tents_applied = f["remaining"], f["applied"]
+            else:
+                beds, beds_applied = f["remaining"], f["applied"]
+        out.append(
+            {
+                "date": d["date"],
+                "status": d["status"],
+                "beds": beds,
+                "tents": tents,
+                "queued": None,
+                "reviewing": None,
+                "approved": None,
+                "applied_beds": beds_applied,
+                "applied_tents": tents_applied,
+                "url": "https://hike.taiwan.gov.tw/bed_0.aspx",
+            }
+        )
+    return out
+
+
+async def api_calendar(request: Request) -> JSONResponse:
+    if not LIMITS.allow("calendar", _client_ip(request), *LIMIT_CALENDAR):
+        return _too_many()
+    q = request.query_params
+    park, cabin = q.get("park", ""), q.get("cabin", "")
+    try:
+        year, month = int(q.get("year", "")), int(q.get("month", ""))
+    except ValueError:
+        return JSONResponse({"error": "year、month 必須是數字"}, status_code=400)
+    if park not in PARKS or not cabin or not 1 <= month <= 12:
+        return JSONResponse({"error": "參數錯誤：需要 park、cabin、year、month"}, status_code=400)
+    # 只接受今年前後一年，避免超出範圍的年份讓伺服器對官網連打二十幾次
+    this_year = dt.date.today().year
+    if not this_year - 1 <= year <= this_year + 1:
+        return JSONResponse({"error": "year 只能是今年前後一年"}, status_code=400)
+    # 山屋名稱必須和官網清單完全一致（用官網的名稱當快取鍵，避免任意字串塞爆快取、放大對官網的查詢）
+    try:
+        names = await _shared.forestry_cabin_names() if park == "林業署" else [c.name for c in await _shared.cabins(park)]
+    except PortalError as e:
+        return JSONResponse({"error": str(e)}, status_code=502)
+    if cabin not in names:
+        return JSONResponse({"error": "找不到這個山屋，請從清單選擇"}, status_code=400)
+
+    try:
+        entry, stale = await asyncio.wait_for(STORE.get(park, cabin, year, month), timeout=QUEUE_TIMEOUT)
+    except TimeoutError:
+        return JSONResponse({"error": "查詢的人太多，請稍後再試"}, status_code=503)
+    if entry.get("error"):
+        return JSONResponse({"error": entry["error"]}, status_code=502)
+    return JSONResponse(entry["payload"] | {"stale": stale})
+
+
+async def _fetch_calendar(park: str, cabin: str, year: int, month: int) -> dict:
+    pool = await _portal_pool()
+    portal = await pool.get()
+    try:
+        if park == "林業署":
+            name, fdays = await portal.forestry_cabin_calendar(cabin, year, month, fresh=True)
+            days = _normalize_forestry(fdays)
+        else:
+            name, cdays = await portal.cabin_calendar(park, cabin, year, month, fresh=True)
+            days = [
+                {
+                    "date": d.date,
+                    "status": d.status,
+                    "beds": d.remaining_beds,
+                    "tents": d.remaining_tents,
+                    "queued": d.queued,
+                    "reviewing": d.reviewing,
+                    "approved": d.approved,
+                    "foreign": d.foreign_reserved,
+                    "url": d.detail_url,
+                }
+                for d in cdays
+            ]
+    finally:
+        pool.put_nowait(portal)
+    return {
+        "park": park,
+        "cabin": name,
+        "month": f"{year}-{month:02d}",
+        "queried_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "days": days,
+    }
+
+
+class CalendarStore:
+    """月曆快取（stale-while-revalidate）：
+
+    - 10 分鐘內：直接回傳。
+    - 超過 10 分鐘但在 24 小時內：先回傳舊資料（stale），背景重新查詢。
+    - 沒有資料或超過 24 小時：等查詢完成再回傳。
+    - 同一個山屋同一個月同時只會有一個查詢在跑；查詢失敗的結果快取 5 分鐘，避免一直重試。
+    - 快取寫到硬碟，重開伺服器不用從零開始。
+    """
+
+    FRESH = 10 * 60
+    MAX_STALE = 24 * 60 * 60
+    ERROR_TTL = 5 * 60
+    MAX_ENTRIES = 2000  # 約 70 個山屋 × 幾個月，綽綽有餘
+
+    def __init__(self, path: Path | None) -> None:
+        self.path = path
+        self.data: dict[str, dict] = {}
+        self._inflight: dict[str, asyncio.Task] = {}
+        self._save_task: asyncio.Task | None = None
+        if path and path.exists():
+            try:
+                self.data = json.loads(path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                self.data = {}
+
+    @staticmethod
+    def key(park: str, cabin: str, year: int, month: int) -> str:
+        return f"{park}|{cabin}|{year}-{month:02d}"
+
+    async def get(self, park: str, cabin: str, year: int, month: int) -> tuple[dict, bool]:
+        k = self.key(park, cabin, year, month)
+        entry = self.data.get(k)
+        now = time.time()
+        if entry:
+            age = now - entry["at"]
+            if entry.get("error"):
+                if age < self.ERROR_TTL:
+                    return entry, False
+            elif age < self.FRESH:
+                return entry, False
+            elif age < self.MAX_STALE:
+                self._refresh(k, park, cabin, year, month)
+                return entry, True
+        # shield：呼叫端逾時被取消時，不連帶取消其他人也在等的同一個查詢
+        return await asyncio.shield(self._refresh(k, park, cabin, year, month)), False
+
+    def _refresh(self, k: str, park: str, cabin: str, year: int, month: int) -> asyncio.Task:
+        task = self._inflight.get(k)
+        if task is None:
+            task = asyncio.create_task(self._load(k, park, cabin, year, month))
+            self._inflight[k] = task
+            task.add_done_callback(lambda _: self._inflight.pop(k, None))
+        return task
+
+    async def _load(self, k: str, park: str, cabin: str, year: int, month: int) -> dict:
+        try:
+            entry = {"at": time.time(), "payload": await _fetch_calendar(park, cabin, year, month)}
+        except PortalError as e:
+            entry = {"at": time.time(), "error": str(e)}
+        self.data[k] = entry
+        if len(self.data) > self.MAX_ENTRIES:  # 上限：先丟過期的，還太多就丟最舊的
+            cutoff = time.time() - self.MAX_STALE
+            self.data = {kk: v for kk, v in self.data.items() if v["at"] > cutoff}
+            for kk in sorted(self.data, key=lambda x: self.data[x]["at"])[: len(self.data) - self.MAX_ENTRIES]:
+                del self.data[kk]
+        self._schedule_save()
+        return entry
+
+    def _schedule_save(self) -> None:
+        if self.path is None or (self._save_task and not self._save_task.done()):
+            return
+
+        async def save() -> None:
+            await asyncio.sleep(2)  # 合併短時間內的多次寫入
+            cutoff = time.time() - self.MAX_STALE
+            self.data = {k: v for k, v in self.data.items() if v["at"] > cutoff}
+            try:
+                self.path.parent.mkdir(parents=True, exist_ok=True)
+                tmp = self.path.with_suffix(".tmp")
+                tmp.write_text(json.dumps(self.data, ensure_ascii=False), encoding="utf-8")
+                tmp.replace(self.path)
+            except OSError:
+                pass  # 寫不進硬碟就只用記憶體快取
+
+        self._save_task = asyncio.create_task(save())
+
+
+def _default_cache_path() -> Path:
+    base = os.environ.get("LOCALAPPDATA") or str(Path.home() / ".cache")
+    return Path(base) / "HikingMCP" / "calendar-cache.json"
+
+
+STORE = CalendarStore(None if os.environ.get("HIKING_NO_DISK_CACHE") else _default_cache_path())
+
+
+async def api_baiyue(_: Request) -> JSONResponse:
+    try:
+        plans = await _shared.baiyue()
+    except PortalError as e:
+        return JSONResponse({"error": str(e)}, status_code=502)
+    meta = load_tracks()
+    return JSONResponse({
+        "queried_at": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "peaks": [p.to_dict() for p in plans],
+        "tracks_source": meta.get("source", ""),
+        "tracks_note": meta.get("note", ""),
+    })
+
+
+async def _progress_payload(climbed: dict) -> dict:
+    try:
+        summary = summarize(await _shared.baiyue(), climbed)
+    except PortalError as e:
+        summary = {"error": str(e)}
+    return {"climbed": climbed, "summary": summary}
+
+
+# ---------------------------------------------------------------- 頻率限制（上網後防濫用、防猜代碼）
+
+
+class RateLimiter:
+    """記憶體內的滑動視窗計數，依 (類別, IP) 分開。"""
+
+    MAX_KEYS = 50_000  # 超過就整個清掉，避免被大量不同 IP 撐爆記憶體
+
+    def __init__(self) -> None:
+        self._hits: dict[tuple[str, str], deque] = {}
+
+    def allow(self, bucket: str, key: str, limit: int, window: float) -> bool:
+        now = time.monotonic()
+        if len(self._hits) > self.MAX_KEYS:
+            self._sweep(now, window)
+        k = (bucket, key)
+        q = self._hits.get(k)
+        if q is None:
+            q = self._hits[k] = deque()
+        while q and q[0] <= now - window:
+            q.popleft()
+        if len(q) >= limit:
+            return False
+        q.append(now)
+        return True
+
+    def _sweep(self, now: float, window: float) -> None:
+        # 刪掉已經沒有近期紀錄的鍵；還是太多就全部重來
+        self._hits = {k: q for k, q in self._hits.items() if q and q[-1] > now - window}
+        if len(self._hits) > self.MAX_KEYS:
+            self._hits.clear()
+
+
+LIMITS = RateLimiter()
+LIMIT_CREATE = (5, 3600)      # 每個 IP 每小時最多建立 5 組代碼
+LIMIT_PROGRESS = (120, 60)    # 每個 IP 每分鐘最多 120 次讀寫
+LIMIT_BAD_CODE = (20, 3600)   # 每個 IP 每小時最多查錯 20 次代碼
+LIMIT_CALENDAR = (300, 60)    # 每個 IP 每分鐘最多 300 次月曆查詢（一個園區約 30 次）
+
+
+def _client_ip(request: Request) -> str:
+    # 部署在反向代理後面時，設定 HIKING_TRUST_PROXY=1 才採用 X-Forwarded-For。
+    # 取「最右邊」那一個：那是我們信任的代理實際看到的來源；最左邊的值可以由用戶端任意偽造。
+    if os.environ.get("HIKING_TRUST_PROXY") == "1":
+        fwd = request.headers.get("x-forwarded-for", "")
+        if fwd:
+            return fwd.split(",")[-1].strip()
+    return request.client.host if request.client else "?"
+
+
+def _too_many(msg: str = "請求太頻繁，請稍後再試。") -> JSONResponse:
+    return JSONResponse({"error": msg}, status_code=429)
+
+
+async def api_users(request: Request) -> JSONResponse:
+    """建立一組新的匿名個人代碼。"""
+    if not LIMITS.allow("create", _client_ip(request), *LIMIT_CREATE):
+        return _too_many("建立代碼太頻繁，請一小時後再試。")
+    try:
+        code = await asyncio.to_thread(create_user)
+    except (OSError, RuntimeError):
+        logging.getLogger(__name__).exception("建立代碼失敗")
+        return JSONResponse({"error": "建立失敗，請稍後再試"}, status_code=500)
+    return JSONResponse({"code": code})
+
+
+async def api_progress(request: Request) -> JSONResponse:
+    ip = _client_ip(request)
+    if not LIMITS.allow("progress", ip, *LIMIT_PROGRESS):
+        return _too_many()
+    # 代碼放在標頭，不放網址，避免出現在瀏覽紀錄或伺服器 log
+    raw = request.headers.get("x-hike-code", "")
+    if not raw:
+        return JSONResponse({"error": "缺少個人代碼"}, status_code=401)
+    try:
+        code = normalize_code(raw)
+    except ValueError as e:
+        return JSONResponse({"error": str(e)}, status_code=400)
+    path = user_progress_path(code)
+    if not path.exists():
+        if not LIMITS.allow("badcode", ip, *LIMIT_BAD_CODE):
+            return _too_many("查錯代碼太多次，請一小時後再試。")
+        return JSONResponse({"error": "找不到這組代碼，請確認有沒有打錯"}, status_code=404)
+    if request.method == "PUT":
+        # 限制大小：先看 Content-Length，再邊讀邊算，避免超大請求吃光記憶體
+        if int(request.headers.get("content-length") or 0) > MAX_BODY:
+            return JSONResponse({"error": "資料太大"}, status_code=413)
+        raw_body = bytearray()
+        async for chunk in request.stream():
+            raw_body += chunk
+            if len(raw_body) > MAX_BODY:
+                return JSONResponse({"error": "資料太大"}, status_code=413)
+        try:
+            body = json.loads(raw_body or b"{}")
+            if not isinstance(body, dict) or not isinstance(body.get("climbed", {}), dict):
+                raise ValueError("格式錯誤")
+            climbed = save_progress(body.get("climbed", {}), path)
+        except (ValueError, TypeError, AttributeError) as e:
+            return JSONResponse({"error": str(e)}, status_code=400)
+        except OSError:
+            logging.getLogger(__name__).exception("存檔失敗")
+            return JSONResponse({"error": "存檔失敗，請稍後再試"}, status_code=500)
+    else:
+        climbed = load_progress(path)
+    return JSONResponse(await _progress_payload(climbed))
+
+
+# ---------------------------------------------------------------- 缺額通知
+
+_watch_lock = asyncio.Lock()
+_watch_state = {"next_check": "", "running": False}
+WATCH_INTERVAL = int(os.environ.get("HIKING_WATCH_INTERVAL", DEFAULT_INTERVAL))
+
+
+def _watch_payload(store: WatchStore, new_events: list | None = None) -> dict:
+    return {
+        "watches": [asdict(w) | {"active_dates": w.active_dates()} for w in store.watches],
+        "events": [asdict(e) for e in reversed(store.events[-50:])],
+        "new_events": [asdict(e) for e in (new_events or [])],
+        "interval_minutes": max(MIN_INTERVAL, WATCH_INTERVAL) // 60,
+        "next_check": _watch_state["next_check"],
+    }
+
+
+async def _run_check() -> tuple[WatchStore, list]:
+    async with _watch_lock:
+        store = WatchStore()
+        if not store.watches:
+            return store, []
+        _watch_state["running"] = True
+        pool = await _portal_pool()
+        portal = await pool.get()
+        try:
+            events = await check_all(store, portal)
+        finally:
+            pool.put_nowait(portal)
+            _watch_state["running"] = False
+    for ev in events:
+        title, body = describe(ev)
+        await asyncio.to_thread(toast, title, body, ev.url)
+    return store, events
+
+
+async def _watch_loop() -> None:
+    interval = max(MIN_INTERVAL, WATCH_INTERVAL)
+    await asyncio.sleep(5)
+    while True:
+        try:
+            await _run_check()
+        except Exception as e:  # 背景工作不能因單次錯誤停掉
+            logging.getLogger(__name__).warning("缺額檢查失敗：%s", e)
+        _watch_state["next_check"] = (dt.datetime.now() + dt.timedelta(seconds=interval)).strftime("%H:%M")
+        await asyncio.sleep(interval)
+
+
+async def api_watches(request: Request) -> JSONResponse:
+    if request.method == "POST":
+        try:
+            body = await request.json()
+            async with _watch_lock:
+                store = WatchStore()
+                w = store.add(body.get("park", ""), body.get("cabin", ""), body.get("dates", []),
+                              int(body.get("need", 1)), body.get("kind", "any"))
+        except (ValueError, TypeError, AttributeError) as e:
+            return JSONResponse({"error": str(e)}, status_code=400)
+        store, events = await _run_check()  # 新增後馬上檢查一次
+        return JSONResponse(_watch_payload(store, events) | {"created": w.id})
+    async with _watch_lock:
+        store = WatchStore()
+    return JSONResponse(_watch_payload(store))
+
+
+async def api_watch_delete(request: Request) -> JSONResponse:
+    async with _watch_lock:
+        store = WatchStore()
+        if not store.remove(request.path_params["watch_id"]):
+            return JSONResponse({"error": "找不到這個通知"}, status_code=404)
+    return JSONResponse(_watch_payload(store))
+
+
+async def api_watch_check(_: Request) -> JSONResponse:
+    store, events = await _run_check()
+    return JSONResponse(_watch_payload(store, events))
+
+
+# 公開部署（例如 Render）時設 HIKING_PUBLIC=1：
+# 缺額通知目前是全站共用、而且靠 Windows 系統通知，公開版先關閉，只留在本機版使用。
+PUBLIC = os.environ.get("HIKING_PUBLIC") == "1"
+
+
+@contextlib.asynccontextmanager
+async def lifespan(_app):
+    run_loop = not PUBLIC and not os.environ.get("HIKING_NO_WATCH_LOOP")
+    task = asyncio.create_task(_watch_loop()) if run_loop else None
+    yield
+    if task:
+        task.cancel()
+
+
+async def healthz(_: Request) -> JSONResponse:
+    return JSONResponse({"ok": True, "public": PUBLIC})
+
+
+_GPX_NAME = re.compile(r"^osm-\d{1,12}\.gpx$")
+
+
+async def gpx_file(request: Request) -> Response:
+    """下載預先建好的 GPX。檔名只接受 osm-<數字>.gpx，避免路徑穿越。"""
+    name = request.path_params["name"]
+    if not _GPX_NAME.match(name):
+        return JSONResponse({"error": "找不到這個檔案"}, status_code=404)
+    res = files("hiking_mcp").joinpath(f"data/tracks/{name}")
+    try:
+        content = res.read_bytes()
+    except (FileNotFoundError, OSError):
+        return JSONResponse({"error": "找不到這個檔案"}, status_code=404)
+    return Response(content, media_type="application/gpx+xml",
+                    headers={"Content-Disposition": f'attachment; filename="{name}"',
+                             "Cache-Control": "public, max-age=86400"})
+
+
+_routes = [
+    Route("/", index),
+    Route("/healthz", healthz),
+    Route("/tracks/{name}", gpx_file),
+    Route("/api/cabins", api_cabins),
+    Route("/api/calendar", api_calendar),
+    Route("/api/baiyue", api_baiyue),
+    Route("/api/progress", api_progress, methods=["GET", "PUT"]),
+    Route("/api/users", api_users, methods=["POST"]),
+]
+if not PUBLIC:
+    _routes += [
+        Route("/api/watches", api_watches, methods=["GET", "POST"]),
+        Route("/api/watches/check", api_watch_check, methods=["POST"]),
+        Route("/api/watches/{watch_id}", api_watch_delete, methods=["DELETE"]),
+    ]
+
+app = Starlette(routes=_routes, lifespan=lifespan, middleware=[Middleware(SecurityHeaders)])
+
+
+def main() -> None:
+    import uvicorn
+
+    ap = argparse.ArgumentParser(description="山屋缺額網頁")
+    # 雲端平台（Render 等）會給 PORT；本機預設 127.0.0.1:8765
+    ap.add_argument("--host", default=os.environ.get("HOST", "0.0.0.0" if os.environ.get("PORT") else "127.0.0.1"))
+    ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8765)))
+    args = ap.parse_args()
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError):
+        pass
+    print(f"山屋缺額網頁：http://{args.host}:{args.port}", flush=True)
+    uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
+
+
+if __name__ == "__main__":
+    main()

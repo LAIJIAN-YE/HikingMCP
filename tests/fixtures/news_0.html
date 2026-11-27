@@ -1,0 +1,768 @@
+
+
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>臺灣登山申請一站式服務網</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="bookmark" href="favicon.ico" />
+
+    <!-- css bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- css Font Awesome -->
+    <link rel="stylesheet" href="css/all.css">
+
+    <!-- css bootstrap datetimepicker -->
+    <link rel="stylesheet" href="css/bootstrap-datetimepicker.min.css">
+
+    <!-- css bootstrap multiselect -->
+    <link rel="stylesheet" href="css/bootstrap-multiselect.css">
+
+    <!-- css system style -->
+    <link rel="stylesheet" href="css/web_style.css">
+    <link href="./css/jquery-ui.css" rel="stylesheet" type="text/css">
+    <!-- js jQuery -->
+    <script src="js/jquery-3.6.0.min.js" type="text/javascript"></script>
+
+    <!-- js Bootstrap JavaScript -->
+    <script src="js/bootstrap.bundle.min.js" type="text/javascript"></script>
+
+    <!-- bootstrap datetimepicker -->
+    <script src="js/bootstrap-datetimepicker.min.js" type="text/javascript"></script>
+    <script src="js/bootstrap-datetimepicker.zh-TW.js" type="text/javascript"></script>
+
+    <!-- bootstrap multiselect -->
+    <script src="js/bootstrap-multiselect.min.js" type="text/javascript"></script>
+
+    <!-- js system js -->
+    <script src="js/system.js" type="text/javascript"></script>
+    <script src="js/HSTS/shares.js" type="text/javascript"></script>
+
+    <!-- js fancybox js -->
+    <script type="text/javascript" src="js/source/jquery.fancybox.js?v=2.1.5"></script>
+    <script type="text/javascript" src="js/lib/jquery.mousewheel-3.0.6.pack.js"></script>
+    <link rel="stylesheet" type="text/css" href="js/source/jquery.fancybox.css?v=2.1.5" media="screen" />
+    <script src="js/jquery.blockUI.js"></script>
+    <link type="text/css" href="js/Plugin/sweetalert.css" rel="stylesheet" />
+    <script type="text/javascript" src="js/Plugin/sweetalert.min.js"></script>
+    <script type="text/javascript" src="js/HSTS/Swal.js"></script>
+    <script type="text/javascript" src='/js/jquery-ui-CETW.js'></script>
+    <script src="js/language.js"></script>
+    <link rel="stylesheet" href="js/Plugin/Chosen/chosen.css" />
+    <script src="js/Plugin/Chosen/chosen.jquery.min.js"></script>
+
+
+    <script src="js/jimmy.js?i=20261127095229"></script>
+    <script>       
+        function NotWorking() {
+            ShowSwal(-1, "", "功能調整中");
+        }
+    </script>
+    
+    <script type="text/javascript">
+        function closep(ok) {
+            if (ok == "1") {
+                $("#con_datecontrol").show();
+                $("#con_datecontrol2").show();
+                $("#con_keycontrol").hide();
+
+            }
+            else {
+                $("#con_datecontrol").hide();
+                $("#con_datecontrol2").hide();
+                $("#con_keycontrol").show();
+            };
+
+        }
+    </script>
+
+    
+</head>
+<body>
+    <form method="post" action="./news_0.aspx" id="form1" autocomplete="off">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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PGZvbnQgY29sb3I9IiNjYzAwMDAiPlvnva7poIJdPC9mb250PmQCBg9kFgJmDxUFGOael+alreWPiuiHqueEtuS/neiCsue9sgoyMDI2LTEwLTEzBDQ4Mzcw44CQ5aSp5rGg5bGx6I6K44CR5aSp5rGg5bGx6I6K6YCa6KiK55Ww5bi45YWs5ZGKJTxmb250IGNvbG9yPSIjY2MwMDAwIj5b572u6aCCXTwvZm9udD5kAgcPZBYCZg8VBQnlpKrnrqHomZUKMjAyNi0wOS0yNAQ0OTgzMTExNeW5tDEx5pyIMjjml6XmiJDlip/kuozomZ/loKHluorkvY3kv53nlZnoqqrmmI4lPGZvbnQgY29sb3I9IiNjYzAwMDAiPlvnva7poIJdPC9mb250PmQCCA9kFgJmDxUFCeeOieeuoeiZlQoyMDI2LTA5LTAzBDQ5Njlp5aSn5rC056qf5bGx5bGL5pa8MTE15bm0MTDmnIgx5pel6IezMTHmnIgzMOaXpemAsuihjOaVtOS/ru+8jOaWveW3peacn+mWk+S9j+Wuv+S6uuaVuOWwh+iqv+aVtOeCujEw5Lq644CCJTxmb250IGNvbG9yPSIjY2MwMDAwIj5b572u6aCCXTwvZm9udD5kAgkPZBYCZg8VBRjmnpfmpa3lj4roh6rnhLbkv53ogrLnvbIKMjAyNi0wOS0wMQQ0NDA3igHjgJDmqpzosLflsbHojorjgJHlpoLlvp7nmbvlsbHkuIDnq5nlvI/ntrLmj5Dlh7rnlLPoq4vvvIzpnIDlnKjnmbvlsbHkuIDnq5nlvI/ntrLnmbvlhaXpgIDosrvvvIznmbvlhaXmmYLoq4vnlKjkuIDnq5nlvI/moYjku7bnt6jomZ/mn6XoqaIlPGZvbnQgY29sb3I9IiNjYzAwMDAiPlvnva7poIJdPC9mb250PmQCCA8PFgIfBGhkZAIJDxYCHgRUZXh0BYoDIDxsaSBjbGFzcz0ncGFnZS1pdGVtIGFjdGl2ZSc+PGEgY2xhc3M9J3BhZ2UtbGluaycgaHJlZj0nIyc+MTwvYT48L2xpPiA8bGkgY2xhc3M9J3BhZ2UtaXRlbSc+PGEgY2xhc3M9J3BhZ2UtbGluaycgaHJlZj0nL25ld3NfMC5hc3B4P1BhZ2U9Mic+MjwvYT48L2xpPiA8bGkgY2xhc3M9J3BhZ2UtaXRlbSc+PGEgY2xhc3M9J3BhZ2UtbGluaycgaHJlZj0nL25ld3NfMC5hc3B4P1BhZ2U9Myc+MzwvYT48L2xpPiA8bGkgY2xhc3M9J3BhZ2UtaXRlbSc+PGEgY2xhc3M9J3BhZ2UtbGluaycgaHJlZj0nL25ld3NfMC5hc3B4P1BhZ2U9NCc+NDwvYT48L2xpPiA8bGkgY2xhc3M9J3BhZ2UtaXRlbSc+PGEgY2xhc3M9J3BhZ2UtbGluaycgaHJlZj0nL25ld3NfMC5hc3B4P1BhZ2U9NSc+NTwvYT48L2xpPmQCCg8PFgIeC05hdmlnYXRlVXJsBRMvbmV3c18wLmFzcHg/UGFnZT0yZGRkhIB4lq1hUGDUyQl9yCq3ajRhIgiHJPFKwspD+owOb6s=" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=T6Nh5aykfJHQx6c4fqve2vpkJu4h6jkHshXTKbP8hQPUpTjmq_IdV7U3U0RytaWrVeFFW8bvbJpPAUTxOrAG2_kj5NBlN6sd-qTGDmFiP6Y1&amp;t=639191132600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=FjV3RZndPgOvujXchshhQGY4GQccXZHsN3RYHkXQ9EbRV1yiTZWEirvrnP8Up4vuap6WOHOVmov78obftAfbdebXYHItb-bOdvydd6w4pS2fvfpoy_O9WVpmnaT3QrRlNHpW3UUjcrJ6aHw8BDgoeQ2&amp;t=7f16157c" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax 用戶端架構無法載入。');
+//]]>
+</script>
+
+<script src="/ScriptResource.axd?d=s5ijSIZEyusJApiAwyAt4HLXaItmz2ss38GCOhsLHuqw_kZSmf6HCgOdH_p8GRJitWr1a8_79jpJHSc2z3HtT6czyl9wF7MleN7Ou3VUUc9fEUNEWqQNw7zFhaT9jesgIiaYnH35deCqTqC4jT9qBg2&amp;t=7f16157c" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="887C4AE7" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdABJXwDzFofZTtXAD1A7xCAK2aNIe6IFDyGVtLa2TpxoLVCtwxMksX6xpbbZAit7aT71vQOA5BdSwdIFW1jwvpGW4BWkWrE5bQg7ERaMOAWqrbOqvLAhlLr+7MCtSL7W5eBHVIl+lxZvA/OBf+BhVGVo7aeHw7ufg9ZZFMN8AiTzNdzlHV+6G3N5z/XvD1cVEQTxgwbucqQXYqKFu/kMuuFj3huHcC25VxU6xCq+g0MZD1oZoiM3G1pNvHhoTzis7S4tLf0C5phqSaF6sMK0rOJnVgmGrLSlVUI55FADbFfF6kN01TRpPm+/T2i9Fro6OfE2y/Dbwin5xqfpxK8UbGNsnGqgNu9KiXxGEw/TNb7Edude9I5/FgyNJF1omSIINVB+M8sWsn5GHWU/SE82+iAnU2nLvgttL+ag+Dv3qP6FGYg==" />
+</div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1', 'form1', ['tctl00$con$UpdatePanel1','con_UpdatePanel1'], ['ctl00$con$ddlCon','con_ddlCon'], ['ctl00$con$btnQry','con_btnQry'], 90, 'ctl00');
+//]]>
+</script>
+
+        <div class="sys_header">
+            <div class="dropdown dropleft pull-right mt-3 mr-1 ml-4">
+                <div class="pull-left mr-2" style="margin-top: -0.2em;">
+                    <div class="input-group input-group-sm" style="z-index: 2;">
+                        <input name="ctl00$googletxt" type="text" id="googletxt" class="form-control" placeholder="全站搜尋" />
+                        <div class="input-group-append">
+                            <a id="btngoogle" class="btn btn-secondary" href="javascript:__doPostBack(&#39;ctl00$btngoogle&#39;,&#39;&#39;)"><i class="fas fa-search"></i>查詢</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="./en/web_index.aspx" class="text-white-50">【EN】</a>
+                <a href="./jp/web_index.aspx" class="text-white-50">【日本語】</a>
+            </div>
+            <div class="main_menu_box  con_web_bg">
+                <a href="#" id="pull" class="btn btn-sm btn-light"><i class="fas fa-bars"></i></a>
+                <div class="main_menu">
+                    <div class="menu_group sys_logo_btn">
+                        <a class="m_menu_btn sys_logo" title="臺灣登山申請一站式服務網" href="web_index.aspx">臺灣登山申請一站式服務網</a>
+                    </div>                    
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink3" tabindex="7" title="公布欄" href="#">公布欄</a>
+                        <span class="menu_list">
+                            <a id="con_HyperLink4" tabindex="8" title="最新消息" href="news_0.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;最新消息</a>
+                            <a id="con_HyperLink5" tabindex="9" title="違規名單" href="news_5.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;違規名單</a>
+                            <a id="con_HyperLink6" tabindex="10" title="檔案下載" href="news_6.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;檔案下載</a>
+                            <a id="con_HyperLink7" tabindex="11" title="常見問答" href="news_7.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;常見問答</a>
+                            <a href="#" class="close_up btn btn-sm btn-block btn-light"><i class="fas fa-chevron-up"></i></a>
+                        </span>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink24" tabindex="28" title="登山申請" href="#"><b>登山申請</b></a>
+                        <span class="menu_list">
+                            <a id="con_HyperLink25" tabindex="29" title="各項線上申請" href="apply_1.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;各項線上申請</a>
+                            <a id="con_HyperLinkSearch" tabindex="200" title="申請進度查詢/繳費/異動/取消" href="applySearch.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;申請進度查詢/繳費/異動/取消</a>
+                            
+                            
+                            <a id="A6" tabindex="30" title="草稿編輯" href="apply_2_1.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;草稿編輯</a>
+                            
+                            
+                            <a id="A8" tabindex="32" title="國家公園出園回報" href="apply_6.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;國家公園出園回報</a>
+                            <a href="#" class="close_up btn btn-sm btn-block btn-light"><i class="fas fa-chevron-up"></i></a>
+                        </span>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink8" tabindex="12" title="登山須知" href="notice.aspx">登山須知</a>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink14" tabindex="18" title="登山路線開放狀態" href="open.aspx">登山路線開放狀態</a>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink15" tabindex="19" title="宿營地與床位查詢" href="#">宿營地與床位查詢</a>
+                        <span class="menu_list">
+                            <a id="con_HyperLink32" tabindex="20" title="林業及自然保育署宿營地查詢" href="bed_0.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;林業及自然保育署宿營地查詢</a>
+                            <a id="con_HyperLink29" tabindex="20" title="太魯閣山屋查詢" href="bed_4.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;太魯閣山屋查詢</a>
+                            <a id="con_HyperLink30" tabindex="20" title="太魯閣路線查詢" href="bed_5.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;太魯閣路線查詢</a>
+                            <a id="con_HyperLink16" tabindex="20" title="雪霸宿營地查詢" href="bed_1.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;雪霸宿營地查詢</a>
+                            <a id="con_HyperLink17" tabindex="20" title="雪霸路線查詢" href="bed_10.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;雪霸路線查詢</a>
+                            <a id="con_hlBed_6" tabindex="20" title="玉山宿營地查詢" href="bed_6.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;玉山宿營地查詢</a>
+                            <a id="A5" tabindex="20" title="玉山單日往返路線查詢" href="bed_7.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;玉山單日往返路線查詢</a>
+                            <a id="con_hlBed_3" tabindex="22" title="玉山抽籤結果查詢" href="bed_3.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;玉山抽籤結果查詢</a>
+                            <a id="A7" tabindex="20" title="玉山抽籤日期" href="bed_8.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;玉山抽籤日期查詢</a>
+                            <a id="con_hlBed_9" tabindex="20" title="玉山可申請退費日期查詢" href="bed_9.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;玉山可申請退費日期查詢</a>
+                            
+                                <a id="con_HyperLink66" tabindex="20" title="林保署自然保護留區行事曆" target="_blank" href="https://pa.forest.gov.tw/#announcement"><i class="fas fa-caret-right fa-xs"></i>&nbsp;林保署自然保護留區行事曆</a>
+                            
+                            <a href="#" class="close_up btn btn-sm btn-block btn-light"><i class="fas fa-chevron-up"></i></a>
+                        </span>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink19" tabindex="23" title="旅遊登山資訊" href="#">旅遊登山資訊</a>
+                        <span class="menu_list">
+                            <a id="con_HyperLink40" tabindex="35" title="登山路線圖資查詢" href="web_map2.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;登山路線圖資查詢</a>
+                            <a id="con_HyperLink22" tabindex="26" title="登山路線介紹" href="information_1.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;登山路線介紹</a>
+                            <a id="A4" tabindex="24" title="景點資訊" href="information_place.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;景點資訊</a>
+                            <a id="con_HyperLink20" tabindex="24" title="各縣市天氣預報" href="information_2.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;各縣市天氣預報</a>
+                            <a id="con_HyperLink21" tabindex="25" title="國家公園天氣資訊" href="information_3.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;國家公園天氣資訊</a>
+                            <a id="con_HyperLink23" tabindex="27" title="即時影像觀看" href="information_4.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;即時影像觀看</a>
+                            <a id="A10" tabindex="27" title="國家公園步道分級" href="information_6.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;國家公園步道分級</a>
+                            
+                            <a id="A12" tabindex="28" title="雙語詞彙" href="information_8.aspx"><i class="fas fa-caret-right fa-xs"></i>&nbsp;雙語詞彙</a>
+                            <a href="#" class="close_up btn btn-sm btn-block btn-light"><i class="fas fa-chevron-up"></i></a>
+                        </span>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink399" tabindex="34" title="本站使用說明" href="web_illustrate.aspx">本站使用說明</a>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink499" tabindex="35" title="警特報" target="_blank" rel='noopener noreferrer' href="https://www.cwa.gov.tw/V8/C/P/Warning/FIFOWS.html">警特報</a>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink501" tabindex="37" title="網站導覽" href="site_map.aspx">網站導覽</a>
+                    </div>
+                    <div class="menu_group">
+                        <a class="m_menu_btn" id="con_HyperLink500" tabindex="36" title="RSS" target="_blank" rel='noopener noreferrer' href="RssWeb.aspx">RSS</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    <div id="con_UpdatePanel1">
+	
+            <div class="index_con_box">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb bg-light">
+                        <li class="breadcrumb-item"><a href="web_index.aspx" rel="noopener noreferrer"><i class="fas fa-home"></i></a></li>
+                        <sli class="breadcrumb-item"><a href="news_0.aspx">公布欄</a></sli>                        
+                        <li class="breadcrumb-item active" aria-current="page"><a href="news_0.aspx">最新消息</a></li>
+                    </ol>
+                </nav>
+                <h2 class="con_title">最新消息
+                   <a id="con_hlRss" rel="noopener noreferrer" href="rss.aspx" target="_blank"><img id="con_Img4" src="images/icon_rss.png" alt="Rss訂閱" /></a>
+                </h2>
+                <div class="container-fluid">
+                    <div class="card card_main">
+                        <div class="card-body">
+                            <div class="row mb-2">
+                                <div class="col-md-6 col-xl-3 mb-1">
+                                    <div class="input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text">發布單位</span>
+                                        </div>
+                                        <select name="ctl00$con$ddlOrg" id="con_ddlOrg" tabindex="1" class="form-control">
+		<option value="">全部單位</option>
+		<option value="7d0ed03d-e3ff-4482-8254-96f6434f5a88">林業及自然保育署</option>
+		<option value="6b2c354c-98e1-4fe6-a065-cbb039e588c4">內政部國家公園署</option>
+		<option value="105e956f-d8da-49f7-a9b7-3aefdda88a12">太魯閣國家公園管理處</option>
+		<option value="c951cdcd-b75a-46b9-8002-8ef952ec95fd">玉山國家公園管理處</option>
+		<option value="e6dd4652-2d37-4346-8f5d-6e538353e0c2">雪霸國家公園管理處</option>
+		<option value="8f7c09dc-afeb-4708-a7bb-b20da2a24648">警政署入山</option>
+
+	</select>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-xl-3 mb-1">
+                                    <div class="input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text">查詢條件</span>
+                                        </div>
+                                        <select name="ctl00$con$ddlCon" onchange="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$con$ddlCon\&#39;,\&#39;\&#39;)&#39;, 0)" id="con_ddlCon" tabindex="2" class="form-control">
+		<option selected="selected" value="A">標題</option>
+		<option value="B">內容關鍵字</option>
+		<option value="C">發布日期</option>
+
+	</select>
+                                    </div>
+                                </div>
+                                <div id="con_keycontrol" class="col-md-6 col-xl-3 mb-1">
+                                    <input name="ctl00$con$keyword" type="text" id="con_keyword" class="form-control" />
+                                </div>
+                                <div id="con_datecontrol" cssclass="col-md-6 col-xl-3 mb-1">
+                                    <div class="input-group">
+                                        
+<script type="text/javascript" src='/js/jquery-ui-CETW.js'></script>
+
+<input name="ctl00$con$sdate$txtDate" type="text" id="con_sdate_txtDate" class="form-control" size="10" />
+
+
+
+
+
+                                        <div class="input-group-append">
+                                            <span class="input-group-text"><i class="far fa-calendar-alt"></i></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                &nbsp;&nbsp;&nbsp;
+                                <div id="con_datecontrol2" cssclass="col-md-6 col-xl-3 mb-1">
+                                    <div class="input-group">
+                                        
+<script type="text/javascript" src='/js/jquery-ui-CETW.js'></script>
+
+<input name="ctl00$con$edate$txtDate" type="text" id="con_edate_txtDate" class="form-control" size="10" />
+
+
+
+
+
+                                        <div class="input-group-append">
+                                            <span class="input-group-text"><i class="far fa-calendar-alt"></i></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-xl-2 mb-1">
+                                    <a id="con_btnQry" class="btn btn-main btn-block" href="javascript:__doPostBack(&#39;ctl00$con$btnQry&#39;,&#39;&#39;)"><i class="fas fa-search"></i>&nbsp;查詢</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="block_title"><span class="pull-right"><a href="news_0_HIS.aspx" class="btn btn-sm btn-primary">歷史消息</a></span>消息清單</div>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped rwd-table text-center">
+                            <thead class="thead-dark">
+                                <tr>
+                                    <th style="width: 15%">發布單位
+                                    </th>
+                                    <th style="width: 15%">發布日期
+                                    </th>
+                                    <th>標題
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                
+                                        <tr>
+                                            <td>
+                                                太管處
+                                            </td>
+                                            <td>
+                                                2026-11-24
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=5032">
+                                                    自116年2月1日起，人員(含高山協作員)進入本處生態保護區均應取得本處許可，敬請配合。
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                玉管處
+                                            </td>
+                                            <td>
+                                                2026-11-17
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=5031">
+                                                    玉山國家公園瓦拉米步道山風2號吊橋自116年1月5日起至1月29日止封閉施工，期間禁止雙向通行。
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                林業及自然保育署
+                                            </td>
+                                            <td>
+                                                2026-11-11
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=4980">
+                                                    【天池山莊】為配合相關活動計畫，將減少開放115年11月份部分床位/營地
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                雪管處
+                                            </td>
+                                            <td>
+                                                2026-10-30
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=5021">
+                                                    公告雪霸國家公園116年雪季期間生態保護區入園申請說明
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                雪管處
+                                            </td>
+                                            <td>
+                                                2026-10-30
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=5022">
+                                                    【雪山登山口入園報到新措施｜11月1日起試辦2個月】
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                林業及自然保育署
+                                            </td>
+                                            <td>
+                                                2026-10-21
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=4998">
+                                                    【天池山莊】為配合相關活動計畫，將減少開放115年12月份部分床位/營地
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                林業及自然保育署
+                                            </td>
+                                            <td>
+                                                2026-10-13
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=4837">
+                                                    【天池山莊】天池山莊通訊異常公告
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                太管處
+                                            </td>
+                                            <td>
+                                                2026-09-24
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=4983">
+                                                    115年11月28日成功二號堡床位保留說明
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                玉管處
+                                            </td>
+                                            <td>
+                                                2026-09-03
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=4969">
+                                                    大水窟山屋於115年10月1日至11月30日進行整修，施工期間住宿人數將調整為10人。
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>
+                                                林業及自然保育署
+                                            </td>
+                                            <td>
+                                                2026-09-01
+                                            </td>
+                                            <td style="text-align: left;">
+                                                <a href="news_0_1.aspx?id=4407">
+                                                    【檜谷山莊】如從登山一站式網提出申請，需在登山一站式網登入退費，登入時請用一站式案件編號查詢
+                                                    <font color="#cc0000">[置頂]</font>
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                        <nav aria-label="Page navigation example">
+                            <ul class="pagination justify-content-end">
+                                <li class="page-item">
+                                    
+                                </li>
+                                 <li class='page-item active'><a class='page-link' href='#'>1</a></li> <li class='page-item'><a class='page-link' href='/news_0.aspx?Page=2'>2</a></li> <li class='page-item'><a class='page-link' href='/news_0.aspx?Page=3'>3</a></li> <li class='page-item'><a class='page-link' href='/news_0.aspx?Page=4'>4</a></li> <li class='page-item'><a class='page-link' href='/news_0.aspx?Page=5'>5</a></li>
+                                <li class="page-item">
+                                    <a id="con_lnkNext" class="page-link" href="/news_0.aspx?Page=2">下一頁</a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        
+</div>
+
+        <div class="web_footer  con_web_bg p-3">
+            <div class="container-fluid">
+               <div class="row gutters_s">
+                    <div class="col-md-12 col-xl-2 mb-1">
+                        <span>Copyright © 內政部國家公園署 著作權所有</span>
+                        <span>建議瀏覽解析度：1440 x 960 以上</span>
+                        <span>並符合【Safari 、Edge、Chrome】</span>
+                    </div>
+                    <div class="col-md-2 col-xl-1 mb-1">
+                        <a id="hlNews7" class="btn btn-info btn-block" href="news_7.aspx"><i class="far fa-comments fa-2x w-100"></i>常見問答</a>&nbsp;
+                    </div>
+                   <div class="col-md-2 col-xl-1 mb-1">
+                        <a id="hlMail" class="btn btn-info btn-block" href="mail.aspx"><i class="far fa-envelope fa-2x w-100"></i>聯絡我們</a>&nbsp;
+                    </div>
+                   <div class="col-md-2 col-xl-1 mb-1">
+                        <a id="HyperLink1" class="btn btn-info btn-block" href="privacy.aspx"><i class="fa fa-user-secret fa-2x w-100"></i>隱私權宣告</a>&nbsp;
+                    </div>
+                  <div class="col-md-3 col-xl-1 mb-1">
+                        <a id="HyperLink2" class="btn btn-info btn-block" href="security.aspx"><i class="fas fa-shield-alt fa-2x w-100"></i>資訊安全政策</a>
+                    </div>
+                    <div class="col-md-3 col-xl-1 mb-1">
+                        <a id="HyperLink3" class="btn btn-info btn-block" href="OpenData.aspx"><i class="fas fa-landmark fa-2x w-100"></i>資料開放宣告</a>
+                    </div>
+                   	<div class="col-md-12 col-xl-5 mb-1">
+                        <span>更新日期：2026/11/27</span>
+                        <span>「臺灣登山申請一站式服務網」乃整合國家公園署之玉山、雪霸、太魯閣國家公園登山申請、林業及自然保育署之天池、嘉明湖、向陽、檜谷山屋營地及自然保護(留)區、野生動物保護區、警政署入山申請等服務，本站提供統一申請入口，再由各機關個別審核，如有申請相關問題，歡迎透過<a href="mail.aspx">聯絡我們</a>向指定機關連繫，謝謝。</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#" id="f_search" data-toggle="modal" data-target="#search_modal"><i class="fas fa-search"></i><br />快捷選單</a>
+        <a href="#" id="gotop">
+            <i class="fas fa-angle-up text-white"></i><br>Top
+        </a>
+          <div class="modal" id="search_modal" role="dialog" aria-labelledby="search_modal" aria-modal="true">
+  <div class="modal-dialog modal-xxl" role="document">
+	<div class="modal-content">
+		<div class="modal-header">
+			<h4>依據登山經驗建議參考資料</h4>
+			<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+			  <span aria-hidden="true">×</span>
+			</button>
+		</div>
+		<div class="modal-body">
+			<div class="info_list_box">
+				<div class="info_list_block">
+					<div class="info_list_t info_list_t1">學習登山者<br /><small>獲取登山知識</small></div>
+					<div class="info_list_c">
+						<ul>
+							<li>登山安全影片
+								<ul>
+									<li><a  href="https://www.youtube.com/watch?v=HgnaQaKFjNo" target="_blank" rel='noopener noreferrer'>登山安全防護原則</a></li>
+									<li><a href="https://www.youtube.com/watch?v=OrVgsQFbuOs" target="_blank" rel='noopener noreferrer'>國家公園步道分級</a></li>
+									<li><a href="https://www.youtube.com/watch?v=syBRav_eZAA" target="_blank" rel='noopener noreferrer'>登山必要裝備</a></li>
+									<li><a href="https://www.youtube.com/watch?v=vvkmAks0fD8" target="_blank" rel='noopener noreferrer'>登山留守制度</a></li>
+									<li><a href="https://www.youtube.com/watch?v=e4_GSy6vdYI" target="_blank" rel='noopener noreferrer'>高山症處理與預防</a></li>
+								</ul>
+							</li>
+							<li><a href="information_place.aspx" target="_blank" rel='noopener noreferrer'>路線及景點介紹</a></li>
+							<li><a href="web_illustrate.aspx" target="_blank" rel='noopener noreferrer'>如何申請入山/入園許可證</a></li>
+                            <li><a href="MountainDashboard.aspx"  rel='noopener noreferrer'>山域事故儀表板</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="info_list_block">
+					<div class="info_list_t info_list_t2">規劃登山者<br /><small>查詢登山資料</small></div>
+					<div class="info_list_c">
+						<ul>
+							<li><a href="web_map2.aspx" target="_blank" rel='noopener noreferrer'>登山路線圖資查詢</a></li>
+							<li><a href="notice.aspx" target="_blank" rel='noopener noreferrer'>各機關登山申辦須知</a></li>
+							<li><a href="open.aspx" target="_blank" rel='noopener noreferrer'>可申請路線查詢</a></li>
+							<li><a href="bed_7.aspx" target="_blank" rel='noopener noreferrer'>單日往返可申請數量</a></li>
+							<li><a href="bed_0.aspx" target="_blank" rel='noopener noreferrer'>宿營地及山屋可申請數量</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="info_list_block">
+					<div class="info_list_t info_list_t3">申請登山者<br /><small>申請/修改資料</small></div>
+					<div class="info_list_c">
+						<ul>
+							<li><a href="apply_1.aspx" target="_blank" rel='noopener noreferrer'>線上申請</a></li>
+							<li><a href="apply_2_1.aspx" target="_blank" rel='noopener noreferrer'>草稿編輯</a></li>
+							<li><a href="apply_3.aspx" target="_blank" rel='noopener noreferrer'>申請進度查詢</a></li>
+							<li><a href="apply_2.aspx" target="_blank" rel='noopener noreferrer'>申請資料異動</a></li>
+							<li><a href="apply_4.aspx" target="_blank" rel='noopener noreferrer'>繳費/退費(含退費日期)查詢</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="info_list_block">
+					<div class="info_list_t info_list_t4">前往學習者<br /><small>必要整備</small></div>
+					<div class="info_list_c">
+						<ul>
+							<li><a href="open.aspx" target="_blank" rel='noopener noreferrer'>路線開放狀態查詢</a></li>
+							<li><a href="information_3.aspx" target="_blank" rel='noopener noreferrer'>天候狀況查詢</a></li>
+							<li><a href="https://www.youtube.com/playlist?list=PL8CdSPNjegIZKIN75OXLB9uk_4eQmgsAm" target="_blank" rel='noopener noreferrer'>登山教育影片</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="info_list_block">
+					<div class="info_list_t info_list_t5">完成登山者<br /><small>下山回報</small></div>
+					<div class="info_list_c">
+						<ul>
+							<li><a href="apply_6.aspx" target="_blank" rel='noopener noreferrer'>出園回報</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+  </div>
+</div>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+closep('0');$('#con_HyperLink3,#con_HyperLink4').addClass('active');
+        //日期選擇
+        $(function () {
+            $('#con_sdate_txtDate').attr('ReadOnly', 'ReadOnly');
+        });
+            $('#con_sdate_txtDate').datepicker({
+		        monthNames: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		        monthNamesShort: ['一','二','三','四','五','六','七','八','九','十','十一','十二'],
+		        dayNames: ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'],
+		        dayNamesShort: ['周日','周一','周二','周三','周四','周五','周六'],
+		        dayNamesMin: ['日','一','二','三','四','五','六'],
+		        weekHeader: '周',
+                dateFormat: 'yymmdd',
+                changeMonth: true,
+                changeYear: true,
+                closeText: '關閉',
+		        firstDay: 1,
+		        isRTL: false,
+		        showMonthAfterYear: true,
+				beforeShow: function(input) {
+					$(input).css({'position': 'relative', 'z-index': 9999});		//顯示往上提升
+				},
+                onSelect: function (dateText, inst) {
+                    
+                }
+            });
+
+            $.extend($.datepicker, {
+                formatDate: function (format, date, settings) {
+                    var d = date.getDate();
+                    var m = date.getMonth() + 1;
+                    var y = date.getFullYear();
+                    var fm = function (v, l) {
+                        if((v+'').length < l) v = '0' + v;
+                        return v;
+                    };
+                    return fm(y  , 3) + '-' + fm(m, 2) + '-' + fm(d, 2);
+                },
+
+                parseDate: function (format, value, settings) {
+                    var v = new String(value);
+                    var Y, M, D;
+                    if (v.length == 7) {   /*1001215*/
+                        Y = v.substring(0, 3) - 0 ;
+                        M = v.substring(3, 5) - 0 - 1;
+                        D = v.substring(5, 7) - 0;
+                        return (new Date(Y, M, D));
+                    } else if (v.length == 6) {   /*981215*/
+                        Y = v.substring(0, 2) - 0 ;
+                        M = v.substring(2, 4) - 0 - 1;
+                        D = v.substring(4, 6) - 0;
+                        return (new Date(Y, M, D));
+                    }
+                    return (new Date());
+                }
+            });
+            //點擊時，自動清除資料
+            $(function () {                
+                $('#con_sdate_txtDate').bind('click', function () {
+                    $(this).val('');
+                });
+            });
+        //日期選擇
+        $(function () {
+            $('#con_edate_txtDate').attr('ReadOnly', 'ReadOnly');
+        });
+            $('#con_edate_txtDate').datepicker({
+		        monthNames: ['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'],
+		        monthNamesShort: ['一','二','三','四','五','六','七','八','九','十','十一','十二'],
+		        dayNames: ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'],
+		        dayNamesShort: ['周日','周一','周二','周三','周四','周五','周六'],
+		        dayNamesMin: ['日','一','二','三','四','五','六'],
+		        weekHeader: '周',
+                dateFormat: 'yymmdd',
+                changeMonth: true,
+                changeYear: true,
+                closeText: '關閉',
+		        firstDay: 1,
+		        isRTL: false,
+		        showMonthAfterYear: true,
+				beforeShow: function(input) {
+					$(input).css({'position': 'relative', 'z-index': 9999});		//顯示往上提升
+				},
+                onSelect: function (dateText, inst) {
+                    
+                }
+            });
+
+            $.extend($.datepicker, {
+                formatDate: function (format, date, settings) {
+                    var d = date.getDate();
+                    var m = date.getMonth() + 1;
+                    var y = date.getFullYear();
+                    var fm = function (v, l) {
+                        if((v+'').length < l) v = '0' + v;
+                        return v;
+                    };
+                    return fm(y  , 3) + '-' + fm(m, 2) + '-' + fm(d, 2);
+                },
+
+                parseDate: function (format, value, settings) {
+                    var v = new String(value);
+                    var Y, M, D;
+                    if (v.length == 7) {   /*1001215*/
+                        Y = v.substring(0, 3) - 0 ;
+                        M = v.substring(3, 5) - 0 - 1;
+                        D = v.substring(5, 7) - 0;
+                        return (new Date(Y, M, D));
+                    } else if (v.length == 6) {   /*981215*/
+                        Y = v.substring(0, 2) - 0 ;
+                        M = v.substring(2, 4) - 0 - 1;
+                        D = v.substring(4, 6) - 0;
+                        return (new Date(Y, M, D));
+                    }
+                    return (new Date());
+                }
+            });
+            //點擊時，自動清除資料
+            $(function () {                
+                $('#con_edate_txtDate').bind('click', function () {
+                    $(this).val('');
+                });
+            });//]]>
+</script>
+</form>
+    <form id="CardForm" hidden></form>
+    <style>
+        /*--語言切換區塊--*/
+        .goog-te-gadget-simple {
+            padding: 0.3em;
+            border: 1px solid #814794;
+            border-radius: 0.2rem;
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script src="js/google-googletagmanager.js?id=G-WX36SLM6TL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-WX36SLM6TL');
+    </script>
+
+</body>
+</html>

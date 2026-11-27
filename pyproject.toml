@@ -1,0 +1,35 @@
+[project]
+name = "hiking-mcp"
+version = "0.1.0"
+description = "MCP server：查詢「臺灣登山申請一站式服務網」的路線開放狀態、所需許可證、山屋床位與最新公告"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=2.3,<3",
+    "httpx>=0.28",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "starlette>=0.40",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hiking-mcp = "hiking_mcp.server:main"
+hiking-web = "hiking_mcp.web:main"
+hiking-watch = "hiking_mcp.watch_cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hiking_mcp = ["static/*.html", "data/*.json", "data/tracks/*.gpx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

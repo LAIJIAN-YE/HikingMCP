@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+build/
+dist/
+
+# 測試
+.pytest_cache/
+test-results/
+
+# 本機設定與資料（不要上傳）
+.claude/
+.spec-workflow/
+.env
+.env.*
+*.log
+*.tmp
+calendar-cache.json
+baiyue-progress.json
+watches.json
+users/

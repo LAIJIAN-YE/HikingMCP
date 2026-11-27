@@ -1,0 +1,1440 @@
+<!doctype html>
+<html lang="zh-Hant-TW" data-public="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山屋缺額</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #EDF0EA;
+    --paper-2: #E2E7E0;
+    --ink: #1C2A28;
+    --muted: #5B6A64;
+    --line: #C3CCC4;
+    --lake: #22608F;
+    --plenty: #2E7A55;
+    --some: #8DB05A;
+    --few: #D9A43A;
+    --full: #B5493B;
+    --na: transparent;
+    --on-plenty: #FFFFFF;
+    --on-some: #1C2A28;
+    --on-few: #1C2A28;
+    --on-full: #FFFFFF;
+    --weekend: rgba(34, 96, 143, 0.07);
+    --focus: #22608F;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #141C1B; --paper-2: #1C2624; --ink: #E3EAE5; --muted: #9AA9A2; --line: #34423F;
+      --lake: #7DB4DE; --plenty: #3F9A6E; --some: #7E9F4C; --few: #C9962F; --full: #C25A4C;
+      --on-some: #10201A; --on-few: #1A1408; --weekend: rgba(125, 180, 222, 0.08); --focus: #7DB4DE;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #141C1B; --paper-2: #1C2624; --ink: #E3EAE5; --muted: #9AA9A2; --line: #34423F;
+    --lake: #7DB4DE; --plenty: #3F9A6E; --some: #7E9F4C; --few: #C9962F; --full: #C25A4C;
+    --on-some: #10201A; --on-few: #1A1408; --weekend: rgba(125, 180, 222, 0.08); --focus: #7DB4DE;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 400 15px/1.6 "Noto Sans TC", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  a { color: var(--lake); }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+
+  /* 頁首：等高線是整頁唯一的裝飾 */
+  header { position: relative; overflow: hidden; padding: 20px 24px 8px; border-bottom: 1px solid var(--line); }
+  header svg.contours { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  header svg.contours path { fill: none; stroke: var(--line); stroke-width: 1.2; }
+  .head-row { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; max-width: 1400px; margin: 0 auto; }
+  .views { display: inline-flex; gap: 2px; border: 1px solid var(--line); border-radius: 18px; padding: 2px; background: var(--paper); }
+  .views button { border: 0; background: none; border-radius: 16px; padding: 5px 14px; cursor: pointer; font-weight: 500; color: var(--muted); }
+  .views button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+  .head-end { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .source { font-size: 13px; color: var(--muted); }
+  .lang { border: 1px solid var(--line); background: var(--paper); border-radius: 16px; padding: 4px 12px; cursor: pointer; font-size: 13px; }
+
+  .parks { position: relative; display: flex; flex-wrap: wrap; gap: 4px 36px; max-width: 1400px; margin: 10px auto 0; }
+  .park {
+    background: none; border: 0; padding: 4px 0 10px; cursor: pointer;
+    font: 900 clamp(34px, 6vw, 64px)/1.05 "Noto Serif TC", serif; letter-spacing: .06em;
+    color: var(--ink); opacity: .32; border-bottom: 3px solid transparent;
+  }
+  .park:hover { opacity: .6; }
+  .park[aria-pressed="true"] { opacity: 1; border-bottom-color: var(--ink); }
+  .park small { display: block; font: 500 13px/1.4 "Noto Sans TC", sans-serif; letter-spacing: 0; color: var(--muted); margin-top: 2px; }
+  html[lang="en"] .park { letter-spacing: 0; font-size: clamp(26px, 3.8vw, 46px); }
+  html[lang="en"] .parks { gap: 4px 28px; }
+
+  .bigtitle { position: relative; max-width: 1400px; margin: 10px auto 0; padding-bottom: 10px; font: 900 clamp(34px, 6vw, 64px)/1.05 "Noto Serif TC", serif; letter-spacing: .06em; }
+  html[lang="en"] .bigtitle { letter-spacing: 0; }
+  .bigtitle small { display: block; font: 500 13px/1.4 "Noto Sans TC", sans-serif; letter-spacing: 0; color: var(--muted); margin-top: 6px; }
+
+  main { max-width: 1400px; margin: 0 auto; padding: 16px 24px 120px; }
+
+  .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 14px; }
+  .month { display: flex; align-items: center; gap: 4px; }
+  .month output { min-width: 7.5em; text-align: center; font-weight: 700; font-size: 18px; }
+  .icon-btn { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); cursor: pointer; }
+  .icon-btn:hover { background: var(--paper-2); }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .seg button { border: 0; background: none; padding: 6px 14px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  label.check { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .status { margin-left: auto; font-size: 13px; color: var(--muted); }
+  .text-btn { border: 1px solid var(--lake); color: var(--lake); background: none; border-radius: 18px; padding: 6px 14px; cursor: pointer; }
+  .text-btn[aria-expanded="true"] { background: var(--lake); color: var(--paper); }
+  .search { border: 1px solid var(--line); background: var(--paper); border-radius: 18px; padding: 6px 14px; min-width: 12em; }
+  select.area { border: 1px solid var(--line); background: var(--paper); border-radius: 18px; padding: 6px 12px; }
+
+  .info { border-left: 3px solid var(--lake); padding: 4px 0 4px 16px; margin: 0 0 18px; max-width: 72ch; }
+  .info h2 { margin: 0 0 4px; font: 600 20px/1.4 "Noto Serif TC", serif; }
+  .info .fee { margin: 0 0 10px; }
+  .info .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .info .links a { display: inline-block; padding: 7px 14px; border-radius: 6px; background: var(--paper-2); color: var(--ink); text-decoration: none; border: 1px solid var(--line); }
+  .info .links a:hover { border-color: var(--lake); color: var(--lake); }
+  .info .fine { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+
+  /* 月曆熱圖 */
+  .grid-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); }
+  table.grid { border-collapse: separate; border-spacing: 0; width: 100%; }
+  .grid th, .grid td { padding: 0; text-align: center; }
+  .grid thead th { position: sticky; top: 0; background: var(--paper); z-index: 2; font-weight: 500; font-size: 12px; color: var(--muted); padding: 6px 0 4px; border-bottom: 1px solid var(--line); min-width: 34px; }
+  .grid thead th b { display: block; font-size: 14px; color: var(--ink); }
+  .grid thead th.we, .grid td.we { background-color: var(--weekend); }
+  th.cabin { position: sticky; left: 0; z-index: 3; text-align: left; padding: 6px 12px; min-width: 9.5em; background: var(--paper); border-right: 1px solid var(--line); }
+  tbody th.cabin { z-index: 1; font-weight: 500; font-size: 14px; color: var(--ink); white-space: nowrap; border-bottom: 1px solid var(--line); }
+  tbody th.cabin span { display: block; font-size: 11px; color: var(--muted); font-weight: 400; white-space: normal; max-width: 11em; }
+  tr.error th.cabin span { cursor: help; text-decoration: underline dotted; }
+  tr.focus th.cabin { box-shadow: inset 4px 0 0 var(--lake); background: var(--paper-2); }
+  .grid tbody td { border-bottom: 1px solid var(--line); padding: 3px 2px; }
+  .cell {
+    width: 100%; min-width: 30px; height: 30px; border: 0; border-radius: 4px; cursor: pointer;
+    font-size: 12.5px; font-weight: 700; background: var(--na); color: var(--muted);
+  }
+  .cell.plenty { background: var(--plenty); color: var(--on-plenty); }
+  .cell.some   { background: var(--some);   color: var(--on-some); }
+  .cell.few    { background: var(--few);    color: var(--on-few); }
+  .cell.full   { background: var(--full);   color: var(--on-full); font-weight: 500; }
+  .cell.na     { cursor: default; font-weight: 400; }
+  .cell[aria-current="true"] { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .cell.loading { background: var(--paper-2); cursor: default; display: inline-block; }
+  @media (prefers-reduced-motion: no-preference) {
+    .cell.loading { animation: breathe 1.4s ease-in-out infinite; }
+    @keyframes breathe { 50% { opacity: .45; } }
+  }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 13px; color: var(--muted); align-items: center; }
+  .legend i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+  .empty { padding: 32px 16px; text-align: center; color: var(--muted); }
+  .note { margin-top: 18px; font-size: 13px; color: var(--muted); max-width: 72ch; }
+
+  /* 百岳 */
+  .summary { font-size: 13px; color: var(--muted); }
+  .area-block { margin: 22px 0 0; }
+  .area-block h2 { margin: 0 0 6px; font: 600 20px/1.4 "Noto Serif TC", serif; display: flex; align-items: baseline; gap: 10px; }
+  .area-block h2 small { font: 400 13px/1 "Noto Sans TC", sans-serif; color: var(--muted); }
+  .peak { display: grid; grid-template-columns: 3.2em minmax(8em, 11em) 1fr; gap: 4px 14px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .peak .rank { color: var(--muted); font-size: 13px; padding-top: 3px; }
+  .peak .pname { font-weight: 700; font-size: 16px; }
+  .peak .pname span { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+  .peak .body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper-2); }
+  .badge.np { border-color: var(--plenty); color: var(--plenty); background: none; }
+  .badge.miss { border-color: var(--full); color: var(--full); background: none; }
+  .routes { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; }
+  .routes a { text-decoration: none; }
+  .routes a:hover { text-decoration: underline; }
+  .routes .off { color: var(--full); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-size: 12.5px; border: 1px solid var(--lake); color: var(--lake); background: none; border-radius: 14px; padding: 3px 10px; cursor: pointer; }
+  .chip:hover { background: var(--lake); color: var(--paper); }
+  .pnote { font-size: 12.5px; color: var(--muted); margin: 0; }
+  .more { background: none; border: 0; color: var(--lake); cursor: pointer; padding: 0; font-size: 13px; }
+
+  /* 我的百岳 */
+  .mine-head { position: relative; max-width: 1400px; margin: 10px auto 0; padding-bottom: 12px; display: flex; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+  .mine-head .count { font: 900 clamp(48px, 8vw, 88px)/0.95 "Noto Serif TC", serif; display: flex; align-items: baseline; gap: 8px; }
+  .mine-head .count span { font-size: .32em; color: var(--muted); font-weight: 600; }
+  .mine-meta { flex: 1; min-width: 240px; }
+  .ticks { display: grid; grid-template-columns: repeat(50, 1fr); gap: 2px; max-width: 640px; }
+  .ticks i { height: 14px; border-radius: 2px; background: var(--paper-2); border: 1px solid var(--line); }
+  .ticks i.on { background: var(--plenty); border-color: var(--plenty); }
+  .mine-meta p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+  h2.sec { font: 600 20px/1.4 "Noto Serif TC", serif; margin: 18px 0 10px; }
+  .mine-tools h2.sec { margin: 0; }
+  .suggest { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .sg { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; background: var(--paper); display: flex; flex-direction: column; gap: 6px; }
+  .sg:first-child { border-color: var(--plenty); box-shadow: inset 3px 0 0 var(--plenty); }
+  .sg h3 { margin: 0; font: 700 18px/1.3 "Noto Sans TC", sans-serif; }
+  .sg h3 span { font-weight: 400; font-size: 13px; color: var(--muted); margin-left: 6px; }
+  .sg ul { margin: 0; padding-left: 1.1em; font-size: 13.5px; }
+  .sg .routes { font-size: 12.5px; }
+  .areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px 18px; }
+  .ar { font-size: 13.5px; }
+  .ar div { display: flex; justify-content: space-between; }
+  .ar meter { width: 100%; height: 8px; }
+  .mine-area { margin: 16px 0 0; }
+  .mine-area h3 { margin: 0 0 4px; font: 600 16px/1.4 "Noto Serif TC", serif; }
+  .mrow { display: grid; grid-template-columns: 1.6em 3em 1fr auto; align-items: center; gap: 4px 10px; padding: 6px 0; border-top: 1px solid var(--line); }
+  .mrow input[type=checkbox] { width: 18px; height: 18px; }
+  .mrow .rank { color: var(--muted); font-size: 13px; }
+  .mrow label { cursor: pointer; }
+  .mrow label span { color: var(--muted); font-size: 12px; margin-left: 6px; }
+  .mrow.done label { color: var(--plenty); font-weight: 700; }
+  .mrow input[type=date] { border: 1px solid var(--line); background: var(--paper); border-radius: 6px; padding: 2px 6px; font-size: 13px; }
+
+  .abc { display: inline-block; min-width: 2em; text-align: center; font: 700 12px/1.6 "Noto Sans TC", sans-serif; border-radius: 4px; padding: 0 5px; margin-left: 6px; vertical-align: 2px; border: 1px solid currentColor; }
+  .abc.A { color: var(--plenty); }
+  .abc.B { color: var(--lake); }
+  .abc.C { color: #A46A12; }
+  .abc.Cp { color: var(--full); }
+  :root[data-theme="dark"] .abc.C { color: var(--few); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .abc.C { color: var(--few); } }
+  .abc-legend b { margin-right: 4px; }
+  .track { margin: 0; font-size: 13px; }
+  .track a { margin-left: 6px; }
+  .track.none { color: var(--muted); }
+  .more-tracks { display: block; color: var(--muted); font-size: 12.5px; }
+  .rulebar { margin: 0 0 10px; padding: 8px 12px; border-radius: 6px; background: var(--paper-2); font-size: 13.5px; max-width: 100ch; }
+  .rulebar b { margin-right: 6px; }
+  .rulebar small { display: block; color: var(--muted); margin-top: 2px; }
+  #detail .dates { margin: 0 0 10px; font-size: 13px; opacity: .9; }
+  #detail .dates b { font-weight: 700; }
+  .codebox { border: 1px dashed var(--line); border-radius: 8px; padding: 10px 14px; margin-bottom: 6px; }
+  .codebox > div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+  .codebox code { font: 700 20px/1.2 ui-monospace, "Cascadia Mono", Consolas, monospace; letter-spacing: .08em; }
+  .codebox .fine { margin: 6px 0; font-size: 13px; color: var(--muted); max-width: 72ch; }
+  .codeform { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+  .codeform input { min-width: 11em; text-transform: uppercase; }
+
+  /* 缺額通知 */
+  .pill { display: inline-block; min-width: 1.5em; margin-left: 6px; padding: 0 6px; border-radius: 10px; background: var(--lake); color: var(--paper); font-size: 11px; line-height: 1.6; }
+  .wcard { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
+  .wcard header { all: unset; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; }
+  .wcard h3 { margin: 0; font: 700 17px/1.3 "Noto Sans TC", sans-serif; }
+  .wcard .meta { color: var(--muted); font-size: 13px; }
+  .wcard .del { margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 14px; padding: 2px 10px; cursor: pointer; color: var(--muted); }
+  .wcard .del:hover { border-color: var(--full); color: var(--full); }
+  .wdays { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .wday { font-size: 12.5px; padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--paper-2); }
+  .wday.ok { background: var(--plenty); border-color: var(--plenty); color: var(--on-plenty); }
+  .wday.wait { color: var(--muted); }
+  .wcard .err { color: var(--full); font-size: 13px; margin: 6px 0 0; }
+  .log { list-style: none; padding: 0; margin: 0; font-size: 13.5px; }
+  .log li { padding: 6px 0; border-top: 1px solid var(--line); }
+  .log time { color: var(--muted); margin-right: 8px; }
+  .dwatch { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.2); }
+  .dwatch input { width: 4.5em; border-radius: 6px; border: 0; padding: 4px 6px; color: #1C2A28; }
+  .dwatch button { border: 0; border-radius: 16px; padding: 5px 14px; background: var(--paper); color: var(--ink); cursor: pointer; font-weight: 700; }
+  .dwatch span { font-size: 13px; }
+  .toast { position: fixed; right: 16px; top: 16px; z-index: 20; max-width: min(360px, calc(100% - 32px)); background: var(--plenty); color: var(--on-plenty); padding: 12px 16px; border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+
+  /* 點格子後的明細 */
+  #detail {
+    position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%);
+    width: min(560px, calc(100% - 32px)); background: var(--ink); color: var(--paper);
+    border-radius: 10px; padding: 14px 18px 16px; box-shadow: 0 10px 30px rgba(0,0,0,.25); z-index: 10;
+  }
+  #detail h2 { margin: 0 0 6px; font: 700 16px/1.4 "Noto Sans TC", sans-serif; }
+  #detail dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 6px 12px; margin: 0 0 10px; }
+  #detail dt { font-size: 12px; opacity: .7; }
+  #detail dd { margin: 0; font-size: 20px; font-weight: 700; }
+  #detail a { color: inherit; }
+  #detail .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: inherit; font-size: 20px; cursor: pointer; width: 32px; height: 32px; }
+
+  @media (max-width: 640px) {
+    header { padding: 16px 16px 6px; }
+    main { padding: 12px 16px 120px; }
+    .parks { gap: 2px 20px; }
+    .status { margin-left: 0; width: 100%; }
+    th.cabin { min-width: 7.5em; padding: 6px 8px; }
+    .peak { grid-template-columns: 2.6em 1fr; }
+    .peak .body { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <svg class="contours" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-20 190 C 180 150, 260 60, 470 70 S 760 170, 900 120 S 1120 30, 1230 60"/>
+    <path d="M-20 205 C 170 175, 280 95, 480 100 S 760 190, 905 150 S 1120 70, 1230 95"/>
+    <path d="M-20 220 C 160 200, 300 130, 490 132 S 770 212, 912 182 S 1125 112, 1230 130"/>
+    <path d="M560 40 C 600 18, 680 22, 700 48 S 640 92, 590 80 S 530 60, 560 40 Z"/>
+    <path d="M540 30 C 600 0, 710 6, 728 50 S 650 112, 585 100 S 505 62, 540 30 Z"/>
+    <path d="M980 8 C 1030 -6, 1100 10, 1092 40 S 1010 64, 985 46 S 950 18, 980 8 Z"/>
+  </svg>
+  <div class="head-row">
+    <div class="views" role="tablist" data-i18n-aria="viewsLabel">
+      <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋缺額</button>
+      <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="viewBaiyue">百岳路線</button>
+      <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
+      <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
+    </div>
+    <div class="head-end">
+      <div class="source"><span data-i18n="source">資料來源：</span><a href="https://hike.taiwan.gov.tw/" target="_blank" rel="noopener" data-i18n="sourceName">臺灣登山申請一站式服務網</a></div>
+      <button class="lang" id="langBtn" lang="en">English</button>
+    </div>
+  </div>
+  <nav class="parks" id="parks" data-i18n-aria="parksLabel">
+    <button class="park" data-park="玉山" aria-pressed="true"></button>
+    <button class="park" data-park="雪霸" aria-pressed="false"></button>
+    <button class="park" data-park="太魯閣" aria-pressed="false"></button>
+    <button class="park" data-park="林業署" aria-pressed="false"></button>
+  </nav>
+  <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
+  <div class="mine-head" id="mineTitle" hidden>
+    <div class="count"><b id="mineDone">0</b><span>/ 100</span></div>
+    <div class="mine-meta">
+      <div class="ticks" id="mineTicks" role="img"></div>
+      <p id="mineLine"></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 山屋缺額 -->
+  <section id="viewCabins" role="tabpanel" aria-labelledby="tabCabins">
+    <div class="toolbar">
+      <div class="month">
+        <button class="icon-btn" id="prev" data-i18n-aria="prevMonth">‹</button>
+        <output id="monthLabel" aria-live="polite"></output>
+        <button class="icon-btn" id="next" data-i18n-aria="nextMonth">›</button>
+      </div>
+      <div class="seg" role="group" data-i18n-aria="metricLabel">
+        <button data-metric="total" aria-pressed="true" data-i18n="mTotal">床位＋營位</button>
+        <button data-metric="beds" aria-pressed="false" data-i18n="mBeds">床位</button>
+        <button data-metric="tents" aria-pressed="false" data-i18n="mTents">營位</button>
+      </div>
+      <label class="check"><input type="checkbox" id="onlyOpen"> <span data-i18n="onlyOpen">只看這個月還有缺額的</span></label>
+      <button class="text-btn" id="infoBtn" aria-expanded="false" aria-controls="info" data-i18n="infoBtn">申請須知與費用</button>
+      <span class="status" id="status" aria-live="polite"></span>
+    </div>
+
+    <section id="info" class="info" hidden aria-labelledby="infoTitle">
+      <h2 id="infoTitle"></h2>
+      <p id="infoFee" class="fee"></p>
+      <ul id="infoLinks" class="links"></ul>
+      <p class="fine" data-i18n="infoFine">以上連到一站式服務網與各管理處的官方頁面；費用與規定以官方最新公告為準。</p>
+    </section>
+
+    <p class="rulebar" id="ruleBar" hidden></p>
+    <div class="grid-wrap">
+      <table id="grid" class="grid" aria-describedby="legend"></table>
+    </div>
+
+    <div class="legend" id="legend">
+      <span><i style="background:var(--plenty)"></i><span data-i18n="lgPlenty">名額充足</span></span>
+      <span><i style="background:var(--some)"></i><span data-i18n="lgSome">尚有名額</span></span>
+      <span><i style="background:var(--few)"></i><span data-i18n="lgFew">快滿了</span></span>
+      <span><i style="background:var(--full)"></i><span data-i18n="lgFull">額滿（可排隊遞補）</span></span>
+      <span data-i18n="lgNa">— 尚未開放申請或已過</span>
+    </div>
+    <p class="note" data-i18n="cabinNote">格子裡的數字是剩餘名額。點格子看排隊、審核中、已核准人數，以及官網明細。資料每 10 分鐘更新一次，申請前請以官網為準。玉山、雪霸、太魯閣的山屋多採抽籤或排隊遞補，額滿的日子仍可排隊。</p>
+  </section>
+
+  <!-- 百岳 -->
+  <section id="viewBaiyue" role="tabpanel" aria-labelledby="tabBaiyue" hidden>
+    <div class="toolbar">
+      <input type="search" class="search" id="bySearch" data-i18n-ph="bySearch" data-i18n-aria="bySearch">
+      <select class="area" id="byArea" data-i18n-aria="byArea"></select>
+      <select class="area" id="byAbc" data-i18n-aria="byAbc">
+        <option value="" data-i18n="abcAll">全部難度</option>
+        <option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="C+">C+</option>
+      </select>
+      <label class="check"><input type="checkbox" id="byNeeds"> <span data-i18n="byNeeds">只看需要申請的</span></label>
+      <span class="status summary" id="bySummary" aria-live="polite"></span>
+    </div>
+    <div id="byList"></div>
+    <p class="note abc-legend" id="abcLegend"></p>
+    <p class="note" data-i18n="byNote">百岳清單整理自維基百科「台灣百岳」；山與官方路線、山屋的對照是人工整理，路線的「可申請／本日開放」是即時資料。點山屋可以直接看缺額。申請前請以一站式服務網為準。</p>
+  </section>
+
+  <!-- 我的百岳 -->
+  <section id="viewMine" role="tabpanel" aria-labelledby="tabMine" hidden>
+    <div class="codebox" id="codeBox">
+      <div>
+        <span data-i18n="codeLabel">你的個人代碼</span>
+        <code id="codeValue">—</code>
+        <button class="text-btn" id="codeCopy" data-i18n="codeCopy">複製</button>
+      </div>
+      <p class="fine" id="codeHint" data-i18n="codeHint">沒有帳號密碼，進度跟著這組代碼走。請記下來；換電腦或手機時輸入代碼就能接著用。代碼等於鑰匙，不要給別人。</p>
+      <form id="codeForm" class="codeform">
+        <label for="codeInput" data-i18n="codeUse">在這台裝置改用另一組代碼</label>
+        <input id="codeInput" class="search" autocomplete="off" spellcheck="false" placeholder="XXXX-XXXX-XXXX">
+        <button type="submit" class="text-btn" data-i18n="codeSwitch">切換</button>
+        <span id="codeMsg" aria-live="polite"></span>
+      </form>
+    </div>
+    <h2 class="sec" data-i18n="nextTitle">下一座建議</h2>
+    <div class="suggest" id="mineSuggest"></div>
+
+    <h2 class="sec" data-i18n="areaTitle">各分區進度</h2>
+    <div class="areas" id="mineAreas"></div>
+
+    <div class="toolbar mine-tools">
+      <h2 class="sec" data-i18n="listTitle">勾選爬過的山</h2>
+      <input type="search" class="search" id="mineSearch" data-i18n-ph="bySearch" data-i18n-aria="bySearch">
+      <label class="check"><input type="checkbox" id="mineTodo"> <span data-i18n="mineTodo">只看還沒爬的</span></label>
+      <span class="status" id="mineStatus" aria-live="polite"></span>
+    </div>
+    <div id="mineList"></div>
+    <p class="note" data-i18n="mineNote">進度存在這台電腦上，和 Claude 的 MCP 工具共用，可以直接問 Claude「下一座爬哪座」。建議依你已完成的分區、難度與目前路線能不能申請排序。</p>
+  </section>
+
+  <!-- 缺額通知 -->
+  <section id="viewWatch" role="tabpanel" aria-labelledby="tabWatch" hidden>
+    <div class="toolbar">
+      <button class="text-btn" id="watchCheck" data-i18n="watchCheck">立刻檢查</button>
+      <button class="text-btn" id="watchPerm" data-i18n="watchPerm">開啟瀏覽器通知</button>
+      <span class="status" id="watchStatus" aria-live="polite"></span>
+    </div>
+    <div id="watchList"></div>
+    <h2 class="sec" data-i18n="watchLog">通知紀錄</h2>
+    <ul class="log" id="watchLog"></ul>
+    <p class="note" data-i18n="watchNote">在「山屋缺額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。</p>
+  </section>
+</main>
+
+<aside id="detail" hidden aria-live="polite">
+  <button class="close" data-i18n-aria="close">×</button>
+  <h2 id="dTitle"></h2>
+  <dl id="dList"></dl>
+  <p class="dates" id="dDates"></p>
+  <a id="dLink" target="_blank" rel="noopener" data-i18n="dLink">到官網看這天的明細</a>
+  <form class="dwatch" id="dWatch">
+    <label><span data-i18n="dNeed">人數</span> <input type="number" id="dNeed" min="1" max="50" value="2" required></label>
+    <button type="submit" data-i18n="dWatchBtn">有空位時通知我</button>
+    <span id="dWatchMsg" aria-live="polite"></span>
+  </form>
+</aside>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(() => {
+  const HIKE = "https://hike.taiwan.gov.tw/";
+  // 公開部署版（HIKING_PUBLIC=1）沒有缺額通知：目前通知是全站共用、且靠本機 Windows 通知
+  const PUBLIC = document.documentElement.dataset.public === "1";
+  if (PUBLIC) {
+    document.querySelector("#tabWatch").hidden = true;
+    document.querySelector("#dWatch").hidden = true;
+  }
+
+  // ---------------------------------------------------------------- 文字（中／英）
+  const STR = {
+    zh: {
+      title: "山屋缺額", viewsLabel: "切換頁面", viewCabins: "山屋缺額", viewBaiyue: "百岳路線",
+      source: "資料來源：", sourceName: "臺灣登山申請一站式服務網", parksLabel: "選擇管理單位",
+      prevMonth: "上個月", nextMonth: "下個月", metricLabel: "顯示的名額", mTotal: "床位＋營位", mBeds: "床位", mTents: "營位",
+      onlyOpen: "只看這個月還有缺額的", infoBtn: "申請須知與費用",
+      infoFine: "以上連到一站式服務網與各管理處的官方頁面；費用與規定以官方最新公告為準。",
+      lgPlenty: "名額充足", lgSome: "尚有名額", lgFew: "快滿了", lgFull: "額滿（可排隊遞補）", lgNa: "— 尚未開放申請或已過",
+      cabinNote: "格子裡的數字是剩餘名額。點格子看排隊、審核中、已核准人數，以及官網明細。資料每 10 分鐘更新一次，申請前請以官網為準。玉山、雪霸、太魯閣的山屋多採抽籤或排隊遞補，額滿的日子仍可排隊。",
+      close: "關閉明細", dLink: "到官網看這天的明細",
+      month: (y, m) => `${y} 年 ${m} 月`, week: ["日", "一", "二", "三", "四", "五", "六"],
+      colCabin: "山屋／營地", loadingList: "讀取山屋清單中…", noData: "無資料", full: "滿",
+      emptyMonth: "這個月沒有可申請的日期：可能已截止或尚未開放。試試下個月。",
+      cap: (b, t) => `床 ${b}・營 ${t}`, errSite: "官網查不到這個營地", errLoad: "讀取失敗",
+      cellLabel: (c, m, d, v) => `${c} ${m}月${d}日 剩 ${v}`,
+      listFail: (m) => `讀不到山屋清單：${m}。請確認網路連線後重新整理。`,
+      loading: "讀取中…", updating: (a, b) => `更新中 ${a}／${b}`, showingCache: (a) => `先顯示${a}的資料，更新中…`,
+      cantUpdate: (m, a) => `無法更新（${m}），目前顯示${a}的資料`,
+      staleMsg: (n, t) => `${n} 個山屋暫時顯示 ${t} 的資料，背景更新中，稍後重新整理即可`, dataTime: (t) => `資料時間 ${t}`,
+      ago: (m) => m < 1 ? "剛剛" : m < 60 ? `${m} 分鐘前` : `${Math.round(m / 60)} 小時前`,
+      dTitle: (c, m, d, w) => `${c}　${m} 月 ${d} 日（${w}）`,
+      dBeds: "剩餘床位", dTents: "剩餘營位", dAppB: "床位申請數", dAppT: "營位申請數", dQueue: "排隊／候補", dReview: "審核中", dOk: "已核准", dForeign: "外籍提前",
+      infoTitle: (n) => `${n}：申請須知與費用`,
+      bySearch: "搜尋山名", byArea: "路線分區", byAll: "全部分區", byNeeds: "只看需要申請的",
+      baiyueTitle: "臺灣百岳", baiyueSub: "每座山要申請什麼、走哪條官方路線、沿線住哪些山屋",
+      byNote: "百岳清單整理自維基百科「台灣百岳」；山與官方路線、山屋的對照是人工整理，路線的「可申請／本日開放」是即時資料。點山屋可以直接看缺額。申請前請以一站式服務網為準。",
+      bySummary: (a, b, c, n) => `100 座中 ${a} 座對到官方路線，${b} 座不需申請，${c} 座找不到；目前列出 ${n} 座`,
+      byLoading: "讀取百岳資料中…", byFail: (m) => `讀不到百岳資料：${m}`, byEmpty: "沒有符合的山。換個關鍵字或分區試試。",
+      peaks: (n) => `${n} 座`, noPermit: "通常不需申請", notFound: "一站式找不到對應路線",
+      routesMore: (n) => `另外 ${n} 條路線`, closed: "本日關閉", cannot: "不可申請", cabinsLabel: "沿線山屋：",
+      permits: {}, park: { "玉山": "玉山", "雪霸": "雪霸", "太魯閣": "太魯閣", "林業署": "林業署" },
+      parkSub: { "玉山": "排雲、圓峰、觀高、八通關沿線", "雪霸": "七卡、三六九、翠池、大霸線", "太魯閣": "奇萊、南湖、成功、黑水塘", "林業署": "天池、嘉明湖、向陽、檜谷" },
+      height: (h) => `${h} 公尺`,
+    },
+    en: {
+      title: "Cabin vacancies", viewsLabel: "Switch view", viewCabins: "Cabin vacancies", viewBaiyue: "Top 100 peaks",
+      source: "Data: ", sourceName: "Taiwan Mountaineering Permit Portal", parksLabel: "Choose an area",
+      prevMonth: "Previous month", nextMonth: "Next month", metricLabel: "Spaces shown", mTotal: "Beds + tents", mBeds: "Beds", mTents: "Tents",
+      onlyOpen: "Only cabins with spaces this month", infoBtn: "Rules and fees",
+      infoFine: "Links go to the official portal and park pages. Fees and rules follow the latest official notices.",
+      lgPlenty: "Plenty", lgSome: "Some left", lgFew: "Almost full", lgFull: "Full (waitlist open)", lgNa: "— Not open yet or past",
+      cabinNote: "Each number is the spaces left. Select a day to see the waitlist, pending and approved counts, plus the official detail page. Data refreshes every 10 minutes; check the official site before applying. National park cabins mostly use a lottery or waitlist, so you can still queue on full days. Cabin and route names stay in Chinese, as on the official site.",
+      close: "Close details", dLink: "Open this day on the official site",
+      month: (y, m) => new Date(y, m - 1, 1).toLocaleDateString("en-US", { year: "numeric", month: "long" }),
+      week: ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"],
+      colCabin: "Cabin / campsite", loadingList: "Loading cabins…", noData: "no data", full: "Full",
+      emptyMonth: "No bookable dates this month: applications have closed or are not open yet. Try next month.",
+      cap: (b, t) => `${b} beds, ${t} tents`, errSite: "The official site can't show this campsite", errLoad: "Couldn't load",
+      cellLabel: (c, m, d, v) => `${c}, ${m}/${d}, ${v} left`,
+      listFail: (m) => `Couldn't load the cabin list: ${m}. Check your connection and reload.`,
+      loading: "Loading…", updating: (a, b) => `Updating ${a} of ${b}`, showingCache: (a) => `Showing data from ${a}, updating…`,
+      cantUpdate: (m, a) => `Couldn't update (${m}); showing data from ${a}`,
+      staleMsg: (n, t) => `${n} cabins show data from ${t} while they refresh; reload in a moment`, dataTime: (t) => `Data as of ${t}`,
+      ago: (m) => m < 1 ? "just now" : m < 60 ? `${m} min ago` : `${Math.round(m / 60)} h ago`,
+      dTitle: (c, m, d, w) => `${c} — ${m}/${d} (${w})`,
+      dBeds: "Beds left", dTents: "Tents left", dAppB: "Bed requests", dAppT: "Tent requests", dQueue: "Waitlist", dReview: "Pending", dOk: "Approved", dForeign: "Foreign early",
+      infoTitle: (n) => `${n}: rules and fees`,
+      bySearch: "Search a peak", byArea: "Route area", byAll: "All areas", byNeeds: "Only peaks that need a permit",
+      baiyueTitle: "Taiwan Top 100 Peaks", baiyueSub: "Which permits each peak needs, the official routes, and the cabins along the way",
+      byNote: "Peak list from the Chinese Wikipedia article on the Taiwan Top 100 Peaks. Peak-to-route and cabin mapping is hand-curated; route status is live. Select a cabin to see its vacancies. Check the official portal before applying.",
+      bySummary: (a, b, c, n) => `Of 100 peaks: ${a} mapped to official routes, ${b} need no permit, ${c} not found. Showing ${n}.`,
+      byLoading: "Loading peaks…", byFail: (m) => `Couldn't load peaks: ${m}`, byEmpty: "No peaks match. Try another name or area.",
+      peaks: (n) => `${n} peaks`, noPermit: "Usually no permit needed", notFound: "No matching route on the portal",
+      routesMore: (n) => `${n} more routes`, closed: "closed today", cannot: "not accepting", cabinsLabel: "Cabins: ",
+      permits: {
+        "入園許可證（國家公園）": "National park entry permit",
+        "入山許可證（警政署）": "Mountain entry permit (police)",
+        "山屋/營地住宿（林業及自然保育署）": "Forestry cabin booking",
+        "自然保護(留)區進入許可（林業及自然保育署）": "Nature reserve permit",
+      },
+      park: { "玉山": "Yushan", "雪霸": "Shei-Pa", "太魯閣": "Taroko", "林業署": "Forestry" },
+      parkSub: { "玉山": "Paiyun, Yuanfeng, Guangao, Batongguan", "雪霸": "Chika, 369, Cuichi, Dabajian", "太魯閣": "Qilai, Nanhu, Chenggong, Heishuitang", "林業署": "Tianchi, Jiaming Lake, Xiangyang, Kuaigu" },
+      height: (h) => `${h} m`,
+    },
+  };
+  Object.assign(STR.zh, {
+    viewMine: "我的百岳", nextTitle: "下一座建議", areaTitle: "各分區進度", listTitle: "勾選爬過的山",
+    mineTodo: "只看還沒爬的", mineNote: "進度存在這台電腦上，和 Claude 的 MCP 工具共用，可以直接問 Claude「下一座爬哪座」。建議依你已完成的分區、難度與目前路線能不能申請排序。",
+    mineLine: (pct, n, hi) => n ? `完成 ${pct}%，還有 ${100 - n} 座${hi ? `；最高登到${hi}` : ""}` : "還沒有記錄。從下面勾選爬過的山開始。",
+    ticksLabel: (n) => `已完成 ${n} 座百岳`, saving: "儲存中…", saved: "已儲存", saveFail: (m) => `沒有存到：${m}`,
+    mineLoading: "讀取進度中…", mineFail: (m) => `讀不到進度：${m}`, allDone: "100 座都完成了，恭喜完登！",
+    dateLabel: (n) => `${n} 登頂日期`, grade: (g) => `第 ${g} 級`, reasonsNote: "",
+  });
+  Object.assign(STR.en, {
+    viewMine: "My peaks", nextTitle: "Suggested next peaks", areaTitle: "Progress by area", listTitle: "Tick the peaks you've climbed",
+    mineTodo: "Only peaks not climbed yet", mineNote: "Your progress is saved on this computer and shared with Claude's MCP tools, so you can ask Claude which peak to climb next. Suggestions favour areas you've started, easier grades and routes that are open for applications. Reasons are shown in Chinese.",
+    mineLine: (pct, n, hi) => n ? `${pct}% done, ${100 - n} to go${hi ? `; highest so far: ${hi}` : ""}` : "Nothing logged yet. Tick the peaks you've climbed below.",
+    ticksLabel: (n) => `${n} of the Top 100 climbed`, saving: "Saving…", saved: "Saved", saveFail: (m) => `Not saved: ${m}`,
+    mineLoading: "Loading your progress…", mineFail: (m) => `Couldn't load progress: ${m}`, allDone: "All 100 climbed. Congratulations!",
+    dateLabel: (n) => `Summit date for ${n}`, grade: (g) => `grade ${g}`, reasonsNote: "",
+  });
+  Object.assign(STR.zh, {
+    serverDown: "網頁伺服器沒有在執行，請重新啟動 hiking-web；啟動後這裡會自動恢復",
+    ruleLabel: "申請時程", ruleSource: "規定原文",
+    trackLine: (t0) => `${t0.name}：${t0.distance_km} 公里、爬升約 ${t0.ascent_m} 公尺、下降約 ${t0.descent_m} 公尺（單程），最高 ${t0.max_ele_m} 公尺`,
+    gpx: "下載 GPX", moreTracks: (n) => `另有 ${n} 條路線經過`, noTrack: "OpenStreetMap 上還沒有這條路線的軌跡",
+    trackSource: "軌跡與山頂座標：© OpenStreetMap contributors（ODbL）；海拔：SRTM 30 公尺（OpenTopoData）。距離與爬升多為單程估算，誤差可能超過 10%，請搭配正式地圖使用。",
+    byAbc: "難度等級", abcAll: "全部難度", abcTitle: (g) => `舊制難度 ${g} 級`,
+    abcLegend: "A：一般健行，約 1～3 天｜B：中級縱走，約 4～5 天，或 1～3 天但有危險地形｜C：高級縱走，約 5 天以上｜C+：高級縱走，有垂降及攀岩地形。",
+    abcSource: "分級出自雪霸國家公園管理處「官方版台灣百岳分級」（約 2015 年，依兩份轉載交叉比對；西巒大山兩份不一致，採 A）。國家公園已於 2021 年改用 0～6 級步道分級，A/B/C 僅供參考。",
+    kdOpen: "開放申請", kdLottery: "抽籤", kdClose: "截止申請",
+    phase: { "尚未開放申請": "尚未開放申請", "已截止申請": "已截止申請", "可申請，等待抽籤": "可申請，等待抽籤", "已抽籤，現在是候補／遞補階段": "已抽籤，現在是候補／遞補階段", "可申請": "可申請" },
+    codeLabel: "你的個人代碼", codeCopy: "複製", codeCopied: "已複製",
+    codeHint: "沒有帳號密碼，進度跟著這組代碼走。請記下來；換電腦或手機時輸入代碼就能接著用。代碼等於鑰匙，不要給別人。",
+    codeUse: "在這台裝置改用另一組代碼", codeSwitch: "切換", codeSwitched: "已切換", codeNew: "已為你建立新代碼，請記下來",
+    codeMissing: "這組代碼在伺服器上找不到了（可能伺服器資料被清除）。可以輸入其他代碼，或重新整理建立新代碼。",
+    viewWatch: "缺額通知", watchCheck: "立刻檢查", watchPerm: "開啟瀏覽器通知", watchPermOn: "瀏覽器通知已開啟",
+    watchLog: "通知紀錄", watchNote: "在「山屋缺額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。",
+    dNeed: "人數", dWatchBtn: "有空位時通知我", dWatchOk: "已設定，有空位會通知你", dWatchFail: (m) => `沒設定成功：${m}`,
+    watchEmpty: "還沒有缺額通知。到「山屋缺額」點一個日期，按「有空位時通知我」。", logEmpty: "還沒有通知過。",
+    wMeta: (n, k, last, next) => `需要 ${n} 個${k}` + (last ? `・上次檢查 ${last.slice(11)}` : "・等待第一次檢查") + (next ? `・下次 ${next}` : ""),
+    kinds: { any: "床位或營位", beds: "床位", tents: "營位" },
+    wDay: (d, r) => r == null ? `${d} 未開放` : `${d} 可用 ${r}`, wDel: "刪除",
+    checking: "檢查中…", checked: (n) => n ? `找到 ${n} 個新空位` : "檢查完成，沒有新空位",
+    evText: (e) => `${e.cabin} ${e.date.slice(5).replace("-", "/")} 有空位：剩 ${e.remaining}，扣掉排隊還有 ${e.effective}（要 ${e.need}）`,
+    evTitle: (e) => `${e.cabin} ${e.date.slice(5).replace("-", "/")} 有空位`, apply: "到官網申請",
+  });
+  Object.assign(STR.en, {
+    serverDown: "The web server isn't running. Restart hiking-web; this page recovers on its own once it's back",
+    ruleLabel: "Booking window", ruleSource: "Official rules (Chinese)",
+    trackLine: (t0) => `${t0.name}: ${t0.distance_km} km, about ${t0.ascent_m} m up and ${t0.descent_m} m down (one way), high point ${t0.max_ele_m} m`,
+    gpx: "Download GPX", moreTracks: (n) => `${n} more routes pass here`, noTrack: "No track for this route on OpenStreetMap yet",
+    trackSource: "Tracks and summit coordinates: © OpenStreetMap contributors (ODbL). Elevation: SRTM 30 m (OpenTopoData). Distance and gain are mostly one-way estimates and can be off by more than 10%; use with a proper map.",
+    byAbc: "Difficulty", abcAll: "All grades", abcTitle: (g) => `Legacy grade ${g}`,
+    abcLegend: "A: general hiking, about 1–3 days | B: intermediate traverse, about 4–5 days, or 1–3 days with hazardous terrain | C: advanced traverse, 5+ days | C+: advanced, with rappelling and rock climbing.",
+    abcSource: "Grades come from Shei-Pa National Park's “official Top 100 peak grading” (about 2015), cross-checked between two reposts; for Xiluan Dashan the two disagree and A is used. National parks switched to a 0–6 trail scale in 2021, so A/B/C is for reference only.",
+    kdOpen: "Applications open", kdLottery: "Lottery", kdClose: "Applications close",
+    phase: { "尚未開放申請": "Not open yet", "已截止申請": "Applications closed", "可申請，等待抽籤": "Open, lottery pending", "已抽籤，現在是候補／遞補階段": "Lottery done, waitlist only", "可申請": "Open" },
+    ruleEn: {
+      "玉山": "Apply 2 months to 5 days before. Paiyun and other lottery cabins are drawn 1 month before; after that, a first-come waitlist.",
+      "雪霸": "Apply 2 months to 5 days before, 07:00–23:00 daily. No lottery: beds are assigned in order every night at 23:00.",
+      "太魯閣": "Apply 2 months to 5 days before (15:00). No lottery: first come, first served.",
+      "林業署": "Apply 60 to 5 days before. Lottery 30 days before at 15:00, then daily waitlist draws at 15:00.",
+      "檜谷山莊/營地": "Lottery 30 days before (results around 15:30), then redraws from the waitlist. See the official page for when applications open.",
+    },
+    codeLabel: "Your personal code", codeCopy: "Copy", codeCopied: "Copied",
+    codeHint: "There's no account or password: your progress follows this code. Write it down and enter it on another computer or phone to continue there. Treat it like a key and don't share it.",
+    codeUse: "Use a different code on this device", codeSwitch: "Switch", codeSwitched: "Switched", codeNew: "A new code was created for you. Write it down.",
+    codeMissing: "This code no longer exists on the server (its data may have been cleared). Enter another code, or reload to create a new one.",
+    viewWatch: "Vacancy alerts", watchCheck: "Check now", watchPerm: "Turn on browser alerts", watchPermOn: "Browser alerts are on",
+    watchLog: "Alert history", watchNote: "Add an alert from Cabin vacancies: select a day and choose “Alert me when there's space”. While this web server is running it checks regularly and shows a Windows notification when space opens up; to check without the page, use the hiking-watch command with Task Scheduler. Spaces are counted after subtracting the waitlist. Alerts only remind you; apply on the official site yourself.",
+    dNeed: "People", dWatchBtn: "Alert me when there's space", dWatchOk: "Alert set", dWatchFail: (m) => `Couldn't set the alert: ${m}`,
+    watchEmpty: "No alerts yet. In Cabin vacancies, select a day and choose “Alert me when there's space”.", logEmpty: "No alerts sent yet.",
+    wMeta: (n, k, last, next) => `Needs ${n} ${k}` + (last ? `, last checked ${last.slice(11)}` : ", waiting for the first check") + (next ? `, next ${next}` : ""),
+    kinds: { any: "beds or tents", beds: "beds", tents: "tents" },
+    wDay: (d, r) => r == null ? `${d} not open` : `${d}: ${r} free`, wDel: "Delete",
+    checking: "Checking…", checked: (n) => n ? `${n} new openings found` : "Checked, no new openings",
+    evText: (e) => `${e.cabin} ${e.date.slice(5).replace("-", "/")}: ${e.remaining} left, ${e.effective} after the waitlist (you need ${e.need})`,
+    evTitle: (e) => `Space at ${e.cabin} on ${e.date.slice(5).replace("-", "/")}`, apply: "Apply on the official site",
+  });
+  let lang = "zh";
+  const t = (k, ...a) => { const v = STR[lang][k] ?? STR.zh[k]; return typeof v === "function" ? v(...a) : v; };
+
+  const COMMON_LINKS = {
+    zh: [["線上申請", "apply_1.aspx"], ["申請進度查詢", "apply_3.aspx"], ["繳費／退費查詢", "apply_4.aspx"], ["登山糧食計畫與裝備檢查", "notice_a10.aspx"], ["常見問答", "news_7.aspx"]],
+    en: [["Apply online", "apply_1.aspx"], ["Application status", "apply_3.aspx"], ["Payments and refunds", "apply_4.aspx"], ["Food plan and gear check", "notice_a10.aspx"], ["FAQ", "news_7.aspx"]],
+  };
+  const INFO = {
+    "玉山": {
+      zh: { title: "玉山國家公園", fee: "住宿山屋要繳使用規費，例如排雲山莊每人每宿新臺幣 480 元；中籤或核准後須在期限內繳費，其他費用看申辦規定。",
+            links: [["登山須知", "notice_a1.aspx"], ["申辦規定與須知（含費用）", "notice_a2.aspx"], ["緊急聯絡資訊", "notice_a3.aspx"], ["抽籤結果與退費日期", "applySearch.aspx"]] },
+      en: { title: "Yushan National Park", fee: "Cabins charge a usage fee, e.g. NT$480 per person per night at Paiyun Lodge. Pay by the deadline after winning the lottery or approval; see the application rules for other fees.",
+            links: [["Hiking notes", "notice_a1.aspx"], ["Application rules and fees", "notice_a2.aspx"], ["Emergency contacts", "notice_a3.aspx"], ["Lottery results and refunds", "applySearch.aspx"]] },
+    },
+    "雪霸": {
+      zh: { title: "雪霸國家公園", fee: "入園申請與費用規定請看申辦規定；山屋床位依入園許可分配。",
+            links: [["登山須知", "notice_a7.aspx"], ["申辦規定與須知（含費用）", "notice_a8.aspx"], ["緊急聯絡資訊", "notice_a9.aspx"]] },
+      en: { title: "Shei-Pa National Park", fee: "See the application rules for permits and fees. Cabin beds are assigned with the entry permit.",
+            links: [["Hiking notes", "notice_a7.aspx"], ["Application rules and fees", "notice_a8.aspx"], ["Emergency contacts", "notice_a9.aspx"]] },
+    },
+    "太魯閣": {
+      zh: { title: "太魯閣國家公園", fee: "入園申請與費用規定請看申辦規定。2027 年 2 月 1 日起，隊伍雇用的高山協作員也要一併申請入園。",
+            links: [["登山須知", "notice_a4.aspx"], ["申辦規定與須知（含費用）", "notice_a5.aspx"], ["緊急聯絡資訊", "notice_a6.aspx"]] },
+      en: { title: "Taroko National Park", fee: "See the application rules for permits and fees. From 1 February 2027, porters hired by a team must be included in the entry application.",
+            links: [["Hiking notes", "notice_a4.aspx"], ["Application rules and fees", "notice_a5.aspx"], ["Emergency contacts", "notice_a6.aspx"]] },
+    },
+    "林業署": {
+      zh: { title: "林業及自然保育署山屋／營地", fee: "山屋與營地依各自的收費基準收費，取消或改期的退費規定也不同，申請前先看收費基準。",
+            links: [["嘉明湖／向陽申請須知", "notice_b3.aspx"], ["嘉明湖／向陽收費基準", "notice_b6.aspx"], ["檜谷山莊申請須知", "notice_b1.aspx"], ["檜谷山莊收費基準", "notice_b4.aspx"],
+                    ["天池山莊申請須知", "https://tconline.forest.gov.tw/ifa/?parent_id=253"], ["天池山莊收費及退費", "https://tconline.forest.gov.tw/ifa/?parent_id=192"], ["九九山莊申請須知", "notice_b7.aspx"]] },
+      en: { title: "Forestry and Nature Conservation Agency cabins", fee: "Each cabin and campsite has its own fee schedule and refund rules; read them before applying.",
+            links: [["Jiaming Lake / Xiangyang rules", "notice_b3.aspx"], ["Jiaming Lake / Xiangyang fees", "notice_b6.aspx"], ["Kuaigu Lodge rules", "notice_b1.aspx"], ["Kuaigu Lodge fees", "notice_b4.aspx"],
+                    ["Tianchi Lodge rules", "https://tconline.forest.gov.tw/ifa/?parent_id=253"], ["Tianchi Lodge fees and refunds", "https://tconline.forest.gov.tw/ifa/?parent_id=192"], ["Jiujiu Lodge rules", "notice_b7.aspx"]] },
+    },
+  };
+  const abs = (u) => /^https?:/.test(u) ? u : HIKE + u;
+
+  const CONCURRENCY = 4;
+  const today = new Date();
+  // 入園前幾天就截止申請，月底時本月幾乎沒有可申請的日子，所以 20 日以後預設看下個月
+  const start = today.getDate() > 20 ? new Date(today.getFullYear(), today.getMonth() + 1, 1) : today;
+  const state = {
+    view: "cabins",
+    park: "玉山",
+    year: start.getFullYear(),
+    month: start.getMonth() + 1,
+    metric: "total",
+    onlyOpen: false,
+    cabins: [],
+    data: new Map(),   // cabin name -> {days: Map(date -> day), at} | {error}
+    token: 0,
+    focusCabin: null,
+    statusMsg: ["loading"],
+    baiyue: null,      // {peaks, queried_at} | {error}
+  };
+  try {
+    const saved = JSON.parse(localStorage.getItem("hike-cabins") || "{}");
+    if (saved.park) state.park = saved.park;
+    if (saved.metric) state.metric = saved.metric;
+    if (saved.lang === "en") lang = "en";
+    if (["baiyue", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
+  } catch { /* 無痕模式等情況讀不到也沒關係 */ }
+
+  const $ = (s) => document.querySelector(s);
+  const grid = $("#grid"), statusEl = $("#status");
+
+  function save() {
+    try { localStorage.setItem("hike-cabins", JSON.stringify({ park: state.park, metric: state.metric, lang, view: state.view })); } catch {}
+  }
+
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // 來自資料的連結只放行 https（擋掉 javascript: 之類）；後端也已經只保留一站式服務網的網址
+  const safeUrl = (u) => (typeof u === "string" && /^https:\/\//i.test(u.trim()) ? u.trim() : "#");
+  const daysIn = (y, m) => new Date(y, m, 0).getDate();
+  const iso = (y, m, d) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  const hhmm = (s) => (s || "").slice(11, 16);
+
+  // 狀態列訊息存成 [key, ...args]，切換語言時可以重畫
+  function setStatus(...msg) { state.statusMsg = msg; statusEl.textContent = msg.length ? t(...msg) : ""; }
+
+  // ---------------------------------------------------------------- 語言
+  function applyLang() {
+    document.documentElement.lang = lang === "en" ? "en" : "zh-Hant-TW";
+    document.title = t(state.view === "baiyue" ? "viewBaiyue" : "title");
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
+    document.querySelectorAll("[data-i18n-ph]").forEach((el) => el.setAttribute("placeholder", t(el.dataset.i18nPh)));
+    document.querySelectorAll(".park").forEach((b) => {
+      b.innerHTML = `${esc(t("park")[b.dataset.park])}<small>${esc(t("parkSub")[b.dataset.park])}</small>`;
+    });
+    const btn = $("#langBtn");
+    btn.textContent = lang === "en" ? "中文" : "English";
+    btn.lang = lang === "en" ? "zh-Hant-TW" : "en";
+    btn.setAttribute("aria-label", lang === "en" ? "切換成中文" : "Switch to English");
+    if (state.statusMsg.length) statusEl.textContent = t(...state.statusMsg);
+    renderInfo();
+    renderRule();
+    render();
+    renderBaiyue();
+    renderMine();
+    if (typeof renderWatches === "function" && watch) renderWatches();
+    document.title = t({ cabins: "title", baiyue: "viewBaiyue", mine: "viewMine", watch: "viewWatch" }[state.view]);
+  }
+
+  // ---------------------------------------------------------------- 山屋缺額
+  function capacityFor(cabin) {
+    const w = (cabin.weekday_capacity || []).map(Number);
+    if (w.length < 2) return null;
+    return { beds: w[0], tents: w[1], total: w[0] + w[1] };
+  }
+
+  function valueOf(day) {
+    if (!day) return null;
+    const b = day.beds ?? 0, tt = day.tents ?? 0;
+    if (state.metric === "beds") return day.beds;
+    if (state.metric === "tents") return day.tents;
+    return (day.beds == null && day.tents == null) ? null : b + tt;
+  }
+
+  function levelOf(v, cap) {
+    if (v === 0) return "full";
+    if (cap) {
+      const r = v / cap;
+      if (r <= 0.1 || v <= 3) return "few";
+      if (r <= 0.4) return "some";
+      return "plenty";
+    }
+    if (v <= 5) return "few";
+    if (v <= 20) return "some";
+    return "plenty";
+  }
+
+  function render() {
+    const { year, month } = state;
+    const WEEK = t("week");
+    $("#monthLabel").value = t("month", year, month);
+    const n = daysIn(year, month);
+    const head = [`<thead><tr><th class="cabin" scope="col">${esc(t("colCabin"))}</th>`];
+    for (let d = 1; d <= n; d++) {
+      const wd = new Date(year, month - 1, d).getDay();
+      head.push(`<th scope="col" class="${wd === 0 || wd === 6 ? "we" : ""}"><b>${d}</b>${WEEK[wd]}</th>`);
+    }
+    head.push("</tr></thead>");
+
+    const body = ["<tbody>"];
+    if (!state.cabins.length) {
+      body.push(`<tr><td class="empty" colspan="${n + 1}">${esc(t("loadingList"))}</td></tr>`);
+    }
+    for (const cabin of state.cabins) {
+      const entry = state.data.get(cabin.name);
+      const cap = capacityFor(cabin);
+      const capFor = cap ? cap[state.metric] : null;
+      let any = false;
+      const cells = [];
+      for (let d = 1; d <= n; d++) {
+        const wd = new Date(year, month - 1, d).getDay();
+        const we = wd === 0 || wd === 6 ? "we" : "";
+        const date = iso(year, month, d);
+        if (!entry) {
+          cells.push(`<td class="${we}"><span class="cell loading" aria-hidden="true"></span></td>`);
+          continue;
+        }
+        const day = entry.days ? entry.days.get(date) : null;
+        const v = valueOf(day);
+        if (day == null || v == null || capFor === 0) {
+          cells.push(`<td class="${we}"><button class="cell na" tabindex="-1" aria-label="${date} ${esc(t("noData"))}" disabled>—</button></td>`);
+          continue;
+        }
+        const lv = levelOf(v, capFor);
+        if (v > 0) any = true;
+        const text = v === 0 ? esc(t("full")) : v;
+        cells.push(
+          `<td class="${we}"><button class="cell ${lv}" data-cabin="${encodeURIComponent(cabin.name)}" data-date="${date}" ` +
+          `aria-label="${esc(t("cellLabel", cabin.name, month, d, v))}">${text}</button></td>`
+        );
+      }
+      const err = entry && entry.error;
+      const sub = err ? t(err.includes("系統維護中") ? "errSite" : "errLoad") : (cap ? t("cap", cap.beds, cap.tents) : "");
+      const hidden = state.onlyOpen && entry && !err && !any && state.focusCabin !== cabin.name ? "hidden" : "";
+      const cls = [err ? "error" : "", state.focusCabin === cabin.name ? "focus" : ""].join(" ").trim();
+      body.push(
+        `<tr class="${cls}" data-row="${encodeURIComponent(cabin.name)}" ${hidden}><th class="cabin" scope="row">${esc(cabin.name)}` +
+        `<span${err ? ` title="${esc(err)}"` : ""}>${esc(sub)}</span></th>${cells.join("")}</tr>`
+      );
+    }
+    const loaded = state.cabins.length && state.data.size >= state.cabins.length;
+    const anyData = [...state.data.values()].some((e) => e.days && e.days.size);
+    if (loaded && !anyData) {
+      body.push(`<tr><td class="empty" colspan="${n + 1}">${esc(t("emptyMonth"))}</td></tr>`);
+    }
+    body.push("</tbody>");
+    grid.innerHTML = head.join("") + body.join("");
+  }
+
+  async function getJSON(url) {
+    const r = await fetch(url);
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.error) throw new Error(j.error || `HTTP ${r.status}`);
+    return j;
+  }
+
+  // ---- 本機快取：重新整理時先顯示上次的資料，再在背景更新 ----
+  const CACHE_PREFIX = "hike-cal:";
+  const CACHE_KEEP = 12;
+  const cacheKey = () => `${CACHE_PREFIX}${state.park}:${state.year}-${state.month}`;
+
+  function readCache() {
+    try {
+      const c = JSON.parse(localStorage.getItem(cacheKey()) || "null");
+      if (!c || !Array.isArray(c.cabins)) return null;
+      return {
+        savedAt: c.savedAt,
+        cabins: c.cabins,
+        data: new Map(c.data.map(([name, v]) => [name, { days: new Map(v.days.map((d) => [d.date, d])), at: v.at }])),
+      };
+    } catch { return null; }
+  }
+
+  function writeCache() {
+    try {
+      const data = [...state.data.entries()].filter(([, v]) => v.days)
+        .map(([name, v]) => [name, { days: [...v.days.values()], at: v.at }]);
+      localStorage.setItem(cacheKey(), JSON.stringify({ savedAt: Date.now(), cabins: state.cabins, data }));
+      const keys = Object.keys(localStorage).filter((k) => k.startsWith(CACHE_PREFIX));
+      if (keys.length > CACHE_KEEP) {
+        keys.map((k) => [k, (JSON.parse(localStorage.getItem(k) || "{}").savedAt) || 0])
+          .sort((a, b) => a[1] - b[1]).slice(0, keys.length - CACHE_KEEP)
+          .forEach(([k]) => localStorage.removeItem(k));
+      }
+    } catch { /* 存不進去就算了，下次重新查 */ }
+  }
+
+  const agoMin = (ms) => Math.round(ms / 60000);
+
+  function scrollToFocus() {
+    if (!state.focusCabin) return;
+    const tr = grid.querySelector(`tr[data-row="${CSS.escape(encodeURIComponent(state.focusCabin))}"]`);
+    if (tr) tr.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }
+
+  async function load() {
+    const token = ++state.token;
+    hideDetail();
+    const cached = readCache();
+    if (cached) {
+      state.cabins = cached.cabins;
+      state.data = cached.data;
+      setStatus("showingCache", t("ago", agoMin(Date.now() - cached.savedAt)));
+    } else {
+      state.cabins = [];
+      state.data = new Map();
+      setStatus("loading");
+    }
+    render();
+    scrollToFocus();
+
+    try {
+      const { cabins, rule, cabin_rules } = await getJSON(`/api/cabins?park=${encodeURIComponent(state.park)}`);
+      if (token !== state.token) return;
+      state.cabins = cabins;
+      state.rule = rule || null;
+      state.cabinRules = cabin_rules || {};
+      renderRule();
+      render();
+      scrollToFocus();
+    } catch (e) {
+      if (token !== state.token) return;
+      if (!cached) {
+        grid.innerHTML = `<tbody><tr><td class="empty">${esc(t("listFail", e.message))}</td></tr></tbody>`;
+        setStatus();
+      } else {
+        setStatus("cantUpdate", e.message, t("ago", agoMin(Date.now() - cached.savedAt)));
+      }
+      return;
+    }
+
+    let done = 0, staleCount = 0;
+    // 從百岳跳過來的山屋先查
+    const queue = [...state.cabins].sort((a, b) => (b.name === state.focusCabin) - (a.name === state.focusCabin));
+    const total = state.cabins.length;
+    const worker = async () => {
+      while (queue.length) {
+        const cabin = queue.shift();
+        const q = new URLSearchParams({ park: state.park, cabin: cabin.name, year: state.year, month: state.month });
+        try {
+          const j = await getJSON(`/api/calendar?${q}`);
+          if (token !== state.token) return;
+          if (j.stale) staleCount++;
+          state.data.set(cabin.name, { days: new Map(j.days.map((d) => [d.date, d])), at: j.queried_at });
+        } catch (e) {
+          if (token !== state.token) return;
+          const prev = state.data.get(cabin.name);
+          if (!prev || !prev.days) state.data.set(cabin.name, { error: e.message });
+        }
+        done++;
+        if (done < total) setStatus("updating", done, total);
+        render();
+      }
+    };
+    await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+    if (token !== state.token) return;
+    writeCache();
+    const times = [...state.data.values()].map((v) => v.at).filter(Boolean).sort();
+    const oldest = hhmm(times[0]) || hhmm(new Date().toISOString());
+    if (staleCount) setStatus("staleMsg", staleCount, oldest);
+    else setStatus("dataTime", oldest);
+  }
+
+  // ---- 申請時程：和後端 schedule.py 同一套算法 ----
+  function monthsBefore(d, n) {
+    let y = d.getFullYear(), m = d.getMonth() - n;
+    while (m < 0) { m += 12; y--; }
+    const last = new Date(y, m + 1, 0).getDate();
+    return d.getDate() > last ? new Date(y, m + 1, 1) : new Date(y, m, d.getDate());  // 沒有這一天就算下個月 1 號
+  }
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const ymd = (d) => iso(d.getFullYear(), d.getMonth() + 1, d.getDate());
+
+  function ruleFor(cabin) { return (state.cabinRules || {})[cabin] || state.rule || null; }
+
+  function keyDates(cabin, dateStr) {
+    const r = ruleFor(cabin);
+    if (!r) return null;
+    const [y, m, dd] = dateStr.split("-").map(Number);
+    const d = new Date(y, m - 1, dd);
+    const out = {};
+    if (r.open_months) out.opens = monthsBefore(d, r.open_months); else if (r.open_days) out.opens = addDays(d, -r.open_days);
+    if (r.lottery_months) out.lottery = monthsBefore(d, r.lottery_months); else if (r.lottery_days) out.lottery = addDays(d, -r.lottery_days);
+    if (r.close_days) out.closes = addDays(d, -r.close_days);
+    const today = ymd(new Date());
+    out.phase = out.opens && today < ymd(out.opens) ? "尚未開放申請"
+      : out.closes && today > ymd(out.closes) ? "已截止申請"
+      : out.lottery && today <= ymd(out.lottery) ? "可申請，等待抽籤"
+      : out.lottery ? "已抽籤，現在是候補／遞補階段" : "可申請";
+    out.rule = r;
+    return out;
+  }
+
+  function renderRule() {
+    const bar = $("#ruleBar");
+    const r = state.rule;
+    if (!r) { bar.hidden = true; return; }
+    const text = lang === "en" ? t("ruleEn")[state.park] : r.summary;
+    const caveat = lang === "en" ? "" : r.caveat;
+    bar.innerHTML = `<b>${esc(t("ruleLabel"))}</b>${esc(text)} <a href="${esc(safeUrl(r.source))}" target="_blank" rel="noopener">${esc(t("ruleSource"))}</a>` +
+      (caveat ? `<small>${esc(caveat)}</small>` : "");
+    bar.hidden = false;
+  }
+
+  function renderInfo() {
+    const info = INFO[state.park][lang];
+    $("#infoTitle").textContent = t("infoTitle", info.title);
+    $("#infoFee").textContent = info.fee;
+    $("#infoLinks").innerHTML = [...info.links, ...COMMON_LINKS[lang]]
+      .map(([txt, u]) => `<li><a href="${esc(abs(u))}" target="_blank" rel="noopener">${esc(txt)}</a></li>`).join("");
+  }
+
+  function hideDetail() {
+    $("#detail").hidden = true;
+    grid.querySelectorAll('[aria-current="true"]').forEach((b) => b.removeAttribute("aria-current"));
+  }
+
+  function showDetail(btn) {
+    const cabin = decodeURIComponent(btn.dataset.cabin);
+    const day = state.data.get(cabin)?.days?.get(btn.dataset.date);
+    if (!day) return;
+    hideDetail();
+    btn.setAttribute("aria-current", "true");
+    const [y, m, d] = day.date.split("-").map(Number);
+    $("#dTitle").textContent = t("dTitle", cabin, m, d, t("week")[new Date(y, m - 1, d).getDay()]);
+    const rows = [["dBeds", day.beds], ["dTents", day.tents]];
+    if (state.park === "林業署") {
+      rows.push(["dAppB", day.applied_beds], ["dAppT", day.applied_tents]);
+    } else {
+      rows.push(["dQueue", day.queued], ["dReview", day.reviewing], ["dOk", day.approved]);
+      if (day.foreign) rows.push(["dForeign", day.foreign]);
+    }
+    $("#dList").innerHTML = rows.filter(([, v]) => v != null && v !== "")
+      .map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>`).join("");
+    const kd = keyDates(cabin, day.date);
+    const md = (x) => `${x.getMonth() + 1}/${x.getDate()}`;
+    $("#dDates").innerHTML = kd ? [
+      kd.opens ? `${esc(t("kdOpen"))} <b>${md(kd.opens)}</b>` : "",
+      kd.lottery ? `${esc(t("kdLottery"))} <b>${md(kd.lottery)}${kd.rule.lottery_time ? " " + esc(kd.rule.lottery_time) : ""}</b>` : "",
+      kd.closes ? `${esc(t("kdClose"))} <b>${md(kd.closes)}${kd.rule.close_time ? " " + esc(kd.rule.close_time) : ""}</b>` : "",
+      `<b>${esc(t("phase")[kd.phase])}</b>`,
+    ].filter(Boolean).join("　") : "";
+    $("#dLink").href = safeUrl(day.url);
+    $("#detail").dataset.cabin = cabin;
+    $("#detail").dataset.date = day.date;
+    $("#dWatchMsg").textContent = "";
+    $("#detail").hidden = false;
+  }
+
+  function selectPark(park) {
+    state.park = park;
+    document.querySelectorAll(".park").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.park === park)));
+  }
+
+  // ---------------------------------------------------------------- 百岳
+  const byState = { q: "", area: "", needs: false, abc: "", expanded: new Set() };
+  const abcBadge = (g, note) => g
+    ? `<span class="abc ${g === "C+" ? "Cp" : g}" title="${esc(t("abcTitle", g) + (note ? "：" + note : ""))}">${esc(g)}</span>` : "";
+
+  async function loadBaiyue() {
+    if (state.baiyue && !state.baiyue.error) return renderBaiyue();
+    state.baiyue = null;
+    renderBaiyue();
+    try {
+      state.baiyue = await getJSON("/api/baiyue");
+    } catch (e) {
+      state.baiyue = { error: e.message };
+    }
+    fillAreas();
+    renderBaiyue();
+  }
+
+  function fillAreas() {
+    const sel = $("#byArea");
+    const areas = state.baiyue?.peaks ? [...new Set(state.baiyue.peaks.map((p) => p.area))] : [];
+    sel.innerHTML = `<option value="">${esc(t("byAll"))}</option>` +
+      areas.map((a) => `<option value="${esc(a)}"${a === byState.area ? " selected" : ""}>${esc(a)}</option>`).join("");
+  }
+
+  const permitLabel = (p) => t("permits")[p] || p;
+
+  function renderBaiyue() {
+    const list = $("#byList");
+    if (!list) return;
+    const opt = $("#byArea option[value='']");
+    if (opt) opt.textContent = t("byAll");
+    if (!state.baiyue) { list.innerHTML = `<p class="empty">${esc(t("byLoading"))}</p>`; $("#bySummary").textContent = ""; return; }
+    if (state.baiyue.error) { list.innerHTML = `<p class="empty">${esc(t("byFail", state.baiyue.error))}</p>`; return; }
+    const all = state.baiyue.peaks;
+    const q = byState.q.trim();
+    const shown = all.filter((p) => (!q || p.name.includes(q)) && (!byState.area || p.area === byState.area)
+      && (!byState.needs || !p.no_permit) && (!byState.abc || p.abc === byState.abc));
+    $("#abcLegend").innerHTML = `<b>A / B / C / C+</b>${esc(t("abcLegend"))}<br>${esc(t("abcSource"))}<br>${esc(t("trackSource"))}`;
+    const count = (c) => all.filter((p) => p.coverage === c).length;
+    $("#bySummary").textContent = t("bySummary", count("已對到路線"), count("不需申請"), count("未找到"), shown.length);
+    if (!shown.length) { list.innerHTML = `<p class="empty">${esc(t("byEmpty"))}</p>`; return; }
+
+    const groups = new Map();
+    for (const p of shown) { if (!groups.has(p.area)) groups.set(p.area, []); groups.get(p.area).push(p); }
+    const html = [];
+    for (const [area, peaks] of groups) {
+      html.push(`<section class="area-block"><h2>${esc(area)}<small>${esc(t("peaks", peaks.length))}</small></h2>`);
+      for (const p of peaks) {
+        const badges = p.no_permit ? [`<span class="badge np">${esc(t("noPermit"))}</span>`]
+          : p.coverage === "未找到" ? [`<span class="badge miss">${esc(t("notFound"))}</span>`]
+          : p.required_permits.map((x) => `<span class="badge">${esc(permitLabel(x))}</span>`);
+        const LIMIT = 4;
+        const open = byState.expanded.has(p.name);
+        const rs = open ? p.routes : p.routes.slice(0, LIMIT);
+        const routes = rs.map((r) => {
+          const flag = r.can_apply !== "可申請" ? ` <span class="off">(${esc(t("cannot"))})</span>`
+            : r.today_status !== "本日開放" ? ` <span class="off">(${esc(t("closed"))})</span>` : "";
+          return `<a href="${esc(safeUrl(r.apply_url || HIKE + "open.aspx"))}" target="_blank" rel="noopener">${esc(r.name)}</a>${flag}`;
+        });
+        if (p.routes.length > LIMIT && !open) {
+          routes.push(`<button class="more" data-more="${esc(p.name)}">${esc(t("routesMore", p.routes.length - LIMIT))}</button>`);
+        }
+        const chips = p.cabins.map((c) =>
+          `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`);
+        const tr = p.tracks || [];
+        const track = tr.length
+          ? `<p class="track">${esc(t("trackLine", tr[0]))} <a href="/tracks/${encodeURIComponent(tr[0].file)}" download>${esc(t("gpx"))}</a>` +
+            (tr.length > 1 ? `<span class="more-tracks">${esc(t("moreTracks", tr.length - 1))}：` +
+              tr.slice(1, 4).map((x) => `<a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(x.name)}</a>`).join("、") + `</span>` : "") +
+            `</p>`
+          : `<p class="track none">${esc(t("noTrack"))}</p>`;
+        html.push(
+          `<article class="peak"><div class="rank">#${p.rank}</div>` +
+          `<div class="pname">${esc(p.name)}${abcBadge(p.abc, p.abc_note)}<span>${esc(t("height", p.height_m))}・${esc(p.district)}</span></div>` +
+          `<div class="body"><div class="badges">${badges.join("")}</div>` +
+          (routes.length ? `<div class="routes">${routes.join("")}</div>` : "") +
+          track +
+          (chips.length ? `<div class="chips" aria-label="${esc(t("cabinsLabel"))}">${chips.join("")}</div>` : "") +
+          (p.note ? `<p class="pnote">${esc(p.note)}</p>` : "") +
+          `</div></article>`
+        );
+      }
+      html.push("</section>");
+    }
+    list.innerHTML = html.join("");
+  }
+
+  // ---------------------------------------------------------------- 我的百岳
+  const mine = { climbed: null, summary: null, error: null, q: "", todo: false, saveTimer: null, statusMsg: [] };
+
+  // fetch 連不上（伺服器沒開）時的錯誤訊息比較難懂，換成明確的說明
+  const friendly = (e) => (e instanceof TypeError || /fetch|NetworkError/i.test(e.message)) ? t("serverDown") : e.message;
+
+  // ---- 匿名個人代碼：存在 localStorage，請求時放在標頭（不放網址） ----
+  const CODE_KEY = "hike-code";
+  let userCode = "";
+  try { userCode = localStorage.getItem(CODE_KEY) || ""; } catch {}
+  const setCode = (c) => { userCode = c; try { localStorage.setItem(CODE_KEY, c); } catch {} renderCode(); };
+
+  function renderCode(msgKey) {
+    $("#codeValue").textContent = userCode || "—";
+    if (msgKey) $("#codeMsg").textContent = t(msgKey);
+  }
+
+  async function progressFetch(method = "GET", body) {
+    const r = await fetch("/api/progress", {
+      method, headers: { "X-Hike-Code": userCode, ...(body ? { "Content-Type": "application/json" } : {}) },
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.error) { const err = new Error(j.error || `HTTP ${r.status}`); err.status = r.status; throw err; }
+    return j;
+  }
+
+  async function ensureCode() {
+    if (userCode) return true;
+    const r = await fetch("/api/users", { method: "POST" });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.code) throw new Error(j.error || `HTTP ${r.status}`);
+    setCode(j.code);
+    renderCode("codeNew");
+    return true;
+  }
+
+  async function loadMine() {
+    if (!mine.climbed) renderMine();
+    clearTimeout(mine.retry);
+    renderCode();
+    try {
+      await ensureCode();
+      const j = await progressFetch();
+      mine.climbed = j.climbed; mine.summary = j.summary; mine.error = null;
+    } catch (e) {
+      if (e.status === 404) { mine.error = t("codeMissing"); mine.climbed = null; }
+      else {
+        mine.error = friendly(e);
+        if (state.view === "mine" && !e.status) mine.retry = setTimeout(loadMine, 5000);  // 伺服器回來就自動恢復
+      }
+    }
+    if (!state.baiyue || state.baiyue.error) {
+      try { state.baiyue = await getJSON("/api/baiyue"); } catch (e) { state.baiyue = { error: e.message }; }
+    }
+    renderMine();
+  }
+
+  function setMineStatus(...m) { mine.statusMsg = m; $("#mineStatus").textContent = m.length ? t(...m) : ""; }
+
+  function saveMine() {
+    clearTimeout(mine.saveTimer);
+    setMineStatus("saving");
+    mine.saveTimer = setTimeout(async () => {
+      try {
+        const j = await progressFetch("PUT", { climbed: mine.climbed });
+        mine.climbed = j.climbed; mine.summary = j.summary;
+        setMineStatus("saved");
+        renderMineSummary();
+      } catch (e) {
+        // 保留畫面上的勾選，5 秒後再存一次
+        setMineStatus("saveFail", friendly(e));
+        mine.saveTimer = setTimeout(saveMine, 5000);
+      }
+    }, 400);
+  }
+
+  function renderMineHead() {
+    const n = mine.climbed ? Object.keys(mine.climbed).length : 0;
+    const s = mine.summary && !mine.summary.error ? mine.summary : null;
+    $("#mineDone").textContent = n;
+    const peaks = state.baiyue?.peaks || [];
+    $("#mineTicks").innerHTML = (peaks.length ? peaks : Array.from({ length: 100 }, () => ({})))
+      .map((p) => `<i class="${p.name && mine.climbed?.[p.name] ? "on" : ""}"${p.name ? ` title="${esc(p.rank + " " + p.name)}"` : ""}></i>`).join("");
+    $("#mineTicks").setAttribute("aria-label", t("ticksLabel", n));
+    $("#mineLine").textContent = t("mineLine", s ? s.percent : n, n, s?.highest || "");
+  }
+
+  function renderMineSummary() {
+    renderMineHead();
+    const s = mine.summary;
+    const sug = $("#mineSuggest"), areas = $("#mineAreas");
+    if (!s || s.error) {
+      sug.innerHTML = `<p class="empty">${esc(s?.error ? t("mineFail", s.error) : t("mineLoading"))}</p>`;
+      areas.innerHTML = "";
+      return;
+    }
+    sug.innerHTML = s.suggestions.length ? s.suggestions.map((p) => {
+      const routes = (p.routes || []).map((r) => `<a href="${esc(safeUrl(r.apply_url || HIKE + "open.aspx"))}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join("");
+      const chips = (p.cabins || []).slice(0, 4).map((c) => `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`).join("");
+      return `<article class="sg"><h3>${esc(p.name)}${abcBadge(p.abc)}<span>#${p.rank}・${esc(t("height", p.height_m))}・${esc(p.area)}</span></h3>` +
+        `<ul>${p.reasons.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` +
+        (routes ? `<div class="routes">${routes}</div>` : "") + (chips ? `<div class="chips">${chips}</div>` : "") + `</article>`;
+    }).join("") : `<p class="empty">${esc(t("allDone"))}</p>`;
+    areas.innerHTML = s.areas.map((a) =>
+      `<div class="ar"><div><span>${esc(a.area)}</span><b>${a.done}/${a.total}</b></div>` +
+      `<meter min="0" max="${a.total}" value="${a.done}" aria-label="${esc(a.area)} ${a.done}/${a.total}"></meter></div>`).join("");
+  }
+
+  function renderMine() {
+    if (!$("#mineList")) return;
+    if (mine.statusMsg.length) $("#mineStatus").textContent = t(...mine.statusMsg);
+    renderMineSummary();
+    const list = $("#mineList");
+    if (mine.error && !mine.climbed) { list.innerHTML = `<p class="empty">${esc(t("mineFail", mine.error))}</p>`; return; }
+    if (!mine.climbed || !state.baiyue?.peaks) { list.innerHTML = `<p class="empty">${esc(t("mineLoading"))}</p>`; return; }
+    const q = mine.q.trim();
+    const shown = state.baiyue.peaks.filter((p) => (!q || p.name.includes(q)) && (!mine.todo || !mine.climbed[p.name]));
+    const groups = new Map();
+    for (const p of shown) { if (!groups.has(p.area)) groups.set(p.area, []); groups.get(p.area).push(p); }
+    const html = [];
+    for (const [area, peaks] of groups) {
+      html.push(`<section class="mine-area"><h3>${esc(area)}</h3>`);
+      for (const p of peaks) {
+        const rec = mine.climbed[p.name];
+        const id = `m${p.rank}`;
+        html.push(
+          `<div class="mrow${rec ? " done" : ""}"><input type="checkbox" id="${id}" data-peak="${esc(p.name)}"${rec ? " checked" : ""}>` +
+          `<span class="rank">#${p.rank}</span><label for="${id}">${esc(p.name)}${abcBadge(p.abc)}<span>${esc(t("height", p.height_m))}・${esc(t("grade", p.grade))}</span></label>` +
+          (rec ? `<input type="date" data-date="${esc(p.name)}" value="${esc(rec.date || "")}" aria-label="${esc(t("dateLabel", p.name))}">` : "<span></span>") +
+          `</div>`
+        );
+      }
+      html.push("</section>");
+    }
+    list.innerHTML = html.join("") || `<p class="empty">${esc(t("byEmpty"))}</p>`;
+  }
+
+  function jumpToCabin(park, cabin) {
+    state.focusCabin = cabin;
+    const parkChanged = state.park !== park;
+    selectPark(park);
+    renderInfo();
+    setView("cabins");
+    if (parkChanged || !state.cabins.length) load();
+    else { render(); scrollToFocus(); }
+    save();
+  }
+
+  // ---------------------------------------------------------------- 缺額通知
+  const watch = { data: null, statusMsg: [], seen: new Set(), timer: null };
+  try { JSON.parse(localStorage.getItem("hike-seen-events") || "[]").forEach((id) => watch.seen.add(id)); } catch {}
+
+  function setWatchStatus(...m) { watch.statusMsg = m; $("#watchStatus").textContent = m.length ? t(...m) : ""; }
+
+  function showToast(text) {
+    const el = $("#toast");
+    el.textContent = text;
+    el.hidden = false;
+    clearTimeout(showToast.timer);
+    showToast.timer = setTimeout(() => { el.hidden = true; }, 6000);
+  }
+
+  // 新事件：網頁裡跳提示，有授權時也送瀏覽器通知
+  function announce(events) {
+    const fresh = events.filter((e) => !watch.seen.has(e.id));
+    if (!fresh.length) return;
+    fresh.forEach((e) => watch.seen.add(e.id));
+    try { localStorage.setItem("hike-seen-events", JSON.stringify([...watch.seen].slice(-300))); } catch {}
+    showToast(fresh.map((e) => t("evText", e)).join("\n"));
+    if ("Notification" in window && Notification.permission === "granted") {
+      for (const e of fresh) {
+        const n = new Notification(t("evTitle", e), { body: t("evText", e) });
+        n.onclick = () => window.open(safeUrl(e.url), "_blank", "noopener");
+      }
+    }
+  }
+
+  async function loadWatches(first = false) {
+    try {
+      watch.data = await getJSON("/api/watches");
+      if (first) watch.data.events.forEach((e) => watch.seen.add(e.id));  // 開網頁前的舊事件不再跳
+      else announce(watch.data.events);
+    } catch (e) { watch.data = watch.data || { error: e.message }; }
+    renderWatches();
+  }
+
+  function renderWatches() {
+    const d = watch.data;
+    const n = d && !d.error ? d.watches.length : 0;
+    $("#watchCount").hidden = !n;
+    $("#watchCount").textContent = n;
+    const perm = "Notification" in window ? Notification.permission : "denied";
+    $("#watchPerm").hidden = perm === "denied";
+    $("#watchPerm").textContent = t(perm === "granted" ? "watchPermOn" : "watchPerm");
+    $("#watchPerm").disabled = perm === "granted";
+    if (watch.statusMsg.length) $("#watchStatus").textContent = t(...watch.statusMsg);
+    const list = $("#watchList"), log = $("#watchLog");
+    if (!d) { list.innerHTML = `<p class="empty">${esc(t("loading"))}</p>`; return; }
+    if (d.error) { list.innerHTML = `<p class="empty">${esc(d.error)}</p>`; return; }
+    list.innerHTML = d.watches.length ? d.watches.map((w) => {
+      const days = w.active_dates.map((dt) => {
+        const r = w.last_result[dt];
+        const cls = r ? (r.ok ? "ok" : r.effective == null ? "wait" : "") : "wait";
+        return `<span class="wday ${cls}">${esc(t("wDay", dt.slice(5).replace("-", "/"), r ? r.effective : null))}</span>`;
+      }).join("");
+      return `<article class="wcard"><header><h3>${esc(w.cabin)}</h3><span class="meta">${esc(t("park")[w.park] || w.park)}・${esc(t("wMeta", w.need, t("kinds")[w.kind], w.last_check, d.next_check))}</span>` +
+        `<button class="del" data-del="${esc(w.id)}">${esc(t("wDel"))}</button></header>` +
+        `<div class="wdays">${days}</div>` + (w.last_error ? `<p class="err">${esc(w.last_error)}</p>` : "") + `</article>`;
+    }).join("") : `<p class="empty">${esc(t("watchEmpty"))}</p>`;
+    log.innerHTML = d.events.length ? d.events.map((e) =>
+      `<li><time>${esc(e.at)}</time>${esc(t("evText", e))}　<a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${esc(t("apply"))}</a></li>`).join("")
+      : `<li class="empty">${esc(t("logEmpty"))}</li>`;
+  }
+
+  async function addWatch(evt) {
+    evt.preventDefault();
+    const btn = $("#detail").dataset;
+    const kind = { total: "any", beds: "beds", tents: "tents" }[state.metric];
+    $("#dWatchMsg").textContent = "…";
+    try {
+      const r = await fetch("/api/watches", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ park: state.park, cabin: btn.cabin, dates: [btn.date], need: Number($("#dNeed").value), kind }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.error) throw new Error(j.error || `HTTP ${r.status}`);
+      watch.data = j;
+      $("#dWatchMsg").textContent = t("dWatchOk");
+      announce(j.new_events || []);
+      renderWatches();
+    } catch (e) { $("#dWatchMsg").textContent = t("dWatchFail", e.message); }
+  }
+
+  // ---------------------------------------------------------------- 頁面切換
+  function setView(view) {
+    state.view = view;
+    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", mine: "#viewMine", watch: "#viewWatch" };
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", mine: "#tabMine", watch: "#tabWatch" };
+    for (const v of Object.keys(panels)) {
+      $(tabs[v]).setAttribute("aria-selected", String(v === view));
+      $(panels[v]).hidden = v !== view;
+    }
+    $("#parks").hidden = view !== "cabins";
+    $("#baiyueTitle").hidden = view !== "baiyue";
+    $("#mineTitle").hidden = view !== "mine";
+    document.title = t({ cabins: "title", baiyue: "viewBaiyue", mine: "viewMine", watch: "viewWatch" }[view]);
+    if (view !== "cabins") hideDetail();
+    if (view === "baiyue") loadBaiyue();
+    if (view === "mine") loadMine();
+    if (view === "watch") loadWatches();
+    save();
+  }
+
+  // ---------------------------------------------------------------- 事件
+  document.querySelectorAll(".park").forEach((b) => b.addEventListener("click", () => {
+    if (state.park === b.dataset.park) return;
+    selectPark(b.dataset.park);
+    state.focusCabin = null;
+    save(); renderInfo(); load();
+  }));
+  document.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+    state.metric = b.dataset.metric;
+    document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    save(); hideDetail(); render();
+  }));
+  $("#infoBtn").addEventListener("click", () => {
+    const open = $("#info").hidden;
+    $("#info").hidden = !open;
+    $("#infoBtn").setAttribute("aria-expanded", String(open));
+  });
+  $("#onlyOpen").addEventListener("change", (e) => { state.onlyOpen = e.target.checked; render(); });
+  $("#prev").addEventListener("click", () => { if (--state.month < 1) { state.month = 12; state.year--; } load(); });
+  $("#next").addEventListener("click", () => { if (++state.month > 12) { state.month = 1; state.year++; } load(); });
+  grid.addEventListener("click", (e) => { const b = e.target.closest("button.cell:not(.na)"); if (b) showDetail(b); });
+  $("#detail .close").addEventListener("click", hideDetail);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") hideDetail(); });
+
+  document.querySelectorAll(".views button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+  $("#langBtn").addEventListener("click", () => { lang = lang === "en" ? "zh" : "en"; save(); applyLang(); });
+
+  $("#bySearch").addEventListener("input", (e) => { byState.q = e.target.value; renderBaiyue(); });
+  $("#byArea").addEventListener("change", (e) => { byState.area = e.target.value; renderBaiyue(); });
+  $("#byNeeds").addEventListener("change", (e) => { byState.needs = e.target.checked; renderBaiyue(); });
+  $("#byAbc").addEventListener("change", (e) => { byState.abc = e.target.value; renderBaiyue(); });
+  $("#byList").addEventListener("click", (e) => {
+    const more = e.target.closest("button.more");
+    if (more) { byState.expanded.add(more.dataset.more); renderBaiyue(); return; }
+    const chip = e.target.closest("button.chip");
+    if (chip) jumpToCabin(chip.dataset.park, chip.dataset.cabin);  // 從百岳跳到這個山屋的缺額
+  });
+
+  $("#mineSuggest").addEventListener("click", (e) => {
+    const chip = e.target.closest("button.chip");
+    if (chip) jumpToCabin(chip.dataset.park, chip.dataset.cabin);
+  });
+  $("#mineList").addEventListener("change", (e) => {
+    const el = e.target;
+    if (el.matches("input[type=checkbox][data-peak]")) {
+      if (el.checked) mine.climbed[el.dataset.peak] = { date: "" };
+      else delete mine.climbed[el.dataset.peak];
+      renderMine();
+      saveMine();
+    } else if (el.matches("input[type=date][data-date]")) {
+      mine.climbed[el.dataset.date] = { date: el.value };
+      saveMine();
+    }
+  });
+  $("#codeCopy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(userCode); renderCode("codeCopied"); } catch { /* 不支援剪貼簿時使用者可以自己選取 */ }
+  });
+  $("#codeForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const raw = $("#codeInput").value.replace(/[\s-]/g, "").toUpperCase();
+    if (raw.length !== 12) { $("#codeMsg").textContent = t("codeMissing"); return; }
+    const code = `${raw.slice(0, 4)}-${raw.slice(4, 8)}-${raw.slice(8)}`;
+    const prev = userCode;
+    userCode = code;
+    try {
+      const j = await progressFetch();
+      setCode(code);
+      mine.climbed = j.climbed; mine.summary = j.summary; mine.error = null;
+      $("#codeInput").value = "";
+      renderCode("codeSwitched");
+      renderMine();
+    } catch (err) {
+      userCode = prev;
+      $("#codeMsg").textContent = err.status === 404 ? t("codeMissing") : friendly(err);
+    }
+  });
+  $("#dWatch").addEventListener("submit", addWatch);
+  $("#watchCheck").addEventListener("click", async () => {
+    setWatchStatus("checking");
+    try {
+      const r = await fetch("/api/watches/check", { method: "POST" });
+      const j = await r.json();
+      if (!r.ok || j.error) throw new Error(j.error || `HTTP ${r.status}`);
+      watch.data = j;
+      setWatchStatus("checked", j.new_events.length);
+      announce(j.new_events);
+    } catch (e) { setWatchStatus(); $("#watchStatus").textContent = e.message; }
+    renderWatches();
+  });
+  $("#watchPerm").addEventListener("click", async () => {
+    if ("Notification" in window) await Notification.requestPermission();
+    renderWatches();
+  });
+  $("#watchList").addEventListener("click", async (e) => {
+    const b = e.target.closest("button[data-del]");
+    if (!b) return;
+    try { watch.data = await (await fetch(`/api/watches/${encodeURIComponent(b.dataset.del)}`, { method: "DELETE" })).json(); } catch {}
+    renderWatches();
+  });
+  $("#mineSearch").addEventListener("input", (e) => { mine.q = e.target.value; renderMine(); });
+  $("#mineTodo").addEventListener("change", (e) => { mine.todo = e.target.checked; renderMine(); });
+
+  // ---------------------------------------------------------------- 初始狀態
+  selectPark(state.park);
+  document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.metric === state.metric)));
+  applyLang();
+  setView(state.view);
+  load();
+  // 每分鐘看一次有沒有新的空位通知（背景檢查由伺服器做）；公開版沒有這個功能
+  if (!PUBLIC) {
+    loadWatches(true);
+    watch.timer = setInterval(() => loadWatches(), 60_000);
+  }
+})();
+</script>
+</body>
+</html>

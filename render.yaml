@@ -1,0 +1,21 @@
+# Render Blueprint：山屋缺額網頁（公開版）
+# 在 Render 選 New → Blueprint，指向這個 Git 儲存庫即可。
+services:
+  - type: web
+    name: hiking-web
+    runtime: python
+    plan: free
+    region: singapore          # 離台灣最近
+    buildCommand: pip install .
+    startCommand: hiking-web   # 會讀 Render 給的 PORT，監聽 0.0.0.0
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: HIKING_PUBLIC          # 公開模式：關閉全站共用的缺額通知
+        value: "1"
+      - key: HIKING_TRUST_PROXY     # Render 在前面有代理，用 X-Forwarded-For 取真實 IP 做頻率限制
+        value: "1"
+      - key: HIKING_DATA_DIR        # 免費方案沒有永久硬碟：重新部署或重啟後這裡的資料會消失
+        value: /tmp/hikingmcp
