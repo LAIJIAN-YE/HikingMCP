@@ -144,10 +144,38 @@
   .area-block { margin: 22px 0 0; }
   .area-block h2 { margin: 0 0 6px; font: 600 20px/1.4 "Noto Serif TC", serif; display: flex; align-items: baseline; gap: 10px; }
   .area-block h2 small { font: 400 13px/1 "Noto Sans TC", sans-serif; color: var(--muted); }
-  .peak { display: grid; grid-template-columns: 3.2em minmax(8em, 11em) 1fr; gap: 4px 14px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .peak {
+    width: 100%; display: grid; grid-template-columns: 3.2em minmax(8em, 13em) 1fr auto; align-items: center; gap: 4px 14px;
+    padding: 12px 6px; border: 0; border-top: 1px solid var(--line); background: none; text-align: left; cursor: pointer;
+  }
+  .peak:hover { background: var(--paper-2); }
+  .peak .pname b { display: block; font-size: 16px; }
+  .peak .pmeta { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .peak .hint { font-size: 12.5px; color: var(--muted); }
+  .peak .go { font-size: 22px; color: var(--muted); }
+  /* 路線詳情面板 */
+  dialog.sheet {
+    border: 0; padding: 0; border-radius: 12px; width: min(640px, calc(100% - 32px)); max-height: min(85vh, 760px);
+    background: var(--paper); color: var(--ink); box-shadow: 0 20px 60px rgba(0,0,0,.35); overflow: hidden;
+  }
+  dialog.sheet[open] { display: flex; flex-direction: column; }
+  dialog.sheet::backdrop { background: rgba(20, 28, 27, .45); }
+  .sheet-head { position: relative; padding: 16px 52px 10px 18px; border-bottom: 1px solid var(--line); }
+  .sheet-head h2 { margin: 0; font: 700 22px/1.3 "Noto Serif TC", serif; }
+  .sheet-head p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+  .sheet-head .close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; background: none; font-size: 24px; cursor: pointer; color: var(--muted); }
+  .sheet-body { overflow-y: auto; padding: 6px 18px 20px; -webkit-overflow-scrolling: touch; }
+  .sheet-body section { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .sheet-body section:last-child { border-bottom: 0; }
+  .sheet-body h3 { margin: 0 0 8px; font: 600 14px/1.4 "Noto Sans TC", sans-serif; color: var(--muted); }
+  .routelist, .tracklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .routelist li { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+  .routelist .off { color: var(--full); font-size: 12.5px; white-space: nowrap; }
+  .tracklist li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13.5px; }
+  .tracklist a { white-space: nowrap; }
   .peak .rank { color: var(--muted); font-size: 13px; padding-top: 3px; }
   .peak .pname { font-weight: 700; font-size: 16px; }
-  .peak .pname span { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+  .peak .pname > span { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
   .peak .body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .badges { display: flex; flex-wrap: wrap; gap: 6px; }
   .badge { font-size: 12px; padding: 2px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper-2); }
@@ -254,14 +282,88 @@
   #detail a { color: inherit; }
   #detail .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: inherit; font-size: 20px; cursor: pointer; width: 32px; height: 32px; }
 
+  /* 單日清單：手機預設，桌機也可切換 */
+  .dayview[hidden] { display: none; }
+  .daystrip { display: flex; gap: 6px; overflow-x: auto; padding: 4px 2px 10px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+  .daystrip button {
+    flex: 0 0 auto; scroll-snap-align: center; width: 52px; padding: 6px 0 8px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--paper); cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 1px;
+  }
+  .daystrip button b { font-size: 18px; line-height: 1.2; }
+  .daystrip button span { font-size: 12px; color: var(--muted); }
+  .daystrip button.we span { color: var(--lake); }
+  .daystrip button i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); margin-top: 3px; }
+  .daystrip button i.plenty { background: var(--plenty); }
+  .daystrip button i.some { background: var(--some); }
+  .daystrip button i.few { background: var(--few); }
+  .daystrip button i.full { background: var(--full); }
+  .daystrip button[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .daystrip button[aria-selected="true"] span { color: inherit; opacity: .8; }
+  .daytitle { margin: 4px 0 8px; font: 600 17px/1.4 "Noto Serif TC", serif; }
+  .daylist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .daycard {
+    width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--paper); padding: 10px 12px; min-height: 60px;
+  }
+  .daycard.focus { box-shadow: inset 4px 0 0 var(--lake); }
+  .daycard .nm { flex: 1; min-width: 0; }
+  .daycard .nm b { display: block; font-size: 16px; font-weight: 700; }
+  .daycard .nm span { display: block; font-size: 12.5px; color: var(--muted); }
+  .daycard .num { flex: 0 0 auto; min-width: 56px; height: 44px; border-radius: 8px; display: grid; place-items: center; font-size: 20px; font-weight: 700; background: var(--paper-2); color: var(--muted); }
+  .daycard.plenty .num { background: var(--plenty); color: var(--on-plenty); }
+  .daycard.some .num { background: var(--some); color: var(--on-some); }
+  .daycard.few .num { background: var(--few); color: var(--on-few); }
+  .daycard.full .num { background: var(--full); color: var(--on-full); font-size: 16px; }
+  .daycard.na { cursor: default; opacity: .7; }
+  .daycard.loading .num { animation: none; }
+  @media (prefers-reduced-motion: no-preference) { .daycard.loading .num { animation: breathe 1.4s ease-in-out infinite; } }
+
   @media (max-width: 640px) {
-    header { padding: 16px 16px 6px; }
-    main { padding: 12px 16px 120px; }
-    .parks { gap: 2px 20px; }
+    body { font-size: 15.5px; }
+    header { padding: 12px 16px 0; }
+    main { padding: 12px 16px 140px; }
+    /* 頁首：分頁鈕撐滿一排；來源縮小；園區改成一排小標籤 */
+    .head-row { gap: 8px; }
+    .views { width: 100%; }
+    .views button { flex: 1; padding: 8px 4px; font-size: 14.5px; }
+    .head-end { width: 100%; justify-content: space-between; gap: 8px; }
+    .source { font-size: 12px; }
+    .parks { flex-wrap: nowrap; overflow-x: auto; gap: 18px; margin-top: 10px; padding-bottom: 2px; }
+    .park, html[lang="en"] .park { font-size: 24px; letter-spacing: .02em; padding: 2px 0 8px; flex: 0 0 auto; }
+    .park small { display: none; }
+    .bigtitle { font-size: 30px; margin-top: 8px; }
+    .bigtitle small { font-size: 12.5px; }
+    /* 工具列：月份與切換鈕排好，按鈕加大 */
+    .toolbar { gap: 10px; }
+    .month output { font-size: 17px; min-width: 6.5em; }
+    .icon-btn { width: 40px; height: 40px; }
+    .seg button { padding: 8px 12px; }
+    .text-btn { padding: 8px 14px; }
+    label.check { min-height: 40px; }
+    label.check input { width: 20px; height: 20px; }
     .status { margin-left: 0; width: 100%; }
-    th.cabin { min-width: 7.5em; padding: 6px 8px; }
-    .peak { grid-template-columns: 2.6em 1fr; }
-    .peak .body { grid-column: 1 / -1; }
+    .rulebar { font-size: 13px; }
+    /* 月曆表格（整月模式）：山屋欄變窄 */
+    th.cabin { min-width: 6.5em; padding: 6px 8px; }
+    tbody th.cabin { font-size: 13px; white-space: normal; }
+    /* 百岳：一列一座山，詳情改用底部滑出的面板 */
+    .peak { grid-template-columns: 2.4em 1fr auto; gap: 2px 10px; padding: 12px 2px; }
+    .peak .pmeta { grid-column: 2 / 3; }
+    .peak .go { grid-row: 1 / span 2; grid-column: 3; }
+    dialog.sheet { width: 100%; max-width: 100%; max-height: 88vh; margin: auto 0 0; border-radius: 16px 16px 0 0; }
+    .sheet-head h2 { font-size: 20px; }
+    .routelist li { flex-direction: column; gap: 0; }
+    .search, select.area { min-height: 40px; flex: 1 1 140px; }
+    .chip { padding: 6px 12px; font-size: 13.5px; }
+    /* 我的百岳 */
+    .mine-head { gap: 12px; }
+    .ticks { grid-template-columns: repeat(25, 1fr); gap: 3px; }
+    .ticks i { height: 12px; }
+    .mrow { padding: 8px 0; }
+    .mrow input[type=checkbox] { width: 22px; height: 22px; }
+    .codebox code { font-size: 17px; }
+    .daylist { grid-template-columns: 1fr; }
+    #detail { bottom: 10px; padding: 12px 14px 14px; }
   }
 </style>
 </head>
@@ -317,6 +419,10 @@
         <button data-metric="beds" aria-pressed="false" data-i18n="mBeds">床位</button>
         <button data-metric="tents" aria-pressed="false" data-i18n="mTents">營位</button>
       </div>
+      <div class="seg" role="group" id="modeSeg" data-i18n-aria="modeLabel">
+        <button data-mode="day" aria-pressed="false" data-i18n="modeDay">單日</button>
+        <button data-mode="month" aria-pressed="true" data-i18n="modeMonth">整月</button>
+      </div>
       <label class="check"><input type="checkbox" id="onlyOpen"> <span data-i18n="onlyOpen">只看這個月還有缺額的</span></label>
       <button class="text-btn" id="infoBtn" aria-expanded="false" aria-controls="info" data-i18n="infoBtn">申請須知與費用</button>
       <span class="status" id="status" aria-live="polite"></span>
@@ -330,7 +436,12 @@
     </section>
 
     <p class="rulebar" id="ruleBar" hidden></p>
-    <div class="grid-wrap">
+    <div class="dayview" id="dayView" hidden>
+      <div class="daystrip" id="dayStrip" role="tablist" data-i18n-aria="dayStripLabel"></div>
+      <h2 class="daytitle" id="dayTitle"></h2>
+      <ul class="daylist" id="dayList"></ul>
+    </div>
+    <div class="grid-wrap" id="gridWrap">
       <table id="grid" class="grid" aria-describedby="legend"></table>
     </div>
 
@@ -420,6 +531,7 @@
   </form>
 </aside>
 <div class="toast" id="toast" role="status" hidden></div>
+<dialog id="peakSheet" class="sheet" aria-labelledby="sheetTitle"></dialog>
 
 <script>
 (() => {
@@ -525,6 +637,12 @@
   });
   Object.assign(STR.zh, {
     serverDown: "網頁伺服器沒有在執行，請重新啟動 hiking-web；啟動後這裡會自動恢復",
+    modeLabel: "顯示方式", modeDay: "單日", modeMonth: "整月", dayStripLabel: "選擇日期",
+    permitShort: { "入園許可證（國家公園）": "入園證", "入山許可證（警政署）": "入山證", "山屋/營地住宿（林業及自然保育署）": "林業署山屋", "自然保護(留)區進入許可（林業及自然保育署）": "保護區" },
+    hintRoutes: (n) => `${n} 條路線`, hintGpx: "有 GPX", hintCabins: (n) => `${n} 間山屋`,
+    secPermits: "要申請的證件", secRoutes: "官方路線（點了到一站式服務網申請）", secTracks: "軌跡、距離、上升下降", secCabins: "沿線山屋（點了看缺額）",
+    dayChip: (m, d, w) => `${m} 月 ${d} 日（${w}）`, dayTitle: (m, d, w) => `${m} 月 ${d} 日（${w}）各山屋剩餘名額`,
+    queueShort: (n) => `排隊 ${n} 人`, dayEmpty: "這一天沒有還有缺額的山屋。",
     ruleLabel: "申請時程", ruleSource: "規定原文",
     trackLine: (t0) => `${t0.name}：${t0.distance_km} 公里，上升約 ${t0.ascent_m} 公尺、下降約 ${t0.descent_m} 公尺（依 OSM 路線方向，反向走則對調），最高 ${t0.max_ele_m} 公尺`,
     gpx: "下載 GPX", moreTracks: (n) => `另有 ${n} 條路線經過`, noTrack: "OpenStreetMap 上還沒有這條路線的軌跡",
@@ -551,6 +669,12 @@
   });
   Object.assign(STR.en, {
     serverDown: "The web server isn't running. Restart hiking-web; this page recovers on its own once it's back",
+    modeLabel: "View", modeDay: "One day", modeMonth: "Month", dayStripLabel: "Choose a date",
+    permitShort: { "入園許可證（國家公園）": "Park permit", "入山許可證（警政署）": "Mountain permit", "山屋/營地住宿（林業及自然保育署）": "Forestry cabin", "自然保護(留)區進入許可（林業及自然保育署）": "Reserve" },
+    hintRoutes: (n) => `${n} routes`, hintGpx: "GPX", hintCabins: (n) => `${n} cabins`,
+    secPermits: "Permits needed", secRoutes: "Official routes (apply on the portal)", secTracks: "Track, distance, gain", secCabins: "Cabins along the way (see vacancies)",
+    dayChip: (m, d, w) => `${m}/${d} (${w})`, dayTitle: (m, d, w) => `Spaces left on ${m}/${d} (${w})`,
+    queueShort: (n) => `${n} on waitlist`, dayEmpty: "No cabin has space on this day.",
     ruleLabel: "Booking window", ruleSource: "Official rules (Chinese)",
     trackLine: (t0) => `${t0.name}: ${t0.distance_km} km, about ${t0.ascent_m} m up and ${t0.descent_m} m down (in the OSM route's direction; swap them if you walk it the other way), high point ${t0.max_ele_m} m`,
     gpx: "Download GPX", moreTracks: (n) => `${n} more routes pass here`, noTrack: "No track for this route on OpenStreetMap yet",
@@ -636,11 +760,15 @@
     focusCabin: null,
     statusMsg: ["loading"],
     baiyue: null,      // {peaks, queried_at} | {error}
+    // 手機上月曆表格太擠，預設改看「單日清單」
+    mode: window.matchMedia("(max-width: 640px)").matches ? "day" : "month",
+    day: null,         // 單日模式選到的日期（YYYY-MM-DD）
   };
   try {
     const saved = JSON.parse(localStorage.getItem("hike-cabins") || "{}");
     if (saved.park) state.park = saved.park;
     if (saved.metric) state.metric = saved.metric;
+    if (saved.mode === "day" || saved.mode === "month") state.mode = saved.mode;
     if (saved.lang === "en") lang = "en";
     if (["baiyue", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
   } catch { /* 無痕模式等情況讀不到也沒關係 */ }
@@ -649,7 +777,7 @@
   const grid = $("#grid"), statusEl = $("#status");
 
   function save() {
-    try { localStorage.setItem("hike-cabins", JSON.stringify({ park: state.park, metric: state.metric, lang, view: state.view })); } catch {}
+    try { localStorage.setItem("hike-cabins", JSON.stringify({ park: state.park, metric: state.metric, lang, view: state.view, mode: state.mode })); } catch {}
   }
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -774,6 +902,84 @@
     }
     body.push("</tbody>");
     grid.innerHTML = head.join("") + body.join("");
+    renderDay();
+  }
+
+  // ---- 單日清單：上方左右滑選日期，下方列出當天各山屋的剩餘名額（有缺額的排前面） ----
+  function cellInfo(cabin, date) {
+    const entry = state.data.get(cabin.name);
+    if (!entry) return { kind: "loading" };
+    if (entry.error) return { kind: "error", err: entry.error };
+    const day = entry.days ? entry.days.get(date) : null;
+    const cap = capacityFor(cabin);
+    const capFor = cap ? cap[state.metric] : null;
+    const v = valueOf(day);
+    if (day == null || v == null || capFor === 0) return { kind: "na" };
+    return { kind: "val", v, level: levelOf(v, capFor), day };
+  }
+
+  const LEVEL_RANK = { plenty: 4, some: 3, few: 2, full: 1 };
+
+  function renderDay() {
+    const dayView = $("#dayView"), gridWrap = $("#gridWrap");
+    const isDay = state.mode === "day";
+    dayView.hidden = !isDay;
+    gridWrap.hidden = isDay;
+    document.querySelectorAll("#modeSeg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === state.mode)));
+    if (!isDay) return;
+
+    const { year, month } = state;
+    const n = daysIn(year, month);
+    const WEEK = t("week");
+    const dates = Array.from({ length: n }, (_, i) => iso(year, month, i + 1));
+    // 每天最好的狀況，用來畫日期下的小圓點
+    const best = {};
+    for (const date of dates) {
+      let top = null;
+      for (const cabin of state.cabins) {
+        const c = cellInfo(cabin, date);
+        if (c.kind === "val" && (!top || LEVEL_RANK[c.level] > LEVEL_RANK[top])) top = c.level;
+      }
+      best[date] = top;
+    }
+    // 預設選「今天以後第一個有資料的日子」
+    const todayIso = iso(new Date().getFullYear(), new Date().getMonth() + 1, new Date().getDate());
+    // 使用者還沒自己點日期前，資料每次更新都重新挑（剛載入時還沒有資料，不能先鎖定）
+    if (!state.dayPicked || !state.day || !state.day.startsWith(`${year}-${String(month).padStart(2, "0")}`)) {
+      state.dayPicked = false;
+      state.day = dates.find((d) => d >= todayIso && best[d]) || dates.find((d) => best[d]) || dates.find((d) => d >= todayIso) || dates[0];
+    }
+
+    $("#dayStrip").innerHTML = dates.map((date, i) => {
+      const wd = new Date(year, month - 1, i + 1).getDay();
+      const sel = date === state.day;
+      return `<button role="tab" data-day="${date}" aria-selected="${sel}" class="${wd === 0 || wd === 6 ? "we" : ""}" ` +
+        `aria-label="${esc(t("dayChip", month, i + 1, WEEK[wd]))}"><b>${i + 1}</b><span>${WEEK[wd]}</span><i class="${best[date] || ""}"></i></button>`;
+    }).join("");
+    const selBtn = $("#dayStrip button[aria-selected='true']");
+    if (selBtn) selBtn.scrollIntoView({ block: "nearest", inline: "center" });
+
+    const [, mm, dd] = state.day.split("-").map(Number);
+    $("#dayTitle").textContent = t("dayTitle", mm, dd, WEEK[new Date(year, mm - 1, dd).getDay()]);
+
+    const cards = state.cabins.map((cabin) => ({ cabin, c: cellInfo(cabin, state.day) }));
+    const order = (x) => x.c.kind === "val" ? (x.c.v > 0 ? 0 : 1) : x.c.kind === "loading" ? 2 : 3;
+    cards.sort((a, b) => order(a) - order(b) || (b.c.v || 0) - (a.c.v || 0));
+    const shown = state.onlyOpen ? cards.filter((x) => x.c.kind === "val" && x.c.v > 0) : cards;
+
+    $("#dayList").innerHTML = shown.length ? shown.map(({ cabin, c }) => {
+      const focus = state.focusCabin === cabin.name ? " focus" : "";
+      const cap = capacityFor(cabin);
+      if (c.kind === "val") {
+        const extra = c.day.queued ? t("queueShort", c.day.queued) : (cap ? t("cap", cap.beds, cap.tents) : "");
+        return `<li><button class="daycard ${c.level}${focus}" data-cabin="${encodeURIComponent(cabin.name)}" data-date="${state.day}" ` +
+          `aria-label="${esc(t("cellLabel", cabin.name, mm, dd, c.v))}"><span class="nm"><b>${esc(cabin.name)}</b><span>${esc(extra)}</span></span>` +
+          `<span class="num">${c.v === 0 ? esc(t("full")) : c.v}</span></button></li>`;
+      }
+      const sub = c.kind === "error" ? t(c.err.includes("系統維護中") ? "errSite" : "errLoad") : c.kind === "loading" ? t("loading") : t("noData");
+      return `<li><div class="daycard na${c.kind === "loading" ? " loading" : ""}${focus}"><span class="nm"><b>${esc(cabin.name)}</b>` +
+        `<span>${esc(sub)}</span></span><span class="num">—</span></div></li>`;
+    }).join("") : `<li class="empty">${esc(t(state.cabins.length ? "dayEmpty" : "loadingList"))}</li>`;
   }
 
   async function getJSON(url) {
@@ -1007,6 +1213,7 @@
   }
 
   const permitLabel = (p) => t("permits")[p] || p;
+  const permitShort = (p) => t("permitShort")[p] || permitLabel(p);
 
   function renderBaiyue() {
     const list = $("#byList");
@@ -1030,44 +1237,74 @@
     for (const [area, peaks] of groups) {
       html.push(`<section class="area-block"><h2>${esc(area)}<small>${esc(t("peaks", peaks.length))}</small></h2>`);
       for (const p of peaks) {
-        const badges = p.no_permit ? [`<span class="badge np">${esc(t("noPermit"))}</span>`]
+        // 列表只放精簡資訊；路線、軌跡、山屋等詳細內容點進去才在「路線詳情」面板顯示
+        const tags = p.no_permit ? [`<span class="badge np">${esc(t("noPermit"))}</span>`]
           : p.coverage === "未找到" ? [`<span class="badge miss">${esc(t("notFound"))}</span>`]
-          : p.required_permits.map((x) => `<span class="badge">${esc(permitLabel(x))}</span>`);
-        const LIMIT = 4;
-        const open = byState.expanded.has(p.name);
-        const rs = open ? p.routes : p.routes.slice(0, LIMIT);
-        const routes = rs.map((r) => {
-          const flag = r.can_apply !== "可申請" ? ` <span class="off">(${esc(t("cannot"))})</span>`
-            : r.today_status !== "本日開放" ? ` <span class="off">(${esc(t("closed"))})</span>` : "";
-          return `<a href="${esc(safeUrl(r.apply_url || HIKE + "open.aspx"))}" target="_blank" rel="noopener">${esc(r.name)}</a>${flag}`;
-        });
-        if (p.routes.length > LIMIT && !open) {
-          routes.push(`<button class="more" data-more="${esc(p.name)}">${esc(t("routesMore", p.routes.length - LIMIT))}</button>`);
-        }
-        const chips = p.cabins.map((c) =>
-          `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`);
-        const tr = p.tracks || [];
-        const track = tr.length
-          ? `<p class="track">${esc(t("trackLine", tr[0]))} <a href="/tracks/${encodeURIComponent(tr[0].file)}" download>${esc(t("gpx"))}</a>` +
-            (tr.length > 1 ? `<span class="more-tracks">${esc(t("moreTracks", tr.length - 1))}：` +
-              tr.slice(1, 4).map((x) => `<a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(x.name)}</a>`).join("、") + `</span>` : "") +
-            `</p>`
-          : `<p class="track none">${esc(t("noTrack"))}</p>`;
+          : p.required_permits.map((x) => `<span class="badge">${esc(permitShort(x))}</span>`);
+        const hint = [
+          p.routes.length ? t("hintRoutes", p.routes.length) : "",
+          (p.tracks || []).length ? t("hintGpx") : "",
+          p.cabins.length ? t("hintCabins", p.cabins.length) : "",
+        ].filter(Boolean).join("・");
         html.push(
-          `<article class="peak"><div class="rank">#${p.rank}</div>` +
-          `<div class="pname">${esc(p.name)}${abcBadge(p.abc, p.abc_note)}<span>${esc(t("height", p.height_m))}・${esc(p.district)}</span></div>` +
-          `<div class="body"><div class="badges">${badges.join("")}</div>` +
-          (routes.length ? `<div class="routes">${routes.join("")}</div>` : "") +
-          track +
-          (chips.length ? `<div class="chips" aria-label="${esc(t("cabinsLabel"))}">${chips.join("")}</div>` : "") +
-          (p.note ? `<p class="pnote">${esc(p.note)}</p>` : "") +
-          `</div></article>`
+          `<button class="peak" data-peak="${esc(p.name)}" aria-haspopup="dialog">` +
+          `<span class="rank">#${p.rank}</span>` +
+          `<span class="pname"><b>${esc(p.name)}${abcBadge(p.abc, p.abc_note)}</b><span>${esc(t("height", p.height_m))}・${esc(p.district)}</span></span>` +
+          `<span class="pmeta"><span class="badges">${tags.join("")}</span>${hint ? `<span class="hint">${esc(hint)}</span>` : ""}</span>` +
+          `<span class="go" aria-hidden="true">›</span></button>`
         );
       }
       html.push("</section>");
     }
     list.innerHTML = html.join("");
   }
+
+  // ---- 路線詳情面板（<dialog>）：官方路線、軌跡與 GPX、沿線山屋、注意事項 ----
+  function peakSheetHtml(p) {
+    const badges = p.no_permit ? [`<span class="badge np">${esc(t("noPermit"))}</span>`]
+      : p.coverage === "未找到" ? [`<span class="badge miss">${esc(t("notFound"))}</span>`]
+      : p.required_permits.map((x) => `<span class="badge">${esc(permitLabel(x))}</span>`);
+    const LIMIT = 6;
+    const open = byState.expanded.has(p.name);
+    const rs = open ? p.routes : p.routes.slice(0, LIMIT);
+    const routes = rs.map((r) => {
+      const flag = r.can_apply !== "可申請" ? `<span class="off">${esc(t("cannot"))}</span>`
+        : r.today_status !== "本日開放" ? `<span class="off">${esc(t("closed"))}</span>` : "";
+      return `<li><a href="${esc(safeUrl(r.apply_url || HIKE + "open.aspx"))}" target="_blank" rel="noopener">${esc(r.name)}</a>${flag}</li>`;
+    });
+    const more = p.routes.length > LIMIT && !open
+      ? `<button class="more" data-more="${esc(p.name)}">${esc(t("routesMore", p.routes.length - LIMIT))}</button>` : "";
+    const tr = p.tracks || [];
+    const tracks = tr.length
+      ? `<ul class="tracklist">${tr.slice(0, 4).map((x) =>
+          `<li><span>${esc(t("trackLine", x))}</span><a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></li>`).join("")}</ul>`
+      : `<p class="track none">${esc(t("noTrack"))}</p>`;
+    const chips = p.cabins.map((c) => `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`);
+    return (
+      `<header class="sheet-head"><h2 id="sheetTitle">${esc(p.name)}${abcBadge(p.abc, p.abc_note)}</h2>` +
+      `<p>#${p.rank}・${esc(t("height", p.height_m))}・${esc(p.district)}・${esc(p.area)}</p>` +
+      `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header>` +
+      `<div class="sheet-body">` +
+      `<section><h3>${esc(t("secPermits"))}</h3><div class="badges">${badges.join("")}</div>` +
+      (p.note ? `<p class="pnote">${esc(p.note)}</p>` : "") + `</section>` +
+      (routes.length ? `<section><h3>${esc(t("secRoutes"))}</h3><ul class="routelist">${routes.join("")}</ul>${more}</section>` : "") +
+      `<section><h3>${esc(t("secTracks"))}</h3>${tracks}</section>` +
+      (chips.length ? `<section><h3>${esc(t("secCabins"))}</h3><div class="chips">${chips.join("")}</div></section>` : "") +
+      `</div>`
+    );
+  }
+
+  let sheetPeak = null;
+  function openPeak(name) {
+    const p = state.baiyue?.peaks?.find((x) => x.name === name);
+    if (!p) return;
+    sheetPeak = name;
+    const dlg = $("#peakSheet");
+    dlg.innerHTML = peakSheetHtml(p);
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector(".sheet-body").scrollTop = 0;
+  }
+  function closePeak() { const dlg = $("#peakSheet"); if (dlg.open) dlg.close(); }
 
   // ---------------------------------------------------------------- 我的百岳
   const mine = { climbed: null, summary: null, error: null, q: "", todo: false, saveTimer: null, statusMsg: [] };
@@ -1339,6 +1576,18 @@
     $("#infoBtn").setAttribute("aria-expanded", String(open));
   });
   $("#onlyOpen").addEventListener("change", (e) => { state.onlyOpen = e.target.checked; render(); });
+  document.querySelectorAll("#modeSeg button").forEach((b) => b.addEventListener("click", () => {
+    state.mode = b.dataset.mode;
+    save(); hideDetail(); render();
+  }));
+  $("#dayStrip").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-day]");
+    if (!b) return;
+    state.day = b.dataset.day;
+    state.dayPicked = true;
+    hideDetail(); renderDay();
+  });
+  $("#dayList").addEventListener("click", (e) => { const b = e.target.closest("button.daycard"); if (b) showDetail(b); });
   $("#prev").addEventListener("click", () => { if (--state.month < 1) { state.month = 12; state.year--; } load(); });
   $("#next").addEventListener("click", () => { if (++state.month > 12) { state.month = 1; state.year++; } load(); });
   grid.addEventListener("click", (e) => { const b = e.target.closest("button.cell:not(.na)"); if (b) showDetail(b); });
@@ -1353,10 +1602,17 @@
   $("#byNeeds").addEventListener("change", (e) => { byState.needs = e.target.checked; renderBaiyue(); });
   $("#byAbc").addEventListener("change", (e) => { byState.abc = e.target.value; renderBaiyue(); });
   $("#byList").addEventListener("click", (e) => {
+    const row = e.target.closest("button.peak");
+    if (row) openPeak(row.dataset.peak);
+  });
+  $("#peakSheet").addEventListener("click", (e) => {
+    const dlg = $("#peakSheet");
+    if (e.target === dlg) { closePeak(); return; }  // 點面板外的背景關閉
+    if (e.target.closest("button.close")) { closePeak(); return; }
     const more = e.target.closest("button.more");
-    if (more) { byState.expanded.add(more.dataset.more); renderBaiyue(); return; }
+    if (more) { byState.expanded.add(more.dataset.more); openPeak(sheetPeak); return; }
     const chip = e.target.closest("button.chip");
-    if (chip) jumpToCabin(chip.dataset.park, chip.dataset.cabin);  // 從百岳跳到這個山屋的缺額
+    if (chip) { closePeak(); jumpToCabin(chip.dataset.park, chip.dataset.cabin); }  // 從百岳跳到這個山屋的缺額
   });
 
   $("#mineSuggest").addEventListener("click", (e) => {

@@ -86,7 +86,7 @@ def rt(rid, name, agency="玉管處", can_apply="可申請", today="本日開放
 BAIYUE = [
     peak(1, "玉山", "玉山群峰", routes=[rt("4", "玉山線單日往返"), rt("2", "2~5天(塔塔加 - 玉山線 - 塔塔加)")],
          cabins=[{"park": "玉山", "name": "排雲山莊"}], permits=["入園許可證（國家公園）", "入山許可證（警政署）"]),
-    peak(6, "秀姑巒山", "南二段", routes=[rt(str(i), f"路線{i}") for i in range(10, 16)],
+    peak(6, "秀姑巒山", "南二段", routes=[rt(str(i), f"路線{i}") for i in range(10, 18)],
          cabins=[{"park": "林業署", "name": "嘉明湖山屋/營地"}], permits=["入園許可證（國家公園）"], abc="B"),
     peak(37, "合歡山", "合歡群峰", coverage="不需申請", no_permit=True, note="通常不必申請入園證"),
     peak(44, "白姑大山", "白姑山群", coverage="未找到"),
@@ -129,9 +129,8 @@ def api_calls():
     return []
 
 
-@pytest.fixture
-def mocked(page: Page, server_url: str, api_calls: list):
-    """攔截 API 與外部字型，固定時間後開啟頁面。"""
+def install_mocks(page: Page, api_calls: list) -> None:
+    """攔截 API 與外部字型，並把瀏覽器時間固定在 FIXED_NOW。"""
 
     def handle_api(route: Route):
         url = urlparse(route.request.url)
@@ -210,6 +209,12 @@ def mocked(page: Page, server_url: str, api_calls: list):
     page.route("**/api/**", handle_api)
     page.route(re.compile(r"https://fonts\.(googleapis|gstatic)\.com/.*"), lambda r: r.abort())
     page.clock.set_fixed_time(FIXED_NOW)  # 每個測試都是全新的 browser context，localStorage 本來就是空的
+
+
+@pytest.fixture
+def mocked(page: Page, server_url: str, api_calls: list):
+    """桌機尺寸：安裝假資料後開啟頁面。"""
+    install_mocks(page, api_calls)
     page.goto(server_url)
     expect(page.locator("#status")).to_contain_text("資料時間")
     return page
@@ -362,19 +367,32 @@ def test_baiyue_view_lists_peaks(mocked: Page):
     expect(page.get_by_role("tab", name="百岳路線")).to_have_attribute("aria-selected", "true")
     expect(page.locator("#viewCabins")).to_be_hidden()
     expect(page.locator("#bySummary")).to_have_text("100 座中 2 座對到官方路線，1 座不需申請，1 座找不到；目前列出 4 座")
-    peaks = page.locator("article.peak")
+    peaks = page.locator("button.peak")
     expect(peaks).to_have_count(4)
+    # 列表只放精簡資訊：證件簡稱與提示，不放路線連結
     yushan = peaks.filter(has_text="玉山")
-    expect(yushan.locator(".badge")).to_have_text(["入園許可證（國家公園）", "入山許可證（警政署）"])
-    expect(yushan.get_by_role("link", name="玉山線單日往返")).to_have_attribute(
-        "href", "https://hike.taiwan.gov.tw/apply_1.aspx?search=4")
+    expect(yushan.locator(".badge")).to_have_text(["入園證", "入山證"])
+    expect(yushan.locator(".hint")).to_have_text("2 條路線・1 間山屋")
+    expect(page.locator("#byList a")).to_have_count(0)
     expect(peaks.filter(has_text="合歡山")).to_contain_text("通常不需申請")
     expect(peaks.filter(has_text="白姑大山")).to_contain_text("一站式找不到對應路線")
-    # 路線超過 4 條時先收起來
-    xiugu = peaks.filter(has_text="秀姑巒山")
-    expect(xiugu.locator(".routes a")).to_have_count(4)
-    xiugu.get_by_role("button", name="另外 2 條路線").click()
-    expect(xiugu.locator(".routes a")).to_have_count(6)
+    # 點進去才看到詳細內容
+    yushan.click()
+    sheet = page.locator("#peakSheet")
+    expect(sheet).to_be_visible()
+    expect(sheet.locator("h2")).to_contain_text("玉山")
+    expect(sheet.locator(".badge")).to_have_text(["入園許可證（國家公園）", "入山許可證（警政署）"])
+    expect(sheet.get_by_role("link", name="玉山線單日往返")).to_have_attribute(
+        "href", "https://hike.taiwan.gov.tw/apply_1.aspx?search=4")
+    page.keyboard.press("Escape")
+    expect(sheet).to_be_hidden()
+    # 路線超過 6 條時先收起來
+    peaks.filter(has_text="秀姑巒山").click()
+    expect(sheet.locator(".routelist a")).to_have_count(6)
+    sheet.get_by_role("button", name="另外 2 條路線").click()
+    expect(sheet.locator(".routelist a")).to_have_count(8)
+    sheet.get_by_role("button", name="關閉明細").click()
+    expect(sheet).to_be_hidden()
 
 
 def test_baiyue_filters(mocked: Page):
@@ -382,12 +400,12 @@ def test_baiyue_filters(mocked: Page):
     page.get_by_role("tab", name="百岳路線").click()
     view = page.locator("#viewBaiyue")
     view.get_by_placeholder("搜尋山名").fill("秀姑")
-    expect(page.locator("article.peak")).to_have_count(1)
+    expect(page.locator("button.peak")).to_have_count(1)
     view.get_by_placeholder("搜尋山名").fill("")
     view.get_by_label("只看需要申請的").check()
-    expect(page.locator("article.peak").filter(has_text="合歡山")).to_have_count(0)
+    expect(page.locator("button.peak").filter(has_text="合歡山")).to_have_count(0)
     page.locator("#byArea").select_option("南二段")
-    expect(page.locator("article.peak")).to_have_count(1)
+    expect(page.locator("button.peak")).to_have_count(1)
     page.locator("#byArea").select_option("")
     view.get_by_label("只看需要申請的").uncheck()
 
@@ -395,13 +413,13 @@ def test_baiyue_filters(mocked: Page):
 def test_baiyue_abc_badges_and_filter(mocked: Page):
     page = mocked
     page.get_by_role("tab", name="百岳路線").click()
-    xiugu = page.locator("article.peak").filter(has_text="秀姑巒山")
+    xiugu = page.locator("button.peak").filter(has_text="秀姑巒山")
     expect(xiugu.locator(".abc")).to_have_text("B")
     expect(xiugu.locator(".abc")).to_have_attribute("title", "舊制難度 B 級")
     page.locator("#byAbc").select_option("B")
-    expect(page.locator("article.peak")).to_have_count(1)
+    expect(page.locator("button.peak")).to_have_count(1)
     page.locator("#byAbc").select_option("A")
-    expect(page.locator("article.peak")).to_have_count(3)
+    expect(page.locator("button.peak")).to_have_count(3)
     expect(page.locator("#abcLegend")).to_contain_text("C+：高級縱走，有垂降及攀岩地形")
     expect(page.locator("#abcLegend")).to_contain_text("2021 年改用 0～6 級")
 
@@ -409,7 +427,9 @@ def test_baiyue_abc_badges_and_filter(mocked: Page):
 def test_baiyue_cabin_chip_opens_vacancies(mocked: Page, api_calls: list):
     page = mocked
     page.get_by_role("tab", name="百岳路線").click()
-    page.locator("article.peak").filter(has_text="秀姑巒山").get_by_role("button", name="嘉明湖山屋/營地").click()
+    page.locator("button.peak").filter(has_text="秀姑巒山").click()
+    page.locator("#peakSheet").get_by_role("button", name="嘉明湖山屋/營地").click()
+    expect(page.locator("#peakSheet")).to_be_hidden()
     expect(page.locator("#viewCabins")).to_be_visible()
     expect(page.locator('.park[data-park="林業署"]')).to_have_attribute("aria-pressed", "true")
     expect(page.locator("tr.focus th.cabin")).to_contain_text("嘉明湖山屋/營地")
@@ -433,7 +453,10 @@ def test_language_toggle(mocked: Page):
     expect(page.locator("#info h2")).to_have_text("Yushan National Park: rules and fees")
     # 百岳也是英文
     page.get_by_role("tab", name="Top 100 peaks").click()
-    expect(page.locator("article.peak").first).to_contain_text("National park entry permit")
+    expect(page.locator("button.peak").first).to_contain_text("Park permit")
+    page.locator("button.peak").first.click()
+    expect(page.locator("#peakSheet")).to_contain_text("National park entry permit")
+    page.keyboard.press("Escape")
     # 重新整理後記得語言；再切回中文
     page.reload()
     expect(page.locator("html")).to_have_attribute("lang", "en")
@@ -587,6 +610,47 @@ def test_park_choice_is_remembered(mocked: Page, server_url: str):
     page.locator('.park[data-park="雪霸"]').click()
     page.reload()
     expect(page.locator('.park[data-park="雪霸"]')).to_have_attribute("aria-pressed", "true")
+
+
+@pytest.fixture
+def phone(browser, server_url: str, api_calls: list):
+    """手機尺寸的新頁面（375×812，觸控）。"""
+    ctx = browser.new_context(viewport={"width": 375, "height": 812}, has_touch=True, is_mobile=True)
+    page = ctx.new_page()
+    page.on("dialog", lambda d: d.dismiss())
+    yield page
+    ctx.close()
+
+
+def test_phone_defaults_to_day_list(phone: Page, server_url: str, api_calls: list):
+    page = phone
+    install_mocks(page, api_calls)
+    page.goto(server_url)
+    expect(page.locator("#status")).to_contain_text("資料時間")
+    # 手機預設單日清單，月曆表格藏起來
+    expect(page.locator("#modeSeg button[data-mode=day]")).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#dayView")).to_be_visible()
+    expect(page.locator("#gridWrap")).to_be_hidden()
+    # 預設選到第一個有資料的日子（12/2），有缺額的排前面
+    expect(page.locator("#dayStrip button[aria-selected=true]")).to_contain_text("2")
+    cards = page.locator("button.daycard")
+    expect(cards.first).to_contain_text("排雲山莊")
+    expect(cards.first.locator(".num")).to_have_text("6")
+    cards.first.click()
+    expect(page.locator("#detail")).to_be_visible()
+    page.keyboard.press("Escape")
+    # 換一天：12/3 排雲額滿
+    page.locator("#dayStrip button[data-day='2026-12-03']").click()
+    expect(page.locator("#dayTitle")).to_contain_text("12 月 3 日")
+    expect(page.locator("button.daycard").filter(has_text="排雲山莊").locator(".num")).to_have_text("滿")
+    # 頁首精簡：園區副標藏起來；頁面不溢出
+    expect(page.locator(".park small").first).to_be_hidden()
+    assert page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth") <= 0
+    # 百岳詳情在手機上是底部面板
+    page.get_by_role("tab", name="百岳路線").click()
+    page.locator("button.peak").first.click()
+    box = page.locator("#peakSheet").bounding_box()
+    assert box and abs(box["y"] + box["height"] - 812) <= 2 and box["width"] >= 370
 
 
 def test_mobile_layout_has_no_page_overflow(mocked: Page):
