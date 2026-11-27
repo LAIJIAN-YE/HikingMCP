@@ -6,16 +6,16 @@
   "玉山北峰": {
    "file": "ap-5.gpx",
    "distance_km": 10.7,
-   "ascent_m": 1553,
-   "descent_m": 316,
+   "ascent_m": 1587,
+   "descent_m": 348,
    "trailhead": {
     "lat": 23.475752,
     "lon": 120.899971,
     "ele": 2609
    },
    "summit_ele_m": 3848,
-   "time_up_h": 7.15,
-   "round_trip_h": 12.64,
+   "time_up_h": 7.32,
+   "round_trip_h": 12.99,
    "via": [
     "玉山步道",
     "玉山西峰步道",
@@ -28,16 +28,16 @@
   "玉山南峰": {
    "file": "ap-4.gpx",
    "distance_km": 10.8,
-   "ascent_m": 1401,
-   "descent_m": 186,
+   "ascent_m": 1442,
+   "descent_m": 224,
    "trailhead": {
     "lat": 23.475752,
     "lon": 120.899971,
     "ele": 2609
    },
    "summit_ele_m": 3827,
-   "time_up_h": 6.39,
-   "round_trip_h": 11.16,
+   "time_up_h": 6.6,
+   "round_trip_h": 11.58,
    "via": [
     "玉山步道",
     "玉山西峰步道",
@@ -48,16 +48,16 @@
   "玉山東峰": {
    "file": "ap-3.gpx",
    "distance_km": 9.7,
-   "ascent_m": 1511,
-   "descent_m": 293,
+   "ascent_m": 1557,
+   "descent_m": 323,
    "trailhead": {
     "lat": 23.475752,
     "lon": 120.899971,
     "ele": 2609
    },
    "summit_ele_m": 3843,
-   "time_up_h": 6.84,
-   "round_trip_h": 12.05,
+   "time_up_h": 7.05,
+   "round_trip_h": 12.45,
    "via": [
     "玉山步道",
     "玉山西峰步道",
@@ -69,16 +69,16 @@
   "玉山前峰": {
    "file": "ap-71.gpx",
    "distance_km": 3.0,
-   "ascent_m": 627,
-   "descent_m": 17,
+   "ascent_m": 657,
+   "descent_m": 45,
    "trailhead": {
     "lat": 23.475752,
     "lon": 120.899971,
     "ele": 2609
    },
    "summit_ele_m": 3221,
-   "time_up_h": 2.49,
-   "round_trip_h": 4.18,
+   "time_up_h": 2.65,
+   "round_trip_h": 4.49,
    "via": [
     "玉山步道",
     "玉山前峰步道"
@@ -88,16 +88,16 @@
   "三叉山": {
    "file": "ap-28.gpx",
    "distance_km": 16.5,
-   "ascent_m": 2521,
-   "descent_m": 836,
+   "ascent_m": 2563,
+   "descent_m": 877,
    "trailhead": {
     "lat": 23.344293,
     "lon": 121.130579,
     "ele": 1799
    },
    "summit_ele_m": 3489,
-   "time_up_h": 12.13,
-   "round_trip_h": 22.02,
+   "time_up_h": 12.36,
+   "round_trip_h": 22.47,
    "via": [
     "新康橫斷",
     "嘉明湖國家步道"
@@ -107,16 +107,16 @@
   "東郡大山": {
    "file": "ap-15.gpx",
    "distance_km": 18.2,
-   "ascent_m": 2914,
-   "descent_m": 1860,
+   "ascent_m": 2935,
+   "descent_m": 1877,
    "trailhead": {
     "lat": 23.594517,
     "lon": 120.97938,
     "ele": 2534
    },
    "summit_ele_m": 3589,
-   "time_up_h": 15.71,
-   "round_trip_h": 30.01,
+   "time_up_h": 15.81,
+   "round_trip_h": 30.21,
    "via": [
     "丹大東郡橫斷"
    ],
@@ -125,7 +125,7 @@
   "北合歡山": {
    "file": "ap-34.gpx",
    "distance_km": 2.1,
-   "ascent_m": 459,
+   "ascent_m": 455,
    "descent_m": 0,
    "trailhead": {
     "lat": 24.165674,
@@ -133,8 +133,8 @@
     "ele": 2946
    },
    "summit_ele_m": 3409,
-   "time_up_h": 1.79,
-   "round_trip_h": 2.97,
+   "time_up_h": 1.78,
+   "round_trip_h": 2.95,
    "via": [
     "北合歡山步道"
    ],
@@ -143,16 +143,16 @@
   "劍山": {
    "file": "ap-64.gpx",
    "distance_km": 24.5,
-   "ascent_m": 2860,
-   "descent_m": 1792,
+   "ascent_m": 2932,
+   "descent_m": 1861,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3232,
-   "time_up_h": 16.18,
-   "round_trip_h": 30.93,
+   "time_up_h": 16.56,
+   "round_trip_h": 31.69,
    "via": [
     "雪東線",
     "聖稜線",
@@ -165,16 +165,16 @@
   "大劍山": {
    "file": "ap-18.gpx",
    "distance_km": 16.9,
-   "ascent_m": 2348,
-   "descent_m": 940,
+   "ascent_m": 2395,
+   "descent_m": 981,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3575,
-   "time_up_h": 11.82,
-   "round_trip_h": 21.76,
+   "time_up_h": 12.06,
+   "round_trip_h": 22.23,
    "via": [
     "雪東線",
     "聖稜線",
@@ -187,16 +187,16 @@
   "佳陽山": {
    "file": "ap-49.gpx",
    "distance_km": 22.1,
-   "ascent_m": 2699,
-   "descent_m": 1574,
+   "ascent_m": 2745,
+   "descent_m": 1622,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3286,
-   "time_up_h": 14.91,
-   "round_trip_h": 28.31,
+   "time_up_h": 15.15,
+   "round_trip_h": 28.81,
    "via": [
     "雪東線",
     "聖稜線",
@@ -209,16 +209,16 @@
   "小霸尖山": {
    "file": "ap-36.gpx",
    "distance_km": 20.2,
-   "ascent_m": 2525,
-   "descent_m": 1318,
+   "ascent_m": 2576,
+   "descent_m": 1371,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3367,
-   "time_up_h": 13.58,
-   "round_trip_h": 25.56,
+   "time_up_h": 13.86,
+   "round_trip_h": 26.11,
    "via": [
     "雪東線",
     "聖稜線",
@@ -229,16 +229,16 @@
   "加利山": {
    "file": "ap-86.gpx",
    "distance_km": 24.4,
-   "ascent_m": 1876,
-   "descent_m": 819,
+   "ascent_m": 2024,
+   "descent_m": 967,
    "trailhead": {
     "lat": 24.505386,
     "lon": 121.115762,
     "ele": 2051
    },
    "summit_ele_m": 3105,
-   "time_up_h": 10.94,
-   "round_trip_h": 20.47,
+   "time_up_h": 11.73,
+   "round_trip_h": 22.05,
    "via": [
     "大霸線"
    ],
@@ -247,16 +247,16 @@
   "雪山": {
    "file": "ap-2.gpx",
    "distance_km": 9.0,
-   "ascent_m": 1782,
-   "descent_m": 78,
+   "ascent_m": 1805,
+   "descent_m": 101,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3865,
-   "time_up_h": 7.23,
-   "round_trip_h": 12.19,
+   "time_up_h": 7.35,
+   "round_trip_h": 12.43,
    "via": [
     "雪東線"
    ],
@@ -265,16 +265,16 @@
   "大雪山": {
    "file": "ap-23.gpx",
    "distance_km": 29.7,
-   "ascent_m": 2260,
-   "descent_m": 1324,
+   "ascent_m": 2495,
+   "descent_m": 1554,
    "trailhead": {
     "lat": 24.279287,
     "lon": 121.025559,
     "ele": 2573
    },
    "summit_ele_m": 3514,
-   "time_up_h": 13.9,
-   "round_trip_h": 26.55,
+   "time_up_h": 15.14,
+   "round_trip_h": 29.03,
    "via": [
     "雪山西稜"
    ],
@@ -283,16 +283,16 @@
   "白姑大山": {
    "file": "ap-44.gpx",
    "distance_km": 7.6,
-   "ascent_m": 1613,
-   "descent_m": 289,
+   "ascent_m": 1635,
+   "descent_m": 305,
    "trailhead": {
     "lat": 24.185735,
     "lon": 121.164182,
     "ele": 1993
    },
    "summit_ele_m": 3323,
-   "time_up_h": 6.9,
-   "round_trip_h": 12.04,
+   "time_up_h": 7.01,
+   "round_trip_h": 12.24,
    "via": [
     "白姑大山山徑"
    ],
@@ -301,7 +301,7 @@
   "中雪山": {
    "file": "ap-79.gpx",
    "distance_km": 1.6,
-   "ascent_m": 669,
+   "ascent_m": 661,
    "descent_m": 0,
    "trailhead": {
     "lat": 24.348383,
@@ -309,8 +309,8 @@
     "ele": 2473
    },
    "summit_ele_m": 3161,
-   "time_up_h": 2.43,
-   "round_trip_h": 3.97,
+   "time_up_h": 2.4,
+   "round_trip_h": 3.93,
    "via": [
     "雪山西稜"
    ],
@@ -319,16 +319,16 @@
   "向陽山": {
    "file": "ap-17.gpx",
    "distance_km": 6.9,
-   "ascent_m": 1258,
-   "descent_m": 7,
+   "ascent_m": 1264,
+   "descent_m": 15,
    "trailhead": {
     "lat": 23.247673,
     "lon": 120.985796,
     "ele": 2319
    },
    "summit_ele_m": 3577,
-   "time_up_h": 5.07,
-   "round_trip_h": 8.47,
+   "time_up_h": 5.11,
+   "round_trip_h": 8.55,
    "via": [
     "嘉明湖國家步道"
    ],
@@ -337,16 +337,16 @@
   "奇萊主山": {
    "file": "ap-21.gpx",
    "distance_km": 8.9,
-   "ascent_m": 1018,
-   "descent_m": 577,
+   "ascent_m": 1072,
+   "descent_m": 627,
    "trailhead": {
     "lat": 24.139216,
     "lon": 121.287789,
     "ele": 3090
    },
    "summit_ele_m": 3535,
-   "time_up_h": 5.66,
-   "round_trip_h": 10.73,
+   "time_up_h": 5.94,
+   "round_trip_h": 11.28,
    "via": [
     "奇萊主北"
    ],
@@ -355,7 +355,7 @@
   "奇萊南峰": {
    "file": "ap-42.gpx",
    "distance_km": 2.5,
-   "ascent_m": 486,
+   "ascent_m": 485,
    "descent_m": 13,
    "trailhead": {
     "lat": 24.04583,
@@ -373,7 +373,7 @@
   "畢祿山": {
    "file": "ap-39.gpx",
    "distance_km": 1.5,
-   "ascent_m": 775,
+   "ascent_m": 779,
    "descent_m": 0,
    "trailhead": {
     "lat": 24.204581,
@@ -381,8 +381,8 @@
     "ele": 2577
    },
    "summit_ele_m": 3356,
-   "time_up_h": 2.77,
-   "round_trip_h": 4.51,
+   "time_up_h": 2.78,
+   "round_trip_h": 4.53,
    "via": [
     "畢祿山步道"
    ],
@@ -391,16 +391,16 @@
   "羊頭山": {
    "file": "ap-96.gpx",
    "distance_km": 3.1,
-   "ascent_m": 1064,
-   "descent_m": 96,
+   "ascent_m": 1088,
+   "descent_m": 111,
    "trailhead": {
     "lat": 24.194056,
     "lon": 121.384576,
     "ele": 2022
    },
    "summit_ele_m": 3007,
-   "time_up_h": 4.13,
-   "round_trip_h": 6.97,
+   "time_up_h": 4.24,
+   "round_trip_h": 7.17,
    "via": [
     "羊頭山步道",
     "畢祿羊頭縱走"
@@ -410,16 +410,16 @@
   "能高山": {
    "file": "ap-62.gpx",
    "distance_km": 4.5,
-   "ascent_m": 612,
-   "descent_m": 140,
+   "ascent_m": 638,
+   "descent_m": 167,
    "trailhead": {
     "lat": 24.026611,
     "lon": 121.279052,
     "ele": 2758
    },
    "summit_ele_m": 3231,
-   "time_up_h": 2.88,
-   "round_trip_h": 5.13,
+   "time_up_h": 3.02,
+   "round_trip_h": 5.42,
    "via": [
     "能高安東軍縱走"
    ],
@@ -428,16 +428,16 @@
   "雪山北峰": {
    "file": "ap-10.gpx",
    "distance_km": 13.1,
-   "ascent_m": 1961,
-   "descent_m": 457,
+   "ascent_m": 2011,
+   "descent_m": 503,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3669,
-   "time_up_h": 9.09,
-   "round_trip_h": 16.18,
+   "time_up_h": 9.35,
+   "round_trip_h": 16.69,
    "via": [
     "雪東線",
     "聖稜線"
@@ -447,16 +447,16 @@
   "雪山東峰": {
    "file": "ap-75.gpx",
    "distance_km": 3.8,
-   "ascent_m": 1014,
-   "descent_m": 0,
+   "ascent_m": 1020,
+   "descent_m": 4,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3177,
-   "time_up_h": 3.86,
-   "round_trip_h": 6.36,
+   "time_up_h": 3.88,
+   "round_trip_h": 6.41,
    "via": [
     "雪東線"
    ],
@@ -465,16 +465,16 @@
   "頭鷹山": {
    "file": "ap-26.gpx",
    "distance_km": 33.9,
-   "ascent_m": 2606,
-   "descent_m": 1687,
+   "ascent_m": 2855,
+   "descent_m": 1933,
    "trailhead": {
     "lat": 24.279287,
     "lon": 121.025559,
     "ele": 2573
    },
    "summit_ele_m": 3495,
-   "time_up_h": 16.3,
-   "round_trip_h": 31.38,
+   "time_up_h": 17.63,
+   "round_trip_h": 34.02,
    "via": [
     "雪山西稜"
    ],
@@ -483,16 +483,16 @@
   "北大武山": {
    "file": "ap-90.gpx",
    "distance_km": 3.7,
-   "ascent_m": 962,
-   "descent_m": 33,
+   "ascent_m": 960,
+   "descent_m": 41,
    "trailhead": {
     "lat": 22.614689,
     "lon": 120.740239,
     "ele": 2105
    },
    "summit_ele_m": 3057,
-   "time_up_h": 3.74,
-   "round_trip_h": 6.24,
+   "time_up_h": 3.75,
+   "round_trip_h": 6.27,
    "via": [
     "北大武登山步道"
    ],
@@ -501,16 +501,16 @@
   "安東軍山": {
    "file": "ap-95.gpx",
    "distance_km": 14.4,
-   "ascent_m": 2115,
-   "descent_m": 389,
+   "ascent_m": 2143,
+   "descent_m": 413,
    "trailhead": {
     "lat": 23.94378,
     "lon": 121.193063,
     "ele": 1321
    },
    "summit_ele_m": 3053,
-   "time_up_h": 9.63,
-   "round_trip_h": 16.95,
+   "time_up_h": 9.77,
+   "round_trip_h": 17.23,
    "via": [
     "能高安東軍縱走"
    ],
@@ -519,16 +519,16 @@
   "卓社大山": {
    "file": "ap-40.gpx",
    "distance_km": 5.0,
-   "ascent_m": 1297,
-   "descent_m": 46,
+   "ascent_m": 1310,
+   "descent_m": 55,
    "trailhead": {
     "lat": 23.853429,
     "lon": 121.078375,
     "ele": 2081
    },
    "summit_ele_m": 3336,
-   "time_up_h": 5.04,
-   "round_trip_h": 8.41,
+   "time_up_h": 5.1,
+   "round_trip_h": 8.52,
    "via": [
     "干卓萬群峰"
    ],
@@ -537,16 +537,16 @@
   "干卓萬山": {
    "file": "ap-56.gpx",
    "distance_km": 11.3,
-   "ascent_m": 1924,
-   "descent_m": 168,
+   "ascent_m": 1932,
+   "descent_m": 171,
    "trailhead": {
     "lat": 23.931364,
     "lon": 121.09278,
     "ele": 1504
    },
    "summit_ele_m": 3269,
-   "time_up_h": 8.17,
-   "round_trip_h": 13.99,
+   "time_up_h": 8.2,
+   "round_trip_h": 14.05,
    "via": [
     "干卓萬群峰"
    ],
@@ -555,16 +555,16 @@
   "秀姑巒山": {
    "file": "ap-6.gpx",
    "distance_km": 4.2,
-   "ascent_m": 969,
-   "descent_m": 12,
+   "ascent_m": 966,
+   "descent_m": 13,
    "trailhead": {
     "lat": 23.486398,
     "lon": 121.027149,
     "ele": 2847
    },
    "summit_ele_m": 3813,
-   "time_up_h": 3.78,
-   "round_trip_h": 6.28,
+   "time_up_h": 3.77,
+   "round_trip_h": 6.26,
    "via": [
     "馬博橫斷"
    ],
@@ -573,16 +573,16 @@
   "白石山": {
    "file": "ap-87.gpx",
    "distance_km": 19.4,
-   "ascent_m": 2580,
-   "descent_m": 812,
+   "ascent_m": 2628,
+   "descent_m": 853,
    "trailhead": {
     "lat": 23.94378,
     "lon": 121.193063,
     "ele": 1321
    },
    "summit_ele_m": 3098,
-   "time_up_h": 12.65,
-   "round_trip_h": 22.94,
+   "time_up_h": 12.89,
+   "round_trip_h": 23.41,
    "via": [
     "能高安東軍縱走"
    ],
@@ -591,16 +591,16 @@
   "萬東山西峰": {
    "file": "ap-63.gpx",
    "distance_km": 17.1,
-   "ascent_m": 2303,
-   "descent_m": 571,
+   "ascent_m": 2319,
+   "descent_m": 585,
    "trailhead": {
     "lat": 23.931364,
     "lon": 121.09278,
     "ele": 1504
    },
    "summit_ele_m": 3242,
-   "time_up_h": 10.95,
-   "round_trip_h": 19.6,
+   "time_up_h": 11.03,
+   "round_trip_h": 19.76,
    "via": [
     "干卓萬群峰"
    ],
@@ -609,16 +609,16 @@
   "牧山": {
    "file": "ap-69.gpx",
    "distance_km": 14.1,
-   "ascent_m": 2120,
-   "descent_m": 408,
+   "ascent_m": 2128,
+   "descent_m": 410,
    "trailhead": {
     "lat": 23.931364,
     "lon": 121.09278,
     "ele": 1504
    },
    "summit_ele_m": 3226,
-   "time_up_h": 9.64,
-   "round_trip_h": 17.0,
+   "time_up_h": 9.67,
+   "round_trip_h": 17.05,
    "via": [
     "干卓萬群峰"
    ],
@@ -627,16 +627,16 @@
   "火石山": {
    "file": "ap-50.gpx",
    "distance_km": 17.7,
-   "ascent_m": 2144,
-   "descent_m": 1010,
+   "ascent_m": 2178,
+   "descent_m": 1046,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3295,
-   "time_up_h": 11.38,
-   "round_trip_h": 21.25,
+   "time_up_h": 11.57,
+   "round_trip_h": 21.63,
    "via": [
     "雪東線",
     "聖稜線",
@@ -649,16 +649,16 @@
   "馬利加南山": {
    "file": "ap-20.gpx",
    "distance_km": 26.7,
-   "ascent_m": 3207,
-   "descent_m": 958,
+   "ascent_m": 3301,
+   "descent_m": 1048,
    "trailhead": {
     "lat": 23.412972,
     "lon": 121.244528,
     "ele": 1259
    },
    "summit_ele_m": 3520,
-   "time_up_h": 15.95,
-   "round_trip_h": 28.89,
+   "time_up_h": 16.44,
+   "round_trip_h": 29.88,
    "via": [
     "馬博橫斷"
    ],
@@ -667,16 +667,16 @@
   "丹大山": {
    "file": "ap-47.gpx",
    "distance_km": 25.0,
-   "ascent_m": 2664,
-   "descent_m": 860,
+   "ascent_m": 2747,
+   "descent_m": 944,
    "trailhead": {
     "lat": 23.535064,
     "lon": 121.27432,
     "ele": 1502
    },
    "summit_ele_m": 3305,
-   "time_up_h": 13.72,
-   "round_trip_h": 25.04,
+   "time_up_h": 14.17,
+   "round_trip_h": 25.93,
    "via": [
     "丹大東郡橫斷",
     "南三段橫斷"
@@ -686,16 +686,16 @@
   "玉山西峰": {
    "file": "ap-25.gpx",
    "distance_km": 9.2,
-   "ascent_m": 1062,
-   "descent_m": 159,
+   "ascent_m": 1091,
+   "descent_m": 188,
    "trailhead": {
     "lat": 23.475752,
     "lon": 120.899971,
     "ele": 2609
    },
    "summit_ele_m": 3506,
-   "time_up_h": 5.01,
-   "round_trip_h": 8.81,
+   "time_up_h": 5.16,
+   "round_trip_h": 9.12,
    "via": [
     "玉山步道",
     "玉山西峰步道"
@@ -705,16 +705,16 @@
   "玉山": {
    "file": "ap-1.gpx",
    "distance_km": 8.8,
-   "ascent_m": 1421,
-   "descent_m": 105,
+   "ascent_m": 1450,
+   "descent_m": 138,
    "trailhead": {
     "lat": 23.475752,
     "lon": 120.899971,
     "ele": 2609
    },
    "summit_ele_m": 3921,
-   "time_up_h": 6.04,
-   "round_trip_h": 10.33,
+   "time_up_h": 6.21,
+   "round_trip_h": 10.66,
    "via": [
     "玉山步道",
     "玉山西峰步道",
@@ -726,16 +726,16 @@
   "光頭山": {
    "file": "ap-94.gpx",
    "distance_km": 23.5,
-   "ascent_m": 2890,
-   "descent_m": 1153,
+   "ascent_m": 2941,
+   "descent_m": 1203,
    "trailhead": {
     "lat": 23.94378,
     "lon": 121.193063,
     "ele": 1321
    },
    "summit_ele_m": 3061,
-   "time_up_h": 14.87,
-   "round_trip_h": 27.42,
+   "time_up_h": 15.14,
+   "round_trip_h": 27.96,
    "via": [
     "能高安東軍縱走"
    ],
@@ -744,16 +744,16 @@
   "大霸尖山": {
    "file": "ap-29.gpx",
    "distance_km": 19.9,
-   "ascent_m": 2493,
-   "descent_m": 1315,
+   "ascent_m": 2541,
+   "descent_m": 1361,
    "trailhead": {
     "lat": 24.385729,
     "lon": 121.298846,
     "ele": 2158
    },
    "summit_ele_m": 3334,
-   "time_up_h": 13.43,
-   "round_trip_h": 25.28,
+   "time_up_h": 13.68,
+   "round_trip_h": 25.78,
    "via": [
     "雪東線",
     "聖稜線",
@@ -764,16 +764,16 @@
   "馬博拉斯山": {
    "file": "ap-7.gpx",
    "distance_km": 5.5,
-   "ascent_m": 910,
-   "descent_m": 193,
+   "ascent_m": 941,
+   "descent_m": 217,
    "trailhead": {
     "lat": 23.548384,
     "lon": 121.0325,
     "ele": 3027
    },
    "summit_ele_m": 3751,
-   "time_up_h": 4.1,
-   "round_trip_h": 7.25,
+   "time_up_h": 4.25,
+   "round_trip_h": 7.54,
    "via": [
     "馬博橫斷"
    ],
@@ -782,16 +782,16 @@
   "志佳陽大山": {
    "file": "ap-54.gpx",
    "distance_km": 7.4,
-   "ascent_m": 1787,
-   "descent_m": 28,
+   "ascent_m": 1797,
+   "descent_m": 35,
    "trailhead": {
     "lat": 24.319951,
     "lon": 121.287357,
     "ele": 1571
    },
    "summit_ele_m": 3334,
-   "time_up_h": 6.93,
-   "round_trip_h": 11.52,
+   "time_up_h": 6.98,
+   "round_trip_h": 11.61,
    "via": [
     "志佳陽線"
    ],

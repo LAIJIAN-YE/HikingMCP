@@ -41,11 +41,16 @@ def test_resample_spacing():
 def test_climb_ignores_noise_and_counts_real_gain():
     flat_noise = [3000, 3002, 2999, 3001, 3000, 3003, 3000]
     assert bt.climb(flat_noise) == (0.0, 0.0)
-    # 接近真實取樣：每點高差 10 m，上升 1000 m 再下降 500 m；三點平滑只會在頂點少算幾公尺
+    # 接近真實取樣：每點高差 10 m，上升 1000 m 再下降 500 m；中位數濾波只會在頂點與端點少算一格
     profile = [2000 + 10 * i for i in range(101)] + [3000 - 10 * i for i in range(1, 51)]
     up, down = bt.climb(profile)
-    assert abs(up - 1000) <= 30 and abs(down - 500) <= 15
+    assert abs(up - 1000) <= 25 and abs(down - 500) <= 25
     assert bt.climb([None, 3000, None]) == (0.0, 0.0)
+    # 懸崖邊單點跳動（雜訊）要濾掉；連續兩點以上的真實下凹要算進下降，不能變成 0
+    spike = [2000, 2010, 2020, 1980, 2040, 2050, 2060]
+    assert bt.climb(spike)[1] == 0
+    dip = [2000, 2010, 2020, 2000, 1995, 2030, 2040, 2050]
+    assert bt.climb(dip)[1] > 0   # 真實下凹會保留（中位數會稍微壓縮深度）
 
 
 # ---- 資料檔（scripts/build_tracks.py 的產出）

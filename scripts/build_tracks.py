@@ -29,7 +29,7 @@ BBOX = "(22.2,120.5,24.8,121.7)"
 NEAR_M = 400        # 軌跡經過山頂多少公尺內，算這條路線會到這座山
 SAMPLE_M = 50       # 取海拔的間距
 GAP_M = 250         # 路段之間超過這個距離就斷開成新的 trkseg
-HYSTERESIS_M = 5    # 爬升計算的雜訊門檻
+HYSTERESIS_M = 3    # 爬升計算的門檻（先做 3 點中位數濾波）
 
 # 只取高山登山路線（OSM 上的 relation 名稱 → id），其餘郊山步道不需要
 RELATIONS = {
@@ -176,10 +176,12 @@ def climb(elev: list[float | None]) -> tuple[float, float]:
     vals = [e for e in elev if e is not None]
     if len(vals) < 2:
         return 0.0, 0.0
-    sm = [sum(vals[max(0, i - 1): i + 2]) / len(vals[max(0, i - 1): i + 2]) for i in range(len(vals))]  # 3 點平滑
+    # 3 點中位數濾波：去掉單點的跳動（步道沿著懸崖時，30 公尺網格常有忽高忽低的雜訊），
+    # 但保留連續兩點以上的真實起伏；平均值平滑會把小起伏也抹平，造成「下降 0」。
+    med = [sorted(vals[max(0, i - 1): i + 2])[len(vals[max(0, i - 1): i + 2]) // 2] for i in range(len(vals))]
     up = down = 0.0
-    ref = sm[0]
-    for v in sm[1:]:
+    ref = med[0]
+    for v in med[1:]:
         if v - ref >= HYSTERESIS_M:
             up += v - ref
             ref = v

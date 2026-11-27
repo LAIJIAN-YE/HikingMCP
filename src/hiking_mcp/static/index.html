@@ -747,6 +747,9 @@
   }
 
   // ---------------------------------------------------------------- 文字（中／英）
+  // 下降太小（< 30 公尺）而路線又長：地形網格量不到更細的起伏，不要寫成 0
+  const downZh = (d, km) => (d < 30 && km >= 2 ? "下降 < 30 公尺（小起伏低於地形資料解析度）" : `下降 ${d} 公尺`);
+  const downEn = (d, km) => (d < 30 && km >= 2 ? "under 30 m down (small dips are below the terrain data's resolution)" : `${d} m down`);
   const STR = {
     zh: {
       title: "山屋名額", viewsLabel: "切換頁面", viewCabins: "山屋名額", viewBaiyue: "百岳路線",
@@ -1024,7 +1027,7 @@
     foodReview: "Google 評價", foodNav: "導航", back: "返回", mapLoading: "地圖載入中…", mapFail: "地圖載入失敗，請直接用下面的清單。",
     foodNote: "店家來自 OpenStreetMap（ODbL），取登山口往最近便利商店（下山往鄉鎮）方向 1.5 公里走廊內，以直線近似，不是實際行車路線；沒有評分，評價與營業時間請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
     lgTrailhead: "登山口", lgStore: "便利商店", lgFood: "美食",
-    apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `登山口來回 ${Math.round(a.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${a.ascent_m + a.descent_m} 公尺（上山段 ${a.distance_km} 公里：上升 ${a.ascent_m}、下降 ${a.descent_m} 公尺）`,
+    apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `登山口來回 ${Math.round(a.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${a.ascent_m + a.descent_m} 公尺（上山段 ${a.distance_km} 公里：上升 ${a.ascent_m}、${downZh(a.descent_m, a.distance_km)}）`,
     apVia: (v) => `經 ${v}`, apSegments: "沿途路段（OpenStreetMap 路線）", apTitleSingle: "單攻 GPX（登山口 → 山頂，原路來回）",
     traverseN: (n) => `縱走／長路線（${n} 條，含這座山的整段路線）`, noSingle: "OpenStreetMap 上沒有這座山的單攻路線，只有經過它的縱走路線。",
     apNote: "把 OSM 上的百岳路線接起來，從道路旁的登山口算到山頂；多日行程為總步行時間，不含休息與住宿。實際常用登山口可能不同。",
@@ -1065,7 +1068,7 @@
     foodReview: "Google reviews", foodNav: "Navigate", back: "Back", mapLoading: "Loading map…", mapFail: "The map couldn't load; use the list below.",
     foodNote: "Places come from OpenStreetMap (ODbL): within a 1.5 km corridor from the trailhead toward the nearest convenience store (the way down to town), as a straight-line approximation, not the actual driving route. There are no ratings; check reviews and opening hours with \"Google reviews\". Map © OpenFreeMap, © OpenStreetMap contributors.",
     lgTrailhead: "Trailhead", lgStore: "Convenience store", lgFood: "Food",
-    apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `Round trip from the trailhead ${Math.round(a.distance_km * 20) / 10} km, total climb = total descent ≈ ${a.ascent_m + a.descent_m} m (way up ${a.distance_km} km: ${a.ascent_m} m up, ${a.descent_m} m down)`,
+    apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `Round trip from the trailhead ${Math.round(a.distance_km * 20) / 10} km, total climb = total descent ≈ ${a.ascent_m + a.descent_m} m (way up ${a.distance_km} km: ${a.ascent_m} m up, ${downEn(a.descent_m, a.distance_km)})`,
     apVia: (v) => `Via ${v}`, apSegments: "Route segments (OpenStreetMap)", apTitleSingle: "Summit-only GPX (trailhead → summit, same way back)",
     traverseN: (n) => `Traverses / long routes (${n}, the whole route that passes this peak)`, noSingle: "OpenStreetMap has no summit-only route for this peak, only traverses that pass it.",
     apNote: "OSM routes for the Top 100 are joined together and measured from a roadside trailhead to the summit. Multi-day routes show total walking time without breaks or overnight stops. The trailhead most people use may differ.",
@@ -1092,7 +1095,7 @@
     secAdmin: "管理單位", secLinks: "更多資訊", secNote: "備註", factPave: "鋪面", factSystem: "步道系統",
     colRoute: "登頂路線", colGpx: "GPX", roadSummit: "車道可達山頂附近", noRoute: "—",
     smallTrack: (k, a) => `${k} 公里・上升 ${a} 公尺`, secSmallTrack: "登頂路線（最近車道 → 山頂）", summitMap: "山頂位置",
-    smallTrackLine: (x) => `登山口來回 ${Math.round(x.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${x.ascent_m + x.descent_m} 公尺（去程上升 ${x.ascent_m}、下降 ${x.descent_m}）；登山口海拔約 ${x.start_ele_m} 公尺`,
+    smallTrackLine: (x) => `登山口來回 ${Math.round(x.distance_km * 20) / 10} 公里，總上升＝總下降 約 ${x.ascent_m + x.descent_m} 公尺（去程上升 ${x.ascent_m}、${downZh(x.descent_m, x.distance_km)}）；登山口海拔約 ${x.start_ele_m} 公尺`,
     trailheadMap: "登山口地圖", noSmallTrack: "OpenStreetMap 路網在山頂附近找不到可步行的路，暫無軌跡。",
     smallTrackNote: "路線由 OpenStreetMap 路網自動算出「最近可開車抵達的道路 → 山頂」的最短步行路徑（單程），不一定是最熱門的登山口；海拔為 SRTM 30 公尺估算，矮山與陡坡誤差較大。© OpenStreetMap contributors（ODbL）。",
     smallNote: "小百岳清單整理自維基百科「台灣小百岳」（CC BY-SA 4.0），引用教育部體育署 i 運動資訊平台。郊山多無管制，但仍請注意天候與路況。",
@@ -1116,7 +1119,7 @@
     secAdmin: "Managed by", secLinks: "More", secNote: "Note", factPave: "Surface", factSystem: "Trail system",
     colRoute: "Summit route", colGpx: "GPX", roadSummit: "Road reaches near the top", noRoute: "—",
     smallTrack: (k, a) => `${k} km, ${a} m up`, secSmallTrack: "Summit route (nearest road → summit)", summitMap: "Summit location",
-    smallTrackLine: (x) => `Round trip from the trailhead ${Math.round(x.distance_km * 20) / 10} km, total climb = total descent ≈ ${x.ascent_m + x.descent_m} m (way in: ${x.ascent_m} m up, ${x.descent_m} m down); trailhead at about ${x.start_ele_m} m`,
+    smallTrackLine: (x) => `Round trip from the trailhead ${Math.round(x.distance_km * 20) / 10} km, total climb = total descent ≈ ${x.ascent_m + x.descent_m} m (way in: ${x.ascent_m} m up, ${downEn(x.descent_m, x.distance_km)}); trailhead at about ${x.start_ele_m} m`,
     trailheadMap: "Trailhead map", noSmallTrack: "No walkable path near the summit on OpenStreetMap yet, so there is no track.",
     smallTrackNote: "Routes are computed from the OpenStreetMap path network as the shortest walk from the nearest drivable road to the summit (one way). It may not be the most popular trailhead. Elevation is an SRTM 30 m estimate and is less accurate on small, steep hills. © OpenStreetMap contributors (ODbL).",
     smallNote: "Small 100 list from the Chinese Wikipedia article (CC BY-SA 4.0), citing the Sports Administration's i-Sport platform. Names stay in Chinese. Most hills have no controls, but check weather and trail conditions.",
@@ -2358,13 +2361,13 @@
     plan.result = rows.flatMap(splitRow);
     renderPlanResult();
   }
-  // 累積上升下降（3 點平滑、5 公尺門檻，與後端一致）
+  // 累積上升下降：3 點中位數濾波＋3 公尺門檻（與後端一致）
   function climbOf(eles) {
-    const v = eles.filter((e) => e != null);
-    if (v.length < 2) return [0, 0];
-    const sm = v.map((_, i) => { const w = v.slice(Math.max(0, i - 1), i + 2); return w.reduce((a, b) => a + b, 0) / w.length; });
-    let up = 0, down = 0, ref = sm[0];
-    for (const x of sm.slice(1)) { if (x - ref >= 5) { up += x - ref; ref = x; } else if (ref - x >= 5) { down += ref - x; ref = x; } }
+    const raw = eles.filter((e) => e != null);
+    if (raw.length < 2) return [0, 0];
+    const v = raw.map((_, i) => { const w = raw.slice(Math.max(0, i - 1), i + 2).sort((a, b) => a - b); return w[Math.floor(w.length / 2)]; });
+    let up = 0, down = 0, ref = v[0];
+    for (const x of v.slice(1)) { if (x - ref >= 3) { up += x - ref; ref = x; } else if (ref - x >= 3) { down += ref - x; ref = x; } }
     return [up, down];
   }
   const segOf = (from, to, pts) => {
