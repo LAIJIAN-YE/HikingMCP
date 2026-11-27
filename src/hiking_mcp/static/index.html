@@ -196,6 +196,8 @@
   .mine-head .count { font: 900 clamp(48px, 8vw, 88px)/0.95 "Noto Serif TC", serif; display: flex; align-items: baseline; gap: 8px; }
   .minetabs { margin: 14px 0 0; }
   .ytrow { padding-top: 10px; }
+  details.traverse { margin: 8px 0; }
+  details.traverse summary { cursor: pointer; color: var(--lake); font-size: 13.5px; padding: 4px 0; }
   .mine-head .count span { font-size: .32em; color: var(--muted); font-weight: 600; }
   .mine-meta { flex: 1; min-width: 240px; }
   .ticks { display: grid; grid-template-columns: repeat(50, 1fr); gap: 2px; max-width: 640px; }
@@ -950,7 +952,8 @@
     foodNote: "店家來自 OpenStreetMap（ODbL），取登山口往最近便利商店（下山往鄉鎮）方向 1.5 公里走廊內，以直線近似，不是實際行車路線；沒有評分，評價與營業時間請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
     lgTrailhead: "登山口", lgStore: "便利商店", lgFood: "美食",
     apTitle: (h) => `從登山口（海拔約 ${h} 公尺）到山頂`, apLine: (a) => `${a.distance_km} 公里，上升約 ${a.ascent_m} 公尺、下降約 ${a.descent_m} 公尺`,
-    apVia: (v) => `經 ${v}`, apSegments: "沿途路段（OpenStreetMap 路線）",
+    apVia: (v) => `經 ${v}`, apSegments: "沿途路段（OpenStreetMap 路線）", apTitleSingle: "單攻 GPX（登山口 → 山頂，原路來回）",
+    traverseN: (n) => `縱走／長路線（${n} 條，含這座山的整段路線）`, noSingle: "OpenStreetMap 上沒有這座山的單攻路線，只有經過它的縱走路線。",
     apNote: "把 OSM 上的百岳路線接起來，從道路旁的登山口算到山頂；多日行程為總步行時間，不含休息與住宿。實際常用登山口可能不同。",
     hoursN: (n) => `${n} 小時`, hoursRange: (a, b) => `${a}～${b} 小時`,
     calibTitle: "用參考時間校正我的速度", calibKm: "距離（公里）", calibUp: "上升（公尺）", calibDown: "下降（公尺）", calibRef: "參考時間（小時）",
@@ -990,7 +993,8 @@
     foodNote: "Places come from OpenStreetMap (ODbL): within a 1.5 km corridor from the trailhead toward the nearest convenience store (the way down to town), as a straight-line approximation, not the actual driving route. There are no ratings; check reviews and opening hours with \"Google reviews\". Map © OpenFreeMap, © OpenStreetMap contributors.",
     lgTrailhead: "Trailhead", lgStore: "Convenience store", lgFood: "Food",
     apTitle: (h) => `From the trailhead (about ${h} m) to the summit`, apLine: (a) => `${a.distance_km} km, about ${a.ascent_m} m up and ${a.descent_m} m down`,
-    apVia: (v) => `Via ${v}`, apSegments: "Route segments (OpenStreetMap)",
+    apVia: (v) => `Via ${v}`, apSegments: "Route segments (OpenStreetMap)", apTitleSingle: "Summit-only GPX (trailhead → summit, same way back)",
+    traverseN: (n) => `Traverses / long routes (${n}, the whole route that passes this peak)`, noSingle: "OpenStreetMap has no summit-only route for this peak, only traverses that pass it.",
     apNote: "OSM routes for the Top 100 are joined together and measured from a roadside trailhead to the summit. Multi-day routes show total walking time without breaks or overnight stops. The trailhead most people use may differ.",
     hoursN: (n) => `${n} h`, hoursRange: (a, b) => `${a}–${b} h`,
     calibTitle: "Calibrate my pace with a reference time", calibKm: "Distance (km)", calibUp: "Climb (m)", calibDown: "Descent (m)", calibRef: "Reference time (h)",
@@ -1589,7 +1593,7 @@
           : p.coverage === "未找到" ? [`<span class="badge miss">${esc(t("notFound"))}</span>`]
           : p.required_permits.map((x) => `<span class="badge">${esc(permitShort(x))}</span>`);
         // 手機只給數量摘要；電腦畫面寬，直接把第一條軌跡的距離爬升與山屋名稱列出來
-        const tr0 = p.approach || (p.tracks || [])[0];
+        const tr0 = p.approach || (p.tracks || []).find((x) => x.distance_km <= 15);   // 縱走路線不拿來當這座山的距離
         const hint = (device() === "desktop" ? [
           p.routes.length ? t("hintRoutes", p.routes.length) : "",
           tr0 ? t("trackShort", tr0.distance_km, tr0.ascent_m) : "",
@@ -1635,17 +1639,25 @@
       `<span class="rm">${esc(t("apLine", ap))}</span><span class="timeline">${esc(timeText(ap, true))}</span>` +
       `<span class="rm">${esc(t("apVia", ap.via.slice(0, 3).join("、") + (ap.via.length > 3 ? "…" : "")))}</span>` +
       `<span class="linkrow">${thLinks(ap.trailhead.lat, ap.trailhead.lon, t("navAt", ap.trailhead.ele), p.name)}` +
-      `<a href="/tracks/${encodeURIComponent(ap.file)}" download>GPX</a></span></li></ul>` +
+      `<a href="/tracks/${encodeURIComponent(ap.file)}" download>${esc(t("apTitleSingle"))}</a></span></li></ul>` +
       `<p class="pnote">${esc(t("apNote"))}</p><h3>${esc(t("apSegments"))}</h3>` : "";
-    const tracks = tr.length
-      ? apCard + (lowTh && !ap ? `<div class="linkrow navrow">${thLinks(lowTh.lat, lowTh.lon, lowTh.ele != null ? t("navAt", lowTh.ele) : t("nav"), p.name)}</div>` : "") +
-        `<ul class="routecards">${tr.map((x) => {
-          const th = (x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
-          return `<li><span class="rt">${effBadge(x)}${altBadge(x)} ${esc(x.name)}</span><span class="rm">${esc(t("trackLine", x))}</span>` +
-            `<span class="timeline">${esc(timeText(x))}</span><span class="linkrow">` +
-            (th ? thLinks(th.lat, th.lon, t("navAt", th.ele), x.name) : "") +
-            `<a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></span></li>`;
-        }).join("")}</ul>` +
+    // 單攻優先：有「登山口 → 山頂」就只放它；縱走（整段長路線，或超過 15 公里）收進可展開的區塊
+    const card = (x) => {
+      const th = (x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
+      return `<li><span class="rt">${effBadge(x)}${altBadge(x)} ${esc(x.name)}</span><span class="rm">${esc(t("trackLine", x))}</span>` +
+        `<span class="timeline">${esc(timeText(x))}</span><span class="linkrow">` +
+        (th ? thLinks(th.lat, th.lon, t("navAt", th.ele), x.name) : "") +
+        `<a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></span></li>`;
+    };
+    const single = ap ? [] : tr.filter((x) => x.distance_km <= 15);
+    const traverse = ap ? tr : tr.filter((x) => x.distance_km > 15);
+    const tracks = tr.length || ap
+      ? apCard.replace(`<h3>${esc(t("apSegments"))}</h3>`, "") +
+        (single.length ? (lowTh && !ap ? `<div class="linkrow navrow">${thLinks(lowTh.lat, lowTh.lon, lowTh.ele != null ? t("navAt", lowTh.ele) : t("nav"), p.name)}</div>` : "") +
+          `<ul class="routecards">${single.map(card).join("")}</ul>` : "") +
+        (!ap && !single.length ? `<p class="pnote">${esc(t("noSingle"))}</p>` : "") +
+        (traverse.length ? `<details class="traverse"><summary>${esc(t("traverseN", traverse.length))}</summary>` +
+          `<ul class="routecards">${traverse.map(card).join("")}</ul></details>` : "") +
         `<p class="pnote">${esc(t("effortNote"))}</p>`
       : `<p class="track none">${esc(t("noTrack"))}</p>`;
     const chips = p.cabins.map((c) => `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`);

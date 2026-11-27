@@ -849,6 +849,39 @@ def test_more_trails_tab(mocked: Page):
     assert page.locator("#trList tbody a[download]").count() >= 75
 
 
+def _trk(name, km, file):
+    return {"name": name, "file": file, "osm_id": 1, "distance_km": km, "ascent_m": 300, "descent_m": 100, "max_ele_m": 3800,
+            "effort_level": 3, "effort_km": km + 3, "high_altitude": True, "time_h": 2, "time_range_h": [1.5, 2.5], "trailheads": []}
+
+
+def test_baiyue_summit_only_gpx_first(page: Page, server_url: str, api_calls: list):
+    install_mocks(page, api_calls)
+    ap = {"file": "ap-5.gpx", "distance_km": 10.7, "ascent_m": 1553, "descent_m": 316,
+          "trailhead": {"lat": 23.47, "lon": 120.88, "ele": 2609}, "summit_ele_m": 3858, "time_h": 5.6, "time_up_h": 5.6,
+          "time_range_h": [4.9, 7.1], "round_trip_h": 9, "round_trip_range_h": [8.5, 13], "via": ["玉山步道"],
+          "effort_level": 5, "effort_km": 26}
+    peaks = [peak(5, "玉山北峰", "玉山群峰") | {"approach": ap, "tracks": [_trk("玉山北峰步道", 2.5, "osm-1.gpx"), _trk("八通關上玉山", 20, "osm-2.gpx")]},
+             peak(9, "東小南山", "玉山群峰") | {"approach": None, "tracks": [_trk("東小南山步道", 6, "osm-3.gpx"), _trk("南二段", 60, "osm-4.gpx")]}]
+    page.route("**/api/baiyue", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps({"queried_at": "2026-11-27 10:00", "peaks": peaks}, ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="百岳路線").click()
+    sheet = page.locator("#peakSheet")
+    # 有登山口完整路線：只顯示單攻 GPX，縱走路段收起來
+    page.locator("button.peak[data-peak='玉山北峰']").click()
+    expect(sheet.get_by_role("link", name=re.compile("單攻 GPX"))).to_have_attribute("href", "/tracks/ap-5.gpx")
+    expect(sheet.locator("details.traverse")).not_to_have_attribute("open", "")
+    expect(sheet.locator("details.traverse summary")).to_contain_text("縱走")
+    expect(sheet.locator("details.traverse .routecards li")).to_have_count(2)
+    expect(sheet.locator("details.traverse .routecards li").first).to_be_hidden()
+    page.keyboard.press("Escape")
+    # 沒有完整路線：15 公里以內的單攻路線先顯示，60 公里的南二段收進縱走
+    page.locator("button.peak[data-peak='東小南山']").click()
+    expect(sheet.locator(".sheet-body > section .routecards").first.locator("li")).to_have_count(1)
+    expect(sheet.locator(".sheet-body > section .routecards").first).to_contain_text("東小南山步道")
+    expect(sheet.locator("details.traverse")).to_contain_text("南二段")
+
+
 def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
     page = mocked
     f = tmp_path / "x.gpx"
