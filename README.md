@@ -73,7 +73,7 @@ Claude Desktop：在 `claude_desktop_config.json` 加入：
 - 小百岳清單整理自維基百科「台灣小百岳」（CC BY-SA 4.0，引用教育部體育署 i 運動資訊平台）。
 - 步道資料來自農業部林業及自然保育署「自然步道基本資料」開放資料（政府資料開放授權條款第 1 版）；登山口座標由 TWD97 TM2 換算為經緯度。
 - 健行筆記的內容受著作權保護、網站也禁止轉載與嵌入，所以只提供該站官方的搜尋連結，不抓取、不轉載。
-- 重新產生資料：`.venv\Scripts\python.exe scriptsuild_extra.py`。
+- 重新產生資料：`.venv\Scripts\python.exe scripts\build_extra.py`。
 
 ### 申請時程
 
