@@ -261,6 +261,23 @@ def baiyue_approach() -> dict:
 
 
 @lru_cache(maxsize=1)
+def desserts() -> dict:
+    """全台冰品、豆花、傳統甜品店（scripts/build_desserts.py 產生）。"""
+    try:
+        data = _load("desserts.json")
+    except FileNotFoundError:
+        return {"source": "", "note": "", "kinds": {}, "shops": []}
+    for s in data["shops"]:
+        s["nav_url"] = nav_url(s["lat"], s["lon"])
+    return data
+
+
+def search_desserts(keyword: str = "", county: str = "", kind: str = "") -> list[dict]:
+    return [s for s in desserts()["shops"]
+            if (not kind or s["kind"] == kind) and _match(keyword, s["name"]) and _match(county, s["county"])]
+
+
+@lru_cache(maxsize=1)
 def planner() -> dict:
     """百岳行程規劃路網（scripts/build_planner.py 產生）。"""
     try:

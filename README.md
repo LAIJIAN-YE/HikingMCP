@@ -11,6 +11,7 @@
   - 每個登山口：導航會先經過進山前最後一間 7-ELEVEN／全家／萊爾富；「下山順路美食」清單與地圖。
   - GPX 估時：上傳 GPX（只在瀏覽器分析），DIN 33466／Tobler 估時、個人速度係數。
   - 山屋名額可切換單日／一週／整月。
+  - 冰品豆花：全台約 1,150 家豆花、剉冰、冰淇淋、傳統甜品店（OpenStreetMap），可依縣市、類型篩選，地圖＋導航。
   - 更多步道：OpenStreetMap 上約 1,900 條具名步道、古道（長度、下切／爬升、體力、時間區間、GPX）。
   - 林業署步道附官方軌跡 GPX（75 條；另 18 條用 OSM 同名步道）；上升依多個來源比對。
   - 百岳：從道路旁登山口到山頂的完整路線（把 OSM 路段接起來），時間以此估算。
@@ -68,6 +69,7 @@ Claude Desktop：在 `claude_desktop_config.json` 加入：
 | `search_small_baiyue` | 小百岳：編號、標高、縣市、山頂座標、登頂路線距離／爬升／GPX（都不需申請） |
 | `search_popular_trails` | 林業署自然步道與國家步道：長度、海拔、分級 1–6、所需時間、最佳季節、登山口地圖 |
 | `search_more_trails` | OpenStreetMap 全台具名步道、古道：長度、上升下降、體力、時間、GPX |
+| `search_desserts` | 全台冰品、豆花、傳統甜品店（依縣市、類型） |
 | `search_hot_springs` | 野溪溫泉位置、步行路線、時間、GPX，附安全提醒 |
 | `estimate_hiking_time` | 用 GPX 或距離＋爬升估算行程時間（DIN 33466），可套個人速度係數 |
 | `get_my_baiyue_progress` | 你的百岳完成度、各分區進度、下一座建議（和網頁「我的百岳」共用） |

@@ -394,3 +394,24 @@ def test_baiyue_climb_ensemble():
     assert a["雪山"]["ascent_m"] == ens["雪山"]["ascent"]["median"] and a["雪山"]["estimates"]["consistent"]
     assert 1650 <= a["雪山"]["ascent_m"] <= 1950            # 雪山登山口 → 主峰 實際約 1,800 公尺
     assert a["雪山東峰"]["descent_m"] < 30 and a["雪山東峰"]["ascent_m"] > 950
+
+
+def test_desserts(monkeypatch, tmp_path):
+    d = extras.desserts()
+    shops = d["shops"]
+    assert len(shops) >= 800 and "OpenStreetMap" in d["source"]
+    kinds = {s["kind"] for s in shops}
+    assert kinds == {"douhua", "shaved", "icecream", "sweet"}
+    counties = {s["county"] for s in shops}
+    assert "臺北市" in counties and "福建省" not in counties and "" not in counties
+    for s in shops:
+        assert 21.8 < s["lat"] < 26.5 and 118 < s["lon"] < 122.5 and s["name"]
+        assert s["nav_url"].startswith("https://www.google.com/maps/dir/")
+        assert "紅豆餅" not in s["name"] or "冰" in s["name"] or "豆花" in s["name"]
+    assert all(s["kind"] == "douhua" for s in extras.search_desserts(county="臺南", kind="douhua"))
+    r = server.search_desserts(keyword="豆花", county="臺北", limit=5)
+    assert r["total_matches"] >= 5 and len(r["shops"]) == 5
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        res = c.get("/api/desserts")
+    assert res.status_code == 200 and res.headers["cache-control"] == "public, max-age=86400"

@@ -535,6 +535,22 @@ def search_more_trails(keyword: str = "", county: str = "", max_level: int = 6, 
 
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
+def search_desserts(keyword: str = "", county: str = "", kind: str = "", limit: int = 20) -> dict:
+    """查全台冰品、豆花、傳統甜品店（OpenStreetMap 標記）：名稱、類型、縣市、營業時間、Google 地圖導航。
+
+    Args:
+        keyword: 店名關鍵字，例如「豆花」「冰果室」。
+        county: 縣市，例如「臺南」「花蓮縣」。
+        kind: 類型：douhua（豆花）、shaved（剉冰／雪花冰）、icecream（冰淇淋）、sweet（傳統甜品，芋圓、仙草、愛玉等）。
+        limit: 最多回傳幾家（預設 20）。
+    """
+    data = extras.desserts()
+    hits = extras.search_desserts(keyword, county, kind)
+    return {"source": data["source"], "kinds": data["kinds"], "total_matches": len(hits),
+            "shops": hits[: max(1, limit)], "note": data["note"]}
+
+
+@mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def search_hot_springs(keyword: str = "", county: str = "", wild_only: bool = True, limit: int = 20) -> dict:
     """查臺灣的野溪溫泉（與溫泉區）位置，以及由 OpenStreetMap 路網算出的步行路線：
     距離、下切／爬升、體力等級、預估時間、登山口導航與 GPX。

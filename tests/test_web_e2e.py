@@ -913,6 +913,23 @@ def test_trip_planner(mocked: Page):
     assert "<trkpt" in gpx and "排雲山莊" in gpx and "OpenStreetMap" in gpx
 
 
+def test_sweets_tab(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="冰品豆花").click()
+    expect(page.locator("#sweetsTitle")).to_be_visible()
+    expect(page.locator("#swSummary")).to_contain_text("全台")
+    total = page.locator("#swList li").count()
+    assert total >= 100
+    page.locator("#swCounty").select_option("臺南市")
+    page.locator("#swKind button[data-swkind=douhua]").click()
+    items = page.locator("#swList li")
+    expect(items.first).to_contain_text("豆花・臺南市")
+    assert items.count() < total
+    expect(items.first.get_by_role("link", name="導航")).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/"))
+    page.locator("#swSearch").fill("沒有這家店zzz")
+    expect(page.locator("#swList")).to_contain_text("沒有符合的店家")
+
+
 def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
     page = mocked
     f = tmp_path / "x.gpx"
