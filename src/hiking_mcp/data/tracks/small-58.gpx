@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #58 獨立山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2377741632"><text>OpenStreetMap relation 2377741632</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.536884" lon="120.607722"><ele>840</ele><name>獨立山</name></wpt>
+<wpt lat="23.541434" lon="120.605948"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #58 獨立山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.541434" lon="120.605948"><ele>824</ele></trkpt>
+<trkpt lat="23.540994" lon="120.605881"><ele>813</ele></trkpt>
+<trkpt lat="23.540585" lon="120.606051"><ele>795</ele></trkpt>
+<trkpt lat="23.540191" lon="120.606238"><ele>781</ele></trkpt>
+<trkpt lat="23.539812" lon="120.606455"><ele>772</ele></trkpt>
+<trkpt lat="23.539392" lon="120.606627"><ele>774</ele></trkpt>
+<trkpt lat="23.538975" lon="120.606782"><ele>773</ele></trkpt>
+<trkpt lat="23.538526" lon="120.606810"><ele>775</ele></trkpt>
+<trkpt lat="23.538082" lon="120.606888"><ele>770</ele></trkpt>
+<trkpt lat="23.537661" lon="120.607003"><ele>773</ele></trkpt>
+<trkpt lat="23.537342" lon="120.607346"><ele>783</ele></trkpt>
+<trkpt lat="23.537035" lon="120.607703"><ele>791</ele></trkpt>
+<trkpt lat="23.536884" lon="120.607722"><ele>793</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

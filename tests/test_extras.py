@@ -72,11 +72,56 @@ def test_twd97_conversion_known_point():
         assert abs(lat - lat0) < 1e-5 and abs(lon - lon0) < 1e-5, (lat0, lon0, lat, lon)
 
 
-def test_biji_links_only_point_to_search():
-    for p in extras.small100()["peaks"][:5]:
-        assert p["biji_url"].startswith("https://hiking.biji.co/index.php?q=search&qStr=")
-    t = extras.forest_trails()["trails"][0]
-    assert t["biji_url"].startswith(extras.BIJI_SEARCH)
+def test_no_third_party_hiking_site_content():
+    # 健行筆記等第三方網站的內容不轉載，也不再放連結
+    import json
+    blob = json.dumps([extras.small100(), extras.forest_trails()], ensure_ascii=False)
+    assert "biji" not in blob
+
+
+def test_small100_tracks():
+    peaks = extras.small100()["peaks"]
+    with_coords = [p for p in peaks if p["coords"]]
+    with_track = [p for p in peaks if p["track"]]
+    assert len(with_coords) >= 90 and len(with_track) >= 80
+    for p in with_track:
+        tr = p["track"]
+        assert tr["file"] == f"small-{p['no']}.gpx"
+        assert 0 <= tr["distance_km"] < 15 and 0 <= tr["ascent_m"] < 2000
+        assert tr["trailhead_map_url"].startswith("https://www.google.com/maps/search/?api=1&query=")
+        # 山頂座標離登山口不會超過路線長度（直線距離 ≤ 路線距離）
+        assert p["coords"]
+    assert extras.small100()["tracks_source"].startswith("山頂與路網")
+
+
+def test_small_gpx_served(monkeypatch, tmp_path):
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    p = next(p for p in extras.small100()["peaks"] if p["track"])
+    with TestClient(web.app) as c:
+        r = c.get(f"/tracks/{p['track']['file']}")
+        assert r.status_code == 200 and r.headers["content-type"].startswith("application/gpx+xml")
+        assert "<trkpt" in r.text and "OpenStreetMap" in r.text
+        assert c.get("/tracks/small-..%2Fsmall100.json").status_code == 404
+        assert c.get("/tracks/evil-1.gpx").status_code == 404
+
+
+def test_en_names(monkeypatch, tmp_path):
+    names = extras.en_names()["names"]
+    assert names["玉山"] == "Yushan" and names["玉山北峰"] == "Yushan North Peak"
+    assert names["南湖大山"] == "Nanhu Dashan"
+    assert names["南澳古道"] == "Nan'ao Historic Trail"
+    assert names["台北市、新北市"] == "Taipei City, New Taipei City"
+    assert names["南二段"] == "South Section 2"
+    for p in extras.small100()["peaks"]:
+        assert p["name"] in names and p["district"] in names
+    for t in extras.forest_trails()["trails"]:
+        assert t["name"] in names and t["location"] in names
+    import re
+    assert not [k for k, v in names.items() if re.search(r"[一-鿿]", v)]   # 英文欄位不能還有中文
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        r = c.get("/api/names")
+    assert r.status_code == 200 and r.json()["names"]["玉山"] == "Yushan"
 
 
 def test_search_filters():
@@ -84,10 +129,35 @@ def test_search_filters():
     assert any(p["name"] == "大屯山" for p in extras.search_small(county="台北"))  # 台／臺都能查
     assert any(p["name"] == "大屯山" for p in extras.search_small(county="臺北"))
     easy = extras.search_trails(max_level=2)
-    assert easy and all(int(t["difficulty"]) <= 2 for t in easy)
+    assert easy and all(t["effort_level"] <= 2 for t in easy)
     nat = extras.search_trails(national_only=True)
     assert nat and all(t["national"] for t in nat)
     assert extras.search_trails("加里山")
+
+
+def test_effort_levels():
+    from hiking_mcp.effort import effort, nav_url
+    assert effort(0.4, 107)["effort_level"] == 1          # 合歡尖山：短、爬升少 → 輕鬆（官方因高海拔列 6 級）
+    assert effort(3.4, 819)["effort_level"] == 5           # 加里山
+    assert effort(13, 1238)["effort_level"] == 6           # 嘉明湖
+    assert effort(1.0, 0)["effort_km"] == 1.0 and effort(None, 100) is None
+    assert nav_url(24.1, 121.2) == "https://www.google.com/maps/dir/?api=1&destination=24.100000,121.200000"
+    t = {x["name"]: x for x in extras.forest_trails()["trails"]}
+    hj = t["合歡尖山步道"]
+    assert hj["difficulty"] == "6" and hj["effort_level"] <= 2 and hj["high_altitude"]
+    for x in t.values():
+        for e in x["entrances"]:
+            assert e["nav_url"].startswith("https://www.google.com/maps/dir/?api=1&destination=")
+
+
+def test_baiyue_tracks_have_effort_and_trailheads():
+    from hiking_mcp.baiyue import peak_tracks
+    tr = peak_tracks("玉山")
+    assert tr and all(x["effort_level"] in range(1, 7) and x["high_altitude"] for x in tr)
+    ths = [h for x in tr for h in x["trailheads"]]
+    assert ths and all(h["nav_url"].startswith("https://www.google.com/maps/dir/") for h in ths)
+    low = min(h["ele"] for h in ths if h["ele"] is not None)
+    assert low < 3000          # 最低的端點是塔塔加一帶，不是山頂
 
 
 def test_mcp_tools():

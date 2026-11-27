@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #29 獅頭山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2289242535"><text>OpenStreetMap relation 2289242535</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.644241" lon="121.006526"><ele>492</ele><name>獅頭山</name></wpt>
+<wpt lat="24.643548" lon="121.011506"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #29 獅頭山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.643548" lon="121.011506"><ele>454</ele></trkpt>
+<trkpt lat="24.643600" lon="121.011017"><ele>457</ele></trkpt>
+<trkpt lat="24.643807" lon="121.010595"><ele>461</ele></trkpt>
+<trkpt lat="24.643953" lon="121.010132"><ele>458</ele></trkpt>
+<trkpt lat="24.644096" lon="121.009666"><ele>454</ele></trkpt>
+<trkpt lat="24.644154" lon="121.009199"><ele>451</ele></trkpt>
+<trkpt lat="24.644298" lon="121.008753"><ele>459</ele></trkpt>
+<trkpt lat="24.644143" lon="121.008398"><ele>457</ele></trkpt>
+<trkpt lat="24.644331" lon="121.007966"><ele>465</ele></trkpt>
+<trkpt lat="24.644563" lon="121.007560"><ele>477</ele></trkpt>
+<trkpt lat="24.644380" lon="121.007139"><ele>474</ele></trkpt>
+<trkpt lat="24.644300" lon="121.006655"><ele>474</ele></trkpt>
+<trkpt lat="24.644241" lon="121.006526"><ele>467</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

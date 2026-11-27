@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #75 觀音山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482641881"><text>OpenStreetMap relation 2482641881</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.004408" lon="120.377997"><ele>177</ele><name>觀音山</name></wpt>
+<wpt lat="23.005511" lon="120.375495"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #75 觀音山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.005511" lon="120.375495"><ele>117</ele></trkpt>
+<trkpt lat="23.005568" lon="120.375972"><ele>114</ele></trkpt>
+<trkpt lat="23.005699" lon="120.376439"><ele>117</ele></trkpt>
+<trkpt lat="23.005519" lon="120.376864"><ele>126</ele></trkpt>
+<trkpt lat="23.005191" lon="120.377197"><ele>127</ele></trkpt>
+<trkpt lat="23.004816" lon="120.377461"><ele>128</ele></trkpt>
+<trkpt lat="23.004478" lon="120.377764"><ele>134</ele></trkpt>
+<trkpt lat="23.004408" lon="120.377997"><ele>134</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -466,7 +466,8 @@ async def check_vacancy_watches() -> dict:
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def search_small_baiyue(keyword: str = "", county: str = "", limit: int = 20) -> dict:
-    """查臺灣小百岳（教育部體育署選定的 100 座郊山）：編號、標高、所在縣市，以及健行筆記搜尋連結。
+    """查臺灣小百岳（教育部體育署選定的 100 座郊山）：編號、標高、所在縣市、山頂座標，
+    以及由 OpenStreetMap 路網算出的登頂路線（最近車道 → 山頂）距離、爬升與 GPX 下載路徑（網頁 /tracks/<file>）。
     小百岳都不需入園／入山申請。
 
     Args:
@@ -480,7 +481,8 @@ def search_small_baiyue(keyword: str = "", county: str = "", limit: int = 20) ->
         "source": data["source"],
         "total_matches": len(hits),
         "peaks": hits[: max(1, limit)],
-        "note": "小百岳不需申請；健行筆記連結只開啟該站的搜尋頁，路況請以當地公告為準。",
+        "tracks_source": data["tracks_source"],
+        "note": "小百岳不需申請。" + data["tracks_note"],
     }
 
 
@@ -494,7 +496,8 @@ def search_popular_trails(
     Args:
         keyword: 步道名或系統，例如「加里山」「淡蘭」「合歡山」。
         county: 縣市或鄉鎮，例如「宜蘭」「南投縣仁愛鄉」。
-        max_level: 只列出分級不超過此值的步道（1 最容易～6 最困難），親子可設 2。
+        max_level: 只列出「體力等級」不超過此值的步道（1 輕鬆～6 很困難，依距離與爬升計算），親子可設 2。
+            林業署官方分級（difficulty，含高海拔與路況）另外附在每條步道。
         national_only: 只列國家步道。
         limit: 最多回傳幾條（預設 20）。
     """
@@ -503,6 +506,8 @@ def search_popular_trails(
     return {
         "source": data["source"],
         "levels": data["levels"],
+        "effort_scale": data["effort_scale"],
+        "effort_note": "體力等級 = 距離（公里）＋ 上升（公尺）÷100；爬升為最高海拔減登山口海拔的估計。高海拔（3000 公尺以上）另外標示。",
         "total_matches": len(hits),
         "trails": hits[: max(1, limit)],
         "note": data["note"],

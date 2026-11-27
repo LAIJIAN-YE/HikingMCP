@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #86 卡拉寶山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4272959977"><text>OpenStreetMap relation 4272959977</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.177356" lon="121.399396"><ele>2397</ele><name>卡拉寶山</name></wpt>
+<wpt lat="24.180299" lon="121.403401"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #86 卡拉寶山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.180299" lon="121.403401"><ele>2193</ele></trkpt>
+<trkpt lat="24.180037" lon="121.403167"><ele>2212</ele></trkpt>
+<trkpt lat="24.179920" lon="121.402699"><ele>2245</ele></trkpt>
+<trkpt lat="24.179620" lon="121.402361"><ele>2267</ele></trkpt>
+<trkpt lat="24.179249" lon="121.402094"><ele>2297</ele></trkpt>
+<trkpt lat="24.178867" lon="121.401846"><ele>2324</ele></trkpt>
+<trkpt lat="24.178502" lon="121.401565"><ele>2346</ele></trkpt>
+<trkpt lat="24.178104" lon="121.401348"><ele>2352</ele></trkpt>
+<trkpt lat="24.177825" lon="121.401047"><ele>2361</ele></trkpt>
+<trkpt lat="24.177704" lon="121.400579"><ele>2364</ele></trkpt>
+<trkpt lat="24.177579" lon="121.400106"><ele>2378</ele></trkpt>
+<trkpt lat="24.177399" lon="121.399663"><ele>2391</ele></trkpt>
+<trkpt lat="24.177356" lon="121.399396"><ele>2391</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

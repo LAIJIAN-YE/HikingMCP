@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #24 石門山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2301484960"><text>OpenStreetMap relation 2301484960</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.809995" lon="121.229415"><ele>551</ele><name>石門山</name></wpt>
+<wpt lat="24.804878" lon="121.226737"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #24 石門山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.804878" lon="121.226737"><ele>463</ele></trkpt>
+<trkpt lat="24.805264" lon="121.226913"><ele>460</ele></trkpt>
+<trkpt lat="24.805709" lon="121.226843"><ele>466</ele></trkpt>
+<trkpt lat="24.806140" lon="121.226818"><ele>469</ele></trkpt>
+<trkpt lat="24.806472" lon="121.227106"><ele>462</ele></trkpt>
+<trkpt lat="24.806739" lon="121.227502"><ele>465</ele></trkpt>
+<trkpt lat="24.807032" lon="121.227875"><ele>466</ele></trkpt>
+<trkpt lat="24.807358" lon="121.228212"><ele>464</ele></trkpt>
+<trkpt lat="24.807656" lon="121.228543"><ele>466</ele></trkpt>
+<trkpt lat="24.808017" lon="121.228822"><ele>479</ele></trkpt>
+<trkpt lat="24.808431" lon="121.229017"><ele>495</ele></trkpt>
+<trkpt lat="24.808854" lon="121.229179"><ele>522</ele></trkpt>
+<trkpt lat="24.809300" lon="121.229165"><ele>531</ele></trkpt>
+<trkpt lat="24.809738" lon="121.229246"><ele>544</ele></trkpt>
+<trkpt lat="24.809995" lon="121.229415"><ele>544</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #14 土庫岳（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2299907353"><text>OpenStreetMap relation 2299907353</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.023139" lon="121.635512"><ele>389</ele><name>土庫岳</name></wpt>
+<wpt lat="25.025271" lon="121.639629"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #14 土庫岳（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.025271" lon="121.639629"><ele>253</ele></trkpt>
+<trkpt lat="25.024858" lon="121.639443"><ele>274</ele></trkpt>
+<trkpt lat="25.024706" lon="121.639502"><ele>280</ele></trkpt>
+<trkpt lat="25.024511" lon="121.639284"><ele>290</ele></trkpt>
+<trkpt lat="25.024613" lon="121.638810"><ele>295</ele></trkpt>
+<trkpt lat="25.024618" lon="121.638610"><ele>302</ele></trkpt>
+<trkpt lat="25.024183" lon="121.638659"><ele>313</ele></trkpt>
+<trkpt lat="25.023868" lon="121.638660"><ele>320</ele></trkpt>
+<trkpt lat="25.023784" lon="121.638196"><ele>331</ele></trkpt>
+<trkpt lat="25.024014" lon="121.637789"><ele>353</ele></trkpt>
+<trkpt lat="25.023966" lon="121.637370"><ele>356</ele></trkpt>
+<trkpt lat="25.023730" lon="121.636952"><ele>357</ele></trkpt>
+<trkpt lat="25.023579" lon="121.636486"><ele>364</ele></trkpt>
+<trkpt lat="25.023485" lon="121.636014"><ele>374</ele></trkpt>
+<trkpt lat="25.023211" lon="121.635665"><ele>382</ele></trkpt>
+<trkpt lat="25.023139" lon="121.635512"><ele>385</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

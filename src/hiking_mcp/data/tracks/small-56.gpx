@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #56 大尖山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482523883"><text>OpenStreetMap relation 2482523883</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.590011" lon="120.623140"><ele>1305</ele><name>大尖山</name></wpt>
+<wpt lat="23.589191" lon="120.629647"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #56 大尖山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.589191" lon="120.629647"><ele>1059</ele></trkpt>
+<trkpt lat="23.589480" lon="120.629441"><ele>1070</ele></trkpt>
+<trkpt lat="23.589695" lon="120.629019"><ele>1094</ele></trkpt>
+<trkpt lat="23.589864" lon="120.628571"><ele>1109</ele></trkpt>
+<trkpt lat="23.590009" lon="120.628108"><ele>1125</ele></trkpt>
+<trkpt lat="23.590126" lon="120.627667"><ele>1142</ele></trkpt>
+<trkpt lat="23.590245" lon="120.627202"><ele>1160</ele></trkpt>
+<trkpt lat="23.590385" lon="120.626739"><ele>1180</ele></trkpt>
+<trkpt lat="23.590471" lon="120.626264"><ele>1197</ele></trkpt>
+<trkpt lat="23.590425" lon="120.625808"><ele>1211</ele></trkpt>
+<trkpt lat="23.590525" lon="120.625384"><ele>1227</ele></trkpt>
+<trkpt lat="23.590833" lon="120.625276"><ele>1228</ele></trkpt>
+<trkpt lat="23.590996" lon="120.624840"><ele>1235</ele></trkpt>
+<trkpt lat="23.590768" lon="120.624420"><ele>1247</ele></trkpt>
+<trkpt lat="23.590487" lon="120.624043"><ele>1261</ele></trkpt>
+<trkpt lat="23.590168" lon="120.623709"><ele>1277</ele></trkpt>
+<trkpt lat="23.590172" lon="120.623408"><ele>1286</ele></trkpt>
+<trkpt lat="23.590011" lon="120.623140"><ele>1295</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

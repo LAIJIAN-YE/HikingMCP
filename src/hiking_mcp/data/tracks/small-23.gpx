@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #23 溪洲山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482550086"><text>OpenStreetMap relation 2482550086</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.824451" lon="121.277190"><ele>577</ele><name>溪洲山</name></wpt>
+<wpt lat="24.831820" lon="121.271297"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #23 溪洲山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.831820" lon="121.271297"><ele>147</ele></trkpt>
+<trkpt lat="24.831908" lon="121.271782"><ele>158</ele></trkpt>
+<trkpt lat="24.831552" lon="121.272056"><ele>173</ele></trkpt>
+<trkpt lat="24.831111" lon="121.272154"><ele>190</ele></trkpt>
+<trkpt lat="24.830683" lon="121.272211"><ele>207</ele></trkpt>
+<trkpt lat="24.830240" lon="121.272180"><ele>221</ele></trkpt>
+<trkpt lat="24.829796" lon="121.272250"><ele>238</ele></trkpt>
+<trkpt lat="24.829366" lon="121.272394"><ele>248</ele></trkpt>
+<trkpt lat="24.828953" lon="121.272549"><ele>257</ele></trkpt>
+<trkpt lat="24.828685" lon="121.272947"><ele>263</ele></trkpt>
+<trkpt lat="24.828417" lon="121.273344"><ele>278</ele></trkpt>
+<trkpt lat="24.828219" lon="121.273784"><ele>286</ele></trkpt>
+<trkpt lat="24.828064" lon="121.274249"><ele>296</ele></trkpt>
+<trkpt lat="24.828038" lon="121.274738"><ele>298</ele></trkpt>
+<trkpt lat="24.828213" lon="121.275188"><ele>308</ele></trkpt>
+<trkpt lat="24.828206" lon="121.275611"><ele>315</ele></trkpt>
+<trkpt lat="24.827824" lon="121.275869"><ele>322</ele></trkpt>
+<trkpt lat="24.827473" lon="121.276178"><ele>347</ele></trkpt>
+<trkpt lat="24.827115" lon="121.276471"><ele>377</ele></trkpt>
+<trkpt lat="24.826701" lon="121.276648"><ele>405</ele></trkpt>
+<trkpt lat="24.826298" lon="121.276866"><ele>430</ele></trkpt>
+<trkpt lat="24.825897" lon="121.277089"><ele>467</ele></trkpt>
+<trkpt lat="24.825499" lon="121.277321"><ele>507</ele></trkpt>
+<trkpt lat="24.825106" lon="121.277539"><ele>544</ele></trkpt>
+<trkpt lat="24.824668" lon="121.277639"><ele>563</ele></trkpt>
+<trkpt lat="24.824465" lon="121.277265"><ele>572</ele></trkpt>
+<trkpt lat="24.824451" lon="121.277190"><ele>573</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

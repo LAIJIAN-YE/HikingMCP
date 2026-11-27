@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #7 紅淡山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2356788884"><text>OpenStreetMap relation 2356788884</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118848" lon="121.752032"><ele>210</ele><name>紅淡山</name></wpt>
+<wpt lat="25.115812" lon="121.746131"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #7 紅淡山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.115812" lon="121.746131"><ele>116</ele></trkpt>
+<trkpt lat="25.116163" lon="121.745824"><ele>106</ele></trkpt>
+<trkpt lat="25.116602" lon="121.745824"><ele>105</ele></trkpt>
+<trkpt lat="25.116900" lon="121.746187"><ele>104</ele></trkpt>
+<trkpt lat="25.116876" lon="121.746657"><ele>116</ele></trkpt>
+<trkpt lat="25.116938" lon="121.747049"><ele>127</ele></trkpt>
+<trkpt lat="25.117184" lon="121.747378"><ele>134</ele></trkpt>
+<trkpt lat="25.117471" lon="121.747754"><ele>144</ele></trkpt>
+<trkpt lat="25.117684" lon="121.748186"><ele>156</ele></trkpt>
+<trkpt lat="25.117816" lon="121.748649"><ele>167</ele></trkpt>
+<trkpt lat="25.118068" lon="121.748972"><ele>172</ele></trkpt>
+<trkpt lat="25.118487" lon="121.749074"><ele>179</ele></trkpt>
+<trkpt lat="25.118634" lon="121.749481"><ele>188</ele></trkpt>
+<trkpt lat="25.118683" lon="121.749974"><ele>193</ele></trkpt>
+<trkpt lat="25.118813" lon="121.750406"><ele>196</ele></trkpt>
+<trkpt lat="25.118940" lon="121.750871"><ele>195</ele></trkpt>
+<trkpt lat="25.118813" lon="121.751332"><ele>193</ele></trkpt>
+<trkpt lat="25.118836" lon="121.751799"><ele>195</ele></trkpt>
+<trkpt lat="25.118848" lon="121.752032"><ele>194</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

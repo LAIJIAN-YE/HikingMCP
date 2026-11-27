@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #2 七星山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4254423699"><text>OpenStreetMap relation 4254423699</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.170702" lon="121.553440"><ele>1120</ele><name>七星山</name></wpt>
+<wpt lat="25.165115" lon="121.543668"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #2 七星山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.165115" lon="121.543668"><ele>639</ele></trkpt>
+<trkpt lat="25.165465" lon="121.543896"><ele>658</ele></trkpt>
+<trkpt lat="25.165634" lon="121.544204"><ele>682</ele></trkpt>
+<trkpt lat="25.165781" lon="121.544405"><ele>699</ele></trkpt>
+<trkpt lat="25.165907" lon="121.544638"><ele>718</ele></trkpt>
+<trkpt lat="25.165854" lon="121.545120"><ele>735</ele></trkpt>
+<trkpt lat="25.165972" lon="121.545595"><ele>759</ele></trkpt>
+<trkpt lat="25.166052" lon="121.546065"><ele>774</ele></trkpt>
+<trkpt lat="25.166290" lon="121.546482"><ele>795</ele></trkpt>
+<trkpt lat="25.166373" lon="121.546880"><ele>803</ele></trkpt>
+<trkpt lat="25.166342" lon="121.547342"><ele>810</ele></trkpt>
+<trkpt lat="25.166673" lon="121.547616"><ele>829</ele></trkpt>
+<trkpt lat="25.167026" lon="121.547754"><ele>851</ele></trkpt>
+<trkpt lat="25.167273" lon="121.548067"><ele>871</ele></trkpt>
+<trkpt lat="25.167487" lon="121.548431"><ele>893</ele></trkpt>
+<trkpt lat="25.167382" lon="121.548819"><ele>902</ele></trkpt>
+<trkpt lat="25.167443" lon="121.549279"><ele>926</ele></trkpt>
+<trkpt lat="25.167532" lon="121.549758"><ele>949</ele></trkpt>
+<trkpt lat="25.167733" lon="121.550173"><ele>973</ele></trkpt>
+<trkpt lat="25.167501" lon="121.550594"><ele>981</ele></trkpt>
+<trkpt lat="25.167798" lon="121.550802"><ele>998</ele></trkpt>
+<trkpt lat="25.167945" lon="121.551054"><ele>1013</ele></trkpt>
+<trkpt lat="25.168245" lon="121.551370"><ele>1042</ele></trkpt>
+<trkpt lat="25.168578" lon="121.551659"><ele>1067</ele></trkpt>
+<trkpt lat="25.168825" lon="121.552034"><ele>1074</ele></trkpt>
+<trkpt lat="25.169175" lon="121.552179"><ele>1066</ele></trkpt>
+<trkpt lat="25.169584" lon="121.552139"><ele>1063</ele></trkpt>
+<trkpt lat="25.169584" lon="121.552564"><ele>1060</ele></trkpt>
+<trkpt lat="25.169319" lon="121.552944"><ele>1060</ele></trkpt>
+<trkpt lat="25.169446" lon="121.553314"><ele>1071</ele></trkpt>
+<trkpt lat="25.169626" lon="121.553590"><ele>1076</ele></trkpt>
+<trkpt lat="25.169931" lon="121.553634"><ele>1086</ele></trkpt>
+<trkpt lat="25.170368" lon="121.553613"><ele>1101</ele></trkpt>
+<trkpt lat="25.170702" lon="121.553440"><ele>1105</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

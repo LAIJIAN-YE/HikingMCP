@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #97 紅頭山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2383293859"><text>OpenStreetMap relation 2383293859</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.053031" lon="121.534552"><ele>552</ele><name>紅頭山</name></wpt>
+<wpt lat="22.045495" lon="121.517711"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #97 紅頭山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="22.045495" lon="121.517711"><ele>14</ele></trkpt>
+<trkpt lat="22.045706" lon="121.518132"><ele>28</ele></trkpt>
+<trkpt lat="22.046012" lon="121.518470"><ele>38</ele></trkpt>
+<trkpt lat="22.046276" lon="121.518861"><ele>48</ele></trkpt>
+<trkpt lat="22.046620" lon="121.518998"><ele>57</ele></trkpt>
+<trkpt lat="22.046983" lon="121.518712"><ele>58</ele></trkpt>
+<trkpt lat="22.047318" lon="121.518836"><ele>60</ele></trkpt>
+<trkpt lat="22.047505" lon="121.519276"><ele>69</ele></trkpt>
+<trkpt lat="22.047730" lon="121.519694"><ele>79</ele></trkpt>
+<trkpt lat="22.047929" lon="121.520125"><ele>92</ele></trkpt>
+<trkpt lat="22.048221" lon="121.520375"><ele>98</ele></trkpt>
+<trkpt lat="22.048391" lon="121.520824"><ele>110</ele></trkpt>
+<trkpt lat="22.048605" lon="121.521250"><ele>126</ele></trkpt>
+<trkpt lat="22.048663" lon="121.521729"><ele>138</ele></trkpt>
+<trkpt lat="22.048905" lon="121.522119"><ele>161</ele></trkpt>
+<trkpt lat="22.049095" lon="121.522538"><ele>182</ele></trkpt>
+<trkpt lat="22.049339" lon="121.522856"><ele>197</ele></trkpt>
+<trkpt lat="22.049051" lon="121.523215"><ele>218</ele></trkpt>
+<trkpt lat="22.048952" lon="121.523666"><ele>232</ele></trkpt>
+<trkpt lat="22.048926" lon="121.524132"><ele>242</ele></trkpt>
+<trkpt lat="22.049005" lon="121.524581"><ele>256</ele></trkpt>
+<trkpt lat="22.049124" lon="121.525031"><ele>271</ele></trkpt>
+<trkpt lat="22.049392" lon="121.525420"><ele>295</ele></trkpt>
+<trkpt lat="22.049767" lon="121.525687"><ele>314</ele></trkpt>
+<trkpt lat="22.049616" lon="121.526088"><ele>319</ele></trkpt>
+<trkpt lat="22.049451" lon="121.526528"><ele>325</ele></trkpt>
+<trkpt lat="22.049232" lon="121.526928"><ele>342</ele></trkpt>
+<trkpt lat="22.048911" lon="121.527255"><ele>354</ele></trkpt>
+<trkpt lat="22.048815" lon="121.527727"><ele>374</ele></trkpt>
+<trkpt lat="22.048853" lon="121.528210"><ele>396</ele></trkpt>
+<trkpt lat="22.049102" lon="121.528607"><ele>411</ele></trkpt>
+<trkpt lat="22.049253" lon="121.529062"><ele>420</ele></trkpt>
+<trkpt lat="22.049476" lon="121.529466"><ele>430</ele></trkpt>
+<trkpt lat="22.049720" lon="121.529849"><ele>433</ele></trkpt>
+<trkpt lat="22.049940" lon="121.530262"><ele>437</ele></trkpt>
+<trkpt lat="22.050242" lon="121.530622"><ele>444</ele></trkpt>
+<trkpt lat="22.050546" lon="121.530979"><ele>460</ele></trkpt>
+<trkpt lat="22.050886" lon="121.531293"><ele>474</ele></trkpt>
+<trkpt lat="22.051204" lon="121.531617"><ele>485</ele></trkpt>
+<trkpt lat="22.051459" lon="121.531984"><ele>495</ele></trkpt>
+<trkpt lat="22.051833" lon="121.532220"><ele>506</ele></trkpt>
+<trkpt lat="22.052059" lon="121.532633"><ele>509</ele></trkpt>
+<trkpt lat="22.052381" lon="121.532972"><ele>515</ele></trkpt>
+<trkpt lat="22.052701" lon="121.533313"><ele>519</ele></trkpt>
+<trkpt lat="22.052934" lon="121.533728"><ele>518</ele></trkpt>
+<trkpt lat="22.052998" lon="121.534191"><ele>531</ele></trkpt>
+<trkpt lat="22.053031" lon="121.534552"><ele>534</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

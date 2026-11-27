@@ -74,10 +74,28 @@ def _csp_for(html: str) -> str:
     )
 
 
+_DATA_VERSION: str | None = None
+
+
+def data_version() -> str:
+    """靜態資料（data/*.json）的版本：內容雜湊。前端用它當 ?v=，重新部署後瀏覽器快取就會換新。"""
+    global _DATA_VERSION
+    if _DATA_VERSION is None:
+        h = hashlib.sha256()
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json"):
+            try:
+                h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
+            except (FileNotFoundError, OSError):
+                pass
+        _DATA_VERSION = h.hexdigest()[:12]
+    return _DATA_VERSION
+
+
 async def index(_: Request) -> HTMLResponse:
     html = files("hiking_mcp").joinpath("static/index.html").read_text(encoding="utf-8")
     if os.environ.get("HIKING_PUBLIC") == "1":
         html = html.replace('data-public="0"', 'data-public="1"', 1)
+    html = html.replace('data-ver="0"', f'data-ver="{data_version()}"', 1)
     return HTMLResponse(html, headers={"Content-Security-Policy": _csp_for(html)})
 
 
@@ -347,11 +365,18 @@ async def api_extras(_: Request) -> JSONResponse:
     return JSONResponse({
         "small100": small["peaks"],
         "small100_source": small["source"],
+        "small100_tracks_source": small["tracks_source"],
+        "small100_tracks_note": small["tracks_note"],
         "trails": trails["trails"],
         "trails_source": trails["source"],
         "trails_note": trails["note"],
         "levels": trails["levels"],
     }, headers={"Cache-Control": "public, max-age=86400"})
+
+
+async def api_names(_: Request) -> JSONResponse:
+    """英文介面的名稱對照（山名、步道、縣市、分區）。"""
+    return JSONResponse(extras.en_names(), headers={"Cache-Control": "public, max-age=86400"})
 
 
 async def _progress_payload(climbed: dict) -> dict:
@@ -565,7 +590,7 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^osm-\d{1,12}\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small)-\d{1,12}\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:
@@ -591,6 +616,7 @@ _routes = [
     Route("/api/calendar", api_calendar),
     Route("/api/baiyue", api_baiyue),
     Route("/api/extras", api_extras),
+    Route("/api/names", api_names),
     Route("/api/progress", api_progress, methods=["GET", "PUT"]),
     Route("/api/users", api_users, methods=["POST"]),
 ]

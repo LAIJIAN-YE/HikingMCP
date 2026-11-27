@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #70 刣牛湖山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5582288235"><text>OpenStreetMap relation 5582288235</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.048471" lon="120.523085"><ele>798</ele><name>刣牛湖山</name></wpt>
+<wpt lat="23.043358" lon="120.518101"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #70 刣牛湖山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.043358" lon="120.518101"><ele>739</ele></trkpt>
+<trkpt lat="23.043594" lon="120.518341"><ele>736</ele></trkpt>
+<trkpt lat="23.043846" lon="120.518731"><ele>726</ele></trkpt>
+<trkpt lat="23.044230" lon="120.518975"><ele>718</ele></trkpt>
+<trkpt lat="23.044559" lon="120.519305"><ele>722</ele></trkpt>
+<trkpt lat="23.044931" lon="120.519578"><ele>725</ele></trkpt>
+<trkpt lat="23.045208" lon="120.519961"><ele>738</ele></trkpt>
+<trkpt lat="23.045427" lon="120.520380"><ele>741</ele></trkpt>
+<trkpt lat="23.045613" lon="120.520807"><ele>748</ele></trkpt>
+<trkpt lat="23.045897" lon="120.521174"><ele>751</ele></trkpt>
+<trkpt lat="23.046055" lon="120.521632"><ele>756</ele></trkpt>
+<trkpt lat="23.046213" lon="120.522089"><ele>759</ele></trkpt>
+<trkpt lat="23.046460" lon="120.522465"><ele>760</ele></trkpt>
+<trkpt lat="23.046794" lon="120.522788"><ele>759</ele></trkpt>
+<trkpt lat="23.046986" lon="120.523226"><ele>773</ele></trkpt>
+<trkpt lat="23.047379" lon="120.523411"><ele>779</ele></trkpt>
+<trkpt lat="23.047712" lon="120.523692"><ele>786</ele></trkpt>
+<trkpt lat="23.048088" lon="120.523489"><ele>783</ele></trkpt>
+<trkpt lat="23.048437" lon="120.523184"><ele>777</ele></trkpt>
+<trkpt lat="23.048471" lon="120.523085"><ele>776</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

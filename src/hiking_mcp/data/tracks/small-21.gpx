@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #21 金面山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2313335681"><text>OpenStreetMap relation 2313335681</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.866485" lon="121.335443"><ele>667</ele><name>金面山</name></wpt>
+<wpt lat="24.868879" lon="121.326910"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #21 金面山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.868879" lon="121.326910"><ele>326</ele></trkpt>
+<trkpt lat="24.869160" lon="121.326563"><ele>326</ele></trkpt>
+<trkpt lat="24.869578" lon="121.326382"><ele>337</ele></trkpt>
+<trkpt lat="24.870013" lon="121.326387"><ele>344</ele></trkpt>
+<trkpt lat="24.870428" lon="121.326499"><ele>362</ele></trkpt>
+<trkpt lat="24.870797" lon="121.326780"><ele>379</ele></trkpt>
+<trkpt lat="24.870965" lon="121.327188"><ele>389</ele></trkpt>
+<trkpt lat="24.870922" lon="121.327680"><ele>404</ele></trkpt>
+<trkpt lat="24.870836" lon="121.328149"><ele>414</ele></trkpt>
+<trkpt lat="24.870701" lon="121.328601"><ele>418</ele></trkpt>
+<trkpt lat="24.870560" lon="121.329065"><ele>435</ele></trkpt>
+<trkpt lat="24.870268" lon="121.329326"><ele>434</ele></trkpt>
+<trkpt lat="24.869841" lon="121.329463"><ele>438</ele></trkpt>
+<trkpt lat="24.869470" lon="121.329744"><ele>444</ele></trkpt>
+<trkpt lat="24.869069" lon="121.329783"><ele>449</ele></trkpt>
+<trkpt lat="24.868711" lon="121.330072"><ele>465</ele></trkpt>
+<trkpt lat="24.868303" lon="121.330262"><ele>485</ele></trkpt>
+<trkpt lat="24.867965" lon="121.330589"><ele>505</ele></trkpt>
+<trkpt lat="24.867645" lon="121.330928"><ele>513</ele></trkpt>
+<trkpt lat="24.867463" lon="121.331343"><ele>520</ele></trkpt>
+<trkpt lat="24.867094" lon="121.331260"><ele>518</ele></trkpt>
+<trkpt lat="24.866661" lon="121.331260"><ele>522</ele></trkpt>
+<trkpt lat="24.866429" lon="121.331636"><ele>538</ele></trkpt>
+<trkpt lat="24.866059" lon="121.331908"><ele>544</ele></trkpt>
+<trkpt lat="24.865760" lon="121.332268"><ele>562</ele></trkpt>
+<trkpt lat="24.865578" lon="121.332721"><ele>581</ele></trkpt>
+<trkpt lat="24.865375" lon="121.333111"><ele>595</ele></trkpt>
+<trkpt lat="24.865167" lon="121.333390"><ele>604</ele></trkpt>
+<trkpt lat="24.865444" lon="121.333771"><ele>609</ele></trkpt>
+<trkpt lat="24.865670" lon="121.334186"><ele>614</ele></trkpt>
+<trkpt lat="24.865922" lon="121.334560"><ele>623</ele></trkpt>
+<trkpt lat="24.866106" lon="121.334937"><ele>635</ele></trkpt>
+<trkpt lat="24.866416" lon="121.335277"><ele>636</ele></trkpt>
+<trkpt lat="24.866485" lon="121.335443"><ele>634</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

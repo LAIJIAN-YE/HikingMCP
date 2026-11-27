@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #65 三腳南山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482533793"><text>OpenStreetMap relation 2482533793</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.240628" lon="120.592456"><ele>1186</ele><name>三腳南山</name></wpt>
+<wpt lat="23.245057" lon="120.576750"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #65 三腳南山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.245057" lon="120.576750"><ele>440</ele></trkpt>
+<trkpt lat="23.244709" lon="120.576806"><ele>445</ele></trkpt>
+<trkpt lat="23.244300" lon="120.576603"><ele>448</ele></trkpt>
+<trkpt lat="23.243858" lon="120.576521"><ele>450</ele></trkpt>
+<trkpt lat="23.243613" lon="120.576793"><ele>458</ele></trkpt>
+<trkpt lat="23.243754" lon="120.577243"><ele>466</ele></trkpt>
+<trkpt lat="23.243782" lon="120.577722"><ele>474</ele></trkpt>
+<trkpt lat="23.244186" lon="120.577888"><ele>474</ele></trkpt>
+<trkpt lat="23.244192" lon="120.578289"><ele>481</ele></trkpt>
+<trkpt lat="23.244139" lon="120.578748"><ele>487</ele></trkpt>
+<trkpt lat="23.243834" lon="120.579102"><ele>499</ele></trkpt>
+<trkpt lat="23.243499" lon="120.579373"><ele>506</ele></trkpt>
+<trkpt lat="23.243061" lon="120.579428"><ele>513</ele></trkpt>
+<trkpt lat="23.243081" lon="120.579782"><ele>521</ele></trkpt>
+<trkpt lat="23.243165" lon="120.580248"><ele>533</ele></trkpt>
+<trkpt lat="23.243354" lon="120.580667"><ele>547</ele></trkpt>
+<trkpt lat="23.243094" lon="120.580976"><ele>553</ele></trkpt>
+<trkpt lat="23.243466" lon="120.581140"><ele>564</ele></trkpt>
+<trkpt lat="23.243908" lon="120.581125"><ele>565</ele></trkpt>
+<trkpt lat="23.243704" lon="120.581389"><ele>574</ele></trkpt>
+<trkpt lat="23.243381" lon="120.581668"><ele>577</ele></trkpt>
+<trkpt lat="23.243155" lon="120.582066"><ele>594</ele></trkpt>
+<trkpt lat="23.242931" lon="120.582488"><ele>606</ele></trkpt>
+<trkpt lat="23.242890" lon="120.582963"><ele>616</ele></trkpt>
+<trkpt lat="23.242644" lon="120.583366"><ele>625</ele></trkpt>
+<trkpt lat="23.242371" lon="120.583746"><ele>640</ele></trkpt>
+<trkpt lat="23.242025" lon="120.583786"><ele>645</ele></trkpt>
+<trkpt lat="23.241793" lon="120.583372"><ele>643</ele></trkpt>
+<trkpt lat="23.241394" lon="120.583216"><ele>653</ele></trkpt>
+<trkpt lat="23.241003" lon="120.583453"><ele>661</ele></trkpt>
+<trkpt lat="23.240608" lon="120.583677"><ele>677</ele></trkpt>
+<trkpt lat="23.240284" lon="120.584003"><ele>692</ele></trkpt>
+<trkpt lat="23.240706" lon="120.583857"><ele>691</ele></trkpt>
+<trkpt lat="23.241148" lon="120.583829"><ele>691</ele></trkpt>
+<trkpt lat="23.241360" lon="120.584147"><ele>709</ele></trkpt>
+<trkpt lat="23.241184" lon="120.584438"><ele>730</ele></trkpt>
+<trkpt lat="23.240915" lon="120.584370"><ele>734</ele></trkpt>
+<trkpt lat="23.240535" lon="120.584629"><ele>746</ele></trkpt>
+<trkpt lat="23.240381" lon="120.585067"><ele>764</ele></trkpt>
+<trkpt lat="23.240565" lon="120.585054"><ele>768</ele></trkpt>
+<trkpt lat="23.240759" lon="120.585293"><ele>784</ele></trkpt>
+<trkpt lat="23.241002" lon="120.585686"><ele>797</ele></trkpt>
+<trkpt lat="23.240780" lon="120.585789"><ele>813</ele></trkpt>
+<trkpt lat="23.240483" lon="120.586099"><ele>838</ele></trkpt>
+<trkpt lat="23.240230" lon="120.586494"><ele>866</ele></trkpt>
+<trkpt lat="23.240318" lon="120.586948"><ele>889</ele></trkpt>
+<trkpt lat="23.240404" lon="120.587400"><ele>908</ele></trkpt>
+<trkpt lat="23.240623" lon="120.587691"><ele>916</ele></trkpt>
+<trkpt lat="23.240725" lon="120.588124"><ele>935</ele></trkpt>
+<trkpt lat="23.240648" lon="120.588508"><ele>950</ele></trkpt>
+<trkpt lat="23.240630" lon="120.588990"><ele>968</ele></trkpt>
+<trkpt lat="23.240583" lon="120.589441"><ele>991</ele></trkpt>
+<trkpt lat="23.240707" lon="120.589878"><ele>1001</ele></trkpt>
+<trkpt lat="23.240850" lon="120.590316"><ele>1018</ele></trkpt>
+<trkpt lat="23.240879" lon="120.590774"><ele>1042</ele></trkpt>
+<trkpt lat="23.240802" lon="120.591221"><ele>1069</ele></trkpt>
+<trkpt lat="23.240730" lon="120.591673"><ele>1107</ele></trkpt>
+<trkpt lat="23.240543" lon="120.592101"><ele>1146</ele></trkpt>
+<trkpt lat="23.240628" lon="120.592456"><ele>1161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

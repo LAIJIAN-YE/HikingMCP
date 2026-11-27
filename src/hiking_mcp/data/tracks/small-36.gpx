@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #36 關刀山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2383917979"><text>OpenStreetMap relation 2383917979</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.375372" lon="120.811003"><ele>889</ele><name>關刀山</name></wpt>
+<wpt lat="24.365870" lon="120.805777"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #36 關刀山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.365870" lon="120.805777"><ele>686</ele></trkpt>
+<trkpt lat="24.366304" lon="120.805861"><ele>687</ele></trkpt>
+<trkpt lat="24.366753" lon="120.805892"><ele>694</ele></trkpt>
+<trkpt lat="24.367196" lon="120.805958"><ele>710</ele></trkpt>
+<trkpt lat="24.367621" lon="120.806104"><ele>724</ele></trkpt>
+<trkpt lat="24.368052" lon="120.806187"><ele>735</ele></trkpt>
+<trkpt lat="24.368465" lon="120.806382"><ele>742</ele></trkpt>
+<trkpt lat="24.368878" lon="120.806578"><ele>751</ele></trkpt>
+<trkpt lat="24.369304" lon="120.806725"><ele>763</ele></trkpt>
+<trkpt lat="24.369746" lon="120.806816"><ele>767</ele></trkpt>
+<trkpt lat="24.370188" lon="120.806906"><ele>781</ele></trkpt>
+<trkpt lat="24.370487" lon="120.807202"><ele>786</ele></trkpt>
+<trkpt lat="24.370822" lon="120.807443"><ele>791</ele></trkpt>
+<trkpt lat="24.371258" lon="120.807546"><ele>799</ele></trkpt>
+<trkpt lat="24.371626" lon="120.807829"><ele>801</ele></trkpt>
+<trkpt lat="24.371995" lon="120.808111"><ele>803</ele></trkpt>
+<trkpt lat="24.372296" lon="120.808478"><ele>806</ele></trkpt>
+<trkpt lat="24.372597" lon="120.808845"><ele>806</ele></trkpt>
+<trkpt lat="24.372956" lon="120.809137"><ele>806</ele></trkpt>
+<trkpt lat="24.373333" lon="120.809407"><ele>812</ele></trkpt>
+<trkpt lat="24.373703" lon="120.809684"><ele>822</ele></trkpt>
+<trkpt lat="24.373906" lon="120.810116"><ele>834</ele></trkpt>
+<trkpt lat="24.374131" lon="120.810438"><ele>849</ele></trkpt>
+<trkpt lat="24.374548" lon="120.810616"><ele>864</ele></trkpt>
+<trkpt lat="24.374966" lon="120.810785"><ele>878</ele></trkpt>
+<trkpt lat="24.375379" lon="120.810853"><ele>879</ele></trkpt>
+<trkpt lat="24.375383" lon="120.811037"><ele>881</ele></trkpt>
+<trkpt lat="24.375372" lon="120.811003"><ele>881</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

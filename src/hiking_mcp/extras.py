@@ -1,7 +1,7 @@
 """小百岳與林業署自然步道（大眾路線）。資料由 scripts/build_extra.py 離線建置。
 
 這兩類路線大多不需入園／入山申請，所以只提供清單、查詢與外部連結：
-- 健行筆記：只產生它官方宣告的站內搜尋連結（schema.org SearchAction），不抓取、不轉載其內容。
+- 小百岳軌跡：scripts/build_small_tracks.py 由 OpenStreetMap 路網與 SRTM 海拔算出（最近車道 → 山頂）。
 - Google 地圖：登山口座標導航連結。
 """
 
@@ -10,9 +10,9 @@ from __future__ import annotations
 import json
 from functools import lru_cache
 from importlib.resources import files
-from urllib.parse import quote
 
-BIJI_SEARCH = "https://hiking.biji.co/index.php?q=search&qStr="
+from .effort import HIGH_ALTITUDE_M, effort, nav_url, scale
+
 GMAPS = "https://www.google.com/maps/search/?api=1&query="
 
 # 林業署步道分級（1 最容易～6 最困難），對照官方「步道分級」說明的大意
@@ -33,8 +33,23 @@ def _load(name: str) -> dict:
 @lru_cache(maxsize=1)
 def small100() -> dict:
     data = _load("small100.json")
+    try:
+        tracks = _load("small_tracks.json")
+    except FileNotFoundError:
+        tracks = {"peaks": {}, "source": "", "note": ""}
     for p in data["peaks"]:
-        p["biji_url"] = BIJI_SEARCH + quote(p["name"])
+        t = tracks["peaks"].get(str(p["no"]), {})
+        p["coords"] = {"lat": t["lat"], "lon": t["lon"]} if "lat" in t else None
+        p["map_url"] = f"{GMAPS}{t['lat']},{t['lon']}" if "lat" in t else None
+        p["track"] = {k: t[k] for k in ("file", "distance_km", "ascent_m", "descent_m", "max_ele_m", "start_ele_m",
+                                         "trailhead", "road_to_summit") if k in t} if t.get("file") else None
+        if p["track"]:
+            th = p["track"]["trailhead"]
+            p["track"]["trailhead_map_url"] = f"{GMAPS}{th['lat']},{th['lon']}"
+            p["track"]["trailhead_nav_url"] = nav_url(th["lat"], th["lon"])
+            p["track"].update(effort(p["track"]["distance_km"], p["track"]["ascent_m"]) or {})
+    data["tracks_source"] = tracks.get("source", "")
+    data["tracks_note"] = tracks.get("note", "")
     return data
 
 
@@ -42,12 +57,28 @@ def small100() -> dict:
 def forest_trails() -> dict:
     data = _load("forest_trails.json")
     for t in data["trails"]:
-        t["biji_url"] = BIJI_SEARCH + quote(t["name"])
         t["level_text"] = TRAIL_LEVELS.get(str(t.get("difficulty")), "")
         for e in t["entrances"]:
             e["map_url"] = f"{GMAPS}{e['lat']},{e['lon']}"
+            e["nav_url"] = nav_url(e["lat"], e["lon"])
+        # 沒有軌跡：爬升用「最高海拔 − 最低登山口海拔」估計（淨爬升，實際上上下下會更多）
+        top = float(t["altitude_m"]) if str(t.get("altitude_m", "")).replace(".", "", 1).isdigit() else None
+        eles = [e["ele"] for e in t["entrances"] if e.get("ele") is not None]
+        t["est_ascent_m"] = round(max(0.0, top - min(eles))) if top is not None and eles else None
+        t["high_altitude"] = (top or 0) >= HIGH_ALTITUDE_M
+        t.update(effort(t["length_km"], t["est_ascent_m"]) or {"effort_km": None, "effort_level": None})
     data["levels"] = TRAIL_LEVELS
+    data["effort_scale"] = scale()
     return data
+
+
+@lru_cache(maxsize=1)
+def en_names() -> dict:
+    """英文介面用的名稱對照（scripts/build_en_names.py 產生）。"""
+    try:
+        return _load("en_names.json")
+    except FileNotFoundError:
+        return {"note": "", "names": {}}
 
 
 def _match(keyword: str, *fields: str) -> bool:
@@ -63,8 +94,8 @@ def search_small(keyword: str = "", county: str = "") -> list[dict]:
 def search_trails(keyword: str = "", county: str = "", max_level: int = 6, national_only: bool = False) -> list[dict]:
     out = []
     for t in forest_trails()["trails"]:
-        lvl = int(t["difficulty"]) if str(t.get("difficulty", "")).isdigit() else 0
-        if lvl > max_level or (national_only and not t["national"]):
+        lvl = t.get("effort_level")
+        if (max_level < 6 and lvl is None) or (lvl or 0) > max_level or (national_only and not t["national"]):
             continue
         if _match(keyword, t["name"], t["system"], t["sub_system"], t["special"]) and _match(county, t["location"]):
             out.append(t)

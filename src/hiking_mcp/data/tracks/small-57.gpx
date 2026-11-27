@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #57 梨子腳山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12468292947"><text>OpenStreetMap relation 12468292947</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.567183" lon="120.608099"><ele>1176</ele><name>梨子腳山</name></wpt>
+<wpt lat="23.564577" lon="120.605903"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #57 梨子腳山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.564577" lon="120.605903"><ele>1029</ele></trkpt>
+<trkpt lat="23.565002" lon="120.605947"><ele>1040</ele></trkpt>
+<trkpt lat="23.565412" lon="120.605747"><ele>1049</ele></trkpt>
+<trkpt lat="23.565833" lon="120.605628"><ele>1060</ele></trkpt>
+<trkpt lat="23.566262" lon="120.605531"><ele>1070</ele></trkpt>
+<trkpt lat="23.566547" lon="120.605669"><ele>1073</ele></trkpt>
+<trkpt lat="23.566633" lon="120.606140"><ele>1088</ele></trkpt>
+<trkpt lat="23.566556" lon="120.606528"><ele>1105</ele></trkpt>
+<trkpt lat="23.566366" lon="120.606728"><ele>1110</ele></trkpt>
+<trkpt lat="23.566663" lon="120.607077"><ele>1137</ele></trkpt>
+<trkpt lat="23.566849" lon="120.607523"><ele>1154</ele></trkpt>
+<trkpt lat="23.567054" lon="120.607954"><ele>1160</ele></trkpt>
+<trkpt lat="23.567183" lon="120.608099"><ele>1161</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

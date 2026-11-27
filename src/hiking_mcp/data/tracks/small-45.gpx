@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #45 大橫屏山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482625497"><text>OpenStreetMap relation 2482625497</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.074954" lon="120.828953"><ele>1206</ele><name>大橫屏山</name></wpt>
+<wpt lat="24.081823" lon="120.832703"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #45 大橫屏山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.081823" lon="120.832703"><ele>867</ele></trkpt>
+<trkpt lat="24.081451" lon="120.832681"><ele>863</ele></trkpt>
+<trkpt lat="24.081026" lon="120.832716"><ele>873</ele></trkpt>
+<trkpt lat="24.080579" lon="120.832748"><ele>873</ele></trkpt>
+<trkpt lat="24.080585" lon="120.832321"><ele>887</ele></trkpt>
+<trkpt lat="24.080733" lon="120.832170"><ele>896</ele></trkpt>
+<trkpt lat="24.080902" lon="120.832149"><ele>901</ele></trkpt>
+<trkpt lat="24.080809" lon="120.831730"><ele>922</ele></trkpt>
+<trkpt lat="24.080750" lon="120.831605"><ele>925</ele></trkpt>
+<trkpt lat="24.081162" lon="120.831690"><ele>928</ele></trkpt>
+<trkpt lat="24.081282" lon="120.831604"><ele>934</ele></trkpt>
+<trkpt lat="24.081291" lon="120.831178"><ele>968</ele></trkpt>
+<trkpt lat="24.081464" lon="120.830775"><ele>1002</ele></trkpt>
+<trkpt lat="24.081790" lon="120.830446"><ele>1040</ele></trkpt>
+<trkpt lat="24.082118" lon="120.830140"><ele>1069</ele></trkpt>
+<trkpt lat="24.082413" lon="120.829772"><ele>1102</ele></trkpt>
+<trkpt lat="24.082710" lon="120.829406"><ele>1122</ele></trkpt>
+<trkpt lat="24.082816" lon="120.828964"><ele>1142</ele></trkpt>
+<trkpt lat="24.082905" lon="120.828687"><ele>1141</ele></trkpt>
+<trkpt lat="24.082475" lon="120.828549"><ele>1132</ele></trkpt>
+<trkpt lat="24.082098" lon="120.828557"><ele>1131</ele></trkpt>
+<trkpt lat="24.081695" lon="120.828424"><ele>1115</ele></trkpt>
+<trkpt lat="24.081249" lon="120.828410"><ele>1113</ele></trkpt>
+<trkpt lat="24.080812" lon="120.828447"><ele>1110</ele></trkpt>
+<trkpt lat="24.080382" lon="120.828533"><ele>1100</ele></trkpt>
+<trkpt lat="24.079945" lon="120.828588"><ele>1103</ele></trkpt>
+<trkpt lat="24.079553" lon="120.828463"><ele>1096</ele></trkpt>
+<trkpt lat="24.079108" lon="120.828442"><ele>1082</ele></trkpt>
+<trkpt lat="24.078677" lon="120.828430"><ele>1067</ele></trkpt>
+<trkpt lat="24.078240" lon="120.828335"><ele>1078</ele></trkpt>
+<trkpt lat="24.077818" lon="120.828241"><ele>1076</ele></trkpt>
+<trkpt lat="24.077430" lon="120.828414"><ele>1090</ele></trkpt>
+<trkpt lat="24.076983" lon="120.828396"><ele>1114</ele></trkpt>
+<trkpt lat="24.076540" lon="120.828435"><ele>1132</ele></trkpt>
+<trkpt lat="24.076127" lon="120.828457"><ele>1155</ele></trkpt>
+<trkpt lat="24.075716" lon="120.828615"><ele>1165</ele></trkpt>
+<trkpt lat="24.075336" lon="120.828872"><ele>1188</ele></trkpt>
+<trkpt lat="24.074954" lon="120.828953"><ele>1184</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #55 石壁山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482543563"><text>OpenStreetMap relation 2482543563</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.603760" lon="120.724589"><ele>1751</ele><name>石壁山</name></wpt>
+<wpt lat="23.613847" lon="120.719983"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #55 石壁山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.613847" lon="120.719983"><ele>1275</ele></trkpt>
+<trkpt lat="23.613966" lon="120.720434"><ele>1275</ele></trkpt>
+<trkpt lat="23.613740" lon="120.720811"><ele>1277</ele></trkpt>
+<trkpt lat="23.613346" lon="120.720700"><ele>1277</ele></trkpt>
+<trkpt lat="23.612962" lon="120.720471"><ele>1276</ele></trkpt>
+<trkpt lat="23.612570" lon="120.720260"><ele>1279</ele></trkpt>
+<trkpt lat="23.612198" lon="120.720033"><ele>1272</ele></trkpt>
+<trkpt lat="23.611889" lon="120.720326"><ele>1295</ele></trkpt>
+<trkpt lat="23.611554" lon="120.720626"><ele>1323</ele></trkpt>
+<trkpt lat="23.611283" lon="120.720974"><ele>1340</ele></trkpt>
+<trkpt lat="23.611249" lon="120.721452"><ele>1357</ele></trkpt>
+<trkpt lat="23.611191" lon="120.721936"><ele>1374</ele></trkpt>
+<trkpt lat="23.611027" lon="120.722372"><ele>1397</ele></trkpt>
+<trkpt lat="23.610717" lon="120.722724"><ele>1420</ele></trkpt>
+<trkpt lat="23.610359" lon="120.723016"><ele>1444</ele></trkpt>
+<trkpt lat="23.610092" lon="120.723400"><ele>1463</ele></trkpt>
+<trkpt lat="23.609909" lon="120.723840"><ele>1488</ele></trkpt>
+<trkpt lat="23.609884" lon="120.724327"><ele>1516</ele></trkpt>
+<trkpt lat="23.609655" lon="120.724727"><ele>1536</ele></trkpt>
+<trkpt lat="23.609331" lon="120.724947"><ele>1546</ele></trkpt>
+<trkpt lat="23.608929" lon="120.725117"><ele>1591</ele></trkpt>
+<trkpt lat="23.608567" lon="120.725226"><ele>1624</ele></trkpt>
+<trkpt lat="23.608409" lon="120.725526"><ele>1646</ele></trkpt>
+<trkpt lat="23.608276" lon="120.725923"><ele>1665</ele></trkpt>
+<trkpt lat="23.608253" lon="120.726396"><ele>1682</ele></trkpt>
+<trkpt lat="23.608165" lon="120.726876"><ele>1689</ele></trkpt>
+<trkpt lat="23.607883" lon="120.727190"><ele>1695</ele></trkpt>
+<trkpt lat="23.607575" lon="120.727153"><ele>1691</ele></trkpt>
+<trkpt lat="23.607573" lon="120.726686"><ele>1705</ele></trkpt>
+<trkpt lat="23.607378" lon="120.726271"><ele>1713</ele></trkpt>
+<trkpt lat="23.607010" lon="120.726035"><ele>1722</ele></trkpt>
+<trkpt lat="23.606647" lon="120.725816"><ele>1727</ele></trkpt>
+<trkpt lat="23.606236" lon="120.726006"><ele>1726</ele></trkpt>
+<trkpt lat="23.605814" lon="120.725856"><ele>1720</ele></trkpt>
+<trkpt lat="23.605589" lon="120.725474"><ele>1716</ele></trkpt>
+<trkpt lat="23.605219" lon="120.725263"><ele>1718</ele></trkpt>
+<trkpt lat="23.604803" lon="120.725145"><ele>1729</ele></trkpt>
+<trkpt lat="23.604403" lon="120.724929"><ele>1739</ele></trkpt>
+<trkpt lat="23.603982" lon="120.724768"><ele>1750</ele></trkpt>
+<trkpt lat="23.603760" lon="120.724589"><ele>1747</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

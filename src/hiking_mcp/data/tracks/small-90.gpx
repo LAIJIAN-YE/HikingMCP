@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #90 月眉山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2482524900"><text>OpenStreetMap relation 2482524900</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.825487" lon="121.552039"><ele>614</ele><name>月眉山</name></wpt>
+<wpt lat="23.814400" lon="121.542373"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #90 月眉山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.814400" lon="121.542373"><ele>457</ele></trkpt>
+<trkpt lat="23.813972" lon="121.542323"><ele>461</ele></trkpt>
+<trkpt lat="23.813553" lon="121.542149"><ele>461</ele></trkpt>
+<trkpt lat="23.813221" lon="121.542429"><ele>468</ele></trkpt>
+<trkpt lat="23.813487" lon="121.542638"><ele>477</ele></trkpt>
+<trkpt lat="23.813298" lon="121.542937"><ele>485</ele></trkpt>
+<trkpt lat="23.813494" lon="121.543034"><ele>493</ele></trkpt>
+<trkpt lat="23.813548" lon="121.543195"><ele>501</ele></trkpt>
+<trkpt lat="23.813367" lon="121.543643"><ele>511</ele></trkpt>
+<trkpt lat="23.813674" lon="121.543602"><ele>517</ele></trkpt>
+<trkpt lat="23.814017" lon="121.543743"><ele>525</ele></trkpt>
+<trkpt lat="23.814272" lon="121.544120"><ele>534</ele></trkpt>
+<trkpt lat="23.814717" lon="121.544068"><ele>536</ele></trkpt>
+<trkpt lat="23.815108" lon="121.544261"><ele>540</ele></trkpt>
+<trkpt lat="23.815443" lon="121.544390"><ele>539</ele></trkpt>
+<trkpt lat="23.815534" lon="121.544841"><ele>546</ele></trkpt>
+<trkpt lat="23.815696" lon="121.545272"><ele>549</ele></trkpt>
+<trkpt lat="23.816024" lon="121.545577"><ele>553</ele></trkpt>
+<trkpt lat="23.816402" lon="121.545841"><ele>550</ele></trkpt>
+<trkpt lat="23.816822" lon="121.545953"><ele>553</ele></trkpt>
+<trkpt lat="23.817128" lon="121.546277"><ele>558</ele></trkpt>
+<trkpt lat="23.817410" lon="121.546651"><ele>559</ele></trkpt>
+<trkpt lat="23.817759" lon="121.546945"><ele>551</ele></trkpt>
+<trkpt lat="23.818191" lon="121.547082"><ele>551</ele></trkpt>
+<trkpt lat="23.818565" lon="121.547336"><ele>557</ele></trkpt>
+<trkpt lat="23.818815" lon="121.547738"><ele>558</ele></trkpt>
+<trkpt lat="23.818828" lon="121.548220"><ele>550</ele></trkpt>
+<trkpt lat="23.819105" lon="121.548466"><ele>547</ele></trkpt>
+<trkpt lat="23.819424" lon="121.548706"><ele>549</ele></trkpt>
+<trkpt lat="23.819708" lon="121.549056"><ele>559</ele></trkpt>
+<trkpt lat="23.819933" lon="121.549433"><ele>574</ele></trkpt>
+<trkpt lat="23.820277" lon="121.549434"><ele>574</ele></trkpt>
+<trkpt lat="23.820712" lon="121.549339"><ele>579</ele></trkpt>
+<trkpt lat="23.821158" lon="121.549374"><ele>583</ele></trkpt>
+<trkpt lat="23.821594" lon="121.549481"><ele>587</ele></trkpt>
+<trkpt lat="23.821988" lon="121.549604"><ele>585</ele></trkpt>
+<trkpt lat="23.822359" lon="121.549852"><ele>581</ele></trkpt>
+<trkpt lat="23.822759" lon="121.550055"><ele>580</ele></trkpt>
+<trkpt lat="23.823143" lon="121.550282"><ele>580</ele></trkpt>
+<trkpt lat="23.823523" lon="121.550518"><ele>582</ele></trkpt>
+<trkpt lat="23.823942" lon="121.550583"><ele>586</ele></trkpt>
+<trkpt lat="23.824271" lon="121.550891"><ele>589</ele></trkpt>
+<trkpt lat="23.824456" lon="121.551272"><ele>596</ele></trkpt>
+<trkpt lat="23.824695" lon="121.551610"><ele>599</ele></trkpt>
+<trkpt lat="23.824949" lon="121.551800"><ele>604</ele></trkpt>
+<trkpt lat="23.825286" lon="121.551976"><ele>610</ele></trkpt>
+<trkpt lat="23.825487" lon="121.552039"><ele>610</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

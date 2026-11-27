@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #40 聚興山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2457648791"><text>OpenStreetMap relation 2457648791</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.220222" lon="120.742710"><ele>500</ele><name>聚興山</name></wpt>
+<wpt lat="24.220692" lon="120.744151"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #40 聚興山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.220692" lon="120.744151"><ele>463</ele></trkpt>
+<trkpt lat="24.220381" lon="120.744236"><ele>453</ele></trkpt>
+<trkpt lat="24.220091" lon="120.743990"><ele>454</ele></trkpt>
+<trkpt lat="24.220261" lon="120.743562"><ele>474</ele></trkpt>
+<trkpt lat="24.220134" lon="120.743232"><ele>481</ele></trkpt>
+<trkpt lat="24.220041" lon="120.742917"><ele>487</ele></trkpt>
+<trkpt lat="24.220222" lon="120.742710"><ele>489</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

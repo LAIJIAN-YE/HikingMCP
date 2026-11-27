@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #22 東眼山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1474242645"><text>OpenStreetMap relation 1474242645</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.824981" lon="121.418253"><ele>1212</ele><name>東眼山</name></wpt>
+<wpt lat="24.828799" lon="121.408919"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #22 東眼山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.828799" lon="121.408919"><ele>881</ele></trkpt>
+<trkpt lat="24.828386" lon="121.409099"><ele>885</ele></trkpt>
+<trkpt lat="24.827953" lon="121.409235"><ele>889</ele></trkpt>
+<trkpt lat="24.827965" lon="121.409468"><ele>899</ele></trkpt>
+<trkpt lat="24.828397" lon="121.409547"><ele>900</ele></trkpt>
+<trkpt lat="24.828377" lon="121.409823"><ele>910</ele></trkpt>
+<trkpt lat="24.827955" lon="121.409651"><ele>906</ele></trkpt>
+<trkpt lat="24.827580" lon="121.409796"><ele>913</ele></trkpt>
+<trkpt lat="24.827387" lon="121.410231"><ele>935</ele></trkpt>
+<trkpt lat="24.827091" lon="121.410596"><ele>947</ele></trkpt>
+<trkpt lat="24.827268" lon="121.410872"><ele>968</ele></trkpt>
+<trkpt lat="24.827396" lon="121.411231"><ele>981</ele></trkpt>
+<trkpt lat="24.827561" lon="121.411656"><ele>1002</ele></trkpt>
+<trkpt lat="24.827276" lon="121.412021"><ele>1009</ele></trkpt>
+<trkpt lat="24.827049" lon="121.412442"><ele>1020</ele></trkpt>
+<trkpt lat="24.826994" lon="121.412934"><ele>1035</ele></trkpt>
+<trkpt lat="24.826812" lon="121.413366"><ele>1049</ele></trkpt>
+<trkpt lat="24.826382" lon="121.413467"><ele>1059</ele></trkpt>
+<trkpt lat="24.825934" lon="121.413497"><ele>1071</ele></trkpt>
+<trkpt lat="24.825495" lon="121.413452"><ele>1078</ele></trkpt>
+<trkpt lat="24.825286" lon="121.413640"><ele>1090</ele></trkpt>
+<trkpt lat="24.824879" lon="121.413546"><ele>1100</ele></trkpt>
+<trkpt lat="24.824475" lon="121.413535"><ele>1106</ele></trkpt>
+<trkpt lat="24.824103" lon="121.413703"><ele>1111</ele></trkpt>
+<trkpt lat="24.824106" lon="121.414004"><ele>1121</ele></trkpt>
+<trkpt lat="24.823929" lon="121.414405"><ele>1124</ele></trkpt>
+<trkpt lat="24.824259" lon="121.414387"><ele>1135</ele></trkpt>
+<trkpt lat="24.824196" lon="121.414777"><ele>1145</ele></trkpt>
+<trkpt lat="24.824248" lon="121.415195"><ele>1157</ele></trkpt>
+<trkpt lat="24.824448" lon="121.415586"><ele>1173</ele></trkpt>
+<trkpt lat="24.824664" lon="121.415969"><ele>1175</ele></trkpt>
+<trkpt lat="24.824833" lon="121.416397"><ele>1180</ele></trkpt>
+<trkpt lat="24.824994" lon="121.416838"><ele>1187</ele></trkpt>
+<trkpt lat="24.825207" lon="121.417075"><ele>1189</ele></trkpt>
+<trkpt lat="24.825094" lon="121.417479"><ele>1195</ele></trkpt>
+<trkpt lat="24.824986" lon="121.417840"><ele>1199</ele></trkpt>
+<trkpt lat="24.825098" lon="121.418318"><ele>1200</ele></trkpt>
+<trkpt lat="24.824981" lon="121.418253"><ele>1203</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

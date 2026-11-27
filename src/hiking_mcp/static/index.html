@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-TW" data-public="0">
+<html lang="zh-Hant-TW" data-public="0" data-ver="0">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -339,6 +339,9 @@
   .lv.l3 { color: var(--lake); }
   .lv.l4 { color: #A46A12; }
   .lv.l5, .lv.l6 { color: var(--full); }
+  .badge.alt { border-color: var(--full); color: var(--full); background: none; }
+  .navrow { margin: 0 0 8px; }
+  .facts dd small { font-weight: 400; color: var(--muted); font-size: 12px; }
   .badge.nat { border-color: var(--lake); color: var(--lake); background: none; }
   .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px 14px; margin: 0; }
   .facts dt { font-size: 12px; color: var(--muted); }
@@ -589,6 +592,7 @@
   const HIKE = "https://hike.taiwan.gov.tw/";
   // 公開部署版（HIKING_PUBLIC=1）沒有缺額通知：目前通知是全站共用、且靠本機 Windows 通知
   const PUBLIC = document.documentElement.dataset.public === "1";
+  const DATA_VER = encodeURIComponent(document.documentElement.dataset.ver || "0");  // 資料版本：換版時避開瀏覽器快取
   if (PUBLIC) {
     document.querySelector("#tabWatch").hidden = true;
     document.querySelector("#dWatch").hidden = true;
@@ -654,7 +658,7 @@
       infoTitle: (n) => `${n}: rules and fees`,
       bySearch: "Search a peak", byArea: "Route area", byAll: "All areas", byNeeds: "Only peaks that need a permit",
       baiyueTitle: "Taiwan Top 100 Peaks", baiyueSub: "Which permits each peak needs, the official routes, and the cabins along the way",
-      byNote: "Peak list from the Chinese Wikipedia article on the Taiwan Top 100 Peaks. Peak-to-route and cabin mapping is hand-curated; route status is live. Select a cabin to see its vacancies. Check the official portal before applying.",
+      byNote: "Peak list from the Chinese Wikipedia article on the Taiwan Top 100 Peaks. Peak-to-route and cabin mapping is hand-curated; route status is live. Select a cabin to see its vacancies. Check the official portal before applying. Peak names are Hanyu Pinyin romanizations; each peak's details also show the Chinese name used on trail signs. Cabin and route names stay in Chinese, as on the official portal.",
       bySummary: (a, b, c, n) => `Of 100 peaks: ${a} mapped to official routes, ${b} need no permit, ${c} not found. Showing ${n}.`,
       byLoading: "Loading peaks…", byFail: (m) => `Couldn't load peaks: ${m}`, byEmpty: "No peaks match. Try another name or area.",
       peaks: (n) => `${n} peaks`, noPermit: "Usually no permit needed", notFound: "No matching route on the portal",
@@ -801,15 +805,22 @@
   Object.assign(STR.zh, {
     viewTrails: "郊山步道", trailsTitle: "郊山與步道", trailsSub: "小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請",
     trKind: "清單", trSmall: "小百岳", trForest: "林業署步道", trSearch: "搜尋山名或步道", trCounty: "縣市", trAllCounty: "全部縣市",
-    trLevel: "步道分級", trAllLevel: "全部分級", trLevelOpt: (n) => `${n} 級以下`, lvShort: (n) => `${n} 級`,
+    trLevel: "體力等級", trAllLevel: "全部等級", trLevelOpt: (n) => `${EFFORT_ZH[n]}以下`, lvShort: (n) => `${n} 級`,
+    colEffort: "體力", effortFact: "體力等級", effortKm: (k) => `${k} 體力公里`, estAscent: "估計爬升", officialLevel: "林業署官方分級",
+    highAlt: "高海拔", nav: "登山口導航", navN: (n) => `登山口 ${n} 導航`, navAt: (h) => `登山口導航（海拔約 ${h} 公尺）`,
+    effortNote: "體力等級只看距離與爬升：體力公里 = 公里 ＋ 上升公尺 ÷ 100（每爬 100 公尺約等於多走 1 公里）。1 輕鬆 <2、2 簡單 <4、3 中等 <7、4 稍難 <11、5 困難 <16、6 很困難。高海拔（3000 公尺以上）另外標示，需注意高山症與天候。林業署步道沒有軌跡，爬升以「最高海拔 − 登山口海拔」估計。",
     trLoading: "讀取郊山與步道資料中…", trFail: (m) => `讀不到資料：${m}`, trEmpty: "沒有符合的項目。換個關鍵字或縣市試試。",
     trCountSmall: (n) => `小百岳 100 座，列出 ${n} 座`, trCountForest: (a, n) => `林業署步道 ${a} 條，列出 ${n} 條`,
     colNo: "編號", colName: "名稱", colHeight: "標高", colCounty: "縣市", colNote: "備註", colLoc: "位置", colLen: "長度",
     colAlt: "海拔", colLevel: "分級", colTime: "所需時間", colSeason: "最佳季節", colEntry: "登山口", colLinks: "連結",
-    biji: "健行筆記", mapIt: "地圖", entryN: (n) => `登山口 ${n}`, national: "國家步道", km: (n) => `${n} 公里`,
+    mapIt: "地圖", entryN: (n) => `登山口 ${n}`, national: "國家步道", km: (n) => `${n} 公里`,
     noPermitSmall: "小百岳不需入園或入山申請。", secInfo: "步道資料", secSpecial: "特色", secEntries: "登山口（Google 地圖）",
     secAdmin: "管理單位", secLinks: "更多資訊", secNote: "備註", factPave: "鋪面", factSystem: "步道系統",
-    bijiHint: "在健行筆記搜尋這個名稱（另開網站，路線心得、軌跡歸該站與作者所有）",
+    colRoute: "登頂路線", colGpx: "GPX", roadSummit: "車道可達山頂附近", noRoute: "—",
+    smallTrack: (k, a) => `${k} 公里・上升 ${a} 公尺`, secSmallTrack: "登頂路線（最近車道 → 山頂）", summitMap: "山頂位置",
+    smallTrackLine: (x) => `單程 ${x.distance_km} 公里，上升約 ${x.ascent_m} 公尺、下降約 ${x.descent_m} 公尺；登山口海拔約 ${x.start_ele_m} 公尺`,
+    trailheadMap: "登山口地圖", noSmallTrack: "OpenStreetMap 路網在山頂附近找不到可步行的路，暫無軌跡。",
+    smallTrackNote: "路線由 OpenStreetMap 路網自動算出「最近可開車抵達的道路 → 山頂」的最短步行路徑（單程），不一定是最熱門的登山口；海拔為 SRTM 30 公尺估算，矮山與陡坡誤差較大。© OpenStreetMap contributors（ODbL）。",
     smallNote: "小百岳清單整理自維基百科「台灣小百岳」（CC BY-SA 4.0），引用教育部體育署 i 運動資訊平台。郊山多無管制，但仍請注意天候與路況。",
     forestNote: "步道資料來自農業部林業及自然保育署開放資料（政府資料開放授權條款第 1 版）；登山口座標由 TWD97 換算。步道是否封閉請以林業署「台灣山林悠遊網」公告為準。",
     devPhone: "手機版", devDesktop: "電腦版", devSwitch: (d) => d === "phone" ? "改用電腦版顯示（較多欄位）" : "改用手機版顯示（精簡清單）",
@@ -818,15 +829,22 @@
   Object.assign(STR.en, {
     viewTrails: "Day hikes", trailsTitle: "Hills and trails", trailsSub: "The Small 100 Peaks plus the Forestry Agency's nature and national trails; most need no permit",
     trKind: "List", trSmall: "Small 100", trForest: "Forestry trails", trSearch: "Search a hill or trail", trCounty: "County", trAllCounty: "All counties",
-    trLevel: "Trail grade", trAllLevel: "All grades", trLevelOpt: (n) => `Grade ${n} or easier`, lvShort: (n) => `G${n}`,
+    trLevel: "Effort", trAllLevel: "Any effort", trLevelOpt: (n) => `${EFFORT_EN[n]} or easier`, lvShort: (n) => `G${n}`,
+    colEffort: "Effort", effortFact: "Effort level", effortKm: (k) => `${k} effort-km`, estAscent: "Est. climb", officialLevel: "Forestry Agency grade",
+    highAlt: "High altitude", nav: "Navigate to trailhead", navN: (n) => `Navigate to trailhead ${n}`, navAt: (h) => `Navigate to trailhead (about ${h} m)`,
+    effortNote: "Effort uses only distance and climb: effort-km = km + metres climbed ÷ 100 (every 100 m up counts as about 1 extra km). 1 Easy <2, 2 Light <4, 3 Moderate <7, 4 Challenging <11, 5 Hard <16, 6 Very hard. High-altitude routes (3,000 m+) are tagged separately because of altitude sickness and weather. Forestry trails have no tracks, so their climb is estimated as high point minus trailhead elevation.",
     trLoading: "Loading hills and trails…", trFail: (m) => `Couldn't load: ${m}`, trEmpty: "Nothing matches. Try another name or county.",
     trCountSmall: (n) => `Small 100 Peaks: showing ${n}`, trCountForest: (a, n) => `${a} forestry trails, showing ${n}`,
     colNo: "No.", colName: "Name", colHeight: "Height", colCounty: "County", colNote: "Note", colLoc: "Location", colLen: "Length",
     colAlt: "Altitude", colLevel: "Grade", colTime: "Time", colSeason: "Best season", colEntry: "Trailheads", colLinks: "Links",
-    biji: "Hiking Biji", mapIt: "Map", entryN: (n) => `Trailhead ${n}`, national: "National trail", km: (n) => `${n} km`,
+    mapIt: "Map", entryN: (n) => `Trailhead ${n}`, national: "National trail", km: (n) => `${n} km`,
     noPermitSmall: "The Small 100 Peaks need no park or mountain permit.", secInfo: "Trail facts", secSpecial: "Highlights (Chinese)", secEntries: "Trailheads (Google Maps)",
     secAdmin: "Managed by", secLinks: "More", secNote: "Note", factPave: "Surface", factSystem: "Trail system",
-    bijiHint: "Search this name on Hiking Biji (opens another site; trip reports and tracks belong to that site and their authors)",
+    colRoute: "Summit route", colGpx: "GPX", roadSummit: "Road reaches near the top", noRoute: "—",
+    smallTrack: (k, a) => `${k} km, ${a} m up`, secSmallTrack: "Summit route (nearest road → summit)", summitMap: "Summit location",
+    smallTrackLine: (x) => `One way ${x.distance_km} km, about ${x.ascent_m} m up and ${x.descent_m} m down; trailhead at about ${x.start_ele_m} m`,
+    trailheadMap: "Trailhead map", noSmallTrack: "No walkable path near the summit on OpenStreetMap yet, so there is no track.",
+    smallTrackNote: "Routes are computed from the OpenStreetMap path network as the shortest walk from the nearest drivable road to the summit (one way). It may not be the most popular trailhead. Elevation is an SRTM 30 m estimate and is less accurate on small, steep hills. © OpenStreetMap contributors (ODbL).",
     smallNote: "Small 100 list from the Chinese Wikipedia article (CC BY-SA 4.0), citing the Sports Administration's i-Sport platform. Names stay in Chinese. Most hills have no controls, but check weather and trail conditions.",
     forestNote: "Trail data: Forestry and Nature Conservation Agency open data (Open Government Data License v1). Trailhead coordinates converted from TWD97. Check the agency's notices for closures. Details are in Chinese.",
     devPhone: "Phone view", devDesktop: "Desktop view", devSwitch: (d) => d === "phone" ? "Switch to desktop view (more columns)" : "Switch to phone view (compact list)",
@@ -878,6 +896,19 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // 來自資料的連結只放行 https（擋掉 javascript: 之類）；後端也已經只保留一站式服務網的網址
   const safeUrl = (u) => (typeof u === "string" && /^https:\/\//i.test(u.trim()) ? u.trim() : "#");
+  // 英文介面的山名、步道、縣市、分區（/api/names；山屋名稱維持官網的中文）
+  let EN = {};
+  const nm = (s) => (lang === "en" && s && EN[s]) || s || "";
+  const nmList = (s) => String(s || "").split("、").filter(Boolean).map(nm).join(lang === "en" ? ", " : "、");
+  const zhNote = (s) => (lang === "en" && EN[s] ? `${esc(s)}・` : "");   // 英文介面在副標保留中文原名，方便對照路標
+  const matchQ = (q, ...fields) => {
+    const k = q.trim().toLowerCase();
+    return fields.some((f) => f && (String(f).toLowerCase().includes(k) || (EN[f] || "").toLowerCase().includes(k)));
+  };
+  async function loadNames() {
+    try { EN = (await getJSON(`/api/names?v=${DATA_VER}`)).names || {}; } catch { EN = {}; }
+    if (lang === "en") applyLang();
+  }
   const daysIn = (y, m) => new Date(y, m, 0).getDate();
   const iso = (y, m, d) => `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
   const hhmm = (s) => (s || "").slice(11, 16);
@@ -1305,7 +1336,7 @@
     const sel = $("#byArea");
     const areas = state.baiyue?.peaks ? [...new Set(state.baiyue.peaks.map((p) => p.area))] : [];
     sel.innerHTML = `<option value="">${esc(t("byAll"))}</option>` +
-      areas.map((a) => `<option value="${esc(a)}"${a === byState.area ? " selected" : ""}>${esc(a)}</option>`).join("");
+      areas.map((a) => `<option value="${esc(a)}"${a === byState.area ? " selected" : ""}>${esc(nm(a))}</option>`).join("");
   }
 
   const permitLabel = (p) => t("permits")[p] || p;
@@ -1320,7 +1351,7 @@
     if (state.baiyue.error) { list.innerHTML = `<p class="empty">${esc(t("byFail", state.baiyue.error))}</p>`; return; }
     const all = state.baiyue.peaks;
     const q = byState.q.trim();
-    const shown = all.filter((p) => (!q || p.name.includes(q)) && (!byState.area || p.area === byState.area)
+    const shown = all.filter((p) => (!q || matchQ(q, p.name)) && (!byState.area || p.area === byState.area)
       && (!byState.needs || !p.no_permit) && (!byState.abc || p.abc === byState.abc));
     $("#abcLegend").innerHTML = `<b>A / B / C / C+</b>${esc(t("abcLegend"))}<br>${esc(t("abcSource"))}<br>${esc(t("trackSource"))}`;
     const count = (c) => all.filter((p) => p.coverage === c).length;
@@ -1331,7 +1362,7 @@
     for (const p of shown) { if (!groups.has(p.area)) groups.set(p.area, []); groups.get(p.area).push(p); }
     const html = [];
     for (const [area, peaks] of groups) {
-      html.push(`<section class="area-block"><h2>${esc(area)}<small>${esc(t("peaks", peaks.length))}</small></h2>`);
+      html.push(`<section class="area-block"><h2>${esc(nm(area))}<small>${esc(t("peaks", peaks.length))}</small></h2>`);
       for (const p of peaks) {
         // 列表只放精簡資訊；路線、軌跡、山屋等詳細內容點進去才在「路線詳情」面板顯示
         const tags = p.no_permit ? [`<span class="badge np">${esc(t("noPermit"))}</span>`]
@@ -1351,7 +1382,7 @@
         html.push(
           `<button class="peak" data-peak="${esc(p.name)}" aria-haspopup="dialog">` +
           `<span class="rank">#${p.rank}</span>` +
-          `<span class="pname"><b>${esc(p.name)}${abcBadge(p.abc, p.abc_note)}</b><span>${esc(t("height", p.height_m))}・${esc(p.district)}</span></span>` +
+          `<span class="pname"><b>${esc(nm(p.name))}${abcBadge(p.abc, p.abc_note)}</b><span>${esc(t("height", p.height_m))}・${esc(nm(p.district))}</span></span>` +
           `<span class="pmeta"><span class="badges">${tags.join("")}</span>${hint ? `<span class="hint">${esc(hint)}</span>` : ""}</span>` +
           `<span class="go" aria-hidden="true">›</span></button>`
         );
@@ -1377,14 +1408,18 @@
     const more = p.routes.length > LIMIT && !open
       ? `<button class="more" data-more="${esc(p.name)}">${esc(t("routesMore", p.routes.length - LIMIT))}</button>` : "";
     const tr = p.tracks || [];
+    // 登山口：這座山所有路線端點中海拔最低的（OSM 路線端點不一定是登山口，取最低的最接近實際入口）
+    const lowTh = tr.flatMap((x) => x.trailheads || []).filter((h) => h.ele != null).sort((a, b) => a.ele - b.ele)[0];
     const tracks = tr.length
-      ? `<ul class="tracklist">${tr.slice(0, 4).map((x) =>
-          `<li><span>${esc(t("trackLine", x))}</span><a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></li>`).join("")}</ul>`
+      ? (lowTh ? `<div class="linkrow navrow">${navLink(lowTh.nav_url, lowTh.ele != null ? t("navAt", lowTh.ele) : t("nav"))}</div>` : "") +
+        `<ul class="tracklist">${tr.slice(0, 4).map((x) =>
+          `<li><span>${effBadge(x)} ${esc(t("trackLine", x))}</span><a href="/tracks/${encodeURIComponent(x.file)}" download>${esc(t("gpx"))}</a></li>`).join("")}</ul>` +
+        `<p class="pnote">${esc(t("effortNote"))}</p>`
       : `<p class="track none">${esc(t("noTrack"))}</p>`;
     const chips = p.cabins.map((c) => `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`);
     return (
-      `<header class="sheet-head"><h2 id="sheetTitle">${esc(p.name)}${abcBadge(p.abc, p.abc_note)}</h2>` +
-      `<p>#${p.rank}・${esc(t("height", p.height_m))}・${esc(p.district)}・${esc(p.area)}</p>` +
+      `<header class="sheet-head"><h2 id="sheetTitle">${esc(nm(p.name))}${abcBadge(p.abc, p.abc_note)}</h2>` +
+      `<p>${zhNote(p.name)}#${p.rank}・${esc(t("height", p.height_m))}・${esc(nm(p.district))}・${esc(nm(p.area))}</p>` +
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header>` +
       `<div class="sheet-body">` +
       `<section><h3>${esc(t("secPermits"))}</h3><div class="badges">${badges.join("")}</div>` +
@@ -1416,12 +1451,19 @@
   }
 
   // ---------------------------------------------------------------- 郊山步道（小百岳＋林業署步道）
+  const EFFORT_ZH = { 1: "輕鬆", 2: "簡單", 3: "中等", 4: "稍難", 5: "困難", 6: "很困難" };
+  const EFFORT_EN = { 1: "Easy", 2: "Light", 3: "Moderate", 4: "Challenging", 5: "Hard", 6: "Very hard" };
   const trState = { data: null, kind: "small", q: "", county: "", level: 6 };
   const COUNTIES = ["基隆市", "臺北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "臺中市", "彰化縣", "南投縣", "雲林縣",
     "嘉義市", "嘉義縣", "臺南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣", "澎湖縣", "金門縣", "連江縣"];
   const tw = (s) => String(s || "").replace(/台/g, "臺");
   const num = (n) => Number(n).toLocaleString("en-US");
   const lvBadge = (n) => /^[1-6]$/.test(String(n)) ? `<span class="lv l${n}">${esc(t("lvShort", n))}</span>` : "";
+  // 體力等級徽章（依距離＋爬升）；高海拔另外標示
+  const effBadge = (x) => x && x.effort_level
+    ? `<span class="lv l${x.effort_level}" title="${esc(t("effortKm", x.effort_km))}">${esc(lang === "en" ? EFFORT_EN[x.effort_level] : EFFORT_ZH[x.effort_level])}</span>` : "";
+  const altBadge = (x) => x && x.high_altitude ? ` <span class="badge alt">${esc(t("highAlt"))}</span>` : "";
+  const navLink = (url, label) => ext(url, label);
   const ext = (url, label, title = "") =>
     `<a href="${esc(safeUrl(url))}" target="_blank" rel="noopener noreferrer"${title ? ` title="${esc(title)}"` : ""}>${esc(label)}</a>`;
   const tel = (s) => { const d = String(s || "").replace(/[^\d#]/g, ""); return d ? `<a href="tel:${esc(d)}">${esc(s)}</a>` : esc(s); };
@@ -1430,7 +1472,7 @@
     if (trState.data && !trState.data.error) return renderTrails();
     trState.data = null;
     renderTrails();
-    try { trState.data = await getJSON("/api/extras"); } catch (e) { trState.data = { error: friendly(e) }; }
+    try { trState.data = await getJSON(`/api/extras?v=${DATA_VER}`); } catch (e) { trState.data = { error: friendly(e) }; }
     renderTrails();
   }
 
@@ -1438,10 +1480,10 @@
     const d = trState.data;
     const q = tw(trState.q.trim()), c = trState.county;
     if (trState.kind === "small") {
-      return d.small100.filter((p) => (!q || tw(p.name + p.alias + p.note).includes(q)) && (!c || tw(p.district).includes(c)));
+      return d.small100.filter((p) => (!q || matchQ(q, tw(p.name + p.alias + p.note), p.name, ...p.alias.split("、"))) && (!c || tw(p.district).includes(c)));
     }
-    return d.trails.filter((x) => (!q || tw(x.name + x.system + x.sub_system).includes(q)) && (!c || tw(x.location).includes(c))
-      && (Number(x.difficulty) || 0) <= trState.level);
+    return d.trails.filter((x) => (!q || matchQ(q, tw(x.name + x.system + x.sub_system), x.name)) && (!c || tw(x.location).includes(c))
+      && (trState.level >= 6 || (x.effort_level != null && x.effort_level <= trState.level)));
   }
 
   function fillTrailFilters() {
@@ -1451,7 +1493,7 @@
     const list = COUNTIES.filter((c) => have.has(c));
     if (!list.includes(trState.county)) trState.county = "";
     $("#trCounty").innerHTML = `<option value="">${esc(t("trAllCounty"))}</option>` +
-      list.map((c) => `<option value="${esc(c)}"${c === trState.county ? " selected" : ""}>${esc(c)}</option>`).join("");
+      list.map((c) => `<option value="${esc(c)}"${c === trState.county ? " selected" : ""}>${esc(nm(c))}</option>`).join("");
     const lv = $("#trLevel");
     lv.hidden = trState.kind !== "forest";
     lv.innerHTML = `<option value="6">${esc(t("trAllLevel"))}</option>` +
@@ -1479,33 +1521,32 @@
   // 電腦：一張表看完全部欄位；手機：一列只放名稱與兩三個重點，其餘點進面板
   function smallTable(items) {
     return `<div class="lwrap"><table class="ltable"><thead><tr><th>${esc(t("colNo"))}</th><th>${esc(t("colName"))}</th>` +
-      `<th>${esc(t("colHeight"))}</th><th>${esc(t("colCounty"))}</th><th>${esc(t("colNote"))}</th><th>${esc(t("colLinks"))}</th></tr></thead><tbody>` +
+      `<th>${esc(t("colHeight"))}</th><th>${esc(t("colCounty"))}</th><th>${esc(t("colRoute"))}</th><th>${esc(t("colGpx"))}</th><th>${esc(t("colNote"))}</th></tr></thead><tbody>` +
       items.map((p) => `<tr><td class="num">${p.no}</td>` +
-        `<td><button class="nm" data-small="${p.no}" aria-haspopup="dialog">${esc(p.name)}</button>${p.alias ? `<span class="alias">${esc(p.alias)}</span>` : ""}</td>` +
-        `<td class="num">${p.height_m != null ? esc(t("height", num(p.height_m))) : "—"}</td><td class="nowrap">${esc(p.district)}</td>` +
-        `<td class="wide">${esc(p.note)}</td><td>${ext(p.biji_url, t("biji"), t("bijiHint"))}</td></tr>`).join("") +
+        `<td><button class="nm" data-small="${p.no}" aria-haspopup="dialog">${esc(nm(p.name))}</button>${p.alias ? `<span class="alias">${esc(nmList(p.alias))}</span>` : ""}</td>` +
+        `<td class="num">${p.height_m != null ? esc(t("height", num(p.height_m))) : "—"}</td><td class="nowrap">${esc(nm(p.district))}</td>` +
+        `<td class="nowrap">${smallRoute(p)}</td><td>${gpxLink(p)}</td><td class="wide">${esc(p.note)}</td></tr>`).join("") +
       `</tbody></table></div>`;
   }
   function smallRows(items) {
     return items.map((p) => `<button class="peak" data-small="${p.no}" aria-haspopup="dialog"><span class="rank">#${p.no}</span>` +
-      `<span class="pname"><b>${esc(p.name)}</b><span>${p.height_m != null ? esc(t("height", num(p.height_m))) + "・" : ""}${esc(p.district)}</span></span>` +
-      `<span class="pmeta">${p.alias ? `<span class="hint">${esc(p.alias)}</span>` : ""}</span><span class="go" aria-hidden="true">›</span></button>`).join("");
+      `<span class="pname"><b>${esc(nm(p.name))}</b><span>${p.height_m != null ? esc(t("height", num(p.height_m))) + "・" : ""}${esc(nm(p.district))}</span></span>` +
+      `<span class="pmeta">${p.track ? `<span class="hint">${smallRoute(p)}</span>` : p.alias ? `<span class="hint">${esc(nmList(p.alias))}</span>` : ""}</span><span class="go" aria-hidden="true">›</span></button>`).join("");
   }
   function forestTable(items) {
-    const cols = ["colName", "colLoc", "colLen", "colAlt", "colLevel", "colTime", "colSeason", "colEntry", "colLinks"];
+    const cols = ["colName", "colLoc", "colLen", "colAlt", "colEffort", "colTime", "colSeason", "colEntry"];
     return `<div class="lwrap"><table class="ltable"><thead><tr>${cols.map((c) => `<th>${esc(t(c))}</th>`).join("")}</tr></thead><tbody>` +
-      items.map((x) => `<tr><td><button class="nm" data-trail="${esc(x.id)}" aria-haspopup="dialog">${esc(x.name)}</button>` +
-        `${x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""}<span class="alias">${esc(x.system)}</span></td>` +
-        `<td class="nowrap">${esc(x.location)}</td><td class="num">${x.length_km != null ? esc(t("km", x.length_km)) : esc(x.length_text)}</td>` +
-        `<td class="nowrap">${esc(x.altitude_m)}</td><td>${lvBadge(x.difficulty)}</td><td class="nowrap">${esc(x.tour)}</td>` +
-        `<td class="season">${esc(x.season)}</td><td class="nowrap">${x.entrances.map((e, i) => ext(e.map_url, x.entrances.length > 1 ? t("entryN", i + 1) : t("mapIt"))).join("<br>")}</td>` +
-        `<td>${ext(x.biji_url, t("biji"), t("bijiHint"))}</td></tr>`).join("") +
+      items.map((x) => `<tr><td><button class="nm" data-trail="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button>` +
+        `${x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""}<span class="alias">${esc(nm(x.system))}</span></td>` +
+        `<td class="nowrap">${esc(nm(x.location))}</td><td class="num">${x.length_km != null ? esc(t("km", x.length_km)) : esc(x.length_text)}</td>` +
+        `<td class="nowrap">${esc(x.altitude_m)}</td><td class="nowrap">${effBadge(x)}${altBadge(x)}</td><td class="nowrap">${esc(nm(x.tour))}</td>` +
+        `<td class="season">${esc(nm(x.season))}</td><td class="nowrap">${x.entrances.map((e, i) => navLink(e.nav_url, x.entrances.length > 1 ? t("navN", i + 1) : t("nav"))).join("<br>")}</td></tr>`).join("") +
       `</tbody></table></div>`;
   }
   function forestRows(items) {
-    return items.map((x) => `<button class="peak" data-trail="${esc(x.id)}" aria-haspopup="dialog"><span class="rank">${lvBadge(x.difficulty)}</span>` +
-      `<span class="pname"><b>${esc(x.name)}</b><span>${[x.length_km != null ? t("km", x.length_km) : x.length_text, x.tour, tw(x.location).slice(0, 3)].filter(Boolean).map(esc).join("・")}</span></span>` +
-      `<span class="pmeta">${x.national ? `<span class="badges"><span class="badge nat">${esc(t("national"))}</span></span>` : ""}</span>` +
+    return items.map((x) => `<button class="peak" data-trail="${esc(x.id)}" aria-haspopup="dialog"><span class="rank">${effBadge(x)}</span>` +
+      `<span class="pname"><b>${esc(nm(x.name))}</b><span>${[x.length_km != null ? t("km", x.length_km) : x.length_text, nm(x.tour), nm(tw(x.location).slice(0, 3))].filter(Boolean).map(esc).join("・")}</span></span>` +
+      `<span class="pmeta">${x.national || x.high_altitude ? `<span class="badges">${x.national ? `<span class="badge nat">${esc(t("national"))}</span>` : ""}${altBadge(x)}</span>` : ""}</span>` +
       `<span class="go" aria-hidden="true">›</span></button>`).join("");
   }
 
@@ -1513,29 +1554,37 @@
     return `<header class="sheet-head"><h2 id="sheetTitle">${title}</h2><p>${esc(sub)}</p>` +
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header><div class="sheet-body">${body}</div>`;
   }
+  const smallRoute = (p) => !p.track ? esc(t("noRoute"))
+    : p.track.road_to_summit ? esc(t("roadSummit")) : effBadge(p.track) + " " + esc(t("smallTrack", p.track.distance_km, p.track.ascent_m));
+  const gpxLink = (p) => p.track ? `<a href="/tracks/${encodeURIComponent(p.track.file)}" download>GPX</a>` : "";
   function openSmall(no) {
     const p = trState.data?.small100?.find((x) => String(x.no) === String(no));
     if (!p) return;
-    const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + " " + p.district.split("、")[0])}`;
-    openSheet(sheetShell(esc(p.name), [`#${p.no}`, p.height_m != null ? t("height", num(p.height_m)) : "", p.district, p.alias].filter(Boolean).join("・"),
+    const tr = p.track;
+    const route = tr
+      ? `<p class="pnote">${esc(tr.road_to_summit ? t("roadSummit") : t("smallTrackLine", tr))}</p>` +
+        `<div class="linkrow">${navLink(tr.trailhead_nav_url, tr.start_ele_m != null ? t("navAt", tr.start_ele_m) : t("nav"))}${gpxLink(p)}${ext(tr.trailhead_map_url, t("trailheadMap"))}${p.map_url ? ext(p.map_url, t("summitMap")) : ""}</div>`
+      : `<p class="pnote">${esc(t("noSmallTrack"))}</p>${p.map_url ? `<div class="linkrow">${ext(p.map_url, t("summitMap"))}</div>` : ""}`;
+    openSheet(sheetShell(esc(nm(p.name)), [lang === "en" ? p.name : "", `#${p.no}`, p.height_m != null ? t("height", num(p.height_m)) : "", nm(p.district), nmList(p.alias)].filter(Boolean).join("・"),
       `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("noPermitSmall"))}</p></section>` +
-      (p.note ? `<section><h3>${esc(t("secNote"))}</h3><p class="pnote">${esc(p.note)}</p></section>` : "") +
-      `<section><h3>${esc(t("secLinks"))}</h3><div class="linkrow">${ext(p.biji_url, t("biji"), t("bijiHint"))}${ext(maps, t("mapIt"))}</div></section>`));
+      `<section><h3>${esc(t("secSmallTrack"))}</h3>${route}<p class="pnote">${esc(t("smallTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
+      (p.note ? `<section><h3>${esc(t("secNote"))}</h3><p class="pnote">${esc(p.note)}</p></section>` : "")));
   }
   function openTrail(id) {
     const x = trState.data?.trails?.find((y) => y.id === id);
     if (!x) return;
     const fact = (k, v) => v ? `<div><dt>${esc(t(k))}</dt><dd>${v}</dd></div>` : "";
     const facts = fact("colLen", esc(x.length_km != null ? t("km", x.length_km) : x.length_text)) + fact("colAlt", esc(x.altitude_m)) +
-      fact("colLevel", lvBadge(x.difficulty)) + fact("colTime", esc(x.tour)) + fact("colSeason", esc(x.season)) +
-      fact("factPave", esc(x.pavement)) + fact("factSystem", esc([x.system, x.sub_system].filter(Boolean).join("／")));
-    const ents = x.entrances.map((e, i) => `<li><span>${esc(t("entryN", i + 1))}${e.ele ? `・${esc(t("height", Math.round(e.ele)))}` : ""}${e.memo ? `・${esc(e.memo)}` : ""}</span>${ext(e.map_url, t("mapIt"))}</li>`);
-    openSheet(sheetShell(esc(x.name) + (x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""), x.location,
-      `<section><h3>${esc(t("secInfo"))}</h3><dl class="facts">${facts}</dl>${x.level_text ? `<p class="pnote">${esc(x.level_text)}</p>` : ""}</section>` +
+      fact("effortFact", effBadge(x) + (x.effort_km != null ? ` <small>${esc(t("effortKm", x.effort_km))}</small>` : "") + altBadge(x)) +
+      fact("estAscent", x.est_ascent_m != null ? esc(`${x.est_ascent_m} m`) : "") +
+      fact("officialLevel", lvBadge(x.difficulty)) + fact("colTime", esc(nm(x.tour))) + fact("colSeason", esc(nm(x.season))) +
+      fact("factPave", esc(x.pavement)) + fact("factSystem", esc([nm(x.system), x.sub_system].filter(Boolean).join("／")));
+    const ents = x.entrances.map((e, i) => `<li><span>${esc(t("entryN", i + 1))}${e.ele ? `・${esc(t("height", Math.round(e.ele)))}` : ""}${e.memo ? `・${esc(e.memo)}` : ""}</span><span class="linkrow">${navLink(e.nav_url, t("nav"))}${ext(e.map_url, t("mapIt"))}</span></li>`);
+    openSheet(sheetShell(esc(nm(x.name)) + (x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""), [lang === "en" ? x.name : "", nm(x.location)].filter(Boolean).join("・"),
+      `<section><h3>${esc(t("secInfo"))}</h3><dl class="facts">${facts}</dl>${x.level_text ? `<p class="pnote">${esc(t("officialLevel"))}：${esc(x.level_text)}</p>` : ""}<p class="pnote">${esc(t("effortNote"))}</p></section>` +
       (x.special ? `<section><h3>${esc(t("secSpecial"))}</h3><p class="pnote">${esc(x.special)}</p></section>` : "") +
       (ents.length ? `<section><h3>${esc(t("secEntries"))}</h3><ul class="tracklist">${ents.join("")}</ul></section>` : "") +
-      `<section><h3>${esc(t("secAdmin"))}</h3><p class="pnote">${esc(x.admin)} ${tel(x.phone)}</p></section>` +
-      `<section><h3>${esc(t("secLinks"))}</h3><div class="linkrow">${ext(x.biji_url, t("biji"), t("bijiHint"))}</div></section>`));
+      `<section><h3>${esc(t("secAdmin"))}</h3><p class="pnote">${esc(x.admin)} ${tel(x.phone)}</p></section>`));
   }
 
   // ---- 頁首「手機版／電腦版」按鈕：顯示目前偵測結果，按了強制切換 ----
@@ -1635,9 +1684,9 @@
     $("#mineDone").textContent = n;
     const peaks = state.baiyue?.peaks || [];
     $("#mineTicks").innerHTML = (peaks.length ? peaks : Array.from({ length: 100 }, () => ({})))
-      .map((p) => `<i class="${p.name && mine.climbed?.[p.name] ? "on" : ""}"${p.name ? ` title="${esc(p.rank + " " + p.name)}"` : ""}></i>`).join("");
+      .map((p) => `<i class="${p.name && mine.climbed?.[p.name] ? "on" : ""}"${p.name ? ` title="${esc(p.rank + " " + nm(p.name))}"` : ""}></i>`).join("");
     $("#mineTicks").setAttribute("aria-label", t("ticksLabel", n));
-    $("#mineLine").textContent = t("mineLine", s ? s.percent : n, n, s?.highest || "");
+    $("#mineLine").textContent = t("mineLine", s ? s.percent : n, n, nm(s?.highest || ""));
   }
 
   function renderMineSummary() {
@@ -1652,13 +1701,13 @@
     sug.innerHTML = s.suggestions.length ? s.suggestions.map((p) => {
       const routes = (p.routes || []).map((r) => `<a href="${esc(safeUrl(r.apply_url || HIKE + "open.aspx"))}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join("");
       const chips = (p.cabins || []).slice(0, 4).map((c) => `<button class="chip" data-park="${esc(c.park)}" data-cabin="${esc(c.name)}">${esc(c.name)}</button>`).join("");
-      return `<article class="sg"><h3>${esc(p.name)}${abcBadge(p.abc)}<span>#${p.rank}・${esc(t("height", p.height_m))}・${esc(p.area)}</span></h3>` +
+      return `<article class="sg"><h3>${esc(nm(p.name))}${abcBadge(p.abc)}<span>#${p.rank}・${esc(t("height", p.height_m))}・${esc(nm(p.area))}</span></h3>` +
         `<ul>${p.reasons.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>` +
         (routes ? `<div class="routes">${routes}</div>` : "") + (chips ? `<div class="chips">${chips}</div>` : "") + `</article>`;
     }).join("") : `<p class="empty">${esc(t("allDone"))}</p>`;
     areas.innerHTML = s.areas.map((a) =>
-      `<div class="ar"><div><span>${esc(a.area)}</span><b>${a.done}/${a.total}</b></div>` +
-      `<meter min="0" max="${a.total}" value="${a.done}" aria-label="${esc(a.area)} ${a.done}/${a.total}"></meter></div>`).join("");
+      `<div class="ar"><div><span>${esc(nm(a.area))}</span><b>${a.done}/${a.total}</b></div>` +
+      `<meter min="0" max="${a.total}" value="${a.done}" aria-label="${esc(nm(a.area))} ${a.done}/${a.total}"></meter></div>`).join("");
   }
 
   function renderMine() {
@@ -1669,19 +1718,19 @@
     if (mine.error && !mine.climbed) { list.innerHTML = `<p class="empty">${esc(t("mineFail", mine.error))}</p>`; return; }
     if (!mine.climbed || !state.baiyue?.peaks) { list.innerHTML = `<p class="empty">${esc(t("mineLoading"))}</p>`; return; }
     const q = mine.q.trim();
-    const shown = state.baiyue.peaks.filter((p) => (!q || p.name.includes(q)) && (!mine.todo || !mine.climbed[p.name]));
+    const shown = state.baiyue.peaks.filter((p) => (!q || matchQ(q, p.name)) && (!mine.todo || !mine.climbed[p.name]));
     const groups = new Map();
     for (const p of shown) { if (!groups.has(p.area)) groups.set(p.area, []); groups.get(p.area).push(p); }
     const html = [];
     for (const [area, peaks] of groups) {
-      html.push(`<section class="mine-area"><h3>${esc(area)}</h3>`);
+      html.push(`<section class="mine-area"><h3>${esc(nm(area))}</h3>`);
       for (const p of peaks) {
         const rec = mine.climbed[p.name];
         const id = `m${p.rank}`;
         html.push(
           `<div class="mrow${rec ? " done" : ""}"><input type="checkbox" id="${id}" data-peak="${esc(p.name)}"${rec ? " checked" : ""}>` +
-          `<span class="rank">#${p.rank}</span><label for="${id}">${esc(p.name)}${abcBadge(p.abc)}<span>${esc(t("height", p.height_m))}・${esc(t("grade", p.grade))}</span></label>` +
-          (rec ? `<input type="date" data-date="${esc(p.name)}" value="${esc(rec.date || "")}" aria-label="${esc(t("dateLabel", p.name))}">` : "<span></span>") +
+          `<span class="rank">#${p.rank}</span><label for="${id}">${esc(nm(p.name))}${abcBadge(p.abc)}<span>${esc(t("height", p.height_m))}・${esc(t("grade", p.grade))}</span></label>` +
+          (rec ? `<input type="date" data-date="${esc(p.name)}" value="${esc(rec.date || "")}" aria-label="${esc(t("dateLabel", nm(p.name)))}">` : "<span></span>") +
           `</div>`
         );
       }
@@ -1953,6 +2002,7 @@
   applyLang();
   setView(state.view);
   load();
+  loadNames();
   // 每分鐘看一次有沒有新的空位通知（背景檢查由伺服器做）；公開版沒有這個功能
   if (!PUBLIC) {
     loadWatches(true);

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #27 中坑山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2308379555"><text>OpenStreetMap relation 2308379555</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.766529" lon="121.118965"><ele>462</ele><name>中坑山</name></wpt>
+<wpt lat="24.760291" lon="121.118238"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #27 中坑山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.760291" lon="121.118238"><ele>364</ele></trkpt>
+<trkpt lat="24.760386" lon="121.118696"><ele>373</ele></trkpt>
+<trkpt lat="24.760622" lon="121.118398"><ele>381</ele></trkpt>
+<trkpt lat="24.760839" lon="121.117979"><ele>395</ele></trkpt>
+<trkpt lat="24.760987" lon="121.117517"><ele>406</ele></trkpt>
+<trkpt lat="24.761052" lon="121.117115"><ele>419</ele></trkpt>
+<trkpt lat="24.761257" lon="121.117011"><ele>426</ele></trkpt>
+<trkpt lat="24.761282" lon="121.116713"><ele>431</ele></trkpt>
+<trkpt lat="24.761496" lon="121.116587"><ele>435</ele></trkpt>
+<trkpt lat="24.761933" lon="121.116701"><ele>444</ele></trkpt>
+<trkpt lat="24.762347" lon="121.116552"><ele>444</ele></trkpt>
+<trkpt lat="24.762784" lon="121.116496"><ele>445</ele></trkpt>
+<trkpt lat="24.763197" lon="121.116679"><ele>453</ele></trkpt>
+<trkpt lat="24.763624" lon="121.116828"><ele>453</ele></trkpt>
+<trkpt lat="24.763773" lon="121.117285"><ele>452</ele></trkpt>
+<trkpt lat="24.764109" lon="121.117607"><ele>446</ele></trkpt>
+<trkpt lat="24.764499" lon="121.117848"><ele>445</ele></trkpt>
+<trkpt lat="24.764903" lon="121.117865"><ele>437</ele></trkpt>
+<trkpt lat="24.765312" lon="121.117913"><ele>433</ele></trkpt>
+<trkpt lat="24.765604" lon="121.118287"><ele>436</ele></trkpt>
+<trkpt lat="24.765966" lon="121.118572"><ele>444</ele></trkpt>
+<trkpt lat="24.766390" lon="121.118713"><ele>447</ele></trkpt>
+<trkpt lat="24.766529" lon="121.118965"><ele>448</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

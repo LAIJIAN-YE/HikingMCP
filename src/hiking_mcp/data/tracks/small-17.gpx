@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #17 二格山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268440736"><text>OpenStreetMap relation 2268440736</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.967225" lon="121.619640"><ele>678</ele><name>二格山</name></wpt>
+<wpt lat="24.968466" lon="121.620394"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #17 二格山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.968466" lon="121.620394"><ele>578</ele></trkpt>
+<trkpt lat="24.968155" lon="121.620374"><ele>593</ele></trkpt>
+<trkpt lat="24.967892" lon="121.620255"><ele>614</ele></trkpt>
+<trkpt lat="24.967575" lon="121.620317"><ele>640</ele></trkpt>
+<trkpt lat="24.967347" lon="121.620301"><ele>654</ele></trkpt>
+<trkpt lat="24.967173" lon="121.620055"><ele>658</ele></trkpt>
+<trkpt lat="24.967225" lon="121.619640"><ele>659</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

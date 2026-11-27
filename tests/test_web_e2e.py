@@ -660,12 +660,16 @@ def test_trails_desktop_table_and_sheet(mocked: Page):
     expect(page.locator("#devBtn")).to_have_text("電腦版")
     page.get_by_role("tab", name="郊山步道").click()
     expect(page.locator("#trSummary")).to_contain_text("列出 100 座")
-    # 電腦版：表格，含別名、備註、健行筆記搜尋連結
+    # 電腦版：表格，含登頂路線（距離、爬升）與 GPX；不再有健行筆記連結
     expect(page.locator("#trList table.ltable tbody tr")).to_have_count(100)
     first = page.locator("#trList tbody tr").first
     expect(first).to_contain_text("大屯山")
-    expect(first.get_by_role("link", name="健行筆記")).to_have_attribute(
-        "href", re.compile(r"^https://hiking\.biji\.co/index\.php\?q=search&qStr="))
+    expect(page.locator("#trList a[href*='biji']")).to_have_count(0)
+    gpx = page.locator("#trList tbody a[download]")
+    assert gpx.count() >= 80
+    expect(gpx.first).to_have_attribute("href", re.compile(r"^/tracks/small-\d+\.gpx$"))
+    expect(first).to_contain_text(re.compile(r"(公里・上升 \d+ 公尺|車道可達)"))   # 大屯山有登頂路線
+    expect(first.locator(".lv")).to_have_count(1)                                  # 體力等級徽章
     page.locator("#trSearch").fill("鳶山")
     expect(page.locator("#trList tbody tr")).to_have_count(1)
     page.locator("#trSearch").fill("")
@@ -677,13 +681,46 @@ def test_trails_desktop_table_and_sheet(mocked: Page):
     page.locator("#trCounty").select_option("")
     page.locator("#trLevel").select_option("1")
     levels = page.locator("#trList tbody .lv").all_inner_texts()
-    assert levels and all(x == "1 級" for x in levels)
+    assert levels and all(x == "輕鬆" for x in levels)      # 體力等級（距離＋爬升）
+    expect(page.locator("#trList tbody tr").filter(has_text="合歡尖山")).to_contain_text("高海拔")
+    nav = page.locator("#trList tbody a", has_text="導航").first
+    expect(nav).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/\?api=1&destination="))
     page.locator("#trList button.nm").first.click()
     sheet = page.locator("#peakSheet")
     expect(sheet).to_be_visible()
     expect(sheet.get_by_role("link", name="地圖").first).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/"))
     sheet.locator("button.close").click()
     expect(sheet).to_be_hidden()
+    # 小百岳面板：登頂路線、GPX、登山口地圖
+    page.locator("#trKindSeg button[data-kind=small]").click()
+    page.locator("#trCounty").select_option("")
+    page.locator("#trSearch").fill("鳶山")
+    page.locator("#trList button.nm").first.click()
+    expect(sheet.locator("h3", has_text="登頂路線")).to_be_visible()
+    expect(sheet.get_by_role("link", name="GPX")).to_have_attribute("href", re.compile(r"^/tracks/small-\d+\.gpx$"))
+    expect(sheet.get_by_role("link", name="登山口地圖")).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/"))
+    expect(sheet.get_by_role("link", name=re.compile("登山口導航"))).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/"))
+
+
+def test_english_names(mocked: Page):
+    page = mocked
+    page.locator("#langBtn").click()
+    page.get_by_role("tab", name="Top 100 peaks").click()
+    peaks = page.locator("button.peak")
+    expect(peaks.filter(has_text="Yushan").first).to_be_visible()
+    expect(page.locator("#byList")).not_to_contain_text("玉山群峰")
+    page.locator("#bySearch").fill("hehuan")              # 英文也能搜
+    expect(peaks).to_have_count(1)
+    peaks.first.click()
+    expect(page.locator("#peakSheet p").first).to_contain_text("合歡山")   # 副標保留中文原名
+    page.keyboard.press("Escape")
+    page.get_by_role("tab", name="Day hikes").click()
+    first = page.locator("#trList tbody tr").first
+    expect(first).to_contain_text("Datunshan")
+    expect(first).to_contain_text("Taipei City")
+    page.locator("#trKindSeg button[data-kind=forest]").click()
+    expect(page.locator("#trList tbody tr").first).to_contain_text("Nan'ao Historic Trail")
+    expect(page.locator("#trCounty option").nth(1)).to_have_text(re.compile(r"(City|County)"))
 
 
 def test_device_detection_and_toggle(phone: Page, server_url: str, api_calls: list):

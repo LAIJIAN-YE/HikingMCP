@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #41 頭嵙山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2110803156"><text>OpenStreetMap relation 2110803156</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.179365" lon="120.800146"><ele>859</ele><name>頭嵙山</name></wpt>
+<wpt lat="24.185007" lon="120.795794"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #41 頭嵙山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.185007" lon="120.795794"><ele>727</ele></trkpt>
+<trkpt lat="24.184588" lon="120.795926"><ele>741</ele></trkpt>
+<trkpt lat="24.184208" lon="120.796137"><ele>754</ele></trkpt>
+<trkpt lat="24.183924" lon="120.796504"><ele>766</ele></trkpt>
+<trkpt lat="24.183603" lon="120.796765"><ele>783</ele></trkpt>
+<trkpt lat="24.183347" lon="120.797154"><ele>796</ele></trkpt>
+<trkpt lat="24.183027" lon="120.797365"><ele>798</ele></trkpt>
+<trkpt lat="24.182645" lon="120.797302"><ele>793</ele></trkpt>
+<trkpt lat="24.182313" lon="120.797516"><ele>793</ele></trkpt>
+<trkpt lat="24.182009" lon="120.797777"><ele>785</ele></trkpt>
+<trkpt lat="24.181650" lon="120.798009"><ele>783</ele></trkpt>
+<trkpt lat="24.181392" lon="120.798331"><ele>783</ele></trkpt>
+<trkpt lat="24.180986" lon="120.798499"><ele>777</ele></trkpt>
+<trkpt lat="24.180645" lon="120.798715"><ele>779</ele></trkpt>
+<trkpt lat="24.180219" lon="120.798793"><ele>784</ele></trkpt>
+<trkpt lat="24.179901" lon="120.798936"><ele>792</ele></trkpt>
+<trkpt lat="24.179821" lon="120.799246"><ele>809</ele></trkpt>
+<trkpt lat="24.179575" lon="120.799635"><ele>828</ele></trkpt>
+<trkpt lat="24.179516" lon="120.799918"><ele>840</ele></trkpt>
+<trkpt lat="24.179365" lon="120.800146"><ele>847</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

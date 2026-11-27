@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #92 萬人山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5582288254"><text>OpenStreetMap relation 5582288254</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.232412" lon="121.316737"><ele>886</ele><name>萬人山</name></wpt>
+<wpt lat="23.224971" lon="121.317816"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #92 萬人山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.224971" lon="121.317816"><ele>909</ele></trkpt>
+<trkpt lat="23.224608" lon="121.317535"><ele>904</ele></trkpt>
+<trkpt lat="23.224598" lon="121.317142"><ele>903</ele></trkpt>
+<trkpt lat="23.224759" lon="121.316686"><ele>901</ele></trkpt>
+<trkpt lat="23.225055" lon="121.316320"><ele>899</ele></trkpt>
+<trkpt lat="23.225432" lon="121.316114"><ele>897</ele></trkpt>
+<trkpt lat="23.225844" lon="121.316308"><ele>895</ele></trkpt>
+<trkpt lat="23.226275" lon="121.316314"><ele>896</ele></trkpt>
+<trkpt lat="23.226659" lon="121.316510"><ele>897</ele></trkpt>
+<trkpt lat="23.226929" lon="121.316895"><ele>897</ele></trkpt>
+<trkpt lat="23.227170" lon="121.317227"><ele>896</ele></trkpt>
+<trkpt lat="23.227607" lon="121.317279"><ele>889</ele></trkpt>
+<trkpt lat="23.227927" lon="121.317592"><ele>881</ele></trkpt>
+<trkpt lat="23.228070" lon="121.318048"><ele>881</ele></trkpt>
+<trkpt lat="23.228319" lon="121.318398"><ele>882</ele></trkpt>
+<trkpt lat="23.228643" lon="121.318633"><ele>889</ele></trkpt>
+<trkpt lat="23.229054" lon="121.318452"><ele>888</ele></trkpt>
+<trkpt lat="23.229428" lon="121.318629"><ele>886</ele></trkpt>
+<trkpt lat="23.229629" lon="121.318869"><ele>881</ele></trkpt>
+<trkpt lat="23.229619" lon="121.318422"><ele>879</ele></trkpt>
+<trkpt lat="23.229950" lon="121.318457"><ele>873</ele></trkpt>
+<trkpt lat="23.230294" lon="121.318743"><ele>869</ele></trkpt>
+<trkpt lat="23.230413" lon="121.318274"><ele>865</ele></trkpt>
+<trkpt lat="23.230781" lon="121.318046"><ele>861</ele></trkpt>
+<trkpt lat="23.231158" lon="121.317785"><ele>852</ele></trkpt>
+<trkpt lat="23.231578" lon="121.317804"><ele>848</ele></trkpt>
+<trkpt lat="23.231545" lon="121.317358"><ele>853</ele></trkpt>
+<trkpt lat="23.231867" lon="121.317020"><ele>868</ele></trkpt>
+<trkpt lat="23.232250" lon="121.316786"><ele>873</ele></trkpt>
+<trkpt lat="23.232412" lon="121.316737"><ele>872</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

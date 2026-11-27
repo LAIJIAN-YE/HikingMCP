@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #13 南港山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5585727570"><text>OpenStreetMap relation 5585727570</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.025599" lon="121.586236"><ele>375</ele><name>南港山</name></wpt>
+<wpt lat="25.022703" lon="121.580690"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #13 南港山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.022703" lon="121.580690"><ele>96</ele></trkpt>
+<trkpt lat="25.022970" lon="121.580865"><ele>101</ele></trkpt>
+<trkpt lat="25.023067" lon="121.581242"><ele>116</ele></trkpt>
+<trkpt lat="25.023137" lon="121.581708"><ele>144</ele></trkpt>
+<trkpt lat="25.023320" lon="121.582145"><ele>172</ele></trkpt>
+<trkpt lat="25.023579" lon="121.582080"><ele>176</ele></trkpt>
+<trkpt lat="25.023925" lon="121.581820"><ele>169</ele></trkpt>
+<trkpt lat="25.024021" lon="121.582141"><ele>177</ele></trkpt>
+<trkpt lat="25.023934" lon="121.582624"><ele>194</ele></trkpt>
+<trkpt lat="25.023788" lon="121.583051"><ele>214</ele></trkpt>
+<trkpt lat="25.023725" lon="121.583486"><ele>236</ele></trkpt>
+<trkpt lat="25.023848" lon="121.583798"><ele>245</ele></trkpt>
+<trkpt lat="25.023485" lon="121.584016"><ele>266</ele></trkpt>
+<trkpt lat="25.023674" lon="121.584379"><ele>283</ele></trkpt>
+<trkpt lat="25.023801" lon="121.584845"><ele>301</ele></trkpt>
+<trkpt lat="25.024198" lon="121.585060"><ele>305</ele></trkpt>
+<trkpt lat="25.024593" lon="121.585226"><ele>318</ele></trkpt>
+<trkpt lat="25.024887" lon="121.585509"><ele>334</ele></trkpt>
+<trkpt lat="25.024942" lon="121.585862"><ele>351</ele></trkpt>
+<trkpt lat="25.025362" lon="121.585968"><ele>349</ele></trkpt>
+<trkpt lat="25.025599" lon="121.586236"><ele>357</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

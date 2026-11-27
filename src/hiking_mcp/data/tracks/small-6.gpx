@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #6 基隆山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2079679446"><text>OpenStreetMap relation 2079679446</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118912" lon="121.849214"><ele>588</ele><name>基隆山</name></wpt>
+<wpt lat="25.111710" lon="121.847509"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #6 基隆山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.111710" lon="121.847509"><ele>328</ele></trkpt>
+<trkpt lat="25.112086" lon="121.847247"><ele>324</ele></trkpt>
+<trkpt lat="25.112521" lon="121.847196"><ele>332</ele></trkpt>
+<trkpt lat="25.112969" lon="121.847200"><ele>339</ele></trkpt>
+<trkpt lat="25.113400" lon="121.847275"><ele>343</ele></trkpt>
+<trkpt lat="25.113802" lon="121.847458"><ele>352</ele></trkpt>
+<trkpt lat="25.114190" lon="121.847679"><ele>368</ele></trkpt>
+<trkpt lat="25.114471" lon="121.848065"><ele>388</ele></trkpt>
+<trkpt lat="25.114908" lon="121.848097"><ele>405</ele></trkpt>
+<trkpt lat="25.115342" lon="121.848133"><ele>425</ele></trkpt>
+<trkpt lat="25.115704" lon="121.848182"><ele>444</ele></trkpt>
+<trkpt lat="25.116065" lon="121.848066"><ele>473</ele></trkpt>
+<trkpt lat="25.116512" lon="121.848039"><ele>495</ele></trkpt>
+<trkpt lat="25.116957" lon="121.847968"><ele>511</ele></trkpt>
+<trkpt lat="25.117369" lon="121.848085"><ele>526</ele></trkpt>
+<trkpt lat="25.117782" lon="121.848282"><ele>550</ele></trkpt>
+<trkpt lat="25.118168" lon="121.848535"><ele>556</ele></trkpt>
+<trkpt lat="25.118516" lon="121.848842"><ele>563</ele></trkpt>
+<trkpt lat="25.118843" lon="121.849160"><ele>571</ele></trkpt>
+<trkpt lat="25.118912" lon="121.849214"><ele>572</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #72 旗尾山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4128287417"><text>OpenStreetMap relation 4128287417</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.896817" lon="120.496935"><ele>315</ele><name>旗尾山</name></wpt>
+<wpt lat="22.895409" lon="120.489835"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #72 旗尾山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="22.895409" lon="120.489835"><ele>57</ele></trkpt>
+<trkpt lat="22.895773" lon="120.490098"><ele>66</ele></trkpt>
+<trkpt lat="22.896126" lon="120.490393"><ele>74</ele></trkpt>
+<trkpt lat="22.896463" lon="120.490656"><ele>72</ele></trkpt>
+<trkpt lat="22.896883" lon="120.490762"><ele>69</ele></trkpt>
+<trkpt lat="22.897219" lon="120.491056"><ele>76</ele></trkpt>
+<trkpt lat="22.897462" lon="120.491449"><ele>77</ele></trkpt>
+<trkpt lat="22.897423" lon="120.491929"><ele>83</ele></trkpt>
+<trkpt lat="22.897283" lon="120.492384"><ele>94</ele></trkpt>
+<trkpt lat="22.897291" lon="120.492871"><ele>101</ele></trkpt>
+<trkpt lat="22.897432" lon="120.493330"><ele>107</ele></trkpt>
+<trkpt lat="22.897411" lon="120.493799"><ele>121</ele></trkpt>
+<trkpt lat="22.897381" lon="120.494273"><ele>134</ele></trkpt>
+<trkpt lat="22.897373" lon="120.494660"><ele>148</ele></trkpt>
+<trkpt lat="22.897474" lon="120.495081"><ele>162</ele></trkpt>
+<trkpt lat="22.897238" lon="120.495477"><ele>182</ele></trkpt>
+<trkpt lat="22.897011" lon="120.495890"><ele>210</ele></trkpt>
+<trkpt lat="22.896684" lon="120.496226"><ele>246</ele></trkpt>
+<trkpt lat="22.896690" lon="120.496682"><ele>265</ele></trkpt>
+<trkpt lat="22.896817" lon="120.496935"><ele>273</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

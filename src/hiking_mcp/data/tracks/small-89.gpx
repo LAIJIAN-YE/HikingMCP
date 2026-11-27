@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #89 鯉魚山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2268441058"><text>OpenStreetMap relation 2268441058</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.919089" lon="121.520656"><ele>601</ele><name>鯉魚山</name></wpt>
+<wpt lat="23.915026" lon="121.518669"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #89 鯉魚山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.915026" lon="121.518669"><ele>554</ele></trkpt>
+<trkpt lat="23.915441" lon="121.518845"><ele>553</ele></trkpt>
+<trkpt lat="23.915880" lon="121.518876"><ele>551</ele></trkpt>
+<trkpt lat="23.916197" lon="121.519131"><ele>559</ele></trkpt>
+<trkpt lat="23.916411" lon="121.519564"><ele>568</ele></trkpt>
+<trkpt lat="23.916672" lon="121.519955"><ele>572</ele></trkpt>
+<trkpt lat="23.917077" lon="121.520167"><ele>565</ele></trkpt>
+<trkpt lat="23.917414" lon="121.520486"><ele>563</ele></trkpt>
+<trkpt lat="23.917690" lon="121.520858"><ele>560</ele></trkpt>
+<trkpt lat="23.918107" lon="121.521002"><ele>558</ele></trkpt>
+<trkpt lat="23.918515" lon="121.520826"><ele>562</ele></trkpt>
+<trkpt lat="23.918925" lon="121.520634"><ele>579</ele></trkpt>
+<trkpt lat="23.919089" lon="121.520656"><ele>584</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

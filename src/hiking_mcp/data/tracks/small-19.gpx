@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #19 鳶山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2300441179"><text>OpenStreetMap relation 2300441179</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.926599" lon="121.345096"><ele>321</ele><name>鳶山</name></wpt>
+<wpt lat="24.923128" lon="121.344142"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #19 鳶山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.923128" lon="121.344142"><ele>229</ele></trkpt>
+<trkpt lat="24.923041" lon="121.343697"><ele>223</ele></trkpt>
+<trkpt lat="24.923295" lon="121.343338"><ele>227</ele></trkpt>
+<trkpt lat="24.923419" lon="121.343676"><ele>234</ele></trkpt>
+<trkpt lat="24.923793" lon="121.343671"><ele>246</ele></trkpt>
+<trkpt lat="24.923887" lon="121.343995"><ele>257</ele></trkpt>
+<trkpt lat="24.924041" lon="121.344290"><ele>266</ele></trkpt>
+<trkpt lat="24.924341" lon="121.344624"><ele>274</ele></trkpt>
+<trkpt lat="24.924646" lon="121.344570"><ele>283</ele></trkpt>
+<trkpt lat="24.924755" lon="121.344147"><ele>293</ele></trkpt>
+<trkpt lat="24.925136" lon="121.344116"><ele>296</ele></trkpt>
+<trkpt lat="24.925418" lon="121.344461"><ele>296</ele></trkpt>
+<trkpt lat="24.925804" lon="121.344657"><ele>293</ele></trkpt>
+<trkpt lat="24.926222" lon="121.344782"><ele>299</ele></trkpt>
+<trkpt lat="24.926530" lon="121.345023"><ele>309</ele></trkpt>
+<trkpt lat="24.926599" lon="121.345096"><ele>311</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

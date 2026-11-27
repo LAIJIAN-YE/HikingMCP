@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #4 槓子寮山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2356788687"><text>OpenStreetMap relation 2356788687</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.143129" lon="121.775643"><ele>163</ele><name>槓子寮山</name></wpt>
+<wpt lat="25.140982" lon="121.773715"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #4 槓子寮山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.140982" lon="121.773715"><ele>114</ele></trkpt>
+<trkpt lat="25.141417" lon="121.773809"><ele>112</ele></trkpt>
+<trkpt lat="25.141820" lon="121.774024"><ele>122</ele></trkpt>
+<trkpt lat="25.142122" lon="121.774369"><ele>125</ele></trkpt>
+<trkpt lat="25.142392" lon="121.774758"><ele>130</ele></trkpt>
+<trkpt lat="25.142633" lon="121.775096"><ele>139</ele></trkpt>
+<trkpt lat="25.142857" lon="121.775520"><ele>152</ele></trkpt>
+<trkpt lat="25.143129" lon="121.775643"><ele>158</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

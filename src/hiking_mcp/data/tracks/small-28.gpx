@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #28 李棟山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1506293185"><text>OpenStreetMap relation 1506293185</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.692638" lon="121.303644"><ele>1914</ele><name>李棟山</name></wpt>
+<wpt lat="24.689727" lon="121.309806"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #28 李棟山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.689727" lon="121.309806"><ele>1528</ele></trkpt>
+<trkpt lat="24.689784" lon="121.309395"><ele>1549</ele></trkpt>
+<trkpt lat="24.690196" lon="121.309348"><ele>1573</ele></trkpt>
+<trkpt lat="24.690336" lon="121.309145"><ele>1588</ele></trkpt>
+<trkpt lat="24.690024" lon="121.308790"><ele>1594</ele></trkpt>
+<trkpt lat="24.690143" lon="121.308605"><ele>1612</ele></trkpt>
+<trkpt lat="24.690570" lon="121.308723"><ele>1624</ele></trkpt>
+<trkpt lat="24.690380" lon="121.308376"><ele>1633</ele></trkpt>
+<trkpt lat="24.690495" lon="121.308247"><ele>1646</ele></trkpt>
+<trkpt lat="24.690565" lon="121.307796"><ele>1671</ele></trkpt>
+<trkpt lat="24.690427" lon="121.307367"><ele>1683</ele></trkpt>
+<trkpt lat="24.690075" lon="121.307077"><ele>1701</ele></trkpt>
+<trkpt lat="24.689729" lon="121.306976"><ele>1693</ele></trkpt>
+<trkpt lat="24.689802" lon="121.306622"><ele>1716</ele></trkpt>
+<trkpt lat="24.690068" lon="121.306409"><ele>1736</ele></trkpt>
+<trkpt lat="24.690332" lon="121.306083"><ele>1754</ele></trkpt>
+<trkpt lat="24.690539" lon="121.305859"><ele>1769</ele></trkpt>
+<trkpt lat="24.690748" lon="121.305763"><ele>1786</ele></trkpt>
+<trkpt lat="24.691072" lon="121.305500"><ele>1816</ele></trkpt>
+<trkpt lat="24.691386" lon="121.305174"><ele>1839</ele></trkpt>
+<trkpt lat="24.691798" lon="121.305140"><ele>1858</ele></trkpt>
+<trkpt lat="24.692086" lon="121.304772"><ele>1876</ele></trkpt>
+<trkpt lat="24.692396" lon="121.304548"><ele>1892</ele></trkpt>
+<trkpt lat="24.692521" lon="121.304087"><ele>1904</ele></trkpt>
+<trkpt lat="24.692810" lon="121.303715"><ele>1913</ele></trkpt>
+<trkpt lat="24.692638" lon="121.303644"><ele>1910</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

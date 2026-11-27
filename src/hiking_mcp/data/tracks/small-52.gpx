@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #52 後尖山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2341498881"><text>OpenStreetMap relation 2341498881</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.814125" lon="120.898142"><ele>1008</ele><name>後尖山</name></wpt>
+<wpt lat="23.816884" lon="120.902531"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #52 後尖山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.816884" lon="120.902531"><ele>703</ele></trkpt>
+<trkpt lat="23.816577" lon="120.902181"><ele>710</ele></trkpt>
+<trkpt lat="23.816239" lon="120.902012"><ele>718</ele></trkpt>
+<trkpt lat="23.816013" lon="120.902369"><ele>726</ele></trkpt>
+<trkpt lat="23.815696" lon="120.902036"><ele>731</ele></trkpt>
+<trkpt lat="23.815439" lon="120.901634"><ele>740</ele></trkpt>
+<trkpt lat="23.815166" lon="120.901253"><ele>761</ele></trkpt>
+<trkpt lat="23.815150" lon="120.900870"><ele>771</ele></trkpt>
+<trkpt lat="23.814777" lon="120.900681"><ele>796</ele></trkpt>
+<trkpt lat="23.814669" lon="120.900247"><ele>820</ele></trkpt>
+<trkpt lat="23.814339" lon="120.900212"><ele>846</ele></trkpt>
+<trkpt lat="23.813935" lon="120.900350"><ele>867</ele></trkpt>
+<trkpt lat="23.813781" lon="120.900259"><ele>878</ele></trkpt>
+<trkpt lat="23.813483" lon="120.900186"><ele>886</ele></trkpt>
+<trkpt lat="23.813528" lon="120.899891"><ele>893</ele></trkpt>
+<trkpt lat="23.813685" lon="120.899430"><ele>907</ele></trkpt>
+<trkpt lat="23.813842" lon="120.898970"><ele>930</ele></trkpt>
+<trkpt lat="23.813986" lon="120.898506"><ele>958</ele></trkpt>
+<trkpt lat="23.814125" lon="120.898142"><ele>980</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

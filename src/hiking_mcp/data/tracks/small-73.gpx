@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #73 尾寮山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5582288232"><text>OpenStreetMap relation 5582288232</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.857062" lon="120.676260"><ele>1427</ele><name>尾寮山</name></wpt>
+<wpt lat="22.862480" lon="120.683932"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #73 尾寮山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="22.862480" lon="120.683932"><ele>1156</ele></trkpt>
+<trkpt lat="22.862729" lon="120.683556"><ele>1162</ele></trkpt>
+<trkpt lat="22.863109" lon="120.683407"><ele>1172</ele></trkpt>
+<trkpt lat="22.863401" lon="120.683342"><ele>1176</ele></trkpt>
+<trkpt lat="22.863445" lon="120.682866"><ele>1172</ele></trkpt>
+<trkpt lat="22.863310" lon="120.682405"><ele>1176</ele></trkpt>
+<trkpt lat="22.863169" lon="120.681950"><ele>1180</ele></trkpt>
+<trkpt lat="22.863200" lon="120.681470"><ele>1186</ele></trkpt>
+<trkpt lat="22.863101" lon="120.681013"><ele>1192</ele></trkpt>
+<trkpt lat="22.862917" lon="120.680621"><ele>1204</ele></trkpt>
+<trkpt lat="22.863054" lon="120.680286"><ele>1220</ele></trkpt>
+<trkpt lat="22.862786" lon="120.680138"><ele>1224</ele></trkpt>
+<trkpt lat="22.862636" lon="120.679898"><ele>1229</ele></trkpt>
+<trkpt lat="22.862345" lon="120.679530"><ele>1233</ele></trkpt>
+<trkpt lat="22.861977" lon="120.679386"><ele>1229</ele></trkpt>
+<trkpt lat="22.861529" lon="120.679413"><ele>1225</ele></trkpt>
+<trkpt lat="22.861082" lon="120.679367"><ele>1227</ele></trkpt>
+<trkpt lat="22.860639" lon="120.679439"><ele>1242</ele></trkpt>
+<trkpt lat="22.860199" lon="120.679438"><ele>1257</ele></trkpt>
+<trkpt lat="22.860437" lon="120.679311"><ele>1255</ele></trkpt>
+<trkpt lat="22.860424" lon="120.679050"><ele>1263</ele></trkpt>
+<trkpt lat="22.859988" lon="120.678954"><ele>1274</ele></trkpt>
+<trkpt lat="22.859561" lon="120.678939"><ele>1280</ele></trkpt>
+<trkpt lat="22.859147" lon="120.679101"><ele>1289</ele></trkpt>
+<trkpt lat="22.859049" lon="120.678656"><ele>1308</ele></trkpt>
+<trkpt lat="22.858695" lon="120.678810"><ele>1314</ele></trkpt>
+<trkpt lat="22.858347" lon="120.678598"><ele>1327</ele></trkpt>
+<trkpt lat="22.858309" lon="120.678308"><ele>1345</ele></trkpt>
+<trkpt lat="22.857865" lon="120.678315"><ele>1349</ele></trkpt>
+<trkpt lat="22.857418" lon="120.678263"><ele>1363</ele></trkpt>
+<trkpt lat="22.856972" lon="120.678210"><ele>1385</ele></trkpt>
+<trkpt lat="22.856537" lon="120.678309"><ele>1403</ele></trkpt>
+<trkpt lat="22.856129" lon="120.678514"><ele>1373</ele></trkpt>
+<trkpt lat="22.855730" lon="120.678733"><ele>1348</ele></trkpt>
+<trkpt lat="22.855310" lon="120.678800"><ele>1339</ele></trkpt>
+<trkpt lat="22.855038" lon="120.678520"><ele>1348</ele></trkpt>
+<trkpt lat="22.855302" lon="120.678248"><ele>1363</ele></trkpt>
+<trkpt lat="22.855725" lon="120.678089"><ele>1378</ele></trkpt>
+<trkpt lat="22.856136" lon="120.677896"><ele>1391</ele></trkpt>
+<trkpt lat="22.856542" lon="120.677694"><ele>1404</ele></trkpt>
+<trkpt lat="22.856885" lon="120.677382"><ele>1404</ele></trkpt>
+<trkpt lat="22.856876" lon="120.676929"><ele>1405</ele></trkpt>
+<trkpt lat="22.856973" lon="120.676511"><ele>1406</ele></trkpt>
+<trkpt lat="22.857062" lon="120.676260"><ele>1408</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

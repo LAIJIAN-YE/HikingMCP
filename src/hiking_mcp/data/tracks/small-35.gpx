@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #35 火炎山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12031269004"><text>OpenStreetMap relation 12031269004</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.377324" lon="120.730975"><ele>596</ele><name>火炎山</name></wpt>
+<wpt lat="24.380976" lon="120.734054"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #35 火炎山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="24.380976" lon="120.734054"><ele>527</ele></trkpt>
+<trkpt lat="24.380846" lon="120.733648"><ele>535</ele></trkpt>
+<trkpt lat="24.381165" lon="120.733477"><ele>542</ele></trkpt>
+<trkpt lat="24.380826" lon="120.733255"><ele>548</ele></trkpt>
+<trkpt lat="24.381013" lon="120.732949"><ele>554</ele></trkpt>
+<trkpt lat="24.381151" lon="120.732594"><ele>550</ele></trkpt>
+<trkpt lat="24.380768" lon="120.732390"><ele>562</ele></trkpt>
+<trkpt lat="24.380443" lon="120.732507"><ele>569</ele></trkpt>
+<trkpt lat="24.380007" lon="120.732588"><ele>571</ele></trkpt>
+<trkpt lat="24.379609" lon="120.732788"><ele>585</ele></trkpt>
+<trkpt lat="24.379298" lon="120.732480"><ele>590</ele></trkpt>
+<trkpt lat="24.379369" lon="120.732062"><ele>592</ele></trkpt>
+<trkpt lat="24.379276" lon="120.731635"><ele>590</ele></trkpt>
+<trkpt lat="24.379143" lon="120.731176"><ele>584</ele></trkpt>
+<trkpt lat="24.378942" lon="120.730749"><ele>569</ele></trkpt>
+<trkpt lat="24.378559" lon="120.730580"><ele>558</ele></trkpt>
+<trkpt lat="24.378128" lon="120.730695"><ele>564</ele></trkpt>
+<trkpt lat="24.377745" lon="120.730940"><ele>573</ele></trkpt>
+<trkpt lat="24.377332" lon="120.730995"><ele>589</ele></trkpt>
+<trkpt lat="24.377324" lon="120.730975"><ele>590</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

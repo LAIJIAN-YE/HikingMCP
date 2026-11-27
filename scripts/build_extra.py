@@ -143,11 +143,29 @@ def build_trails(c: httpx.Client) -> list[dict]:
     return sorted(out, key=lambda x: x["id"])
 
 
+def fill_entrance_elevations(trails: list[dict]) -> None:
+    """林業署資料有些登山口沒有海拔：用 SRTM 30 m（OpenTopoData）補上，標記 ele_source。"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("build_tracks", Path(__file__).with_name("build_tracks.py"))
+    bt = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(bt)
+    todo = [e for t in trails for e in t["entrances"] if not e.get("ele")]
+    for e in (e for t in trails for e in t["entrances"] if e.get("ele")):
+        e["ele_source"] = "林業署"
+    if not todo:
+        return
+    for e, z in zip(todo, bt.elevations([(e["lat"], e["lon"]) for e in todo])):
+        if z is not None:
+            e["ele"], e["ele_source"] = round(z), "SRTM"
+    print(f"補登山口海拔 {sum(1 for e in todo if e.get('ele'))}/{len(todo)}")
+
+
 def main() -> None:
     with httpx.Client(headers=UA, timeout=60, follow_redirects=True) as c:
         small = build_small100(c)
         print(f"小百岳：{len(small)} 座", small[0], small[-1], sep="\n  ")
         trails = build_trails(c)
+        fill_entrance_elevations(trails)
         print(f"林業署步道：{len(trails)} 條；有登山口座標：{sum(1 for t in trails if t['entrances'])}")
         print("  ", trails[0])
     meta_small = {

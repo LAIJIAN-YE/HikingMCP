@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #1 大屯山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/1519026317"><text>OpenStreetMap relation 1519026317</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.178741" lon="121.522191"><ele>1092</ele><name>大屯山</name></wpt>
+<wpt lat="25.183222" lon="121.529228"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #1 大屯山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="25.183222" lon="121.529228"><ele>834</ele></trkpt>
+<trkpt lat="25.183015" lon="121.528899"><ele>834</ele></trkpt>
+<trkpt lat="25.183094" lon="121.528416"><ele>850</ele></trkpt>
+<trkpt lat="25.182987" lon="121.527940"><ele>871</ele></trkpt>
+<trkpt lat="25.183011" lon="121.527446"><ele>884</ele></trkpt>
+<trkpt lat="25.183056" lon="121.526956"><ele>894</ele></trkpt>
+<trkpt lat="25.183020" lon="121.526462"><ele>905</ele></trkpt>
+<trkpt lat="25.182910" lon="121.525981"><ele>915</ele></trkpt>
+<trkpt lat="25.182618" lon="121.525607"><ele>925</ele></trkpt>
+<trkpt lat="25.182287" lon="121.525270"><ele>940</ele></trkpt>
+<trkpt lat="25.181950" lon="121.524941"><ele>960</ele></trkpt>
+<trkpt lat="25.181633" lon="121.524590"><ele>983</ele></trkpt>
+<trkpt lat="25.181279" lon="121.524284"><ele>1000</ele></trkpt>
+<trkpt lat="25.180935" lon="121.523964"><ele>1012</ele></trkpt>
+<trkpt lat="25.180649" lon="121.523582"><ele>1026</ele></trkpt>
+<trkpt lat="25.180359" lon="121.523236"><ele>1049</ele></trkpt>
+<trkpt lat="25.180015" lon="121.522918"><ele>1059</ele></trkpt>
+<trkpt lat="25.179756" lon="121.522512"><ele>1073</ele></trkpt>
+<trkpt lat="25.179437" lon="121.522242"><ele>1080</ele></trkpt>
+<trkpt lat="25.179018" lon="121.522128"><ele>1085</ele></trkpt>
+<trkpt lat="25.178729" lon="121.522169"><ele>1086</ele></trkpt>
+<trkpt lat="25.178741" lon="121.522191"><ele>1086</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

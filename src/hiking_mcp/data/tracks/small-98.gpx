@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #98 雲台山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/3947428325"><text>OpenStreetMap relation 3947428325</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="26.150148" lon="119.923451"><ele>248</ele><name>雲台山</name></wpt>
+<wpt lat="26.148749" lon="119.923086"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #98 雲台山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="26.148749" lon="119.923086"><ele>191</ele></trkpt>
+<trkpt lat="26.148980" lon="119.923511"><ele>199</ele></trkpt>
+<trkpt lat="26.149263" lon="119.923899"><ele>209</ele></trkpt>
+<trkpt lat="26.149584" lon="119.924250"><ele>214</ele></trkpt>
+<trkpt lat="26.149925" lon="119.924466"><ele>214</ele></trkpt>
+<trkpt lat="26.150296" lon="119.924191"><ele>224</ele></trkpt>
+<trkpt lat="26.150462" lon="119.923727"><ele>230</ele></trkpt>
+<trkpt lat="26.150199" lon="119.923472"><ele>239</ele></trkpt>
+<trkpt lat="26.150148" lon="119.923451"><ele>239</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

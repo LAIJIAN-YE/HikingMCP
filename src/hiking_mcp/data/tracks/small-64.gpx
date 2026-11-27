@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>小百岳 #64 崁頭山（最近車道 → 山頂）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/2318615579"><text>OpenStreetMap relation 2318615579</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.266214" lon="120.504635"><ele>844</ele><name>崁頭山</name></wpt>
+<wpt lat="23.267106" lon="120.500373"><name>登山口（最近車道）</name></wpt>
+<trk><name>小百岳 #64 崁頭山（最近車道 → 山頂）</name>
+<trkseg>
+<trkpt lat="23.267106" lon="120.500373"><ele>559</ele></trkpt>
+<trkpt lat="23.266683" lon="120.500539"><ele>564</ele></trkpt>
+<trkpt lat="23.266768" lon="120.500881"><ele>577</ele></trkpt>
+<trkpt lat="23.267103" lon="120.501205"><ele>584</ele></trkpt>
+<trkpt lat="23.267326" lon="120.501366"><ele>589</ele></trkpt>
+<trkpt lat="23.267548" lon="120.501655"><ele>593</ele></trkpt>
+<trkpt lat="23.267306" lon="120.501887"><ele>607</ele></trkpt>
+<trkpt lat="23.267457" lon="120.502275"><ele>626</ele></trkpt>
+<trkpt lat="23.267043" lon="120.502341"><ele>641</ele></trkpt>
+<trkpt lat="23.266599" lon="120.502331"><ele>670</ele></trkpt>
+<trkpt lat="23.266301" lon="120.502255"><ele>690</ele></trkpt>
+<trkpt lat="23.266325" lon="120.502446"><ele>700</ele></trkpt>
+<trkpt lat="23.266552" lon="120.502819"><ele>704</ele></trkpt>
+<trkpt lat="23.266242" lon="120.502859"><ele>728</ele></trkpt>
+<trkpt lat="23.266450" lon="120.503257"><ele>746</ele></trkpt>
+<trkpt lat="23.266386" lon="120.503454"><ele>768</ele></trkpt>
+<trkpt lat="23.266335" lon="120.503659"><ele>787</ele></trkpt>
+<trkpt lat="23.266208" lon="120.503750"><ele>798</ele></trkpt>
+<trkpt lat="23.265803" lon="120.503569"><ele>809</ele></trkpt>
+<trkpt lat="23.265476" lon="120.503611"><ele>814</ele></trkpt>
+<trkpt lat="23.265686" lon="120.503989"><ele>826</ele></trkpt>
+<trkpt lat="23.265944" lon="120.504349"><ele>834</ele></trkpt>
+<trkpt lat="23.266214" lon="120.504635"><ele>833</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
