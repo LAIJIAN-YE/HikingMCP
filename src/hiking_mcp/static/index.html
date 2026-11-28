@@ -86,6 +86,9 @@
   .gpick b { flex: 1 0 100%; }
   .gpick select { max-width: 100%; flex: 1 1 18em; }
   .gpor { margin: 4px 0 8px; color: var(--muted); font-size: 14px; }
+  .pldays .seg { flex-wrap: wrap; border-radius: 12px; }
+  .pldays p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+  .pldays p button { margin-left: 6px; }
   .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 14px; }
   /* 清單的篩選列：往下捲時固定在畫面頂端 */
   .toolbar.stick { position: sticky; top: 0; z-index: 6; background: var(--paper); padding: 10px 0; margin-top: -10px; border-bottom: 1px solid transparent; }
@@ -665,13 +668,14 @@
   <section id="viewPlan" role="tabpanel" aria-labelledby="tabPlan" hidden>
     <div class="planwrap">
       <div class="plancfg">
+        <label><span data-i18n="plDaysSel">天數</span><select id="plDaysSel" class="area"></select></label>
+        <div id="plDayTabs" class="pldays" hidden></div>
         <label><span data-i18n="plGroup">主路線</span><select id="plGroup" class="area"></select></label>
         <label><span data-i18n="plTpl">行程模板</span><select id="plTpl" class="area"></select></label>
         <label><span data-i18n="plStart">起點</span><select id="plStart" class="area"></select></label>
         <label><span data-i18n="plEnd">終點</span><select id="plEnd" class="area"></select></label>
         <div><span data-i18n="plVia">途經（依序）</span><ol id="plVia" class="plvia"></ol>
           <label class="pladd"><select id="plAdd" class="area"></select><button type="button" class="text-btn" id="plAddBtn" data-i18n="plAddBtn">加入</button></label></div>
-        <label><span data-i18n="plDaysSel">天數</span><select id="plDaysSel" class="area"></select></label>
         <label><span data-i18n="plDep">第 1 天出發</span><input type="time" id="plDep" value="06:00"></label>
         <label><span data-i18n="paceLabel">我的速度係數</span><input type="number" id="plPace" min="0.4" max="2.5" step="0.05" value="1"></label>
         <button class="text-btn primary" id="plGo" data-i18n="plGo">計算行程</button>
@@ -685,7 +689,7 @@
           <button class="text-btn" id="plTxt" data-i18n="plTxt">產生 TXT</button>
         </div>
         <textarea id="plTxtOut" class="pltxt" rows="6" readonly hidden></textarea>
-        <p class="note" data-i18n="plNote">選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。</p>
+        <p class="note" data-i18n="plNote">選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。選 2 天以上可以點「第 N 天」分別安排每天的山（可以換山區）；在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。</p>
       </div>
     </div>
   </section>
@@ -1036,9 +1040,13 @@
     viewPlan: "行程規劃", planTitle: "百岳行程規劃", planSub: "排山頭、選過夜點、切天數，算出每天要走多久",
     plGroup: "主路線", plTpl: "行程模板", plTplNone: "自訂（不套用模板）", plTplSingle: (p) => `${p} 單攻來回`,
     plDaysSel: "天數", plDaysCustom: "自訂（自己勾過夜）",
+    plDayTabs: "每天的行程", plDayClear: "清空這天", plNoPathDay: (n) => `第 ${n} 天的點之間在路網上沒有連通的路，請換這天的起終點或途經點。`,
+    plDayHintAuto: (n) => `第 2 天起還沒安排：按「計算行程」會把這條路線自動切成 ${n} 天，在山屋或營地過夜。要每天去不同的山，點上面的「第 2 天」，選主路線、模板或加入山頭（可以換到別的山區）。`,
+    plDayHintEmpty: (n) => `第 ${n} 天還沒安排：選主路線或行程模板（可以換到別的山區），或加入要去的山頭，再按「計算行程」。起點預設是前一天的終點。`,
+    plDayHintSet: (n, s) => `第 ${n} 天：${s}`,
     plStart: "起點", plEnd: "終點", plVia: "途經（依序）", plAdd: "選一個山頭或山屋", plAddBtn: "加入", plDep: "第 1 天出發",
     plGo: "計算行程", plGpx: "下載 GPX", plTxt: "產生 TXT", plUp: "上移", plDown: "下移", plDel: "移除",
-    plNote: "選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。",
+    plNote: "選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。選 2 天以上可以點「第 N 天」分別安排每天的山（可以換山區）；在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。",
     plLoading: "讀取路網中…", plEmptyHint: "起點和終點相同，也還沒有途經點：請用「加入」選要去的山頭或山屋，或選一個行程模板，再按「計算行程」。", plNoPath: "這些點之間在路網上沒有連通的路，請換起終點或途經點。", plPick: "先選起點與終點。",
     plDays: "總天數", plWalk: "總步行", plRest: "總休息", plDist: "總距離", plUpDown: "總上升／總下降",
     plColSeg: "區段", plColWalk: "行走(分)", plColArr: "抵達", plColRest: "休息(分)", plColNight: "過夜",
@@ -1049,9 +1057,13 @@
     viewPlan: "Trip planner", planTitle: "Top 100 trip planner", planSub: "Order peaks, pick overnight stops, split days and see how long each day takes",
     plGroup: "Route area", plTpl: "Template", plTplNone: "Custom (no template)", plTplSingle: (p) => `${p} out and back`,
     plDaysSel: "Days", plDaysCustom: "Custom (tick overnight stops)",
+    plDayTabs: "Plan for each day", plDayClear: "Clear this day", plNoPathDay: (n) => `The points on day ${n} aren't connected on the network. Change that day's start, end or via points.`,
+    plDayHintAuto: (n) => `Days 2 onward aren't planned yet, so Plan trip splits this route into ${n} days with nights at huts or camps. To climb different peaks each day, open Day 2 and pick an area, a template or peaks (another area is fine).`,
+    plDayHintEmpty: (n) => `Day ${n} isn't planned yet. Pick an area or a template (another area is fine) or add peaks, then press Plan trip. It starts where the previous day ended.`,
+    plDayHintSet: (n, s) => `Day ${n}: ${s}`,
     plStart: "Start", plEnd: "End", plVia: "Via (in order)", plAdd: "Pick a peak or hut", plAddBtn: "Add", plDep: "Day 1 start",
     plGo: "Plan trip", plGpx: "Download GPX", plTxt: "Make TXT", plUp: "Move up", plDown: "Move down", plDel: "Remove",
-    plNote: "Choose an area, a start and an end (the same point means out and back), add the peaks or huts to pass, then press Plan trip. Tick Overnight in the table to start a new day; add rest time per segment. Times use DIN 33466 from distance and climb, multiplied by your pace factor (calibrate it on the GPX timing page). No publisher's walking times are used. The network only includes Top 100 routes that exist on OpenStreetMap.",
+    plNote: "Choose an area, a start and an end (the same point means out and back), add the peaks or huts to pass, then press Plan trip. With 2 or more days, open each Day tab to plan different peaks per day (in any area). Tick Overnight in the table to start a new day; add rest time per segment. Times use DIN 33466 from distance and climb, multiplied by your pace factor (calibrate it on the GPX timing page). No publisher's walking times are used. The network only includes Top 100 routes that exist on OpenStreetMap.",
     plLoading: "Loading the route network…", plEmptyHint: "Start and end are the same and there are no via points yet. Add a peak or hut with Add, or pick a template, then press Plan trip.", plNoPath: "These points aren't connected on the network. Change the start, end or via points.", plPick: "Choose a start and an end first.",
     plDays: "Days", plWalk: "Walking", plRest: "Rest", plDist: "Distance", plUpDown: "Total climb / descent",
     plColSeg: "Segment", plColWalk: "Walk (min)", plColArr: "Arrive", plColRest: "Rest (min)", plColNight: "Overnight",
@@ -2536,7 +2548,7 @@
   }
 
   // ---------------------------------------------------------------- 百岳行程規劃
-  const plan = { data: null, group: 0, start: null, end: null, via: [], rest: {}, night: {}, dayStart: {}, result: null, days: 0 };
+  const plan = { data: null, group: 0, start: null, end: null, via: [], rest: {}, night: {}, dayStart: {}, result: null, days: 0, cur: 0, dayCfg: [null], blocks: [], fixed: {} };
   async function loadPlanner() {
     if (!plan.data) {
       $("#plTable").innerHTML = `<p class="empty">${esc(t("plLoading"))}</p>`;
@@ -2584,6 +2596,37 @@
     for (let n = to; n !== from;) { const [p, i, rev] = prev.get(n); steps.unshift({ from: p, to: n, edge: i, rev }); n = p; }
     return steps;
   }
+  // 每天各自的設定（主路線、起終點、途經）；plan.group/start/end/via 永遠是「目前這天」的內容
+  const perDay = () => plan.days > 1 && plan.dayCfg.slice(1, plan.days).some(Boolean);
+  function saveDay() {
+    plan.dayCfg[plan.cur] = { group: plan.group, start: plan.start, end: plan.end, via: plan.via.slice() };
+    renderDayTabs();
+  }
+  function defaultDay(i) {
+    for (let j = i - 1; j >= 0; j--) {
+      const c = plan.dayCfg[j];
+      if (c) return { group: c.group, start: c.end, end: c.end, via: [] };   // 從前一天的終點出發
+    }
+    return { group: plan.group, start: null, end: null, via: [] };
+  }
+  function switchDay(i) {
+    plan.cur = i;
+    const c = plan.dayCfg[i] || defaultDay(i);
+    plan.group = c.group; plan.start = c.start; plan.end = c.end; plan.via = c.via.slice();
+    renderPlanCfg();
+  }
+  const cfgName = (c) => [c.start, ...c.via, c.end].filter((id, k, a) => k === 0 || id !== a[k - 1]).map((id) => nm(plNode(id).name)).join(" → ");
+  function renderDayTabs() {
+    const box = $("#plDayTabs");
+    box.hidden = plan.days < 2;
+    if (box.hidden) return;
+    const n = plan.cur + 1, c = plan.dayCfg[plan.cur];
+    const hint = plan.cur === 0 ? (perDay() ? t("plDayHintSet", 1, c ? cfgName(c) : "") : t("plDayHintAuto", plan.days))
+      : c ? t("plDayHintSet", n, cfgName(c)) : t("plDayHintEmpty", n);
+    box.innerHTML = `<div class="seg" role="group" aria-label="${esc(t("plDayTabs"))}">` +
+      Array.from({ length: plan.days }, (_, i) => `<button type="button" data-plday="${i}" aria-pressed="${i === plan.cur}"${plan.dayCfg[i] ? ` title="${esc(cfgName(plan.dayCfg[i]))}"` : ""}>${esc(t("plDay", i + 1))}${plan.dayCfg[i] || i === 0 ? "" : "（－）"}</button>`).join("") +
+      `</div><p>${esc(hint)}${plan.cur > 0 && c ? ` <button type="button" class="text-btn" id="plDayClear">${esc(t("plDayClear"))}</button>` : ""}</p>`;
+  }
   function renderPlanCfg() {
     $("#plDaysSel").innerHTML = `<option value="0">${esc(t("plDaysCustom"))}</option>` +
       [1, 2, 3, 4, 5].map((n) => `<option value="${n}"${n === plan.days ? " selected" : ""}>${esc(t("plDaysN", n))}</option>`).join("");
@@ -2609,6 +2652,7 @@
       `<button type="button" class="mini" data-plmv="${i}" data-d="-1" aria-label="${esc(t("plUp"))}">↑</button>` +
       `<button type="button" class="mini" data-plmv="${i}" data-d="1" aria-label="${esc(t("plDown"))}">↓</button>` +
       `<button type="button" class="mini" data-pldel="${i}" aria-label="${esc(t("plDel"))}">✕</button></li>`).join("");
+    renderDayTabs();
   }
   function applyTemplate(peakName) {
     const grp = plan.data.groups[plan.group];
@@ -2626,23 +2670,17 @@
     }
     if (best == null) return;
     plan.start = plan.end = best; plan.via = [pk]; plan.rest = {}; plan.night = {}; plan.dayStart = {};
-    renderPlanCfg(); computePlan();
+    renderPlanCfg(); saveDay(); computePlan();
   }
-  function computePlan() {
-    if (plan.start == null || plan.end == null) { $("#plTable").innerHTML = `<p class="empty">${esc(t("plPick"))}</p>`; return; }
-    const seq = [plan.start, ...plan.via, plan.end];
+  // 一天（一組起點、途經、終點）的路段；沒有連通的路回傳 null
+  function legRows(c) {
+    const seq = [c.start, ...c.via, c.end];
     const steps = [];
     for (let i = 0; i < seq.length - 1; i++) {
       if (seq[i] === seq[i + 1]) continue;
       const p = plPath(seq[i], seq[i + 1]);
-      if (!p) { plan.result = null; $("#plTable").innerHTML = `<p class="empty">${esc(t("plNoPath"))}</p>`; $("#plStats").innerHTML = ""; $("#plExport").hidden = true; return; }
+      if (!p) return null;
       steps.push(...p);
-    }
-    if (!steps.length) {   // 起終點相同又沒有途經點：沒有路線可算，要明確告訴使用者
-      plan.result = null;
-      $("#plStats").innerHTML = ""; $("#plExport").hidden = true;
-      $("#plTable").innerHTML = `<p class="empty">${esc(t("plEmptyHint"))}</p>`;
-      return;
     }
     // 把岔路合併：表格只列到下一個非岔路的節點
     const rows = [];
@@ -2655,8 +2693,36 @@
       cur.km += e.km; cur.up += up; cur.down += down; cur.pts.push(...(cur.pts.length ? pts.slice(1) : pts));
       if (plNode(st.to).kind !== "junction" || st === steps[steps.length - 1]) { cur.to = st.to; rows.push(cur); cur = null; }
     }
-    plan.result = rows.flatMap(splitRow);
-    if (plan.days > 0) autoNights(plan.days);
+    return rows.flatMap((r) => splitRow(r, c.group));
+  }
+  function planFail(msg) {
+    plan.result = null;
+    $("#plStats").innerHTML = ""; $("#plExport").hidden = true;
+    $("#plTable").innerHTML = `<p class="empty">${esc(msg)}</p>`;
+  }
+  function computePlan() {
+    if (plan.cur === 0 || plan.dayCfg[plan.cur]) saveDay();
+    const multi = perDay();
+    const days = multi ? plan.dayCfg.slice(0, plan.days) : [plan.dayCfg[0]];
+    if (!days[0] || days[0].start == null || days[0].end == null) { $("#plTable").innerHTML = `<p class="empty">${esc(t("plPick"))}</p>`; return; }
+    const all = [];
+    plan.blocks = [];
+    for (const [d, c] of days.entries()) {
+      if (!c || c.start == null || c.end == null) continue;   // 沒安排的那天跳過
+      const rows = legRows(c);
+      if (!rows) return planFail(multi ? t("plNoPathDay", d + 1) : t("plNoPath"));
+      if (!rows.length) continue;
+      plan.blocks.push([all.length, all.length + rows.length]);
+      all.push(...rows);
+    }
+    // 起終點相同又沒有途經點：沒有路線可算，要明確告訴使用者
+    if (!all.length) return planFail(t("plEmptyHint"));
+    plan.result = all;
+    plan.fixed = {};
+    if (multi) {   // 每天各自安排：每天最後一段固定過夜
+      plan.night = {};
+      plan.blocks.slice(0, -1).forEach(([, e]) => { plan.night[e - 1] = true; plan.fixed[e - 1] = true; });
+    } else if (plan.days > 0) autoNights(plan.days);
     renderPlanResult();
   }
   // 指定天數：自動決定在哪幾站過夜，讓步行時間最長的那天盡量短；
@@ -2707,8 +2773,8 @@
     return { from, to, km, up, down, pts };
   };
   // 路線經過（120 公尺內）的山屋、營地、山頭、登山口也列成一站，方便勾過夜
-  function splitRow(r) {
-    const grp = plan.data.groups[plan.group];
+  function splitRow(r, gi) {
+    const grp = plan.data.groups[gi];
     const stops = [];
     for (const id of grp.nodes) {
       const n = plNode(id);
@@ -2751,8 +2817,13 @@
     const { out, day, walk, rest } = planTimeline();
     // 總上升下降用整條路線一次計算（分段加總會累積誤差）；起終點相同時，總上升＝總下降
     const km = rows.reduce((a, r) => a + r.km, 0);
-    let [up, down] = climbOf(rows.flatMap((r, i) => (i ? r.pts.slice(1) : r.pts)).map((p) => p[2]));
-    if (plan.start === plan.end) up = down = (up + down) / 2;
+    let up = 0, down = 0;
+    for (const [s0, e0] of plan.blocks) {
+      const seg = rows.slice(s0, e0);
+      let [u, d] = climbOf(seg.flatMap((r, i) => (i ? r.pts.slice(1) : r.pts)).map((p) => p[2]));
+      if (seg[0].from === seg[seg.length - 1].to) u = d = (u + d) / 2;
+      up += u; down += d;
+    }
     const st = (k, v) => `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>`;
     $("#plStats").innerHTML = st("plDays", t("plDaysN", day)) + st("plWalk", t("hm", walk / 60)) + st("plRest", t("hm", rest / 60)) +
       st("plDist", t("km", Math.round(km * 10) / 10)) + st("plUpDown", `↑${Math.round(up)}／↓${Math.round(down)} m`);
@@ -2770,7 +2841,7 @@
       html += `<tr><td class="num">${r.i + 1}</td><td>${esc(nm(a.name))} → ${esc(nm(b.name))}<span class="alias">${esc(`${Math.round(r.km * 10) / 10} km ↑${Math.round(r.up)} ↓${Math.round(r.down)} m`)}</span></td>` +
         `<td class="num">${r.mins}</td><td class="nowrap">${esc(t("plArr", r.day, plHM(r.arrive)))}</td>` +
         `<td><input type="number" class="plrest" data-plrest="${r.i}" min="0" max="600" step="5" value="${Number(plan.rest[r.i]) || 0}"></td>` +
-        `<td>${r.i < out.length - 1 ? `<input type="checkbox" data-plnight="${r.i}"${plan.night[r.i] ? " checked" : ""} aria-label="${esc(t("plColNight"))}">` : ""}</td></tr>`;
+        `<td>${r.i < out.length - 1 ? `<input type="checkbox" data-plnight="${r.i}"${plan.night[r.i] ? " checked" : ""}${plan.fixed[r.i] ? " disabled" : ""} aria-label="${esc(t("plColNight"))}">` : ""}</td></tr>`;
     }
     $("#plTable").innerHTML = html + `</tbody></table></div>`;
     $("#plExport").hidden = false;
@@ -2783,10 +2854,11 @@
     await loadMapLibre();
     const el = $("#plMap");
     el.hidden = false;
-    const line = rows.flatMap((r) => r.pts).map((p) => [p[1], p[0]]);
-    const lons = line.map((p) => p[0]), lats = line.map((p) => p[1]);
+    const lines = plan.blocks.map(([s0, e0]) => rows.slice(s0, e0).flatMap((r) => r.pts).map((p) => [p[1], p[0]]));
+    const flat = lines.flat();
+    const lons = flat.map((p) => p[0]), lats = flat.map((p) => p[1]);
     const bounds = [[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]];
-    const geo = { type: "Feature", geometry: { type: "LineString", coordinates: line }, properties: {} };
+    const geo = { type: "Feature", geometry: { type: "MultiLineString", coordinates: lines }, properties: {} };
     const addLine = () => {
       if (planMap.getSource("plan")) planMap.getSource("plan").setData(geo);
       else {
@@ -2815,10 +2887,11 @@
     if (!rows) return;
     if (IN_APP) { showToast(t("inAppDl", false)); return; }
     const x = (v) => String(v).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, "").replace(/[<>&"']/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;", "'": "&apos;" }[c]));
-    const name = `${nm(plNode(plan.start).name)} → ${plan.via.map((id) => nm(plNode(id).name)).join(" → ")}${plan.via.length ? " → " : ""}${nm(plNode(plan.end).name)}`;
+    const name = (perDay() ? plan.dayCfg.slice(0, plan.days) : [plan.dayCfg[0]]).filter(Boolean).map(cfgName).join(" ／ ");
     const wpts = [...new Set(rows.flatMap((r) => [r.from, r.to]))].map((id) => plNode(id)).filter((n) => n.kind !== "junction")
       .map((n) => `<wpt lat="${Number(n.lat)}" lon="${Number(n.lon)}">${n.ele != null ? `<ele>${Number(n.ele)}</ele>` : ""}<name>${x(n.name)}</name></wpt>`).join("\n");
-    const pts = rows.flatMap((r) => r.pts).map((p) => `<trkpt lat="${Number(p[0])}" lon="${Number(p[1])}">${p[2] != null ? `<ele>${Number(p[2])}</ele>` : ""}</trkpt>`).join("\n");
+    const seg = (rs) => rs.flatMap((r) => r.pts).map((p) => `<trkpt lat="${Number(p[0])}" lon="${Number(p[1])}">${p[2] != null ? `<ele>${Number(p[2])}</ele>` : ""}</trkpt>`).join("\n");
+    const pts = plan.blocks.map(([s0, e0]) => seg(rows.slice(s0, e0))).join("\n</trkseg><trkseg>\n");
     const gpx = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="HikingMCP planner" xmlns="http://www.topografix.com/GPX/1/1">\n` +
       `<metadata><name>${x(name)}</name><copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright></metadata>\n` +
       `${wpts}\n<trk><name>${x(name)}</name><trkseg>\n${pts}\n</trkseg></trk>\n</gpx>`;
@@ -3343,30 +3416,39 @@
   $("#swCounty").addEventListener("change", (e) => { sw.county = e.target.value; sw.shown = 120; renderSweets(); });
   $("#swSearch").addEventListener("input", (e) => { sw.q = e.target.value; sw.shown = 120; renderSweets(); });
   $("#swMore").addEventListener("click", () => { sw.shown += 200; renderSweets(); });
-  $("#plGroup").addEventListener("change", (e) => { plan.group = Number(e.target.value); plan.start = plan.end = null; plan.via = []; plan.result = null; $("#plStats").innerHTML = ""; $("#plTable").innerHTML = ""; $("#plExport").hidden = true; renderPlanCfg(); autoTemplate(); });
+  $("#plGroup").addEventListener("change", (e) => { plan.group = Number(e.target.value); plan.start = plan.end = null; plan.via = []; plan.result = null; $("#plStats").innerHTML = ""; $("#plTable").innerHTML = ""; $("#plExport").hidden = true; renderPlanCfg(); saveDay(); autoTemplate(); });
   $("#plTpl").addEventListener("change", (e) => { if (e.target.value) applyTemplate(e.target.value); });
-  $("#plStart").addEventListener("change", (e) => { plan.start = Number(e.target.value); });
-  $("#plEnd").addEventListener("change", (e) => { plan.end = Number(e.target.value); });
-  $("#plAddBtn").addEventListener("click", () => { const v = $("#plAdd").value; if (v !== "") { plan.via.push(Number(v)); renderPlanCfg(); } });
+  $("#plStart").addEventListener("change", (e) => { plan.start = Number(e.target.value); saveDay(); });
+  $("#plEnd").addEventListener("change", (e) => { plan.end = Number(e.target.value); saveDay(); });
+  $("#plAddBtn").addEventListener("click", () => { const v = $("#plAdd").value; if (v !== "") { plan.via.push(Number(v)); renderPlanCfg(); saveDay(); } });
+  $("#plDayTabs").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-plday]");
+    if (b) { switchDay(Number(b.dataset.plday)); return; }
+    if (e.target.closest("#plDayClear")) { plan.dayCfg[plan.cur] = null; switchDay(plan.cur); if (plan.result) computePlan(); }
+  });
   $("#plVia").addEventListener("click", (e) => {
     const mv = e.target.closest("[data-plmv]"), del = e.target.closest("[data-pldel]");
     if (mv) { const i = Number(mv.dataset.plmv), j = i + Number(mv.dataset.d); if (j >= 0 && j < plan.via.length) [plan.via[i], plan.via[j]] = [plan.via[j], plan.via[i]]; }
     if (del) plan.via.splice(Number(del.dataset.pldel), 1);
-    if (mv || del) renderPlanCfg();
+    if (mv || del) { renderPlanCfg(); saveDay(); }
   });
   $("#plGo").addEventListener("click", () => { plan.rest = {}; plan.night = {}; plan.dayStart = {}; computePlan(); });
   $("#plDaysSel").addEventListener("change", (e) => {
     plan.days = Number(e.target.value) || 0;
-    if (!plan.result) return;
-    if (plan.days > 0) autoNights(plan.days);
-    renderPlanResult();
+    const n = Math.max(1, plan.days);
+    plan.dayCfg = Array.from({ length: n }, (_, i) => plan.dayCfg[i] || null);
+    if (plan.cur >= n) switchDay(0); else renderDayTabs();
+    if (plan.result) computePlan();
   });
   $("#plPace").addEventListener("change", (e) => { setPace(e.target.value); $("#plPace").value = String(pace); renderPlanResult(); });
   $("#plDep").addEventListener("change", () => renderPlanResult());
   $("#plTable").addEventListener("change", (e) => {
     const el = e.target;
     if (el.dataset.plrest != null) plan.rest[el.dataset.plrest] = Math.max(0, Math.min(600, Math.round(Number(el.value) || 0)));
-    else if (el.dataset.plnight != null) { plan.night[el.dataset.plnight] = el.checked; plan.days = 0; $("#plDaysSel").value = "0"; }   // 自己勾過夜＝自訂
+    else if (el.dataset.plnight != null) {
+      plan.night[el.dataset.plnight] = el.checked;
+      if (!perDay()) { plan.days = 0; $("#plDaysSel").value = "0"; renderDayTabs(); }   // 自己勾過夜＝自訂（每天各自安排時保留分天）
+    }
     else if (el.dataset.pldaystart != null) plan.dayStart[el.dataset.pldaystart] = el.value;
     else return;
     renderPlanResult();

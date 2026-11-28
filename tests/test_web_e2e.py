@@ -15,6 +15,7 @@ import re
 import socket
 import threading
 import time
+from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 import pytest
@@ -1129,6 +1130,43 @@ def test_trip_planner_days(mocked: Page):
     page.locator("[data-plnight]").first.check()
     expect(page.locator("#plDaysSel")).to_have_value("0")
     expect(page.locator("#plStats")).to_contain_text("2 天")
+
+
+def test_trip_planner_each_day_own_peaks(mocked: Page):
+    """選 3 天後可以點第 2、3 天分別安排別的山（可以換主路線），每天最後一段固定過夜。"""
+    page = mocked
+    page.get_by_role("tab", name="行程規劃").click()
+    expect(page.locator("#plStats")).to_contain_text("天", timeout=15_000)
+    pick = lambda name: page.locator("#plGroup option", has_text=name).first.get_attribute("value")  # noqa: E731
+    page.locator("#plGroup").select_option(pick("北合歡山"))
+    page.locator("#plTpl").select_option("北合歡山")
+    page.locator("#plDaysSel").select_option("3")
+    tabs = page.locator("#plDayTabs button[data-plday]")
+    expect(tabs).to_have_count(3)
+    expect(page.locator("#plDayTabs")).to_contain_text("自動切成 3 天")
+    tabs.nth(1).click()
+    expect(page.locator("#plDayTabs")).to_contain_text("第 2 天還沒安排")
+    page.locator("#plGroup").select_option(pick("合歡山東峰"))
+    tabs.nth(2).click()
+    page.locator("#plGroup").select_option(pick("石門山"))
+    expect(page.locator("#plStats")).to_contain_text("3 天")
+    table = page.locator("#plTable")
+    expect(table.locator("tr.dayrow")).to_have_count(3)
+    for peak in ("北合歡山", "合歡山東峰", "石門山"):
+        expect(table).to_contain_text(peak)
+    expect(page.locator("[data-plnight]:checked:disabled")).to_have_count(2)
+    # 回到第 1 天：設定還在；清空第 3 天後剩 2 天
+    tabs.nth(0).click()
+    expect(page.locator("#plTpl option:checked")).to_have_count(1)
+    expect(page.locator("#plVia")).to_contain_text("北合歡山")
+    tabs.nth(2).click()
+    page.locator("#plDayClear").click()
+    expect(page.locator("#plStats")).to_contain_text("2 天")
+    # GPX 每天一段
+    with page.expect_download() as dl:
+        page.locator("#plGpx").click()
+    gpx = Path(dl.value.path()).read_text(encoding="utf-8")
+    assert gpx.count("<trkseg>") == 2 and "合歡山東峰" in gpx
 
 
 def test_gpx_pick_route_from_list(mocked: Page):
