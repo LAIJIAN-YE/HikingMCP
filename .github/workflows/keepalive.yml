@@ -1,0 +1,25 @@
+# 讓 Render 免費方案不要休眠：每 10 分鐘呼叫一次健康檢查。
+# Render 免費服務閒置 15 分鐘就會休眠，下一位訪客要等約 25 秒冷啟動。
+# 注意：公開 repo 的 Actions 不計分鐘數；repo 60 天沒有任何提交時，GitHub 會自動停用排程，需要到 Actions 頁面重新啟用。
+# GitHub 的排程在尖峰時段可能延遲幾分鐘，偶爾還是可能休眠一次。
+
+name: keepalive
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: 呼叫健康檢查
+        run: curl -fsS --retry 3 --retry-delay 10 --max-time 90 -o /dev/null -w "%{http_code} %{time_total}s\n" https://hiking-web.onrender.com/healthz
