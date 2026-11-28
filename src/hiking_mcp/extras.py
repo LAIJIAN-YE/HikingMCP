@@ -356,6 +356,19 @@ def poi() -> dict:
         return {"source": "", "note": "", "trailheads": {}}
 
 
+def poi_summary() -> dict:
+    """給網頁一開始載入用：只有便利商店、公廁與美食家數（美食清單點開才另外抓，資料小很多）。"""
+    data = poi()
+    ths = {k: {"store": v.get("store"), "toilet": v.get("toilet"), "nf": len(v.get("food") or [])}
+           for k, v in data["trailheads"].items()}
+    return {**{k: data.get(k, "") for k in ("source", "note", "built_at")}, "trailheads": ths}
+
+
+def poi_food(key: str) -> list | None:
+    v = poi()["trailheads"].get(key)
+    return v.get("food") or [] if v else None
+
+
 def poi_for(lat: float, lon: float) -> dict | None:
     return poi()["trailheads"].get(f"{lat:.5f},{lon:.5f}")
 

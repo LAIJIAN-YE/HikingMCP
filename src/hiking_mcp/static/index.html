@@ -2407,17 +2407,24 @@
     const p = poiAt(lat, lon);
     const s = p?.store;
     let html = navLink(navUrl(lat, lon), s ? `${label}・${t("navVia", s.brand, s.name)}` : label);
-    if (p?.food?.length) {
-      html += `<button class="text-btn food" data-food="${esc(poiKey(lat, lon))}" data-title="${esc(title || "")}">${esc(t("foodBtn", p.food.length))}</button>`;
+    if (p?.nf) {
+      html += `<button class="text-btn food" data-food="${esc(poiKey(lat, lon))}" data-title="${esc(title || "")}">${esc(t("foodBtn", p.nf))}</button>`;
     }
     if (s) html += `<span class="storeline">${esc(t("lastStore", s.brand, s.name, s.dist_km, s.toilet))}</span>`;
     if (p?.toilet) html += navLink(`https://www.google.com/maps/dir/?api=1&destination=${coord(p.toilet.lat)},${coord(p.toilet.lon)}`, t("wcNear", p.toilet.dist_km));
     return html;
   }
   const gReview = (f) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${f.name} ${coord(f.lat)},${coord(f.lon)}`)}`;
-  function openFood(key, title) {
-    const p = POI?.trailheads?.[key];
-    if (!p) return;
+  // 美食清單點開才抓（一開始只載入家數，資料小很多）
+  const FOOD = new Map();
+  async function openFood(key, title) {
+    const base = POI?.trailheads?.[key];
+    if (!base) return;
+    if (!FOOD.has(key)) {
+      try { FOOD.set(key, (await getJSON(`/api/poi/food?k=${encodeURIComponent(key)}&v=${DATA_VER}`)).food || []); }
+      catch (e) { showToast(friendly(e)); return; }
+    }
+    const p = { ...base, food: FOOD.get(key) };
     const prev = $("#peakSheet").innerHTML;
     sheetBack = () => { if (foodMap) { try { foodMap.remove(); } catch {} foodMap = null; } openSheet(prev); };
     const [lat, lon] = key.split(",").map(Number);

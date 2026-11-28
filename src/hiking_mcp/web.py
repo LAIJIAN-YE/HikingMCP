@@ -425,7 +425,20 @@ async def api_mid(_: Request) -> Response:
 
 async def api_poi(_: Request) -> Response:
     """登山口周邊便利商店與下山順路美食（靜態資料）。"""
-    return _static_json("poi", extras.poi)
+    return _static_json("poi", extras.poi_summary)
+
+
+_POI_KEY = re.compile(r"^-?\d{1,3}\.\d{5},-?\d{1,3}\.\d{5}$")
+
+
+async def api_poi_food(request: Request) -> Response:
+    """一個登山口的下山美食清單（靜態資料；key 是「緯度,經度」各 5 位小數）。"""
+    key = request.query_params.get("k", "")
+    food = extras.poi_food(key) if _POI_KEY.fullmatch(key) else None
+    if food is None:
+        return JSONResponse({"error": "找不到這個登山口"}, status_code=404)
+    body = json.dumps({"food": food}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    return Response(body, media_type="application/json", headers={"Cache-Control": "public, max-age=86400"})
 
 
 async def _progress_payload(climbed: dict) -> dict:
@@ -669,6 +682,7 @@ _routes = [
     Route("/api/extras", api_extras),
     Route("/api/names", api_names),
     Route("/api/poi", api_poi),
+    Route("/api/poi/food", api_poi_food),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),
     Route("/api/mid", api_mid),

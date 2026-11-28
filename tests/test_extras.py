@@ -180,6 +180,14 @@ def test_poi_store_and_food(monkeypatch, tmp_path):
     with TestClient(web.app) as c:
         r = c.get("/api/poi")
         assert r.status_code == 200 and r.headers["cache-control"] == "public, max-age=86400"
+        # 一開始載入的只有家數，美食清單點開才抓：資料要小（原本整包約 3.6 MB）
+        assert len(r.content) < 800_000
+        th0 = r.json()["trailheads"][f"{th['lat']:.5f},{th['lon']:.5f}"]
+        assert "food" not in th0 and th0["nf"] == len(v["food"]) and th0["store"] == v["store"]
+        r = c.get("/api/poi/food", params={"k": f"{th['lat']:.5f},{th['lon']:.5f}"})
+        assert r.status_code == 200 and r.json()["food"] == v["food"]
+        for bad in ("", "abc", "../poi.json", "25.1,121.5", "25.00000,121.00000", "1" * 300):
+            assert c.get("/api/poi/food", params={"k": bad}).status_code == 404
         csp = c.get("/").headers["content-security-policy"]
     # 地圖只放行固定版本的 MapLibre 與 OpenFreeMap，其他外部腳本仍然禁止
     assert "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js" in csp
