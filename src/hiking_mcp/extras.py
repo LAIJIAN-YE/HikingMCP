@@ -31,6 +31,15 @@ def _load(name: str) -> dict:
     return json.loads(files("hiking_mcp").joinpath("data", name).read_text(encoding="utf-8"))
 
 
+def _dupes(kind: str) -> dict[str, str]:
+    """跟小百岳、中級山重複的步道（scripts/build_trail_dupes.py 產生）：{步道 id: 「小百岳 X」或「中級山 X」}。"""
+    try:
+        d = _load("trail_dupes.json").get(kind, {})
+    except FileNotFoundError:
+        return {}
+    return {str(k): v[:40] for k, v in d.items() if isinstance(v, str) and v.startswith(("小百岳 ", "中級山 "))}
+
+
 def _forest_route_for(peak: str, near: dict | None) -> dict | None:
     """小百岳若有同名的林業署步道（例如加里山 → 加里山登山步道）且有軌跡，轉成一條小百岳路線。"""
     for t in forest_trails()["trails"]:
@@ -152,6 +161,9 @@ def forest_trails() -> dict:
             srcs["estimate"] = t["est_ascent_m"]
         t["ascent_sources"] = srcs
         t["ascent_range_m"] = [min(srcs.values()), max(srcs.values())] if srcs else None
+    dup = _dupes("forest")
+    for t in data["trails"]:
+        t["dup_of"] = dup.get(str(t["id"]), "")   # 網頁「步道」清單不列，改到小百岳／中級山看
     data["levels"] = TRAIL_LEVELS
     data["tracks_source"] = official_meta.get("source", "")
     data["effort_scale"] = scale()
@@ -356,6 +368,7 @@ def osm_trails() -> dict:
     except FileNotFoundError:
         return {"source": "", "note": "", "trails": []}
     known = _county_points()
+    dup = _dupes("osm")
     # 林業署同名步道的軌跡已併到林業署那邊；檔名或數值不合格的項目一律略過（防建置資料被汙染）
     data["trails"] = [t for t in data["trails"] if not t.get("forest_id") and _ok_track(t) and t["name"] not in GENERIC_NAMES]
     for t in data["trails"]:
@@ -374,6 +387,7 @@ def osm_trails() -> dict:
         t["tracks"] = [route]
         t["track"] = route
         t["osm_url"] = f"https://www.openstreetmap.org/{t['osm']}"
+        t["dup_of"] = dup.get(str(t["id"]), "")
     return data
 
 

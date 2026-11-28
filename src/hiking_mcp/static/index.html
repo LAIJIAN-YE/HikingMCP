@@ -1079,6 +1079,7 @@
     midPermit: "多數中級山不需入山申請，但位於國家公園、自然保護區或山地管制區的路線仍要申請；出發前請在「臺灣登山申請一站式服務網」確認。",
     inAppDl: (copied) => `LINE、Facebook、Instagram 內建的瀏覽器不能下載檔案。請點右上角「⋯」選「在瀏覽器中開啟」再下載${copied ? "（下載連結已複製）" : ""}。`,
     midNote: "中級山：OpenStreetMap 上有名稱與標高、海拔 1,000～2,999 公尺的山頭（不含小百岳、百岳）。路線、上升與時間由開放資料自動估算，僅供規劃參考。資料來源：© OpenStreetMap contributors（ODbL）、內政部 20 公尺 DEM。",
+    dupNote: "登小百岳、中級山的步道不重複列在這裡，請到「小百岳」「中級山」看。",
     osmNote: "步道來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）具名的步道、古道與登山路線，同名相連路段自動合併；長度、上升為估算，登山口取兩端中海拔較低的一端。部分步道可能已封閉或改道，出發前請查當地公告。",
     estShort: "估", oneWayUpDown: (u, d) => `去程：上升 ${u} 公尺、下降 ${d} 公尺；來回總上升＝總下降`, ascentCompare: "上升比對", src_official: "官方軌跡", src_osm: "OSM", src_estimate: "海拔估計",
     osmGpx: "GPX（OpenStreetMap 同名步道）", ascentFromOsm: "這條沒有林業署官方軌跡，GPX 與上升取自 OpenStreetMap 上同名、位置相近的步道，可能和官方路線不完全相同",
@@ -1127,6 +1128,7 @@
     midPermit: "Most mid-elevation peaks need no permit, but routes inside national parks, nature reserves or mountain-restricted areas still do. Check the Taiwan mountain permit portal before you go.",
     inAppDl: (copied) => `The built-in browser in LINE, Facebook and Instagram can't download files. Tap “⋯” at the top right, choose “Open in browser”, then download${copied ? " (download link copied)" : ""}.`,
     midNote: "Mid-elevation peaks: named summits on OpenStreetMap at 1,000–2,999 m with a recorded height (Small 100 and Top 100 excluded). Routes, climb and times are estimated automatically from open data, for planning only. Sources: © OpenStreetMap contributors (ODbL), MOI 20 m DEM.",
+    dupNote: "Trails that lead to a Small 100 or mid-elevation summit are listed under “Small 100” and “Mid-elevation” instead.",
     osmNote: "Trails come from named paths, historic trails and hiking routes on OpenStreetMap (© OpenStreetMap contributors, ODbL); connected segments with the same name are merged automatically. Length and climb are estimates, and the trailhead is the lower end. Some trails may be closed or rerouted; check local notices before you go.",
     estShort: "est.", oneWayUpDown: (u, d) => `Way in: ${u} m up, ${d} m down; round trip climb = descent`, ascentCompare: "Climb by source", src_official: "Official track", src_osm: "OSM", src_estimate: "Elevation estimate",
     osmGpx: "GPX (same-named OpenStreetMap trail)", ascentFromOsm: "No official track for this trail; the GPX and climb come from a same-named trail nearby on OpenStreetMap and may differ from the official route",
@@ -1893,13 +1895,14 @@
         && (!c || tw(p.county) === c) && (!trState.band || p.band === trState.band) && (!trState.routed || p.track)
         && (trState.level >= 6 || (p.track && p.track.effort_level != null && p.track.effort_level <= trState.level)));
     }
-    const osm = (d.osm_trails || []).filter((x) => (!q || matchQ(q, tw(x.name), x.name)) && (!c || tw(x.county) === c)
+    // 跟小百岳、中級山重複的步道不列（到那兩個分類看）
+    const osm = (d.osm_trails || []).filter((x) => !x.dup_of && (!q || matchQ(q, tw(x.name), x.name)) && (!c || tw(x.county) === c)
         && (trState.level >= 6 || (x.track.effort_level != null && x.track.effort_level <= trState.level)));
     if (trState.kind === "hot") {
       return (d.hot_springs || []).filter((x) => x.kind === "wild" && (!q || matchQ(q, tw(x.name), x.name, x.name_en)) && (!c || tw(x.county) === c)
         && (trState.level >= 6 || (x.track && x.track.effort_level <= trState.level)));
     }
-    return d.trails.filter((x) => (!q || matchQ(q, tw(x.name + x.system + x.sub_system), x.name)) && (!c || tw(x.location).includes(c))
+    return d.trails.filter((x) => !x.dup_of && (!q || matchQ(q, tw(x.name + x.system + x.sub_system), x.name)) && (!c || tw(x.location).includes(c))
       && (trState.level >= 6 || (x.effort_level != null && x.effort_level <= trState.level))).concat(osm);
   }
 
@@ -1930,7 +1933,7 @@
     const list = $("#trList");
     if (!list) return;
     const d = trState.data;
-    $("#trNote").textContent = trState.kind === "forest" ? `${t("forestNote")} ${t("osmNote")}`
+    $("#trNote").textContent = trState.kind === "forest" ? `${t("dupNote")} ${t("forestNote")} ${t("osmNote")}`
       : t({ small: "smallNote", hot: "hotNote", mid: "midNote" }[trState.kind]);
     if (trState.kind === "mid" && d && !d.error && !trState.mid) { list.innerHTML = `<p class="empty">${esc(t("trLoading"))}</p>`; $("#trSummary").textContent = ""; fillTrailFilters(); return; }
     if (trState.kind === "mid" && trState.mid?.error) { list.innerHTML = `<p class="empty">${esc(t("trFail", trState.mid.error))}</p>`; return; }
@@ -1940,7 +1943,7 @@
     const items = trItems();
     $("#trSummary").textContent = trState.kind === "small" ? t("trCountSmall", items.length)
       : trState.kind === "hot" ? t("trCountHot", items.length)
-      : trState.kind === "mid" ? t("trCountMid", trState.mid.peaks.length, items.length) : t("trCountForest", d.trails.length + (d.osm_trails || []).length, items.length);
+      : trState.kind === "mid" ? t("trCountMid", trState.mid.peaks.length, items.length) : t("trCountForest", d.trails.concat(d.osm_trails || []).filter((x) => !x.dup_of).length, items.length);
     if (!items.length) { list.innerHTML = `<p class="empty">${esc(t("trEmpty"))}</p>`; return; }
     const desktop = device() === "desktop";
     list.innerHTML = trState.kind === "small" ? (desktop ? smallTable(items) : smallRows(items))

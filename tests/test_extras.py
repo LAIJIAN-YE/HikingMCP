@@ -447,3 +447,20 @@ def test_mid_peaks(monkeypatch, tmp_path):
         f = routed[0]["track"]["file"]
         assert c.get(f"/tracks/{f}").status_code == 200
         assert c.get("/tracks/mid-..%2F1.gpx").status_code == 404
+
+
+def test_trail_dupes_hidden_from_trails_list():
+    """跟小百岳、中級山重複的步道標 dup_of（網頁「步道」清單不列），MCP 查詢仍找得到。"""
+    forest = extras.forest_trails()["trails"]
+    osm = extras.osm_trails()["trails"]
+    by_name = {t["name"]: t for t in forest}
+    assert by_name["加里山登山步道"]["dup_of"] == "小百岳 加里山"
+    assert by_name["北插天山登山步道"]["dup_of"] == "中級山 北插天山"
+    # 古道、國家步道只是經過山頂，不算重複
+    assert not by_name["鳶嘴稍來小雪山國家步道"]["dup_of"]
+    assert not by_name["南澳古道"]["dup_of"]
+    nf = sum(1 for t in forest if t["dup_of"])
+    no = sum(1 for t in osm if t["dup_of"])
+    assert 15 <= nf <= 40 and 150 <= no <= 300
+    assert all(t["dup_of"].startswith(("小百岳 ", "中級山 ")) for t in forest + osm if t["dup_of"])
+    assert any(t["name"] == "加里山登山步道" for t in extras.search_trails("加里山"))

@@ -840,7 +840,7 @@ def test_trails_tab_merges_forest_and_osm(mocked: Page):
     expect(page.locator("#trList thead th", has_text="下切／爬升")).to_have_count(1)
     forest = page.locator("#trList tbody button[data-trail]").count()
     osm = page.locator("#trList tbody button[data-osm]").count()
-    assert forest >= 75 and osm >= 500
+    assert forest >= 70 and osm >= 500
     # 林業署排前面
     expect(page.locator("#trList tbody tr").first.locator("button[data-trail]")).to_have_count(1)
     assert page.locator("#trList tbody a[download]").count() >= 575
@@ -851,6 +851,11 @@ def test_trails_tab_merges_forest_and_osm(mocked: Page):
     expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/ot-\d+\.gpx$"))
     expect(sheet.get_by_role("link", name=re.compile("YouTube"))).to_be_visible()
     page.keyboard.press("Escape")
+    # 跟小百岳、中級山重複的步道不列
+    page.locator("#trSearch").fill("加里山")
+    expect(page.locator("#trList")).not_to_contain_text("加里山登山步道")
+    page.locator("#trSearch").fill("")
+    expect(page.locator("#trNote")).to_contain_text("不重複列在這裡")
     # 縣市篩選同時作用在兩種步道
     page.locator("#trCounty").select_option("南投縣")
     expect(page.locator("#trSummary")).to_contain_text("列出")
