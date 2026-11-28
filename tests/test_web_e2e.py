@@ -1064,3 +1064,29 @@ def test_mid_peaks_tab(mocked: Page):
     expect(sheet.locator(".routecards li").first).to_be_visible()
     expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/mid-\d+(-\d)?\.gpx$"))
     expect(sheet).to_contain_text("入山申請")
+
+
+@pytest.mark.parametrize("ua,kind", [
+    ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari Line/14.0.0", "line"),
+    ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 [FBAN/FBIOS;FBAV/450.0]", "fb"),
+])
+def test_gpx_download_in_app_browser(browser, server_url, api_calls, ua, kind):
+    """LINE／FB 內建瀏覽器擋下載：LINE 改用 openExternalBrowser=1 開外部瀏覽器，FB 顯示說明。"""
+    ctx = browser.new_context(user_agent=ua)
+    page = ctx.new_page()
+    try:
+        install_mocks(page, api_calls)
+        page.goto(server_url)
+        page.get_by_role("tab", name="郊山步道").click()
+        page.locator("#trKindSeg button[data-kind=mid]").click()
+        expect(page.locator("#trSummary")).to_contain_text("中級山", timeout=15_000)
+        page.locator("#trList button[data-mid]").first.click()
+        link = page.locator("#peakSheet").get_by_role("link", name="GPX").first
+        if kind == "line":
+            with page.expect_request(re.compile(r"/tracks/mid-\d+(-\d)?\.gpx\?openExternalBrowser=1$")):
+                link.click()
+        else:
+            link.click()
+            expect(page.locator("#toast")).to_contain_text("在瀏覽器中開啟")
+    finally:
+        ctx.close()

@@ -1064,6 +1064,7 @@
     midNoRouteLong: "OpenStreetMap 上沒有從車道連到山頂的路（可能路跡不明、需要探勘，或只是還沒人標記）。請參考最新的登山記錄與正式地圖。",
     midTrackNote: "路線由 OpenStreetMap 路網自動算出「可開車抵達的道路 → 山頂」的最短步行路徑（單程，最多 2 條），不一定是最常走的一條；海拔用內政部 20 公尺 DEM。中級山常有路跡不明、倒木、溪溝與迷途風險，請具備讀圖與定位能力，並搭配正式地圖與最新記錄。© OpenStreetMap contributors（ODbL）。",
     midPermit: "多數中級山不需入山申請，但位於國家公園、自然保護區或山地管制區的路線仍要申請；出發前請在「臺灣登山申請一站式服務網」確認。",
+    inAppDl: (copied) => `LINE、Facebook、Instagram 內建的瀏覽器不能下載檔案。請點右上角「⋯」選「在瀏覽器中開啟」再下載${copied ? "（下載連結已複製）" : ""}。`,
     midNote: "中級山：OpenStreetMap 上有名稱與標高、海拔 1,000～2,999 公尺的山頭（不含小百岳、百岳）。路線、上升與時間由開放資料自動估算，僅供規劃參考。資料來源：© OpenStreetMap contributors（ODbL）、內政部 20 公尺 DEM。",
     trOsm: "更多步道", trCountOsm: (a, n) => `OpenStreetMap 步道 ${a} 條，列出 ${n} 條`,
     osmNote: "步道來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）具名的步道、古道與登山路線，同名相連路段自動合併；長度、上升為估算，登山口取兩端中海拔較低的一端。部分步道可能已封閉或改道，出發前請查當地公告。",
@@ -1112,6 +1113,7 @@
     midNoRouteLong: "OpenStreetMap has no path linking a road to this summit (the trail may be faint, need route-finding, or just isn't mapped yet). Check recent trip reports and proper maps.",
     midTrackNote: "Routes are computed from the OpenStreetMap path network as the shortest walk from a drivable road to the summit (one way, up to 2). It may not be the usual route. Elevation uses the MOI 20 m DEM. Mid-elevation trails are often faint, with fallen trees, gullies and a real risk of getting lost: bring map-reading and navigation skills, proper maps and recent reports. © OpenStreetMap contributors (ODbL).",
     midPermit: "Most mid-elevation peaks need no permit, but routes inside national parks, nature reserves or mountain-restricted areas still do. Check the Taiwan mountain permit portal before you go.",
+    inAppDl: (copied) => `The built-in browser in LINE, Facebook and Instagram can't download files. Tap “⋯” at the top right, choose “Open in browser”, then download${copied ? " (download link copied)" : ""}.`,
     midNote: "Mid-elevation peaks: named summits on OpenStreetMap at 1,000–2,999 m with a recorded height (Small 100 and Top 100 excluded). Routes, climb and times are estimated automatically from open data, for planning only. Sources: © OpenStreetMap contributors (ODbL), MOI 20 m DEM.",
     trOsm: "More trails", trCountOsm: (a, n) => `${a} OpenStreetMap trails, showing ${n}`,
     osmNote: "Trails come from named paths, historic trails and hiking routes on OpenStreetMap (© OpenStreetMap contributors, ODbL); connected segments with the same name are merged automatically. Length and climb are estimates, and the trailhead is the lower end. Some trails may be closed or rerouted; check local notices before you go.",
@@ -2691,6 +2693,7 @@
   function planGpx() {
     const rows = plan.result;
     if (!rows) return;
+    if (IN_APP) { showToast(t("inAppDl", false)); return; }
     const x = (v) => String(v).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, "").replace(/[<>&"']/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;", "'": "&apos;" }[c]));
     const name = `${nm(plNode(plan.start).name)} → ${plan.via.map((id) => nm(plNode(id).name)).join(" → ")}${plan.via.length ? " → " : ""}${nm(plNode(plan.end).name)}`;
     const wpts = [...new Set(rows.flatMap((r) => [r.from, r.to]))].map((id) => plNode(id)).filter((n) => n.kind !== "junction")
@@ -2969,6 +2972,19 @@
   try { JSON.parse(localStorage.getItem("hike-seen-events") || "[]").forEach((id) => watch.seen.add(id)); } catch {}
 
   function setWatchStatus(...m) { watch.statusMsg = m; $("#watchStatus").textContent = m.length ? t(...m) : ""; }
+
+  // LINE／FB／IG 內建瀏覽器擋下載：LINE 支援 openExternalBrowser=1 改用手機預設瀏覽器開；FB／IG 只能請使用者自己切換
+  const IN_APP = /\bLine\//i.test(navigator.userAgent) ? "line" : /FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent) ? "fb" : "";
+  document.addEventListener("click", async (e) => {
+    const a = IN_APP && e.target.closest?.('a[href^="/tracks/"]');
+    if (!a) return;
+    e.preventDefault();
+    const url = new URL(a.getAttribute("href"), location.origin);
+    if (IN_APP === "line") { url.searchParams.set("openExternalBrowser", "1"); location.href = url.href; return; }
+    let copied = false;
+    try { await navigator.clipboard.writeText(url.href); copied = true; } catch { /* 不支援剪貼簿就只顯示說明 */ }
+    showToast(t("inAppDl", copied));
+  }, true);
 
   function showToast(text) {
     const el = $("#toast");
