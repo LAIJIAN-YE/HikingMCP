@@ -83,6 +83,9 @@
   main { max-width: 1400px; margin: 0 auto; padding: 16px 24px 120px; }
 
   .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 14px; }
+  /* 清單的篩選列：往下捲時固定在畫面頂端 */
+  .toolbar.stick { position: sticky; top: 0; z-index: 6; background: var(--paper); padding: 10px 0; margin-top: -10px; border-bottom: 1px solid transparent; }
+  .toolbar.stick.stuck { border-bottom-color: var(--line); box-shadow: 0 6px 12px -10px rgba(0,0,0,.35); }
   .month { display: flex; align-items: center; gap: 4px; }
   .month output { min-width: 7.5em; text-align: center; font-weight: 700; font-size: 18px; }
   .icon-btn { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); cursor: pointer; }
@@ -445,6 +448,13 @@
     label.check input { width: 20px; height: 20px; }
     .status { margin-left: 0; width: 100%; }
     .rulebar { font-size: 13px; }
+    /* 固定在頂端的篩選列要矮：搜尋與下拉兩個一列、間距縮小、摘要字小一點 */
+    .toolbar.stick { gap: 6px 8px; padding: 8px 0; }
+    .toolbar.stick .seg { max-width: 100%; overflow-x: auto; }
+    .toolbar.stick .seg button { padding: 6px 12px; white-space: nowrap; }
+    .toolbar.stick > .search, .toolbar.stick > select.area { flex: 1 1 calc(50% - 4px); min-width: 0; padding: 5px 12px; }
+    .toolbar.stick label.check { min-height: 28px; }
+    .toolbar.stick .status { font-size: 12px; width: auto; flex: 1 1 auto; }
     /* 月曆表格（整月模式）：山屋欄變窄 */
     th.cabin { min-width: 6.5em; padding: 6px 8px; }
     tbody th.cabin { font-size: 13px; white-space: normal; }
@@ -572,7 +582,7 @@
 
   <!-- 百岳 -->
   <section id="viewBaiyue" role="tabpanel" aria-labelledby="tabBaiyue" hidden>
-    <div class="toolbar">
+    <div class="toolbar stick">
       <input type="search" class="search" id="bySearch" data-i18n-ph="bySearch" data-i18n-aria="bySearch">
       <select class="area" id="byArea" data-i18n-aria="byArea"></select>
       <select class="area" id="byAbc" data-i18n-aria="byAbc">
@@ -589,7 +599,7 @@
 
   <!-- 郊山步道：小百岳＋林業署步道 -->
   <section id="viewTrails" role="tabpanel" aria-labelledby="tabTrails" hidden>
-    <div class="toolbar">
+    <div class="toolbar stick">
       <div class="seg" role="group" id="trKindSeg" data-i18n-aria="trKind">
         <button data-kind="small" aria-pressed="true" data-i18n="trSmall">小百岳</button>
         <button data-kind="forest" aria-pressed="false" data-i18n="trForest">步道</button>
@@ -665,7 +675,7 @@
 
   <!-- 冰品豆花 -->
   <section id="viewSweets" role="tabpanel" aria-labelledby="tabSweets" hidden>
-    <div class="toolbar">
+    <div class="toolbar stick">
       <div class="seg" role="group" id="swKind" data-i18n-aria="swKind">
         <button data-swkind="" aria-pressed="true" data-i18n="swAll">全部</button>
         <button data-swkind="douhua" aria-pressed="false" data-i18n="sw_douhua">豆花</button>
@@ -2977,6 +2987,10 @@
     try { await navigator.clipboard.writeText(url.href); copied = true; } catch { /* 不支援剪貼簿就只顯示說明 */ }
     showToast(t("inAppDl", copied));
   }, true);
+
+  // 篩選列固定在頂端時加陰影，看得出底下的清單在捲動
+  const markStuck = () => document.querySelectorAll(".toolbar.stick").forEach((el) => el.classList.toggle("stuck", el.offsetParent !== null && el.getBoundingClientRect().top <= 0.5 && window.scrollY > 0));
+  window.addEventListener("scroll", markStuck, { passive: true });
 
   function showToast(text) {
     const el = $("#toast");
