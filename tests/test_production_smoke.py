@@ -97,7 +97,7 @@ def test_baiyue_sheet(page: Page, errors):
 
 def test_trails_tabs(page: Page, errors):
     _open(page, "郊山步道")
-    for kind, shot in (("small", "04_小百岳"), ("forest", "05_林業署步道"), ("osm", "06_更多步道"), ("hot", "07_野溪溫泉")):
+    for kind, shot in (("small", "04_小百岳"), ("forest", "05_步道"), ("hot", "07_野溪溫泉")):
         page.locator(f"#trKindSeg button[data-kind={kind}]").click()
         expect(page.locator("#trList tbody tr, #trList button.peak").first).to_be_visible(timeout=60_000)
         _shot(page, shot)

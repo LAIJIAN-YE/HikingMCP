@@ -830,23 +830,31 @@ def test_my_small100_tab(mocked: Page, api_calls: list):
     expect(page.locator("#mineTabs button[data-mtab=baiyue]")).to_have_attribute("aria-selected", "true")
 
 
-def test_more_trails_tab(mocked: Page):
+def test_trails_tab_merges_forest_and_osm(mocked: Page):
+    """「步道」一個分頁：林業署步道在前、OpenStreetMap 步道接在後面，共用篩選。"""
     page = mocked
     page.get_by_role("tab", name="郊山步道").click()
-    page.locator("#trKindSeg button[data-kind=osm]").click()
-    expect(page.locator("#trSummary")).to_contain_text("OpenStreetMap 步道")
-    expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "海拔", "下切／爬升", "體力", "所需時間", "GPX"])
-    assert page.locator("#trList tbody tr").count() >= 500
-    page.locator("#trList button.nm").first.click()
+    expect(page.locator("#trKindSeg button[data-kind=osm]")).to_have_count(0)
+    page.locator("#trKindSeg button[data-kind=forest]").click()
+    expect(page.locator("#trSummary")).to_contain_text("林業署＋OpenStreetMap")
+    expect(page.locator("#trList thead th", has_text="下切／爬升")).to_have_count(1)
+    forest = page.locator("#trList tbody button[data-trail]").count()
+    osm = page.locator("#trList tbody button[data-osm]").count()
+    assert forest >= 75 and osm >= 500
+    # 林業署排前面
+    expect(page.locator("#trList tbody tr").first.locator("button[data-trail]")).to_have_count(1)
+    assert page.locator("#trList tbody a[download]").count() >= 575
+    # 點 OSM 步道開面板
+    page.locator("#trList tbody button[data-osm]").first.click()
     sheet = page.locator("#peakSheet")
     expect(sheet.get_by_role("link", name="在 OpenStreetMap 查看")).to_have_attribute("href", re.compile(r"^https://www\.openstreetmap\.org/(way|relation)/\d+$"))
     expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/ot-\d+\.gpx$"))
     expect(sheet.get_by_role("link", name=re.compile("YouTube"))).to_be_visible()
     page.keyboard.press("Escape")
-    # 林業署表格也有 GPX 與下切／爬升
-    page.locator("#trKindSeg button[data-kind=forest]").click()
-    expect(page.locator("#trList thead th", has_text="下切／爬升")).to_have_count(1)
-    assert page.locator("#trList tbody a[download]").count() >= 75
+    # 縣市篩選同時作用在兩種步道
+    page.locator("#trCounty").select_option("南投縣")
+    expect(page.locator("#trSummary")).to_contain_text("列出")
+    assert 0 < page.locator("#trList tbody tr").count() < forest + osm
 
 
 def _trk(name, km, file):
