@@ -82,6 +82,10 @@
 
   main { max-width: 1400px; margin: 0 auto; padding: 16px 24px 120px; }
 
+  .gpick { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; }
+  .gpick b { flex: 1 0 100%; }
+  .gpick select { max-width: 100%; flex: 1 1 18em; }
+  .gpor { margin: 4px 0 8px; color: var(--muted); font-size: 14px; }
   .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-bottom: 14px; }
   /* 清單的篩選列：往下捲時固定在畫面頂端 */
   .toolbar.stick { position: sticky; top: 0; z-index: 6; background: var(--paper); padding: 10px 0; margin-top: -10px; border-bottom: 1px solid transparent; }
@@ -619,6 +623,18 @@
 
   <!-- GPX 估時 -->
   <section id="viewGpx" role="tabpanel" aria-labelledby="tabGpx" hidden>
+    <div class="gpick" id="gpxPick">
+      <b data-i18n="gpPick">從清單選山或路線</b>
+      <div class="seg" role="group" id="gpKind" data-i18n-aria="gpPick">
+        <button data-gpkind="baiyue" aria-pressed="false" data-i18n="gpBaiyue">百岳</button>
+        <button data-gpkind="small" aria-pressed="true" data-i18n="trSmall">小百岳</button>
+        <button data-gpkind="mid" aria-pressed="false" data-i18n="trMid">中級山</button>
+        <button data-gpkind="trail" aria-pressed="false" data-i18n="trForest">步道</button>
+      </div>
+      <input type="search" class="search" id="gpSearch" data-i18n-ph="gpSearch" data-i18n-aria="gpSearch">
+      <select class="area" id="gpRoute" data-i18n-aria="gpRouteLabel"></select>
+    </div>
+    <p class="gpor" data-i18n="gpOr">或上傳自己的 GPX：</p>
     <div class="drop" id="gpxDrop">
       <b data-i18n="gpxDrop">把 GPX 檔拖到這裡，或選擇檔案</b>
       <div><input type="file" id="gpxFile" accept=".gpx,application/gpx+xml,application/xml,text/xml" data-i18n-aria="gpxPick"></div>
@@ -655,6 +671,7 @@
         <label><span data-i18n="plEnd">終點</span><select id="plEnd" class="area"></select></label>
         <div><span data-i18n="plVia">途經（依序）</span><ol id="plVia" class="plvia"></ol>
           <label class="pladd"><select id="plAdd" class="area"></select><button type="button" class="text-btn" id="plAddBtn" data-i18n="plAddBtn">加入</button></label></div>
+        <label><span data-i18n="plDaysSel">天數</span><select id="plDaysSel" class="area"></select></label>
         <label><span data-i18n="plDep">第 1 天出發</span><input type="time" id="plDep" value="06:00"></label>
         <label><span data-i18n="paceLabel">我的速度係數</span><input type="number" id="plPace" min="0.4" max="2.5" step="0.05" value="1"></label>
         <button class="text-btn primary" id="plGo" data-i18n="plGo">計算行程</button>
@@ -1018,6 +1035,7 @@
   Object.assign(STR.zh, {
     viewPlan: "行程規劃", planTitle: "百岳行程規劃", planSub: "排山頭、選過夜點、切天數，算出每天要走多久",
     plGroup: "主路線", plTpl: "行程模板", plTplNone: "自訂（不套用模板）", plTplSingle: (p) => `${p} 單攻來回`,
+    plDaysSel: "天數", plDaysCustom: "自訂（自己勾過夜）",
     plStart: "起點", plEnd: "終點", plVia: "途經（依序）", plAdd: "選一個山頭或山屋", plAddBtn: "加入", plDep: "第 1 天出發",
     plGo: "計算行程", plGpx: "下載 GPX", plTxt: "產生 TXT", plUp: "上移", plDown: "下移", plDel: "移除",
     plNote: "選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。",
@@ -1030,13 +1048,14 @@
   Object.assign(STR.en, {
     viewPlan: "Trip planner", planTitle: "Top 100 trip planner", planSub: "Order peaks, pick overnight stops, split days and see how long each day takes",
     plGroup: "Route area", plTpl: "Template", plTplNone: "Custom (no template)", plTplSingle: (p) => `${p} out and back`,
+    plDaysSel: "Days", plDaysCustom: "Custom (tick overnight stops)",
     plStart: "Start", plEnd: "End", plVia: "Via (in order)", plAdd: "Pick a peak or hut", plAddBtn: "Add", plDep: "Day 1 start",
     plGo: "Plan trip", plGpx: "Download GPX", plTxt: "Make TXT", plUp: "Move up", plDown: "Move down", plDel: "Remove",
     plNote: "Choose an area, a start and an end (the same point means out and back), add the peaks or huts to pass, then press Plan trip. Tick Overnight in the table to start a new day; add rest time per segment. Times use DIN 33466 from distance and climb, multiplied by your pace factor (calibrate it on the GPX timing page). No publisher's walking times are used. The network only includes Top 100 routes that exist on OpenStreetMap.",
     plLoading: "Loading the route network…", plEmptyHint: "Start and end are the same and there are no via points yet. Add a peak or hut with Add, or pick a template, then press Plan trip.", plNoPath: "These points aren't connected on the network. Change the start, end or via points.", plPick: "Choose a start and an end first.",
     plDays: "Days", plWalk: "Walking", plRest: "Rest", plDist: "Distance", plUpDown: "Total climb / descent",
     plColSeg: "Segment", plColWalk: "Walk (min)", plColArr: "Arrive", plColRest: "Rest (min)", plColNight: "Overnight",
-    plDay: (n) => `Day ${n}`, plDayDep: "Start", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => `${n} days`,
+    plDay: (n) => `Day ${n}`, plDayDep: "Start", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => (n === 1 ? "1 day" : `${n} days`),
     kind_peak: "Peak", kind_hut: "Hut", kind_camp: "Camp", kind_trailhead: "Trailhead", kind_junction: "Junction",
   });
   Object.assign(STR.zh, {
@@ -1059,6 +1078,9 @@
   });
   Object.assign(STR.zh, {
     viewGpx: "GPX 估時", gpxTitle: "要爬多久？", gpxSub: "上傳 GPX（自己或別人的紀錄都可以），用公開公式估算行程時間，並算出你的速度",
+    gpPick: "從清單選山或路線", gpBaiyue: "百岳", gpApproach: "登山口 → 山頂（單攻）", gpSearch: "搜尋山名或路線", gpRouteLabel: "路線", gpOr: "或上傳自己的 GPX：",
+    gpChoose: (n) => `選擇路線（${num(n)} 條）`, gpMore: (n) => `只列前 ${n} 條，請用搜尋縮小範圍`, gpFail: "路線資料讀取失敗，請稍後再試",
+    gpRound: "來回預估", gpOneWay: "網站的路線是單程（登山口 → 山頂），上面的數字是上山方向；「來回預估」是原路走回登山口的時間，已乘上你的速度係數，不含休息。",
     gpxDrop: "把 GPX 檔拖到這裡，或選擇檔案", gpxPick: "選擇 GPX 檔", gpxPrivacy: "檔案只在你的瀏覽器裡分析，不會上傳到伺服器。",
     paceLabel: "我的速度係數", paceReset: "恢復標準",
     paceText: (f) => f === 1 ? "標準速度" : f < 1 ? `比標準快 ${Math.round((1 - f) * 100)}%` : `比標準慢 ${Math.round((f - 1) * 100)}%`,
@@ -1108,6 +1130,9 @@
   });
   Object.assign(STR.en, {
     viewGpx: "GPX timing", gpxTitle: "How long will it take?", gpxSub: "Upload a GPX (your own or someone else's) to estimate hiking time with public formulas and work out your pace",
+    gpPick: "Pick a peak or route", gpBaiyue: "Top 100", gpApproach: "trailhead → summit", gpSearch: "Search a peak or route", gpRouteLabel: "Route", gpOr: "Or upload your own GPX:",
+    gpChoose: (n) => `Choose a route (${num(n)})`, gpMore: (n) => `Showing the first ${n}; search to narrow down`, gpFail: "Couldn't load the routes. Try again later.",
+    gpRound: "Round trip", gpOneWay: "Routes here are one way (trailhead → summit); the figures above are for the way up. “Round trip” adds the walk back the same way, includes your pace factor and excludes breaks.",
     gpxDrop: "Drop a GPX file here, or choose one", gpxPick: "Choose a GPX file", gpxPrivacy: "The file is analysed in your browser and never uploaded.",
     paceLabel: "My pace factor", paceReset: "Reset",
     paceText: (f) => f === 1 ? "Standard pace" : f < 1 ? `${Math.round((1 - f) * 100)}% faster than standard` : `${Math.round((f - 1) * 100)}% slower than standard`,
@@ -2136,7 +2161,7 @@
     const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
     return 2 * R * Math.asin(Math.sqrt(h));
   }
-  function analyzeGpx(text) {
+  function analyzeGpx(text, uphill = false) {
     const doc = new DOMParser().parseFromString(text, "application/xml");
     let nodes = [...doc.getElementsByTagName("trkpt")];
     if (!nodes.length) nodes = [...doc.getElementsByTagName("rtept")];
@@ -2146,6 +2171,8 @@
       return [Number(n.getAttribute("lat")), Number(n.getAttribute("lon")), e ? Number(e.textContent) : null, Number.isFinite(ts) ? ts : null];
     }).filter((p) => Number.isFinite(p[0]) && Number.isFinite(p[1]));
     if (pts.length < 2) throw new Error(t("gpxBad"));
+    // 網站的路線：有的軌跡是從山頂往下畫的，一律轉成上山方向（登山口 → 山頂）
+    if (uphill && pts[0][2] != null && pts[pts.length - 1][2] != null && pts[pts.length - 1][2] < pts[0][2]) pts.reverse();
     let dist = 0, tobler = 0, moving = 0;
     const prof = [[0, pts[0][2]]];
     for (let i = 1; i < pts.length; i++) {
@@ -2192,6 +2219,57 @@
       `<text x="2" y="14">${Math.round(hi)} m</text><text x="2" y="${H - pad}">${Math.round(lo)} m</text>` +
       `<text x="${W - 6}" y="${H - 6}" text-anchor="end">${(maxD / 1000).toFixed(1)} km</text></svg>`;
   }
+  // 從網站的路線挑一條來估時（GPX 就是 /tracks/ 底下那份）
+  const gp = { kind: "small", q: "" };
+  async function gpOptions() {
+    if (gp.kind === "baiyue") {
+      if (!state.baiyue || state.baiyue.error) { try { state.baiyue = await getJSON("/api/baiyue"); } catch (e) { state.baiyue = { error: e.message }; return null; } }
+      return (state.baiyue.peaks || []).flatMap((p) => [
+        ...(p.approach ? [{ name: p.name, label: `${nm(p.name)}：${t("gpApproach")}`, file: p.approach.file }] : []),
+        ...(p.tracks || []).map((x) => ({ name: p.name, label: `${nm(p.name)}：${x.name}`, file: x.file }))]);
+    }
+    if (gp.kind === "mid") {
+      if (!trState.mid || trState.mid.error) { try { trState.mid = await getJSON(`/api/mid?v=${DATA_VER}`); } catch (e) { trState.mid = { error: friendly(e), peaks: [] }; return null; } }
+      return trState.mid.peaks.flatMap((p) => p.tracks.map((x) => ({ name: p.name, label: `${nm(p.name)}：${x.label}`, file: x.file })));
+    }
+    if (!trState.data || trState.data.error) { try { trState.data = await getJSON(`/api/extras?v=${DATA_VER}`); } catch (e) { trState.data = { error: friendly(e) }; return null; } }
+    const d = trState.data;
+    if (gp.kind === "small") return d.small100.flatMap((p) => (p.tracks || []).map((x) => ({ name: p.name + p.alias, label: `${nm(p.name)}：${x.label}`, file: x.file })));
+    return d.trails.filter((x) => x.gpx).map((x) => ({ name: x.name, label: nm(x.name), file: x.gpx.file }))
+      .concat((d.osm_trails || []).map((x) => ({ name: x.name, label: nm(x.name), file: x.file })));
+  }
+  async function renderGpPick() {
+    document.querySelectorAll("#gpKind button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.gpkind === gp.kind)));
+    const sel = $("#gpRoute");
+    sel.innerHTML = `<option value="">${esc(t("trLoading"))}</option>`;
+    const kind = gp.kind, q0 = gp.q;
+    const all = await gpOptions();
+    if (kind !== gp.kind || q0 !== gp.q) return;   // 等資料時使用者又切了分類或改了搜尋
+    if (!all) { sel.innerHTML = `<option value="">${esc(t("gpFail"))}</option>`; return; }
+    const q = tw(gp.q.trim());
+    const hit = all.filter((o) => !q || matchQ(q, tw(o.name + o.label), o.name));
+    const LIMIT = 300;
+    sel.innerHTML = `<option value="">${esc(t("gpChoose", hit.length))}</option>` +
+      hit.slice(0, LIMIT).map((o) => `<option value="${esc(o.file)}">${esc(o.label)}</option>`).join("") +
+      (hit.length > LIMIT ? `<option value="" disabled>${esc(t("gpMore", LIMIT))}</option>` : "");
+  }
+  async function loadGpRoute(file, label) {
+    const status = $("#gpxStatus");
+    if (!/^[a-z]+-[\w-]+\.gpx$/i.test(file)) return;
+    status.textContent = t("gpxReading");
+    try {
+      const r = await fetch(`/tracks/${encodeURIComponent(file)}`);
+      if (!r.ok) throw new Error(t("gpFail"));
+      gpxLast = analyzeGpx(await r.text(), true);
+      gpxLast.fromList = true;
+      status.textContent = label;
+    } catch (e) {
+      gpxLast = null;
+      status.textContent = e.message || t("gpxBad");
+    }
+    renderGpx();
+  }
+
   let gpxLast = null;
   function renderGpx() {
     renderPace();
@@ -2205,6 +2283,7 @@
       st("gDown", r.hasEle ? `${Math.round(r.down)} m` : "—") + st("gMax", r.max != null ? `${Math.round(r.max)} m` : "—") +
       st("gDin", esc(t("hm", r.dinH))) + st("gTobler", esc(t("hm", r.toblerH))) +
       (pace !== 1 ? st("gYou", esc(t("hm", r.dinH * pace)), true) : "") +
+      (r.fromList ? st("gpRound", esc(t("hm", din(r.km * 2, r.up + r.down, r.up + r.down) * pace)), true) : "") +
       (r.elapsedH != null ? st("gElapsed", esc(t("hm", r.elapsedH))) : "") +
       (r.movingH ? st("gMoving", esc(t("hm", r.movingH)), true) : "") +
       (r.factor ? st("gFactor", `${r.factor}`) : "") + `</dl>`;
@@ -2212,7 +2291,8 @@
     html += `<div class="linkrow">${ext(`https://www.google.com/maps/dir/?api=1&destination=${r.start[0].toFixed(6)},${r.start[1].toFixed(6)}`, t("gStart"))}` +
       (r.factor ? `<button class="text-btn" id="gpxUseFactor">${esc(t("gUseFactor"))}</button>` : "") + `</div>`;
     if (!r.hasEle) html += `<p class="pnote">${esc(t("gNoEle"))}</p>`;
-    if (r.elapsedH == null) html += `<p class="pnote">${esc(t("gNoTime"))}</p>`;
+    if (r.elapsedH == null && !r.fromList) html += `<p class="pnote">${esc(t("gNoTime"))}</p>`;
+    if (r.fromList) html += `<p class="pnote">${esc(t("gpOneWay"))}</p>`;
     box.innerHTML = html;
   }
   async function readGpxFile(file) {
@@ -2456,7 +2536,7 @@
   }
 
   // ---------------------------------------------------------------- 百岳行程規劃
-  const plan = { data: null, group: 0, start: null, end: null, via: [], rest: {}, night: {}, dayStart: {}, result: null };
+  const plan = { data: null, group: 0, start: null, end: null, via: [], rest: {}, night: {}, dayStart: {}, result: null, days: 0 };
   async function loadPlanner() {
     if (!plan.data) {
       $("#plTable").innerHTML = `<p class="empty">${esc(t("plLoading"))}</p>`;
@@ -2505,6 +2585,8 @@
     return steps;
   }
   function renderPlanCfg() {
+    $("#plDaysSel").innerHTML = `<option value="0">${esc(t("plDaysCustom"))}</option>` +
+      [1, 2, 3, 4, 5].map((n) => `<option value="${n}"${n === plan.days ? " selected" : ""}>${esc(t("plDaysN", n))}</option>`).join("");
     const g = plan.data.groups;
     const gs = $("#plGroup");
     gs.innerHTML = g.map((x, i) => `<option value="${i}"${i === plan.group ? " selected" : ""}>${esc(nm(x.name))}（${esc(x.peaks.map(nm).join("、"))}）</option>`).join("");
@@ -2574,7 +2656,40 @@
       if (plNode(st.to).kind !== "junction" || st === steps[steps.length - 1]) { cur.to = st.to; rows.push(cur); cur = null; }
     }
     plan.result = rows.flatMap(splitRow);
+    if (plan.days > 0) autoNights(plan.days);
     renderPlanResult();
+  }
+  // 指定天數：自動決定在哪幾站過夜，讓步行時間最長的那天盡量短；
+  // 優先睡山屋、營地（山屋營地不夠切成指定天數才用其他站），不睡在山頂
+  function autoNights(days) {
+    const rows = plan.result || [];
+    plan.night = {};
+    if (days <= 1 || rows.length < 2) return;
+    const pre = [0];
+    rows.forEach((r) => pre.push(pre[pre.length - 1] + din(r.km, r.up, r.down) * 60 * pace));
+    const pick = (ok) => {
+      const cand = rows.map((_, i) => i).filter((i) => i < rows.length - 1 && ok(plNode(rows[i].to).kind));
+      const k = Math.min(days - 1, cand.length);
+      if (!k) return null;
+      // DP：best[j][c] = 用 c 個切點、最後一個切在 cand[j] 時，前面各天最長步行時間的最小值
+      const n = cand.length;
+      const best = Array.from({ length: n }, () => Array(k + 1).fill(Infinity));
+      const from = Array.from({ length: n }, () => Array(k + 1).fill(-1));
+      for (let j = 0; j < n; j++) best[j][1] = pre[cand[j] + 1];
+      for (let c = 2; c <= k; c++) for (let j = 0; j < n; j++) for (let p = 0; p < j; p++) {
+        const v = Math.max(best[p][c - 1], pre[cand[j] + 1] - pre[cand[p] + 1]);
+        if (v < best[j][c]) { best[j][c] = v; from[j][c] = p; }
+      }
+      let bj = -1, bv = Infinity;
+      for (let j = 0; j < n; j++) { const v = Math.max(best[j][k], pre[rows.length] - pre[cand[j] + 1]); if (v < bv) { bv = v; bj = j; } }
+      const cuts = [];
+      for (let c = k, j = bj; c >= 1 && j >= 0; j = from[j][c], c--) cuts.push(cand[j]);
+      return { cuts, k };
+    };
+    const need = Math.min(days - 1, rows.length - 1);
+    const huts = pick((k) => k === "hut" || k === "camp");
+    const use = huts && huts.k === need ? huts : pick((k) => k !== "peak" && k !== "junction") || huts;
+    (use?.cuts || []).forEach((i) => { plan.night[i] = true; });
   }
   // 累積上升下降：3 點中位數濾波＋3 公尺門檻（與後端一致）
   function climbOf(eles) {
@@ -3093,7 +3208,7 @@
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
     if (view === "trails") loadTrails();
-    if (view === "gpx") renderGpx();
+    if (view === "gpx") { renderGpx(); if (!$("#gpRoute").options.length) renderGpPick(); }
     if (view === "plan") loadPlanner();
     if (view === "sweets") loadSweets();
     if (view === "mine") loadMine();
@@ -3191,6 +3306,9 @@
   phoneQuery.addEventListener("change", () => { if (!deviceOverride) applyDevice(); });
 
   $("#gpxFile").addEventListener("change", (e) => readGpxFile(e.target.files[0]));
+  $("#gpKind").addEventListener("click", (e) => { const b = e.target.closest("button[data-gpkind]"); if (b) { gp.kind = b.dataset.gpkind; renderGpPick(); } });
+  $("#gpSearch").addEventListener("input", (e) => { gp.q = e.target.value; renderGpPick(); });
+  $("#gpRoute").addEventListener("change", (e) => { const o = e.target.selectedOptions[0]; if (e.target.value) loadGpRoute(e.target.value, o.textContent); });
   const drop = $("#gpxDrop");
   drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
@@ -3237,12 +3355,18 @@
     if (mv || del) renderPlanCfg();
   });
   $("#plGo").addEventListener("click", () => { plan.rest = {}; plan.night = {}; plan.dayStart = {}; computePlan(); });
+  $("#plDaysSel").addEventListener("change", (e) => {
+    plan.days = Number(e.target.value) || 0;
+    if (!plan.result) return;
+    if (plan.days > 0) autoNights(plan.days);
+    renderPlanResult();
+  });
   $("#plPace").addEventListener("change", (e) => { setPace(e.target.value); $("#plPace").value = String(pace); renderPlanResult(); });
   $("#plDep").addEventListener("change", () => renderPlanResult());
   $("#plTable").addEventListener("change", (e) => {
     const el = e.target;
     if (el.dataset.plrest != null) plan.rest[el.dataset.plrest] = Math.max(0, Math.min(600, Math.round(Number(el.value) || 0)));
-    else if (el.dataset.plnight != null) plan.night[el.dataset.plnight] = el.checked;
+    else if (el.dataset.plnight != null) { plan.night[el.dataset.plnight] = el.checked; plan.days = 0; $("#plDaysSel").value = "0"; }   // 自己勾過夜＝自訂
     else if (el.dataset.pldaystart != null) plan.dayStart[el.dataset.pldaystart] = el.value;
     else return;
     renderPlanResult();

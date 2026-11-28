@@ -1103,3 +1103,52 @@ def test_gpx_download_in_app_browser(browser, server_url, api_calls, ua, kind):
             expect(page.locator("#toast")).to_contain_text("在瀏覽器中開啟")
     finally:
         ctx.close()
+
+
+def test_trip_planner_days(mocked: Page):
+    """選天數：自動在山屋營地切過夜；自己勾過夜就變回「自訂」。"""
+    page = mocked
+    page.get_by_role("tab", name="行程規劃").click()
+    expect(page.locator("#plStats")).to_contain_text("天", timeout=15_000)
+    grp = page.locator("#plGroup option", has_text="雪山東峰").first.get_attribute("value")
+    page.locator("#plGroup").select_option(grp)
+    page.locator("#plTpl").select_option("雪山")
+    expect(page.locator("#plStats")).to_contain_text("1 天")
+    for n in (2, 3):
+        page.locator("#plDaysSel").select_option(str(n))
+        expect(page.locator("#plStats")).to_contain_text(f"{n} 天")
+        expect(page.locator("#plTable tr.dayrow")).to_have_count(n)
+        assert page.locator("[data-plnight]:checked").count() == n - 1
+    # 過夜點不在山頂
+    for c in page.locator("[data-plnight]:checked").all():
+        seg = c.locator("xpath=ancestor::tr").locator("td").nth(1).inner_text()
+        assert "雪山 " not in seg.split("→")[1][:4]
+    page.locator("#plDaysSel").select_option("1")
+    expect(page.locator("#plStats")).to_contain_text("1 天")
+    # 自己勾過夜：天數選單變回自訂
+    page.locator("[data-plnight]").first.check()
+    expect(page.locator("#plDaysSel")).to_have_value("0")
+    expect(page.locator("#plStats")).to_contain_text("2 天")
+
+
+def test_gpx_pick_route_from_list(mocked: Page):
+    """GPX 估時：從清單選小百岳／步道路線估時，軌跡轉成上山方向並給來回時間。"""
+    page = mocked
+    page.get_by_role("tab", name="GPX 估時").click()
+    sel = page.locator("#gpRoute")
+    expect(sel.locator("option").first).to_contain_text("選擇路線")
+    page.locator("#gpSearch").fill("加里")
+    expect(sel.locator("option")).to_have_count(3)
+    sel.select_option(index=1)
+    res = page.locator("#gpxResult")
+    expect(res).to_contain_text("來回預估")
+    up = int(re.search(r"累積上升(\d+)", res.inner_text().replace("\n", "")).group(1))
+    down = int(re.search(r"累積下降(\d+)", res.inner_text().replace("\n", "")).group(1))
+    assert up > 500 and down < up            # 官方軌跡是從山頂畫下來的，也要轉成上山方向
+    expect(page.locator("#gpxStatus")).to_contain_text("加里山")
+    # 換分類：中級山、步道都有路線可選
+    for kind in ("mid", "trail"):
+        page.locator(f"#gpKind button[data-gpkind={kind}]").click()
+        page.locator("#gpSearch").fill("")
+        expect(sel.locator("option").first).to_contain_text(re.compile(r"選擇路線（[\d,]+ 條）"))
+        assert sel.locator("option").count() > 100
