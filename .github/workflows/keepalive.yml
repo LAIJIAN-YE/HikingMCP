@@ -6,8 +6,9 @@
 name: keepalive
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"
+  # 暫停中：repo 還是私人的，排程會用掉 Actions 免費分鐘數。改成公開後再把下面兩行取消註解。
+  # schedule:
+  #   - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions: {}
