@@ -30,7 +30,7 @@ from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
-from . import extras
+from . import extras, weather
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
@@ -428,6 +428,16 @@ async def api_poi(_: Request) -> Response:
     return _static_json("poi", extras.poi_summary)
 
 
+async def api_weather(_: Request) -> Response:
+    """百岳山區、小百岳、中級山未來 7 天的登山天氣評分（伺服器端快取 3 小時，瀏覽器快取 30 分鐘）。"""
+    try:
+        data = await weather.outlook()
+    except Exception:  # 上游掛掉或格式不符：不把內部錯誤細節丟給前端
+        logging.getLogger(__name__).exception("天氣預報取得失敗")
+        return JSONResponse({"error": "天氣預報暫時取不到，請稍後再試。"}, status_code=503)
+    return Response(weather.web_body(data), media_type="application/json", headers={"Cache-Control": "public, max-age=1800"})
+
+
 _POI_KEY = re.compile(r"^-?\d{1,3}\.\d{5},-?\d{1,3}\.\d{5}$")
 
 
@@ -683,6 +693,7 @@ _routes = [
     Route("/api/names", api_names),
     Route("/api/poi", api_poi),
     Route("/api/poi/food", api_poi_food),
+    Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),
     Route("/api/mid", api_mid),

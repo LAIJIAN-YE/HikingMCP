@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import logging
 import os
+import re
 from dataclasses import asdict
 
 from mcp.server.mcpserver import MCPServer
@@ -14,7 +15,7 @@ import json
 from importlib.resources import files
 
 from .baiyue import load_abc, load_peaks, load_tracks, peak_tracks
-from . import extras
+from . import extras, weather
 from .guide import permit_guide
 from .parks import national_parks
 from .notify import toast
@@ -645,6 +646,35 @@ def list_national_parks() -> dict:
 def get_permit_guide() -> dict:
     """說明臺灣常用的登山申請（入園證、入山證、林業署山屋、自然保護區）、申請流程與官方連結。"""
     return permit_guide() | {"supported_cabin_parks": [*PARK_CABIN_PAGES, "林業署"]}
+
+
+@mcp.tool(annotations=READ_ONLY)
+async def get_hiking_weather(region: str = "", date: str = "", kind: str = "", county: str = "") -> dict:
+    """百岳山區、小百岳、中級山未來 7 天的登山天氣評分：哪一天、哪裡比較適合爬山。
+
+    每天 0～100 分，level 為 good（適合）、fair（普通）、poor（不建議），並附扣分原因。
+    前三天累積雨量太多、陣風太強或行走時段雨量太大，會直接判為不建議（veto）。
+    只看 05:00–14:00 行走時段。百岳以山區最高點估算；小百岳每座山各自估算；
+    中級山依「縣市 × 500 m 海拔帶」分組，每組以一座代表山估算。
+
+    Args:
+        region: 山區或山名關鍵字，例如「玉山」「合歡」「南二段」「大屯山」；留空不限。
+        date: 指定日期 YYYY-MM-DD 時，回傳該日依分數排名；留空時回傳每個地點最佳的 3 天。
+        kind: baiyue（百岳山區）、small（小百岳）、mid（中級山）；留空三種都查。
+        county: 縣市，例如「新北市」「臺中」「花蓮」；百岳山區跨縣市，不適用。
+
+    回答時請註明這只是參考，出發前要看中央氣象署最新預報與警特報。
+    """
+    if date and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+        return {"error": "date 格式要是 YYYY-MM-DD"}
+    if kind and kind not in weather.KINDS:
+        return {"error": "kind 只能是 baiyue、small、mid 或留空"}
+    try:
+        data = await weather.outlook()
+    except Exception as e:
+        return {"error": f"天氣預報暫時取不到：{type(e).__name__}"}
+    return {"source": data["source"], "updated": data["updated"], "note": data["note"],
+            **weather.pick(data, region, date, kind, county)}
 
 
 def main() -> None:

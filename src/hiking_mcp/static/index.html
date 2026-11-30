@@ -145,7 +145,36 @@
   }
 
   .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 13px; color: var(--muted); align-items: center; }
+  .wxgrid thead th button { border: 0; background: none; font: inherit; color: inherit; cursor: pointer; padding: 0 4px; width: 100%; }
+  .wxgrid thead th button[aria-pressed="true"] b { text-decoration: underline; text-underline-offset: 3px; }
+  .wxgrid thead th.cabin button { text-align: left; padding: 0; }
+  .wxgrid .cell.veto { font-weight: 500; }
+  .foodmap.wmmap { height: 560px; }
+  .wmdays, #wmMetric, #wmKinds { flex-wrap: wrap; border-radius: 12px; }
+  .wmdays button.we { color: var(--lake); }
+  .wmdays button.we[aria-pressed="true"] { color: var(--paper); }
+  .legend i.wmsw { border-radius: 50%; }
+  .wmcounts { font-weight: 500; margin: 12px 0 4px; }
+  .wmcols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 28px; }
+  .wmcols h3 { font-size: 14px; color: var(--muted); font-weight: 500; margin: 10px 0 6px; }
+  .wmtop { margin: 0; padding-left: 1.4em; }
+  .wmtop li { margin: 3px 0; }
+  .wmtop span { font-size: 13px; color: var(--muted); }
+  .wmbars { list-style: none; margin: 0; padding: 0; }
+  .wmbars li { display: grid; grid-template-columns: 4.5em 1fr 4em; gap: 8px; align-items: center; margin: 4px 0; font-size: 13px; }
+  .wmbar { height: 10px; background: var(--paper-2); border-radius: 5px; overflow: hidden; }
+  .wmbar i { display: block; height: 100%; border-radius: 5px; }
+  .wmbar i.plenty { background: var(--plenty); } .wmbar i.few { background: var(--few); } .wmbar i.full { background: var(--full); }
+  .wmv { text-align: right; font-variant-numeric: tabular-nums; }
+  .wmv small { color: var(--muted); }
+  @media (max-width: 640px) { .foodmap.wmmap { height: 420px; } }
+  .wxdetail { margin-top: 14px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper-2); max-width: 72ch; }
+  .wxdetail h3 { margin: 0 0 6px; font-size: 16px; }
+  .wxdetail h3 small { font-weight: 400; color: var(--muted); margin-left: 8px; font-size: 13px; }
+  .wxdetail ul { margin: 6px 0; padding-left: 1.2em; }
+  .wxdetail p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
   .legend i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 5px; }
+  .legend i.lg-plenty { background: var(--plenty); } .legend i.lg-few { background: var(--few); } .legend i.lg-full { background: var(--full); }
   .empty { padding: 32px 16px; text-align: center; color: var(--muted); }
   .note { margin-top: 18px; font-size: 13px; color: var(--muted); max-width: 72ch; }
 
@@ -504,6 +533,8 @@
       <button role="tab" id="tabTrails" data-view="trails" aria-selected="false" aria-controls="viewTrails" data-i18n="viewTrails">郊山步道</button>
       <button role="tab" id="tabSweets" data-view="sweets" aria-selected="false" aria-controls="viewSweets" data-i18n="viewSweets">冰品豆花</button>
       <button role="tab" id="tabPlan" data-view="plan" aria-selected="false" aria-controls="viewPlan" data-i18n="viewPlan">行程規劃</button>
+      <button role="tab" id="tabWeather" data-view="weather" aria-selected="false" aria-controls="viewWeather" data-i18n="viewWeather">登山天氣</button>
+      <button role="tab" id="tabWxmap" data-view="wxmap" aria-selected="false" aria-controls="viewWxmap" data-i18n="viewWxmap">天氣地圖</button>
       <button role="tab" id="tabGpx" data-view="gpx" aria-selected="false" aria-controls="viewGpx" data-i18n="viewGpx">GPX 估時</button>
       <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
       <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
@@ -525,6 +556,8 @@
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
   <div class="bigtitle" id="sweetsTitle" hidden><span data-i18n="sweetsTitle">冰品與豆花</span><small data-i18n="sweetsSub">全台豆花、剉冰、冰淇淋、芋圓仙草等傳統甜品店</small></div>
   <div class="bigtitle" id="planTitle" hidden><span data-i18n="planTitle">百岳行程規劃</span><small data-i18n="planSub">排山頭、選過夜點、切天數，算出每天要走多久</small></div>
+  <div class="bigtitle" id="weatherTitle" hidden><span data-i18n="weatherTitle">哪天適合上山？</span><small data-i18n="weatherSub">百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分</small></div>
+  <div class="bigtitle" id="wxmapTitle" hidden><span data-i18n="wxmapTitle">全台登山天氣圖</span><small data-i18n="wxmapSub">百岳山區、小百岳、中級山同一張地圖：選日期和指標，看哪裡適合上山</small></div>
   <div class="bigtitle" id="gpxTitle" hidden><span data-i18n="gpxTitle">要爬多久？</span><small data-i18n="gpxSub">上傳 GPX（自己或別人的紀錄都可以），用公開公式估算行程時間，並算出你的速度</small></div>
   <div class="bigtitle" id="trailsTitle" hidden><span data-i18n="trailsTitle">郊山與步道</span><small data-i18n="trailsSub">小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請</small></div>
   <div class="mine-head" id="mineTitle" hidden>
@@ -692,6 +725,46 @@
         <p class="note" data-i18n="plNote">選主路線、起點與終點（相同就是來回），加入要經過的山頭或山屋，按「計算行程」。選 2 天以上可以點「第 N 天」分別安排每天的山（可以換山區）；在表格勾「過夜」會切成下一天；每段可加休息時間。時間依 DIN 33466 由距離與上升下降計算並乘上速度係數（可在「GPX 估時」用自己的參考時間校正），不使用任何出版社的步程時間。路網只含 OpenStreetMap 上有的百岳路線。</p>
       </div>
     </div>
+  </section>
+
+  <!-- 登山天氣 -->
+  <section id="viewWeather" role="tabpanel" aria-labelledby="tabWeather" hidden>
+    <div class="toolbar">
+      <div class="seg" role="group" id="wxKind" data-i18n-aria="wxKindLabel">
+        <button data-wxkind="baiyue" aria-pressed="true" data-i18n="wxKind_baiyue">百岳山區</button>
+        <button data-wxkind="small" aria-pressed="false" data-i18n="wxKind_small">小百岳</button>
+        <button data-wxkind="mid" aria-pressed="false" data-i18n="wxKind_mid">中級山</button>
+      </div>
+      <select class="area" id="wxCounty" data-i18n-aria="trCounty" hidden></select>
+      <span class="status summary" id="wxSummary" aria-live="polite"></span>
+    </div>
+    <div class="grid-wrap"><table class="grid wxgrid" id="wxGrid"></table></div>
+    <p class="legend"><span><i class="lg-plenty"></i><span data-i18n="wx_good">適合</span> 80+</span><span><i class="lg-few"></i><span data-i18n="wx_fair">普通</span> 60–79</span><span><i class="lg-full"></i><span data-i18n="wx_poor">不建議</span> &lt;60</span><span>✕ <span data-i18n="wxVeto">直接排除</span></span></p>
+    <div class="wxdetail" id="wxDetail" aria-live="polite" hidden></div>
+    <p class="note" id="wxNote"></p>
+  </section>
+
+  <!-- 全台天氣地圖 -->
+  <section id="viewWxmap" role="tabpanel" aria-labelledby="tabWxmap" hidden>
+    <div class="toolbar"><div class="seg wmdays" role="group" id="wmDays" data-i18n-aria="wmDayLabel"></div></div>
+    <div class="toolbar">
+      <div class="seg" role="group" id="wmMetric" data-i18n-aria="wmMetricLabel">
+        <button data-wm="score" aria-pressed="true" data-i18n="wm_score">登山評分</button>
+        <button data-wm="pop" aria-pressed="false" data-i18n="wm_pop">降雨機率</button>
+        <button data-wm="gust" aria-pressed="false" data-i18n="wm_gust">陣風</button>
+        <button data-wm="feel" aria-pressed="false" data-i18n="wm_feel">體感低溫</button>
+        <button data-wm="cloud" aria-pressed="false" data-i18n="wm_cloud">雲量</button>
+      </div>
+      <div class="seg" role="group" id="wmKinds" data-i18n-aria="wxKindLabel">
+        <button data-wmk="baiyue" aria-pressed="true" data-i18n="wxKind_baiyue">百岳山區</button>
+        <button data-wmk="small" aria-pressed="true" data-i18n="wxKind_small">小百岳</button>
+        <button data-wmk="mid" aria-pressed="true" data-i18n="wxKind_mid">中級山</button>
+      </div>
+    </div>
+    <div class="foodmap wmmap" id="wmMap"></div>
+    <div class="legend" id="wmLegend"></div>
+    <div id="wmStats" aria-live="polite"></div>
+    <p class="note" id="wmNote"></p>
   </section>
 
   <!-- 冰品豆花 -->
@@ -1273,7 +1346,7 @@
     if (saved.metric) state.metric = saved.metric;
     if (["day", "week", "month"].includes(saved.mode)) state.mode = saved.mode;
     if (saved.lang === "en") lang = "en";
-    if (["baiyue", "trails", "sweets", "plan", "gpx", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
+    if (["baiyue", "trails", "sweets", "plan", "weather", "wxmap", "gpx", "mine", "watch"].includes(saved.view) && !(PUBLIC && saved.view === "watch")) state.view = saved.view;
   } catch { /* 無痕模式等情況讀不到也沒關係 */ }
 
   const $ = (s) => document.querySelector(s);
@@ -1327,6 +1400,8 @@
     renderTrails();
     renderDevBtn();
     renderMine();
+    renderWeather();
+    renderWxmap();
     if (typeof renderWatches === "function" && watch) renderWatches();
     document.title = t(VIEW_TITLE[state.view]);
   }
@@ -2485,6 +2560,298 @@
   // ---------------------------------------------------------------- 冰品豆花
   const sw = { data: null, kind: "", county: "", q: "", shown: 120, map: null };
   const SW_COLOR = { douhua: "#B07A3B", shaved: "#3F86C6", icecream: "#D45F8C", sweet: "#5E8F3A" };
+  // ---------------------------------------------------------------- 登山天氣
+  Object.assign(STR.zh, {
+    viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
+    wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
+    wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`,
+    wx_good: "適合", wx_fair: "普通", wx_poor: "不建議", wxVeto: "直接排除", wxScore: (n) => `${n} 分`, wxNoReason: "沒有明顯的扣分項目。",
+    wxWd: ["日", "一", "二", "三", "四", "五", "六"], wxDate: (m, d, w) => `${m}/${d}（${w}）`,
+    wxCell: (r, dt, lv, n) => `${r}，${dt}，${lv}，${n} 分`,
+    wxr_v_rain72: (s) => `前三天累積雨量約 ${s.rain72} mm，可能坍方或溪水暴漲`, wxr_v_gust: (s) => `陣風可達 ${s.gust} km/h，稜線上很危險`,
+    wxr_v_rain: (s) => `行走時段雨量約 ${s.rain} mm`, wxr_pop: (s) => `降雨機率 ${s.pop}%`, wxr_rain: (s) => `雨量約 ${s.rain} mm`,
+    wxr_storm: () => "午後可能有雷雨", wxr_gust: (s) => `陣風 ${s.gust} km/h`, wxr_cold: (s) => `體感低溫 ${s.feel_min}°C`,
+    wxr_hot: (s) => `體感高溫 ${s.feel_max}°C`, wxr_cloud: (s) => `雲量 ${s.cloud}%，展望可能不好`, wxr_wet: (s) => `前三天累積雨量約 ${s.rain72} mm，路面濕滑`,
+    wxFacts: (s) => `05:00–14:00：降雨機率最高 ${s.pop}%、雨量 ${s.rain} mm、陣風 ${s.gust} km/h、體感 ${s.feel_min}～${s.feel_max}°C、平均雲量 ${s.cloud}%、前三天雨量 ${s.rain72} mm`,
+    wxAt: (e) => `以山區最高點（海拔 ${e} m）估算`, wxAtSmall: (e) => `以山頂（海拔 ${e} m）估算`,
+    wxAtMid: (e) => `以這組中最接近中心的一座山（海拔 ${e} m）估算`,
+    wxKindLabel: "山的種類", wxKind_baiyue: "百岳山區", wxKind_small: "小百岳", wxKind_mid: "中級山",
+    wxMidName: (c, b) => `${c} ${b.toLocaleString()}–${(b + 499).toLocaleString()} m`, wxMidSub: (n, p) => `${n} 座：${p}…`,
+    wxEmpty: "這個縣市沒有資料。",
+    wxNote: "評分只看 05:00–14:00 的行走時段，以每個山區最高點的座標與海拔估算：降雨 35%、午後雷雨 15%、風 15%、體感溫度 10%、雲量（展望）15%、前三天雨量（路況）10%。小百岳每座山各自估算；中級山依「縣市 × 500 m 海拔帶」分組，每組用最接近中心的一座山代表，同組的山實際天氣可能不同。前三天累積雨量 200 mm 以上、陣風 70 km/h 以上，或行走時段雨量 20 mm 以上，會直接排除。山區天氣變化快，這只是參考，出發前請以中央氣象署最新預報與警特報為準。",
+  });
+  Object.assign(STR.en, {
+    viewWeather: "Hiking weather", weatherTitle: "Which day to go up?", weatherSub: "Seven-day hiking weather for each high-mountain area, scored on rain, thunderstorms, wind, temperature and views",
+    wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0).", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
+    wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`,
+    wx_good: "Good", wx_fair: "Fair", wx_poor: "Not advised", wxVeto: "Ruled out", wxScore: (n) => `${n} pts`, wxNoReason: "Nothing notable lowers the score.",
+    wxWd: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], wxDate: (m, d, w) => `${w} ${m}/${d}`,
+    wxCell: (r, dt, lv, n) => `${r}, ${dt}, ${lv}, ${n} points`,
+    wxr_v_rain72: (s) => `About ${s.rain72} mm of rain in the past three days: landslide or flash-flood risk`, wxr_v_gust: (s) => `Gusts up to ${s.gust} km/h: dangerous on ridges`,
+    wxr_v_rain: (s) => `About ${s.rain} mm of rain while hiking`, wxr_pop: (s) => `${s.pop}% chance of rain`, wxr_rain: (s) => `About ${s.rain} mm of rain`,
+    wxr_storm: () => "Afternoon thunderstorms possible", wxr_gust: (s) => `Gusts of ${s.gust} km/h`, wxr_cold: (s) => `Feels as cold as ${s.feel_min}°C`,
+    wxr_hot: (s) => `Feels as hot as ${s.feel_max}°C`, wxr_cloud: (s) => `${s.cloud}% cloud cover, views may be poor`, wxr_wet: (s) => `About ${s.rain72} mm of rain in the past three days, slippery trails`,
+    wxFacts: (s) => `05:00–14:00: rain chance up to ${s.pop}%, ${s.rain} mm rain, gusts ${s.gust} km/h, feels ${s.feel_min} to ${s.feel_max}°C, average cloud ${s.cloud}%, ${s.rain72} mm in the past three days`,
+    wxAt: (e) => `Estimated at the area's highest point (${e} m)`, wxAtSmall: (e) => `Estimated at the summit (${e} m)`,
+    wxAtMid: (e) => `Estimated at the peak nearest the group's centre (${e} m)`,
+    wxKindLabel: "Mountain type", wxKind_baiyue: "High-mountain areas", wxKind_small: "Small 100 peaks", wxKind_mid: "Mid-elevation peaks",
+    wxMidName: (c, b) => `${c} ${b.toLocaleString()}–${(b + 499).toLocaleString()} m`, wxMidSub: (n, p) => `${n} peaks: ${p}…`,
+    wxEmpty: "No data for this county.",
+    wxNote: "Scores cover only the 05:00–14:00 hiking window at each area's highest point: rain 35%, afternoon thunderstorms 15%, wind 15%, feels-like temperature 10%, cloud cover (views) 15%, rain in the past three days (trail conditions) 10%. Each Small 100 peak is scored on its own; mid-elevation peaks are grouped by county and 500 m elevation band, using the peak nearest each group's centre, so weather at other peaks in a group can differ. A day is ruled out with 200 mm or more of rain in the past three days, gusts of 70 km/h or more, or 20 mm or more of rain while hiking. Mountain weather changes fast; this is only a guide, so check the Central Weather Administration's latest forecast and warnings before you go.",
+  });
+  const wx = { data: null, sort: -1, sel: null, kind: "baiyue", county: "" };
+  function wxName(r) { return r.kind === "mid" ? t("wxMidName", nm(r.county), r.band) : nm(r.name); }
+  function wxSub(r) {
+    if (r.kind === "small") return `${nm(r.county)}・${r.ele} m`;
+    if (r.kind === "mid") return t("wxMidSub", r.count, nmList(r.peaks.join("、")));
+    return nmList(r.peaks.slice(0, 4).join("、"));
+  }
+  const WX_CLS = { good: "plenty", fair: "few", poor: "full" };
+  function wxDateLabel(iso) {
+    const [y, m, d] = iso.split("-").map(Number);
+    const w = new Date(y, m - 1, d).getDay();
+    return { text: t("wxDate", m, d, t("wxWd")[w]), m, d, wd: t("wxWd")[w], we: w === 0 || w === 6 };
+  }
+  async function loadWeather() {
+    if (!wx.data) {
+      $("#wxGrid").innerHTML = `<tbody><tr><td class="empty">${esc(t("wxLoading"))}</td></tr></tbody>`;
+      try { wx.data = await getJSON("/api/weather"); } catch (e) {
+        $("#wxGrid").innerHTML = `<tbody><tr><td class="empty">${esc(friendly(e))}</td></tr></tbody>`; return;
+      }
+    }
+    renderWeather();
+  }
+  function wxRows() {
+    const rows = wx.data.regions.map((r, i) => ({ r, i })).filter(({ r }) => (r.kind || "baiyue") === wx.kind && (!wx.county || r.county === wx.county));
+    const sc = (x) => { const d = x.r.days[wx.sort]; return d ? d.score : -1; };
+    if (wx.sort >= 0) rows.sort((a, b) => sc(b) - sc(a));
+    else if (wx.kind === "mid") rows.sort((a, b) => COUNTIES.indexOf(a.r.county) - COUNTIES.indexOf(b.r.county) || a.r.band - b.r.band);
+    return rows;
+  }
+  function renderWeather() {
+    if (!wx.data || !wx.data.regions) return;
+    const dates = (wx.data.regions[0] || { days: [] }).days.map((d) => d.date);
+    $("#wxSummary").textContent = t("wxSummary", wx.data.updated);
+    document.querySelectorAll("#wxKind button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.wxkind === wx.kind)));
+    const sel = $("#wxCounty");
+    sel.hidden = wx.kind === "baiyue";
+    const have = new Set(wx.data.regions.filter((r) => r.kind === wx.kind).map((r) => r.county));
+    sel.innerHTML = `<option value="">${esc(t("trAllCounty"))}</option>` +
+      COUNTIES.filter((c) => have.has(c)).map((c) => `<option value="${esc(c)}"${c === wx.county ? " selected" : ""}>${esc(nm(c))}</option>`).join("");
+    const rows = wxRows();
+    const hint = esc(t("wxSortHint"));
+    const head = `<thead><tr><th class="cabin" scope="col"><button data-wxsort="-1" aria-pressed="${wx.sort < 0}" title="${hint}"><b>${esc(t("wxRegion"))}</b></button></th>` +
+      dates.map((iso, j) => {
+        const L = wxDateLabel(iso);
+        return `<th scope="col" class="${L.we ? "we" : ""}"><button data-wxsort="${j}" aria-pressed="${wx.sort === j}" title="${hint}">${esc(L.wd)}<b>${L.m}/${L.d}</b></button></th>`;
+      }).join("") + "</tr></thead>";
+    const body = !rows.length ? `<tr><td class="empty" colspan="${dates.length + 1}">${esc(t("wxEmpty"))}</td></tr>` :
+      rows.map(({ r, i }) => `<tr><th class="cabin" scope="row">${esc(wxName(r))}<span>${esc(wxSub(r))}</span></th>` +
+      r.days.map((d, j) => {
+        const L = wxDateLabel(d.date), lv = d.veto ? t("wxVeto") : t("wx_" + d.level);
+        const cur = wx.sel && wx.sel[0] === i && wx.sel[1] === j;
+        return `<td class="${L.we ? "we" : ""}"><button class="cell ${WX_CLS[d.level] || "na"}${d.veto ? " veto" : ""}" data-wxr="${i}" data-wxd="${j}"` +
+          ` aria-label="${esc(t("wxCell", wxName(r), L.text, lv, d.score))}"${cur ? ' aria-current="true"' : ""}>${d.veto ? "✕" : Number(d.score)}</button></td>`;
+      }).join("") + "</tr>").join("");
+    $("#wxGrid").innerHTML = head + `<tbody>${body}</tbody>`;
+    $("#wxNote").textContent = `${t("wxNote")} ${t("wxSrc")}`;
+    renderWxDetail();
+  }
+  function renderWxDetail() {
+    const box = $("#wxDetail");
+    const r = wx.sel && wx.data.regions[wx.sel[0]], d = r && r.days[wx.sel[1]];
+    if (!d || (r.kind || "baiyue") !== wx.kind) { box.hidden = true; return; }
+    const reasons = (d.codes || []).filter((c) => STR.zh["wxr_" + c]).map((c) => `<li>${esc(t("wxr_" + c, d.summary))}</li>`).join("");
+    box.innerHTML = `<h3>${esc(wxName(r))}<small>${esc(wxDateLabel(d.date).text)}</small></h3>` +
+      `<div><b>${esc(d.veto ? t("wxVeto") : t("wx_" + d.level))}</b>${d.veto ? "" : `・${esc(t("wxScore", d.score))}`}</div>` +
+      (reasons ? `<ul>${reasons}</ul>` : `<p>${esc(t("wxNoReason"))}</p>`) +
+      `<p>${esc(t("wxFacts", d.summary))}</p><p>${esc(t(r.kind === "small" ? "wxAtSmall" : r.kind === "mid" ? "wxAtMid" : "wxAt", r.ele))}</p>`;
+    box.hidden = false;
+  }
+  document.querySelectorAll("#wxKind button").forEach((b) => b.addEventListener("click", () => {
+    if (wx.kind === b.dataset.wxkind) return;
+    wx.kind = b.dataset.wxkind; wx.county = ""; wx.sort = -1; wx.sel = null;
+    renderWeather();
+  }));
+  $("#wxCounty").addEventListener("change", (e) => { wx.county = e.target.value; wx.sel = null; renderWeather(); });
+  $("#wxGrid").addEventListener("click", (e) => {
+    const s = e.target.closest("[data-wxsort]");
+    if (s) { wx.sort = Number(s.dataset.wxsort); renderWeather(); return; }
+    const c = e.target.closest("[data-wxr]");
+    if (c) {
+      wx.sel = [Number(c.dataset.wxr), Number(c.dataset.wxd)];
+      renderWeather();
+      $(`#wxGrid [data-wxr="${wx.sel[0]}"][data-wxd="${wx.sel[1]}"]`).focus();
+      $("#wxDetail").scrollIntoView({ block: "nearest" });
+    }
+  });
+
+  // ---------------------------------------------------------------- 全台天氣地圖
+  Object.assign(STR.zh, {
+    viewWxmap: "天氣地圖", wxmapTitle: "全台登山天氣圖", wxmapSub: "百岳山區、小百岳、中級山同一張地圖：選日期和指標，看哪裡適合上山",
+    wmDayLabel: "日期", wmMetricLabel: "指標", wm_score: "登山評分", wm_pop: "降雨機率", wm_gust: "陣風", wm_feel: "體感低溫", wm_cloud: "雲量",
+    wmCounts: (g, f, p) => `適合 ${g} 處、普通 ${f} 處、不建議 ${p} 處`,
+    wmTop: "這天最適合", wmCounty: "各縣市平均分數（小百岳與中級山）", wmNone: "請至少選一種山。",
+    wmLg_score: ["不建議 <60", "普通 60–79", "適合 80+"], wmLg_pop: ["0%", "40%", "80%+"], wmLg_gust: ["15 km/h", "40 km/h", "70 km/h+"],
+    wmLg_feel: ["-10°C", "0°C", "10°C", "20°C+"], wmLg_cloud: ["晴 0%", "50%", "陰 100%"],
+    wmVal_score: (d) => d.veto ? "直接排除" : `${d.score} 分`, wmVal_pop: (d) => `降雨機率 ${d.summary.pop}%`,
+    wmVal_gust: (d) => `陣風 ${d.summary.gust} km/h`, wmVal_feel: (d) => `體感最低 ${d.summary.feel_min}°C`, wmVal_cloud: (d) => `雲量 ${d.summary.cloud}%`,
+    wmNote: "圓點越大是百岳山區，中等是中級山（每點代表一個縣市海拔帶），最小是小百岳。數值都只看 05:00–14:00 的行走時段；點圓點看詳細原因。山區天氣變化快，出發前請以中央氣象署最新預報與警特報為準。",
+    wmMapNote: "地圖 © OpenFreeMap、© OpenStreetMap contributors。",
+  });
+  Object.assign(STR.en, {
+    viewWxmap: "Weather map", wxmapTitle: "Taiwan hiking weather map", wxmapSub: "High-mountain areas, Small 100 and mid-elevation peaks on one map: pick a day and a measure to see where to go",
+    wmDayLabel: "Date", wmMetricLabel: "Measure", wm_score: "Hiking score", wm_pop: "Rain chance", wm_gust: "Gusts", wm_feel: "Coldest feels-like", wm_cloud: "Cloud cover",
+    wmCounts: (g, f, p) => `${g} good, ${f} fair, ${p} not advised`,
+    wmTop: "Best places this day", wmCounty: "Average score by county (Small 100 and mid-elevation)", wmNone: "Select at least one mountain type.",
+    wmLg_score: ["Not advised <60", "Fair 60–79", "Good 80+"], wmLg_pop: ["0%", "40%", "80%+"], wmLg_gust: ["15 km/h", "40 km/h", "70 km/h+"],
+    wmLg_feel: ["-10°C", "0°C", "10°C", "20°C+"], wmLg_cloud: ["Clear 0%", "50%", "Overcast 100%"],
+    wmVal_score: (d) => d.veto ? "Ruled out" : `${d.score} points`, wmVal_pop: (d) => `${d.summary.pop}% chance of rain`,
+    wmVal_gust: (d) => `Gusts ${d.summary.gust} km/h`, wmVal_feel: (d) => `Feels as cold as ${d.summary.feel_min}°C`, wmVal_cloud: (d) => `${d.summary.cloud}% cloud cover`,
+    wmNote: "Large dots are high-mountain areas, medium dots are mid-elevation groups (one per county and elevation band), small dots are Small 100 peaks. Values cover only the 05:00–14:00 hiking window; select a dot for details. Mountain weather changes fast, so check the Central Weather Administration's latest forecast and warnings before you go.",
+    wmMapNote: "Map © OpenFreeMap, © OpenStreetMap contributors.",
+  });
+  // 地圖的顏色不能用 CSS 變數，評分沿用山屋名額的三色，其他指標用固定色階
+  const WM_RAMP = {
+    pop: [0, "#E8F1F8", 40, "#7DB4DE", 80, "#22608F"],
+    gust: [15, "#E6EEDC", 40, "#D9A43A", 70, "#B5493B"],
+    feel: [-10, "#22608F", 0, "#7DB4DE", 10, "#E6EEDC", 20, "#D9A43A"],
+    cloud: [0, "#F4F6F1", 50, "#B9C3BC", 100, "#5B6A64"],
+  };
+  const wm = { date: 0, metric: "score", kinds: new Set(["baiyue", "small", "mid"]), map: null, popup: null, geoOf: null };
+  function wmValue(d, m) {
+    if (m === "score") return d.veto ? 0 : d.score;
+    if (m === "feel") return d.summary.feel_min;
+    return d.summary[m];
+  }
+  const WM_KEY = { score: "s", pop: "p", gust: "g", feel: "f", cloud: "c" };
+  function wmColor() {
+    const v = ["get", `${WM_KEY[wm.metric]}${wm.date}`];
+    if (wm.metric === "score") {
+      const css = getComputedStyle(document.documentElement);
+      const c = (x) => css.getPropertyValue(x).trim();
+      return ["step", v, c("--full"), 60, c("--few"), 80, c("--plenty")];
+    }
+    return ["interpolate", ["linear"], v, ...WM_RAMP[wm.metric]];
+  }
+  function wmItems() {
+    if (!wx.data) return [];
+    return wx.data.regions.map((r, i) => ({ r, i, d: r.days[wm.date] }))
+      .filter((x) => x.d && x.r.lat != null && wm.kinds.has(x.r.kind || "baiyue"));
+  }
+  async function loadWxmap() {
+    if (!wx.data) {
+      $("#wmStats").innerHTML = `<p class="empty">${esc(t("wxLoading"))}</p>`;
+      try { wx.data = await getJSON("/api/weather"); } catch (e) { $("#wmStats").innerHTML = `<p class="empty">${esc(friendly(e))}</p>`; return; }
+    }
+    renderWxmap();
+  }
+  function renderWxmap() {
+    if (!wx.data || !wx.data.regions || $("#viewWxmap").hidden) return;
+    const dates = (wx.data.regions[0] || { days: [] }).days.map((d) => d.date);
+    if (wm.date >= dates.length) wm.date = 0;
+    $("#wmDays").innerHTML = dates.map((iso, j) => {
+      const L = wxDateLabel(iso);
+      return `<button data-wmd="${j}" aria-pressed="${j === wm.date}"${L.we ? ' class="we"' : ""}>${esc(L.wd)} ${L.m}/${L.d}</button>`;
+    }).join("");
+    document.querySelectorAll("#wmMetric button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.wm === wm.metric)));
+    document.querySelectorAll("#wmKinds button").forEach((b) => b.setAttribute("aria-pressed", String(wm.kinds.has(b.dataset.wmk))));
+    // 圖例
+    const labels = t("wmLg_" + wm.metric);
+    const css = getComputedStyle(document.documentElement);
+    const swatch = wm.metric === "score" ? ["--full", "--few", "--plenty"].map((v) => css.getPropertyValue(v).trim())
+      : WM_RAMP[wm.metric].filter((_, k) => k % 2 === 1);
+    $("#wmLegend").innerHTML = labels.map((l, k) => `<span><i class="wmsw" data-c="${k}"></i>${esc(l)}</span>`).join("");
+    document.querySelectorAll("#wmLegend i.wmsw").forEach((el) => { el.style.background = swatch[Number(el.dataset.c)] || swatch[swatch.length - 1]; });
+    // 統計
+    const items = wmItems();
+    if (!items.length) { $("#wmStats").innerHTML = `<p class="empty">${esc(t("wmNone"))}</p>`; }
+    else {
+      const n = { good: 0, fair: 0, poor: 0 };
+      items.forEach((x) => { n[x.d.level] = (n[x.d.level] || 0) + 1; });
+      const top = [...items].sort((a, b) => wmValue(b.d, "score") - wmValue(a.d, "score")).slice(0, 8);
+      const byCounty = new Map();
+      items.filter((x) => x.r.county).forEach((x) => {
+        const a = byCounty.get(x.r.county) || []; a.push(wmValue(x.d, "score")); byCounty.set(x.r.county, a);
+      });
+      const counties = [...byCounty].map(([c, a]) => [c, Math.round(a.reduce((s, v) => s + v, 0) / a.length), a.length])
+        .sort((a, b) => b[1] - a[1]);
+      $("#wmStats").innerHTML = `<p class="wmcounts">${esc(t("wmCounts", n.good, n.fair, n.poor))}</p>` +
+        `<div class="wmcols"><div><h3>${esc(t("wmTop"))}</h3><ol class="wmtop">` +
+        top.map((x) => `<li><button class="text-btn" data-wmi="${x.i}">${esc(wxName(x.r))}</button> <span>${esc(t("wmVal_score", x.d))}・${esc(t("wxKind_" + (x.r.kind || "baiyue")))}</span></li>`).join("") +
+        `</ol></div>` + (counties.length ? `<div><h3>${esc(t("wmCounty"))}</h3><ul class="wmbars">` +
+        counties.map(([c, avg, k]) => `<li><span class="wmc">${esc(nm(c))}</span><span class="wmbar"><i class="${avg >= 80 ? "plenty" : avg >= 60 ? "few" : "full"}" data-w="${avg}"></i></span><span class="wmv">${avg}<small>／${k}</small></span></li>`).join("") +
+        `</ul></div>` : "") + `</div>`;
+      document.querySelectorAll("#wmStats .wmbar i").forEach((el) => { el.style.width = `${el.dataset.w}%`; });
+    }
+    $("#wmNote").textContent = `${t("wmNote")} ${t("wxSrc")} ${t("wmMapNote")}`;
+    drawWxmap().catch(() => { $("#wmMap").hidden = true; });
+  }
+  // 效能：所有地點、7 天 × 5 種指標的值一次放進 GeoJSON 屬性，只在資料更新時送進地圖一次；
+  // 切換日期、指標、種類時只改圖層的顏色算式與篩選條件，不重新處理資料。
+  function wmGeo() {
+    return { type: "FeatureCollection", features: wx.data.regions.filter((r) => r.lat != null).map((r) => {
+      const props = { i: wx.data.regions.indexOf(r), kind: r.kind || "baiyue" };
+      r.days.forEach((d, j) => { for (const m in WM_KEY) props[`${WM_KEY[m]}${j}`] = wmValue(d, m); });
+      return { type: "Feature", properties: props, geometry: { type: "Point", coordinates: [r.lon, r.lat] } };
+    }) };
+  }
+  function wmApply() {
+    if (!wm.map || !wm.map.getLayer("wm")) return;
+    if (wm.geoOf !== wx.data) { wm.map.getSource("wm").setData(wmGeo()); wm.geoOf = wx.data; }
+    wm.map.setFilter("wm", ["in", ["get", "kind"], ["literal", [...wm.kinds]]]);
+    wm.map.setPaintProperty("wm", "circle-color", wmColor());
+  }
+  async function drawWxmap() {
+    await loadMapLibre();
+    const el = $("#wmMap");
+    el.hidden = false;
+    if (wm.map) { wm.map.resize(); wmApply(); return; }
+    wm.map = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty", center: [120.9, 23.65], zoom: 6.6, attributionControl: false });
+    wm.map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+    wm.map.on("load", () => {
+      wm.map.addSource("wm", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      wm.map.addLayer({ id: "wm", type: "circle", source: "wm", paint: {
+        "circle-radius": ["interpolate", ["linear"], ["zoom"],
+          6, ["match", ["get", "kind"], "baiyue", 9, "mid", 6.5, 4.5],
+          10, ["match", ["get", "kind"], "baiyue", 14, "mid", 10, 7]],
+        "circle-color": "#999", "circle-opacity": 0.92,
+        "circle-stroke-color": "#fff", "circle-stroke-width": ["match", ["get", "kind"], "baiyue", 2, 1.2] } });
+      wm.map.on("click", "wm", (e) => wmPopup(Number(e.features[0].properties.i), e.lngLat));
+      wm.map.on("mouseenter", "wm", () => { wm.map.getCanvas().style.cursor = "pointer"; });
+      wm.map.on("mouseleave", "wm", () => { wm.map.getCanvas().style.cursor = ""; });
+      wmApply();  // 套用載入期間使用者最後選的日期、指標、種類
+    });
+  }
+  function wmPopup(i, lngLat) {
+    const r = wx.data.regions[i], d = r && r.days[wm.date];
+    if (!d || !wm.map) return;
+    // 用 DOM 建立內容，名稱一律當純文字
+    const box = document.createElement("div");
+    const b = document.createElement("b"); b.textContent = wxName(r); box.appendChild(b);
+    const sub = document.createElement("div"); sub.textContent = `${t("wxKind_" + (r.kind || "baiyue"))}・${r.ele} m・${wxDateLabel(d.date).text}`; box.appendChild(sub);
+    const lv = document.createElement("div"); lv.textContent = d.veto ? t("wxVeto") : `${t("wx_" + d.level)}・${t("wxScore", d.score)}`; box.appendChild(lv);
+    (d.codes || []).filter((c) => STR.zh["wxr_" + c]).forEach((c) => {
+      const p = document.createElement("div"); p.textContent = `・${t("wxr_" + c, d.summary)}`; box.appendChild(p);
+    });
+    if (wm.popup) wm.popup.remove();
+    wm.popup = new maplibregl.Popup({ offset: 10, maxWidth: "260px" }).setLngLat(lngLat || [r.lon, r.lat]).setDOMContent(box).addTo(wm.map);
+  }
+  $("#wmDays").addEventListener("click", (e) => { const b = e.target.closest("[data-wmd]"); if (b) { wm.date = Number(b.dataset.wmd); if (wm.popup) wm.popup.remove(); renderWxmap(); } });
+  document.querySelectorAll("#wmMetric button").forEach((b) => b.addEventListener("click", () => { wm.metric = b.dataset.wm; renderWxmap(); }));
+  document.querySelectorAll("#wmKinds button").forEach((b) => b.addEventListener("click", () => {
+    if (wm.kinds.has(b.dataset.wmk)) wm.kinds.delete(b.dataset.wmk); else wm.kinds.add(b.dataset.wmk);
+    renderWxmap();
+  }));
+  $("#wmStats").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-wmi]");
+    if (!b || !wm.map) return;
+    const r = wx.data.regions[Number(b.dataset.wmi)];
+    wm.map.flyTo({ center: [r.lon, r.lat], zoom: Math.max(wm.map.getZoom(), 9) });
+    wmPopup(Number(b.dataset.wmi));
+    $("#wmMap").scrollIntoView({ block: "nearest" });
+  });
+
   async function loadSweets() {
     if (!sw.data) {
       $("#swList").innerHTML = `<li class="empty">${esc(t("swLoading"))}</li>`;
@@ -3268,11 +3635,11 @@
   }
 
   // ---------------------------------------------------------------- 頁面切換
-  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", sweets: "viewSweets", plan: "viewPlan", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
+  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", sweets: "viewSweets", plan: "viewPlan", weather: "viewWeather", wxmap: "viewWxmap", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
   function setView(view) {
     state.view = view;
-    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", sweets: "#viewSweets", plan: "#viewPlan", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
-    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", sweets: "#tabSweets", plan: "#tabPlan", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
+    const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", sweets: "#viewSweets", plan: "#viewPlan", weather: "#viewWeather", wxmap: "#viewWxmap", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", sweets: "#tabSweets", plan: "#tabPlan", weather: "#tabWeather", wxmap: "#tabWxmap", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
     for (const v of Object.keys(panels)) {
       $(tabs[v]).setAttribute("aria-selected", String(v === view));
       $(panels[v]).hidden = v !== view;
@@ -3284,6 +3651,8 @@
     $("#gpxTitle").hidden = view !== "gpx";
     $("#planTitle").hidden = view !== "plan";
     $("#sweetsTitle").hidden = view !== "sweets";
+    $("#weatherTitle").hidden = view !== "weather";
+    $("#wxmapTitle").hidden = view !== "wxmap";
     document.title = t(VIEW_TITLE[view]);
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
@@ -3291,6 +3660,8 @@
     if (view === "gpx") { renderGpx(); if (!$("#gpRoute").options.length) renderGpPick(); }
     if (view === "plan") loadPlanner();
     if (view === "sweets") loadSweets();
+    if (view === "weather") loadWeather();
+    if (view === "wxmap") loadWxmap();
     if (view === "mine") loadMine();
     if (view === "watch") loadWatches();
     save();

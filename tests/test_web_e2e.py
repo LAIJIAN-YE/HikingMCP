@@ -1028,7 +1028,7 @@ def test_mobile_layout_has_no_page_overflow(mocked: Page):
     overflow = page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
     assert overflow <= 0, f"頁面水平溢出 {overflow}px"
     # 表格本身在容器內水平捲動
-    expect(page.locator(".grid-wrap")).to_be_visible()
+    expect(page.locator("#viewCabins .grid-wrap")).to_be_visible()
 
 
 # ------------------------------------------------------------------ 線上測試
@@ -1190,3 +1190,70 @@ def test_gpx_pick_route_from_list(mocked: Page):
         page.locator("#gpSearch").fill("")
         expect(sel.locator("option").first).to_contain_text(re.compile(r"選擇路線（[\d,]+ 條）"))
         assert sel.locator("option").count() > 100
+
+
+def _wx_payload() -> dict:
+    """假的 /api/weather：每種山兩個地點、7 天。"""
+    def day(i: int, score: int, level: str, veto: bool = False, codes=()):
+        return {"date": f"2026-11-{27 + i:02d}" if i < 4 else f"2026-12-{i - 3:02d}", "score": score, "level": level,
+                "veto": veto, "codes": list(codes),
+                "summary": {"pop": 70, "rain": 25.0, "gust": 20, "feel_min": -3, "feel_max": 6, "cloud": 80, "rain72": 10}}
+    good = [day(i, 92, "good") for i in range(7)]
+    rainy = [day(0, 0, "poor", True, ["v_rain"])] + [day(i, 70, "fair", codes=["pop", "cloud"]) for i in range(1, 7)]
+    return {"updated": "2026-11-27 09:00", "regions": [
+        {"kind": "baiyue", "name": "玉山群峰", "county": "", "ele": 3926, "lat": 23.47, "lon": 120.96, "peaks": ["玉山"], "days": rainy},
+        {"kind": "baiyue", "name": "合歡群峰", "county": "", "ele": 3412, "lat": 24.14, "lon": 121.27, "peaks": ["合歡山主峰"], "days": good},
+        {"kind": "small", "name": "大屯山", "county": "臺北市", "ele": 1092, "lat": 25.18, "lon": 121.52, "peaks": ["大屯山"], "days": good},
+        {"kind": "small", "name": "觀音山", "county": "新北市", "ele": 616, "lat": 25.13, "lon": 121.42, "peaks": ["觀音山"], "days": rainy},
+        {"kind": "mid", "name": "花蓮縣 2,000–2,499 m", "county": "花蓮縣", "band": 2000, "count": 30, "ele": 2210,
+         "lat": 23.9, "lon": 121.4, "peaks": ["甲山", "乙山"], "days": good},
+        {"kind": "mid", "name": "新北市 1,000–1,499 m", "county": "新北市", "band": 1000, "count": 12, "ele": 1100,
+         "lat": 24.9, "lon": 121.6, "peaks": ["丙山"], "days": rainy},
+    ]}
+
+
+def test_hiking_weather_table_and_map_page(page: Page, server_url: str, api_calls: list):
+    install_mocks(page, api_calls)
+    page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps(_wx_payload(), ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="登山天氣").click()
+    grid = page.locator("#wxGrid")
+    expect(grid.locator("tbody tr")).to_have_count(2)                  # 預設只看百岳山區
+    expect(grid.locator("tbody th").first).to_contain_text("玉山群峰")
+    expect(grid.locator("button.cell.veto")).to_have_count(1)
+    expect(page.locator("#wxCounty")).to_be_hidden()
+    # 點第一天的日期排序：被排除的玉山群峰掉到最後
+    grid.locator("thead [data-wxsort='0']").click()
+    expect(grid.locator("tbody th").first).to_contain_text("合歡群峰")
+    # 點格子看原因
+    grid.locator("button.cell.veto").click()
+    expect(page.locator("#wxDetail")).to_contain_text("直接排除")
+    expect(page.locator("#wxDetail")).to_contain_text("行走時段雨量約 25 mm")
+    # 小百岳與縣市篩選
+    page.locator("#wxKind [data-wxkind='small']").click()
+    expect(page.locator("#wxDetail")).to_be_hidden()
+    expect(grid.locator("tbody tr")).to_have_count(2)
+    page.locator("#wxCounty").select_option("新北市")
+    expect(grid.locator("tbody tr")).to_have_count(1)
+    expect(grid.locator("tbody th")).to_contain_text("觀音山")
+    # 中級山的列名稱與座數
+    page.locator("#wxKind [data-wxkind='mid']").click()
+    expect(grid.locator("tbody th").first).to_contain_text("新北市 1,000–1,499 m")  # 由北到南
+    expect(grid.locator("tbody th").first).to_contain_text("12 座")
+    # 天氣地圖頁：統計與縣市平均
+    page.get_by_role("tab", name="天氣地圖").click()
+    stats = page.locator("#wmStats")
+    expect(stats.locator(".wmcounts")).to_have_text("適合 3 處、普通 0 處、不建議 3 處")
+    expect(stats.locator(".wmtop li").first).to_contain_text("92 分")
+    expect(stats.locator(".wmbars li")).to_have_count(3)                # 臺北市、新北市、花蓮縣
+    page.locator("#wmKinds [data-wmk='small']").click()
+    page.locator("#wmKinds [data-wmk='mid']").click()
+    expect(stats.locator(".wmbars li")).to_have_count(0)                # 百岳山區沒有縣市
+    page.locator("#wmKinds [data-wmk='baiyue']").click()
+    expect(stats).to_contain_text("請至少選一種山")
+    page.locator("#wmKinds [data-wmk='baiyue']").click()
+    page.locator("#wmDays [data-wmd='1']").click()
+    expect(stats.locator(".wmcounts")).to_have_text("適合 1 處、普通 1 處、不建議 0 處")
+    page.locator("#wmMetric [data-wm='pop']").click()
+    expect(page.locator("#wmLegend")).to_contain_text("80%+")
