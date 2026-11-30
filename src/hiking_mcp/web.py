@@ -94,6 +94,11 @@ def data_version() -> str:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
                 pass
+        # 處理資料的程式（過濾、補欄位）改了，輸出也會變，一起算進版本
+        try:
+            h.update(files("hiking_mcp").joinpath("extras.py").read_bytes())
+        except (FileNotFoundError, OSError):
+            pass
         _DATA_VERSION = h.hexdigest()[:12]
     return _DATA_VERSION
 
