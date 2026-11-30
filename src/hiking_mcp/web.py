@@ -30,7 +30,7 @@ from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
-from . import extras, weather
+from . import extras, google_food, weather
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
@@ -108,6 +108,8 @@ async def index(_: Request) -> HTMLResponse:
     if os.environ.get("HIKING_PUBLIC") == "1":
         html = html.replace('data-public="0"', 'data-public="1"', 1)
     html = html.replace('data-ver="0"', f'data-ver="{data_version()}"', 1)
+    if google_food.enabled():  # 有 Google 金鑰才顯示 Google 美食推薦
+        html = html.replace('data-google="0"', 'data-google="1"', 1)
     return HTMLResponse(html, headers={"Content-Security-Policy": _csp_for(html)})
 
 
@@ -459,6 +461,30 @@ async def api_poi_food(request: Request) -> Response:
     return Response(body, media_type="application/json", headers={"Cache-Control": "public, max-age=86400"})
 
 
+LIMIT_GOOGLE = (5, 3600)      # 每個 IP 每小時最多 5 次 Google 美食查詢（每次都可能計費；避免一個人用光大家的每日額度）
+
+
+async def api_poi_google(request: Request) -> Response:
+    """一個登山口附近的 Google 高評價餐廳（4.0 星以上、1,000 則評論以上）。只接受已知登山口，避免任意座標被拿來刷用量。"""
+    if not google_food.enabled():
+        return JSONResponse({"enabled": False}, status_code=404)
+    key = request.query_params.get("k", "")
+    if not _POI_KEY.fullmatch(key) or extras.poi_food(key) is None:
+        return JSONResponse({"error": "找不到這個登山口"}, status_code=404)
+    if not LIMITS.allow("google", _client_ip(request), *LIMIT_GOOGLE):
+        return _too_many()
+    lat, lon = (float(x) for x in key.split(","))
+    try:
+        places = await google_food.nearby(lat, lon)
+    except google_food.Unavailable as e:
+        msg = "今天的 Google 美食查詢次數已用完，明天再試。" if e.limited else "Google 美食推薦暫時取不到，請稍後再試。"
+        return JSONResponse({"error": msg}, status_code=503)
+    body = json.dumps({"places": places, "min_rating": google_food.MIN_RATING, "min_reviews": google_food.MIN_REVIEWS},
+                      ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    # 只讓使用者自己的瀏覽器短暫快取，不給中間的共用快取存
+    return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
+
+
 async def _progress_payload(climbed: dict) -> dict:
     try:
         summary = summarize(await _shared.baiyue(), climbed)
@@ -733,6 +759,7 @@ _routes = [
     Route("/api/names", api_names),
     Route("/api/poi", api_poi),
     Route("/api/poi/food", api_poi_food),
+    Route("/api/poi/google", api_poi_google),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

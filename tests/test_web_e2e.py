@@ -1358,3 +1358,30 @@ def test_trail_search_finds_duplicates_and_other_lists(page: Page, server_url: s
     search.fill("")                                                       # 沒有搜尋：重複的照舊不列
     search.fill("大坑")
     expect(lst).to_contain_text("大坑10號步道")
+
+
+def test_google_rated_food_in_food_sheet(page: Page, server_url: str, api_calls: list):
+    """伺服器有 Google 金鑰時，下山美食面板上方列出 Google 高評價餐廳，並標示來源 Google Maps。"""
+    install_mocks(page, api_calls)
+
+    def index(route: Route):
+        r = route.fetch()
+        route.fulfill(response=r, body=r.text().replace('data-google="0"', 'data-google="1"', 1))
+
+    page.route(server_url + "/", index)
+    places = [{"name": "<b>山腳</b>小吃", "type": "台灣餐廳", "rating": 4.6, "reviews": 3210, "address": "某路 1 號",
+               "url": "https://maps.google.com/?cid=123", "lat": 25.1, "lon": 121.5, "dist_km": 3.2}]
+    page.route("**/api/poi/google*", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                         body=json.dumps({"places": places}, ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="郊山步道").click()
+    page.locator("#trSearch").fill("七星山")
+    page.locator("#trList button.nm").first.click()
+    sheet = page.locator("#peakSheet")
+    sheet.locator("button[data-food]").first.click()
+    g = sheet.locator("#gFood")
+    expect(g).to_contain_text("Google 高評價美食")
+    expect(g.locator("li")).to_contain_text("<b>山腳</b>小吃")            # 店名當純文字
+    expect(g.locator("li")).to_contain_text("★ 4.6・3,210 則評論・台灣餐廳・3.2 公里")
+    expect(g.get_by_role("link", name="在 Google 地圖查看")).to_have_attribute("href", "https://maps.google.com/?cid=123")
+    expect(g.locator(".gattr")).to_have_text("Google Maps")

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-TW" data-public="0" data-ver="0">
+<html lang="zh-Hant-TW" data-public="0" data-ver="0" data-google="0">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -444,6 +444,12 @@
   .calib .fine { width: 100%; margin: 0; font-size: 12.5px; color: var(--muted); }
   .pace b { font-size: 18px; }
   .routecards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .gfood { margin: 4px 0 14px; }
+  .gfood h3 { margin: 0 0 4px; font-size: 1rem; }
+  /* Google Maps 來源標示：依 Google 規定用 Roboto 400、#5E5E5E，不改字、不換行 */
+  .gattr { font-family: Roboto, Arial, sans-serif; font-weight: 400; color: #5E5E5E; font-size: 12px; white-space: nowrap; margin: 6px 0 0; }
+  :root[data-theme="dark"] .gattr { color: #FFFFFF; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .gattr { color: #FFFFFF; } }
   .routecards li { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; }
   .routecards li:first-child { border-color: var(--plenty); }
   .routecards .rt { font-weight: 700; }
@@ -891,6 +897,7 @@
   const HIKE = "https://hike.taiwan.gov.tw/";
   // 公開部署版（HIKING_PUBLIC=1）沒有缺額通知：目前通知是全站共用、且靠本機 Windows 通知
   const PUBLIC = document.documentElement.dataset.public === "1";
+  const GOOGLE = document.documentElement.dataset.google === "1";  // 伺服器有 Google 金鑰才有高評價美食
   const DATA_VER = encodeURIComponent(document.documentElement.dataset.ver || "0");  // 資料版本：換版時避開瀏覽器快取
   if (PUBLIC) {
     document.querySelector("#tabWatch").hidden = true;
@@ -1208,7 +1215,10 @@
     hotNote: "溫泉位置來自 OpenStreetMap（natural=hot_spring，群眾標記，ODbL）；縣市依最近的已知地點估算。路線由 OSM 路網自動算出最近車道到溫泉的最短步行路徑，多半要下切溪谷、涉水，回程是上坡。標記不代表可以進入。",
     navVia: (b, n) => `先經 ${b}`, lastStore: (b, n, d, wc) => `進山前最後補給：${[b, n].filter(Boolean).join(" ")}（${wc === "yes" ? "有廁所" : "廁所未確認"}，離登山口約 ${d} 公里）`,
     wcNear: (d) => `登山口附近公廁（約 ${d} 公里）`,
-    foodBtn: (n) => `下山順路美食（${n}）`, foodTitle: (s) => `下山順路美食：${s}`, foodNone: "這個登山口往山下的方向，OpenStreetMap 上沒有標記的餐飲店家。",
+    foodBtn: (n) => `下山順路美食（${n}）`, foodBtnG: "下山美食推薦",
+    gfTitle: "Google 高評價美食", gfLoading: "查詢 Google 評價中…", gfSub: "Google 評分 4.0 以上、1,000 則評論以上，離登山口 20 公里內，依評分排序。",
+    gfNone: "這個登山口附近沒有符合條件（4.0 星以上、1,000 則評論以上）的餐廳。", gfOpen: "在 Google 地圖查看",
+    gfLine: (f) => [`★ ${f.rating.toFixed(1)}`, `${num(f.reviews)} 則評論`, f.type, `${f.dist_km} 公里`].filter(Boolean).join("・"), foodTitle: (s) => `下山順路美食：${s}`, foodNone: "這個登山口往山下的方向，OpenStreetMap 上沒有標記的餐飲店家。",
     foodReview: "Google 評價", foodNav: "導航", back: "返回", mapLoading: "地圖載入中…", mapFail: "地圖載入失敗，請直接用下面的清單。",
     foodNote: "店家來自 OpenStreetMap（ODbL），取登山口往最近便利商店（下山往鄉鎮）方向 1.5 公里走廊內，以直線近似，不是實際行車路線；沒有評分，評價與營業時間請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
     lgTrailhead: "登山口", lgStore: "便利商店", lgFood: "美食",
@@ -1260,7 +1270,10 @@
     hotNote: "Spring locations come from OpenStreetMap (natural=hot_spring, crowd-mapped, ODbL); the county is estimated from the nearest known place. Routes are the shortest walk from the nearest drivable road computed on the OSM path network, usually down into a valley with wading, and uphill on the way back. A mapped spring is not necessarily open to visitors.",
     navVia: (b, n) => `via ${b}`, lastStore: (b, n, d, wc) => `Last stop before the trail: ${[b, n].filter(Boolean).join(" ")} (${wc === "yes" ? "has toilets" : "toilets unconfirmed"}, about ${d} km from the trailhead)`,
     wcNear: (d) => `Public toilet near the trailhead (about ${d} km)`,
-    foodBtn: (n) => `Food on the way down (${n})`, foodTitle: (s) => `Food on the way down: ${s}`, foodNone: "OpenStreetMap has no eateries mapped on the way down from this trailhead.",
+    foodBtn: (n) => `Food on the way down (${n})`, foodBtnG: "Food nearby",
+    gfTitle: "Highly rated on Google", gfLoading: "Checking Google ratings…", gfSub: "Rated 4.0 or higher with at least 1,000 reviews on Google, within 20 km of the trailhead, best rated first.",
+    gfNone: "No restaurants near this trailhead are rated 4.0 or higher with at least 1,000 reviews.", gfOpen: "View on Google Maps",
+    gfLine: (f) => [`★ ${f.rating.toFixed(1)}`, `${num(f.reviews)} reviews`, f.type, `${f.dist_km} km`].filter(Boolean).join(" · "), foodTitle: (s) => `Food on the way down: ${s}`, foodNone: "OpenStreetMap has no eateries mapped on the way down from this trailhead.",
     foodReview: "Google reviews", foodNav: "Navigate", back: "Back", mapLoading: "Loading map…", mapFail: "The map couldn't load; use the list below.",
     foodNote: "Places come from OpenStreetMap (ODbL): within a 1.5 km corridor from the trailhead toward the nearest convenience store (the way down to town), as a straight-line approximation, not the actual driving route. There are no ratings; check reviews and opening hours with \"Google reviews\". Map © OpenFreeMap, © OpenStreetMap contributors.",
     lgTrailhead: "Trailhead", lgStore: "Convenience store", lgFood: "Food",
@@ -2521,8 +2534,8 @@
     const p = poiAt(lat, lon);
     const s = p?.store;
     let html = navLink(navUrl(lat, lon), s ? `${label}・${t("navVia", s.brand, s.name)}` : label);
-    if (p?.nf) {
-      html += `<button class="text-btn food" data-food="${esc(poiKey(lat, lon))}" data-title="${esc(title || "")}">${esc(t("foodBtn", p.nf))}</button>`;
+    if (p?.nf || (p && GOOGLE)) {
+      html += `<button class="text-btn food" data-food="${esc(poiKey(lat, lon))}" data-title="${esc(title || "")}">${esc(p.nf ? t("foodBtn", p.nf) : t("foodBtnG"))}</button>`;
     }
     if (s) html += `<span class="storeline">${esc(t("lastStore", s.brand, s.name, s.dist_km, s.toilet))}</span>`;
     if (p?.toilet) html += navLink(`https://www.google.com/maps/dir/?api=1&destination=${coord(p.toilet.lat)},${coord(p.toilet.lon)}`, t("wcNear", p.toilet.dist_km));
@@ -2552,9 +2565,32 @@
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header>` +
       `<div class="sheet-body"><button class="text-btn back">‹ ${esc(t("back"))}</button>` +
       `<div class="foodmap" id="foodMap"><p class="pnote">${esc(t("mapLoading"))}</p></div>` +
+      (GOOGLE ? `<section class="gfood" id="gFood" data-k="${esc(key)}" aria-live="polite"><h3>${esc(t("gfTitle"))}</h3>` +
+        `<p class="pnote">${esc(t("gfLoading"))}</p></section>` : "") +
       `<p class="maplegend"><i class="dot th"></i>${esc(t("lgTrailhead"))} <i class="dot st"></i>${esc(t("lgStore"))} <i class="dot fd"></i>${esc(t("lgFood"))}</p>` +
       list + `<p class="pnote">${esc(t("foodNote"))}</p></div>`);
+    if (GOOGLE) loadGoogleFood(key);
     drawFoodMap([lat, lon], p).catch(() => { const m = $("#foodMap"); if (m) m.innerHTML = `<p class="pnote">${esc(t("mapFail"))}</p>`; });
+  }
+  // Google 高評價美食：打開美食清單才查（每次查詢都可能計費），只用清單顯示，並標示來源 Google Maps
+  const GFOOD = new Map();
+  async function loadGoogleFood(key) {
+    let data = GFOOD.get(key), err = "";
+    if (!data) {
+      try { data = await getJSON(`/api/poi/google?k=${encodeURIComponent(key)}`); GFOOD.set(key, data); }
+      catch (e) { err = friendly(e); }
+    }
+    const box = $("#gFood");
+    if (!box || box.dataset.k !== key) return;  // 使用者已經離開這個面板
+    const places = data?.places || [];
+    const body = err ? `<p class="pnote">${esc(err)}</p>`
+      : !places.length ? `<p class="pnote">${esc(t("gfNone"))}</p>`
+      : `<ul class="routecards">${places.map((f, i) =>
+        `<li><span class="rt">${i + 1}. ${esc(f.name)}</span>` +
+        `<span class="rm">${esc(t("gfLine", f))}</span>` +
+        (f.address ? `<span class="rm">${esc(f.address)}</span>` : "") +
+        `<span class="linkrow">${ext(f.url, t("gfOpen"))}${navLink(`https://www.google.com/maps/dir/?api=1&destination=${coord(f.lat)},${coord(f.lon)}`, t("foodNav"))}</span></li>`).join("")}</ul>`;
+    box.innerHTML = `<h3>${esc(t("gfTitle"))}</h3><p class="pnote">${esc(t("gfSub"))}</p>${body}<p class="gattr">Google Maps</p>`;
   }
   // MapLibre：固定版本＋SRI（檔案被竄改瀏覽器就拒絕載入），只在打開美食地圖時才下載
   const ML = "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/";
