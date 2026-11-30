@@ -174,8 +174,26 @@ def test_outlook_caches_and_serves_stale_on_error(monkeypatch, fresh_cache):
     assert len(tries) == 1  # 失敗後 5 分鐘內不再打上游
     weather._cache.fc_retry = 0
     weather._cache.fc_at -= weather.STALE_MAX
-    with pytest.raises(httpx.ConnectError):
+    with pytest.raises(weather.UpstreamDown, match="ConnectError"):
         asyncio.run(weather.outlook())
+    assert len(tries) == 2
+    with pytest.raises(weather.UpstreamDown):  # 沒資料時 60 秒內直接回錯誤，不再打上游
+        asyncio.run(weather.outlook())
+    assert len(tries) == 2
+
+
+def test_upstream_reason_includes_status(monkeypatch, fresh_cache):
+    req = httpx.Request("GET", "https://api.open-meteo.com/v1/forecast?x=1")
+    resp = httpx.Response(429, json={"error": True, "reason": "Daily API request limit exceeded."}, request=req)
+
+    async def limited(_regs):
+        raise httpx.HTTPStatusError("429", request=req, response=resp)
+
+    monkeypatch.setattr(weather, "_fetch", limited)
+    r = TestClient(web.app).get("/api/weather")
+    assert r.status_code == 503 and r.headers["retry-after"] == "60"
+    assert r.json()["reason"] == "HTTP 429：Daily API request limit exceeded."
+    assert "open-meteo" not in r.text
 
 
 def test_api_weather_ok_and_503(monkeypatch, fresh_cache):
@@ -198,7 +216,7 @@ def test_api_weather_ok_and_503(monkeypatch, fresh_cache):
     async def boom(_regs):
         raise ValueError("天氣資料格式不符")
 
-    monkeypatch.setattr(weather, "_cache", weather._Cache())
+    monkeypatch.setattr(weather, "_cache", weather._Cache())  # 這個 ValueError 會變成 UpstreamDown("ValueError")
     monkeypatch.setattr(weather, "_fetch", boom)
     r = c.get("/api/weather")
     assert r.status_code == 503 and "格式" not in r.text

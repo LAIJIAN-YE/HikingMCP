@@ -432,7 +432,10 @@ async def api_weather(_: Request) -> Response:
     """百岳山區、小百岳、中級山未來 7 天的登山天氣評分（伺服器端快取 3 小時，瀏覽器快取 30 分鐘）。"""
     try:
         data = await weather.outlook()
-    except Exception:  # 上游掛掉或格式不符：不把內部錯誤細節丟給前端
+    except weather.UpstreamDown as e:  # reason 只有錯誤類型與狀態碼，方便判斷是不是被限流
+        return JSONResponse({"error": "天氣預報暫時取不到，請稍後再試。", "reason": e.reason}, status_code=503,
+                            headers={"Retry-After": str(weather.FAIL_WAIT)})
+    except Exception:  # 其他錯誤：不把內部細節丟給前端
         logging.getLogger(__name__).exception("天氣預報取得失敗")
         return JSONResponse({"error": "天氣預報暫時取不到，請稍後再試。"}, status_code=503)
     return Response(weather.web_body(data), media_type="application/json", headers={"Cache-Control": "public, max-age=1800"})

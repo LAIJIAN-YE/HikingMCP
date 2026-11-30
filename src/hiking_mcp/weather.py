@@ -337,12 +337,37 @@ async def _fetch_warnings(key: str) -> Warnings:
     return parse_warnings(data)
 
 
+FAIL_WAIT = 60  # 完全沒有資料時，失敗後 60 秒內直接回錯誤，不再打上游
+
+
+class UpstreamDown(Exception):
+    """Open-Meteo 抓不到而且沒有可用的舊資料；reason 只含錯誤類型、狀態碼與上游的簡短說明，不含網址。"""
+
+    def __init__(self, reason: str) -> None:
+        super().__init__(reason)
+        self.reason = reason
+
+
+def _reason(e: Exception) -> str:
+    if isinstance(e, httpx.HTTPStatusError):
+        why = ""
+        try:
+            body = e.response.json()
+            why = str(body.get("reason", ""))[:120] if isinstance(body, dict) else ""
+        except ValueError:
+            pass
+        return f"HTTP {e.response.status_code}" + (f"：{why}" if why else "")
+    return type(e).__name__
+
+
 class _Cache:
     def __init__(self) -> None:
         self.data: dict | None = None
         self.fcs: list[dict] | None = None
         self.fc_at = 0.0
         self.fc_retry = 0.0
+        self.fc_fail_until = 0.0
+        self.fc_error = ""
         self.warn: Warnings = {}
         self.warn_got: float | None = None  # 上次成功取得警特報的時間
         self.warn_next = 0.0
@@ -413,14 +438,19 @@ async def outlook() -> dict:
         warn_fresh = not key or now < _cache.warn_next
         if _cache.data is not None and fc_fresh and warn_fresh:
             return _cache.data
+        if _cache.fcs is None and now < _cache.fc_fail_until:
+            raise UpstreamDown(_cache.fc_error)
         regs = regions()
         if not fc_fresh:
             try:
                 _cache.fcs = await _fetch(regs)
                 _cache.fc_at = now
-            except (httpx.HTTPError, ValueError):
+            except (httpx.HTTPError, ValueError) as e:
                 if _cache.fcs is None or now - _cache.fc_at >= STALE_MAX:
-                    raise
+                    _cache.fcs, _cache.data = None, None
+                    _cache.fc_error, _cache.fc_fail_until = _reason(e), now + FAIL_WAIT
+                    log.warning("Open-Meteo 預報取得失敗：%s", _cache.fc_error)
+                    raise UpstreamDown(_cache.fc_error) from e
                 _cache.fc_retry = now + RETRY  # 先用舊資料，過一陣子再試，不要每個請求都打上游
         if key and not warn_fresh:
             try:
