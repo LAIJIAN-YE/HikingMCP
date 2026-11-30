@@ -272,13 +272,27 @@ def baiyue_approach() -> dict:
     return data
 
 
+OUTLYING_COUNTIES = {"澎湖縣", "金門縣", "連江縣"}
+# 本島縣市底下的離島（緯度、經度範圍）：綠島、蘭嶼、小琉球、龜山島
+OUTLYING_ISLANDS = ((22.62, 22.70, 121.45, 121.52), (21.98, 22.10, 121.48, 121.62),
+                    (22.31, 22.37, 120.34, 120.40), (24.83, 24.86, 121.93, 121.97))
+
+
+def on_main_island(county: str, lat: float, lon: float) -> bool:
+    """台灣本島（不含澎湖、金門、馬祖，以及綠島、蘭嶼、小琉球、龜山島）。"""
+    if county.replace("台", "臺") in OUTLYING_COUNTIES or lon < 119.9:
+        return False
+    return not any(a <= lat <= b and c <= lon <= d for a, b, c, d in OUTLYING_ISLANDS)
+
+
 @lru_cache(maxsize=1)
 def desserts() -> dict:
-    """全台冰品、豆花、傳統甜品店（scripts/build_desserts.py 產生）。"""
+    """台灣本島的冰品、豆花、傳統甜品店（scripts/build_desserts.py 產生；離島的店不列）。"""
     try:
         data = _load("desserts.json")
     except FileNotFoundError:
         return {"source": "", "note": "", "kinds": {}, "shops": []}
+    data["shops"] = [s for s in data["shops"] if on_main_island(s.get("county", ""), s["lat"], s["lon"])]
     for s in data["shops"]:
         s["nav_url"] = nav_url(s["lat"], s["lon"])
     return data

@@ -537,7 +537,7 @@ def search_more_trails(keyword: str = "", county: str = "", max_level: int = 6, 
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def search_desserts(keyword: str = "", county: str = "", kind: str = "", limit: int = 20) -> dict:
-    """查全台冰品、豆花、傳統甜品店（OpenStreetMap 標記）：名稱、類型、縣市、營業時間、Google 地圖導航。
+    """查台灣本島（不含離島）的冰品、豆花、傳統甜品店（OpenStreetMap 標記）：名稱、類型、縣市、營業時間、Google 地圖導航。
 
     Args:
         keyword: 店名關鍵字，例如「豆花」「冰果室」。

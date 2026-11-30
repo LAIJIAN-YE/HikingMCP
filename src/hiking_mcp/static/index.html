@@ -558,7 +558,7 @@
     <button class="park" data-park="林業署" aria-pressed="false"></button>
   </nav>
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
-  <div class="bigtitle" id="sweetsTitle" hidden><span data-i18n="sweetsTitle">冰品與豆花</span><small data-i18n="sweetsSub">全台豆花、剉冰、冰淇淋、芋圓仙草等傳統甜品店</small></div>
+  <div class="bigtitle" id="sweetsTitle" hidden><span data-i18n="sweetsTitle">冰品與豆花</span><small data-i18n="sweetsSub">台灣本島的豆花、剉冰、冰淇淋、芋圓仙草等傳統甜品店（不含離島）</small></div>
   <div class="bigtitle" id="planTitle" hidden><span data-i18n="planTitle">百岳行程規劃</span><small data-i18n="planSub">排山頭、選過夜點、切天數，算出每天要走多久</small></div>
   <div class="bigtitle" id="weatherTitle" hidden><span data-i18n="weatherTitle">哪天適合上山？</span><small data-i18n="weatherSub">百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分</small></div>
   <div class="bigtitle" id="wxmapTitle" hidden><span data-i18n="wxmapTitle">全台登山天氣圖</span><small data-i18n="wxmapSub">百岳山區、小百岳、中級山同一張地圖：選日期和指標，看哪裡適合上山</small></div>
@@ -1107,14 +1107,14 @@
   // 入園前幾天就截止申請，月底時本月幾乎沒有可申請的日子，所以 20 日以後預設看下個月
   const start = today.getDate() > 20 ? new Date(today.getFullYear(), today.getMonth() + 1, 1) : today;
   Object.assign(STR.zh, {
-    viewSweets: "冰品豆花", sweetsTitle: "冰品與豆花", sweetsSub: "全台豆花、剉冰、冰淇淋、芋圓仙草等傳統甜品店",
+    viewSweets: "冰品豆花", sweetsTitle: "冰品與豆花", sweetsSub: "台灣本島的豆花、剉冰、冰淇淋、芋圓仙草等傳統甜品店（不含離島）",
     swKind: "類型", swAll: "全部", sw_douhua: "豆花", sw_shaved: "剉冰／雪花冰", sw_icecream: "冰淇淋", sw_sweet: "傳統甜品",
     swSearch: "搜尋店名", swMore: "顯示更多", swCount: (a, n) => `全台 ${a} 家，符合 ${n} 家`, swEmpty: "沒有符合的店家。換個縣市或關鍵字試試。",
     swLoading: "讀取店家中…",
     swNote: "店家來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）：冰品店，以及名稱或料理類型是豆花、冰品、傳統甜品的店；縣市依 OSM 行政界判斷。OSM 是志工標記，不是完整名錄，也沒有評分，營業時間與是否還在營業請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
   });
   Object.assign(STR.en, {
-    viewSweets: "Shaved ice & tofu pudding", sweetsTitle: "Shaved ice & douhua", sweetsSub: "Tofu pudding, shaved ice, ice cream and traditional sweets across Taiwan",
+    viewSweets: "Shaved ice & tofu pudding", sweetsTitle: "Shaved ice & douhua", sweetsSub: "Tofu pudding, shaved ice, ice cream and traditional sweets on Taiwan's main island (outlying islands not included)",
     swKind: "Type", swAll: "All", sw_douhua: "Douhua", sw_shaved: "Shaved ice", sw_icecream: "Ice cream", sw_sweet: "Traditional sweets",
     swSearch: "Search a shop", swMore: "Show more", swCount: (a, n) => `${a} shops in Taiwan, ${n} match`, swEmpty: "No shops match. Try another county or keyword.",
     swLoading: "Loading shops…",

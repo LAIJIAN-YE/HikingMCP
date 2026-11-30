@@ -472,3 +472,12 @@ def test_trail_dupes_hidden_from_trails_list():
     assert 15 <= nf <= 40 and 150 <= no <= 300
     assert all(t["dup_of"].startswith(("小百岳 ", "中級山 ")) for t in forest + osm if t["dup_of"])
     assert any(t["name"] == "加里山登山步道" for t in extras.search_trails("加里山"))
+
+
+def test_desserts_main_island_only():
+    shops = extras.desserts()["shops"]
+    assert shops and not {s["county"] for s in shops} & {"澎湖縣", "金門縣", "連江縣"}
+    assert all(extras.on_main_island(s["county"], s["lat"], s["lon"]) for s in shops)
+    assert not extras.on_main_island("臺東縣", 22.05, 121.55)      # 蘭嶼
+    assert not extras.on_main_island("屏東縣", 22.34, 120.37)      # 小琉球
+    assert extras.on_main_island("臺東縣", 22.75, 121.15)          # 臺東市
