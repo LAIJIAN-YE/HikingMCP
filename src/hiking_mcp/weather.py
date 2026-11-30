@@ -3,8 +3,12 @@
 資料：Open-Meteo 逐時預報（免金鑰，CC BY 4.0），用每個山區最高點的座標與海拔查詢，
 不會送出任何使用者資料，只有固定的山區座標。
 
+天氣警特報：中央氣象署開放資料（W-C0033-001，各縣市目前生效的警特報）。需要環境變數
+CWA_API_KEY（本機可放在 .env）；沒有金鑰時只用 Open-Meteo。金鑰放在 HTTP header，不放網址。
+
 判斷分兩層：
-1. 直接排除（不建議出發）：前三天累積雨量太多、稜線陣風太強、行走時段雨量太大。
+1. 直接排除（不建議出發）：前三天累積雨量太多、稜線陣風太強、行走時段雨量太大，
+   或該縣市行走時段有大雨、豪雨、颱風特報。
 2. 其餘從 100 分扣分：降雨、午後雷雨、風、溫度、展望（雲量）、路況（前幾天的雨）。
 只看行走時段 05:00–14:00，因為台灣高山常有午後雷雨，一般建議中午前後下山。
 
@@ -16,15 +20,19 @@ from __future__ import annotations
 import asyncio
 import json
 import datetime as dt
+import logging
+import os
 import time
+from pathlib import Path
 from dataclasses import dataclass, field
+from functools import lru_cache
 
 import httpx
 
 from . import extras
 from .timeutil import stamp, today_tw
 
-SOURCE = "天氣預報：Open-Meteo.com（CC BY 4.0）"
+SOURCE = "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料"
 NOTE = (
     "以每個山區最高點的座標與海拔估算，只看 05:00–14:00 的行走時段。"
     "山區天氣變化快，這只是參考，出發前請以中央氣象署最新預報與警特報為準。"
@@ -47,6 +55,19 @@ VETO_GUST = 70.0  # km/h：稜線上很難站穩
 VETO_WALK_RAIN = 20.0  # mm：行走時段的雨量
 
 GOOD, FAIR = 80, 60
+
+# 中央氣象署警特報
+CWA_WARN_API = "https://opendata.cwa.gov.tw/api/v1/rest/datastore/W-C0033-001"
+WARN_TTL = 30 * 60  # 警特報更新得比預報快
+RETRY = 5 * 60  # 上游抓失敗時，5 分鐘後再試
+WARN_STALE = 2 * 3600  # 警特報超過 2 小時沒更新成功，就不再當作已套用
+WARN_PENALTY = 10  # 強風、低溫、濃霧等特報：扣分並顯示，不直接排除
+log = logging.getLogger(__name__)
+
+
+def warn_vetoes(phenomena: str) -> bool:
+    """大雨、豪雨、大豪雨、超大豪雨、颱風：直接排除。"""
+    return "雨" in phenomena or "颱風" in phenomena
 
 
 def _ramp(x: float, lo: float, hi: float) -> float:
@@ -75,8 +96,11 @@ class DayInput:
     rain72: float = 0.0
 
 
-def score_day(d: DayInput) -> dict:
-    """回傳 {score, level, reasons, summary}。level：good／fair／poor。"""
+def score_day(d: DayInput, alerts: list[str] | tuple = ()) -> dict:
+    """回傳 {score, level, reasons, summary}。level：good／fair／poor。
+
+    alerts：該地點所在縣市、這天行走時段生效的警特報現象，例如 ["豪雨", "陸上強風"]。
+    """
     pop = max(d.pop, default=0.0)
     rain = sum(d.rain)
     gust = max(d.gust, default=0.0)
@@ -93,6 +117,10 @@ def score_day(d: DayInput) -> dict:
         "cloud": round(cloud),
         "rain72": round(d.rain72),
     }
+    if alerts:
+        summary["warn"] = list(alerts)
+    severe = [a for a in alerts if warn_vetoes(a)]
+    mild = [a for a in alerts if not warn_vetoes(a)]
 
     # codes 給網頁依語言組字；reasons 是中文，給 MCP 工具直接用
     vetoes = []
@@ -102,6 +130,8 @@ def score_day(d: DayInput) -> dict:
         vetoes.append(("v_gust", f"陣風可達 {gust:.0f} km/h，稜線上很危險"))
     if rain >= VETO_WALK_RAIN:
         vetoes.append(("v_rain", f"行走時段雨量約 {rain:.0f} mm"))
+    if severe:
+        vetoes.insert(0, ("v_warn", f"中央氣象署發布{'、'.join(severe)}特報"))
     if vetoes:
         return {"score": 0, "level": "poor", "veto": True, "codes": [c for c, _ in vetoes],
                 "reasons": [r for _, r in vetoes], "summary": summary}
@@ -116,9 +146,10 @@ def score_day(d: DayInput) -> dict:
          "cold" if cold < 0 else "hot", f"體感低溫 {cold:.0f}°C" if cold < 0 else f"體感高溫 {hot:.0f}°C"),
         (15 * _ramp(cloud, 30, 90), "cloud", f"雲量 {cloud:.0f}%，展望可能不好"),
         (10 * _ramp(d.rain72, 20, 150), "wet", f"前三天累積雨量約 {d.rain72:.0f} mm，路面濕滑"),
+        (WARN_PENALTY if mild else 0, "warn", f"中央氣象署發布{'、'.join(mild)}特報"),
     ]
     score = round(100 - sum(p[0] for p in pens))
-    top = [p for p in sorted(pens, key=lambda x: -x[0]) if p[0] >= 3][:3]
+    top = [p for p in sorted(pens, key=lambda x: (x[1] != "warn", -x[0])) if p[0] >= 3][:3]  # 特報一定列出
     level = "good" if score >= GOOD else "fair" if score >= FAIR else "poor"
     return {"score": score, "level": level, "veto": False, "codes": [c for _, c, _ in top],
             "reasons": [r for _, _, r in top], "summary": summary}
@@ -140,8 +171,10 @@ def _baiyue_regions() -> list[dict]:
         if not pts:
             continue
         top = max(pts, key=lambda n: n["ele"])
-        r = merged.setdefault(g["name"], {"kind": "baiyue", "name": g["name"], "county": "", "peaks": [], "ele": -1})
+        r = merged.setdefault(g["name"], {"kind": "baiyue", "name": g["name"], "county": "", "counties": [],
+                                          "peaks": [], "ele": -1})
         r["peaks"] += [x for x in g["peaks"] if x not in r["peaks"]]
+        r["counties"] += [c for c in _counties_near(pts) if c not in r["counties"]]
         if top["ele"] > r["ele"]:
             r.update(lat=round(top["lat"], 4), lon=round(top["lon"], 4), ele=int(top["ele"]))
     return list(merged.values())
@@ -149,6 +182,17 @@ def _baiyue_regions() -> list[dict]:
 
 def _county(s: str) -> str:
     return (s or "").split("、")[0].replace("台", "臺").strip()
+
+
+def _counties_near(pts: list[dict]) -> list[str]:
+    """百岳山區跨好幾個縣市：每個路網點取最近的中級山所在縣市（用來對應縣市警特報）。"""
+    mids = [(m["lat"], m["lon"], m["county"]) for m in extras.mid_peaks()["peaks"] if m.get("county")]
+    out: list[str] = []
+    for n in pts[:: max(1, len(pts) // 25)]:  # 抽樣就夠了
+        c = min(mids, key=lambda m: (m[0] - n["lat"]) ** 2 + (m[1] - n["lon"]) ** 2)[2]
+        if c not in out:
+            out.append(c)
+    return out
 
 
 def _small_regions() -> list[dict]:
@@ -159,6 +203,7 @@ def _small_regions() -> list[dict]:
         if c.get("lat") is None or c.get("lon") is None or not x.get("height_m"):
             continue
         out.append({"kind": "small", "name": x["name"], "county": _county(x.get("district", "")),
+                    "counties": [c.replace("台", "臺").strip() for c in x.get("district", "").split("、") if c.strip()],
                     "peaks": [x["name"]], "lat": round(c["lat"], 4), "lon": round(c["lon"], 4),
                     "ele": int(x["height_m"])})
     return out
@@ -180,15 +225,20 @@ def _mid_regions() -> list[dict]:
         clon = sum(p["lon"] for p in pts) / len(pts)
         rep_ = min(pts, key=lambda p: (p["lat"] - clat) ** 2 + (p["lon"] - clon) ** 2)
         names = [p["name"] for p in sorted(pts, key=lambda p: -p["ele"])]
-        out.append({"kind": "mid", "name": f"{county} {band:,}–{band + 499:,} m", "county": county,
+        out.append({"kind": "mid", "name": f"{county} {band:,}–{band + 499:,} m", "county": county, "counties": [county],
                     "band": band, "count": len(pts), "rep": rep_["name"], "peaks": names[:MID_PEAKS_SHOWN],
                     "lat": round(rep_["lat"], 4), "lon": round(rep_["lon"], 4), "ele": int(rep_["ele"])})
     return out
 
 
+@lru_cache(maxsize=1)
+def _regions() -> tuple[dict, ...]:
+    return tuple(_baiyue_regions() + _small_regions() + _mid_regions())
+
+
 def regions() -> list[dict]:
     """百岳山區、小百岳、中級山（依縣市與海拔帶分組）要評分的地點。"""
-    return _baiyue_regions() + _small_regions() + _mid_regions()
+    return list(_regions())  # 靜態資料算一次就好（約 0.4 秒）
 
 
 def days_from_hourly(hourly: dict, first: dt.date, days: int = DAYS) -> list[tuple[dt.date, DayInput]]:
@@ -229,10 +279,73 @@ def days_from_hourly(hourly: dict, first: dt.date, days: int = DAYS) -> list[tup
     return out
 
 
+Warnings = dict[str, list[tuple[str, dt.datetime, dt.datetime]]]
+
+
+def parse_warnings(payload: dict) -> Warnings:
+    """W-C0033-001 → {縣市: [(現象, 開始, 結束)]}，時間是台灣時間（不含時區）。"""
+    out: Warnings = {}
+    locs = ((payload or {}).get("records") or {}).get("location") or []
+    for loc in locs:
+        name = str(loc.get("locationName") or "").replace("台", "臺")
+        hz = ((loc.get("hazardConditions") or {}).get("hazards")) or []
+        for h in hz if isinstance(hz, list) else []:
+            info, vt = h.get("info") or {}, h.get("validTime") or {}
+            try:
+                start = dt.datetime.strptime(vt["startTime"], "%Y-%m-%d %H:%M:%S")
+                end = dt.datetime.strptime(vt["endTime"], "%Y-%m-%d %H:%M:%S")
+            except (KeyError, TypeError, ValueError):
+                continue
+            phen = str(info.get("phenomena") or "").strip()
+            if name and phen:
+                out.setdefault(name, []).append((phen, start, end))
+    return out
+
+
+def active_alerts(warnings: Warnings, counties: list[str], day: dt.date) -> list[str]:
+    """這些縣市在 day 的行走時段（05:00–14:00）有效的特報現象。"""
+    w0 = dt.datetime.combine(day, dt.time(WALK_START))
+    w1 = dt.datetime.combine(day, dt.time(WALK_END))
+    out: list[str] = []
+    for c in counties:
+        for phen, start, end in warnings.get(c, []):
+            if start < w1 and end > w0 and phen not in out:
+                out.append(phen)
+    return out
+
+
+def _cwa_key() -> str:
+    """環境變數 CWA_API_KEY；本機開發時也讀目前目錄或專案根目錄（src 的上一層）的 .env。"""
+    key = os.environ.get("CWA_API_KEY", "").strip()
+    for env in (Path.cwd() / ".env", Path(__file__).resolve().parents[2] / ".env"):
+        if key:
+            break
+        if env.is_file():
+            for line in env.read_text(encoding="utf-8").splitlines():
+                if line.startswith("CWA_API_KEY="):
+                    key = line.split("=", 1)[1].strip()
+    return key
+
+
+async def _fetch_warnings(key: str) -> Warnings:
+    async with httpx.AsyncClient(timeout=20.0, headers={"User-Agent": "hiking-mcp", "Authorization": key}) as c:
+        r = await c.get(CWA_WARN_API, params={"format": "JSON"})
+        r.raise_for_status()
+        data = r.json()
+    if not isinstance(data, dict) or str(data.get("success")).lower() != "true":
+        raise ValueError("警特報資料格式不符")
+    return parse_warnings(data)
+
+
 class _Cache:
     def __init__(self) -> None:
         self.data: dict | None = None
-        self.at = 0.0
+        self.fcs: list[dict] | None = None
+        self.fc_at = 0.0
+        self.fc_retry = 0.0
+        self.warn: Warnings = {}
+        self.warn_got: float | None = None  # 上次成功取得警特報的時間
+        self.warn_next = 0.0
         self.lock = asyncio.Lock()
 
 
@@ -270,33 +383,56 @@ async def _fetch_chunk(c: httpx.AsyncClient, regs: list[dict]) -> list[dict]:
     return data
 
 
-def build_outlook(regs: list[dict], forecasts: list[dict], first: dt.date) -> dict:
+def build_outlook(regs: list[dict], forecasts: list[dict], first: dt.date,
+                  warnings: Warnings | None = None, warnings_ok: bool = False, warnings_enabled: bool = False) -> dict:
+    warnings = warnings or {}
     out = []
     for reg, fc in zip(regs, forecasts):
         hourly = fc.get("hourly") if isinstance(fc, dict) else None
+        counties = reg.get("counties") or ([reg["county"]] if reg.get("county") else [])
         days = [
-            {"date": day.isoformat(), **score_day(d)}
+            {"date": day.isoformat(), **score_day(d, active_alerts(warnings, counties, day))}
             for day, d in days_from_hourly(hourly or {}, first)
         ]
         out.append({**reg, "days": days})
-    return {"source": SOURCE, "note": NOTE, "updated": stamp(), "regions": out}
+    return {"source": SOURCE, "note": NOTE, "updated": stamp(), "warnings_enabled": warnings_enabled,
+            "warnings_checked": warnings_ok, "regions": out}
 
 
 async def outlook() -> dict:
-    """百岳山區、小百岳、中級山未來 7 天的評分（伺服器端快取 3 小時）。上游失敗時會丟出例外。"""
+    """百岳山區、小百岳、中級山未來 7 天的評分。
+
+    預報快取 3 小時、警特報快取 30 分鐘，任一個更新就重算。預報抓不到時用 12 小時內的舊資料，
+    再舊就丟出例外；警特報抓不到時沿用 2 小時內的上一份，再舊就不套用，並在 warnings_checked 標示。
+    上游失敗後 5 分鐘內不重試。
+    """
     async with _cache.lock:
-        age = time.monotonic() - _cache.at
-        if _cache.data is not None and age < TTL:
+        now = time.monotonic()
+        key = _cwa_key()
+        fc_fresh = _cache.fcs is not None and (now - _cache.fc_at < TTL or now < _cache.fc_retry)
+        warn_fresh = not key or now < _cache.warn_next
+        if _cache.data is not None and fc_fresh and warn_fresh:
             return _cache.data
         regs = regions()
-        try:
-            fcs = await _fetch(regs)
-        except (httpx.HTTPError, ValueError):
-            if _cache.data is not None and age < STALE_MAX:
-                return _cache.data
-            raise
-        _cache.data = build_outlook(regs, fcs, today_tw())
-        _cache.at = time.monotonic()
+        if not fc_fresh:
+            try:
+                _cache.fcs = await _fetch(regs)
+                _cache.fc_at = now
+            except (httpx.HTTPError, ValueError):
+                if _cache.fcs is None or now - _cache.fc_at >= STALE_MAX:
+                    raise
+                _cache.fc_retry = now + RETRY  # 先用舊資料，過一陣子再試，不要每個請求都打上游
+        if key and not warn_fresh:
+            try:
+                _cache.warn = await _fetch_warnings(key)
+                _cache.warn_got = now
+                _cache.warn_next = now + WARN_TTL
+            except (httpx.HTTPError, ValueError) as e:
+                # 只記錯誤類型：例外訊息可能帶有請求內容，不寫進記錄
+                log.warning("中央氣象署警特報取得失敗：%s", type(e).__name__)
+                _cache.warn_next = now + RETRY
+        checked = bool(key) and _cache.warn_got is not None and now - _cache.warn_got < WARN_STALE
+        _cache.data = build_outlook(regs, _cache.fcs, today_tw(), _cache.warn if checked else {}, checked, bool(key))
         return _cache.data
 
 
@@ -351,6 +487,8 @@ def web_body(data: dict) -> bytes:
     if _web["src"] is not data:
         slim = {
             "updated": data["updated"],
+            "warnings_enabled": data.get("warnings_enabled", False),
+            "warnings_checked": data.get("warnings_checked", False),
             "regions": [
                 {
                     **{k: r[k] for k in ("kind", "name", "county", "ele", "lat", "lon") if k in r},

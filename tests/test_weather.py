@@ -144,6 +144,7 @@ def test_build_outlook_and_pick(monkeypatch):
 def fresh_cache(monkeypatch):
     monkeypatch.setattr(weather, "_cache", weather._Cache())
     monkeypatch.setattr(weather, "today_tw", lambda: DAY0)
+    monkeypatch.setattr(weather, "_cwa_key", lambda: "")  # 預設不連中央氣象署
 
 
 def test_outlook_caches_and_serves_stale_on_error(monkeypatch, fresh_cache):
@@ -159,13 +160,20 @@ def test_outlook_caches_and_serves_stale_on_error(monkeypatch, fresh_cache):
     b = asyncio.run(weather.outlook())
     assert a is b and len(calls) == 1
 
+    tries = []
+
     async def boom(_regs):
+        tries.append(1)
         raise httpx.ConnectError("down")
 
     monkeypatch.setattr(weather, "_fetch", boom)
-    weather._cache.at -= weather.TTL + 1  # 過期，但還在可用舊資料的時間內
-    assert asyncio.run(weather.outlook()) is a
-    weather._cache.at -= weather.STALE_MAX
+    weather._cache.fc_at -= weather.TTL + 1  # 過期，但還在可用舊資料的時間內
+    c = asyncio.run(weather.outlook())
+    assert c["regions"] == a["regions"] and len(tries) == 1
+    asyncio.run(weather.outlook())
+    assert len(tries) == 1  # 失敗後 5 分鐘內不再打上游
+    weather._cache.fc_retry = 0
+    weather._cache.fc_at -= weather.STALE_MAX
     with pytest.raises(httpx.ConnectError):
         asyncio.run(weather.outlook())
 
@@ -209,3 +217,136 @@ def test_mcp_tool(monkeypatch, fresh_cache):
     assert "error" in asyncio.run(server.get_hiking_weather(kind="hill"))
     r = asyncio.run(server.get_hiking_weather(date="2026-12-01", kind="mid", county="南投"))
     assert r["ranking"] and all(x["kind"] == "mid" for x in r["ranking"])
+
+
+# ------------------------------------------------------------ 中央氣象署警特報
+
+def _warn_payload(*items):
+    """items：(縣市, 現象, 開始, 結束)"""
+    locs = {}
+    for c, phen, a, b in items:
+        locs.setdefault(c, []).append({"info": {"language": "zh-TW", "phenomena": phen, "significance": "特報"},
+                                       "validTime": {"startTime": a, "endTime": b}})
+    return {"success": "true", "records": {"location": [
+        {"locationName": c, "geocode": 1.0, "hazardConditions": {"hazards": hz}} for c, hz in locs.items()
+    ] + [{"locationName": "雲林縣", "hazardConditions": {"hazards": []}}]}}
+
+
+def test_parse_warnings_and_window_overlap():
+    w = weather.parse_warnings(_warn_payload(
+        ("新北市", "陸上強風", "2026-12-01 00:00:00", "2026-12-01 23:00:00"),
+        ("台東縣", "豪雨", "2026-12-01 15:00:00", "2026-12-02 06:00:00"),   # 「台」改成「臺」
+        ("花蓮縣", "低溫", "壞掉的時間", "2026-12-02 06:00:00"),             # 時間格式錯就略過
+    ))
+    assert set(w) == {"新北市", "臺東縣"}
+    d1, d2 = dt.date(2026, 12, 1), dt.date(2026, 12, 2)
+    assert weather.active_alerts(w, ["臺北市", "新北市"], d1) == ["陸上強風"]
+    assert weather.active_alerts(w, ["臺東縣"], d1) == []          # 15:00 開始，行走時段已結束
+    assert weather.active_alerts(w, ["臺東縣"], d2) == ["豪雨"]    # 隔天 06:00 前仍有效
+    assert weather.active_alerts(w, ["雲林縣"], d1) == []
+    assert weather.parse_warnings({}) == {} and weather.parse_warnings(None) == {}
+
+
+def test_warning_veto_and_penalty():
+    base = dict(pop=[0], rain=[0], gust=[10], feel=[10], cloud=[0])
+    heavy = weather.score_day(weather.DayInput(**base), ["大雨"])
+    assert heavy["veto"] and heavy["codes"][0] == "v_warn" and "大雨特報" in heavy["reasons"][0]
+    assert weather.score_day(weather.DayInput(**base), ["颱風"])["veto"]
+    wind = weather.score_day(weather.DayInput(**base), ["陸上強風"])
+    assert not wind["veto"] and wind["score"] == 100 - weather.WARN_PENALTY
+    assert wind["codes"][0] == "warn" and wind["summary"]["warn"] == ["陸上強風"]
+    assert "warn" not in weather.score_day(weather.DayInput(**base))["summary"]
+
+
+def test_every_region_has_counties():
+    regs = weather.regions()
+    assert all(r["counties"] for r in regs)
+    yushan = next(r for r in regs if r["name"] == "玉山群峰")
+    assert {"南投縣", "嘉義縣"} & set(yushan["counties"])
+    tun = next(r for r in regs if r["name"] == "大屯山")
+    assert tun["counties"] == ["臺北市", "新北市"]
+
+
+def test_outlook_applies_warnings_and_handles_failure(monkeypatch, fresh_cache):
+    regs, fcs = _fake_outlook(monkeypatch)
+
+    async def ok(_regs):
+        return fcs
+
+    calls = []
+
+    async def warns(key):
+        calls.append(key)
+        return weather.parse_warnings(_warn_payload(("南投縣", "豪雨", "2026-12-01 00:00:00", "2026-12-01 23:00:00")))
+
+    monkeypatch.setattr(weather, "_fetch", ok)
+    monkeypatch.setattr(weather, "_fetch_warnings", warns)
+    monkeypatch.setattr(weather, "_cwa_key", lambda: "TEST-KEY")
+    data = asyncio.run(weather.outlook())
+    assert data["warnings_checked"] and data["warnings_enabled"] and calls == ["TEST-KEY"]
+    mid_nt = [r for r in data["regions"] if r["kind"] == "mid" and r["county"] == "南投縣"]
+    assert mid_nt and all(r["days"][0]["veto"] and r["days"][0]["codes"][0] == "v_warn" for r in mid_nt)
+    assert all(not r["days"][1]["veto"] for r in mid_nt)  # 隔天沒有特報
+    yushan = next(r for r in data["regions"] if r["name"] == "玉山群峰")
+    assert yushan["days"][0]["veto"]                      # 百岳山區跨到南投縣
+    # 30 分鐘內不重抓；過期後抓失敗：沿用舊的特報、5 分鐘內不再試
+    asyncio.run(weather.outlook())
+    assert len(calls) == 1
+
+    async def down(key):
+        calls.append(key)
+        raise httpx.ConnectError("down")
+
+    monkeypatch.setattr(weather, "_fetch_warnings", down)
+    weather._cache.warn_next = 0
+    again = asyncio.run(weather.outlook())
+    assert again["warnings_checked"] and len(calls) == 2
+    asyncio.run(weather.outlook())
+    assert len(calls) == 2
+    # 超過 2 小時都沒成功：不再套用，也標示沒有檢查
+    weather._cache.warn_next = 0
+    weather._cache.warn_got -= weather.WARN_STALE
+    stale = asyncio.run(weather.outlook())
+    assert not stale["warnings_checked"] and stale["warnings_enabled"]
+    assert not any(d["veto"] for r in stale["regions"] for d in r["days"] if r["county"] == "南投縣")
+
+
+def test_no_key_means_no_warning_request(monkeypatch, fresh_cache):
+    regs, fcs = _fake_outlook(monkeypatch)
+
+    async def ok(_regs):
+        return fcs
+
+    async def never(key):
+        raise AssertionError("沒有金鑰時不該呼叫中央氣象署")
+
+    monkeypatch.setattr(weather, "_fetch", ok)
+    monkeypatch.setattr(weather, "_fetch_warnings", never)
+    d = asyncio.run(weather.outlook())
+    assert d["warnings_checked"] is False and d["warnings_enabled"] is False
+
+
+def test_cwa_key_from_env_or_dotenv(monkeypatch, tmp_path):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.delenv("CWA_API_KEY", raising=False)
+    monkeypatch.setattr(weather, "__file__", str(tmp_path / "pkg" / "src" / "weather.py"))  # 不讀到真正專案的 .env
+    assert weather._cwa_key() == ""
+    (tmp_path / ".env").write_text("# 註解\nCWA_API_KEY=CWA-FROM-FILE\n", encoding="utf-8")
+    assert weather._cwa_key() == "CWA-FROM-FILE"
+    monkeypatch.setenv("CWA_API_KEY", "CWA-FROM-ENV")
+    assert weather._cwa_key() == "CWA-FROM-ENV"
+
+
+def test_warning_request_sends_key_in_header(monkeypatch):
+    seen = {}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen["auth"] = request.headers.get("authorization")
+        seen["url"] = str(request.url)
+        return httpx.Response(200, json=_warn_payload(("基隆市", "陸上強風", "2026-12-01 00:00:00", "2026-12-01 23:00:00")))
+
+    real = httpx.AsyncClient
+    monkeypatch.setattr(weather.httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
+    w = asyncio.run(weather._fetch_warnings("CWA-SECRET"))
+    assert seen["auth"] == "CWA-SECRET" and "CWA-SECRET" not in seen["url"]   # 金鑰不放網址
+    assert w["基隆市"][0][0] == "陸上強風"
