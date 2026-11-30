@@ -93,6 +93,14 @@ def test_google_error_codes_logged_safely(g, monkeypatch):
     assert e.value.reason == "HTTP 400 INVALID_ARGUMENT API_KEY_INVALID location_bias.circle.radius"
 
 
+def test_error_message_masks_keys_and_urls():
+    msg = "Key G-TEST-KEY and AIzaSyABC_def-123 denied.\nSee https://console.cloud.google.com/x?project=1 now"
+    r = httpx.Response(403, json={"error": {"message": msg}})
+    out = google_food._error_message(r, "G-TEST-KEY")
+    assert out == "Key <key> and <key> denied. See <url> now"
+    assert google_food._error_message(httpx.Response(500, text="oops"), "k") == ""
+
+
 def test_api_endpoint(g):
     c = TestClient(web.app)
     r = c.get(f"/api/poi/google?k={TH}")

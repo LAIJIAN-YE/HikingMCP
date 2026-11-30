@@ -21,6 +21,7 @@ import asyncio
 import logging
 import math
 import os
+import re
 import time
 from functools import lru_cache
 from pathlib import Path
@@ -142,6 +143,19 @@ def _error_codes(r: httpx.Response) -> list[str]:
     return list(dict.fromkeys(ok))[:5]
 
 
+def _error_message(r: httpx.Response, key: str) -> str:
+    """Google 錯誤說明：遮掉金鑰、任何 AIza 開頭的字串和網址，只留一行、最多 200 字。"""
+    try:
+        msg = str((r.json().get("error") or {}).get("message") or "")
+    except (ValueError, AttributeError):
+        return ""
+    if key:
+        msg = msg.replace(key, "<key>")
+    msg = re.sub(r"AIza[0-9A-Za-z_\-]+", "<key>", msg)
+    msg = re.sub(r"https?://\S+", "<url>", msg)
+    return " ".join(msg.split())[:200]
+
+
 async def _search(key: str, lat: float, lon: float) -> list[dict]:
     body = {
         "textQuery": "餐廳",
@@ -156,7 +170,8 @@ async def _search(key: str, lat: float, lon: float) -> list[dict]:
     async with httpx.AsyncClient(timeout=20.0) as c:
         r = await c.post(API, json=body, headers=headers)
     if r.status_code != 200:
-        # 只記狀態碼和 Google 的錯誤代碼／欄位名：原文訊息可能帶有請求細節
+        # 只記狀態碼、Google 的錯誤代碼／欄位名，和遮掉金鑰與網址的錯誤說明
+        log.warning("Google Places 錯誤說明：%s", _error_message(r, key))
         raise Unavailable(f"HTTP {r.status_code}" + "".join(f" {c}" for c in _error_codes(r)))
     try:
         return pick(r.json(), lat, lon)
