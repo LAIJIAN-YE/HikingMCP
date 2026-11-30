@@ -368,3 +368,140 @@ def test_warning_request_sends_key_in_header(monkeypatch):
     w = asyncio.run(weather._fetch_warnings("CWA-SECRET"))
     assert seen["auth"] == "CWA-SECRET" and "CWA-SECRET" not in seen["url"]   # 金鑰不放網址
     assert w["基隆市"][0][0] == "陸上強風"
+
+
+# ------------------------------------------------------------ 備援：中央氣象署鄉鎮一週預報
+
+def _town_payload(county="南投縣", towns=(("信義鄉", 23.6, 120.95),), blocks=None):
+    """blocks：[(開始時間, 降雨機率或 "-", 最低體感, 最高體感, 風速 m/s, 天氣現象, 代碼)]"""
+    blocks = blocks or [("2026-12-01T06:00:00+08:00", "10", "12", "20", "3", "晴時多雲", "02")]
+
+    def el(name, key, idx):
+        return {"ElementName": name, "Time": [{"StartTime": b[0], "EndTime": "x", "ElementValue": [{key: b[idx]}]} for b in blocks]}
+
+    def wx():
+        return {"ElementName": "天氣現象", "Time": [{"StartTime": b[0], "EndTime": "x",
+                                                    "ElementValue": [{"Weather": b[5], "WeatherCode": b[6]}]} for b in blocks]}
+    return {"success": "true", "records": {"Locations": [{"LocationsName": county, "Location": [
+        {"LocationName": n, "Latitude": str(la), "Longitude": str(lo), "WeatherElement": [
+            el("12小時降雨機率", "ProbabilityOfPrecipitation", 1), el("最低體感溫度", "MinApparentTemperature", 2),
+            el("最高體感溫度", "MaxApparentTemperature", 3), el("風速", "WindSpeed", 4), wx()]}
+        for n, la, lo in towns]}]}}
+
+
+def test_parse_cwa_towns_and_days():
+    towns = weather.parse_cwa_towns([_town_payload(blocks=[
+        ("2026-12-01T06:00:00+08:00", "20", "12", "20", "5", "多雲", "04"),
+        ("2026-12-01T18:00:00+08:00", "90", "8", "10", "9", "大雨", "11"),          # 晚上的不算
+        ("2026-12-02T06:00:00+08:00", "-", "12", "20", "3", "多雲短暫陣雨", "08"),   # 沒給降雨機率
+        ("2026-12-03T06:00:00+08:00", "80", "12", "20", "3", "陰有大雨", "12"),
+        ("2026-12-04T06:00:00+08:00", "40", "12", "20", "3", "午後短暫雷陣雨", "15"),
+    ])])
+    assert len(towns) == 1 and towns[0]["county"] == "南投縣"
+    days = dict(weather.cwa_days(towns[0], 3200, dt.date(2026, 12, 1)))
+    assert len(days) == 4
+    d1 = days[dt.date(2026, 12, 1)]
+    assert d1.pop == [20] and d1.cloud == [70] and d1.rain == [0.0]
+    assert d1.feel == pytest.approx([12 - 18, 20 - 18])         # 海拔 3200 m 比 200 m 低約 18°C
+    assert d1.gust == pytest.approx([5 * 3.6 * (1.6 + 0.64)])    # 風速換算成粗估陣風
+    assert days[dt.date(2026, 12, 2)].pop == [40.0]               # 「短暫」陣雨推估 40%
+    assert weather.score_day(days[dt.date(2026, 12, 3)])["veto"]  # 大雨直接排除
+    assert days[dt.date(2026, 12, 4)].cape == [1500.0]            # 雷陣雨視為午後雷雨
+    assert weather.nearest_town(towns, 23.5, 121.0)["name"] == "信義鄉"
+    assert weather.nearest_town([], 0, 0) is None
+
+
+def _limited():
+    req = httpx.Request("GET", "https://api.open-meteo.com/v1/forecast")
+    resp = httpx.Response(429, json={"reason": "Daily API request limit exceeded."}, request=req)
+    return httpx.HTTPStatusError("429", request=req, response=resp)
+
+
+def _all_towns():
+    """每個縣市各放一個鄉鎮（剛好是各地點附近），讓 parse 後超過 300 個。"""
+    regs = weather.regions()
+    pts = [(f"鄉{i}", r["lat"], r["lon"]) for i, r in enumerate(regs)] * 2
+    return weather.parse_cwa_towns([_town_payload(towns=pts, blocks=[
+        (f"2026-12-{d:02d}T06:00:00+08:00", "10", "15", "22", "2", "晴", "01") for d in range(1, 8)])])
+
+
+def test_outlook_falls_back_to_cwa_when_open_meteo_limited(monkeypatch, fresh_cache):
+    regs, fcs = _fake_outlook(monkeypatch)
+    om_calls, cwa_calls = [], []
+
+    async def limited(_regs):
+        om_calls.append(1)
+        raise _limited()
+
+    async def towns(key):
+        cwa_calls.append(key)
+        return _all_towns()
+
+    monkeypatch.setattr(weather, "_fetch", limited)
+    monkeypatch.setattr(weather, "_fetch_cwa_towns", towns)
+    monkeypatch.setattr(weather, "_fetch_warnings", lambda key: asyncio.sleep(0, {}))
+    monkeypatch.setattr(weather, "_cwa_key", lambda: "TEST-KEY")
+    data = asyncio.run(weather.outlook())
+    assert data["forecast_source"] == "cwa" and data["source"].startswith("天氣預報：中央氣象署")
+    assert all(len(r["days"]) == 7 for r in data["regions"])
+    body = TestClient(web.app).get("/api/weather").json()
+    assert body["forecast_source"] == "cwa"
+    # 額度用完：1 小時內不再打 Open-Meteo，也不重抓鄉鎮預報
+    asyncio.run(weather.outlook())
+    assert len(om_calls) == 1 and len(cwa_calls) == 1
+    # 1 小時後 Open-Meteo 恢復：換回 Open-Meteo
+    weather._cache.fc_retry = 0
+    weather._cache.fc_at -= weather.CWA_TTL
+
+    async def ok(_regs):
+        om_calls.append(1)
+        return fcs
+
+    monkeypatch.setattr(weather, "_fetch", ok)
+    back = asyncio.run(weather.outlook())
+    assert back["forecast_source"] == "open-meteo" and len(om_calls) == 2
+
+
+def test_outlook_fails_when_both_sources_down(monkeypatch, fresh_cache):
+    async def limited(_regs):
+        raise _limited()
+
+    async def cwa_down(key):
+        raise httpx.ConnectError("down")
+
+    monkeypatch.setattr(weather, "_fetch", limited)
+    monkeypatch.setattr(weather, "_fetch_cwa_towns", cwa_down)
+    monkeypatch.setattr(weather, "_fetch_warnings", lambda key: asyncio.sleep(0, {}))
+    monkeypatch.setattr(weather, "_cwa_key", lambda: "TEST-KEY")
+    with pytest.raises(weather.UpstreamDown, match="HTTP 429.*氣象署備援：ConnectError"):
+        asyncio.run(weather.outlook())
+
+
+def test_no_key_no_fallback(monkeypatch, fresh_cache):
+    async def limited(_regs):
+        raise _limited()
+
+    async def never(key):
+        raise AssertionError("沒有金鑰時不該呼叫中央氣象署")
+
+    monkeypatch.setattr(weather, "_fetch", limited)
+    monkeypatch.setattr(weather, "_fetch_cwa_towns", never)
+    with pytest.raises(weather.UpstreamDown, match="HTTP 429"):
+        asyncio.run(weather.outlook())
+
+
+def test_cwa_town_request_batches_and_header(monkeypatch):
+    seen = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append((request.headers.get("authorization"), request.url.params.get("locationId")))
+        pts = [(f"鄉{i}", 23 + i / 100, 121) for i in range(70)]
+        return httpx.Response(200, json=_town_payload(towns=pts))
+
+    real = httpx.AsyncClient
+    monkeypatch.setattr(weather.httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
+    towns = asyncio.run(weather._fetch_cwa_towns("CWA-SECRET"))
+    assert len(seen) == 5 and all(a == "CWA-SECRET" for a, _ in seen)     # 22 縣市分 5 批
+    ids = ",".join(x for _, x in seen).split(",")
+    assert len(ids) == 22 and ids[0] == "F-D0047-003" and ids[-1] == "F-D0047-087"
+    assert len(towns) == 350

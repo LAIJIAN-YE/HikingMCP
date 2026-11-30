@@ -1257,3 +1257,16 @@ def test_hiking_weather_table_and_map_page(page: Page, server_url: str, api_call
     expect(stats.locator(".wmcounts")).to_have_text("適合 1 處、普通 1 處、不建議 0 處")
     page.locator("#wmMetric [data-wm='pop']").click()
     expect(page.locator("#wmLegend")).to_contain_text("80%+")
+
+
+def test_hiking_weather_shows_fallback_and_warning_status(page: Page, server_url: str, api_calls: list):
+    install_mocks(page, api_calls)
+    body = _wx_payload() | {"forecast_source": "cwa", "warnings_enabled": True, "warnings_checked": False}
+    page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps(body, ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="登山天氣").click()
+    expect(page.locator("#wxSummary")).to_contain_text("改用中央氣象署鄉鎮預報粗估")
+    expect(page.locator("#wxSummary")).to_contain_text("這次沒有取得警特報")
+    page.get_by_role("tab", name="天氣地圖").click()
+    expect(page.locator("#wmNote")).to_contain_text("Open-Meteo 暫時無法使用")

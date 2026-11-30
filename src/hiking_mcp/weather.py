@@ -3,6 +3,8 @@
 資料：Open-Meteo 逐時預報（免金鑰，CC BY 4.0），用每個山區最高點的座標與海拔查詢，
 不會送出任何使用者資料，只有固定的山區座標。
 
+備援：Open-Meteo 抓不到時（例如共用 IP 被限流），改用中央氣象署各鄉鎮一週逐 12 小時預報
+（F-D0047-003 起每 4 號一個縣市，共 22 縣市），每個地點取最近的鄉鎮，溫度依海拔粗略修正。
 天氣警特報：中央氣象署開放資料（W-C0033-001，各縣市目前生效的警特報）。需要環境變數
 CWA_API_KEY（本機可放在 .env）；沒有金鑰時只用 Open-Meteo。金鑰放在 HTTP header，不放網址。
 
@@ -63,6 +65,20 @@ RETRY = 5 * 60  # 上游抓失敗時，5 分鐘後再試
 WARN_STALE = 2 * 3600  # 警特報超過 2 小時沒更新成功，就不再當作已套用
 WARN_PENALTY = 10  # 強風、低溫、濃霧等特報：扣分並顯示，不直接排除
 log = logging.getLogger(__name__)
+
+
+# 中央氣象署鄉鎮一週預報（備援）
+CWA_TOWN_API = "https://opendata.cwa.gov.tw/api/v1/rest/datastore/F-D0047-093"
+CWA_WEEK_IDS = [f"F-D0047-{3 + 4 * i:03d}" for i in range(22)]  # 22 縣市，宜蘭縣 003、桃園市 007…
+CWA_BATCH = 5  # 一次最多帶 5 個縣市
+CWA_ELEMENTS = "12小時降雨機率,最低體感溫度,最高體感溫度,風速,天氣現象"
+CWA_TTL = 3600  # 用備援時，1 小時後再試 Open-Meteo
+TOWN_REF_ELE = 200  # 鄉鎮預報大約代表的海拔（m），用來推山頂溫度
+LAPSE = 0.006  # 每升高 1 m 降溫 0.006°C
+LIMITED_WAIT = 3600  # Open-Meteo 回 429（額度用完）時，1 小時內不再試
+SOURCE_CWA = "天氣預報：中央氣象署鄉鎮一週預報（Open-Meteo 暫時無法使用，改用備援）；天氣警特報：中央氣象署開放資料"
+# 天氣現象代碼 → 大約的雲量 %
+CWA_CLOUD = {1: 10, 2: 30, 3: 50, 4: 70, 5: 80, 6: 85, 7: 95}
 
 
 def warn_vetoes(phenomena: str) -> bool:
@@ -360,12 +376,117 @@ def _reason(e: Exception) -> str:
     return type(e).__name__
 
 
+def parse_cwa_towns(payloads: list[dict]) -> list[dict]:
+    """F-D0047-093 的回應 → [{name, county, lat, lon, blocks: {開始時間: {pop, fmin, fmax, wind, wx, code}}}]。"""
+    keys = {"12小時降雨機率": ("pop", "ProbabilityOfPrecipitation"), "最低體感溫度": ("fmin", "MinApparentTemperature"),
+            "最高體感溫度": ("fmax", "MaxApparentTemperature"), "風速": ("wind", "WindSpeed"), "天氣現象": ("wx", "Weather")}
+    towns = []
+    for payload in payloads:
+        for county in ((payload or {}).get("records") or {}).get("Locations") or []:
+            cname = str(county.get("LocationsName") or "").replace("台", "臺")
+            for loc in county.get("Location") or []:
+                try:
+                    lat, lon = float(loc["Latitude"]), float(loc["Longitude"])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                blocks: dict[str, dict] = {}
+                for el in loc.get("WeatherElement") or []:
+                    k = keys.get(el.get("ElementName"))
+                    if not k:
+                        continue
+                    for t in el.get("Time") or []:
+                        v = (t.get("ElementValue") or [{}])[0]
+                        b = blocks.setdefault(str(t.get("StartTime", ""))[:16], {})
+                        if k[0] == "wx":
+                            b["wx"] = str(v.get("Weather") or "")
+                            try:
+                                b["code"] = int(v.get("WeatherCode"))
+                            except (TypeError, ValueError):
+                                b["code"] = 0
+                        else:
+                            n = _num(_float(v.get(k[1])))
+                            if n is not None:
+                                b[k[0]] = n
+                towns.append({"name": str(loc.get("LocationName") or ""), "county": cname, "lat": lat, "lon": lon,
+                              "blocks": blocks})
+    return towns
+
+
+def _float(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def nearest_town(towns: list[dict], lat: float, lon: float) -> dict | None:
+    return min(towns, key=lambda t: (t["lat"] - lat) ** 2 + (t["lon"] - lon) ** 2, default=None)
+
+
+def cwa_days(town: dict, ele: int, first: dt.date, days: int = DAYS) -> list[tuple[dt.date, DayInput]]:
+    """鄉鎮的白天時段（06–18，今天可能從 12 點開始）→ 粗估的山頂 DayInput。
+
+    沒有逐時資料、雨量、陣風與雷暴指標，所以：雨量依天氣現象推估（有大雨、豪雨字樣視為大雨）、
+    陣風用平均風速乘上隨海拔增加的倍數、有「雷」字樣視為午後雷雨、雲量依天氣現象代碼。
+    """
+    out = []
+    adj = -max(0, ele - TOWN_REF_ELE) * LAPSE
+    gust_factor = 1.6 + 0.2 * ele / 1000
+    for k in range(days):
+        day = first + dt.timedelta(days=k)
+        b = next((v for st, v in sorted(town["blocks"].items())
+                  if st[:10] == day.isoformat() and 6 <= int(st[11:13] or 0) <= 12 and v.get("wx")), None)
+        if b is None:
+            if out:
+                break  # 預報範圍外
+            continue
+        wx, code = b.get("wx", ""), b.get("code", 0)
+        pop = b["pop"] if "pop" in b else _pop_from_text(wx)  # 第 4 天以後氣象署不給降雨機率
+        heavy = "大雨" in wx or "豪雨" in wx
+        d = DayInput(
+            pop=[pop],
+            rain=[VETO_WALK_RAIN + 5 if heavy else (2.0 if pop >= 50 and "雨" in wx else 0.0)],
+            gust=[b["wind"] * 3.6 * gust_factor] if "wind" in b else [],
+            feel=[x + adj for x in (b.get("fmin"), b.get("fmax")) if x is not None],
+            cloud=[CWA_CLOUD.get(code, 90 if code else 50)],
+            cape=[1500.0 if "雷" in wx else 0.0],
+        )
+        out.append((day, d))
+    return out
+
+
+def _pop_from_text(wx: str) -> float:
+    if "雷" in wx:
+        return 70.0
+    if "雨" in wx:
+        return 40.0 if "短暫" in wx else 60.0
+    return 10.0
+
+
+async def _fetch_cwa_towns(key: str) -> list[dict]:
+    payloads = []
+    async with httpx.AsyncClient(timeout=60.0, headers={"User-Agent": "hiking-mcp", "Authorization": key}) as c:
+        for i in range(0, len(CWA_WEEK_IDS), CWA_BATCH):
+            r = await c.get(CWA_TOWN_API, params={"format": "JSON", "locationId": ",".join(CWA_WEEK_IDS[i:i + CWA_BATCH]),
+                                                   "ElementName": CWA_ELEMENTS})
+            r.raise_for_status()
+            data = r.json()
+            if not isinstance(data, dict) or str(data.get("success")).lower() != "true":
+                raise ValueError("鄉鎮預報資料格式不符")
+            payloads.append(data)
+    towns = parse_cwa_towns(payloads)
+    if len(towns) < 300:  # 全台約 368 個鄉鎮市區
+        raise ValueError("鄉鎮預報資料不完整")
+    return towns
+
+
 class _Cache:
     def __init__(self) -> None:
         self.data: dict | None = None
         self.fcs: list[dict] | None = None
         self.fc_at = 0.0
         self.fc_retry = 0.0
+        self.fc_src = "open-meteo"  # 或 "cwa"（備援）
         self.fc_fail_until = 0.0
         self.fc_error = ""
         self.warn: Warnings = {}
@@ -409,19 +530,25 @@ async def _fetch_chunk(c: httpx.AsyncClient, regs: list[dict]) -> list[dict]:
 
 
 def build_outlook(regs: list[dict], forecasts: list[dict], first: dt.date,
-                  warnings: Warnings | None = None, warnings_ok: bool = False, warnings_enabled: bool = False) -> dict:
+                  warnings: Warnings | None = None, warnings_ok: bool = False, warnings_enabled: bool = False,
+                  source: str = "open-meteo") -> dict:
+    """forecasts：Open-Meteo 時是每個地點一份逐時預報；source="cwa" 時是 parse_cwa_towns 的鄉鎮清單。"""
     warnings = warnings or {}
     out = []
-    for reg, fc in zip(regs, forecasts):
-        hourly = fc.get("hourly") if isinstance(fc, dict) else None
+    for i, reg in enumerate(regs):
+        if source == "cwa":
+            town = nearest_town(forecasts, reg["lat"], reg["lon"])
+            day_inputs = cwa_days(town, reg["ele"], first) if town else []
+        else:
+            fc = forecasts[i] if i < len(forecasts) else None
+            hourly = fc.get("hourly") if isinstance(fc, dict) else None
+            day_inputs = days_from_hourly(hourly or {}, first)
         counties = reg.get("counties") or ([reg["county"]] if reg.get("county") else [])
-        days = [
-            {"date": day.isoformat(), **score_day(d, active_alerts(warnings, counties, day))}
-            for day, d in days_from_hourly(hourly or {}, first)
-        ]
+        days = [{"date": day.isoformat(), **score_day(d, active_alerts(warnings, counties, day))} for day, d in day_inputs]
         out.append({**reg, "days": days})
-    return {"source": SOURCE, "note": NOTE, "updated": stamp(), "warnings_enabled": warnings_enabled,
-            "warnings_checked": warnings_ok, "regions": out}
+    return {"source": SOURCE_CWA if source == "cwa" else SOURCE, "note": NOTE, "updated": stamp(),
+            "forecast_source": source, "warnings_enabled": warnings_enabled, "warnings_checked": warnings_ok,
+            "regions": out}
 
 
 async def outlook() -> dict:
@@ -434,7 +561,8 @@ async def outlook() -> dict:
     async with _cache.lock:
         now = time.monotonic()
         key = _cwa_key()
-        fc_fresh = _cache.fcs is not None and (now - _cache.fc_at < TTL or now < _cache.fc_retry)
+        ttl = CWA_TTL if _cache.fc_src == "cwa" else TTL
+        fc_fresh = _cache.fcs is not None and (now - _cache.fc_at < ttl or now < _cache.fc_retry)
         warn_fresh = not key or now < _cache.warn_next
         if _cache.data is not None and fc_fresh and warn_fresh:
             return _cache.data
@@ -443,15 +571,28 @@ async def outlook() -> dict:
         regs = regions()
         if not fc_fresh:
             try:
-                _cache.fcs = await _fetch(regs)
-                _cache.fc_at = now
+                _cache.fcs, _cache.fc_src, _cache.fc_at = await _fetch(regs), "open-meteo", now
             except (httpx.HTTPError, ValueError) as e:
-                if _cache.fcs is None or now - _cache.fc_at >= STALE_MAX:
+                reason = _reason(e)
+                log.warning("Open-Meteo 預報取得失敗：%s", reason)
+                limited = isinstance(e, httpx.HTTPStatusError) and e.response.status_code == 429
+                wait = LIMITED_WAIT if limited else RETRY  # 額度用完就隔久一點再試
+                towns = None
+                if key:
+                    try:
+                        towns = await _fetch_cwa_towns(key)
+                    except (httpx.HTTPError, ValueError) as e2:
+                        reason += f"；氣象署備援：{_reason(e2)}"
+                        log.warning("中央氣象署鄉鎮預報取得失敗：%s", _reason(e2))
+                if towns is not None:
+                    _cache.fcs, _cache.fc_src, _cache.fc_at = towns, "cwa", now
+                    _cache.fc_retry = now + wait
+                elif _cache.fcs is None or now - _cache.fc_at >= STALE_MAX:
                     _cache.fcs, _cache.data = None, None
-                    _cache.fc_error, _cache.fc_fail_until = _reason(e), now + FAIL_WAIT
-                    log.warning("Open-Meteo 預報取得失敗：%s", _cache.fc_error)
-                    raise UpstreamDown(_cache.fc_error) from e
-                _cache.fc_retry = now + RETRY  # 先用舊資料，過一陣子再試，不要每個請求都打上游
+                    _cache.fc_error, _cache.fc_fail_until = reason, now + FAIL_WAIT
+                    raise UpstreamDown(reason) from e
+                else:
+                    _cache.fc_retry = now + wait  # 先用舊資料，過一陣子再試，不要每個請求都打上游
         if key and not warn_fresh:
             try:
                 _cache.warn = await _fetch_warnings(key)
@@ -462,7 +603,8 @@ async def outlook() -> dict:
                 log.warning("中央氣象署警特報取得失敗：%s", type(e).__name__)
                 _cache.warn_next = now + RETRY
         checked = bool(key) and _cache.warn_got is not None and now - _cache.warn_got < WARN_STALE
-        _cache.data = build_outlook(regs, _cache.fcs, today_tw(), _cache.warn if checked else {}, checked, bool(key))
+        _cache.data = build_outlook(regs, _cache.fcs, today_tw(), _cache.warn if checked else {}, checked, bool(key),
+                                    _cache.fc_src)
         return _cache.data
 
 
@@ -517,6 +659,7 @@ def web_body(data: dict) -> bytes:
     if _web["src"] is not data:
         slim = {
             "updated": data["updated"],
+            "forecast_source": data.get("forecast_source", "open-meteo"),
             "warnings_enabled": data.get("warnings_enabled", False),
             "warnings_checked": data.get("warnings_checked", False),
             "regions": [
