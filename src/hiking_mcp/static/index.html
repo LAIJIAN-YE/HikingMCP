@@ -735,6 +735,8 @@
         <button data-wxkind="small" aria-pressed="false" data-i18n="wxKind_small">小百岳</button>
         <button data-wxkind="mid" aria-pressed="false" data-i18n="wxKind_mid">中級山</button>
       </div>
+      <input type="search" class="search" id="wxSearch" list="wxPeaks" autocomplete="off" data-i18n-ph="wxSearch" data-i18n-aria="wxSearch">
+      <datalist id="wxPeaks"></datalist>
       <select class="area" id="wxCounty" data-i18n-aria="trCounty" hidden></select>
       <span class="status summary" id="wxSummary" aria-live="polite"></span>
     </div>
@@ -2567,6 +2569,8 @@
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
     wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）",
+    wxSearch: "搜尋山名，例如 玉山、加里山", wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看全部`,
+    wxHit: (k, p, rep) => rep ? `${k}・含 ${p}（這一組以 ${rep} 的位置估算）` : `${k}・含 ${p}`,
     wxFallbackMet: "・Open-Meteo 與中央氣象署暫時無法使用，改用挪威氣象局 MET Norway 預報（CC BY 4.0；陣風與降雨機率是推估）", wxWarnOff: "・這次沒有取得警特報，出發前請自行查看",
     wxr_v_warn: (s) => `中央氣象署發布${wxWarnText(s, "、")}特報，不建議出發`, wxr_warn: (s) => `中央氣象署發布${wxWarnText(s, "、")}特報`,
     wx_good: "適合", wx_fair: "普通", wx_poor: "不建議", wxVeto: "直接排除", wxScore: (n) => `${n} 分`, wxNoReason: "沒有明顯的扣分項目。",
@@ -2589,6 +2593,8 @@
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
     wxFallback: " Open-Meteo is unavailable right now, so scores are rough estimates from CWA township forecasts (no hourly summit, rainfall or gust data).",
+    wxSearch: "Search a mountain, e.g. Yushan", wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the search to see everything.`,
+    wxHit: (k, p, rep) => rep ? `${k}: includes ${p} (this group is estimated at ${rep})` : `${k}: includes ${p}`,
     wxFallbackMet: " Open-Meteo and the Central Weather Administration are unavailable right now, so scores use the MET Norway forecast (CC BY 4.0; gusts and rain chances are estimated).",
     wxWarnOff: " Weather warnings could not be loaded this time; check them yourself before you go.",
     wxr_v_warn: (s) => `${wxWarnText(s, ", ")} warning in effect: not advised`, wxr_warn: (s) => `${wxWarnText(s, ", ")} warning in effect`,
@@ -2607,7 +2613,7 @@
     wxEmpty: "No data for this county.",
     wxNote: "Scores cover only the 05:00–14:00 hiking window at each area's highest point: rain 35%, afternoon thunderstorms 15%, wind 15%, feels-like temperature 10%, cloud cover (views) 15%, rain in the past three days (trail conditions) 10%. Each Small 100 peak is scored on its own; mid-elevation peaks are grouped by county and 500 m elevation band, using the peak nearest each group's centre, so weather at other peaks in a group can differ. A day is ruled out with 200 mm or more of rain in the past three days, gusts of 70 km/h or more, or 20 mm or more of rain while hiking, and also when the county has a heavy-rain or typhoon warning during the hiking window; other warnings such as strong wind, low temperature or dense fog take off 10 points. Mountain weather changes fast; this is only a guide, so check the Central Weather Administration's latest forecast and warnings before you go.",
   });
-  const wx = { data: null, sort: -1, sel: null, kind: "baiyue", county: "" };
+  const wx = { data: null, sort: -1, sel: null, kind: "baiyue", county: "", q: "" };
   // 中央氣象署特報現象的英文名稱；沒列到的就顯示原文
   const WARN_EN = { 大雨: "Heavy rain", 豪雨: "Extremely heavy rain", 大豪雨: "Torrential rain", 超大豪雨: "Extremely torrential rain",
     陸上強風: "Strong wind", 低溫: "Low temperature", 濃霧: "Dense fog", 高溫: "High temperature", 颱風: "Typhoon",
@@ -2618,7 +2624,20 @@
   }
   function wxWarnText(s, sep) { return (s.warn || []).map((w) => (lang === "en" && WARN_EN[w]) || w).join(sep); }
   function wxName(r) { return r.kind === "mid" ? t("wxMidName", nm(r.county), r.band) : nm(r.name); }
+  const wxPeakNames = (r) => r.find || r.peaks || [];
+  // 搜尋：比對山區名稱與所有山名（中文、英文、台／臺都可以）；回傳比對到的山名，山區名稱比對到時回傳 ""，沒比對到回傳 null
+  function wxMatch(r, q) {
+    if (matchQ(q, r.name, tw(r.name))) return "";
+    const hit = wxPeakNames(r).find((p) => matchQ(q, p, tw(p)));
+    return hit === undefined ? null : hit;
+  }
   function wxSub(r) {
+    const hit = wx.q && wxMatch(r, tw(wx.q.trim()));
+    if (hit) return t("wxHit", t("wxKind_" + (r.kind || "baiyue")), nm(hit), r.kind === "mid" ? nm(r.rep || r.peaks[0]) : "");
+    if (wx.q.trim()) return `${t("wxKind_" + (r.kind || "baiyue"))}・${wxSubPlain(r)}`;
+    return wxSubPlain(r);
+  }
+  function wxSubPlain(r) {
     if (r.kind === "small") return `${nm(r.county)}・${r.ele} m`;
     if (r.kind === "mid") return t("wxMidSub", r.count, nmList(r.peaks.join("、")));
     return nmList(r.peaks.slice(0, 4).join("、"));
@@ -2639,7 +2658,11 @@
     renderWeather();
   }
   function wxRows() {
-    const rows = wx.data.regions.map((r, i) => ({ r, i })).filter(({ r }) => (r.kind || "baiyue") === wx.kind && (!wx.county || r.county === wx.county));
+    const q = tw(wx.q.trim());
+    // 有輸入山名時跨種類、跨縣市搜尋
+    const rows = wx.data.regions.map((r, i) => ({ r, i })).filter(({ r }) => q
+      ? wxMatch(r, q) !== null
+      : (r.kind || "baiyue") === wx.kind && (!wx.county || r.county === wx.county));
     const sc = (x) => { const d = x.r.days[wx.sort]; return d ? d.score : -1; };
     if (wx.sort >= 0) rows.sort((a, b) => sc(b) - sc(a));
     else if (wx.kind === "mid") rows.sort((a, b) => COUNTIES.indexOf(a.r.county) - COUNTIES.indexOf(b.r.county) || a.r.band - b.r.band);
@@ -2651,9 +2674,11 @@
     $("#wxSummary").textContent = t("wxSummary", wx.data.updated) +
       (wx.data.warnings_enabled ? t(wx.data.warnings_checked ? "wxWarnOn" : "wxWarnOff") : "") +
       wxFallbackText();
-    document.querySelectorAll("#wxKind button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.wxkind === wx.kind)));
+    const searching = !!wx.q.trim();
+    document.querySelectorAll("#wxKind button").forEach((b) => b.setAttribute("aria-pressed", String(!searching && b.dataset.wxkind === wx.kind)));
+    wxFillPeaks();
     const sel = $("#wxCounty");
-    sel.hidden = wx.kind === "baiyue";
+    sel.hidden = searching || wx.kind === "baiyue";
     const have = new Set(wx.data.regions.filter((r) => r.kind === wx.kind).map((r) => r.county));
     sel.innerHTML = `<option value="">${esc(t("trAllCounty"))}</option>` +
       COUNTIES.filter((c) => have.has(c)).map((c) => `<option value="${esc(c)}"${c === wx.county ? " selected" : ""}>${esc(nm(c))}</option>`).join("");
@@ -2664,7 +2689,7 @@
         const L = wxDateLabel(iso);
         return `<th scope="col" class="${L.we ? "we" : ""}"><button data-wxsort="${j}" aria-pressed="${wx.sort === j}" title="${hint}">${esc(L.wd)}<b>${L.m}/${L.d}</b></button></th>`;
       }).join("") + "</tr></thead>";
-    const body = !rows.length ? `<tr><td class="empty" colspan="${dates.length + 1}">${esc(t("wxEmpty"))}</td></tr>` :
+    const body = !rows.length ? `<tr><td class="empty" colspan="${dates.length + 1}">${esc(searching ? t("wxNoMatch", wx.q.trim()) : t("wxEmpty"))}</td></tr>` :
       rows.map(({ r, i }) => `<tr><th class="cabin" scope="row">${esc(wxName(r))}<span>${esc(wxSub(r))}</span></th>` +
       r.days.map((d, j) => {
         const L = wxDateLabel(d.date), lv = d.veto ? t("wxVeto") : t("wx_" + d.level);
@@ -2679,7 +2704,7 @@
   function renderWxDetail() {
     const box = $("#wxDetail");
     const r = wx.sel && wx.data.regions[wx.sel[0]], d = r && r.days[wx.sel[1]];
-    if (!d || (r.kind || "baiyue") !== wx.kind) { box.hidden = true; return; }
+    if (!d || (!wx.q.trim() && (r.kind || "baiyue") !== wx.kind)) { box.hidden = true; return; }
     const reasons = (d.codes || []).filter((c) => STR.zh["wxr_" + c]).map((c) => `<li>${esc(t("wxr_" + c, d.summary))}</li>`).join("");
     box.innerHTML = `<h3>${esc(wxName(r))}<small>${esc(wxDateLabel(d.date).text)}</small></h3>` +
       `<div><b>${esc(d.veto ? t("wxVeto") : t("wx_" + d.level))}</b>${d.veto ? "" : `・${esc(t("wxScore", d.score))}`}</div>` +
@@ -2687,11 +2712,29 @@
       `<p>${esc(t("wxFacts", d.summary))}</p><p>${esc(t(r.kind === "small" ? "wxAtSmall" : r.kind === "mid" ? "wxAtMid" : "wxAt", r.ele))}</p>`;
     box.hidden = false;
   }
+  // 搜尋建議清單：所有山區名稱與山名，語言切換時重建
+  let wxPeaksLang = "";
+  function wxFillPeaks() {
+    if (wxPeaksLang === lang) return;
+    wxPeaksLang = lang;
+    const names = new Set();
+    for (const r of wx.data.regions) {
+      if (r.kind === "baiyue") names.add(nm(r.name));
+      for (const p of wxPeakNames(r)) names.add(nm(p));
+    }
+    const dl = $("#wxPeaks");
+    dl.textContent = "";
+    for (const n of [...names].sort((a, b) => a.localeCompare(b, lang === "en" ? "en" : "zh-Hant"))) {
+      const o = document.createElement("option"); o.value = n; dl.appendChild(o);
+    }
+  }
   document.querySelectorAll("#wxKind button").forEach((b) => b.addEventListener("click", () => {
-    if (wx.kind === b.dataset.wxkind) return;
+    if (wx.kind === b.dataset.wxkind && !wx.q) return;
     wx.kind = b.dataset.wxkind; wx.county = ""; wx.sort = -1; wx.sel = null;
+    wx.q = ""; $("#wxSearch").value = "";  // 點種類就離開搜尋
     renderWeather();
   }));
+  $("#wxSearch").addEventListener("input", (e) => { wx.q = e.target.value; wx.sel = null; if (wx.data) renderWeather(); });
   $("#wxCounty").addEventListener("change", (e) => { wx.county = e.target.value; wx.sel = null; renderWeather(); });
   $("#wxGrid").addEventListener("click", (e) => {
     const s = e.target.closest("[data-wxsort]");

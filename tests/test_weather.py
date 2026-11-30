@@ -1,6 +1,7 @@
 """登山天氣評分（不連網：用假的 Open-Meteo 回應）。"""
 
 import asyncio
+import json
 import datetime as dt
 
 import httpx
@@ -593,3 +594,14 @@ def test_met_request_identifies_and_tolerates_few_failures(monkeypatch):
     monkeypatch.setattr(weather.httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(down), **kw))
     with pytest.raises(ValueError):
         asyncio.run(weather._fetch_met(regs))
+
+
+def test_search_names_cover_every_peak():
+    regs = weather.regions()
+    data = {"updated": "x", "regions": [{**r, "days": []} for r in regs]}
+    body = json.loads(weather.web_body(data))
+    mid = [r for r in body["regions"] if r["kind"] == "mid" and r["count"] > 4]
+    assert mid and all(len(r["find"]) == r["count"] for r in mid)   # 中級山組裡每一座都搜得到
+    assert all("find" not in r for r in body["regions"] if r["kind"] == "small")
+    hidden = next(r for r in regs if r["kind"] == "mid" and len(r["find"]) > weather.MID_PEAKS_SHOWN)["find"][-1]
+    assert weather.pick(data, hidden)["regions"]                         # MCP 工具也找得到沒顯示的山

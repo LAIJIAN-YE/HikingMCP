@@ -1282,3 +1282,31 @@ def test_hiking_weather_shows_met_norway_fallback(page: Page, server_url: str, a
     expect(page.locator("#wxSummary")).to_contain_text("改用挪威氣象局 MET Norway 預報")
     page.get_by_role("tab", name="天氣地圖").click()
     expect(page.locator("#wmNote")).to_contain_text("MET Norway")
+
+
+def test_hiking_weather_search_by_mountain(page: Page, server_url: str, api_calls: list):
+    body = _wx_payload()
+    body["regions"][4]["find"] = ["甲山", "乙山", "丁山", "戊山", "台灣山"]  # 中級山組裡沒顯示的山也搜得到
+    body["regions"][4]["rep"] = "甲山"
+    install_mocks(page, api_calls)
+    page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps(body, ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="登山天氣").click()
+    grid, box = page.locator("#wxGrid"), page.get_by_role("combobox", name="搜尋山名")
+    expect(page.locator("#wxPeaks option[value='戊山']")).to_have_count(1)
+    box.fill("戊山")                                                    # 跨種類：目前在百岳，也找得到中級山
+    expect(grid.locator("tbody tr")).to_have_count(1)
+    expect(grid.locator("tbody th")).to_contain_text("含 戊山（這一組以 甲山 的位置估算）")
+    expect(page.locator("#wxKind button[aria-pressed='true']")).to_have_count(0)
+    box.fill("臺灣山")                                                  # 台／臺都可以
+    expect(grid.locator("tbody tr")).to_have_count(1)
+    box.fill("觀音")
+    expect(grid.locator("tbody th")).to_contain_text("小百岳")
+    grid.locator("button.cell").first.click()
+    expect(page.locator("#wxDetail")).to_be_visible()
+    box.fill("不存在的山")
+    expect(grid).to_contain_text("找不到「不存在的山」")
+    page.locator("#wxKind button[data-wxkind='mid']").click()            # 點種類就離開搜尋
+    expect(box).to_have_value("")
+    expect(grid.locator("tbody tr")).to_have_count(2)

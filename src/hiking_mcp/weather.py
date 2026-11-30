@@ -253,6 +253,7 @@ def _mid_regions() -> list[dict]:
         names = [p["name"] for p in sorted(pts, key=lambda p: -p["ele"])]
         out.append({"kind": "mid", "name": f"{county} {band:,}–{band + 499:,} m", "county": county, "counties": [county],
                     "band": band, "count": len(pts), "rep": rep_["name"], "peaks": names[:MID_PEAKS_SHOWN],
+                    "find": names,  # 全部山名，給搜尋用
                     "lat": round(rep_["lat"], 4), "lon": round(rep_["lon"], 4), "ele": int(rep_["ele"])})
     return out
 
@@ -712,7 +713,7 @@ def pick(data: dict, query: str = "", date: str = "", kind: str = "", county: st
         r for r in data["regions"]
         if (not kind or r.get("kind") == kind)
         and (not cty or cty in r.get("county", ""))
-        and (not q or q in _norm(r["name"]) or any(q in _norm(p) for p in r["peaks"]))
+        and (not q or q in _norm(r["name"]) or any(q in _norm(p) for p in r.get("find") or r["peaks"]))
     ]
     if date:
         ranked = []
@@ -759,6 +760,8 @@ def web_body(data: dict) -> bytes:
                     **{k: r[k] for k in ("kind", "name", "county", "ele", "lat", "lon") if k in r},
                     **({"band": r["band"], "count": r["count"]} if r.get("kind") == "mid" else {}),
                     "peaks": r["peaks"][:4],
+                    # 搜尋用的全部山名：只有在顯示的 4 座以外還有別的山時才給
+                    **({"find": names} if len(names := r.get("find") or r["peaks"]) > 4 else {}),
                     "days": [{k: v for k, v in d.items() if k != "reasons"} for d in r["days"]],
                 }
                 for r in data["regions"]
