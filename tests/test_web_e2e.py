@@ -1310,3 +1310,31 @@ def test_hiking_weather_search_by_mountain(page: Page, server_url: str, api_call
     page.locator("#wxKind button[data-wxkind='mid']").click()            # 點種類就離開搜尋
     expect(box).to_have_value("")
     expect(grid.locator("tbody tr")).to_have_count(2)
+
+
+def test_weather_map_search(page: Page, server_url: str, api_calls: list):
+    body = _wx_payload()
+    body["regions"][4]["find"] = ["甲山", "乙山", "丁山", "戊山", "觀音尖"]
+    body["regions"][4]["rep"] = "甲山"
+    install_mocks(page, api_calls)
+    page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps(body, ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="天氣地圖").click()
+    expect(page.locator("#wmStats .wmcounts")).to_be_visible()
+    box, found = page.get_by_role("combobox", name="在地圖上找山"), page.locator("#wmFound")
+    expect(page.locator("#wxPeaks option[value='戊山']")).to_have_count(1)    # 直接開地圖頁也有建議清單
+    page.locator("#wmKinds [data-wmk='mid']").click()                         # 先把中級山關掉
+    box.fill("戊山")
+    box.press("Enter")
+    expect(page.locator("#wmKinds [data-wmk='mid']")).to_have_attribute("aria-pressed", "true")  # 找到就自動打開那一類
+    expect(found).to_be_empty()                                               # 只有一個：直接飛過去，不列清單
+    box.fill("觀音")
+    box.press("Enter")
+    expect(found).to_contain_text("找到 2 個地點")                             # 小百岳觀音山＋中級山組裡的觀音尖
+    expect(found.get_by_role("button", name="觀音尖（花蓮縣 2,000–2,499 m）")).to_be_visible()
+    box.fill("不存在的山")
+    box.press("Enter")
+    expect(found).to_contain_text("找不到「不存在的山」")
+    box.fill("")
+    expect(found).to_be_empty()

@@ -151,6 +151,10 @@
   .wxgrid .cell.veto { font-weight: 500; }
   .foodmap.wmmap { height: 560px; }
   .wmdays, #wmMetric, #wmKinds { flex-wrap: wrap; border-radius: 12px; }
+  .wmfind { display: contents; }
+  .wmfound:empty { display: none; }
+  .wmfound { margin: 0 0 8px; }
+  .wmfound ul { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
   .wmdays button.we { color: var(--lake); }
   .wmdays button.we[aria-pressed="true"] { color: var(--paper); }
   .legend i.wmsw { border-radius: 50%; }
@@ -762,7 +766,11 @@
         <button data-wmk="small" aria-pressed="true" data-i18n="wxKind_small">小百岳</button>
         <button data-wmk="mid" aria-pressed="true" data-i18n="wxKind_mid">中級山</button>
       </div>
+      <form role="search" id="wmFind" class="wmfind">
+        <input type="search" class="search" id="wmSearch" list="wxPeaks" autocomplete="off" enterkeyhint="search" data-i18n-ph="wmSearch" data-i18n-aria="wmSearch">
+      </form>
     </div>
+    <div class="wmfound" id="wmFound" aria-live="polite"></div>
     <div class="foodmap wmmap" id="wmMap"></div>
     <div class="legend" id="wmLegend"></div>
     <div id="wmStats" aria-live="polite"></div>
@@ -2569,7 +2577,9 @@
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
     wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）",
-    wxSearch: "搜尋山名，例如 玉山、加里山", wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看全部`,
+    wxSearch: "搜尋山名，例如 玉山、加里山", wmSearch: "在地圖上找山，例如 玉山，按 Enter",
+    wmNoMatch: (q) => `找不到「${q}」，試試別的寫法`, wmFound: (n) => `找到 ${n} 個地點，點一個看位置：`,
+wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看全部`,
     wxHit: (k, p, rep) => rep ? `${k}・含 ${p}（這一組以 ${rep} 的位置估算）` : `${k}・含 ${p}`,
     wxFallbackMet: "・Open-Meteo 與中央氣象署暫時無法使用，改用挪威氣象局 MET Norway 預報（CC BY 4.0；陣風與降雨機率是推估）", wxWarnOff: "・這次沒有取得警特報，出發前請自行查看",
     wxr_v_warn: (s) => `中央氣象署發布${wxWarnText(s, "、")}特報，不建議出發`, wxr_warn: (s) => `中央氣象署發布${wxWarnText(s, "、")}特報`,
@@ -2593,7 +2603,9 @@
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
     wxFallback: " Open-Meteo is unavailable right now, so scores are rough estimates from CWA township forecasts (no hourly summit, rainfall or gust data).",
-    wxSearch: "Search a mountain, e.g. Yushan", wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the search to see everything.`,
+    wxSearch: "Search a mountain, e.g. Yushan", wmSearch: "Find a mountain on the map, e.g. Yushan, then press Enter",
+    wmNoMatch: (q) => `No match for “${q}”. Try another spelling.`, wmFound: (n) => `${n} places match. Select one to see it on the map:`,
+wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the search to see everything.`,
     wxHit: (k, p, rep) => rep ? `${k}: includes ${p} (this group is estimated at ${rep})` : `${k}: includes ${p}`,
     wxFallbackMet: " Open-Meteo and the Central Weather Administration are unavailable right now, so scores use the MET Norway forecast (CC BY 4.0; gusts and rain chances are estimated).",
     wxWarnOff: " Weather warnings could not be loaded this time; check them yourself before you go.",
@@ -2810,6 +2822,7 @@
   }
   function renderWxmap() {
     if (!wx.data || !wx.data.regions || $("#viewWxmap").hidden) return;
+    wxFillPeaks();
     const dates = (wx.data.regions[0] || { days: [] }).days.map((d) => d.date);
     if (wm.date >= dates.length) wm.date = 0;
     $("#wmDays").innerHTML = dates.map((iso, j) => {
@@ -2885,13 +2898,18 @@
       wmApply();  // 套用載入期間使用者最後選的日期、指標、種類
     });
   }
-  function wmPopup(i, lngLat) {
+  function wmPopup(i, lngLat, hit) {
     const r = wx.data.regions[i], d = r && r.days[wm.date];
     if (!d || !wm.map) return;
     // 用 DOM 建立內容，名稱一律當純文字
     const box = document.createElement("div");
     const b = document.createElement("b"); b.textContent = wxName(r); box.appendChild(b);
     const sub = document.createElement("div"); sub.textContent = `${t("wxKind_" + (r.kind || "baiyue"))}・${r.ele} m・${wxDateLabel(d.date).text}`; box.appendChild(sub);
+    if (hit) {  // 從搜尋來：說明找的那座山在這一組裡
+      const h = document.createElement("div");
+      h.textContent = t("wxHit", t("wxKind_" + (r.kind || "baiyue")), nm(hit), r.kind === "mid" ? nm(r.rep || r.peaks[0]) : "");
+      box.appendChild(h);
+    }
     const lv = document.createElement("div"); lv.textContent = d.veto ? t("wxVeto") : `${t("wx_" + d.level)}・${t("wxScore", d.score)}`; box.appendChild(lv);
     (d.codes || []).filter((c) => STR.zh["wxr_" + c]).forEach((c) => {
       const p = document.createElement("div"); p.textContent = `・${t("wxr_" + c, d.summary)}`; box.appendChild(p);
@@ -2907,11 +2925,54 @@
   }));
   $("#wmStats").addEventListener("click", (e) => {
     const b = e.target.closest("[data-wmi]");
-    if (!b || !wm.map) return;
-    const r = wx.data.regions[Number(b.dataset.wmi)];
+    if (b) wmGo(Number(b.dataset.wmi));
+  });
+  // 飛到某個地點並打開說明；那一類被關掉的話先打開
+  function wmGo(i, hit) {
+    const r = wx.data.regions[i];
+    if (!r) return;
+    const k = r.kind || "baiyue";
+    if (!wm.kinds.has(k)) { wm.kinds.add(k); renderWxmap(); }
+    if (!wm.map) return;
     wm.map.flyTo({ center: [r.lon, r.lat], zoom: Math.max(wm.map.getZoom(), 9) });
-    wmPopup(Number(b.dataset.wmi));
+    wmPopup(i, null, hit);
     $("#wmMap").scrollIntoView({ block: "nearest" });
+  }
+  // 地圖搜尋：完全相同的名稱優先；只有一個（或只有一個完全相同）就直接飛過去，否則列出來讓人選
+  function wmFind(raw) {
+    const box = $("#wmFound"), q = tw(raw.trim());
+    box.textContent = "";
+    if (!q || !wx.data) return;
+    const lower = q.toLowerCase();
+    const same = (n) => tw(n) === q || (EN[n] || "").toLowerCase() === lower;
+    const hits = wx.data.regions.map((r, i) => ({ r, i, hit: wxMatch(r, q) }))
+      .filter((x) => x.hit !== null && x.r.lat != null)
+      .map((x) => ({ ...x, exact: same(x.r.name) || wxPeakNames(x.r).some(same) }))
+      .sort((a, b) => b.exact - a.exact);
+    if (!hits.length) {
+      const p = document.createElement("p"); p.className = "empty"; p.textContent = t("wmNoMatch", raw.trim()); box.appendChild(p); return;
+    }
+    const exact = hits.filter((x) => x.exact);
+    if (hits.length === 1 || exact.length === 1) wmGo(exact[0] ? exact[0].i : hits[0].i, (exact[0] || hits[0]).hit);
+    if (hits.length === 1) return;
+    const p = document.createElement("p"); p.textContent = t("wmFound", hits.length); box.appendChild(p);
+    const ul = document.createElement("ul");
+    hits.slice(0, 12).forEach((x) => {
+      const li = document.createElement("li"), btn = document.createElement("button");
+      btn.className = "text-btn"; btn.dataset.wmi = x.i; btn.dataset.hit = x.hit || "";
+      btn.textContent = x.hit ? `${nm(x.hit)}（${wxName(x.r)}）` : wxName(x.r);
+      li.appendChild(btn); ul.appendChild(li);
+    });
+    box.appendChild(ul);
+  }
+  $("#wmFind").addEventListener("submit", (e) => { e.preventDefault(); wmFind($("#wmSearch").value); });
+  $("#wmSearch").addEventListener("input", (e) => {
+    // 從建議清單選的（或清空）就馬上找；一般打字等按 Enter
+    if (!e.target.value || e.inputType === "insertReplacementText" || !e.inputType) wmFind(e.target.value);
+  });
+  $("#wmFound").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-wmi]");
+    if (b) wmGo(Number(b.dataset.wmi), b.dataset.hit);
   });
 
   async function loadSweets() {
