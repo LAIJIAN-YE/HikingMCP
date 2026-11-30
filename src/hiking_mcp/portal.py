@@ -6,6 +6,7 @@
 
 from __future__ import annotations
 
+import contextvars
 import time
 from typing import Any
 
@@ -54,13 +55,18 @@ def resolve_park(park: str) -> str:
     raise PortalError(f"不支援的國家公園：{park}。可用：{', '.join(PARK_CABIN_PAGES)}")
 
 
+# 背景預先抓取時設定：在這個 task 裡，還剩這麼多秒就到期的快取視為已過期、重新抓。
+# contextvar 只影響預抓的 task，同時間使用者的請求照樣拿到還沒到期的舊資料，不用等。
+_refresh_margin: contextvars.ContextVar[float] = contextvars.ContextVar("refresh_margin", default=0.0)
+
+
 class _TTLCache:
     def __init__(self) -> None:
         self._data: dict[str, tuple[float, Any]] = {}
 
     def get(self, key: str) -> Any | None:
         hit = self._data.get(key)
-        if hit and hit[0] > time.monotonic():
+        if hit and hit[0] > time.monotonic() + _refresh_margin.get():
             return hit[1]
         return None
 
@@ -244,6 +250,16 @@ class HikePortal:
         if p.selected_year_month(html) != (year, month):
             raise PortalError(f"無法切換到 {year}-{month:02d} 的月曆（可能超出網站提供的年份範圍）。")
         return html
+
+    async def warm(self, within: float) -> None:
+        """背景預先抓取：路線、各園區山屋清單、林業署山屋、百岳規劃；還剩 within 秒內到期的才重抓。"""
+        token = _refresh_margin.set(within)
+        try:
+            await self.routes()
+            await self.all_cabin_names()
+            await self.baiyue()
+        finally:
+            _refresh_margin.reset(token)
 
     async def all_cabin_names(self) -> dict[str, list[str]]:
         names = {park: [c.name for c in await self.cabins(park)] for park in PARK_CABIN_PAGES}

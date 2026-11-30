@@ -11,6 +11,7 @@ def load_web(monkeypatch, public: bool):
     else:
         monkeypatch.delenv("HIKING_PUBLIC", raising=False)
     monkeypatch.setenv("HIKING_NO_WATCH_LOOP", "1")
+    monkeypatch.setenv("HIKING_PREFETCH", "0")  # 測試不連外部網站
     from hiking_mcp import web
     return importlib.reload(web)
 

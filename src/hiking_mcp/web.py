@@ -654,12 +654,44 @@ async def api_watch_check(_: Request) -> JSONResponse:
 PUBLIC = os.environ.get("HIKING_PUBLIC") == "1"
 
 
+# 背景預先抓取（HIKING_PREFETCH=1 才開，正式站在 render.yaml 打開）：
+# 每 5 分鐘檢查一次，天氣與山屋清單快到期就先在背景重抓，使用者打開頁面直接拿現成的資料。
+# 山屋月曆不預抓：山屋數 × 月份太多，會對官網造成很大負擔；月曆本來就是先回舊資料、背景更新。
+PREFETCH = os.environ.get("HIKING_PREFETCH", "1" if PUBLIC else "0") == "1"  # 公開模式預設開
+PREFETCH_EVERY = 5 * 60
+PREFETCH_MARGIN = 6 * 60  # 比檢查間隔稍長，到期前一定來得及重抓
+PORTAL_QUIET_HOURS = range(0, 6)  # 半夜沒什麼人用，不去打一站式服務網
+
+
+async def _prefetch_once() -> None:
+    log = logging.getLogger(__name__)
+    try:
+        await weather.outlook(refresh_before=PREFETCH_MARGIN)
+    except Exception as e:  # 背景工作不能因單次錯誤停掉；只記錯誤類型
+        log.warning("預先抓取天氣失敗：%s", type(e).__name__)
+    if now_tw().hour in PORTAL_QUIET_HOURS:
+        return
+    try:
+        await _shared.warm(PREFETCH_MARGIN)
+    except Exception as e:
+        log.warning("預先抓取山屋清單失敗：%s", type(e).__name__)
+
+
+async def _prefetch_loop() -> None:
+    await asyncio.sleep(2)  # 等伺服器先起來
+    while True:
+        await _prefetch_once()
+        await asyncio.sleep(PREFETCH_EVERY)
+
+
 @contextlib.asynccontextmanager
 async def lifespan(_app):
     run_loop = not PUBLIC and not os.environ.get("HIKING_NO_WATCH_LOOP")
-    task = asyncio.create_task(_watch_loop()) if run_loop else None
+    tasks = [asyncio.create_task(_watch_loop())] if run_loop else []
+    if PREFETCH:
+        tasks.append(asyncio.create_task(_prefetch_loop()))
     yield
-    if task:
+    for task in tasks:
         task.cancel()
 
 

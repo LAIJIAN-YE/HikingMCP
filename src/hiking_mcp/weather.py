@@ -637,19 +637,24 @@ def build_outlook(regs: list[dict], forecasts: list[dict], first: dt.date,
             "regions": out}
 
 
-async def outlook() -> dict:
+async def outlook(refresh_before: float = 0) -> dict:
     """百岳山區、小百岳、中級山未來 7 天的評分。
+
+    refresh_before：背景預先抓取用，還剩這麼多秒就到期的預報或警特報先重抓。
+    正在重抓時，其他請求直接拿目前這份，不用等上游。
 
     預報快取 3 小時、警特報快取 30 分鐘，任一個更新就重算。預報抓不到時用 12 小時內的舊資料，
     再舊就丟出例外；警特報抓不到時沿用 2 小時內的上一份，再舊就不套用，並在 warnings_checked 標示。
     上游失敗後 5 分鐘內不重試。
     """
+    if _cache.data is not None and _cache.lock.locked():
+        return _cache.data
     async with _cache.lock:
         now = time.monotonic()
         key = _cwa_key()
         ttl = TTL if _cache.fc_src == "open-meteo" else CWA_TTL  # 用備援時 1 小時後再試 Open-Meteo
-        fc_fresh = _cache.fcs is not None and (now - _cache.fc_at < ttl or now < _cache.fc_retry)
-        warn_fresh = not key or now < _cache.warn_next
+        fc_fresh = _cache.fcs is not None and (now - _cache.fc_at < ttl - refresh_before or now < _cache.fc_retry)
+        warn_fresh = not key or now < _cache.warn_next - refresh_before
         if _cache.data is not None and fc_fresh and warn_fresh:
             return _cache.data
         if _cache.fcs is None and now < _cache.fc_fail_until:

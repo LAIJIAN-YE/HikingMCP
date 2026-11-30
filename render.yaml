@@ -21,3 +21,5 @@ services:
         value: /tmp/hikingmcp
       - key: TZ                     # 主機預設 UTC；資料時間、申請階段判斷都要用台灣時間
         value: Asia/Taipei
+      - key: HIKING_PREFETCH        # 背景預先抓取天氣與山屋清單，使用者不用等上游
+        value: "1"
