@@ -852,10 +852,11 @@ def test_trails_tab_merges_forest_and_osm(mocked: Page):
     expect(sheet.get_by_role("link", name="GPX").first).to_have_attribute("href", re.compile(r"^/tracks/ot-\d+\.gpx$"))
     expect(sheet.get_by_role("link", name=re.compile("YouTube"))).to_be_visible()
     page.keyboard.press("Escape")
-    # 跟小百岳、中級山重複的步道不列
+    # 跟小百岳、中級山重複的步道平常不列；搜尋時列出並標示是哪座山的路線
     page.locator("#trSearch").fill("加里山")
-    expect(page.locator("#trList")).not_to_contain_text("加里山登山步道")
+    expect(page.locator("#trList")).to_contain_text("加里山登山步道也是小百岳「加里山」的路線")
     page.locator("#trSearch").fill("")
+    expect(page.locator("#trList")).not_to_contain_text("加里山登山步道")
     expect(page.locator("#trNote")).to_contain_text("不重複列在這裡")
     # 縣市篩選同時作用在兩種步道
     page.locator("#trCounty").select_option("南投縣")
@@ -1338,3 +1339,22 @@ def test_weather_map_search(page: Page, server_url: str, api_calls: list):
     expect(found).to_contain_text("找不到「不存在的山」")
     box.fill("")
     expect(found).to_be_empty()
+
+
+def test_trail_search_finds_duplicates_and_other_lists(page: Page, server_url: str, api_calls: list):
+    """大坑 4、5 號跟小百岳頭嵙山重複，平常不列在步道；搜尋時要找得到，並標示是頭嵙山的路線。"""
+    install_mocks(page, api_calls)
+    page.goto(server_url)
+    page.get_by_role("tab", name="郊山步道").click()
+    search, lst = page.locator("#trSearch"), page.locator("#trList")
+    search.fill("大坑5號")                                                # 小百岳：比對路線名稱
+    expect(lst).to_contain_text("頭嵙山")
+    search.fill("大坑4號")                                                # 小百岳沒有：提示到步道看
+    expect(lst).to_contain_text("其他分類有符合的")
+    lst.get_by_role("button", name="步道（1）").click()
+    expect(page.locator("#trKindSeg [data-kind='forest']")).to_have_attribute("aria-pressed", "true")
+    expect(lst).to_contain_text("大坑4號步道")
+    expect(lst).to_contain_text("也是小百岳「頭嵙山」的路線")
+    search.fill("")                                                       # 沒有搜尋：重複的照舊不列
+    search.fill("大坑")
+    expect(lst).to_contain_text("大坑10號步道")

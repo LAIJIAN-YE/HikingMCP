@@ -1197,7 +1197,7 @@
     midPermit: "多數中級山不需入山申請，但位於國家公園、自然保護區或山地管制區的路線仍要申請；出發前請在「臺灣登山申請一站式服務網」確認。",
     inAppDl: (copied) => `LINE、Facebook、Instagram 內建的瀏覽器不能下載檔案。請點右上角「⋯」選「在瀏覽器中開啟」再下載${copied ? "（下載連結已複製）" : ""}。`,
     midNote: "中級山：OpenStreetMap 上有名稱與標高、海拔 1,000～2,999 公尺的山頭（不含小百岳、百岳）。路線、上升與時間由開放資料自動估算，僅供規劃參考。資料來源：© OpenStreetMap contributors（ODbL）、內政部 20 公尺 DEM。",
-    dupNote: "登小百岳、中級山的步道不重複列在這裡，請到「小百岳」「中級山」看。",
+    dupNote: "登小百岳、中級山的步道不重複列在這裡，請到「小百岳」「中級山」看；用名稱搜尋時會一起列出並標示。",
     osmNote: "步道來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）具名的步道、古道與登山路線，同名相連路段自動合併；長度、上升為估算，登山口取兩端中海拔較低的一端。部分步道可能已封閉或改道，出發前請查當地公告。",
     estShort: "估", oneWayUpDown: (u, d) => `去程：上升 ${u} 公尺、下降 ${d} 公尺；來回總上升＝總下降`, ascentCompare: "上升比對", src_official: "官方軌跡", src_osm: "OSM", src_estimate: "海拔估計",
     osmGpx: "GPX（OpenStreetMap 同名步道）", ascentFromOsm: "這條沒有林業署官方軌跡，GPX 與上升取自 OpenStreetMap 上同名、位置相近的步道，可能和官方路線不完全相同",
@@ -1249,7 +1249,7 @@
     midPermit: "Most mid-elevation peaks need no permit, but routes inside national parks, nature reserves or mountain-restricted areas still do. Check the Taiwan mountain permit portal before you go.",
     inAppDl: (copied) => `The built-in browser in LINE, Facebook and Instagram can't download files. Tap “⋯” at the top right, choose “Open in browser”, then download${copied ? " (download link copied)" : ""}.`,
     midNote: "Mid-elevation peaks: named summits on OpenStreetMap at 1,000–2,999 m with a recorded height (Small 100 and Top 100 excluded). Routes, climb and times are estimated automatically from open data, for planning only. Sources: © OpenStreetMap contributors (ODbL), MOI 20 m DEM.",
-    dupNote: "Trails that lead to a Small 100 or mid-elevation summit are listed under “Small 100” and “Mid-elevation” instead.",
+    dupNote: "Trails that lead to a Small 100 or mid-elevation summit are listed under “Small 100” and “Mid-elevation” instead; searching by name still lists them, labelled.",
     osmNote: "Trails come from named paths, historic trails and hiking routes on OpenStreetMap (© OpenStreetMap contributors, ODbL); connected segments with the same name are merged automatically. Length and climb are estimates, and the trailhead is the lower end. Some trails may be closed or rerouted; check local notices before you go.",
     estShort: "est.", oneWayUpDown: (u, d) => `Way in: ${u} m up, ${d} m down; round trip climb = descent`, ascentCompare: "Climb by source", src_official: "Official track", src_osm: "OSM", src_estimate: "Elevation estimate",
     osmGpx: "GPX (same-named OpenStreetMap trail)", ascentFromOsm: "No official track for this trail; the GPX and climb come from a same-named trail nearby on OpenStreetMap and may differ from the official route",
@@ -1283,7 +1283,8 @@
     colEffort: "體力", effortFact: "體力等級", effortKm: (k) => `${k} 體力公里`, estAscent: "估計爬升", officialLevel: "林業署官方分級",
     highAlt: "高海拔", nav: "登山口導航", navN: (n) => `登山口 ${n} 導航`, navAt: (h) => `登山口導航（海拔約 ${h} 公尺）`,
     effortNote: "體力等級只看距離與爬升：體力公里 = 公里 ＋ 上升公尺 ÷ 100（每爬 100 公尺約等於多走 1 公里）。1 輕鬆 <2、2 簡單 <4、3 中等 <7、4 稍難 <11、5 困難 <16、6 很困難。高海拔（3000 公尺以上）另外標示，需注意高山症與天候。林業署步道沒有軌跡，爬升以「最高海拔 − 登山口海拔」估計。",
-    trLoading: "讀取郊山與步道資料中…", trFail: (m) => `讀不到資料：${m}`, trEmpty: "沒有符合的項目。換個關鍵字或縣市試試。",
+    trLoading: "讀取郊山與步道資料中…", trFail: (m) => `讀不到資料：${m}`, trEmpty: "沒有符合的項目。換個關鍵字或縣市試試。", trElsewhere: "其他分類有符合的：",
+    dupOfNote: (k, n) => `也是${k}「${n}」的路線`,
     trCountSmall: (n) => `小百岳 100 座，列出 ${n} 座`, trCountForest: (a, n) => `步道 ${num(a)} 條（林業署＋OpenStreetMap），列出 ${num(n)} 條`,
     colNo: "編號", colName: "名稱", colHeight: "標高", colCounty: "縣市", colNote: "備註", colLoc: "位置", colLen: "長度",
     colAlt: "海拔", colLevel: "分級", colTime: "所需時間", colSeason: "最佳季節", colEntry: "登山口", colLinks: "連結",
@@ -1307,7 +1308,8 @@
     colEffort: "Effort", effortFact: "Effort level", effortKm: (k) => `${k} effort-km`, estAscent: "Est. climb", officialLevel: "Forestry Agency grade",
     highAlt: "High altitude", nav: "Navigate to trailhead", navN: (n) => `Navigate to trailhead ${n}`, navAt: (h) => `Navigate to trailhead (about ${h} m)`,
     effortNote: "Effort uses only distance and climb: effort-km = km + metres climbed ÷ 100 (every 100 m up counts as about 1 extra km). 1 Easy <2, 2 Light <4, 3 Moderate <7, 4 Challenging <11, 5 Hard <16, 6 Very hard. High-altitude routes (3,000 m+) are tagged separately because of altitude sickness and weather. Forestry trails have no tracks, so their climb is estimated as high point minus trailhead elevation.",
-    trLoading: "Loading hills and trails…", trFail: (m) => `Couldn't load: ${m}`, trEmpty: "Nothing matches. Try another name or county.",
+    trLoading: "Loading hills and trails…", trFail: (m) => `Couldn't load: ${m}`, trEmpty: "Nothing matches. Try another name or county.", trElsewhere: "Matches in other lists:",
+    dupOfNote: (k, n) => `Also a route up ${n} (${k})`,
     trCountSmall: (n) => `Small 100 Peaks: showing ${n}`, trCountForest: (a, n) => `${num(a)} trails (Forestry Agency + OpenStreetMap), showing ${num(n)}`,
     colNo: "No.", colName: "Name", colHeight: "Height", colCounty: "County", colNote: "Note", colLoc: "Location", colLen: "Length",
     colAlt: "Altitude", colLevel: "Grade", colTime: "Time", colSeason: "Best season", colEntry: "Trailheads", colLinks: "Links",
@@ -2010,22 +2012,24 @@
   function trItems() {
     const d = trState.data;
     const q = tw(trState.q.trim()), c = trState.county;
+    // 路線名稱也能搜（例如「大坑5號步道」找到頭嵙山）
+    const routeNames = (p) => (p.tracks || []).flatMap((x) => [x.label, x.trail_name].filter(Boolean).map(tw));
     if (trState.kind === "small") {
-      return d.small100.filter((p) => (!q || matchQ(q, tw(p.name + p.alias + p.note), p.name, ...p.alias.split("、"))) && (!c || tw(p.district).includes(c)));
+      return d.small100.filter((p) => (!q || matchQ(q, tw(p.name + p.alias + p.note), p.name, ...p.alias.split("、"), ...routeNames(p))) && (!c || tw(p.district).includes(c)));
     }
     if (trState.kind === "mid") {
-      return (trState.mid?.peaks || []).filter((p) => (!q || matchQ(q, tw(p.name + p.alias), p.name, ...String(p.alias || "").split("、")))
+      return (trState.mid?.peaks || []).filter((p) => (!q || matchQ(q, tw(p.name + p.alias), p.name, ...String(p.alias || "").split("、"), ...routeNames(p)))
         && (!c || tw(p.county) === c) && (!trState.band || p.band === trState.band) && (!trState.routed || p.track)
         && (trState.level >= 6 || (p.track && p.track.effort_level != null && p.track.effort_level <= trState.level)));
     }
-    // 跟小百岳、中級山重複的步道不列（到那兩個分類看）
-    const osm = (d.osm_trails || []).filter((x) => !x.dup_of && (!q || matchQ(q, tw(x.name), x.name)) && (!c || tw(x.county) === c)
+    // 跟小百岳、中級山重複的步道平常不列（到那兩個分類看）；有搜尋時照樣列出並標示，免得搜不到
+    const osm = (d.osm_trails || []).filter((x) => (!x.dup_of || q) && (!q || matchQ(q, tw(x.name), x.name)) && (!c || tw(x.county) === c)
         && (trState.level >= 6 || (x.track.effort_level != null && x.track.effort_level <= trState.level)));
     if (trState.kind === "hot") {
       return (d.hot_springs || []).filter((x) => x.kind === "wild" && (!q || matchQ(q, tw(x.name), x.name, x.name_en)) && (!c || tw(x.county) === c)
         && (trState.level >= 6 || (x.track && x.track.effort_level <= trState.level)));
     }
-    return d.trails.filter((x) => !x.dup_of && (!q || matchQ(q, tw(x.name + x.system + x.sub_system), x.name)) && (!c || tw(x.location).includes(c))
+    return d.trails.filter((x) => (!x.dup_of || q) && (!q || matchQ(q, tw(x.name + x.system + x.sub_system), x.name)) && (!c || tw(x.location).includes(c))
       && (trState.level >= 6 || (x.effort_level != null && x.effort_level <= trState.level))).concat(osm);
   }
 
@@ -2052,6 +2056,18 @@
     document.querySelectorAll("#trKindSeg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.kind === trState.kind)));
   }
 
+  const TR_KIND_LABEL = { small: "trSmall", forest: "trForest", hot: "trHot", mid: "trMid" };
+  // 有搜尋字時，算其他分類各有幾筆符合（中級山資料還沒載入就略過）
+  function trElsewhere() {
+    if (!trState.q.trim() || !trState.data) return [];
+    const keep = trState.kind, out = [];
+    for (const k of Object.keys(TR_KIND_LABEL)) {
+      if (k === keep || (k === "mid" && !trState.mid)) continue;
+      trState.kind = k;
+      try { const n = trItems().length; if (n) out.push([k, n]); } finally { trState.kind = keep; }
+    }
+    return out;
+  }
   function renderTrails() {
     const list = $("#trList");
     if (!list) return;
@@ -2067,7 +2083,13 @@
     $("#trSummary").textContent = trState.kind === "small" ? t("trCountSmall", items.length)
       : trState.kind === "hot" ? t("trCountHot", items.length)
       : trState.kind === "mid" ? t("trCountMid", trState.mid.peaks.length, items.length) : t("trCountForest", d.trails.concat(d.osm_trails || []).filter((x) => !x.dup_of).length, items.length);
-    if (!items.length) { list.innerHTML = `<p class="empty">${esc(t("trEmpty"))}</p>`; return; }
+    if (!items.length) {
+      // 這一類沒有，但別的分類有：給按鈕直接切過去
+      const other = trElsewhere();
+      list.innerHTML = `<p class="empty">${esc(t("trEmpty"))}</p>` + (other.length ? `<p class="empty">${esc(t("trElsewhere"))} ` +
+        other.map(([k, n]) => `<button class="text-btn" data-trgo="${k}">${esc(t(TR_KIND_LABEL[k]))}（${num(n)}）</button>`).join(" ") + `</p>` : "");
+      return;
+    }
     const desktop = device() === "desktop";
     list.innerHTML = trState.kind === "small" ? (desktop ? smallTable(items) : smallRows(items))
       : trState.kind === "hot" ? (desktop ? hotTable(items) : hotRows(items))
@@ -2144,7 +2166,7 @@
     const cols = ["colName", "colLoc", "colLen", "colAlt", "colUpDown", "colEffort", "colTime", "colSeason", "colEntry", "colGpx"];
     return `<div class="lwrap"><table class="ltable"><thead><tr>${cols.map((c) => `<th>${esc(t(c))}</th>`).join("")}</tr></thead><tbody>` +
       items.map((x) => x.osm_url ? osmTr(x) : `<tr><td><button class="nm" data-trail="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button>` +
-        `${x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""}<span class="alias">${esc(nm(x.system))}</span></td>` +
+        `${x.national ? ` <span class="badge nat">${esc(t("national"))}</span>` : ""}<span class="alias">${esc(dupText(x) || nm(x.system))}</span></td>` +
         `<td class="nowrap">${esc(nm(x.location))}</td><td class="num">${x.length_km != null ? esc(t("km", x.length_km)) : esc(x.length_text)}</td>` +
         `<td class="nowrap">${esc(x.altitude_m)}</td><td class="nowrap">${forestUpDown(x)}</td><td class="nowrap">${effBadge(x)}${altBadge(x)}</td><td class="nowrap">${esc(nm(x.tour))}</td>` +
         `<td class="season">${esc(nm(x.season))}</td><td class="nowrap">${x.entrances.map((e, i) => navLink(navUrl(e.lat, e.lon), x.entrances.length > 1 ? t("navN", i + 1) : t("nav"))).join("<br>")}</td>` +
@@ -2153,7 +2175,7 @@
   }
   function osmTr(x) {
     const b = x.track;
-    return `<tr><td><button class="nm" data-osm="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button><span class="alias">OpenStreetMap</span></td>` +
+    return `<tr><td><button class="nm" data-osm="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button><span class="alias">${esc(dupText(x) || "OpenStreetMap")}</span></td>` +
       `<td class="nowrap">${esc(nm(x.county))}</td><td class="num">${esc(t("km", b.distance_km))}</td>` +
       `<td class="nowrap">${x.max_ele_m != null ? esc(`${num(x.max_ele_m)} m`) : "—"}</td><td class="nowrap">${upDown(b)}</td><td class="nowrap">${effBadge(b)}${altBadge(x)}</td>` +
       `<td class="nowrap">${b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h))) : "—"}</td>` +
@@ -2162,7 +2184,7 @@
   }
   function forestRows(items) {
     return items.map((x) => x.osm_url ? osmRows([x]) : `<button class="peak" data-trail="${esc(x.id)}" aria-haspopup="dialog"><span class="rank">${effBadge(x)}</span>` +
-      `<span class="pname"><b>${esc(nm(x.name))}</b><span>${[x.length_km != null ? t("km", x.length_km) : x.length_text, nm(x.tour), nm(tw(x.location).slice(0, 3))].filter(Boolean).map(esc).join("・")}</span></span>` +
+      `<span class="pname"><b>${esc(nm(x.name))}</b><span>${[x.length_km != null ? t("km", x.length_km) : x.length_text, nm(x.tour), nm(tw(x.location).slice(0, 3)), dupText(x)].filter(Boolean).map(esc).join("・")}</span></span>` +
       `<span class="pmeta">${x.national || x.high_altitude ? `<span class="badges">${x.national ? `<span class="badge nat">${esc(t("national"))}</span>` : ""}${altBadge(x)}</span>` : ""}</span>` +
       `<span class="go" aria-hidden="true">›</span></button>`).join("");
   }
@@ -2409,10 +2431,16 @@
   }
 
   // ---- OpenStreetMap 步道（併在「步道」清單，排在林業署步道之後）----
+  // 跟小百岳、中級山重複的步道（只在搜尋時列出）：標示是哪座山的路線
+  function dupText(x) {
+    if (!x.dup_of) return "";
+    const [k, ...rest] = String(x.dup_of).split(" ");
+    return t("dupOfNote", k === "小百岳" ? t("trSmall") : t("trMid"), nm(rest.join(" ")));
+  }
   function osmRows(items) {
     return items.map((x) => {
       const b = x.track;
-      const meta = [t("km", b.distance_km), b.round_trip_h != null ? t("rtHours", hrs(b.round_trip_h)) : "", nm(x.county)];
+      const meta = [t("km", b.distance_km), b.round_trip_h != null ? t("rtHours", hrs(b.round_trip_h)) : "", nm(x.county), dupText(x)];
       return `<button class="peak" data-osm="${esc(x.id)}" aria-haspopup="dialog"><span class="rank">${effBadge(b)}</span>` +
         `<span class="pname"><b>${esc(nm(x.name))}</b><span>${meta.filter(Boolean).map(esc).join("・")}</span></span>` +
         `<span class="pmeta">${x.high_altitude ? `<span class="badges">${altBadge(x)}</span>` : ""}</span><span class="go" aria-hidden="true">›</span></button>`;
@@ -3861,6 +3889,8 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   $("#trCounty").addEventListener("change", (e) => { trState.county = e.target.value; renderTrails(); });
   $("#trLevel").addEventListener("change", (e) => { trState.level = Number(e.target.value) || 6; renderTrails(); });
   $("#trList").addEventListener("click", (e) => {
+    const go = e.target.closest("[data-trgo]");
+    if (go) { trState.kind = go.dataset.trgo; if (trState.kind === "mid") loadMid(); else renderTrails(); return; }
     const s = e.target.closest("[data-small]");
     if (s) { openSmall(s.dataset.small); return; }
     const md = e.target.closest("[data-mid]");
