@@ -1270,3 +1270,15 @@ def test_hiking_weather_shows_fallback_and_warning_status(page: Page, server_url
     expect(page.locator("#wxSummary")).to_contain_text("這次沒有取得警特報")
     page.get_by_role("tab", name="天氣地圖").click()
     expect(page.locator("#wmNote")).to_contain_text("Open-Meteo 暫時無法使用")
+
+
+def test_hiking_weather_shows_met_norway_fallback(page: Page, server_url: str, api_calls: list):
+    install_mocks(page, api_calls)
+    body = _wx_payload() | {"forecast_source": "met"}
+    page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps(body, ensure_ascii=False)))
+    page.goto(server_url)
+    page.get_by_role("tab", name="登山天氣").click()
+    expect(page.locator("#wxSummary")).to_contain_text("改用挪威氣象局 MET Norway 預報")
+    page.get_by_role("tab", name="天氣地圖").click()
+    expect(page.locator("#wmNote")).to_contain_text("MET Norway")

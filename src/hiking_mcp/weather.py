@@ -5,6 +5,7 @@
 
 備援：Open-Meteo 抓不到時（例如共用 IP 被限流），改用中央氣象署各鄉鎮一週逐 12 小時預報
 （F-D0047-003 起每 4 號一個縣市，共 22 縣市），每個地點取最近的鄉鎮，溫度依海拔粗略修正。
+第二備援：氣象署也抓不到（或沒有金鑰）時，改用挪威氣象局 MET Norway（免金鑰，可指定海拔，每個地點一次請求）。
 天氣警特報：中央氣象署開放資料（W-C0033-001，各縣市目前生效的警特報）。需要環境變數
 CWA_API_KEY（本機可放在 .env）；沒有金鑰時只用 Open-Meteo。金鑰放在 HTTP header，不放網址。
 
@@ -79,6 +80,15 @@ LIMITED_WAIT = 3600  # Open-Meteo 回 429（額度用完）時，1 小時內不�
 SOURCE_CWA = "天氣預報：中央氣象署鄉鎮一週預報（Open-Meteo 暫時無法使用，改用備援）；天氣警特報：中央氣象署開放資料"
 # 天氣現象代碼 → 大約的雲量 %
 CWA_CLOUD = {1: 10, 2: 30, 3: 50, 4: 70, 5: 80, 6: 85, 7: 95}
+
+# 挪威氣象局 MET Norway Locationforecast（第二備援，免金鑰，CC BY 4.0）
+# 使用規範：User-Agent 要能識別並附聯絡方式、座標最多 4 位小數、要快取、每秒不超過 20 次。
+MET_API = "https://api.met.no/weatherapi/locationforecast/2.0/complete"
+MET_UA = "hiking-mcp/1.0 https://hiking-web.onrender.com"
+MET_CONCURRENCY = 6
+MET_MIN_OK = 0.9  # 九成以上的地點要抓得到才採用
+SOURCE_MET = ("天氣預報：挪威氣象局 MET Norway（CC BY 4.0，Open-Meteo 與中央氣象署暫時無法使用，改用備援）；"
+              "天氣警特報：中央氣象署開放資料")
 
 
 def warn_vetoes(phenomena: str) -> bool:
@@ -480,6 +490,79 @@ async def _fetch_cwa_towns(key: str) -> list[dict]:
     return towns
 
 
+def _met_pop(symbol: str, rain: float) -> float:
+    """台灣範圍 MET Norway 不給降雨機率，依天氣符號與雨量推估。"""
+    if "thunder" in symbol:
+        return 70.0
+    if "heavy" in symbol and any(w in symbol for w in ("rain", "sleet", "snow")):
+        return 90.0
+    if any(w in symbol for w in ("rain", "sleet", "snow")):
+        return 40.0 if "light" in symbol else 60.0
+    return 30.0 if rain >= 0.1 else 5.0
+
+
+def met_hourly(payload: dict, ele: int) -> dict:
+    """MET Norway 的 timeseries（UTC）→ 跟 Open-Meteo 一樣的逐時格式（台灣時間），可以直接給 days_from_hourly。
+
+    前兩、三天是逐時，之後每 6 小時一筆：6 小時的雨量平均分到每小時，其餘數值沿用。
+    台灣範圍沒有陣風、降雨機率與雷暴機率：陣風用平均風速乘上隨海拔增加的倍數，
+    降雨機率依天氣符號推估，符號有 thunder 視為午後雷雨。也沒有過去的雨量，所以前三天累積雨量只算得到預報的部分。
+    """
+    gust_factor = 1.6 + 0.2 * ele / 1000
+    rows: dict[str, tuple] = {}
+    props = payload.get("properties") if isinstance(payload, dict) else None
+    ts = (props.get("timeseries") if isinstance(props, dict) else None) or []
+    for e in ts if isinstance(ts, list) else []:
+        try:
+            t = dt.datetime.strptime(str(e["time"]), "%Y-%m-%dT%H:%M:%SZ") + dt.timedelta(hours=8)
+            data = e["data"]
+            inst = data["instant"]["details"]
+        except (KeyError, TypeError, ValueError):
+            continue
+        n1, n6 = data.get("next_1_hours"), data.get("next_6_hours")
+        nxt, span = (n1, 1) if isinstance(n1, dict) else (n6, 6) if isinstance(n6, dict) else (None, 0)
+        if nxt is None:
+            continue
+        rain = _num((nxt.get("details") or {}).get("precipitation_amount"))
+        rain = (rain or 0.0) / span
+        symbol = str((nxt.get("summary") or {}).get("symbol_code") or "")
+        temp, wind = _num(inst.get("air_temperature")), _num(inst.get("wind_speed"))
+        cloud = _num(inst.get("cloud_area_fraction"))
+        kmh = wind * 3.6 if wind is not None else None
+        feel = temp
+        if temp is not None and kmh is not None and temp <= 10 and kmh > 4.8:  # 風寒
+            feel = 13.12 + 0.6215 * temp - 11.37 * kmh ** 0.16 + 0.3965 * temp * kmh ** 0.16
+        row = (_met_pop(symbol, rain), rain, kmh * gust_factor if kmh is not None else None,
+               round(feel, 1) if feel is not None else None, cloud, 1500.0 if "thunder" in symbol else 0.0)
+        for h in range(span):
+            rows.setdefault((t + dt.timedelta(hours=h)).strftime("%Y-%m-%dT%H:00"), row)  # 逐時的優先
+    times = sorted(rows)
+    names = ("precipitation_probability", "precipitation", "wind_gusts_10m", "apparent_temperature", "cloud_cover", "cape")
+    return {"time": times, **{n: [rows[t][i] for t in times] for i, n in enumerate(names)}}
+
+
+async def _fetch_met(regs: list[dict]) -> list[dict]:
+    """每個地點一次請求（MET Norway 不支援多點），同時最多 MET_CONCURRENCY 個。"""
+    sem = asyncio.Semaphore(MET_CONCURRENCY)
+
+    async def one(c: httpx.AsyncClient, reg: dict) -> dict:
+        async with sem:
+            try:
+                r = await c.get(MET_API, params={"lat": f"{reg['lat']:.4f}", "lon": f"{reg['lon']:.4f}",
+                                                 "altitude": int(reg["ele"])})
+                r.raise_for_status()
+                return {"hourly": met_hourly(r.json(), int(reg["ele"]))}
+            except (httpx.HTTPError, ValueError) as e:
+                return {"error": _reason(e)}
+
+    async with httpx.AsyncClient(timeout=30.0, headers={"User-Agent": MET_UA}) as c:
+        out = await asyncio.gather(*(one(c, reg) for reg in regs))
+    bad = [x["error"] for x in out if "error" in x]
+    if len(bad) > len(regs) * (1 - MET_MIN_OK):
+        raise ValueError(f"MET Norway 有 {len(bad)} 個地點取不到（{bad[0]}）")
+    return out
+
+
 class _Cache:
     def __init__(self) -> None:
         self.data: dict | None = None
@@ -532,7 +615,8 @@ async def _fetch_chunk(c: httpx.AsyncClient, regs: list[dict]) -> list[dict]:
 def build_outlook(regs: list[dict], forecasts: list[dict], first: dt.date,
                   warnings: Warnings | None = None, warnings_ok: bool = False, warnings_enabled: bool = False,
                   source: str = "open-meteo") -> dict:
-    """forecasts：Open-Meteo 時是每個地點一份逐時預報；source="cwa" 時是 parse_cwa_towns 的鄉鎮清單。"""
+    """forecasts：Open-Meteo 與 MET Norway（source="met"，已轉成同樣格式）是每個地點一份逐時預報；
+    source="cwa" 時是 parse_cwa_towns 的鄉鎮清單。"""
     warnings = warnings or {}
     out = []
     for i, reg in enumerate(regs):
@@ -546,7 +630,8 @@ def build_outlook(regs: list[dict], forecasts: list[dict], first: dt.date,
         counties = reg.get("counties") or ([reg["county"]] if reg.get("county") else [])
         days = [{"date": day.isoformat(), **score_day(d, active_alerts(warnings, counties, day))} for day, d in day_inputs]
         out.append({**reg, "days": days})
-    return {"source": SOURCE_CWA if source == "cwa" else SOURCE, "note": NOTE, "updated": stamp(),
+    src_text = {"cwa": SOURCE_CWA, "met": SOURCE_MET}.get(source, SOURCE)
+    return {"source": src_text, "note": NOTE, "updated": stamp(),
             "forecast_source": source, "warnings_enabled": warnings_enabled, "warnings_checked": warnings_ok,
             "regions": out}
 
@@ -561,7 +646,7 @@ async def outlook() -> dict:
     async with _cache.lock:
         now = time.monotonic()
         key = _cwa_key()
-        ttl = CWA_TTL if _cache.fc_src == "cwa" else TTL
+        ttl = TTL if _cache.fc_src == "open-meteo" else CWA_TTL  # 用備援時 1 小時後再試 Open-Meteo
         fc_fresh = _cache.fcs is not None and (now - _cache.fc_at < ttl or now < _cache.fc_retry)
         warn_fresh = not key or now < _cache.warn_next
         if _cache.data is not None and fc_fresh and warn_fresh:
@@ -584,8 +669,15 @@ async def outlook() -> dict:
                     except (httpx.HTTPError, ValueError) as e2:
                         reason += f"；氣象署備援：{_reason(e2)}"
                         log.warning("中央氣象署鄉鎮預報取得失敗：%s", _reason(e2))
-                if towns is not None:
-                    _cache.fcs, _cache.fc_src, _cache.fc_at = towns, "cwa", now
+                met = None
+                if towns is None:
+                    try:
+                        met = await _fetch_met(regs)
+                    except (httpx.HTTPError, ValueError) as e3:
+                        reason += f"；MET Norway 備援：{_reason(e3)}"
+                        log.warning("MET Norway 預報取得失敗：%s", _reason(e3))
+                if towns is not None or met is not None:
+                    _cache.fcs, _cache.fc_src, _cache.fc_at = (towns, "cwa", now) if towns is not None else (met, "met", now)
                     _cache.fc_retry = now + wait
                 elif _cache.fcs is None or now - _cache.fc_at >= STALE_MAX:
                     _cache.fcs, _cache.data = None, None

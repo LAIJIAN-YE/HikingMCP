@@ -146,6 +146,11 @@ def fresh_cache(monkeypatch):
     monkeypatch.setattr(weather, "today_tw", lambda: DAY0)
     monkeypatch.setattr(weather, "_cwa_key", lambda: "")  # 預設不連中央氣象署
 
+    async def met_offline(_regs):
+        raise httpx.ConnectError("測試不連 MET Norway")
+
+    monkeypatch.setattr(weather, "_fetch_met", met_offline)
+
 
 def test_outlook_caches_and_serves_stale_on_error(monkeypatch, fresh_cache):
     regs, fcs = _fake_outlook(monkeypatch)
@@ -192,7 +197,7 @@ def test_upstream_reason_includes_status(monkeypatch, fresh_cache):
     monkeypatch.setattr(weather, "_fetch", limited)
     r = TestClient(web.app).get("/api/weather")
     assert r.status_code == 503 and r.headers["retry-after"] == "60"
-    assert r.json()["reason"] == "HTTP 429：Daily API request limit exceeded."
+    assert r.json()["reason"] == "HTTP 429：Daily API request limit exceeded.；MET Norway 備援：ConnectError"
     assert "open-meteo" not in r.text
 
 
@@ -471,9 +476,10 @@ def test_outlook_fails_when_both_sources_down(monkeypatch, fresh_cache):
 
     monkeypatch.setattr(weather, "_fetch", limited)
     monkeypatch.setattr(weather, "_fetch_cwa_towns", cwa_down)
+    monkeypatch.setattr(weather, "_fetch_met", cwa_down)
     monkeypatch.setattr(weather, "_fetch_warnings", lambda key: asyncio.sleep(0, {}))
     monkeypatch.setattr(weather, "_cwa_key", lambda: "TEST-KEY")
-    with pytest.raises(weather.UpstreamDown, match="HTTP 429.*氣象署備援：ConnectError"):
+    with pytest.raises(weather.UpstreamDown, match="HTTP 429.*氣象署備援：ConnectError.*MET Norway 備援：ConnectError"):
         asyncio.run(weather.outlook())
 
 
@@ -484,8 +490,13 @@ def test_no_key_no_fallback(monkeypatch, fresh_cache):
     async def never(key):
         raise AssertionError("沒有金鑰時不該呼叫中央氣象署")
 
+    async def met_down(_regs):
+        raise httpx.ConnectError("down")
+
     monkeypatch.setattr(weather, "_fetch", limited)
     monkeypatch.setattr(weather, "_fetch_cwa_towns", never)
+    monkeypatch.setattr(weather, "_fetch_met", met_down)
+    monkeypatch.setattr(weather, "_cwa_key", lambda: "")
     with pytest.raises(weather.UpstreamDown, match="HTTP 429"):
         asyncio.run(weather.outlook())
 
@@ -505,3 +516,80 @@ def test_cwa_town_request_batches_and_header(monkeypatch):
     ids = ",".join(x for _, x in seen).split(",")
     assert len(ids) == 22 and ids[0] == "F-D0047-003" and ids[-1] == "F-D0047-087"
     assert len(towns) == 350
+
+
+def _met_entry(time, temp=5.0, wind=2.0, cloud=20.0, n1=None, n6=None):
+    data = {"instant": {"details": {"air_temperature": temp, "wind_speed": wind, "cloud_area_fraction": cloud}}}
+    if n1:
+        data["next_1_hours"] = {"summary": {"symbol_code": n1[0]}, "details": {"precipitation_amount": n1[1]}}
+    if n6:
+        data["next_6_hours"] = {"summary": {"symbol_code": n6[0]}, "details": {"precipitation_amount": n6[1]}}
+    return {"time": time, "data": data}
+
+
+def _met_payload(day=1):
+    """12/day 台灣時間 05–10 逐時（UTC 前一天 21 時起），之後每 6 小時一筆。"""
+    ts = [_met_entry(f"2026-11-{30 if day == 1 else day - 1:02d}T{h:02d}:00:00Z", n1=("fair_day", 0.0)) for h in (21, 22, 23)]
+    ts += [_met_entry(f"2026-12-{day:02d}T{h:02d}:00:00Z", n1=("fair_day", 0.0)) for h in range(0, 3)]
+    ts.append(_met_entry(f"2026-12-{day:02d}T00:00:00Z", n6=("rainshowersandthunder_day", 12.0)))  # 重複時間：逐時優先
+    ts.append(_met_entry(f"2026-12-{day:02d}T06:00:00Z", n6=("heavyrain", 30.0), wind=10.0, temp=-2.0))
+    return {"properties": {"timeseries": ts}}
+
+
+def test_met_hourly_converts_to_open_meteo_shape():
+    h = weather.met_hourly(_met_payload(), 3000)
+    i = h["time"].index("2026-12-01T05:00")
+    assert h["precipitation"][i] == 0.0 and h["precipitation_probability"][i] == 5.0  # UTC 21 時 = 台灣 05 時
+    j = h["time"].index("2026-12-01T11:00")  # 08–14 那 6 小時：已有逐時的 08–10 不覆蓋
+    assert h["cape"][j] == 1500.0 and h["precipitation"][j] == 2.0 and h["precipitation_probability"][j] == 70.0
+    k = h["time"].index("2026-12-01T14:00")
+    assert h["precipitation_probability"][k] == 90.0 and h["precipitation"][k] == 5.0
+    assert h["apparent_temperature"][k] < -2.0  # 風寒
+    assert h["wind_gusts_10m"][k] == pytest.approx(10 * 3.6 * (1.6 + 0.6))
+    days = weather.days_from_hourly(h, dt.date(2026, 12, 1))
+    assert len(days) == 1 and len(days[0][1].pop) == 10  # 05–14 都有
+    assert weather.met_hourly({"oops": 1}, 100)["time"] == [] and weather.met_hourly([], 100)["time"] == []
+
+
+def test_outlook_falls_back_to_met_without_key(monkeypatch, fresh_cache):
+    async def limited(_regs):
+        raise _limited()
+
+    async def met(regs):
+        return [{"hourly": weather.met_hourly(_met_payload(), r["ele"])} for r in regs]
+
+    monkeypatch.setattr(weather, "_fetch", limited)
+    monkeypatch.setattr(weather, "_fetch_met", met)
+    monkeypatch.setattr(weather, "_cwa_key", lambda: "")
+    monkeypatch.setattr(weather, "today_tw", lambda: dt.date(2026, 12, 1))
+    data = asyncio.run(weather.outlook())
+    assert data["forecast_source"] == "met" and "MET Norway" in data["source"]
+    assert all(len(r["days"]) == 1 for r in data["regions"])
+    assert TestClient(web.app).get("/api/weather").json()["forecast_source"] == "met"
+
+
+def test_met_request_identifies_and_tolerates_few_failures(monkeypatch):
+    seen = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request)
+        if len(seen) == 1:
+            return httpx.Response(500)
+        return httpx.Response(200, json=_met_payload())
+
+    real = httpx.AsyncClient
+    monkeypatch.setattr(weather.httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
+    regs = [{"lat": 23.123456, "lon": 121.987654, "ele": 3000 + i} for i in range(20)]
+    out = asyncio.run(weather._fetch_met(regs))
+    assert len(out) == 20 and sum("error" in x for x in out) == 1
+    r = seen[0]
+    assert "hiking-web.onrender.com" in r.headers["user-agent"] and "@" not in r.headers["user-agent"]
+    assert r.url.params["lat"] == "23.1235" and r.url.params["lon"] == "121.9877" and r.url.params["altitude"].startswith("30")
+    assert "authorization" not in r.headers
+
+    def down(request):
+        return httpx.Response(429)
+
+    monkeypatch.setattr(weather.httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(down), **kw))
+    with pytest.raises(ValueError):
+        asyncio.run(weather._fetch_met(regs))

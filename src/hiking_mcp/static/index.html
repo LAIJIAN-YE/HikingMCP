@@ -853,7 +853,7 @@
       <li>冰品豆花店：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors（ODbL）</a>（冰品店與名稱／料理類型為豆花、冰品、傳統甜品的店，縣市依 OSM 行政界）</li>
       <li>中級山：山頭、縣市界與路網 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors（ODbL）</a>；海拔：內政部 20 公尺 DEM（<a href="https://data.gov.tw/license" target="_blank" rel="noopener">政府資料開放授權</a>，經 <a href="https://github.com/osmhacktw/terrain-rgb" target="_blank" rel="noopener">osmhacktw terrain-rgb</a> 圖磚）</li>
       <li>美食地圖：<a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> 圖磚、<a href="https://maplibre.org/" target="_blank" rel="noopener">MapLibre GL</a></li>
-      <li>登山天氣：<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> 逐時預報（CC BY 4.0）、<a href="https://opendata.cwa.gov.tw/" target="_blank" rel="noopener">中央氣象署氣象資料開放平臺</a> 天氣警特報與鄉鎮一週預報（備援）</li>
+      <li>登山天氣：<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> 逐時預報（CC BY 4.0）、<a href="https://opendata.cwa.gov.tw/" target="_blank" rel="noopener">中央氣象署氣象資料開放平臺</a> 天氣警特報與鄉鎮一週預報（備援）、<a href="https://api.met.no/" target="_blank" rel="noopener">挪威氣象局 MET Norway</a> 預報（第二備援，CC BY 4.0）</li>
       <li>導航與地圖連結：<a href="https://developers.google.com/maps/documentation/urls/get-started" target="_blank" rel="noopener">Google Maps URLs</a></li>
       <li>英文山名、地名：依漢語拼音音譯（pypinyin），官方英文名稱可能不同</li>
     </ul>
@@ -2566,7 +2566,8 @@
     viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
-    wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）", wxWarnOff: "・這次沒有取得警特報，出發前請自行查看",
+    wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）",
+    wxFallbackMet: "・Open-Meteo 與中央氣象署暫時無法使用，改用挪威氣象局 MET Norway 預報（CC BY 4.0；陣風與降雨機率是推估）", wxWarnOff: "・這次沒有取得警特報，出發前請自行查看",
     wxr_v_warn: (s) => `中央氣象署發布${wxWarnText(s, "、")}特報，不建議出發`, wxr_warn: (s) => `中央氣象署發布${wxWarnText(s, "、")}特報`,
     wx_good: "適合", wx_fair: "普通", wx_poor: "不建議", wxVeto: "直接排除", wxScore: (n) => `${n} 分`, wxNoReason: "沒有明顯的扣分項目。",
     wxWd: ["日", "一", "二", "三", "四", "五", "六"], wxDate: (m, d, w) => `${m}/${d}（${w}）`,
@@ -2588,6 +2589,7 @@
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
     wxFallback: " Open-Meteo is unavailable right now, so scores are rough estimates from CWA township forecasts (no hourly summit, rainfall or gust data).",
+    wxFallbackMet: " Open-Meteo and the Central Weather Administration are unavailable right now, so scores use the MET Norway forecast (CC BY 4.0; gusts and rain chances are estimated).",
     wxWarnOff: " Weather warnings could not be loaded this time; check them yourself before you go.",
     wxr_v_warn: (s) => `${wxWarnText(s, ", ")} warning in effect: not advised`, wxr_warn: (s) => `${wxWarnText(s, ", ")} warning in effect`,
     wx_good: "Good", wx_fair: "Fair", wx_poor: "Not advised", wxVeto: "Ruled out", wxScore: (n) => `${n} pts`, wxNoReason: "Nothing notable lowers the score.",
@@ -2610,6 +2612,10 @@
   const WARN_EN = { 大雨: "Heavy rain", 豪雨: "Extremely heavy rain", 大豪雨: "Torrential rain", 超大豪雨: "Extremely torrential rain",
     陸上強風: "Strong wind", 低溫: "Low temperature", 濃霧: "Dense fog", 高溫: "High temperature", 颱風: "Typhoon",
     陸上颱風: "Typhoon", 海上陸上颱風: "Typhoon", 冰雹: "Hail" };
+  function wxFallbackText() {
+    const src = wx.data && wx.data.forecast_source;
+    return src === "cwa" ? t("wxFallback") : src === "met" ? t("wxFallbackMet") : "";
+  }
   function wxWarnText(s, sep) { return (s.warn || []).map((w) => (lang === "en" && WARN_EN[w]) || w).join(sep); }
   function wxName(r) { return r.kind === "mid" ? t("wxMidName", nm(r.county), r.band) : nm(r.name); }
   function wxSub(r) {
@@ -2644,7 +2650,7 @@
     const dates = (wx.data.regions[0] || { days: [] }).days.map((d) => d.date);
     $("#wxSummary").textContent = t("wxSummary", wx.data.updated) +
       (wx.data.warnings_enabled ? t(wx.data.warnings_checked ? "wxWarnOn" : "wxWarnOff") : "") +
-      (wx.data.forecast_source === "cwa" ? t("wxFallback") : "");
+      wxFallbackText();
     document.querySelectorAll("#wxKind button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.wxkind === wx.kind)));
     const sel = $("#wxCounty");
     sel.hidden = wx.kind === "baiyue";
@@ -2797,7 +2803,7 @@
         `</ul></div>` : "") + `</div>`;
       document.querySelectorAll("#wmStats .wmbar i").forEach((el) => { el.style.width = `${el.dataset.w}%`; });
     }
-    $("#wmNote").textContent = `${wx.data.forecast_source === "cwa" ? t("wxFallback").replace(/^[・ ]/, "") + " " : ""}${t("wmNote")} ${t("wxSrc")} ${t("wmMapNote")}`;
+    $("#wmNote").textContent = `${wxFallbackText() ? wxFallbackText().replace(/^[・ ]/, "") + " " : ""}${t("wmNote")} ${t("wxSrc")} ${t("wmMapNote")}`;
     drawWxmap().catch(() => { $("#wmMap").hidden = true; });
   }
   // 效能：所有地點、7 天 × 5 種指標的值一次放進 GeoJSON 屬性，只在資料更新時送進地圖一次；
