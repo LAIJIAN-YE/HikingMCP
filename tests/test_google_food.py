@@ -82,6 +82,17 @@ def test_google_error_is_reported_without_details(g, monkeypatch):
     assert "G-TEST-KEY" not in e.value.reason
 
 
+def test_google_error_codes_logged_safely(g, monkeypatch):
+    err = {"error": {"code": 400, "message": "API key not valid: G-TEST-KEY", "status": "INVALID_ARGUMENT", "details": [
+        {"@type": "type.googleapis.com/google.rpc.ErrorInfo", "reason": "API_KEY_INVALID"},
+        {"fieldViolations": [{"field": "location_bias.circle.radius"}, {"field": "bad value G-TEST-KEY"}]}]}}
+    monkeypatch.setattr(google_food.httpx, "AsyncClient",
+                        lambda **kw: REAL_CLIENT(transport=httpx.MockTransport(lambda r: httpx.Response(400, json=err)), **kw))
+    with pytest.raises(google_food.Unavailable) as e:
+        asyncio.run(google_food.nearby(LAT, LON))
+    assert e.value.reason == "HTTP 400 INVALID_ARGUMENT API_KEY_INVALID location_bias.circle.radius"
+
+
 def test_api_endpoint(g):
     c = TestClient(web.app)
     r = c.get(f"/api/poi/google?k={TH}")

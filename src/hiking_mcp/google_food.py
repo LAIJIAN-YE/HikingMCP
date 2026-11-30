@@ -127,6 +127,21 @@ class _State:
 _state = _State()
 
 
+def _error_codes(r: httpx.Response) -> list[str]:
+    """Google 錯誤回應裡的 status、ErrorInfo.reason、出錯欄位名（只留英數底線點，最多 5 個）。"""
+    try:
+        err = r.json().get("error") or {}
+    except (ValueError, AttributeError):
+        return []
+    found = [err.get("status")]
+    for d in err.get("details") or []:
+        if isinstance(d, dict):
+            found.append(d.get("reason"))
+            found += [v.get("field") for v in d.get("fieldViolations") or [] if isinstance(v, dict)]
+    ok = [c for c in found if isinstance(c, str) and 0 < len(c) <= 60 and all(ch.isalnum() or ch in "_." for ch in c)]
+    return list(dict.fromkeys(ok))[:5]
+
+
 async def _search(key: str, lat: float, lon: float) -> list[dict]:
     body = {
         "textQuery": "餐廳",
@@ -141,8 +156,8 @@ async def _search(key: str, lat: float, lon: float) -> list[dict]:
     async with httpx.AsyncClient(timeout=20.0) as c:
         r = await c.post(API, json=body, headers=headers)
     if r.status_code != 200:
-        # 只記狀態碼：回應內容可能帶有請求細節
-        raise Unavailable(f"HTTP {r.status_code}")
+        # 只記狀態碼和 Google 的錯誤代碼／欄位名：原文訊息可能帶有請求細節
+        raise Unavailable(f"HTTP {r.status_code}" + "".join(f" {c}" for c in _error_codes(r)))
     try:
         return pick(r.json(), lat, lon)
     except ValueError as e:
