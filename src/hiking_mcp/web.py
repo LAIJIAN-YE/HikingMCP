@@ -17,6 +17,8 @@ from collections import deque
 from dataclasses import asdict
 import ipaddress
 import json
+from urllib.parse import quote
+import html
 import logging
 import os
 import sys
@@ -28,7 +30,7 @@ from starlette.applications import Starlette
 from starlette.middleware import Middleware
 from starlette.middleware.gzip import GZipMiddleware
 from starlette.requests import Request
-from starlette.responses import HTMLResponse, JSONResponse, Response
+from starlette.responses import RedirectResponse, HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
@@ -571,7 +573,59 @@ def _media_targets() -> dict[tuple[str, str], tuple[str, float, float]]:
         add("hot", x.get("id"), x.get("name"), x.get("lat"), x.get("lon"))
     for p in extras.mid_peaks()["peaks"]:
         add("mid", p.get("id"), p.get("name"), p.get("lat"), p.get("lon"))
+    try:
+        names = {p["name"] for p in json.loads(files("hiking_mcp").joinpath("data", "baiyue.json").read_text(encoding="utf-8"))}
+        coords = json.loads(files("hiking_mcp").joinpath("data", "peak_coords.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, OSError, ValueError, KeyError, TypeError):
+        names, coords = set(), {}
+    for name in names:
+        c = coords.get(name) or {}
+        add("baiyue", name, name, c.get("lat"), c.get("lon"))
     return out
+
+
+SHARE_KIND_LABEL = {"small": "小百岳", "trail": "步道", "osm": "步道", "hot": "野溪溫泉", "mid": "中級山", "baiyue": "百岳"}
+
+
+async def share_page(request: Request) -> Response:
+    """分享連結（/s/種類/編號）：給 LINE、FB 等抓預覽用的標題、說明、圖片，然後馬上轉到那條步道的面板。
+    「#」後面的部分抓預覽時會被忽略，所以分享用一般路徑。"""
+    kind, key = request.path_params["kind"], request.path_params["key"]
+    target = _media_targets().get((kind, key))
+    if target is None:
+        return RedirectResponse("/", status_code=302)
+    name = target[0]
+    desc, image = f"{name}：{SHARE_KIND_LABEL[kind]}的路線、天氣、下山美食與交通。", ""
+    try:  # 有介紹和照片就放進預覽；維基媒體慢就不等太久
+        m = await asyncio.wait_for(media.trail_media(*target), timeout=4.0)
+        if m.get("intro"):
+            desc = m["intro"]["text"][:150]
+        if m.get("photos"):
+            image = m["photos"][0]["thumb"]
+    except Exception:  # noqa: BLE001 — 預覽只是附加的，查不到就用預設文字
+        pass
+    base = str(request.base_url).rstrip("/")
+    if request.headers.get("x-forwarded-proto") == "https" and base.startswith("http://"):
+        base = "https://" + base[len("http://"):]
+    target_url = f"/?share={quote(kind)}:{quote(key)}#{quote(kind)}={quote(key)}"
+    e = html.escape
+    title = f"{name}｜{SHARE_KIND_LABEL[kind]}｜台灣登山資訊"
+    page = (
+        "<!doctype html><html lang=\"zh-Hant-TW\"><head><meta charset=\"utf-8\">"
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+        f"<title>{e(title)}</title>"
+        f"<meta name=\"description\" content=\"{e(desc)}\">"
+        f"<meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"{e(title)}\">"
+        f"<meta property=\"og:description\" content=\"{e(desc)}\">"
+        f"<meta property=\"og:url\" content=\"{e(base + request.url.path)}\">"
+        + (f"<meta property=\"og:image\" content=\"{e(image)}\">" if image else "")
+        + f"<meta http-equiv=\"refresh\" content=\"0; url={e(target_url)}\">"
+        "</head><body style=\"font-family:sans-serif;padding:24px\">"
+        f"<p>正在打開「{e(name)}」…</p><p><a href=\"{e(target_url)}\">沒有自動打開請點這裡</a></p></body></html>"
+    )
+    # 這一頁沒有程式：只允許自己的連結與樣式
+    csp = "default-src 'none'; style-src 'unsafe-inline'; img-src https:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    return HTMLResponse(page, headers={"Content-Security-Policy": csp, "Cache-Control": "public, max-age=3600"})
 
 
 async def api_media(request: Request) -> Response:
@@ -972,6 +1026,7 @@ _routes = [
     Route("/api/food/google", api_food_google),
     Route("/api/google/quota", api_google_quota),
     Route("/api/media", api_media),
+    Route("/s/{kind}/{key}", share_page),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

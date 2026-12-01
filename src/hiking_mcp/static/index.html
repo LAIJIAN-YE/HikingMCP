@@ -2024,6 +2024,7 @@
     dlg.innerHTML = peakSheetHtml(p);
     if (!dlg.open) dlg.showModal();
     dlg.querySelector(".sheet-body").scrollTop = 0;
+    sheetExtras("baiyue", p.name, p.name);
   }
   function closePeak() { const dlg = $("#peakSheet"); if (dlg.open) dlg.close(); }
   function openSheet(html) {
@@ -2294,16 +2295,17 @@
     applyTemplate(name);
   }
   // 步道面板：分享按鈕＋介紹與照片（維基百科、維基共享資源，開放授權）
-  const SHARE_KINDS = ["small", "trail", "osm", "hot", "mid"];
+  const SHARE_KINDS = ["small", "trail", "osm", "hot", "mid", "baiyue"];
   function sheetExtras(kind, id, name, lat, lon) {
     const dlg = $("#peakSheet"), row = dlg.querySelector(".ytrow");
     if (!row) return;
-    const url = `${location.origin}/#${kind}=${encodeURIComponent(id)}`;
+    // 分享用一般路徑（/s/種類/編號）：LINE 等抓得到預覽，打開後轉到這個面板
+    const url = `${location.origin}/s/${encodeURIComponent(kind)}/${encodeURIComponent(id)}`;
     const b = document.createElement("button");
     b.type = "button"; b.className = "text-btn food"; b.textContent = t("share");
-    b.addEventListener("click", () => shareLink(nm(name), url));
+    // 分享的標題和分享頁（/s/…）的標題一樣：「名稱｜種類｜台灣登山資訊」
+    b.addEventListener("click", () => shareLink(t("shareTitle", nm(name), t("shareKind_" + kind)), url));
     row.appendChild(b);
-    if (lat == null || lon == null) return;
     const sec = document.createElement("section");
     sec.className = "tmedia"; sec.dataset.mkey = `${kind}:${id}`;
     sec.innerHTML = `<p class="pnote">${esc(t("mediaLoading"))}</p>`;
@@ -2311,8 +2313,9 @@
     loadMedia(sec, kind, id);
   }
   async function shareLink(title, url) {
-    if (navigator.share) { try { await navigator.share({ title, url }); return; } catch (e) { if (e.name === "AbortError") return; } }
-    try { await navigator.clipboard.writeText(url); showToast(t("linkCopied")); } catch { showToast(url); }
+    // 有些 App（例如 LINE）只收 text，所以標題也放進 text
+    if (navigator.share) { try { await navigator.share({ title, text: title, url }); return; } catch (e) { if (e.name === "AbortError") return; } }
+    try { await navigator.clipboard.writeText(`${title}\n${url}`); showToast(t("linkCopied")); } catch { showToast(`${title} ${url}`); }
   }
   const MEDIA = new Map();
   async function loadMedia(sec, kind, id) {
@@ -2340,9 +2343,15 @@
   // 分享的連結（例如 /#trail=002）打開時，直接顯示那條步道
   async function openFromHash() {
     const h = new URLSearchParams(location.hash.slice(1));
-    const kind = SHARE_KINDS.find((k) => h.has(k));
+    let kind = SHARE_KINDS.find((k) => h.has(k)), id = kind ? h.get(kind) : null;
+    const share = new URLSearchParams(location.search).get("share");   // 分享頁轉過來的 ?share=種類:編號
+    if (!kind && share && share.includes(":")) {
+      const k = share.slice(0, share.indexOf(":"));
+      if (SHARE_KINDS.includes(k)) { kind = k; id = share.slice(share.indexOf(":") + 1); }
+    }
     if (!kind) return;
-    const id = h.get(kind);
+    if (location.search) history.replaceState(null, "", `/#${kind}=${encodeURIComponent(id)}`);
+    if (kind === "baiyue") { setView("baiyue"); await loadBaiyue(); openPeak(id); return; }
     setView("trails");
     await loadTrails();
     if (kind === "osm") await loadOsm();
@@ -2817,7 +2826,9 @@
     wxModeLabel: "看法", wxModeTable: "天氣表格", wxModeMap: "天氣地圖",
     tabFind: "找山", tabTools: "行程工具", tabMy: "我的", subLabel: "子頁",
     gQuota: (n) => `今天全站還能查 ${n} 次 Google（每天上限，免費額度內；同一區 1 小時內再查不算）`,
-    share: "分享", linkCopied: "已複製連結，可以貼給朋友", mediaLoading: "讀取介紹與照片中…",
+    share: "分享", linkCopied: "已複製標題和連結，可以貼給朋友",
+    shareTitle: (n, k) => `${n}｜${k}｜台灣登山資訊`,
+    shareKind_small: "小百岳", shareKind_trail: "步道", shareKind_osm: "步道", shareKind_hot: "野溪溫泉", shareKind_mid: "中級山", shareKind_baiyue: "百岳", mediaLoading: "讀取介紹與照片中…",
     secIntro: "介紹", secPhotos: "附近的照片", introSrc: "出處：", introSrcExcerpt: "節錄自：", wikiArticle: (n) => `維基百科「${n}」`,
     photoNote: "照片來自維基共享資源，拍攝地點在入口附近（1.5 公里內），不一定是步道本身；點照片看原圖、作者與授權。",
     goWeather: "這座山的天氣", goPlan: "用這座山排行程", goPlanNone: (n) => `行程規劃的路網裡沒有「${n}」`,
@@ -2850,7 +2861,9 @@ wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看
     wxModeLabel: "View", wxModeTable: "Weather table", wxModeMap: "Weather map",
     tabFind: "Find a hike", tabTools: "Trip tools", tabMy: "Mine", subLabel: "Section",
     gQuota: (n) => `${n} Google searches left today for the whole site (a daily cap that stays within the free tier; repeating an area within an hour is free)`,
-    share: "Share", linkCopied: "Link copied, ready to send", mediaLoading: "Loading intro and photos…",
+    share: "Share", linkCopied: "Title and link copied, ready to send",
+    shareTitle: (n, k) => `${n} | ${k} | Taiwan hiking`,
+    shareKind_small: "Small 100", shareKind_trail: "Trail", shareKind_osm: "Trail", shareKind_hot: "Hot spring", shareKind_mid: "Mid-elevation peak", shareKind_baiyue: "Top 100", mediaLoading: "Loading intro and photos…",
     secIntro: "About", secPhotos: "Photos nearby", introSrc: "Source: ", introSrcExcerpt: "Excerpt from ", wikiArticle: (n) => `Wikipedia: ${n}`,
     photoNote: "Photos from Wikimedia Commons, taken within 1.5 km of the entrance, so they may not show the trail itself. Select a photo for the original, author and licence.",
     goWeather: "Weather here", goPlan: "Plan a trip here", goPlanNone: (n) => `${n} is not in the trip planner's trail network`,

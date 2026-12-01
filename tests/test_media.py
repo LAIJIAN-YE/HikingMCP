@@ -123,3 +123,23 @@ def test_upstream_failure_returns_empty(monkeypatch):
 def test_csp_allows_wikimedia_images():
     csp = TestClient(web.app).get("/").headers["content-security-policy"]
     assert "https://upload.wikimedia.org" in csp and "https://thumb.wikimedia.org" in csp
+
+
+
+def test_share_page_has_preview_tags_and_redirect(stub):
+    c = TestClient(web.app)
+    r = c.get("/s/small/1", follow_redirects=False)
+    t = r.text
+    assert r.status_code == 200 and "<title>大屯山｜小百岳｜台灣登山資訊</title>" in t
+    assert 'property="og:title" content="大屯山｜小百岳｜台灣登山資訊"' in t
+    assert 'property="og:image" content="https://thumb.wikimedia.org/' in t
+    assert 'http-equiv="refresh" content="0; url=/?share=small:1#small=1"' in t
+    assert "<script" not in t and "default-src 'none'" in r.headers["content-security-policy"]
+    assert c.get("/s/evil/1", follow_redirects=False).status_code == 302
+    assert c.get("/s/baiyue/%E7%8E%89%E5%B1%B1", follow_redirects=False).status_code == 200
+
+
+def test_share_page_escapes_names(monkeypatch, stub):
+    monkeypatch.setattr(web, "_media_targets", lambda: {("small", "1"): ('<b>"x"</b>', 25.0, 121.5)})
+    t = TestClient(web.app).get("/s/small/1").text
+    assert "<b>" not in t and "&lt;b&gt;" in t

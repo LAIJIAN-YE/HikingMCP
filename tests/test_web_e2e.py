@@ -1642,7 +1642,10 @@ def test_trail_share_link_intro_and_photos(page: Page, server_url: str, api_call
     expect(m.locator(".tphotos a")).to_have_attribute("href", "https://commons.wikimedia.org/wiki/File:a.jpg")
     page.evaluate("delete navigator.share")                                   # 電腦版：複製連結
     sheet.get_by_role("button", name="分享").click()
-    assert page.evaluate("navigator.clipboard.readText()").endswith("/#small=1")
+    copied = page.evaluate("navigator.clipboard.readText()")
+    assert copied.splitlines()[0] == "大屯山｜小百岳｜台灣登山資訊" and copied.endswith("/s/small/1")   # 標題和分享頁一樣
+    page.goto(server_url + "/s/small/1")                                       # 分享頁會轉到這條步道
+    expect(page.locator("#peakSheet #sheetTitle")).to_have_text("大屯山", timeout=15_000)
 
 
 def test_trail_sheet_without_media_hides_section(mocked: Page):
@@ -1653,3 +1656,14 @@ def test_trail_sheet_without_media_hides_section(mocked: Page):
     sheet = page.locator("#peakSheet")
     expect(sheet.get_by_role("button", name="分享")).to_be_visible()
     expect(sheet.locator(".tmedia")).to_have_count(0)
+
+
+
+def test_baiyue_sheet_has_share_and_media(mocked: Page):
+    """百岳面板也有分享按鈕；分享連結打開百岳面板。"""
+    page = mocked
+    page.goto(page.url.split("#")[0] + "#baiyue=玉山")
+    page.reload()
+    sheet = page.locator("#peakSheet")
+    expect(sheet.locator("#sheetTitle")).to_contain_text("玉山", timeout=15_000)
+    expect(sheet.get_by_role("button", name="分享")).to_be_visible()
