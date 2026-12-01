@@ -1457,6 +1457,7 @@ FAKE_GMAPS = r"""
   class Map {
     constructor(el, o) { this.el = el; this.c = new LatLng(o.center.lat, o.center.lng); this.z = o.zoom; el.dataset.fake = "google"; }
     getCenter() { return this.c; } getZoom() { return this.z; } setZoom(z) { this.z = z; }
+    setCenter(p) { this.c = new LatLng(p.lat, p.lng); }
     fitBounds() { this.z = window.__fitZoom || 12; }
   }
   class Marker {
@@ -1530,6 +1531,7 @@ def test_food_map_with_google(page: Page, server_url: str, api_calls: list, monk
     labeled = "window.__gm.markers.filter((m) => m.map && m.o.label).length"
     page.locator("#swKind button[data-swkind=snack]").click()                # 小吃：還沒查過，地圖上沒有紅點
     expect(page.locator("#swGoogleBtn")).to_have_text("查地圖這一區的 Google 高評價小吃")
+    expect(page.locator("#swGoogleHint")).to_contain_text("大約一個區")
     expect(page.locator("#swGoogle")).to_be_hidden()
     assert page.evaluate(labeled) == 0
     page.locator("#swGoogleBtn").click()

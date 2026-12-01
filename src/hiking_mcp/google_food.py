@@ -46,6 +46,12 @@ MIN_RATING = 4.0
 MIN_REVIEWS = 1000
 RADIUS_M = 15_000      # 以登山口為中心，下山順路開車 15 分鐘左右的範圍
 MAX_KM = 20.0          # locationBias 只是偏好，範圍外的結果另外濾掉
+# 各種類的門檻與範圍：小吃評論本來就少，門檻放寬到 500 則；範圍縮到地圖中心約 4 公里（大約一個區），
+# 用 locationRestriction 硬限制在這個方框裡，結果才不會跑到別區
+RULES = {
+    "restaurant": {"min_reviews": MIN_REVIEWS, "max_km": MAX_KM, "box_km": None},
+    "snack": {"min_reviews": 500, "max_km": 4.5, "box_km": 4.0},
+}
 CACHE_TTL = 3600       # 記憶體快取 1 小時
 CACHE_MAX = 500
 log = logging.getLogger(__name__)
@@ -114,7 +120,8 @@ def _km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
 
 
 def pick(payload: dict, lat: float, lon: float, kind: str = "restaurant") -> list[dict]:
-    """Text Search 回應 → 4.0 星以上、1,000 則評論以上、MAX_KM 內的店，依評分、評論數排序。"""
+    """Text Search 回應 → 4.0 星以上、評論數與距離符合這個種類（RULES）的店，依評分、評論數排序。"""
+    rule = RULES[kind]
     out = []
     places = payload.get("places") if isinstance(payload, dict) else None
     for p in places if isinstance(places, list) else []:
@@ -128,13 +135,13 @@ def pick(payload: dict, lat: float, lon: float, kind: str = "restaurant") -> lis
             plat, plon = float(loc["latitude"]), float(loc["longitude"])
         except (TypeError, ValueError, KeyError):
             continue
-        if rating < MIN_RATING or count < MIN_REVIEWS or not uri.startswith("https://"):
+        if rating < MIN_RATING or count < rule["min_reviews"] or not uri.startswith("https://"):
             continue
         types = {t for t in p.get("types") or [] if isinstance(t, str)}
         if kind == "snack" and (not types & FOOD_TYPES or types & NOT_SHOP_TYPES):
             continue  # 小吃只要賣吃的店，不要整個夜市或景點
         dist = _km(lat, lon, plat, plon)
-        if dist > MAX_KM:
+        if dist > rule["max_km"]:
             continue
         out.append({
             "name": str((p.get("displayName") or {}).get("text") or ""),
@@ -197,8 +204,14 @@ async def _search(key: str, lat: float, lon: float, kind: str = "restaurant") ->
         "pageSize": 20,
         "languageCode": "zh-TW",
         "regionCode": "TW",
-        "locationBias": {"circle": {"center": {"latitude": lat, "longitude": lon}, "radius": RADIUS_M}},
     }
+    box = RULES[kind]["box_km"]
+    if box:   # 硬限制在地圖中心附近的方框（大約一個區）
+        dlat, dlon = box / 111.0, box / (111.0 * math.cos(math.radians(lat)))
+        body["locationRestriction"] = {"rectangle": {"low": {"latitude": lat - dlat, "longitude": lon - dlon},
+                                                     "high": {"latitude": lat + dlat, "longitude": lon + dlon}}}
+    else:
+        body["locationBias"] = {"circle": {"center": {"latitude": lat, "longitude": lon}, "radius": RADIUS_M}}
     headers = {"X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELDS, "User-Agent": "hiking-mcp"}
     async with httpx.AsyncClient(timeout=20.0) as c:
         r = await c.post(API, json=body, headers=headers)

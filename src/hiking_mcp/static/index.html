@@ -820,7 +820,7 @@
     </div>
     <div class="gfindbar" id="swGoogleBar" hidden>
       <button type="button" class="text-btn primary" id="swGoogleBtn">查地圖這一區的 Google 高評價餐廳</button>
-      <span class="pnote" id="swGoogleHint" data-i18n="swGoogleHint">先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。</span>
+      <span class="pnote" id="swGoogleHint">先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。</span>
       <span class="pnote" id="swQuota" aria-live="polite"></span>
     </div>
     <div class="foodmap swmap" id="swMap"></div>
@@ -1142,8 +1142,8 @@
   Object.assign(STR.zh, {
     viewSweets: "美食地圖", sweetsTitle: "美食地圖", sweetsSub: "台灣本島的冰品豆花店，也能查地圖上任一區的 Google 高評價餐廳與小吃",
     sw_restaurant: "餐廳", sw_snack: "小吃", swGoogleBtn: (k) => `查地圖這一區的 Google 高評價${k}`, swGoogleHint: "先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。",
-    swGoogleLegend: (k) => `Google 高評價${k}（編號）`, swRestSummary: (k) => `Google 4.0 星以上、1,000 則評論以上的${k}`, swZoomIn: "請先把地圖放大到一個鄉鎮左右的範圍再查，避免浪費查詢次數。",
-    swGoogleTitle: (k) => `這一區的 Google 高評價${k}`, swGfSub: "Google 評分 4.0 以上、1,000 則評論以上，離地圖中心 20 公里內，依評分排序；編號和地圖上的紅點一致", swMapFail: "Google 地圖載入失敗，改用一般地圖。",
+    swGoogleLegend: (k) => `Google 高評價${k}（編號）`, swRestSummary: (k) => `Google 4.0 星以上、1,000 則評論以上的${k}`, swZoomIn: "請先把地圖再放大一點再查（餐廳約一個鄉鎮、小吃約一個區），避免浪費查詢次數。",
+    swGoogleTitle: (k) => `這一區的 Google 高評價${k}`, swGfSub: (n, km) => `Google 評分 4.0 以上、${Number(n).toLocaleString()} 則評論以上，離地圖中心 ${km} 公里內，依評分排序；編號和地圖上的紅點一致`, swNone: (k, n) => `這一區沒有 Google 4.0 星以上、${Number(n).toLocaleString()} 則評論以上的${k}。換個地方或移到熱鬧一點的區再查。`, swHint_restaurant: "先把地圖移到想去的地方並放大到一個鄉鎮左右，再按這個按鈕；每次查地圖中心方圓約 15 公里。", swHint_snack: "先把地圖移到想去的地方並放大到大約一個區，再按這個按鈕；每次只查地圖中心約 4 公里內（大約一個區）。", swMapFail: "Google 地圖載入失敗，改用一般地圖。",
     swKind: "類型", swAll: "全部", sw_douhua: "豆花", sw_shaved: "剉冰／雪花冰", sw_icecream: "冰淇淋", sw_sweet: "傳統甜品",
     swSearch: "搜尋店名", swMore: "顯示更多", swCount: (a, n) => `全台 ${a} 家，符合 ${n} 家`, swEmpty: "沒有符合的店家。換個縣市或關鍵字試試。",
     swLoading: "讀取店家中…",
@@ -1152,8 +1152,8 @@
   Object.assign(STR.en, {
     viewSweets: "Food map", sweetsTitle: "Food map", sweetsSub: "Shaved ice and tofu pudding shops on Taiwan's main island, plus highly rated Google restaurants and street food for any area of the map",
     sw_restaurant: "Restaurants", sw_snack: "Street food", swGoogleBtn: (k) => `Find highly rated ${k.toLowerCase()} here on Google`, swGoogleHint: "Move and zoom the map to where you are going first; each search covers about 15 km around the map centre.",
-    swGoogleLegend: (k) => `Highly rated ${k.toLowerCase()} on Google (numbered)`, swRestSummary: (k) => `${k} rated 4.0 or higher with at least 1,000 Google reviews`, swZoomIn: "Zoom in to about one township first so searches are not wasted.",
-    swGoogleTitle: (k) => `Highly rated ${k.toLowerCase()} on Google in this area`, swGfSub: "Rated 4.0 or higher with at least 1,000 reviews on Google, within 20 km of the map centre, best rated first; numbers match the red pins on the map", swMapFail: "Google Maps could not load, so the standard map is shown.",
+    swGoogleLegend: (k) => `Highly rated ${k.toLowerCase()} on Google (numbered)`, swRestSummary: (k) => `${k} rated 4.0 or higher with at least 1,000 Google reviews`, swZoomIn: "Zoom in a bit more first (about a township for restaurants, a district for street food) so searches are not wasted.",
+    swGoogleTitle: (k) => `Highly rated ${k.toLowerCase()} on Google in this area`, swGfSub: (n, km) => `Rated 4.0 or higher with at least ${Number(n).toLocaleString()} Google reviews, within ${km} km of the map centre, best rated first; numbers match the red pins on the map`, swNone: (k, n) => `No ${k.toLowerCase()} here are rated 4.0 or higher with at least ${Number(n).toLocaleString()} Google reviews. Try a busier area.`, swHint_restaurant: "Move the map to where you are going and zoom in to about one township first; each search covers about 15 km around the map centre.", swHint_snack: "Move the map to where you are going and zoom in to about one district first; each search only covers about 4 km around the map centre.", swMapFail: "Google Maps could not load, so the standard map is shown.",
     swKind: "Type", swAll: "All", sw_douhua: "Douhua", sw_shaved: "Shaved ice", sw_icecream: "Ice cream", sw_sweet: "Traditional sweets",
     swSearch: "Search a shop", swMore: "Show more", swCount: (a, n) => `${a} shops in Taiwan, ${n} match`, swEmpty: "No shops match. Try another county or keyword.",
     swLoading: "Loading shops…",
@@ -2672,9 +2672,9 @@
     box.innerHTML = gfoodHtml(t("gfTitle"), t("gfSub"), data?.places || [], err);
   }
   // Google 高評價餐廳清單（登山口美食與美食地圖共用）；pins = 編號圓點（和地圖上的編號一致）
-  function gfoodHtml(title, sub, places, err, pins) {
+  function gfoodHtml(title, sub, places, err, pins, none) {
     const body = err ? `<p class="pnote">${esc(err)}</p>`
-      : !places.length ? `<p class="pnote">${esc(t("gfNone"))}</p>`
+      : !places.length ? `<p class="pnote">${esc(none || t("gfNone"))}</p>`
       : `<ul class="routecards">${places.map((f, i) =>
         `<li><span class="rt">${pins ? `<span class="gpin" aria-hidden="true">${i + 1}</span>` : `${i + 1}. `}${esc(f.name)}</span>` +
         `<span class="rm">${esc(t("gfLine", f))}</span>` +
@@ -3234,7 +3234,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     const gk = useGoogle ? swGoogleKind() : "";
     $("#swGoogleBar").hidden = !gk;
     $("#swDessertLegend").hidden = !!gk;
-    if (gk) { $("#swGoogleBtn").textContent = t("swGoogleBtn", t("sw_" + gk)); refreshQuota(); }
+    if (gk) { $("#swGoogleBtn").textContent = t("swGoogleBtn", t("sw_" + gk)); $("#swGoogleHint").textContent = t("swHint_" + gk); refreshQuota(); }
     if (useGoogle) drawSweetsGMap(items, fitItems).then(swShowGoogle).catch(() => { gmFailed = true; swGoogleFail(); });
     else drawSweetsMapLibre(items).catch(() => { $("#swMap").hidden = true; });
   }
@@ -3258,10 +3258,11 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       return m;
     });
     if (!fitItems.length) return;
+    // 只有一家：直接把中心設在那家（先 fitBounds 再 setZoom 會蓋掉移動，地圖中心留在原地）
+    if (fitItems.length === 1) { sw.gmap.setCenter({ lat: fitItems[0].lat, lng: fitItems[0].lon }); sw.gmap.setZoom(15); return; }
     const bounds = new google.maps.LatLngBounds();
     fitItems.forEach((x) => bounds.extend({ lat: x.lat, lng: x.lon }));
     sw.gmap.fitBounds(bounds, 30);
-    if (fitItems.length === 1) sw.gmap.setZoom(14);
   }
   // 各分頁上一次的 Google 查詢結果（只在這個頁面的記憶體裡，切換分頁不會重查）
   sw.gres = {};
@@ -3274,7 +3275,8 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     $("#swGoogleLegend").hidden = !res?.places?.length;
     if (!res) return;
     $("#swGoogleLegendText").textContent = t("swGoogleLegend", t("sw_" + gk));
-    box.innerHTML = gfoodHtml(t("swGoogleTitle", t("sw_" + gk)), t("swGfSub"), res.places, res.err, true);
+    box.innerHTML = gfoodHtml(t("swGoogleTitle", t("sw_" + gk)), t("swGfSub", res.minReviews ?? 1000, res.km ?? 20), res.places, res.err, true,
+      t("swNone", t("sw_" + gk), res.minReviews ?? 1000));
     if (!sw.gmap) return;
     sw.gmarks = res.places.map((f, i) => {
       const m = new google.maps.Marker({ position: { lat: f.lat, lng: f.lon }, map: sw.gmap, title: f.name, zIndex: 100 + res.places.length - i,
@@ -3284,13 +3286,13 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     });
   }
   // 查地圖中心附近的 Google 高評價餐廳／小吃：每按一次就是一次（可能計費的）查詢，所以要先放大到一個鄉鎮左右
-  const SW_MIN_ZOOM = 11;
+  const SW_MIN_ZOOM = { restaurant: 11, snack: 13 };
   async function swGoogleSearch() {
     const gk = swGoogleKind();
     if (!sw.gmap || !gk) return;
     const box = $("#swGoogle");
     box.hidden = false;
-    if (sw.gmap.getZoom() < SW_MIN_ZOOM) { box.innerHTML = `<p class="pnote">${esc(t("swZoomIn"))}</p>`; return; }
+    if (sw.gmap.getZoom() < SW_MIN_ZOOM[gk]) { box.innerHTML = `<p class="pnote">${esc(t("swZoomIn"))}</p>`; return; }
     const c = sw.gmap.getCenter();
     const btn = $("#swGoogleBtn");
     btn.disabled = true;
@@ -3299,7 +3301,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     try { data = await getJSON(`/api/food/google?kind=${gk}&lat=${c.lat().toFixed(5)}&lon=${c.lng().toFixed(5)}`); setQuota(data.remaining); }
     catch (e) { err = friendly(e); refreshQuota(true); }
     btn.disabled = false;
-    sw.gres[gk] = { places: data?.places || [], err };
+    sw.gres[gk] = { places: data?.places || [], err, minReviews: data?.min_reviews, km: data?.max_km };
     if (swGoogleKind() === gk) swShowGoogle();  // 等待時換了分頁就只存起來
   }
   function gPopup(f) {

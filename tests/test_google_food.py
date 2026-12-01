@@ -294,3 +294,19 @@ def test_remaining_quota_shown_and_counted(gmap, monkeypatch):
 
 def test_quota_endpoint_disabled_without_key():
     assert TestClient(web.app).get("/api/google/quota").status_code == 404
+
+
+def test_snack_needs_500_reviews_and_stays_in_district(gmap):
+    payload = {"places": [
+        {**place("五百則", 4.5, 600), "types": ["food"]},
+        {**place("太遠", 4.6, 3000, dlat=0.06), "types": ["food"]},     # 約 6.7 公里：超過一個區
+        {**place("太少", 4.8, 300), "types": ["food"]},
+    ]}
+    assert [x["name"] for x in google_food.pick(payload, LAT, LON, "snack")] == ["五百則"]
+    assert [x["name"] for x in google_food.pick(payload, LAT, LON, "restaurant")] == ["太遠"]   # 餐廳仍要 1,000 則
+    r = TestClient(web.app).get(f"/api/food/google?kind=snack&lat={LAT}&lon={LON}")
+    assert r.json()["min_reviews"] == 500 and r.json()["max_km"] == 4.5
+    body = gmap[-1].read().decode()
+    assert "locationRestriction" in body and "locationBias" not in body          # 硬限制在附近約 4 公里的方框
+    TestClient(web.app).get(f"/api/food/google?kind=restaurant&lat={LAT + 0.1}&lon={LON}")
+    assert "locationBias" in gmap[-1].read().decode()

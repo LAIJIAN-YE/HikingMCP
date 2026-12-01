@@ -573,7 +573,8 @@ async def api_food_google(request: Request) -> Response:
         msg = "今天的 Google 美食查詢次數已用完，明天再試。" if e.limited else "Google 美食推薦暫時取不到，請稍後再試。"
         return JSONResponse({"error": msg}, status_code=503)
     body = json.dumps({"places": places, "kind": kind, "center": [lat, lon], "remaining": google_food.remaining(), "min_rating": google_food.MIN_RATING,
-                       "min_reviews": google_food.MIN_REVIEWS}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+                       "min_reviews": google_food.RULES[kind]["min_reviews"], "max_km": google_food.RULES[kind]["max_km"]},
+                      ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
 
 
