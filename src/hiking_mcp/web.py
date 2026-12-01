@@ -14,6 +14,7 @@ import re
 import datetime as dt
 from collections import deque
 from dataclasses import asdict
+import ipaddress
 import json
 import logging
 import os
@@ -63,20 +64,29 @@ MAPLIBRE_BASE = "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/"
 TILES = "https://tiles.openfreemap.org"
 
 
-def _csp_for(html: str) -> str:
+# 美食地圖用 Google 地圖時才加上的網域（Google Maps JavaScript API 的 CSP 說明）
+# script-src 加上 'strict-dynamic'：新版瀏覽器只信任由頁面內（雜湊驗證過的）程式載入的腳本，忽略網域清單；
+# 網域只留給不支援 'strict-dynamic' 的舊瀏覽器，而且只列 Google 地圖實際用到的兩個
+GMAPS_SCRIPT = "'strict-dynamic' https://maps.googleapis.com https://maps.gstatic.com"
+GMAPS_IMG = "https://*.googleapis.com https://*.gstatic.com https://*.google.com https://*.googleusercontent.com"
+GMAPS_CONNECT = "https://*.googleapis.com https://*.google.com https://*.gstatic.com"
+
+
+def _csp_for(html: str, google_maps: bool = False) -> str:
     """只允許頁面裡這段內嵌程式（以 SHA-256 雜湊指定），其餘一律不准執行。"""
     hashes = " ".join(
         "'sha256-" + base64.b64encode(hashlib.sha256(m.encode("utf-8")).digest()).decode() + "'"
         for m in re.findall(r"<script>(.*?)</script>", html, flags=re.S)
     )
+    g = google_maps
     return (
         "default-src 'self'; "
-        f"script-src {hashes} {MAPLIBRE_BASE}maplibre-gl.js; "
+        f"script-src {hashes} {MAPLIBRE_BASE}maplibre-gl.js{' ' + GMAPS_SCRIPT if g else ''}; "
         f"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com {MAPLIBRE_BASE}maplibre-gl.css; "
         "font-src https://fonts.gstatic.com; "
-        f"img-src 'self' data: blob: {TILES}; "
-        f"connect-src 'self' {TILES}; "
-        "worker-src blob:; frame-src 'none'; "
+        f"img-src 'self' data: blob: {TILES}{' ' + GMAPS_IMG if g else ''}; "
+        f"connect-src 'self' {TILES}{' ' + GMAPS_CONNECT if g else ''}; "
+        f"worker-src blob:; frame-src {'https://*.google.com' if g else chr(39) + 'none' + chr(39)}; "
         "frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
     )
 
@@ -110,7 +120,14 @@ async def index(_: Request) -> HTMLResponse:
     html = html.replace('data-ver="0"', f'data-ver="{data_version()}"', 1)
     if google_food.enabled():  # 有 Google 金鑰才顯示 Google 美食推薦
         html = html.replace('data-google="0"', 'data-google="1"', 1)
-    return HTMLResponse(html, headers={"Content-Security-Policy": _csp_for(html)})
+    gkey = google_food.browser_key()  # 已驗證格式（只有英數、底線、連字號）
+    if gkey:  # 美食地圖改用 Google 地圖
+        html = html.replace('data-gmapkey=""', f'data-gmapkey="{gkey}"', 1)
+    headers = {"Content-Security-Policy": _csp_for(html, google_maps=bool(gkey))}
+    if gkey:
+        # Google 地圖金鑰限制「只接受本站」要靠瀏覽器送出來源網域；只送網域、不送路徑
+        headers["Referrer-Policy"] = "strict-origin"
+    return HTMLResponse(html, headers=headers)
 
 
 SECURITY_HEADERS = {
@@ -485,6 +502,33 @@ async def api_poi_google(request: Request) -> Response:
     return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
 
 
+FOOD_GRID = 0.02  # 美食地圖查詢的中心點對齊到約 2 公里的格子，鄰近的查詢共用快取
+
+
+async def api_food_google(request: Request) -> Response:
+    """美食地圖：地圖中心附近的 Google 高評價餐廳。只接受台灣本島範圍，和登山口查詢共用每日上限與每個 IP 的次數限制。"""
+    if not google_food.enabled() or not google_food.browser_key():
+        return JSONResponse({"enabled": False}, status_code=404)
+    try:
+        lat = float(request.query_params.get("lat", ""))
+        lon = float(request.query_params.get("lon", ""))
+    except ValueError:
+        return JSONResponse({"error": "座標格式不對"}, status_code=400)
+    if not (21.85 <= lat <= 25.35 and 119.95 <= lon <= 122.05) or not extras.on_main_island("", lat, lon):
+        return JSONResponse({"error": "請把地圖移到台灣本島再查"}, status_code=404)
+    if not LIMITS.allow("google", _client_ip(request), *LIMIT_GOOGLE):
+        return _too_many()
+    lat, lon = (round(round(v / FOOD_GRID) * FOOD_GRID, 5) for v in (lat, lon))
+    try:
+        places = await google_food.nearby(lat, lon)
+    except google_food.Unavailable as e:
+        msg = "今天的 Google 美食查詢次數已用完，明天再試。" if e.limited else "Google 美食推薦暫時取不到，請稍後再試。"
+        return JSONResponse({"error": msg}, status_code=503)
+    body = json.dumps({"places": places, "center": [lat, lon], "min_rating": google_food.MIN_RATING,
+                       "min_reviews": google_food.MIN_REVIEWS}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
+
+
 async def _progress_payload(climbed: dict) -> dict:
     try:
         summary = summarize(await _shared.baiyue(), climbed)
@@ -536,11 +580,17 @@ LIMIT_CALENDAR = (300, 60)    # 每個 IP 每分鐘最多 300 次月曆查詢（
 def _client_ip(request: Request) -> str:
     # 部署在反向代理後面時，設定 HIKING_TRUST_PROXY=1 才採用 X-Forwarded-For。
     # 取「最右邊」那一個：那是我們信任的代理實際看到的來源；最左邊的值可以由用戶端任意偽造。
+    ip = request.client.host if request.client else "?"
     if os.environ.get("HIKING_TRUST_PROXY") == "1":
         fwd = request.headers.get("x-forwarded-for", "")
         if fwd:
-            return fwd.split(",")[-1].strip()
-    return request.client.host if request.client else "?"
+            ip = fwd.split(",")[-1].strip()
+    # IPv6 用戶通常拿到一整段 /64，可以隨意換位址；次數限制以 /64 為單位計算
+    try:
+        addr = ipaddress.ip_address(ip)
+    except ValueError:
+        return ip
+    return str(ipaddress.ip_network(f"{addr}/64", strict=False)) if addr.version == 6 else ip
 
 
 def _too_many(msg: str = "請求太頻繁，請稍後再試。") -> JSONResponse:
@@ -760,6 +810,7 @@ _routes = [
     Route("/api/poi", api_poi),
     Route("/api/poi/food", api_poi_food),
     Route("/api/poi/google", api_poi_google),
+    Route("/api/food/google", api_food_google),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

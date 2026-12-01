@@ -139,3 +139,90 @@ def test_failed_query_not_counted_once(g, monkeypatch):
     out = asyncio.run(many())
     assert len(calls) == 1 and all(isinstance(x, google_food.Unavailable) for x in out)  # 同時的查詢共用一次
     assert google_food._state.used == 0                                                  # 失敗的不算，也不會退成負的
+
+
+BROWSER_KEY = "AIza" + "B" * 35
+
+
+@pytest.fixture
+def gmap(g, monkeypatch):
+    monkeypatch.setattr(google_food, "browser_key", lambda: BROWSER_KEY)
+    return g
+
+
+REAL_BROWSER_KEY = google_food.browser_key
+
+
+def test_browser_key_validated(monkeypatch):
+    monkeypatch.setattr(google_food, "browser_key", REAL_BROWSER_KEY)
+    monkeypatch.setattr(google_food, "_setting", lambda n: __import__("os").environ.get(n, ""))
+    google_food.browser_key.cache_clear()
+    monkeypatch.setenv("GOOGLE_MAPS_BROWSER_KEY", '"><script>alert(1)</script>')
+    assert google_food.browser_key() == ""
+    google_food.browser_key.cache_clear()
+    monkeypatch.setenv("GOOGLE_MAPS_BROWSER_KEY", BROWSER_KEY)
+    assert google_food.browser_key() == BROWSER_KEY
+    google_food.browser_key.cache_clear()
+
+
+def test_index_injects_browser_key_and_widens_csp_only_when_set(gmap, monkeypatch):
+    c = TestClient(web.app)
+    r = c.get("/")
+    assert f'data-gmapkey="{BROWSER_KEY}"' in r.text
+    csp = r.headers["content-security-policy"]
+    assert "https://maps.googleapis.com" in csp and "frame-src https://*.google.com" in csp and "unsafe-eval" not in csp
+    assert "'strict-dynamic'" in csp and "*.googleapis.com https" not in csp.split("script-src")[1].split(";")[0]
+    assert r.headers["referrer-policy"] == "strict-origin"   # 金鑰的網址限制需要來源網域
+    monkeypatch.setattr(google_food, "browser_key", lambda: "")
+    r = c.get("/")
+    assert 'data-gmapkey=""' in r.text and "googleapis.com https://*" not in r.headers["content-security-policy"]
+    assert "frame-src 'none'" in r.headers["content-security-policy"]
+    assert "strict-dynamic" not in r.headers["content-security-policy"]
+    assert r.headers["referrer-policy"] == "no-referrer"
+
+
+def test_food_map_endpoint(gmap):
+    c = TestClient(web.app)
+    r = c.get(f"/api/food/google?lat={LAT + 0.004}&lon={LON - 0.003}")
+    assert r.status_code == 200 and [x["name"] for x in r.json()["places"]]
+    la, lo = r.json()["center"]
+    assert abs(la / 0.02 - round(la / 0.02)) < 1e-6 and abs(lo / 0.02 - round(lo / 0.02)) < 1e-6  # 對齊格子
+    assert r.headers["cache-control"].startswith("private")
+    assert c.get("/api/food/google?lat=24.43&lon=118.32").status_code == 404   # 金門
+    assert c.get("/api/food/google?lat=22.05&lon=121.55").status_code == 404   # 蘭嶼
+    assert c.get("/api/food/google?lat=35&lon=139").status_code == 404
+    assert c.get("/api/food/google?lat=nan&lon=121").status_code == 404
+    assert c.get("/api/food/google?lat=abc&lon=121").status_code == 400
+
+
+def test_food_map_shares_limits(gmap, monkeypatch):
+    monkeypatch.setattr(web, "LIMIT_GOOGLE", (2, 3600))
+    c = TestClient(web.app)
+    codes = [c.get(f"/api/poi/google?k={TH}").status_code, c.get(f"/api/food/google?lat={LAT}&lon={LON}").status_code,
+             c.get(f"/api/food/google?lat={LAT + 0.1}&lon={LON}").status_code]
+    assert codes == [200, 200, 429]
+
+
+def test_food_map_disabled_without_browser_key(g):
+    assert TestClient(web.app).get(f"/api/food/google?lat={LAT}&lon={LON}").json() == {"enabled": False}
+
+
+def test_server_key_never_used_as_browser_key(monkeypatch):
+    monkeypatch.setattr(google_food, "browser_key", REAL_BROWSER_KEY)
+    monkeypatch.setattr(google_food, "_setting", lambda n: __import__("os").environ.get(n, ""))
+    google_food.browser_key.cache_clear()
+    monkeypatch.setattr(google_food, "api_key", lambda: BROWSER_KEY)
+    monkeypatch.setenv("GOOGLE_MAPS_BROWSER_KEY", BROWSER_KEY)
+    assert google_food.browser_key() == ""
+    google_food.browser_key.cache_clear()
+
+
+def test_ipv6_clients_limited_per_64(monkeypatch):
+    from starlette.requests import Request
+
+    def req(ip):
+        return Request({"type": "http", "headers": [], "client": (ip, 1)})
+
+    assert web._client_ip(req("2001:db8:1:2:aaaa::1")) == web._client_ip(req("2001:db8:1:2:bbbb::9")) == "2001:db8:1:2::/64"
+    assert web._client_ip(req("2001:db8:1:3::1")) != web._client_ip(req("2001:db8:1:2::1"))
+    assert web._client_ip(req("203.0.113.5")) == "203.0.113.5"

@@ -52,16 +52,39 @@ class Unavailable(Exception):
         self.limited = limited
 
 
+def _setting(name: str) -> str:
+    """環境變數；本機開發時也讀專案根目錄的 .env。"""
+    val = os.environ.get(name, "").strip()
+    env = Path(__file__).resolve().parents[2] / ".env"
+    if not val and env.is_file():
+        for line in env.read_text(encoding="utf-8").splitlines():
+            if line.startswith(name + "="):
+                val = line.split("=", 1)[1].strip()
+    return val
+
+
 @lru_cache(maxsize=1)
 def api_key() -> str:
-    """環境變數 GOOGLE_MAPS_API_KEY；本機開發時也讀專案根目錄的 .env。啟動後只讀一次。"""
-    key = os.environ.get("GOOGLE_MAPS_API_KEY", "").strip()
-    env = Path(__file__).resolve().parents[2] / ".env"
-    if not key and env.is_file():
-        for line in env.read_text(encoding="utf-8").splitlines():
-            if line.startswith("GOOGLE_MAPS_API_KEY="):
-                key = line.split("=", 1)[1].strip()
-    return key
+    """伺服器查 Places API 用的金鑰 GOOGLE_MAPS_API_KEY（不會送到瀏覽器）。啟動後只讀一次。"""
+    return _setting("GOOGLE_MAPS_API_KEY")
+
+
+_BROWSER_KEY = re.compile(r"AIza[0-9A-Za-z_\-]{35}")
+
+
+@lru_cache(maxsize=1)
+def browser_key() -> str:
+    """美食地圖在瀏覽器載入 Google 地圖用的金鑰 GOOGLE_MAPS_BROWSER_KEY。
+
+    這把金鑰會出現在網頁裡（Google 地圖本來就是這樣用），所以要另外建一把，
+    在 Google Cloud 限制只能用 Maps JavaScript API、只接受本站網址（HTTP referrer），
+    並設每日配額。格式不對就當作沒設定，避免把奇怪的字串塞進網頁。
+    """
+    key = _setting("GOOGLE_MAPS_BROWSER_KEY")
+    if key and key == api_key():  # 伺服器用的金鑰不能公開在網頁上
+        log.warning("GOOGLE_MAPS_BROWSER_KEY 和 GOOGLE_MAPS_API_KEY 相同，不載入 Google 地圖")
+        return ""
+    return key if _BROWSER_KEY.fullmatch(key) else ""
 
 
 def enabled() -> bool:

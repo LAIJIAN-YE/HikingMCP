@@ -951,7 +951,7 @@ def test_trip_planner(mocked: Page):
 
 def test_sweets_tab(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="冰品豆花").click()
+    page.get_by_role("tab", name="美食地圖").click()
     expect(page.locator("#sweetsTitle")).to_be_visible()
     expect(page.locator("#swSummary")).to_contain_text("全台")
     total = page.locator("#swList li").count()
@@ -1385,3 +1385,84 @@ def test_google_rated_food_in_food_sheet(page: Page, server_url: str, api_calls:
     expect(g.locator("li")).to_contain_text("★ 4.6・3,210 則評論・台灣餐廳・3.2 公里")
     expect(g.get_by_role("link", name="在 Google 地圖查看")).to_have_attribute("href", "https://maps.google.com/?cid=123")
     expect(g.locator(".gattr")).to_have_text("Google Maps")
+
+
+FAKE_GMAPS = r"""
+(() => {
+  const log = window.__gm = { markers: [] };
+  class LatLng { constructor(a, b) { this.a = a; this.b = b; } lat() { return this.a; } lng() { return this.b; } }
+  class Map {
+    constructor(el, o) { this.el = el; this.c = new LatLng(o.center.lat, o.center.lng); this.z = o.zoom; el.dataset.fake = "google"; }
+    getCenter() { return this.c; } getZoom() { return this.z; } setZoom(z) { this.z = z; }
+    fitBounds() { this.z = window.__fitZoom || 12; }
+  }
+  class Marker {
+    constructor(o) { this.o = o; this.map = o.map; this.l = {}; log.markers.push(this); }
+    setMap(m) { this.map = m; } addListener(e, f) { this.l[e] = f; }
+  }
+  class InfoWindow { setContent(c) { document.body.dataset.info = c.textContent; } open() {} }
+  class LatLngBounds { extend() {} }
+  window.google = { maps: { Map, Marker, InfoWindow, LatLngBounds, LatLng, SymbolPath: { CIRCLE: 0 } } };
+  const cb = new URL(document.currentScript.src).searchParams.get("callback");
+  setTimeout(() => window[cb](), 0);
+})();
+"""
+
+
+def test_food_map_with_google(page: Page, server_url: str, api_calls: list, monkeypatch):
+    """設了瀏覽器地圖金鑰：美食地圖改用 Google 地圖，放大後可查這一區的 Google 高評價餐廳，畫成編號紅點並列清單。"""
+    from hiking_mcp import google_food
+    monkeypatch.setattr(google_food, "api_key", lambda: "G-TEST")
+    monkeypatch.setattr(google_food, "browser_key", lambda: "AIza" + "C" * 35)
+    install_mocks(page, api_calls)
+    scripts = []
+
+    def gmaps(route: Route):
+        scripts.append(route.request.url)
+        route.fulfill(status=200, content_type="text/javascript", body=FAKE_GMAPS)
+
+    page.route("https://maps.googleapis.com/maps/api/js*", gmaps)
+    places = [{"name": "<i>好</i>餐廳", "type": "中式餐廳", "rating": 4.7, "reviews": 2100, "address": "某路 2 號",
+               "url": "https://maps.google.com/?cid=9", "lat": 23.0, "lon": 120.2, "dist_km": 1.5},
+              {"name": "第二家", "type": "餐廳", "rating": 4.3, "reviews": 1500, "address": "",
+               "url": "https://maps.google.com/?cid=8", "lat": 23.01, "lon": 120.21, "dist_km": 2.0}]
+    food = []
+
+    def food_api(route: Route):
+        food.append(route.request.url)
+        route.fulfill(status=200, content_type="application/json", body=json.dumps({"places": places}, ensure_ascii=False))
+
+    page.route("**/api/food/google*", food_api)
+    page.goto(server_url)
+    page.evaluate("window.__fitZoom = 8")
+    page.get_by_role("tab", name="美食地圖").click()
+    expect(page.locator("#sweetsTitle")).to_contain_text("美食地圖")
+    expect(page.locator("#swMap")).to_have_attribute("data-fake", "google")
+    assert scripts and "key=AIza" in scripts[0] and "callback=__gmReady" in scripts[0]
+    n_shops = page.evaluate("window.__gm.markers.filter((m) => m.map).length")
+    assert n_shops >= 100                                                     # 冰品豆花畫在 Google 地圖上
+    page.locator("#swGoogleBtn").click()
+    expect(page.locator("#swGoogle")).to_contain_text("放大")                  # 範圍太大不查
+    assert not food
+    page.evaluate("window.__fitZoom = 13")
+    page.locator("#swCounty").select_option("臺南市")                          # 重新畫圖、拉近
+    page.locator("#swGoogleBtn").click()
+    g = page.locator("#swGoogle")
+    expect(g).to_contain_text("這一區的 Google 高評價餐廳")
+    assert len(food) == 1 and re.search(r"lat=[\d.]+&lon=[\d.]+$", food[0])
+    expect(g.locator("li").first).to_contain_text("<i>好</i>餐廳")             # 店名當純文字
+    expect(g.locator("li .gpin").first).to_have_text("1")
+    expect(g.get_by_role("link", name="在 Google 地圖查看").first).to_have_attribute("href", "https://maps.google.com/?cid=9")
+    expect(g.locator(".gattr")).to_have_text("Google Maps")
+    expect(page.locator("#swGoogleLegend")).to_be_visible()
+    labels = page.evaluate("window.__gm.markers.filter((m) => m.map && m.o.label).map((m) => m.o.label.text)")
+    assert labels == ["1", "2"]
+    page.evaluate("window.__gm.markers.find((m) => m.o.label).l.click()")
+    assert "在 Google 地圖查看" in page.evaluate("document.body.dataset.info")
+
+
+def test_food_map_without_browser_key_uses_maplibre(mocked: Page):
+    page = mocked
+    page.get_by_role("tab", name="美食地圖").click()
+    expect(page.locator("#swGoogleBar")).to_be_hidden()
+    expect(page.locator("#swMap")).not_to_have_attribute("data-fake", "google")
