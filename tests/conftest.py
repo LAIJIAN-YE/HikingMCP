@@ -22,6 +22,6 @@ def _no_wikimedia(monkeypatch, request):
         return
     from hiking_mcp import media
 
-    async def empty(name, lat, lon):
+    async def empty(name, lat, lon, budget="app"):
         return {"intro": None, "photos": [], "photo_source": ""}
     monkeypatch.setattr(media, "trail_media", empty)

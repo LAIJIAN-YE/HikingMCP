@@ -31,13 +31,15 @@ MAX_PHOTOS = 6
 CACHE_TTL = 86400
 FAIL_TTL = 300           # 維基媒體出錯（逾時、429、503）時只記 5 分鐘，恢復後很快就查得到
 CACHE_MAX = 2000
-UPSTREAM_PER_MIN = 60    # 全站每分鐘最多向維基媒體查幾次（每次介紹＋照片算 1 次）
+# 全站每分鐘最多向維基媒體查幾次（每次介紹＋照片算 1 次）。App 和介紹頁分開算，
+# 搜尋引擎大量爬介紹頁時，不會把 App 使用者的額度用光
+UPSTREAM_PER_MIN = {"app": 45, "seo": 15}
 IMAGE_HOSTS = ("upload.wikimedia.org", "thumb.wikimedia.org")   # 網頁的 CSP 只允許這兩個圖片網域
 log = logging.getLogger(__name__)
 
 _cache: dict[tuple, tuple[float, float, dict]] = {}   # 鍵 →（存入時間, 有效秒數, 結果）
 _inflight: dict[tuple, asyncio.Task] = {}
-_upstream: list[float] = []
+_upstream: dict[str, list[float]] = {"app": [], "seo": []}
 
 
 def _km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -157,13 +159,14 @@ async def _fetch(name: str, lat: float, lon: float) -> dict:
             "photo_source": "維基共享資源（Wikimedia Commons）" if photos else ""}
 
 
-def _upstream_allowed(now: float) -> bool:
-    """全站每分鐘最多 UPSTREAM_PER_MIN 次向維基媒體查詢；超過就先不查（回空的、短暫快取）。"""
-    while _upstream and _upstream[0] <= now - 60:
-        _upstream.pop(0)
-    if len(_upstream) >= UPSTREAM_PER_MIN:
+def _upstream_allowed(now: float, budget: str = "app") -> bool:
+    """這份額度（app／seo）每分鐘最多 UPSTREAM_PER_MIN 次向維基媒體查詢；超過就先不查。"""
+    q = _upstream.setdefault(budget, [])
+    while q and q[0] <= now - 60:
+        q.pop(0)
+    if len(q) >= UPSTREAM_PER_MIN.get(budget, 15):
         return False
-    _upstream.append(now)
+    q.append(now)
     return True
 
 
@@ -175,9 +178,10 @@ def _store(ck: tuple, now: float, result: dict) -> None:
     _cache[ck] = (now, CACHE_TTL if result.get("ok") else FAIL_TTL, result)
 
 
-async def trail_media(name: str, lat: float, lon: float) -> dict:
+async def trail_media(name: str, lat: float, lon: float, budget: str = "app") -> dict:
     """一條步道或一座山的介紹與照片。同一個地方一天內只查一次、同時間的查詢共用；
-    查詢失敗或全站查太多時只記 5 分鐘。回傳的 ok 表示資料完整（網頁據此決定瀏覽器快取多久）。"""
+    查詢失敗只記 5 分鐘；額度用完時回空的、不記（之後有額度就能查）。
+    回傳的 ok 表示資料完整（網頁據此決定瀏覽器快取多久）。"""
     ck = (name, round(lat, 3), round(lon, 3))
     now = time.monotonic()
     hit = _cache.get(ck)
@@ -185,13 +189,16 @@ async def trail_media(name: str, lat: float, lon: float) -> dict:
         return hit[2]
     task = _inflight.get(ck)
     if task is None:
-        if not _upstream_allowed(now):
-            result = {"intro": None, "photos": [], "ok": False, "photo_source": ""}
-            _store(ck, now, result)
-            return result
+        if not _upstream_allowed(now, budget):
+            return {"intro": None, "photos": [], "ok": False, "photo_source": ""}
         task = asyncio.create_task(_fetch(name, lat, lon))
         _inflight[ck] = task
-        task.add_done_callback(lambda _t: _inflight.pop(ck, None))
-    result = await asyncio.shield(task)
-    _store(ck, now, result)
-    return result
+        task.add_done_callback(lambda t: _finished(ck, t))
+    return await asyncio.shield(task)
+
+
+def _finished(ck: tuple, task: asyncio.Task) -> None:
+    """查完就存進快取（在工作本身完成時存：呼叫的人等太久先放棄了，結果也不會白查）。"""
+    _inflight.pop(ck, None)
+    if not task.cancelled() and task.exception() is None:
+        _store(ck, time.monotonic(), task.result())

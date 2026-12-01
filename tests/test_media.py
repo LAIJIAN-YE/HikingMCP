@@ -104,12 +104,26 @@ def test_failures_cached_briefly_and_upstream_capped(monkeypatch):
     monkeypatch.setattr(media.httpx, "AsyncClient", lambda **kw: REAL_CLIENT(transport=httpx.MockTransport(flaky), **kw))
     out = asyncio.run(media.trail_media("某山", LAT, LON))
     assert out["ok"] is False and media._cache[("某山", round(LAT, 3), round(LON, 3))][1] == media.FAIL_TTL
-    monkeypatch.setattr(media, "_upstream", [0.0] * 0)
-    monkeypatch.setattr(media, "UPSTREAM_PER_MIN", 1)
-    asyncio.run(media.trail_media("甲山", LAT, LON))
+    monkeypatch.setattr(media, "_upstream", {"app": [], "seo": []})
+    monkeypatch.setattr(media, "UPSTREAM_PER_MIN", {"app": 5, "seo": 1})
+    asyncio.run(media.trail_media("甲山", LAT, LON, budget="seo"))
     n = len(calls)
-    out = asyncio.run(media.trail_media("乙山", LAT, LON))                   # 全站每分鐘上限到了：先不查
+    out = asyncio.run(media.trail_media("乙山", LAT, LON, budget="seo"))    # 介紹頁的額度用完：先不查
     assert len(calls) == n and out["ok"] is False
+    assert ("乙山", round(LAT, 3), round(LON, 3)) not in media._cache        # 額度用完不記，之後還能查
+    asyncio.run(media.trail_media("丙山", LAT, LON))                          # App 的額度不受影響
+    assert len(calls) > n
+
+
+def test_result_cached_even_if_caller_gives_up(stub):
+    async def go():
+        try:
+            await asyncio.wait_for(media.trail_media("大屯山", LAT, LON), timeout=0.000001)
+        except asyncio.TimeoutError:
+            pass
+        await asyncio.sleep(0.2)                                             # 背景的查詢繼續跑完
+    asyncio.run(go())
+    assert ("大屯山", round(LAT, 3), round(LON, 3)) in media._cache
 
 
 def test_upstream_failure_returns_empty(monkeypatch):

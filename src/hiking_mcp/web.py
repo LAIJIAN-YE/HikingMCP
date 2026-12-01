@@ -34,7 +34,7 @@ from starlette.responses import RedirectResponse, HTMLResponse, JSONResponse, Re
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
-from . import extras, google_food, media, weather
+from . import extras, google_food, media, seo_pages, weather
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
@@ -605,11 +605,38 @@ async def robots_txt(_: Request) -> Response:
 
 
 async def sitemap_xml(_: Request) -> Response:
-    """網站地圖：首頁。"""
+    """網站地圖：首頁、總覽，以及每座山、每條步道的介紹頁。"""
+    urls = "".join(f"<url><loc>{html.escape(u)}</loc></url>" for u in seo_pages.sitemap_urls())
     body = ('<?xml version="1.0" encoding="UTF-8"?>\n'
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-            f"<url><loc>{SITE_URL}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url></urlset>\n")
+            f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     return Response(body, media_type="application/xml", headers={"Cache-Control": "public, max-age=86400"})
+
+
+# 介紹頁只有 HTML 與內嵌樣式、結構化資料（JSON-LD 不會執行），不准任何程式
+SEO_CSP = ("default-src 'none'; style-src 'unsafe-inline'; img-src https://upload.wikimedia.org https://thumb.wikimedia.org; "
+           "base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
+
+
+async def seo_page(request: Request) -> Response:
+    """一座山或一條步道的介紹頁（給搜尋引擎收錄）。"""
+    e = seo_pages.entries().get((request.path_params["kind"], request.path_params["key"]))
+    if e is None:
+        return RedirectResponse("/p/", status_code=302)
+    m = None
+    try:  # 有維基百科介紹與照片就放進去；慢就不等。同一個人爬太快就先不附照片（頁面照樣給）
+        if LIMITS.allow("seo-media", _client_ip(request), 10, 60):
+            m = await asyncio.wait_for(media.trail_media(e["name"], e["lat"], e["lon"], budget="seo"), timeout=4.0)
+    except Exception as ex:  # noqa: BLE001
+        logging.getLogger(__name__).info("介紹頁沒有介紹或照片：%s", type(ex).__name__)
+        m = None
+    # 介紹與照片完整時快取一天；維基媒體出錯時短一點，之後重抓
+    cc = "public, max-age=86400" if m and m.get("ok") else "public, max-age=600"
+    return HTMLResponse(seo_pages.page(e, m), headers={"Content-Security-Policy": SEO_CSP, "Cache-Control": cc})
+
+
+async def seo_index(_: Request) -> Response:
+    return HTMLResponse(seo_pages.directory(), headers={"Content-Security-Policy": SEO_CSP,
+                                                        "Cache-Control": "public, max-age=86400"})
 
 
 async def share_page(request: Request) -> Response:
@@ -633,6 +660,7 @@ async def share_page(request: Request) -> Response:
     if request.headers.get("x-forwarded-proto") == "https" and base.startswith("http://"):
         base = "https://" + base[len("http://"):]
     target_url = f"/?share={quote(kind)}:{quote(key)}#{quote(kind)}={quote(key)}"
+    canon = seo_pages.url(kind, key) if (kind, key) in seo_pages.entries() else base + request.url.path
     e = html.escape
     title = f"{name}｜{SHARE_KIND_LABEL[kind]}｜台灣登山資訊"
     page = (
@@ -642,7 +670,7 @@ async def share_page(request: Request) -> Response:
         f"<meta name=\"description\" content=\"{e(desc)}\">"
         f"<meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"{e(title)}\">"
         f"<meta property=\"og:description\" content=\"{e(desc)}\">"
-        f"<meta property=\"og:url\" content=\"{e(base + request.url.path)}\">"
+        f"<meta property=\"og:url\" content=\"{e(canon)}\"><link rel=\"canonical\" href=\"{e(canon)}\">"
         + (f"<meta property=\"og:image\" content=\"{e(image)}\">" if image else "")
         + f"<meta http-equiv=\"refresh\" content=\"0; url={e(target_url)}\">"
         "</head><body style=\"font-family:sans-serif;padding:24px\">"
@@ -1054,6 +1082,8 @@ _routes = [
     Route("/s/{kind}/{key}", share_page),
     Route("/robots.txt", robots_txt),
     Route("/sitemap.xml", sitemap_xml),
+    Route("/p/", seo_index),
+    Route("/p/{kind}/{key}", seo_page),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),
