@@ -94,11 +94,15 @@ def _csp_for(html: str, google_maps: bool = False) -> str:
 _DATA_VERSION: str | None = None
 
 
+# 靜態 API（/api/extras 等）回傳格式的版本：拆分或改欄位時加一，讓瀏覽器不要用到舊格式的快取
+PAYLOAD_FORMAT = "2"
+
+
 def data_version() -> str:
     """靜態資料（data/*.json）的版本：內容雜湊。前端用它當 ?v=，重新部署後瀏覽器快取就會換新。"""
     global _DATA_VERSION
     if _DATA_VERSION is None:
-        h = hashlib.sha256()
+        h = hashlib.sha256(PAYLOAD_FORMAT.encode())  # 靜態 API 的格式改了也要換版
         for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json", "planner.json", "desserts.json", "mid_peaks.json", "trail_dupes.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
@@ -400,7 +404,7 @@ def _extras_payload() -> dict:
         "small100_tracks_source": small["tracks_source"],
         "small100_tracks_note": small["tracks_note"],
         "hot_springs": extras.hot_springs()["springs"],
-        "osm_trails": extras.osm_trails()["trails"],
+        # OSM 步道（約占九成大小）另外由 /api/osm-trails 提供，看「步道」或搜尋時才下載
         "osm_source": extras.osm_trails()["source"],
         "osm_note": extras.osm_trails()["note"],
         "hot_source": extras.hot_springs()["source"],
@@ -425,6 +429,11 @@ def _static_json(key: str, build) -> Response:
 async def api_extras(_: Request) -> Response:
     """小百岳、林業署步道、OSM 步道、溫泉：靜態資料，序列化一次後重複使用，可讓瀏覽器快取一天。"""
     return _static_json("extras", _extras_payload)
+
+
+async def api_osm_trails(_: Request) -> Response:
+    """OpenStreetMap 上有名稱的步道（靜態資料，郊山步道裡最大的一份）。"""
+    return _static_json("osm_trails", lambda: {"osm_trails": extras.osm_trails()["trails"]})
 
 
 async def api_names(_: Request) -> Response:
@@ -861,6 +870,7 @@ _routes = [
     Route("/api/calendar", api_calendar),
     Route("/api/baiyue", api_baiyue),
     Route("/api/extras", api_extras),
+    Route("/api/osm-trails", api_osm_trails),
     Route("/api/names", api_names),
     Route("/api/poi", api_poi),
     Route("/api/poi/food", api_poi_food),

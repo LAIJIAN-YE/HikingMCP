@@ -2054,6 +2054,23 @@
     await loadPoi();
     if (trState.kind === "mid") return loadMid();
     renderTrails();
+    osmThenRender();
+  }
+  // OSM 步道是郊山步道裡最大的一份（壓縮後約 230 KB）：看「步道」或有搜尋字（要算各分類筆數）時才下載
+  const needOsm = () => trState.kind === "forest" || !!trState.q.trim();
+  function loadOsm() {
+    const d = trState.data;
+    if (!d || d.error || d.osm_trails) return Promise.resolve();
+    if (!trState.osmLoading) {
+      trState.osmLoading = getJSON(`/api/osm-trails?v=${DATA_VER}`)
+        .then((r) => { if (trState.data === d) d.osm_trails = r.osm_trails || []; })
+        .catch(() => {})   // 載不到就先只列林業署步道，下次再試
+        .finally(() => { trState.osmLoading = null; });
+    }
+    return trState.osmLoading;
+  }
+  function osmThenRender() {
+    if (needOsm() && trState.data && !trState.data.osm_trails) loadOsm().then(renderTrails);
   }
   // 中級山資料較大，切到這個分類才載入
   async function loadMid() {
@@ -2408,6 +2425,7 @@
     }
     if (!trState.data || trState.data.error) { try { trState.data = await getJSON(`/api/extras?v=${DATA_VER}`); } catch (e) { trState.data = { error: friendly(e) }; return null; } }
     const d = trState.data;
+    if (gp.kind !== "small") await loadOsm();
     if (gp.kind === "small") return d.small100.flatMap((p) => (p.tracks || []).map((x) => ({ name: p.name + p.alias, label: `${nm(p.name)}：${x.label}`, file: x.file })));
     return d.trails.filter((x) => x.gpx).map((x) => ({ name: x.name, label: nm(x.name), file: x.gpx.file }))
       .concat((d.osm_trails || []).map((x) => ({ name: x.name, label: nm(x.name), file: x.file })));
@@ -4118,10 +4136,11 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   document.querySelectorAll("#trKindSeg button").forEach((b) => b.addEventListener("click", () => {
     trState.kind = b.dataset.kind;
     if (trState.kind === "mid") loadMid(); else renderTrails();
+    osmThenRender();
   }));
   $("#trBand").addEventListener("change", (e) => { trState.band = Number(e.target.value) || 0; renderTrails(); });
   $("#trRouted").addEventListener("change", (e) => { trState.routed = e.target.checked; renderTrails(); });
-  $("#trSearch").addEventListener("input", (e) => { trState.q = e.target.value; renderTrails(); });
+  $("#trSearch").addEventListener("input", (e) => { trState.q = e.target.value; renderTrails(); osmThenRender(); });
   $("#trCounty").addEventListener("change", (e) => { trState.county = e.target.value; renderTrails(); });
   $("#trLevel").addEventListener("change", (e) => { trState.level = Number(e.target.value) || 6; renderTrails(); });
   $("#trList").addEventListener("click", (e) => {

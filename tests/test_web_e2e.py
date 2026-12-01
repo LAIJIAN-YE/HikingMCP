@@ -839,6 +839,7 @@ def test_trails_tab_merges_forest_and_osm(mocked: Page):
     page.locator("#trKindSeg button[data-kind=forest]").click()
     expect(page.locator("#trSummary")).to_contain_text("林業署＋OpenStreetMap")
     expect(page.locator("#trList thead th", has_text="下切／爬升")).to_have_count(1)
+    expect(page.locator("#trList tbody button[data-osm]").first).to_be_visible(timeout=30_000)   # OSM 步道切過來才下載
     forest = page.locator("#trList tbody button[data-trail]").count()
     osm = page.locator("#trList tbody button[data-osm]").count()
     assert forest >= 70 and osm >= 500
@@ -1565,3 +1566,15 @@ def test_six_top_tabs_with_sub_pages(mocked: Page):
     page.get_by_role("tab", name="找山").click()
     expect(page.locator("#viewTrails")).to_be_visible()                       # 記得上次看郊山步道
     expect(page.get_by_role("tab", name="找山")).to_have_attribute("aria-selected", "true")
+
+
+def test_osm_trails_load_only_when_needed(mocked: Page, api_calls: list):
+    """郊山步道一打開只下載小百岳等小份資料；切到「步道」或搜尋時才下載最大的 OSM 步道。"""
+    page = mocked
+    open_view(page, "trails")
+    expect(page.locator("#trSummary, #trCount").first).to_contain_text("小百岳")
+    assert any(p == "/api/extras" for p, _ in api_calls)
+    assert not any(p == "/api/osm-trails" for p, _ in api_calls)
+    page.locator("#trKindSeg [data-kind=forest]").click()
+    expect(page.locator("#trList tbody button[data-osm]").first).to_be_visible(timeout=30_000)
+    assert any(p == "/api/osm-trails" for p, _ in api_calls)
