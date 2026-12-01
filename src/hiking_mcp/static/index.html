@@ -821,6 +821,7 @@
     <div class="gfindbar" id="swGoogleBar" hidden>
       <button type="button" class="text-btn primary" id="swGoogleBtn">查地圖這一區的 Google 高評價餐廳</button>
       <span class="pnote" id="swGoogleHint" data-i18n="swGoogleHint">先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。</span>
+      <span class="pnote" id="swQuota" aria-live="polite"></span>
     </div>
     <div class="foodmap swmap" id="swMap"></div>
     <p class="maplegend"><span id="swDessertLegend"><i class="dot sw-douhua"></i><span data-i18n="sw_douhua">豆花</span> <i class="dot sw-shaved"></i><span data-i18n="sw_shaved">剉冰／雪花冰</span> <i class="dot sw-icecream"></i><span data-i18n="sw_icecream">冰淇淋</span> <i class="dot sw-sweet"></i><span data-i18n="sw_sweet">傳統甜品</span></span><span id="swGoogleLegend" hidden> <i class="dot sw-google"></i><span id="swGoogleLegendText"></span></span></p>
@@ -2663,7 +2664,7 @@
   async function loadGoogleFood(key) {
     let data = GFOOD.get(key), err = "";
     if (!data) {
-      try { data = await getJSON(`/api/poi/google?k=${encodeURIComponent(key)}`); GFOOD.set(key, data); }
+      try { data = await getJSON(`/api/poi/google?k=${encodeURIComponent(key)}`); GFOOD.set(key, data); setQuota(data.remaining); }
       catch (e) { err = friendly(e); }
     }
     const box = $("#gFood");
@@ -2679,7 +2680,22 @@
         `<span class="rm">${esc(t("gfLine", f))}</span>` +
         (f.address ? `<span class="rm">${esc(f.address)}</span>` : "") +
         `<span class="linkrow">${ext(f.url, t("gfOpen"))}${navLink(`https://www.google.com/maps/dir/?api=1&destination=${coord(f.lat)},${coord(f.lon)}`, t("foodNav"))}</span></li>`).join("")}</ul>`;
-    return `<h3>${esc(title)}</h3><p class="pnote">${esc(sub)}</p>${body}<p class="gattr">Google Maps</p>`;
+    return `<h3>${esc(title)}</h3><p class="pnote">${esc(sub)}</p>${body}` +
+      (gQuota != null ? `<p class="pnote">${esc(t("gQuota", gQuota))}</p>` : "") + `<p class="gattr">Google Maps</p>`;
+  }
+  // 今天全站還剩幾次 Google 查詢（每次查完會更新；也可以不花額度地問伺服器）
+  let gQuota = null;
+  function setQuota(n) {
+    if (typeof n !== "number") return;
+    gQuota = n;
+    const el = $("#swQuota");
+    if (el) el.textContent = t("gQuota", n);
+  }
+  let quotaAt = 0;
+  async function refreshQuota(force = false) {
+    if (!force && Date.now() - quotaAt < 30_000) return;   // 切篩選時不要一直問
+    quotaAt = Date.now();
+    try { setQuota((await getJSON("/api/google/quota")).remaining); } catch { /* 查不到就不顯示 */ }
   }
   // MapLibre：固定版本＋SRI（檔案被竄改瀏覽器就拒絕載入），只在打開美食地圖時才下載
   const ML = "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/";
@@ -2734,6 +2750,7 @@
     viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳山區、小百岳、中級山未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
     wxModeLabel: "看法", wxModeTable: "天氣表格", wxModeMap: "天氣地圖",
     tabFind: "找山", tabTools: "行程工具", tabMy: "我的", subLabel: "子頁",
+    gQuota: (n) => `今天全站還能查 ${n} 次 Google（每天上限，免費額度內；同一區 1 小時內再查不算）`,
     goWeather: "這座山的天氣", goPlan: "用這座山排行程", goPlanNone: (n) => `行程規劃的路網裡沒有「${n}」`,
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
@@ -2763,6 +2780,7 @@ wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看
     viewWeather: "Hiking weather", weatherTitle: "Which day to go up?", weatherSub: "Seven-day hiking weather for high-mountain areas, Small 100 and mid-elevation peaks, scored on rain, thunderstorms, wind, temperature and views",
     wxModeLabel: "View", wxModeTable: "Weather table", wxModeMap: "Weather map",
     tabFind: "Find a hike", tabTools: "Trip tools", tabMy: "Mine", subLabel: "Section",
+    gQuota: (n) => `${n} Google searches left today for the whole site (a daily cap that stays within the free tier; repeating an area within an hour is free)`,
     goWeather: "Weather here", goPlan: "Plan a trip here", goPlanNone: (n) => `${n} is not in the trip planner's trail network`,
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
@@ -3216,7 +3234,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     const gk = useGoogle ? swGoogleKind() : "";
     $("#swGoogleBar").hidden = !gk;
     $("#swDessertLegend").hidden = !!gk;
-    if (gk) $("#swGoogleBtn").textContent = t("swGoogleBtn", t("sw_" + gk));
+    if (gk) { $("#swGoogleBtn").textContent = t("swGoogleBtn", t("sw_" + gk)); refreshQuota(); }
     if (useGoogle) drawSweetsGMap(items, fitItems).then(swShowGoogle).catch(() => { gmFailed = true; swGoogleFail(); });
     else drawSweetsMapLibre(items).catch(() => { $("#swMap").hidden = true; });
   }
@@ -3278,8 +3296,8 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     btn.disabled = true;
     box.innerHTML = `<h3>${esc(t("swGoogleTitle", t("sw_" + gk)))}</h3><p class="pnote">${esc(t("gfLoading"))}</p>`;
     let data = null, err = "";
-    try { data = await getJSON(`/api/food/google?kind=${gk}&lat=${c.lat().toFixed(5)}&lon=${c.lng().toFixed(5)}`); }
-    catch (e) { err = friendly(e); }
+    try { data = await getJSON(`/api/food/google?kind=${gk}&lat=${c.lat().toFixed(5)}&lon=${c.lng().toFixed(5)}`); setQuota(data.remaining); }
+    catch (e) { err = friendly(e); refreshQuota(true); }
     btn.disabled = false;
     sw.gres[gk] = { places: data?.places || [], err };
     if (swGoogleKind() === gk) swShowGoogle();  // 等待時換了分頁就只存起來

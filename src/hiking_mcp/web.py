@@ -530,10 +530,19 @@ async def api_poi_google(request: Request) -> Response:
     except google_food.Unavailable as e:
         msg = "今天的 Google 美食查詢次數已用完，明天再試。" if e.limited else "Google 美食推薦暫時取不到，請稍後再試。"
         return JSONResponse({"error": msg}, status_code=503)
-    body = json.dumps({"places": places, "min_rating": google_food.MIN_RATING, "min_reviews": google_food.MIN_REVIEWS},
+    body = json.dumps({"places": places, "remaining": google_food.remaining(), "min_rating": google_food.MIN_RATING,
+                       "min_reviews": google_food.MIN_REVIEWS},
                       ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     # 只讓使用者自己的瀏覽器短暫快取，不給中間的共用快取存
     return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
+
+
+async def api_google_quota(_: Request) -> Response:
+    """今天全站還剩幾次 Google 查詢（不會呼叫 Google，不花額度）。"""
+    if not google_food.enabled():
+        return JSONResponse({"enabled": False}, status_code=404)
+    return JSONResponse({"remaining": google_food.remaining(), "cap": google_food.daily_cap()},
+                        headers={"Cache-Control": "no-store"})
 
 
 FOOD_GRID = 0.02  # 美食地圖查詢的中心點對齊到約 2 公里的格子，鄰近的查詢共用快取
@@ -561,7 +570,7 @@ async def api_food_google(request: Request) -> Response:
     except google_food.Unavailable as e:
         msg = "今天的 Google 美食查詢次數已用完，明天再試。" if e.limited else "Google 美食推薦暫時取不到，請稍後再試。"
         return JSONResponse({"error": msg}, status_code=503)
-    body = json.dumps({"places": places, "kind": kind, "center": [lat, lon], "min_rating": google_food.MIN_RATING,
+    body = json.dumps({"places": places, "kind": kind, "center": [lat, lon], "remaining": google_food.remaining(), "min_rating": google_food.MIN_RATING,
                        "min_reviews": google_food.MIN_REVIEWS}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
 
@@ -901,6 +910,7 @@ _routes = [
     Route("/api/poi/food", api_poi_food),
     Route("/api/poi/google", api_poi_google),
     Route("/api/food/google", api_food_google),
+    Route("/api/google/quota", api_google_quota),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

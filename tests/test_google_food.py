@@ -266,3 +266,18 @@ def test_client_ip_skips_render_and_cloudflare(monkeypatch):
     assert web._client_ip(req("70.1.1.1, 104.23.1.2, 10.26.3.4")) != web._client_ip(req("80.1.1.1, 104.23.1.2, 10.26.3.4"))
     assert web._client_ip(req("2400:4050:1:2::9, 2606:4700::1, 10.26.3.4")) == "2400:4050:1:2::/64"
     assert web._client_ip(req("10.26.3.4")) == "10.26.3.4"                                          # 全是代理：退回最右邊
+
+
+def test_remaining_quota_shown_and_counted(gmap, monkeypatch):
+    monkeypatch.setenv("GOOGLE_PLACES_DAILY_CAP", "3")
+    c = TestClient(web.app)
+    assert c.get("/api/google/quota").json() == {"remaining": 3, "cap": 3}
+    r = c.get(f"/api/food/google?lat={LAT}&lon={LON}")
+    assert r.json()["remaining"] == 2
+    assert c.get(f"/api/food/google?lat={LAT}&lon={LON}").json()["remaining"] == 2   # 同一區 1 小時內不再算
+    assert c.get(f"/api/poi/google?k={TH}").json()["remaining"] in (1, 2)
+    assert len(gmap) <= 2
+
+
+def test_quota_endpoint_disabled_without_key():
+    assert TestClient(web.app).get("/api/google/quota").status_code == 404

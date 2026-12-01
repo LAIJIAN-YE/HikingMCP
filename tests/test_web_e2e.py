@@ -1507,6 +1507,7 @@ def test_food_map_with_google(page: Page, server_url: str, api_calls: list, monk
     assert page.evaluate(shown) >= 100                                        # 冰品豆花畫在 Google 地圖上
     page.locator("#swKind button[data-swkind=restaurant]").click()            # 上面的分頁控制地圖顯示
     expect(page.locator("#swGoogleBtn")).to_have_text("查地圖這一區的 Google 高評價餐廳")
+    expect(page.locator("#swQuota")).to_contain_text("今天全站還能查")             # 不花額度先顯示還剩幾次
     assert page.evaluate(shown) == 0                                          # 餐廳分頁不畫甜品店
     page.locator("#swGoogleBtn").click()
     expect(page.locator("#swGoogle")).to_contain_text("放大")                  # 範圍太大不查

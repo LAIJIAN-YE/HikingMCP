@@ -212,6 +212,12 @@ async def _search(key: str, lat: float, lon: float, kind: str = "restaurant") ->
         raise Unavailable("格式不符") from e
 
 
+def remaining() -> int:
+    """今天全站還能查幾次（這個伺服器自己的計數；1 小時內查過的地點不用再算）。"""
+    used = _state.used if _state.day == today_tw().isoformat() else 0
+    return max(0, daily_cap() - used)
+
+
 def _finished(ck: str, task: asyncio.Task) -> None:
     _state.inflight.pop(ck, None)
     if task.cancelled() or task.exception() is not None:
