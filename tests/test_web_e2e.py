@@ -368,8 +368,8 @@ def test_reload_shows_cached_data_before_api_answers(mocked: Page):
 
 def test_baiyue_view_lists_peaks(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="百岳路線").click()
-    expect(page.get_by_role("tab", name="百岳路線")).to_have_attribute("aria-selected", "true")
+    open_view(page, "baiyue")
+    expect(page.get_by_role("tab", name="找山")).to_have_attribute("aria-selected", "true")
     expect(page.locator("#viewCabins")).to_be_hidden()
     expect(page.locator("#bySummary")).to_have_text("100 座中 2 座對到官方路線，1 座不需申請，1 座找不到；目前列出 4 座")
     peaks = page.locator("button.peak")
@@ -403,7 +403,7 @@ def test_baiyue_view_lists_peaks(mocked: Page):
 
 def test_baiyue_filters(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="百岳路線").click()
+    open_view(page, "baiyue")
     view = page.locator("#viewBaiyue")
     view.get_by_placeholder("搜尋山名").fill("秀姑")
     expect(page.locator("button.peak")).to_have_count(1)
@@ -418,7 +418,7 @@ def test_baiyue_filters(mocked: Page):
 
 def test_baiyue_abc_badges_and_filter(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="百岳路線").click()
+    open_view(page, "baiyue")
     xiugu = page.locator("button.peak").filter(has_text="秀姑巒山")
     expect(xiugu.locator(".abc")).to_have_text("B")
     expect(xiugu.locator(".abc")).to_have_attribute("title", "舊制難度 B 級")
@@ -432,7 +432,7 @@ def test_baiyue_abc_badges_and_filter(mocked: Page):
 
 def test_baiyue_cabin_chip_opens_vacancies(mocked: Page, api_calls: list):
     page = mocked
-    page.get_by_role("tab", name="百岳路線").click()
+    open_view(page, "baiyue")
     page.locator("button.peak").filter(has_text="秀姑巒山").click()
     page.locator("#peakSheet").get_by_role("button", name="嘉明湖山屋/營地").click()
     expect(page.locator("#peakSheet")).to_be_hidden()
@@ -458,7 +458,7 @@ def test_language_toggle(mocked: Page):
     page.get_by_role("button", name="Rules and fees").click()
     expect(page.locator("#info h2")).to_have_text("Yushan National Park: rules and fees")
     # 百岳也是英文
-    page.get_by_role("tab", name="Top 100 peaks").click()
+    open_view(page, "baiyue")
     expect(page.locator("button.peak").first).to_contain_text("Park permit")
     page.locator("button.peak").first.click()
     expect(page.locator("#peakSheet")).to_contain_text("National park entry permit")
@@ -468,12 +468,12 @@ def test_language_toggle(mocked: Page):
     expect(page.locator("html")).to_have_attribute("lang", "en")
     page.get_by_role("button", name="切換成中文").click()
     expect(page.locator("html")).to_have_attribute("lang", "zh-Hant-TW")
-    expect(page.get_by_role("tab", name="百岳路線")).to_be_visible()
+    expect(page.get_by_role("tab", name="找山")).to_be_visible()
 
 
 def test_my_peaks_tick_and_save(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="我的百岳").click()
+    open_view(page, "mine")
     expect(page.locator("#mineDone")).to_have_text("0")
     expect(page.locator("#mineLine")).to_contain_text("還沒有記錄")
     expect(page.locator(".mrow")).to_have_count(4)
@@ -508,7 +508,7 @@ def test_my_peaks_tick_and_save(mocked: Page):
 
 def test_personal_code_created_shown_and_sent_in_header(mocked: Page, api_calls: list):
     page = mocked
-    page.get_by_role("tab", name="我的百岳").click()
+    open_view(page, "mine")
     expect(page.locator("#codeValue")).to_have_text("K7QM-3XRP-9TWD")
     expect(page.locator("#codeMsg")).to_have_text("已為你建立新代碼，請記下來")
     assert ("code", "K7QM-3XRP-9TWD") in api_calls
@@ -521,7 +521,7 @@ def test_personal_code_created_shown_and_sent_in_header(mocked: Page, api_calls:
 
 def test_switch_to_another_code(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="我的百岳").click()
+    open_view(page, "mine")
     expect(page.locator("#codeValue")).to_have_text("K7QM-3XRP-9TWD")
     # 打錯的代碼：保留原本的
     page.get_by_label("在這台裝置改用另一組代碼").fill("zzzz zzzz zzzz")
@@ -538,7 +538,7 @@ def test_switch_to_another_code(mocked: Page):
 
 def test_my_peaks_suggestion_cabin_jumps_to_vacancies(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="我的百岳").click()
+    open_view(page, "mine")
     page.locator(".sg").get_by_role("button", name="排雲山莊").click()
     expect(page.locator("#viewCabins")).to_be_visible()
     expect(page.locator("tr.focus th.cabin")).to_contain_text("排雲山莊")
@@ -597,7 +597,7 @@ def test_vacancy_alert_tab_lists_and_deletes(mocked: Page):
     cell(page, "%E6%8E%92%E9%9B%B2%E5%B1%B1%E8%8E%8A", "2026-12-02").click()
     page.get_by_role("button", name="有空位時通知我").click()
     expect(page.locator("#watchCount")).to_have_text("1")
-    page.get_by_role("tab", name="缺額通知").click()
+    open_view(page, "watch")
     card = page.locator(".wcard")
     expect(card).to_have_count(1)
     expect(card).to_contain_text("排雲山莊")
@@ -653,7 +653,7 @@ def test_phone_defaults_to_day_list(phone: Page, server_url: str, api_calls: lis
     expect(page.locator(".park small").first).to_be_hidden()
     assert page.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth") <= 0
     # 百岳詳情在手機上是底部面板
-    page.get_by_role("tab", name="百岳路線").click()
+    open_view(page, "baiyue")
     expect(page.locator("button.peak").filter(has_text="玉山").locator(".hint")).to_have_text("2 條路線・1 間山屋")
     page.locator("button.peak").first.click()
     box = page.locator("#peakSheet").bounding_box()
@@ -663,7 +663,7 @@ def test_phone_defaults_to_day_list(phone: Page, server_url: str, api_calls: lis
 def test_trails_desktop_table_and_sheet(mocked: Page):
     page = mocked
     expect(page.locator("#devBtn")).to_have_text("電腦版")
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     expect(page.locator("#trSummary")).to_contain_text("列出 100 座")
     # 電腦版：表格，含登頂路線（距離、爬升）與 GPX；不再有健行筆記連結
     expect(page.locator("#trList table.ltable tbody tr")).to_have_count(100)
@@ -731,7 +731,7 @@ def test_gpx_upload_estimates_time_and_pace(mocked: Page, tmp_path):
     page = mocked
     f = tmp_path / "me.gpx"
     f.write_text(GPX_SAMPLE, encoding="utf-8")
-    page.get_by_role("tab", name="GPX 估時").click()
+    open_view(page, "gpx")
     expect(page.locator("#gpxTitle")).to_be_visible()
     page.locator("#gpxFile").set_input_files(str(f))
     res = page.locator("#gpxResult")
@@ -745,19 +745,19 @@ def test_gpx_upload_estimates_time_and_pace(mocked: Page, tmp_path):
     expect(page.locator("#paceText")).to_contain_text("比標準快")
     assert abs(page.evaluate("Number(localStorage.getItem('hike-pace'))") - factor) < 0.01
     # 其他路線的時間改成依我的速度
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     page.locator("#trSearch").fill("七星山")
     page.locator("#trList button.nm").first.click()
     expect(page.locator("#peakSheet .timeline").first).to_contain_text("依你的速度")
     page.keyboard.press("Escape")
-    page.get_by_role("tab", name="GPX 估時").click()
+    open_view(page, "gpx")
     page.locator("#paceReset").click()
     expect(page.locator("#paceText")).to_have_text("標準速度")
 
 
 def test_hot_springs_tab(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     page.locator("#trKindSeg button[data-kind=hot]").click()
     expect(page.locator("#trSummary")).to_contain_text("野溪溫泉")
     expect(page.locator("#trList thead th")).to_have_text(["名稱", "位置", "長度", "下切／爬升", "體力", "所需時間", "GPX"])
@@ -790,7 +790,7 @@ def test_week_view(mocked: Page):
 
 def test_store_waypoint_and_food_list(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     page.locator("#trSearch").fill("七星山")
     page.locator("#trList button.nm").first.click()
     sheet = page.locator("#peakSheet")
@@ -807,7 +807,7 @@ def test_store_waypoint_and_food_list(mocked: Page):
 
 def test_my_small100_tab(mocked: Page, api_calls: list):
     page = mocked
-    page.get_by_role("tab", name="我的百岳").click()
+    open_view(page, "mine")
     expect(page.locator("#mineTabs button[data-mtab=baiyue]")).to_have_attribute("aria-selected", "true")
     page.locator("#mineTabs button[data-mtab=small]").click()
     expect(page.locator("#mineNextTitle")).to_have_text("下一座小百岳建議")
@@ -827,14 +827,14 @@ def test_my_small100_tab(mocked: Page, api_calls: list):
     page.locator("#mineTabs button[data-mtab=baiyue]").click()
     expect(page.locator("#mineNextTitle")).to_have_text("下一座建議")
     page.reload()
-    page.get_by_role("tab", name="我的百岳").click()
+    open_view(page, "mine")
     expect(page.locator("#mineTabs button[data-mtab=baiyue]")).to_have_attribute("aria-selected", "true")
 
 
 def test_trails_tab_merges_forest_and_osm(mocked: Page):
     """「步道」一個分頁：林業署步道在前、OpenStreetMap 步道接在後面，共用篩選。"""
     page = mocked
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     expect(page.locator("#trKindSeg button[data-kind=osm]")).to_have_count(0)
     page.locator("#trKindSeg button[data-kind=forest]").click()
     expect(page.locator("#trSummary")).to_contain_text("林業署＋OpenStreetMap")
@@ -880,7 +880,7 @@ def test_baiyue_summit_only_gpx_first(page: Page, server_url: str, api_calls: li
     page.route("**/api/baiyue", lambda r: r.fulfill(status=200, content_type="application/json",
                                                      body=json.dumps({"queried_at": "2026-11-27 10:00", "peaks": peaks}, ensure_ascii=False)))
     page.goto(server_url)
-    page.get_by_role("tab", name="百岳路線").click()
+    open_view(page, "baiyue")
     sheet = page.locator("#peakSheet")
     # 有登山口完整路線：只顯示單攻 GPX，縱走路段收起來
     page.locator("button.peak[data-peak='玉山北峰']").click()
@@ -900,7 +900,7 @@ def test_baiyue_summit_only_gpx_first(page: Page, server_url: str, api_calls: li
 def test_trip_planner_shows_result_on_open(mocked: Page):
     """打開分頁就自動套用第一個模板算出結果；起終點相同又沒途經點時按計算要有明確提示。"""
     page = mocked
-    page.get_by_role("tab", name="行程規劃").click()
+    open_view(page, "plan")
     expect(page.locator("#plStats")).to_contain_text("天", timeout=15_000)
     expect(page.locator("#plTable")).not_to_contain_text("讀取路網中")
     # 換主路線也自動有結果
@@ -918,10 +918,21 @@ def test_trip_planner_shows_result_on_open(mocked: Page):
     expect(page.locator("#plTable")).to_contain_text("請用「加入」選要去的山頭")
 
 
+TAB_OF = {"cabins": "tabCabins", "baiyue": "tabBaiyue", "trails": "tabBaiyue", "sweets": "tabSweets", "plan": "tabPlan",
+          "gpx": "tabPlan", "weather": "tabWeather", "wxmap": "tabWeather", "mine": "tabMine", "watch": "tabMine"}
+
+
+def open_view(page: Page, view: str):
+    """上方 6 個分頁，找山、行程工具、登山天氣、我的底下再用子頁切換列選。"""
+    page.locator("#" + TAB_OF[view]).click()
+    sub = page.locator(f'#subSeg button[data-sub="{view}"]')
+    if sub.count() and sub.is_visible():
+        sub.click()
+
+
 def open_wxmap(page: Page):
-    """天氣地圖併進「登山天氣」分頁：點分頁再切到「地圖」。"""
-    page.get_by_role("tab", name="登山天氣").click()
-    page.locator("#wxMode button[data-wxmode=wxmap]").click()
+    """天氣地圖併進「登山天氣」分頁：點分頁再切到「天氣地圖」。"""
+    open_view(page, "wxmap")
 
 
 def test_weather_tab_table_and_map_toggle(mocked: Page):
@@ -930,16 +941,16 @@ def test_weather_tab_table_and_map_toggle(mocked: Page):
     expect(page.get_by_role("tab", name="天氣地圖")).to_have_count(0)
     page.get_by_role("tab", name="登山天氣").click()
     expect(page.locator("#viewWeather")).to_be_visible()
-    expect(page.locator("#wxMode button[data-wxmode=weather]")).to_have_attribute("aria-pressed", "true")
-    page.locator("#wxMode button[data-wxmode=wxmap]").click()
+    expect(page.locator("#subSeg button[data-sub=weather]")).to_have_attribute("aria-pressed", "true")
+    page.locator("#subSeg button[data-sub=wxmap]").click()
     expect(page.locator("#viewWxmap")).to_be_visible()
     expect(page.locator("#viewWeather")).to_be_hidden()
     expect(page.get_by_role("tab", name="登山天氣")).to_have_attribute("aria-selected", "true")
-    page.get_by_role("tab", name="行程規劃").click()
-    expect(page.locator("#wxModeBar")).to_be_hidden()
+    open_view(page, "cabins")
+    expect(page.locator("#subBar")).to_be_hidden()
     page.get_by_role("tab", name="登山天氣").click()
     expect(page.locator("#viewWxmap")).to_be_visible()                       # 記得上次看地圖
-    page.locator("#wxMode button[data-wxmode=weather]").click()
+    page.locator("#subSeg button[data-sub=weather]").click()
     expect(page.locator("#viewWeather")).to_be_visible()
 
 
@@ -951,7 +962,7 @@ def _hm(s: str) -> int:
 def test_trip_planner_turnaround_times(mocked: Page):
     """每一站的撤退時間＝當天最晚抵達時間－從那裡走到當天終點的行走時間；趕不上時要警告。"""
     page = mocked
-    page.get_by_role("tab", name="行程規劃").click()
+    open_view(page, "plan")
     turn = page.locator(".plturn")
     expect(turn).to_contain_text("還沒到", timeout=15_000)                    # 模板有山頂：列出幾點沒到就撤退
     expect(page.locator("#plTable thead")).to_contain_text("撤退時間")
@@ -971,7 +982,7 @@ def test_trip_planner_turnaround_times(mocked: Page):
 
 def test_trip_planner(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="行程規劃").click()
+    open_view(page, "plan")
     expect(page.locator("#planTitle")).to_be_visible()
     grp = page.locator("#plGroup option", has_text="玉山群峰").first.get_attribute("value")
     page.locator("#plGroup").select_option(grp)
@@ -1021,7 +1032,7 @@ def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
     page = mocked
     f = tmp_path / "x.gpx"
     f.write_text("<html><body>not a track</body></html>", encoding="utf-8")
-    page.get_by_role("tab", name="GPX 估時").click()
+    open_view(page, "gpx")
     page.locator("#gpxFile").set_input_files(str(f))
     expect(page.locator("#gpxStatus")).to_contain_text("讀不到軌跡點")
 
@@ -1029,7 +1040,7 @@ def test_gpx_upload_rejects_non_gpx(mocked: Page, tmp_path):
 def test_english_names(mocked: Page):
     page = mocked
     page.locator("#langBtn").click()
-    page.get_by_role("tab", name="Top 100 peaks").click()
+    open_view(page, "baiyue")
     peaks = page.locator("button.peak")
     expect(peaks.filter(has_text="Yushan").first).to_be_visible()
     expect(page.locator("#byList")).not_to_contain_text("玉山群峰")
@@ -1038,7 +1049,7 @@ def test_english_names(mocked: Page):
     peaks.first.click()
     expect(page.locator("#peakSheet p").first).to_contain_text("合歡山")   # 副標保留中文原名
     page.keyboard.press("Escape")
-    page.get_by_role("tab", name="Day hikes").click()
+    open_view(page, "trails")
     first = page.locator("#trList tbody tr").first
     expect(first).to_contain_text("Datunshan")
     expect(first).to_contain_text("Taipei City")
@@ -1054,7 +1065,7 @@ def test_device_detection_and_toggle(phone: Page, server_url: str, api_calls: li
     # 手機自動偵測：頁首顯示「手機版」，郊山步道是精簡清單（不是表格）
     expect(page.locator("html")).to_have_attribute("data-device", "phone")
     expect(page.locator("#devBtn")).to_have_text("手機版")
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     expect(page.locator("#trList button.peak")).to_have_count(100)
     expect(page.locator("#trList table")).to_have_count(0)
     page.locator("#trList button.peak").first.click()
@@ -1108,7 +1119,7 @@ def test_live_yushan_api(page: Page, server_url: str):
 
 def test_mid_peaks_tab(mocked: Page):
     page = mocked
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     page.locator("#trKindSeg button[data-kind=mid]").click()
     expect(page.locator("#trSummary")).to_contain_text("中級山", timeout=15_000)
     rows = page.locator("#trList tbody tr")
@@ -1143,7 +1154,7 @@ def test_gpx_download_in_app_browser(browser, server_url, api_calls, ua, kind):
     try:
         install_mocks(page, api_calls)
         page.goto(server_url)
-        page.get_by_role("tab", name="郊山步道").click()
+        open_view(page, "trails")
         page.locator("#trKindSeg button[data-kind=mid]").click()
         expect(page.locator("#trSummary")).to_contain_text("中級山", timeout=15_000)
         page.locator("#trList button[data-mid]").first.click()
@@ -1161,7 +1172,7 @@ def test_gpx_download_in_app_browser(browser, server_url, api_calls, ua, kind):
 def test_trip_planner_days(mocked: Page):
     """選天數：自動在山屋營地切過夜；自己勾過夜就變回「自訂」。"""
     page = mocked
-    page.get_by_role("tab", name="行程規劃").click()
+    open_view(page, "plan")
     expect(page.locator("#plStats")).to_contain_text("天", timeout=15_000)
     grp = page.locator("#plGroup option", has_text="雪山東峰").first.get_attribute("value")
     page.locator("#plGroup").select_option(grp)
@@ -1187,7 +1198,7 @@ def test_trip_planner_days(mocked: Page):
 def test_trip_planner_each_day_own_peaks(mocked: Page):
     """選 3 天後可以點第 2、3 天分別安排別的山（可以換主路線），每天最後一段固定過夜。"""
     page = mocked
-    page.get_by_role("tab", name="行程規劃").click()
+    open_view(page, "plan")
     expect(page.locator("#plStats")).to_contain_text("天", timeout=15_000)
     pick = lambda name: page.locator("#plGroup option", has_text=name).first.get_attribute("value")  # noqa: E731
     page.locator("#plGroup").select_option(pick("北合歡山"))
@@ -1224,7 +1235,7 @@ def test_trip_planner_each_day_own_peaks(mocked: Page):
 def test_gpx_pick_route_from_list(mocked: Page):
     """GPX 估時：從清單選小百岳／步道路線估時，軌跡轉成上山方向並給來回時間。"""
     page = mocked
-    page.get_by_role("tab", name="GPX 估時").click()
+    open_view(page, "gpx")
     sel = page.locator("#gpRoute")
     expect(sel.locator("option").first).to_contain_text("選擇路線")
     page.locator("#gpSearch").fill("加里")
@@ -1396,7 +1407,7 @@ def test_trail_search_finds_duplicates_and_other_lists(page: Page, server_url: s
     """大坑 4、5 號跟小百岳頭嵙山重複，平常不列在步道；搜尋時要找得到，並標示是頭嵙山的路線。"""
     install_mocks(page, api_calls)
     page.goto(server_url)
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     search, lst = page.locator("#trSearch"), page.locator("#trList")
     search.fill("大坑5號")                                                # 小百岳：比對路線名稱
     expect(lst).to_contain_text("頭嵙山")
@@ -1425,7 +1436,7 @@ def test_google_rated_food_in_food_sheet(page: Page, server_url: str, api_calls:
     page.route("**/api/poi/google*", lambda r: r.fulfill(status=200, content_type="application/json",
                                                          body=json.dumps({"places": places}, ensure_ascii=False)))
     page.goto(server_url)
-    page.get_by_role("tab", name="郊山步道").click()
+    open_view(page, "trails")
     page.locator("#trSearch").fill("七星山")
     page.locator("#trList button.nm").first.click()
     sheet = page.locator("#peakSheet")
@@ -1535,3 +1546,22 @@ def test_food_map_without_browser_key_uses_maplibre(mocked: Page):
     page.get_by_role("tab", name="美食地圖").click()
     expect(page.locator("#swGoogleBar")).to_be_hidden()
     expect(page.locator("#swMap")).not_to_have_attribute("data-fake", "google")
+
+
+def test_six_top_tabs_with_sub_pages(mocked: Page):
+    """上方只有 6 個分頁；找山、行程工具、我的底下用子頁切換，再點上方分頁回到上次看的子頁。"""
+    page = mocked
+    tabs = page.locator(".views [role=tab]:visible")
+    expect(tabs).to_have_count(6)
+    expect(tabs).to_have_text(["山屋名額", "找山", "美食地圖", "行程工具", "登山天氣", re.compile("^我的")])
+    expect(page.locator("#subBar")).to_be_hidden()                            # 山屋名額沒有子頁
+    page.get_by_role("tab", name="找山").click()
+    expect(page.locator("#viewBaiyue")).to_be_visible()
+    expect(page.locator("#subSeg button:visible")).to_have_text(["百岳路線", "郊山步道"])
+    page.locator("#subSeg button[data-sub=trails]").click()
+    expect(page.locator("#viewTrails")).to_be_visible()
+    page.get_by_role("tab", name="行程工具").click()
+    expect(page.locator("#subSeg button:visible")).to_have_text(["行程規劃", "GPX 估時"])
+    page.get_by_role("tab", name="找山").click()
+    expect(page.locator("#viewTrails")).to_be_visible()                       # 記得上次看郊山步道
+    expect(page.get_by_role("tab", name="找山")).to_have_attribute("aria-selected", "true")

@@ -486,7 +486,7 @@
     /* 頁首：分頁鈕撐滿一排；來源縮小；園區改成一排小標籤 */
     .head-row { gap: 8px; }
     .views { width: 100%; }
-    .views button { flex: 1; padding: 8px 4px; font-size: 14.5px; }
+    .views button { flex: 1 1 auto; padding: 8px 3px; font-size: 14px; letter-spacing: -0.02em; }
     .head-end { width: 100%; justify-content: space-between; gap: 8px; }
     .source { font-size: 12px; }
     .parks { flex-wrap: nowrap; overflow-x: auto; gap: 18px; margin-top: 10px; padding-bottom: 2px; }
@@ -549,14 +549,11 @@
   <div class="head-row">
     <div class="views" role="tablist" data-i18n-aria="viewsLabel">
       <button role="tab" id="tabCabins" data-view="cabins" aria-selected="true" aria-controls="viewCabins" data-i18n="viewCabins">山屋名額</button>
-      <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="viewBaiyue">百岳路線</button>
-      <button role="tab" id="tabTrails" data-view="trails" aria-selected="false" aria-controls="viewTrails" data-i18n="viewTrails">郊山步道</button>
+      <button role="tab" id="tabBaiyue" data-view="baiyue" aria-selected="false" aria-controls="viewBaiyue" data-i18n="tabFind">找山</button>
       <button role="tab" id="tabSweets" data-view="sweets" aria-selected="false" aria-controls="viewSweets" data-i18n="viewSweets">美食地圖</button>
-      <button role="tab" id="tabPlan" data-view="plan" aria-selected="false" aria-controls="viewPlan" data-i18n="viewPlan">行程規劃</button>
+      <button role="tab" id="tabPlan" data-view="plan" aria-selected="false" aria-controls="viewPlan" data-i18n="tabTools">行程工具</button>
       <button role="tab" id="tabWeather" data-view="weather" aria-selected="false" aria-controls="viewWeather" data-i18n="viewWeather">登山天氣</button>
-      <button role="tab" id="tabGpx" data-view="gpx" aria-selected="false" aria-controls="viewGpx" data-i18n="viewGpx">GPX 估時</button>
-      <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
-      <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
+      <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine"><span data-i18n="tabMy">我的</span><b class="pill" id="watchCount" hidden></b></button>
     </div>
     <div class="head-end">
       <div class="source"><span data-i18n="source">資料來源：</span><a href="https://hike.taiwan.gov.tw/" target="_blank" rel="noopener" data-i18n="sourceName">臺灣登山申請一站式服務網</a></div>
@@ -588,6 +585,19 @@
 </header>
 
 <main>
+  <!-- 同一個上方分頁底下的子頁切換 -->
+  <div class="toolbar subbar" id="subBar" hidden>
+    <div class="seg" role="group" id="subSeg" data-i18n-aria="subLabel">
+      <button data-sub="baiyue" data-i18n="viewBaiyue">百岳路線</button>
+      <button data-sub="trails" data-i18n="viewTrails">郊山步道</button>
+      <button data-sub="plan" data-i18n="viewPlan">行程規劃</button>
+      <button data-sub="gpx" data-i18n="viewGpx">GPX 估時</button>
+      <button data-sub="weather" data-i18n="wxModeTable">表格</button>
+      <button data-sub="wxmap" data-i18n="wxModeMap">地圖</button>
+      <button data-sub="mine" data-i18n="viewMine">我的百岳</button>
+      <button data-sub="watch" data-i18n="viewWatch">缺額通知</button>
+    </div>
+  </div>
   <!-- 山屋名額 -->
   <section id="viewCabins" role="tabpanel" aria-labelledby="tabCabins">
     <div class="toolbar">
@@ -656,7 +666,7 @@
   </section>
 
   <!-- 郊山步道：小百岳＋林業署步道 -->
-  <section id="viewTrails" role="tabpanel" aria-labelledby="tabTrails" hidden>
+  <section id="viewTrails" role="tabpanel" aria-labelledby="tabBaiyue" hidden>
     <div class="toolbar stick">
       <div class="seg" role="group" id="trKindSeg" data-i18n-aria="trKind">
         <button data-kind="small" aria-pressed="true" data-i18n="trSmall">小百岳</button>
@@ -676,7 +686,7 @@
   </section>
 
   <!-- GPX 估時 -->
-  <section id="viewGpx" role="tabpanel" aria-labelledby="tabGpx" hidden>
+  <section id="viewGpx" role="tabpanel" aria-labelledby="tabPlan" hidden>
     <div class="gpick" id="gpxPick">
       <b data-i18n="gpPick">從清單選山或路線</b>
       <div class="seg" role="group" id="gpKind" data-i18n-aria="gpPick">
@@ -747,12 +757,6 @@
   </section>
 
   <!-- 登山天氣：表格與地圖兩種看法 -->
-  <div class="toolbar wxmodebar" id="wxModeBar" hidden>
-    <div class="seg" role="group" id="wxMode" data-i18n-aria="wxModeLabel">
-      <button data-wxmode="weather" aria-pressed="true" data-i18n="wxModeTable">表格</button>
-      <button data-wxmode="wxmap" aria-pressed="false" data-i18n="wxModeMap">地圖</button>
-    </div>
-  </div>
   <section id="viewWeather" role="tabpanel" aria-labelledby="tabWeather" hidden>
     <div class="toolbar">
       <div class="seg" role="group" id="wxKind" data-i18n-aria="wxKindLabel">
@@ -862,7 +866,7 @@
   </section>
 
   <!-- 缺額通知 -->
-  <section id="viewWatch" role="tabpanel" aria-labelledby="tabWatch" hidden>
+  <section id="viewWatch" role="tabpanel" aria-labelledby="tabMine" hidden>
     <div class="toolbar">
       <button class="text-btn" id="watchCheck" data-i18n="watchCheck">立刻檢查</button>
       <button class="text-btn" id="watchPerm" data-i18n="watchPerm">開啟瀏覽器通知</button>
@@ -921,7 +925,7 @@
   const GOOGLE = document.documentElement.dataset.google === "1";  // 伺服器有 Google 金鑰才有高評價美食
   const DATA_VER = encodeURIComponent(document.documentElement.dataset.ver || "0");  // 資料版本：換版時避開瀏覽器快取
   if (PUBLIC) {
-    document.querySelector("#tabWatch").hidden = true;
+    document.querySelector("#subSeg [data-sub=watch]").remove();   // 子頁切換列也不顯示
     document.querySelector("#dWatch").hidden = true;
   }
 
@@ -2678,7 +2682,8 @@
   // ---------------------------------------------------------------- 登山天氣
   Object.assign(STR.zh, {
     viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳山區、小百岳、中級山未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
-    wxModeLabel: "看法", wxModeTable: "表格", wxModeMap: "地圖",
+    wxModeLabel: "看法", wxModeTable: "天氣表格", wxModeMap: "天氣地圖",
+    tabFind: "找山", tabTools: "行程工具", tabMy: "我的", subLabel: "子頁",
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
     wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）",
@@ -2705,7 +2710,8 @@ wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看
   });
   Object.assign(STR.en, {
     viewWeather: "Hiking weather", weatherTitle: "Which day to go up?", weatherSub: "Seven-day hiking weather for high-mountain areas, Small 100 and mid-elevation peaks, scored on rain, thunderstorms, wind, temperature and views",
-    wxModeLabel: "View", wxModeTable: "Table", wxModeMap: "Map",
+    wxModeLabel: "View", wxModeTable: "Weather table", wxModeMap: "Weather map",
+    tabFind: "Find a hike", tabTools: "Trip tools", tabMy: "Mine", subLabel: "Section",
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
     wxFallback: " Open-Meteo is unavailable right now, so scores are rough estimates from CWA township forecasts (no hourly summit, rainfall or gust data).",
@@ -3024,7 +3030,6 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     wm.popup = new maplibregl.Popup({ offset: 10, maxWidth: "260px" }).setLngLat(lngLat || [r.lon, r.lat]).setDOMContent(box).addTo(wm.map);
   }
   // 登山天氣的「表格／地圖」切換：記住上次用的看法，下次點「登山天氣」分頁就開那一種
-  document.querySelectorAll("#wxMode button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.wxmode)));
   $("#wmDays").addEventListener("click", (e) => { const b = e.target.closest("[data-wmd]"); if (b) { wm.date = Number(b.dataset.wmd); if (wm.popup) wm.popup.remove(); renderWxmap(); } });
   document.querySelectorAll("#wmMetric button").forEach((b) => b.addEventListener("click", () => { wm.metric = b.dataset.wm; renderWxmap(); }));
   document.querySelectorAll("#wmKinds button").forEach((b) => b.addEventListener("click", () => {
@@ -4004,11 +4009,14 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
 
   // ---------------------------------------------------------------- 頁面切換
   const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", sweets: "viewSweets", plan: "viewPlan", weather: "viewWeather", wxmap: "viewWeather", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
-  let lastWx = "weather";
+  // 同一個上方分頁底下的子頁；再點上方分頁會回到上次看的子頁
+  const VIEW_GROUPS = [["baiyue", "trails"], ["plan", "gpx"], ["weather", "wxmap"], ["mine", "watch"]];
+  const groupOf = (v) => VIEW_GROUPS.find((g) => g.includes(v));
+  const lastSub = {};
   function setView(view) {
     state.view = view;
     const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", sweets: "#viewSweets", plan: "#viewPlan", weather: "#viewWeather", wxmap: "#viewWxmap", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
-    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", sweets: "#tabSweets", plan: "#tabPlan", weather: "#tabWeather", wxmap: "#tabWeather", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabBaiyue", sweets: "#tabSweets", plan: "#tabPlan", weather: "#tabWeather", wxmap: "#tabWeather", gpx: "#tabPlan", mine: "#tabMine", watch: "#tabMine" };
     for (const v of Object.keys(panels)) $(panels[v]).hidden = v !== view;
     for (const sel of new Set(Object.values(tabs))) $(sel).setAttribute("aria-selected", String(sel === tabs[view]));
     $("#parks").hidden = view !== "cabins";
@@ -4018,11 +4026,15 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     $("#gpxTitle").hidden = view !== "gpx";
     $("#planTitle").hidden = view !== "plan";
     $("#sweetsTitle").hidden = view !== "sweets";
-    const wxView = view === "weather" || view === "wxmap";
-    if (wxView) lastWx = view;
-    $("#weatherTitle").hidden = !wxView;
-    $("#wxModeBar").hidden = !wxView;
-    document.querySelectorAll("#wxMode button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.wxmode === view)));
+    $("#weatherTitle").hidden = view !== "weather" && view !== "wxmap";
+    const group = groupOf(view);
+    if (group) lastSub[group[0]] = view;
+    const subs = (group || []).filter((v) => !(PUBLIC && v === "watch"));   // 公開版沒有缺額通知
+    $("#subBar").hidden = subs.length < 2;
+    document.querySelectorAll("#subSeg button").forEach((b) => {
+      b.hidden = !subs.includes(b.dataset.sub);
+      b.setAttribute("aria-pressed", String(b.dataset.sub === view));
+    });
     document.title = t(VIEW_TITLE[view]);
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
@@ -4074,9 +4086,12 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   $("#detail .close").addEventListener("click", hideDetail);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") hideDetail(); });
 
-  // 「登山天氣」分頁回到上次用的看法（表格或地圖）
-  document.querySelectorAll(".views button").forEach((b) => b.addEventListener("click", () =>
-    setView(b.dataset.view === "weather" && lastWx === "wxmap" ? "wxmap" : b.dataset.view)));
+  // 上方分頁：有子頁的回到上次看的那一頁
+  document.querySelectorAll(".views button").forEach((b) => b.addEventListener("click", () => {
+    const g = groupOf(b.dataset.view);
+    setView((g && lastSub[g[0]]) || b.dataset.view);
+  }));
+  document.querySelectorAll("#subSeg button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.sub)));
   $("#langBtn").addEventListener("click", () => { lang = lang === "en" ? "zh" : "en"; save(); applyLang(); });
 
   $("#bySearch").addEventListener("input", (e) => { byState.q = e.target.value; renderBaiyue(); });
