@@ -589,28 +589,57 @@ def _mask_ip(ip: str) -> str:
     return ".".join(parts[:2]) + ".x.x" if len(parts) == 4 else "?"
 
 
+# Render 前面是 Cloudflare：X-Forwarded-For 是「訪客, Cloudflare, Render 內部」。
+# Cloudflare 公布的 IP 範圍（https://www.cloudflare.com/ips/）；從右邊往左跳過這些和內部位址，第一個剩下的才是訪客
+CLOUDFLARE_NETS = tuple(ipaddress.ip_network(n) for n in (
+    "173.245.48.0/20", "103.21.244.0/22", "103.22.200.0/22", "103.31.4.0/22", "141.101.64.0/18",
+    "108.162.192.0/18", "190.93.240.0/20", "188.114.96.0/20", "197.234.240.0/22", "198.41.128.0/17",
+    "162.158.0.0/15", "104.16.0.0/13", "104.24.0.0/14", "172.64.0.0/13", "131.0.72.0/22",
+    "2400:cb00::/32", "2606:4700::/32", "2803:f800::/32", "2405:b500::/32", "2405:8100::/32",
+    "2a06:98c0::/29", "2c0f:f248::/32"))
+
+
+def _is_proxy(ip: str) -> bool:
+    """Render 內部（私有位址）或 Cloudflare 的位址；格式不對的也當成不是訪客。"""
+    try:
+        a = ipaddress.ip_address(ip)
+    except ValueError:
+        return True
+    return a.is_private or a.is_loopback or a.is_link_local or any(a in n for n in CLOUDFLARE_NETS)
+
+
+def _forwarded_client(fwd: str) -> str:
+    """X-Forwarded-For 由右往左，跳過我們信任的代理（Render 內部、Cloudflare），第一個就是訪客。
+    訪客自己可以在最左邊塞假位址，但塞不到代理加上去的位址右邊，所以拿不到假的那個。"""
+    hops = [h.strip() for h in fwd.split(",") if h.strip()]
+    for h in reversed(hops):
+        if not _is_proxy(h):
+            return h
+    return hops[-1] if hops else ""
+
+
 _PROXY_SHAPE_LOGGED = 0
 
 
-def _log_proxy_shape(fwd: str, peer: str) -> None:
-    """啟動後前幾個請求記一次 X-Forwarded-For 的長相（遮過的位址），用來確認次數限制是不是算到共用的代理位址。"""
+def _log_proxy_shape(fwd: str, chosen: str) -> None:
+    """啟動後前幾個請求記一次 X-Forwarded-For 的長相和採用的位址（都只留前兩段），方便確認次數限制算對人。"""
     global _PROXY_SHAPE_LOGGED
     if _PROXY_SHAPE_LOGGED >= 3:
         return
     _PROXY_SHAPE_LOGGED += 1
     hops = [_mask_ip(h) for h in fwd.split(",")] if fwd else []
-    logging.getLogger(__name__).warning("代理標頭：X-Forwarded-For %d 個位址 %s；直接連線 %s", len(hops), hops, _mask_ip(peer))
+    logging.getLogger(__name__).warning("代理標頭：X-Forwarded-For %d 個位址 %s；採用 %s", len(hops), hops, _mask_ip(chosen))
 
 
 def _client_ip(request: Request) -> str:
-    # 部署在反向代理後面時，設定 HIKING_TRUST_PROXY=1 才採用 X-Forwarded-For。
-    # 取「最右邊」那一個：那是我們信任的代理實際看到的來源；最左邊的值可以由用戶端任意偽造。
+    # 部署在反向代理後面時，設定 HIKING_TRUST_PROXY=1 才採用 X-Forwarded-For（見 _forwarded_client）。
+    # 不用 request.client：uvicorn 開了 proxy headers 時，它取的是最左邊、訪客可以偽造的那個。
     ip = request.client.host if request.client else "?"
     if os.environ.get("HIKING_TRUST_PROXY") == "1":
         fwd = request.headers.get("x-forwarded-for", "")
-        _log_proxy_shape(fwd, ip)
         if fwd:
-            ip = fwd.split(",")[-1].strip()
+            ip = _forwarded_client(fwd) or ip
+        _log_proxy_shape(fwd, ip)
     # IPv6 用戶通常拿到一整段 /64，可以隨意換位址；次數限制以 /64 為單位計算
     try:
         addr = ipaddress.ip_address(ip)

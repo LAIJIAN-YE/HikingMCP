@@ -251,3 +251,18 @@ def test_mask_ip_hides_most_of_the_address():
     assert web._mask_ip("203.0.113.57") == "203.0.x.x"
     assert web._mask_ip(" 2001:db8:1:2::9") == "2001:db8:…"
     assert web._mask_ip("nonsense") == "?"
+
+
+def test_client_ip_skips_render_and_cloudflare(monkeypatch):
+    """Render 上的 X-Forwarded-For：訪客, Cloudflare, Render 內部。次數限制要算到訪客，不能算到共用的代理位址。"""
+    from starlette.requests import Request
+    monkeypatch.setenv("HIKING_TRUST_PROXY", "1")
+
+    def req(xff):
+        return Request({"type": "http", "headers": [(b"x-forwarded-for", xff.encode())], "client": ("10.0.0.5", 1)})
+
+    assert web._client_ip(req("61.221.10.20, 104.23.1.2, 10.26.3.4")) == "61.221.10.20"
+    assert web._client_ip(req("1.2.3.4, 61.221.10.20, 104.22.5.6, 10.30.1.1")) == "61.221.10.20"   # 最左邊偽造的不採用
+    assert web._client_ip(req("70.1.1.1, 104.23.1.2, 10.26.3.4")) != web._client_ip(req("80.1.1.1, 104.23.1.2, 10.26.3.4"))
+    assert web._client_ip(req("2400:4050:1:2::9, 2606:4700::1, 10.26.3.4")) == "2400:4050:1:2::/64"
+    assert web._client_ip(req("10.26.3.4")) == "10.26.3.4"                                          # 全是代理：退回最右邊
