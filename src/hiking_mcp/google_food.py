@@ -10,7 +10,7 @@ Google 的使用規定：
 
 費用控制：評分與評論數屬於 Text Search Enterprise 計費項目（每月前 1,000 次免費），
 所以只在使用者打開某個登山口的美食清單時才查，每個登山口一次請求（最多 20 家），
-另外有每日查詢上限（GOOGLE_PLACES_DAILY_CAP，預設 8 次，31 天最多 248 次，在每月 250 次的免費額度內）。
+另外有每日查詢上限（GOOGLE_PLACES_DAILY_CAP，預設 32 次，31 天最多 992 次，在 Text Search Enterprise 每月 1,000 次的免費額度內）。
 這個計數只在記憶體裡，伺服器重啟就歸零，所以只是第二道防線；真正的上限要在 Google Cloud 主控台
 替 Places API (New) 的 Text Search 設每日配額，並設預算警示、限制金鑰只能用 Places API (New)。
 """
@@ -70,9 +70,9 @@ def enabled() -> bool:
 
 def daily_cap() -> int:
     try:
-        return max(0, int(os.environ.get("GOOGLE_PLACES_DAILY_CAP", "8")))
+        return max(0, int(os.environ.get("GOOGLE_PLACES_DAILY_CAP", "32")))
     except ValueError:
-        return 8
+        return 32
 
 
 def _km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
