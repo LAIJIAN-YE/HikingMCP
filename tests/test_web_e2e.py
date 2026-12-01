@@ -1667,3 +1667,24 @@ def test_baiyue_sheet_has_share_and_media(mocked: Page):
     sheet = page.locator("#peakSheet")
     expect(sheet.locator("#sheetTitle")).to_contain_text("玉山", timeout=15_000)
     expect(sheet.get_by_role("button", name="分享")).to_be_visible()
+
+
+def test_analytics_sends_page_views(page: Page, server_url: str, api_calls: list, monkeypatch):
+    """設了 GA 評估 ID：載入 gtag，切換分頁送 page_view（虛擬路徑 /app/分頁），打開步道送 view_item。"""
+    from hiking_mcp import web as _web
+    monkeypatch.setenv("GA_MEASUREMENT_ID", "G-TEST12345")
+    _web._INDEX_CACHE.clear()
+    install_mocks(page, api_calls)
+    loaded = []
+    page.route("https://www.googletagmanager.com/**", lambda r: (loaded.append(r.request.url),
+                                                                 r.fulfill(status=200, content_type="text/javascript", body="")))
+    page.goto(server_url)
+    open_view(page, "trails")
+    page.locator("#trList button.nm").first.click()
+    events = page.evaluate("Array.from(window.dataLayer, (a) => Array.from(a))")
+    _web._INDEX_CACHE.clear()
+    assert loaded and "id=G-TEST12345" in loaded[0]
+    views = [e[2]["page_location"] for e in events if e[0] == "event" and e[1] == "page_view"]
+    assert any(v.endswith("/app/trails") for v in views)
+    assert any(e[0] == "event" and e[1] == "view_item" for e in events)
+    expect(page.locator("#gaNote")).to_be_visible()

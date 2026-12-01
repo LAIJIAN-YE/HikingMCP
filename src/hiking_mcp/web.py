@@ -75,7 +75,20 @@ GMAPS_IMG = "https://*.googleapis.com https://*.gstatic.com https://*.google.com
 GMAPS_CONNECT = "https://*.googleapis.com https://*.google.com https://*.gstatic.com"
 
 
-def _csp_for(html: str, google_maps: bool = False) -> str:
+# Google Analytics 4：有設定評估 ID（GA_MEASUREMENT_ID）時才載入，CSP 也才放行這些網域
+GA_SCRIPT = "https://www.googletagmanager.com"
+GA_CONNECT = "https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com"
+GA_IMG = "https://*.google-analytics.com https://*.googletagmanager.com"
+_GA_ID = re.compile(r"G-[A-Z0-9]{4,16}")
+
+
+def ga_id() -> str:
+    """GA4 評估 ID（公開的識別碼，不是祕密）；格式不對就當作沒設定。"""
+    v = os.environ.get("GA_MEASUREMENT_ID", "").strip()
+    return v if _GA_ID.fullmatch(v) else ""
+
+
+def _csp_for(html: str, google_maps: bool = False, ga: bool = False) -> str:
     """只允許頁面裡這段內嵌程式（以 SHA-256 雜湊指定），其餘一律不准執行。"""
     hashes = " ".join(
         "'sha256-" + base64.b64encode(hashlib.sha256(m.encode("utf-8")).digest()).decode() + "'"
@@ -84,11 +97,11 @@ def _csp_for(html: str, google_maps: bool = False) -> str:
     g = google_maps
     return (
         "default-src 'self'; "
-        f"script-src {hashes} {MAPLIBRE_BASE}maplibre-gl.js{' ' + GMAPS_SCRIPT if g else ''}; "
+        f"script-src {hashes} {MAPLIBRE_BASE}maplibre-gl.js{' ' + GMAPS_SCRIPT if g else ''}{' ' + GA_SCRIPT if ga else ''}; "
         f"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com {MAPLIBRE_BASE}maplibre-gl.css; "
         "font-src https://fonts.gstatic.com; "
-        f"img-src 'self' data: blob: {TILES} https://upload.wikimedia.org https://thumb.wikimedia.org{' ' + GMAPS_IMG if g else ''}; "
-        f"connect-src 'self' {TILES}{' ' + GMAPS_CONNECT if g else ''}; "
+        f"img-src 'self' data: blob: {TILES} https://upload.wikimedia.org https://thumb.wikimedia.org{' ' + GMAPS_IMG if g else ''}{' ' + GA_IMG if ga else ''}; "
+        f"connect-src 'self' {TILES}{' ' + GMAPS_CONNECT if g else ''}{' ' + GA_CONNECT if ga else ''}; "
         f"worker-src blob:; frame-src {'https://*.google.com' if g else chr(39) + 'none' + chr(39)}; "
         "frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
     )
@@ -131,7 +144,7 @@ async def index(request: Request) -> Response:
         mtime = os.path.getmtime(str(path))   # 本機開發改了檔案就重新組
     except OSError:
         mtime = 0.0
-    ck = (public, google_food.enabled(), gkey, mtime, data_version())
+    ck = (public, google_food.enabled(), gkey, ga_id(), mtime, data_version())
     hit = _INDEX_CACHE.get(ck)
     if hit is None:
         _INDEX_CACHE.clear()
@@ -168,7 +181,10 @@ def _build_index(html: str, public: bool, gkey: str) -> tuple[str, dict]:
     # gkey 已驗證格式（只有英數、底線、連字號）
     if gkey:  # 美食地圖改用 Google 地圖
         html = html.replace('data-gmapkey=""', f'data-gmapkey="{gkey}"', 1)
-    headers = {"Content-Security-Policy": _csp_for(html, google_maps=bool(gkey))}
+    ga = ga_id()   # 已驗證格式（G- 加英數）
+    if ga:
+        html = html.replace('data-ga=""', f'data-ga="{ga}"', 1)
+    headers = {"Content-Security-Policy": _csp_for(html, google_maps=bool(gkey), ga=bool(ga))}
     if gkey:
         # Google 地圖金鑰限制「只接受本站」要靠瀏覽器送出來源網域；只送網域、不送路徑
         headers["Referrer-Policy"] = "strict-origin"
@@ -612,9 +628,33 @@ async def sitemap_xml(_: Request) -> Response:
     return Response(body, media_type="application/xml", headers={"Cache-Control": "public, max-age=86400"})
 
 
-# 介紹頁只有 HTML 與內嵌樣式、結構化資料（JSON-LD 不會執行），不准任何程式
-SEO_CSP = ("default-src 'none'; style-src 'unsafe-inline'; img-src https://upload.wikimedia.org https://thumb.wikimedia.org; "
-           "base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
+# 介紹頁只有 HTML 與內嵌樣式、結構化資料（JSON-LD 不會執行）；有 GA 時只多放行本站的 /ga.js 與 GA 網域
+def seo_csp() -> str:
+    ga = bool(ga_id())
+    return ("default-src 'none'; style-src 'unsafe-inline'; "
+            f"img-src https://upload.wikimedia.org https://thumb.wikimedia.org{' ' + GA_IMG if ga else ''}; "
+            + (f"script-src 'self' {GA_SCRIPT}; connect-src {GA_CONNECT}; " if ga else "")
+            + "base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
+
+
+GA_JS = """// Google Analytics 4（介紹頁用）：評估 ID 寫在 <script data-ga>，不用內嵌程式
+(function () {
+  var s = document.currentScript, id = s && s.dataset.ga;
+  if (!id || !/^G-[A-Z0-9]{4,16}$/.test(id)) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", id);
+  var g = document.createElement("script");
+  g.async = true;
+  g.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
+  document.head.appendChild(g);
+})();
+"""
+
+
+async def ga_js(_: Request) -> Response:
+    return Response(GA_JS, media_type="text/javascript; charset=utf-8", headers={"Cache-Control": "public, max-age=86400"})
 
 
 async def seo_page(request: Request) -> Response:
@@ -631,11 +671,11 @@ async def seo_page(request: Request) -> Response:
         m = None
     # 介紹與照片完整時快取一天；維基媒體出錯時短一點，之後重抓
     cc = "public, max-age=86400" if m and m.get("ok") else "public, max-age=600"
-    return HTMLResponse(seo_pages.page(e, m), headers={"Content-Security-Policy": SEO_CSP, "Cache-Control": cc})
+    return HTMLResponse(seo_pages.page(e, m, ga_id()), headers={"Content-Security-Policy": seo_csp(), "Cache-Control": cc})
 
 
 async def seo_index(_: Request) -> Response:
-    return HTMLResponse(seo_pages.directory(), headers={"Content-Security-Policy": SEO_CSP,
+    return HTMLResponse(seo_pages.directory(ga_id()), headers={"Content-Security-Policy": seo_csp(),
                                                         "Cache-Control": "public, max-age=86400"})
 
 
@@ -1082,6 +1122,7 @@ _routes = [
     Route("/s/{kind}/{key}", share_page),
     Route("/robots.txt", robots_txt),
     Route("/sitemap.xml", sitemap_xml),
+    Route("/ga.js", ga_js),
     Route("/p/", seo_index),
     Route("/p/{kind}/{key}", seo_page),
     Route("/api/weather", api_weather),

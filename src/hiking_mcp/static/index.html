@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-Hant-TW" data-public="0" data-ver="0" data-google="0" data-gmapkey="">
+<html lang="zh-Hant-TW" data-public="0" data-ver="0" data-google="0" data-gmapkey="" data-ga="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -922,6 +922,7 @@
     </ul>
     <p data-i18n="srcNote">本站只整理公開與開放資料，申請、規定與路況請以各官方網站最新公告為準。</p>
   </details>
+  <p id="gaNote" hidden>本站使用 Google Analytics 統計瀏覽人次與熱門頁面（不含姓名、帳號等個人資料）；不想被統計可以安裝 <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics 停用外掛</a>。</p>
 </footer>
 
 <aside id="detail" hidden aria-live="polite">
@@ -945,6 +946,20 @@
   // 公開部署版（HIKING_PUBLIC=1）沒有缺額通知：目前通知是全站共用、且靠本機 Windows 通知
   const PUBLIC = document.documentElement.dataset.public === "1";
   const GOOGLE = document.documentElement.dataset.google === "1";  // 伺服器有 Google 金鑰才有高評價美食
+  // Google Analytics 4：伺服器有設定評估 ID 才載入（ID 已在伺服器驗證格式）。單頁程式自己送「分頁瀏覽」事件
+  const GA_ID = document.documentElement.dataset.ga || "";
+  function track(...args) { if (GA_ID && window.gtag) window.gtag(...args); }
+  if (GA_ID) document.addEventListener("DOMContentLoaded", () => { const n = document.getElementById("gaNote"); if (n) n.hidden = false; });
+  if (GA_ID) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID, { send_page_view: false });
+    const gs = document.createElement("script");
+    gs.async = true;
+    gs.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
+    document.head.appendChild(gs);
+  }
   const DATA_VER = encodeURIComponent(document.documentElement.dataset.ver || "0");  // 資料版本：換版時避開瀏覽器快取
   if (PUBLIC) {
     document.querySelector("#subSeg [data-sub=watch]").remove();   // 子頁切換列也不顯示
@@ -2314,6 +2329,7 @@
   // 步道面板：分享按鈕＋介紹與照片（維基百科、維基共享資源，開放授權）
   const SHARE_KINDS = ["small", "trail", "osm", "hot", "mid", "baiyue"];
   function sheetExtras(kind, id, name, lat, lon) {
+    track("event", "view_item", { item_category: kind, item_name: String(name) });   // 看了哪座山、哪條步道
     const dlg = $("#peakSheet"), row = dlg.querySelector(".ytrow");
     if (!row) return;
     // 分享用一般路徑（/s/種類/編號）：LINE 等抓得到預覽，打開後轉到這個面板
@@ -4210,6 +4226,8 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       b.setAttribute("aria-pressed", String(b.dataset.sub === view));
     });
     document.title = `${t(VIEW_TITLE[view])}｜${t("siteName")}`;
+    // 每個分頁當成一個虛擬頁面（/app/分頁），報表才看得出大家看了哪些功能
+    track("event", "page_view", { page_title: document.title, page_location: `${location.origin}/app/${view}` });
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
     if (view === "trails") loadTrails();

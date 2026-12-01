@@ -187,7 +187,15 @@ _STYLE = (
 )
 
 
-def page(e: dict, media: dict | None) -> str:
+GA_NOTE = ("本站使用 Google Analytics 統計瀏覽人次與熱門頁面（不含姓名、帳號等個人資料）；"
+           "不想被統計可以安裝 Google 提供的 Google Analytics 停用外掛。")
+
+
+def _ga_tag(ga: str) -> str:
+    return f'<script src="/ga.js" data-ga="{E(ga)}" async></script>' if ga else ""
+
+
+def page(e: dict, media: dict | None, ga: str = "") -> str:
     """一座山或一條步道的介紹頁（純 HTML、沒有程式，所有文字都跳脫）。"""
     intro = (media or {}).get("intro")
     photos = (media or {}).get("photos") or []
@@ -231,8 +239,8 @@ def page(e: dict, media: dict | None) -> str:
         f"<meta property=\"og:title\" content=\"{E(title)}\"><meta property=\"og:description\" content=\"{E(desc)}\">"
         f"<meta property=\"og:url\" content=\"{E(link)}\">"
         + (f"<meta property=\"og:image\" content=\"{E(photos[0]['thumb'])}\">" if photos else "")
-        + f"<script type=\"application/ld+json\">{ld_text}</script>"
-        f"<style>{_STYLE}</style></head><body><main>"
+        + f"<script type=\"application/ld+json\">{ld_text}</script>" + _ga_tag(ga)
+        + f"<style>{_STYLE}</style></head><body><main>"
         f"<nav class=\"crumb\"><a href=\"/\">{SITE_NAME}</a> › <a href=\"/p/#{E(e['kind'])}\">{E(KIND_LABEL[e['kind']])}</a> › {E(e['name'])}</nav>"
         f"<h1>{E(e['name'])}</h1><p class=\"lead\">{E(e['lead'])}</p>"
         f"<a class=\"cta\" href=\"{E(app)}\">打開互動地圖：路線、天氣、交通與美食</a>"
@@ -245,12 +253,14 @@ def page(e: dict, media: dict | None) -> str:
         + (f"<h2>附近的山與步道</h2><ul class=\"near\">{near}</ul>" if near else "")
         + f"<footer><p><a href=\"/p/\">所有山與步道</a>・<a href=\"/\">{SITE_NAME}首頁</a></p>"
           "<p>本站整理官方與開放資料（OpenStreetMap、林業署、國家公園、維基百科等），"
-          "申請、規定與路況請以各官方網站最新公告為準。</p></footer></main></body></html>"
+          "申請、規定與路況請以各官方網站最新公告為準。</p>"
+        + (f"<p>{E(GA_NOTE)}<a href=\"https://tools.google.com/dlpage/gaoptout\">停用外掛</a></p>" if ga else "")
+        + "</footer></main></body></html>"
     )
 
 
-@lru_cache(maxsize=1)
-def directory() -> str:
+@lru_cache(maxsize=4)
+def directory(ga: str = "") -> str:
     """所有介紹頁的總覽（依種類分組），讓搜尋引擎和使用者都找得到每一頁。"""
     groups = {k: [] for k in KIND_ORDER}
     for e in entries().values():
@@ -270,7 +280,7 @@ def directory() -> str:
         "<!doctype html><html lang=\"zh-Hant-TW\"><head><meta charset=\"utf-8\">"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
         f"<title>{E(title)}</title><meta name=\"description\" content=\"{E(desc)}\">"
-        f"<link rel=\"canonical\" href=\"{SITE}/p/\"><style>{_STYLE}</style></head><body><main>"
+        f"<link rel=\"canonical\" href=\"{SITE}/p/\">{_ga_tag(ga)}<style>{_STYLE}</style></head><body><main>"
         f"<nav class=\"crumb\"><a href=\"/\">{SITE_NAME}</a> › 總覽</nav><h1>山與步道總覽</h1><p class=\"lead\">{E(desc)}</p>"
         f"<a class=\"cta\" href=\"/\">打開{SITE_NAME}</a>{body}</main></body></html>"
     )
