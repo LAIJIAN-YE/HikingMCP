@@ -1431,9 +1431,10 @@
   const nm = (s) => (lang === "en" && s && EN[s]) || s || "";
   const nmList = (s) => String(s || "").split("、").filter(Boolean).map(nm).join(lang === "en" ? ", " : "、");
   const zhNote = (s) => (lang === "en" && EN[s] ? `${esc(s)}・` : "");   // 英文介面在副標保留中文原名，方便對照路標
+  const norm = (s) => String(s || "").replace(/台/g, "臺").toLowerCase();
   const matchQ = (q, ...fields) => {
-    const k = q.trim().toLowerCase();
-    return fields.some((f) => f && (String(f).toLowerCase().includes(k) || (EN[f] || "").toLowerCase().includes(k)));
+    const k = norm(q.trim());
+    return fields.some((f) => f && (norm(f).includes(k) || norm(EN[f]).includes(k)));
   };
   async function loadNames() {
     try { EN = (await getJSON(`/api/names?v=${DATA_VER}`)).names || {}; } catch { EN = {}; }
@@ -3098,7 +3099,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     $("#wmMap").scrollIntoView({ block: "nearest" });
   }
   // 地圖搜尋：完全相同的名稱優先；只有一個（或只有一個完全相同）就直接飛過去，否則列出來讓人選
-  function wmFind(raw) {
+  function wmFind(raw, fly = true) {
     const box = $("#wmFound"), q = tw(raw.trim());
     box.textContent = "";
     if (!q || !wx.data) return;
@@ -3112,8 +3113,8 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       const p = document.createElement("p"); p.className = "empty"; p.textContent = t("wmNoMatch", raw.trim()); box.appendChild(p); return;
     }
     const exact = hits.filter((x) => x.exact);
-    if (hits.length === 1 || exact.length === 1) wmGo(exact[0] ? exact[0].i : hits[0].i, (exact[0] || hits[0]).hit);
-    if (hits.length === 1) return;
+    if (fly && (hits.length === 1 || exact.length === 1)) wmGo(exact[0] ? exact[0].i : hits[0].i, (exact[0] || hits[0]).hit);
+    if (fly && hits.length === 1) return;
     const p = document.createElement("p"); p.textContent = t("wmFound", hits.length); box.appendChild(p);
     const ul = document.createElement("ul");
     hits.slice(0, 12).forEach((x) => {
@@ -3125,9 +3126,12 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     box.appendChild(ul);
   }
   $("#wmFind").addEventListener("submit", (e) => { e.preventDefault(); wmFind($("#wmSearch").value); });
+  let wmTyping = 0;
   $("#wmSearch").addEventListener("input", (e) => {
-    // 從建議清單選的（或清空）就馬上找；一般打字等按 Enter
+    clearTimeout(wmTyping);
+    // 從建議清單選的（或清空）就馬上找並移過去；一般打字先列出候選（和其他搜尋框一樣邊打邊找），按 Enter 才移動地圖
     if (!e.target.value || e.inputType === "insertReplacementText" || !e.inputType) wmFind(e.target.value);
+    else wmTyping = setTimeout(() => wmFind(e.target.value, false), 250);
   });
   $("#wmFound").addEventListener("click", (e) => {
     const b = e.target.closest("[data-wmi]");
@@ -3147,7 +3151,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   function swItems(kind = sw.kind) {
     const q = tw(sw.q.trim());
     if (SW_GKINDS.includes(kind)) kind = "";
-    return sw.data.shops.filter((x) => (!kind || x.kind === kind) && (!sw.county || x.county === sw.county) && (!q || tw(x.name).includes(q)));
+    return sw.data.shops.filter((x) => (!kind || x.kind === kind) && (!sw.county || x.county === sw.county) && (!q || matchQ(q, x.name)));
   }
   function renderSweets() {
     if (!sw.data) return;

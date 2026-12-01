@@ -1596,3 +1596,24 @@ def test_peak_sheet_links_to_weather_and_planner(mocked: Page):
     expect(page.locator("#viewPlan")).to_be_visible()
     expect(page.locator("#plVia")).to_contain_text("玉山", timeout=15_000)
     expect(page.locator(".plturn")).to_contain_text("還沒到「玉山」就撤退")
+
+
+def test_search_boxes_behave_the_same(page: Page, server_url: str, api_calls: list):
+    """天氣地圖打字就列出候選（不用按 Enter、也不會先移動地圖）；台／臺當成同一字。"""
+    install_mocks(page, api_calls)
+    page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
+                                                     body=json.dumps(_wx_payload(), ensure_ascii=False)))
+    page.goto(server_url)
+    open_wxmap(page)
+    expect(page.locator("#wmLegend")).to_be_visible()
+    page.locator("#wmSearch").press_sequentially("山", delay=50)
+    expect(page.locator("#wmFound")).to_contain_text("找到", timeout=10_000)
+    expect(page.locator("#wmFound button[data-wmi]").first).to_be_visible()
+    open_view(page, "baiyue")
+    page.locator("#bySearch").fill("玉山")
+    n = page.locator("button.peak").count()
+    assert n > 0
+    page.locator("#bySearch").fill("台")
+    a = page.locator("button.peak").count()
+    page.locator("#bySearch").fill("臺")
+    expect(page.locator("button.peak")).to_have_count(a)
