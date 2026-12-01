@@ -117,21 +117,46 @@ def data_version() -> str:
     return _DATA_VERSION
 
 
-async def index(_: Request) -> HTMLResponse:
-    html = files("hiking_mcp").joinpath("static/index.html").read_text(encoding="utf-8")
-    if os.environ.get("HIKING_PUBLIC") == "1":
+_INDEX_CACHE: dict[tuple, tuple[bytes, dict]] = {}
+
+
+async def index(request: Request) -> Response:
+    """首頁：組好的 HTML 和 CSP 只算一次；用 ETag 讓瀏覽器沒換版時不用重新下載（回 304）。"""
+    public, gkey = os.environ.get("HIKING_PUBLIC") == "1", google_food.browser_key()
+    path = files("hiking_mcp").joinpath("static/index.html")
+    try:
+        mtime = os.path.getmtime(str(path))   # 本機開發改了檔案就重新組
+    except OSError:
+        mtime = 0.0
+    ck = (public, google_food.enabled(), gkey, mtime, data_version())
+    hit = _INDEX_CACHE.get(ck)
+    if hit is None:
+        _INDEX_CACHE.clear()
+        html, headers = _build_index(path.read_text(encoding="utf-8"), public, gkey)
+        body = html.encode("utf-8")
+        headers["ETag"] = '"' + hashlib.sha256(body).hexdigest()[:20] + '"'
+        headers["Cache-Control"] = "no-cache"   # 每次都問一下有沒有新版，沒變就 304
+        hit = _INDEX_CACHE[ck] = (body, headers)
+    body, headers = hit
+    if request.headers.get("if-none-match") == headers["ETag"]:
+        return Response(status_code=304, headers=headers)
+    return Response(body, media_type="text/html; charset=utf-8", headers=headers)
+
+
+def _build_index(html: str, public: bool, gkey: str) -> tuple[str, dict]:
+    if public:
         html = html.replace('data-public="0"', 'data-public="1"', 1)
     html = html.replace('data-ver="0"', f'data-ver="{data_version()}"', 1)
     if google_food.enabled():  # 有 Google 金鑰才顯示 Google 美食推薦
         html = html.replace('data-google="0"', 'data-google="1"', 1)
-    gkey = google_food.browser_key()  # 已驗證格式（只有英數、底線、連字號）
+    # gkey 已驗證格式（只有英數、底線、連字號）
     if gkey:  # 美食地圖改用 Google 地圖
         html = html.replace('data-gmapkey=""', f'data-gmapkey="{gkey}"', 1)
     headers = {"Content-Security-Policy": _csp_for(html, google_maps=bool(gkey))}
     if gkey:
         # Google 地圖金鑰限制「只接受本站」要靠瀏覽器送出來源網域；只送網域、不送路徑
         headers["Referrer-Policy"] = "strict-origin"
-    return HTMLResponse(html, headers=headers)
+    return html, headers
 
 
 SECURITY_HEADERS = {

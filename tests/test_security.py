@@ -158,3 +158,14 @@ def test_abs_only_allows_portal_urls(href, ok):
     assert (out.startswith("https://hike.taiwan.gov.tw/")) is ok
     if not ok:
         assert out == ""
+
+
+def test_index_etag_and_304():
+    """首頁有 ETag；瀏覽器帶同一個 ETag 再問時回 304、不重送內容；仍然帶 CSP。"""
+    c = TestClient(web.app)
+    r = c.get("/")
+    etag = r.headers["etag"]
+    assert r.status_code == 200 and r.headers["cache-control"] == "no-cache" and "text/html" in r.headers["content-type"]
+    r2 = c.get("/", headers={"If-None-Match": etag})
+    assert r2.status_code == 304 and r2.content == b"" and "content-security-policy" in r2.headers
+    assert c.get("/", headers={"If-None-Match": '"old"'}).status_code == 200
