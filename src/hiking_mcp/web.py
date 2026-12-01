@@ -138,7 +138,9 @@ async def index(request: Request) -> Response:
         headers["Cache-Control"] = "no-cache"   # 每次都問一下有沒有新版，沒變就 304
         hit = _INDEX_CACHE[ck] = (body, headers)
     body, headers = hit
-    if request.headers.get("if-none-match") == headers["ETag"]:
+    # Cloudflare 會把 ETag 改成弱版本（W/"…"），瀏覽器回問時也會帶 W/；比對時忽略 W/，也接受多個值
+    asked = {t.strip().removeprefix("W/") for t in request.headers.get("if-none-match", "").split(",")}
+    if headers["ETag"] in asked:
         return Response(status_code=304, headers=headers)
     return Response(body, media_type="text/html; charset=utf-8", headers=headers)
 
@@ -610,10 +612,11 @@ class RateLimiter:
         return True
 
     def _sweep(self, now: float, window: float) -> None:
-        # 刪掉已經沒有近期紀錄的鍵；還是太多就全部重來
+        # 刪掉已經沒有近期紀錄的鍵；還是太多就只留最近活動的一半（不全部清掉，免得一口氣重置所有人的限制）
         self._hits = {k: q for k, q in self._hits.items() if q and q[-1] > now - window}
         if len(self._hits) > self.MAX_KEYS:
-            self._hits.clear()
+            keep = sorted(self._hits.items(), key=lambda kv: kv[1][-1], reverse=True)[: self.MAX_KEYS // 2]
+            self._hits = dict(keep)
 
 
 LIMITS = RateLimiter()
@@ -651,14 +654,24 @@ def _is_proxy(ip: str) -> bool:
     return a.is_private or a.is_loopback or a.is_link_local or any(a in n for n in CLOUDFLARE_NETS)
 
 
+# Render 實際加上的代理層數：Cloudflare 邊緣＋Render 內部（2026-12 在正式站 log 確認）
+PROXY_HOPS = int(os.environ.get("HIKING_PROXY_HOPS", "2"))
+_HOPS_WARNED = False
+
+
 def _forwarded_client(fwd: str) -> str:
-    """X-Forwarded-For 由右往左，跳過我們信任的代理（Render 內部、Cloudflare），第一個就是訪客。
-    訪客自己可以在最左邊塞假位址，但塞不到代理加上去的位址右邊，所以拿不到假的那個。"""
+    """X-Forwarded-For 從右邊數過固定層數的代理（Render 內部、Cloudflare），下一個就是訪客。
+    只跳固定層數、不是「跳過所有 Cloudflare 位址」：否則從 Cloudflare Workers 發的請求可以自己指定被算的位址。
+    訪客可以在最左邊塞假位址，但塞不到代理加上去的位址右邊。"""
+    global _HOPS_WARNED
     hops = [h.strip() for h in fwd.split(",") if h.strip()]
-    for h in reversed(hops):
-        if not _is_proxy(h):
-            return h
-    return hops[-1] if hops else ""
+    if len(hops) <= PROXY_HOPS:
+        return hops[-1] if hops else ""
+    skipped = hops[-PROXY_HOPS:]
+    if not all(_is_proxy(h) for h in skipped) and not _HOPS_WARNED:
+        _HOPS_WARNED = True   # Render 前面的架構可能改了：記一次，提醒檢查 HIKING_PROXY_HOPS
+        logging.getLogger(__name__).warning("X-Forwarded-For 最右邊 %d 個不全是代理位址：%s", PROXY_HOPS, [_mask_ip(h) for h in skipped])
+    return hops[-(PROXY_HOPS + 1)]
 
 
 _PROXY_SHAPE_LOGGED = 0

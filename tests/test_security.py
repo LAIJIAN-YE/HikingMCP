@@ -169,3 +169,5 @@ def test_index_etag_and_304():
     r2 = c.get("/", headers={"If-None-Match": etag})
     assert r2.status_code == 304 and r2.content == b"" and "content-security-policy" in r2.headers
     assert c.get("/", headers={"If-None-Match": '"old"'}).status_code == 200
+    assert c.get("/", headers={"If-None-Match": "W/" + etag}).status_code == 304          # Cloudflare 改成的弱 ETag
+    assert c.get("/", headers={"If-None-Match": '"old", ' + etag}).status_code == 304

@@ -266,6 +266,19 @@ def test_client_ip_skips_render_and_cloudflare(monkeypatch):
     assert web._client_ip(req("70.1.1.1, 104.23.1.2, 10.26.3.4")) != web._client_ip(req("80.1.1.1, 104.23.1.2, 10.26.3.4"))
     assert web._client_ip(req("2400:4050:1:2::9, 2606:4700::1, 10.26.3.4")) == "2400:4050:1:2::/64"
     assert web._client_ip(req("10.26.3.4")) == "10.26.3.4"                                          # 全是代理：退回最右邊
+    # 從 Cloudflare Workers 發的請求：Worker 的出口位址就是訪客，不能再往左採用它自己填的位址
+    assert web._client_ip(req("9.9.9.9, 2a06:98c0::1, 104.23.1.2, 10.26.3.4")) == "2a06:98c0::/64"
+
+
+def test_rate_limiter_overflow_keeps_recent_keys(monkeypatch):
+    lim = web.RateLimiter()
+    monkeypatch.setattr(web.RateLimiter, "MAX_KEYS", 10)
+    for i in range(3):
+        assert lim.allow("b", "victim", 3, 3600)
+    assert not lim.allow("b", "victim", 3, 3600)
+    for i in range(30):                                   # 大量不同的鍵把表撐爆
+        lim.allow("b", f"x{i}", 3, 3600)
+    assert len(lim._hits) <= 10
 
 
 def test_remaining_quota_shown_and_counted(gmap, monkeypatch):
