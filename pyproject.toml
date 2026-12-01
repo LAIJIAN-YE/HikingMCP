@@ -33,3 +33,4 @@ hiking_mcp = ["static/*.html", "data/*.json", "data/tracks/*.gpx"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["real_media: 測試 media 模組本身，不換掉 trail_media（仍用假的 HTTP 回應）"]

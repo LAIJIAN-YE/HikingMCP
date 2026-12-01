@@ -1620,3 +1620,36 @@ def test_search_boxes_behave_the_same(page: Page, server_url: str, api_calls: li
     a = page.locator("button.peak").count()
     page.locator("#bySearch").fill("臺")
     expect(page.locator("button.peak")).to_have_count(a)
+
+
+def test_trail_share_link_intro_and_photos(page: Page, server_url: str, api_calls: list):
+    """步道面板：分享按鈕、分享的連結直接打開那條步道、維基百科介紹與附近照片（附出處與授權）。"""
+    install_mocks(page, api_calls)
+    media = {"intro": {"title": "大屯山", "text": "<b>大屯山</b>位於陽明山國家公園內。", "url": "https://zh.wikipedia.org/wiki/x",
+                       "source": "維基百科", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"},
+             "photos": [{"thumb": "https://thumb.wikimedia.org/a.jpg", "page": "https://commons.wikimedia.org/wiki/File:a.jpg",
+                         "license": "CC BY 4.0", "author": "攝影者甲", "title": "山景"}], "photo_source": "維基共享資源"}
+    page.route("**/api/media*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(media, ensure_ascii=False)))
+    page.route("https://thumb.wikimedia.org/**", lambda r: r.fulfill(status=200, content_type="image/png", body=b""))
+    page.context.grant_permissions(["clipboard-read", "clipboard-write"])
+    page.goto(server_url + "/#small=1")                                       # 分享的連結：直接開大屯山
+    sheet = page.locator("#peakSheet")
+    expect(sheet.locator("#sheetTitle")).to_have_text("大屯山", timeout=15_000)
+    m = sheet.locator(".tmedia")
+    expect(m).to_contain_text("<b>大屯山</b>位於陽明山")                        # 介紹當純文字
+    expect(m.get_by_role("link", name="維基百科「大屯山」")).to_have_attribute("href", "https://zh.wikipedia.org/wiki/x")
+    expect(m.locator("figcaption")).to_have_text("攝影者甲・CC BY 4.0")
+    expect(m.locator(".tphotos a")).to_have_attribute("href", "https://commons.wikimedia.org/wiki/File:a.jpg")
+    page.evaluate("delete navigator.share")                                   # 電腦版：複製連結
+    sheet.get_by_role("button", name="分享").click()
+    assert page.evaluate("navigator.clipboard.readText()").endswith("/#small=1")
+
+
+def test_trail_sheet_without_media_hides_section(mocked: Page):
+    """查不到介紹也沒有照片：不留空白區塊；分享按鈕照樣有。"""
+    page = mocked
+    open_view(page, "trails")
+    page.locator("#trList button.nm").first.click()
+    sheet = page.locator("#peakSheet")
+    expect(sheet.get_by_role("button", name="分享")).to_be_visible()
+    expect(sheet.locator(".tmedia")).to_have_count(0)

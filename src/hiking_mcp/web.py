@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import base64
+from functools import lru_cache
 import contextlib
 import hashlib
 import re
@@ -31,7 +32,7 @@ from starlette.responses import HTMLResponse, JSONResponse, Response
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
-from . import extras, google_food, weather
+from . import extras, google_food, media, weather
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
@@ -84,7 +85,7 @@ def _csp_for(html: str, google_maps: bool = False) -> str:
         f"script-src {hashes} {MAPLIBRE_BASE}maplibre-gl.js{' ' + GMAPS_SCRIPT if g else ''}; "
         f"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com {MAPLIBRE_BASE}maplibre-gl.css; "
         "font-src https://fonts.gstatic.com; "
-        f"img-src 'self' data: blob: {TILES}{' ' + GMAPS_IMG if g else ''}; "
+        f"img-src 'self' data: blob: {TILES} https://upload.wikimedia.org https://thumb.wikimedia.org{' ' + GMAPS_IMG if g else ''}; "
         f"connect-src 'self' {TILES}{' ' + GMAPS_CONNECT if g else ''}; "
         f"worker-src blob:; frame-src {'https://*.google.com' if g else chr(39) + 'none' + chr(39)}; "
         "frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'"
@@ -547,6 +548,51 @@ async def api_google_quota(_: Request) -> Response:
                         headers={"Cache-Control": "no-store"})
 
 
+LIMIT_MEDIA = (30, 60)        # 每個 IP 每分鐘最多 30 次步道介紹與照片查詢
+
+
+@lru_cache(maxsize=1)
+def _media_targets() -> dict[tuple[str, str], tuple[str, float, float]]:
+    """（種類, 編號）→（名稱, 緯度, 經度）：介紹與照片只查網站自己資料裡有的步道和山。"""
+    out: dict[tuple[str, str], tuple[str, float, float]] = {}
+
+    def add(kind, key, name, lat, lon):
+        if name and lat is not None and lon is not None:
+            out[(kind, str(key))] = (str(name), float(lat), float(lon))
+
+    for p in extras.small100()["peaks"]:
+        add("small", p.get("no"), p.get("name"), (p.get("coords") or {}).get("lat"), (p.get("coords") or {}).get("lon"))
+    for x in extras.forest_trails()["trails"]:
+        e = (x.get("entrances") or [{}])[0]
+        add("trail", x.get("id"), x.get("name"), e.get("lat"), e.get("lon"))
+    for x in extras.osm_trails()["trails"]:
+        add("osm", x.get("id"), x.get("name"), (x.get("trailhead") or {}).get("lat"), (x.get("trailhead") or {}).get("lon"))
+    for x in extras.hot_springs()["springs"]:
+        add("hot", x.get("id"), x.get("name"), x.get("lat"), x.get("lon"))
+    for p in extras.mid_peaks()["peaks"]:
+        add("mid", p.get("id"), p.get("name"), p.get("lat"), p.get("lon"))
+    return out
+
+
+async def api_media(request: Request) -> Response:
+    """步道、山頭的介紹（維基百科）與附近照片（維基共享資源），開放授權；查不到就回空的。
+    只收種類＋編號，名稱和座標由伺服器自己的資料查，不能拿任意名稱叫伺服器去查維基媒體。"""
+    target = _media_targets().get((request.query_params.get("kind", ""), request.query_params.get("id", "")))
+    if target is None:
+        return JSONResponse({"error": "找不到這條步道"}, status_code=404)
+    if not LIMITS.allow("media", _client_ip(request), *LIMIT_MEDIA):
+        return _too_many()
+    try:
+        data = await media.trail_media(*target)
+    except Exception as e:  # noqa: BLE001 — 介紹和照片只是附加資訊，出錯就當沒有
+        logging.getLogger(__name__).warning("步道介紹與照片取得失敗：%s", type(e).__name__)
+        data = {"intro": None, "photos": [], "ok": False, "photo_source": ""}
+    body = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    # 完整的結果讓瀏覽器快取一天；維基媒體出錯時只快取 5 分鐘
+    cc = "public, max-age=86400" if data.get("ok") else "public, max-age=300"
+    return Response(body, media_type="application/json", headers={"Cache-Control": cc})
+
+
 FOOD_GRID = 0.02  # 美食地圖查詢的中心點對齊到約 2 公里的格子，鄰近的查詢共用快取
 
 
@@ -925,6 +971,7 @@ _routes = [
     Route("/api/poi/google", api_poi_google),
     Route("/api/food/google", api_food_google),
     Route("/api/google/quota", api_google_quota),
+    Route("/api/media", api_media),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

@@ -449,6 +449,10 @@
   .pace b { font-size: 18px; }
   .routecards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .gfood { margin: 4px 0 14px; }
+  .tphotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 6px 0; }
+  .tphotos figure { margin: 0; }
+  .tphotos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; background: var(--paper-2, var(--line)); }
+  .tphotos figcaption { font-size: 11px; color: var(--muted); line-height: 1.3; margin-top: 2px; overflow-wrap: anywhere; }
   .plturn { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; }
   .plturn h3 { margin: 0 0 6px; font-size: 1rem; }
   .plturn ul { margin: 0 0 6px; padding-left: 1.2em; }
@@ -2234,6 +2238,7 @@
       `<div class="linkrow">${ext(p.map_url, t("summitMap"))}${ext(p.osm_url, "OpenStreetMap")}</div>` +
       `<p class="pnote">${esc(t("midTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
       `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("midPermit"))}</p></section>`));
+    sheetExtras("mid", p.id, p.name, p.lat, p.lon);
   }
   function forestTable(items) {
     const cols = ["colName", "colLoc", "colLen", "colAlt", "colUpDown", "colEffort", "colTime", "colSeason", "colEntry", "colGpx"];
@@ -2288,6 +2293,63 @@
     $("#plTpl").value = name;
     applyTemplate(name);
   }
+  // 步道面板：分享按鈕＋介紹與照片（維基百科、維基共享資源，開放授權）
+  const SHARE_KINDS = ["small", "trail", "osm", "hot", "mid"];
+  function sheetExtras(kind, id, name, lat, lon) {
+    const dlg = $("#peakSheet"), row = dlg.querySelector(".ytrow");
+    if (!row) return;
+    const url = `${location.origin}/#${kind}=${encodeURIComponent(id)}`;
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "text-btn food"; b.textContent = t("share");
+    b.addEventListener("click", () => shareLink(nm(name), url));
+    row.appendChild(b);
+    if (lat == null || lon == null) return;
+    const sec = document.createElement("section");
+    sec.className = "tmedia"; sec.dataset.mkey = `${kind}:${id}`;
+    sec.innerHTML = `<p class="pnote">${esc(t("mediaLoading"))}</p>`;
+    row.after(sec);
+    loadMedia(sec, kind, id);
+  }
+  async function shareLink(title, url) {
+    if (navigator.share) { try { await navigator.share({ title, url }); return; } catch (e) { if (e.name === "AbortError") return; } }
+    try { await navigator.clipboard.writeText(url); showToast(t("linkCopied")); } catch { showToast(url); }
+  }
+  const MEDIA = new Map();
+  async function loadMedia(sec, kind, id) {
+    const key = sec.dataset.mkey;
+    let d = MEDIA.get(key);
+    if (!d) {
+      try { d = await getJSON(`/api/media?kind=${encodeURIComponent(kind)}&id=${encodeURIComponent(id)}`); if (d.ok) MEDIA.set(key, d); }
+      catch { d = null; }
+    }
+    if (!sec.isConnected) return;   // 使用者已經關掉或換了面板
+    if (!d || (!d.intro && !(d.photos || []).length)) { sec.remove(); return; }
+    let html = "";
+    if (d.intro) {
+      html += `<h3>${esc(t("secIntro"))}</h3><p>${esc(d.intro.text)}</p>` +
+        `<p class="pnote">${esc(t(d.intro.excerpt ? "introSrcExcerpt" : "introSrc"))}${ext(d.intro.url, t("wikiArticle", d.intro.title))}・${ext(d.intro.license_url, d.intro.license)}</p>`;
+    }
+    if ((d.photos || []).length) {
+      html += `<h3>${esc(t("secPhotos"))}</h3><div class="tphotos">` + d.photos.map((ph) =>
+        `<figure><a href="${esc(safeUrl(ph.page))}" target="_blank" rel="noopener noreferrer"><img src="${esc(safeUrl(ph.thumb))}" alt="${esc(ph.title)}" loading="lazy"></a>` +
+        `<figcaption>${esc(ph.author)}・${ph.license_url ? ext(ph.license_url, ph.license) : esc(ph.license)}</figcaption></figure>`).join("") +
+        `</div><p class="pnote">${esc(t("photoNote"))}</p>`;
+    }
+    sec.innerHTML = html;
+  }
+  // 分享的連結（例如 /#trail=002）打開時，直接顯示那條步道
+  async function openFromHash() {
+    const h = new URLSearchParams(location.hash.slice(1));
+    const kind = SHARE_KINDS.find((k) => h.has(k));
+    if (!kind) return;
+    const id = h.get(kind);
+    setView("trails");
+    await loadTrails();
+    if (kind === "osm") await loadOsm();
+    if (kind === "mid") await loadMid();
+    ({ small: openSmall, trail: openTrail, osm: openOsm, hot: openHot, mid: openMid })[kind](id);
+  }
+  window.addEventListener("hashchange", openFromHash);
   function sheetShell(title, sub, body) {
     return `<header class="sheet-head"><h2 id="sheetTitle">${title}</h2><p>${esc(sub)}</p>` +
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header><div class="sheet-body">${body}</div>`;
@@ -2316,6 +2378,7 @@
       `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("noPermitSmall"))}</p></section>` +
       `<section><h3>${esc(rs.length > 1 ? t("secSmallTracks", rs.length) : t("secSmallTrack"))}</h3>${route}<p class="pnote">${esc(t("smallTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
       (p.note ? `<section><h3>${esc(t("secNote"))}</h3><p class="pnote">${esc(p.note)}</p></section>` : "")));
+    sheetExtras("small", p.no, p.name, p.coords?.lat, p.coords?.lon);
   }
   function openTrail(id) {
     const x = trState.data?.trails?.find((y) => y.id === id);
@@ -2336,6 +2399,7 @@
       (x.special ? `<section><h3>${esc(t("secSpecial"))}</h3><p class="pnote">${esc(x.special)}</p></section>` : "") +
       (ents.length ? `<section><h3>${esc(t("secEntries"))}</h3><ul class="tracklist">${ents.join("")}</ul></section>` : "") +
       `<section><h3>${esc(t("secAdmin"))}</h3><p class="pnote">${esc(x.admin)} ${tel(x.phone)}</p></section>`));
+    sheetExtras("trail", x.id, x.name, x.entrances?.[0]?.lat, x.entrances?.[0]?.lon);
   }
 
 
@@ -2553,6 +2617,7 @@
       `<div class="linkrow ytrow">${ytLink(x.name)}</div>` +
       `<section><h3>${esc(t("secSmallTrack").replace("山頂", "步道"))}</h3><ul class="routecards">${routeCard(x.track, 0, 1)}</ul>` +
       `<div class="linkrow">${ext(x.osm_url, t("osmLink"))}</div><p class="pnote">${esc(t("osmNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>`));
+    sheetExtras("osm", x.id, x.name, x.trailhead?.lat, x.trailhead?.lon);
   }
   // ---- 野溪溫泉：表格／手機列／面板 ----
   const hotWarnBadge = (x) => x.access_no ? ` <span class="badge alt">${esc(t("hotAccessNo"))}</span>` : "";
@@ -2598,6 +2663,7 @@
       `<section><p class="pnote warnnote">${esc(t("hotWarn"))}</p>` + (x.osm_note ? `<p class="pnote">${esc(t("hotOsmNote"))}：${esc(x.osm_note)}</p>` : "") +
       `<div class="linkrow">${navLink(x.nav_url, t("hotSpot"))}${ext(x.map_url, t("mapIt"))}</div></section>` +
       `<section><h3>${esc(rs.length > 1 ? t("secHotRoutes", rs.length) : t("secHotRoute"))}</h3>${routes}<p class="pnote">${esc(t("effortNote"))}</p></section>`));
+    sheetExtras("hot", x.id, x.name, x.lat, x.lon);
   }
 
   // ---------------------------------------------------------------- 登山口周邊：最後補給、下山順路美食、地圖
@@ -2751,6 +2817,9 @@
     wxModeLabel: "看法", wxModeTable: "天氣表格", wxModeMap: "天氣地圖",
     tabFind: "找山", tabTools: "行程工具", tabMy: "我的", subLabel: "子頁",
     gQuota: (n) => `今天全站還能查 ${n} 次 Google（每天上限，免費額度內；同一區 1 小時內再查不算）`,
+    share: "分享", linkCopied: "已複製連結，可以貼給朋友", mediaLoading: "讀取介紹與照片中…",
+    secIntro: "介紹", secPhotos: "附近的照片", introSrc: "出處：", introSrcExcerpt: "節錄自：", wikiArticle: (n) => `維基百科「${n}」`,
+    photoNote: "照片來自維基共享資源，拍攝地點在入口附近（1.5 公里內），不一定是步道本身；點照片看原圖、作者與授權。",
     goWeather: "這座山的天氣", goPlan: "用這座山排行程", goPlanNone: (n) => `行程規劃的路網裡沒有「${n}」`,
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
@@ -2781,6 +2850,9 @@ wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看
     wxModeLabel: "View", wxModeTable: "Weather table", wxModeMap: "Weather map",
     tabFind: "Find a hike", tabTools: "Trip tools", tabMy: "Mine", subLabel: "Section",
     gQuota: (n) => `${n} Google searches left today for the whole site (a daily cap that stays within the free tier; repeating an area within an hour is free)`,
+    share: "Share", linkCopied: "Link copied, ready to send", mediaLoading: "Loading intro and photos…",
+    secIntro: "About", secPhotos: "Photos nearby", introSrc: "Source: ", introSrcExcerpt: "Excerpt from ", wikiArticle: (n) => `Wikipedia: ${n}`,
+    photoNote: "Photos from Wikimedia Commons, taken within 1.5 km of the entrance, so they may not show the trail itself. Select a photo for the original, author and licence.",
     goWeather: "Weather here", goPlan: "Plan a trip here", goPlanNone: (n) => `${n} is not in the trip planner's trail network`,
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
@@ -4381,6 +4453,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   document.querySelectorAll(".seg button[data-metric]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.metric === state.metric)));
   applyLang();
   setView(state.view);
+  openFromHash();
   load();
   loadNames();
   // 每分鐘看一次有沒有新的空位通知（背景檢查由伺服器做）；公開版沒有這個功能

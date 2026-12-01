@@ -13,3 +13,15 @@ def _no_local_google_keys(monkeypatch):
     from hiking_mcp import google_food
     monkeypatch.setattr(google_food, "api_key", lambda: "")
     monkeypatch.setattr(google_food, "browser_key", lambda: "")
+
+
+@_pytest.fixture(autouse=True)
+def _no_wikimedia(monkeypatch, request):
+    """測試不連維基媒體；要測 media 模組本身的測試標記 real_media 就不換掉。"""
+    if request.node.get_closest_marker("real_media"):
+        return
+    from hiking_mcp import media
+
+    async def empty(name, lat, lon):
+        return {"intro": None, "photos": [], "photo_source": ""}
+    monkeypatch.setattr(media, "trail_media", empty)
