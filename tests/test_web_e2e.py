@@ -954,14 +954,14 @@ def test_sweets_tab(mocked: Page):
     page.get_by_role("tab", name="美食地圖").click()
     expect(page.locator("#sweetsTitle")).to_be_visible()
     expect(page.locator("#swSummary")).to_contain_text("全台")
-    total = page.locator("#swList li").count()
+    expect(page.locator("#swList li")).to_have_count(0)                     # 店家只畫在地圖上，不另外列清單
+    total = int(re.search(r"符合 (\d+) 家", page.locator("#swSummary").text_content()).group(1))
     assert total >= 100
     page.locator("#swCounty").select_option("臺南市")
     page.locator("#swKind button[data-swkind=douhua]").click()
-    items = page.locator("#swList li")
-    expect(items.first).to_contain_text("豆花・臺南市")
-    assert items.count() < total
-    expect(items.first.get_by_role("link", name="導航")).to_have_attribute("href", re.compile(r"^https://www\.google\.com/maps/dir/"))
+    n = int(re.search(r"符合 (\d+) 家", page.locator("#swSummary").text_content()).group(1))
+    assert 0 < n < total
+    expect(page.locator("#swKind button[data-swkind=restaurant]")).to_be_hidden()   # 沒有 Google 地圖就沒有餐廳、小吃
     page.locator("#swSearch").fill("沒有這家店zzz")
     expect(page.locator("#swList")).to_contain_text("沒有符合的店家")
 
@@ -1439,8 +1439,12 @@ def test_food_map_with_google(page: Page, server_url: str, api_calls: list, monk
     expect(page.locator("#sweetsTitle")).to_contain_text("美食地圖")
     expect(page.locator("#swMap")).to_have_attribute("data-fake", "google")
     assert scripts and "key=AIza" in scripts[0] and "callback=__gmReady" in scripts[0]
-    n_shops = page.evaluate("window.__gm.markers.filter((m) => m.map).length")
-    assert n_shops >= 100                                                     # 冰品豆花畫在 Google 地圖上
+    shown = "window.__gm.markers.filter((m) => m.map && !m.o.label).length"
+    expect(page.locator("#swGoogleBar")).to_be_hidden()                        # 甜品分頁沒有 Google 查詢
+    assert page.evaluate(shown) >= 100                                        # 冰品豆花畫在 Google 地圖上
+    page.locator("#swKind button[data-swkind=restaurant]").click()            # 上面的分頁控制地圖顯示
+    expect(page.locator("#swGoogleBtn")).to_have_text("查地圖這一區的 Google 高評價餐廳")
+    assert page.evaluate(shown) == 0                                          # 餐廳分頁不畫甜品店
     page.locator("#swGoogleBtn").click()
     expect(page.locator("#swGoogle")).to_contain_text("放大")                  # 範圍太大不查
     assert not food
@@ -1449,7 +1453,7 @@ def test_food_map_with_google(page: Page, server_url: str, api_calls: list, monk
     page.locator("#swGoogleBtn").click()
     g = page.locator("#swGoogle")
     expect(g).to_contain_text("這一區的 Google 高評價餐廳")
-    assert len(food) == 1 and re.search(r"lat=[\d.]+&lon=[\d.]+$", food[0])
+    assert len(food) == 1 and re.search(r"kind=restaurant&lat=[\d.]+&lon=[\d.]+$", food[0])
     expect(g.locator("li").first).to_contain_text("<i>好</i>餐廳")             # 店名當純文字
     expect(g.locator("li .gpin").first).to_have_text("1")
     expect(g.get_by_role("link", name="在 Google 地圖查看").first).to_have_attribute("href", "https://maps.google.com/?cid=9")
@@ -1457,8 +1461,22 @@ def test_food_map_with_google(page: Page, server_url: str, api_calls: list, monk
     expect(page.locator("#swGoogleLegend")).to_be_visible()
     labels = page.evaluate("window.__gm.markers.filter((m) => m.map && m.o.label).map((m) => m.o.label.text)")
     assert labels == ["1", "2"]
-    page.evaluate("window.__gm.markers.find((m) => m.o.label).l.click()")
+    page.evaluate("window.__gm.markers.find((m) => m.map && m.o.label).l.click()")
     assert "在 Google 地圖查看" in page.evaluate("document.body.dataset.info")
+    labeled = "window.__gm.markers.filter((m) => m.map && m.o.label).length"
+    page.locator("#swKind button[data-swkind=snack]").click()                # 小吃：還沒查過，地圖上沒有紅點
+    expect(page.locator("#swGoogleBtn")).to_have_text("查地圖這一區的 Google 高評價小吃")
+    expect(page.locator("#swGoogle")).to_be_hidden()
+    assert page.evaluate(labeled) == 0
+    page.locator("#swGoogleBtn").click()
+    expect(page.locator("#swGoogle")).to_contain_text("這一區的 Google 高評價小吃")
+    assert "kind=snack" in food[-1] and len(food) == 2
+    page.locator("#swKind button[data-swkind=restaurant]").click()           # 切回餐廳：顯示上次結果，不重查
+    expect(page.locator("#swGoogle")).to_contain_text("這一區的 Google 高評價餐廳")
+    assert len(food) == 2 and page.evaluate(labeled) == 2
+    page.locator('#swKind button[data-swkind=""]').click()                     # 全部：只有甜品店
+    expect(page.locator("#swGoogle")).to_be_hidden()
+    assert page.evaluate(labeled) == 0 and page.evaluate(shown) >= 100
 
 
 def test_food_map_without_browser_key_uses_maplibre(mocked: Page):

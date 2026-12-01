@@ -568,7 +568,7 @@
     <button class="park" data-park="林業署" aria-pressed="false"></button>
   </nav>
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
-  <div class="bigtitle" id="sweetsTitle" hidden><span data-i18n="sweetsTitle">美食地圖</span><small data-i18n="sweetsSub">台灣本島的冰品豆花店，也能查地圖上任一區的 Google 高評價餐廳</small></div>
+  <div class="bigtitle" id="sweetsTitle" hidden><span data-i18n="sweetsTitle">美食地圖</span><small data-i18n="sweetsSub">台灣本島的冰品豆花店，也能查地圖上任一區的 Google 高評價餐廳與小吃</small></div>
   <div class="bigtitle" id="planTitle" hidden><span data-i18n="planTitle">百岳行程規劃</span><small data-i18n="planSub">排山頭、選過夜點、切天數，算出每天要走多久</small></div>
   <div class="bigtitle" id="weatherTitle" hidden><span data-i18n="weatherTitle">哪天適合上山？</span><small data-i18n="weatherSub">百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分</small></div>
   <div class="bigtitle" id="wxmapTitle" hidden><span data-i18n="wxmapTitle">全台登山天氣圖</span><small data-i18n="wxmapSub">百岳山區、小百岳、中級山同一張地圖：選日期和指標，看哪裡適合上山</small></div>
@@ -796,20 +796,21 @@
         <button data-swkind="shaved" aria-pressed="false" data-i18n="sw_shaved">剉冰／雪花冰</button>
         <button data-swkind="icecream" aria-pressed="false" data-i18n="sw_icecream">冰淇淋</button>
         <button data-swkind="sweet" aria-pressed="false" data-i18n="sw_sweet">傳統甜品</button>
+        <button data-swkind="restaurant" aria-pressed="false" data-i18n="sw_restaurant" hidden>餐廳</button>
+        <button data-swkind="snack" aria-pressed="false" data-i18n="sw_snack" hidden>小吃</button>
       </div>
       <select class="area" id="swCounty" data-i18n-aria="trCounty"></select>
       <input type="search" class="search" id="swSearch" data-i18n-ph="swSearch" data-i18n-aria="swSearch">
       <span class="status summary" id="swSummary" aria-live="polite"></span>
     </div>
     <div class="gfindbar" id="swGoogleBar" hidden>
-      <button type="button" class="text-btn primary" id="swGoogleBtn" data-i18n="swGoogleBtn">查地圖這一區的 Google 高評價餐廳</button>
+      <button type="button" class="text-btn primary" id="swGoogleBtn">查地圖這一區的 Google 高評價餐廳</button>
       <span class="pnote" id="swGoogleHint" data-i18n="swGoogleHint">先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。</span>
     </div>
     <div class="foodmap swmap" id="swMap"></div>
-    <p class="maplegend"><i class="dot sw-douhua"></i><span data-i18n="sw_douhua">豆花</span> <i class="dot sw-shaved"></i><span data-i18n="sw_shaved">剉冰／雪花冰</span> <i class="dot sw-icecream"></i><span data-i18n="sw_icecream">冰淇淋</span> <i class="dot sw-sweet"></i><span data-i18n="sw_sweet">傳統甜品</span><span id="swGoogleLegend" hidden> <i class="dot sw-google"></i><span data-i18n="swGoogleLegend">Google 高評價餐廳（編號）</span></span></p>
+    <p class="maplegend"><span id="swDessertLegend"><i class="dot sw-douhua"></i><span data-i18n="sw_douhua">豆花</span> <i class="dot sw-shaved"></i><span data-i18n="sw_shaved">剉冰／雪花冰</span> <i class="dot sw-icecream"></i><span data-i18n="sw_icecream">冰淇淋</span> <i class="dot sw-sweet"></i><span data-i18n="sw_sweet">傳統甜品</span></span><span id="swGoogleLegend" hidden> <i class="dot sw-google"></i><span id="swGoogleLegendText"></span></span></p>
     <section class="gfood" id="swGoogle" hidden aria-live="polite"></section>
     <ul class="routecards swlist" id="swList"></ul>
-    <button class="text-btn" id="swMore" hidden data-i18n="swMore">顯示更多</button>
     <p class="note" data-i18n="swNote">店家來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）：冰品店，以及名稱或料理類型是豆花、冰品、傳統甜品的店；縣市依 OSM 行政界判斷。OSM 是志工標記，不是完整名錄，也沒有評分，營業時間與是否還在營業請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。</p>
   </section>
 
@@ -1123,20 +1124,20 @@
   // 入園前幾天就截止申請，月底時本月幾乎沒有可申請的日子，所以 20 日以後預設看下個月
   const start = today.getDate() > 20 ? new Date(today.getFullYear(), today.getMonth() + 1, 1) : today;
   Object.assign(STR.zh, {
-    viewSweets: "美食地圖", sweetsTitle: "美食地圖", sweetsSub: "台灣本島的冰品豆花店，也能查地圖上任一區的 Google 高評價餐廳",
-    swGoogleBtn: "查地圖這一區的 Google 高評價餐廳", swGoogleHint: "先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。",
-    swGoogleLegend: "Google 高評價餐廳（編號）", swZoomIn: "請先把地圖放大到一個鄉鎮左右的範圍再查，避免浪費查詢次數。",
-    swGoogleTitle: "這一區的 Google 高評價餐廳", swGfSub: "Google 評分 4.0 以上、1,000 則評論以上，離地圖中心 20 公里內，依評分排序；編號和地圖上的紅點一致", swMapFail: "Google 地圖載入失敗，改用一般地圖。",
+    viewSweets: "美食地圖", sweetsTitle: "美食地圖", sweetsSub: "台灣本島的冰品豆花店，也能查地圖上任一區的 Google 高評價餐廳與小吃",
+    sw_restaurant: "餐廳", sw_snack: "小吃", swGoogleBtn: (k) => `查地圖這一區的 Google 高評價${k}`, swGoogleHint: "先把地圖移到想去的地方並放大，再按這個按鈕；每次查地圖中心方圓約 15 公里。",
+    swGoogleLegend: (k) => `Google 高評價${k}（編號）`, swRestSummary: (k) => `Google 4.0 星以上、1,000 則評論以上的${k}`, swZoomIn: "請先把地圖放大到一個鄉鎮左右的範圍再查，避免浪費查詢次數。",
+    swGoogleTitle: (k) => `這一區的 Google 高評價${k}`, swGfSub: "Google 評分 4.0 以上、1,000 則評論以上，離地圖中心 20 公里內，依評分排序；編號和地圖上的紅點一致", swMapFail: "Google 地圖載入失敗，改用一般地圖。",
     swKind: "類型", swAll: "全部", sw_douhua: "豆花", sw_shaved: "剉冰／雪花冰", sw_icecream: "冰淇淋", sw_sweet: "傳統甜品",
     swSearch: "搜尋店名", swMore: "顯示更多", swCount: (a, n) => `全台 ${a} 家，符合 ${n} 家`, swEmpty: "沒有符合的店家。換個縣市或關鍵字試試。",
     swLoading: "讀取店家中…",
     swNote: "店家來自 OpenStreetMap（© OpenStreetMap contributors，ODbL）：冰品店，以及名稱或料理類型是豆花、冰品、傳統甜品的店；縣市依 OSM 行政界判斷。OSM 是志工標記，不是完整名錄，也沒有評分，營業時間與是否還在營業請點「Google 評價」確認。地圖 © OpenFreeMap、© OpenStreetMap contributors。",
   });
   Object.assign(STR.en, {
-    viewSweets: "Food map", sweetsTitle: "Food map", sweetsSub: "Shaved ice and tofu pudding shops on Taiwan's main island, plus highly rated Google restaurants for any area of the map",
-    swGoogleBtn: "Find highly rated Google restaurants here", swGoogleHint: "Move and zoom the map to where you are going first; each search covers about 15 km around the map centre.",
-    swGoogleLegend: "Highly rated on Google (numbered)", swZoomIn: "Zoom in to about one township first so searches are not wasted.",
-    swGoogleTitle: "Highly rated on Google in this area", swGfSub: "Rated 4.0 or higher with at least 1,000 reviews on Google, within 20 km of the map centre, best rated first; numbers match the red pins on the map", swMapFail: "Google Maps could not load, so the standard map is shown.",
+    viewSweets: "Food map", sweetsTitle: "Food map", sweetsSub: "Shaved ice and tofu pudding shops on Taiwan's main island, plus highly rated Google restaurants and street food for any area of the map",
+    sw_restaurant: "Restaurants", sw_snack: "Street food", swGoogleBtn: (k) => `Find highly rated ${k.toLowerCase()} here on Google`, swGoogleHint: "Move and zoom the map to where you are going first; each search covers about 15 km around the map centre.",
+    swGoogleLegend: (k) => `Highly rated ${k.toLowerCase()} on Google (numbered)`, swRestSummary: (k) => `${k} rated 4.0 or higher with at least 1,000 Google reviews`, swZoomIn: "Zoom in to about one township first so searches are not wasted.",
+    swGoogleTitle: (k) => `Highly rated ${k.toLowerCase()} on Google in this area`, swGfSub: "Rated 4.0 or higher with at least 1,000 reviews on Google, within 20 km of the map centre, best rated first; numbers match the red pins on the map", swMapFail: "Google Maps could not load, so the standard map is shown.",
     swKind: "Type", swAll: "All", sw_douhua: "Douhua", sw_shaved: "Shaved ice", sw_icecream: "Ice cream", sw_sweet: "Traditional sweets",
     swSearch: "Search a shop", swMore: "Show more", swCount: (a, n) => `${a} shops in Taiwan, ${n} match`, swEmpty: "No shops match. Try another county or keyword.",
     swLoading: "Loading shops…",
@@ -3064,25 +3065,32 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     }
     renderSweets();
   }
-  function swItems() {
+  // 上面的分頁控制地圖顯示：「餐廳」「小吃」是 Google 高評價店家（要有 Google 地圖才有這兩個分頁），其他分頁是冰品豆花店
+  const SW_GKINDS = ["restaurant", "snack"];
+  const swGoogleKind = () => SW_GKINDS.includes(sw.kind) ? sw.kind : "";
+  function swItems(kind = sw.kind) {
     const q = tw(sw.q.trim());
-    return sw.data.shops.filter((x) => (!sw.kind || x.kind === sw.kind) && (!sw.county || x.county === sw.county) && (!q || tw(x.name).includes(q)));
+    if (SW_GKINDS.includes(kind)) kind = "";
+    return sw.data.shops.filter((x) => (!kind || x.kind === kind) && (!sw.county || x.county === sw.county) && (!q || tw(x.name).includes(q)));
   }
   function renderSweets() {
     if (!sw.data) return;
     const counties = COUNTIES.filter((c) => sw.data.shops.some((x) => x.county === c));
     $("#swCounty").innerHTML = `<option value="">${esc(t("trAllCounty"))}</option>` +
       counties.map((c) => `<option value="${esc(c)}"${c === sw.county ? " selected" : ""}>${esc(nm(c))}</option>`).join("");
-    document.querySelectorAll("#swKind button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.swkind === sw.kind)));
-    const items = swItems();
-    $("#swSummary").textContent = t("swCount", sw.data.shops.length, items.length);
-    $("#swList").innerHTML = items.length ? items.slice(0, sw.shown).map((x) =>
-      `<li><span class="rt"><i class="dot sw-${esc(x.kind)}"></i> ${esc(x.name)}</span>` +
-      `<span class="rm">${esc([t("sw_" + x.kind), nm(x.county), x.town].filter(Boolean).join("・"))}${x.hours ? `・${esc(x.hours)}` : ""}</span>` +
-      `<span class="linkrow">${navLink(x.nav_url, t("foodNav"))}${ext(gReview(x), t("foodReview"))}</span></li>`).join("")
-      : `<li class="empty">${esc(t("swEmpty"))}</li>`;
-    $("#swMore").hidden = items.length <= sw.shown;
-    drawSweetsMap(items);
+    const gOk = !!(GMAPKEY && GOOGLE && !gmFailed);
+    if (!gOk && swGoogleKind()) sw.kind = "";
+    document.querySelectorAll("#swKind button").forEach((b) => {
+      if (SW_GKINDS.includes(b.dataset.swkind)) b.hidden = !gOk;
+      b.setAttribute("aria-pressed", String(b.dataset.swkind === sw.kind));
+    });
+    const gk = swGoogleKind();
+    const items = gk ? [] : swItems();
+    $("#swSummary").textContent = gk ? t("swRestSummary", t("sw_" + gk)) : t("swCount", sw.data.shops.length, items.length);
+    // 店家只畫在地圖上（點圓點看導航與評價）；清單區只用來顯示讀取中、錯誤或沒有符合的店
+    $("#swList").innerHTML = !gk && !items.length ? `<li class="empty">${esc(t("swEmpty"))}</li>` : "";
+    // Google 分頁不畫甜品店，但仍依縣市、店名決定地圖範圍
+    drawSweetsMap(items, gk ? swItems("") : items);
   }
   // 地圖上點一家冰品店的說明框：用 DOM 建立內容（不塞 HTML 字串），店名一律當純文字
   function swPopup(x) {
@@ -3116,19 +3124,21 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   function swGoogleFail() {
     $("#swGoogleBar").hidden = true; $("#swGoogleLegend").hidden = true; $("#swGoogle").hidden = true;
     if (sw.gmap) { $("#swMap").innerHTML = ""; sw.gmap = null; }
+    if (sw.data) renderSweets();
     const note = $("#swSummary"); if (note && !note.textContent.includes(t("swMapFail"))) note.textContent += `・${t("swMapFail")}`;
-    if (sw.data) drawSweetsMapLibre(swItems()).catch(() => { $("#swMap").hidden = true; });
   }
-  function drawSweetsMap(items) {
+  function drawSweetsMap(items, fitItems = items) {
     const useGoogle = GMAPKEY && GOOGLE && !gmFailed;
-    $("#swGoogleBar").hidden = !useGoogle;
-    $("#swGoogleLegend").hidden = !useGoogle || !sw.gmarks?.length;
-    if (useGoogle) drawSweetsGMap(items).catch(() => { gmFailed = true; swGoogleFail(); });
+    const gk = useGoogle ? swGoogleKind() : "";
+    $("#swGoogleBar").hidden = !gk;
+    $("#swDessertLegend").hidden = !!gk;
+    if (gk) $("#swGoogleBtn").textContent = t("swGoogleBtn", t("sw_" + gk));
+    if (useGoogle) drawSweetsGMap(items, fitItems).then(swShowGoogle).catch(() => { gmFailed = true; swGoogleFail(); });
     else drawSweetsMapLibre(items).catch(() => { $("#swMap").hidden = true; });
   }
   const swIcon = (kind) => ({ path: google.maps.SymbolPath.CIRCLE, scale: 6, fillColor: SW_COLOR[kind] || SW_COLOR.sweet,
     fillOpacity: 1, strokeColor: "#fff", strokeWeight: 1.5 });
-  async function drawSweetsGMap(items) {
+  async function drawSweetsGMap(items, fitItems) {
     await loadGoogleMaps();
     if (gmFailed) return;
     const el = $("#swMap");
@@ -3138,7 +3148,6 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
         fullscreenControl: false, clickableIcons: false, gestureHandling: "cooperative" });
       sw.info = new google.maps.InfoWindow();
       sw.marks = [];
-      sw.gmarks = sw.gmarks || [];
     }
     sw.marks.forEach((m) => m.setMap(null));
     sw.marks = items.map((x) => {
@@ -3146,37 +3155,50 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       m.addListener("click", () => { sw.info.setContent(swPopup(x)); sw.info.open({ anchor: m, map: sw.gmap }); });
       return m;
     });
-    if (!items.length) return;
+    if (!fitItems.length) return;
     const bounds = new google.maps.LatLngBounds();
-    items.forEach((x) => bounds.extend({ lat: x.lat, lng: x.lon }));
+    fitItems.forEach((x) => bounds.extend({ lat: x.lat, lng: x.lon }));
     sw.gmap.fitBounds(bounds, 30);
-    if (items.length === 1) sw.gmap.setZoom(14);
+    if (fitItems.length === 1) sw.gmap.setZoom(14);
   }
-  // 查地圖中心附近的 Google 高評價餐廳：每按一次就是一次（可能計費的）查詢，所以要先放大到一個鄉鎮左右
+  // 各分頁上一次的 Google 查詢結果（只在這個頁面的記憶體裡，切換分頁不會重查）
+  sw.gres = {};
+  sw.gmarks = [];
+  function swShowGoogle() {
+    const gk = swGoogleKind(), box = $("#swGoogle"), res = gk && sw.gres[gk];
+    sw.gmarks.forEach((m) => m.setMap(null));
+    sw.gmarks = [];
+    box.hidden = !res;
+    $("#swGoogleLegend").hidden = !res?.places?.length;
+    if (!res) return;
+    $("#swGoogleLegendText").textContent = t("swGoogleLegend", t("sw_" + gk));
+    box.innerHTML = gfoodHtml(t("swGoogleTitle", t("sw_" + gk)), t("swGfSub"), res.places, res.err, true);
+    if (!sw.gmap) return;
+    sw.gmarks = res.places.map((f, i) => {
+      const m = new google.maps.Marker({ position: { lat: f.lat, lng: f.lon }, map: sw.gmap, title: f.name, zIndex: 100 + res.places.length - i,
+        label: { text: String(i + 1), color: "#fff", fontSize: "12px", fontWeight: "700" } });
+      m.addListener("click", () => { sw.info.setContent(gPopup(f)); sw.info.open({ anchor: m, map: sw.gmap }); });
+      return m;
+    });
+  }
+  // 查地圖中心附近的 Google 高評價餐廳／小吃：每按一次就是一次（可能計費的）查詢，所以要先放大到一個鄉鎮左右
   const SW_MIN_ZOOM = 11;
   async function swGoogleSearch() {
-    if (!sw.gmap) return;
+    const gk = swGoogleKind();
+    if (!sw.gmap || !gk) return;
     const box = $("#swGoogle");
     box.hidden = false;
     if (sw.gmap.getZoom() < SW_MIN_ZOOM) { box.innerHTML = `<p class="pnote">${esc(t("swZoomIn"))}</p>`; return; }
     const c = sw.gmap.getCenter();
     const btn = $("#swGoogleBtn");
     btn.disabled = true;
-    box.innerHTML = `<h3>${esc(t("swGoogleTitle"))}</h3><p class="pnote">${esc(t("gfLoading"))}</p>`;
+    box.innerHTML = `<h3>${esc(t("swGoogleTitle", t("sw_" + gk)))}</h3><p class="pnote">${esc(t("gfLoading"))}</p>`;
     let data = null, err = "";
-    try { data = await getJSON(`/api/food/google?lat=${c.lat().toFixed(5)}&lon=${c.lng().toFixed(5)}`); }
+    try { data = await getJSON(`/api/food/google?kind=${gk}&lat=${c.lat().toFixed(5)}&lon=${c.lng().toFixed(5)}`); }
     catch (e) { err = friendly(e); }
     btn.disabled = false;
-    const places = data?.places || [];
-    box.innerHTML = gfoodHtml(t("swGoogleTitle"), t("swGfSub"), places, err, true);
-    (sw.gmarks || []).forEach((m) => m.setMap(null));
-    sw.gmarks = places.map((f, i) => {
-      const m = new google.maps.Marker({ position: { lat: f.lat, lng: f.lon }, map: sw.gmap, title: f.name, zIndex: 100 + places.length - i,
-        label: { text: String(i + 1), color: "#fff", fontSize: "12px", fontWeight: "700" } });
-      m.addListener("click", () => { sw.info.setContent(gPopup(f)); sw.info.open({ anchor: m, map: sw.gmap }); });
-      return m;
-    });
-    $("#swGoogleLegend").hidden = !places.length;
+    sw.gres[gk] = { places: data?.places || [], err };
+    if (swGoogleKind() === gk) swShowGoogle();  // 等待時換了分頁就只存起來
   }
   function gPopup(f) {
     const box = document.createElement("div");
@@ -4097,7 +4119,6 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   document.querySelectorAll("#swKind button").forEach((b) => b.addEventListener("click", () => { sw.kind = b.dataset.swkind; sw.shown = 120; renderSweets(); }));
   $("#swCounty").addEventListener("change", (e) => { sw.county = e.target.value; sw.shown = 120; renderSweets(); });
   $("#swSearch").addEventListener("input", (e) => { sw.q = e.target.value; sw.shown = 120; renderSweets(); });
-  $("#swMore").addEventListener("click", () => { sw.shown += 200; renderSweets(); });
   $("#plGroup").addEventListener("change", (e) => { plan.group = Number(e.target.value); plan.start = plan.end = null; plan.via = []; plan.result = null; $("#plStats").innerHTML = ""; $("#plTable").innerHTML = ""; $("#plExport").hidden = true; renderPlanCfg(); saveDay(); autoTemplate(); });
   $("#plTpl").addEventListener("change", (e) => { if (e.target.value) applyTemplate(e.target.value); });
   $("#plStart").addEventListener("change", (e) => { plan.start = Number(e.target.value); saveDay(); });

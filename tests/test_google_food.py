@@ -226,3 +226,22 @@ def test_ipv6_clients_limited_per_64(monkeypatch):
     assert web._client_ip(req("2001:db8:1:2:aaaa::1")) == web._client_ip(req("2001:db8:1:2:bbbb::9")) == "2001:db8:1:2::/64"
     assert web._client_ip(req("2001:db8:1:3::1")) != web._client_ip(req("2001:db8:1:2::1"))
     assert web._client_ip(req("203.0.113.5")) == "203.0.113.5"
+
+
+def test_snack_kind_query_and_filter(gmap):
+    payload = {"places": [
+        {**place("夜市", 4.5, 50000), "types": ["tourist_attraction", "food", "point_of_interest"]},
+        {**place("蚵仔煎", 4.6, 3000), "types": ["food", "restaurant"]},
+        {**place("書店", 4.8, 3000), "types": ["book_store"]},
+    ]}
+    assert [x["name"] for x in google_food.pick(payload, LAT, LON, "snack")] == ["蚵仔煎"]
+    assert [x["name"] for x in google_food.pick(payload, LAT, LON)] == ["書店", "蚵仔煎", "夜市"]  # 餐廳靠 includedType 過濾
+    c = TestClient(web.app)
+    r = c.get(f"/api/food/google?kind=snack&lat={LAT}&lon={LON}")
+    assert r.status_code == 200 and r.json()["kind"] == "snack"
+    body = gmap[-1].read().decode()
+    assert '"textQuery":"小吃"' in body.replace(" ", "") and "includedType" not in body
+    assert "places.types" in gmap[-1].headers["x-goog-fieldmask"]
+    c.get(f"/api/food/google?kind=restaurant&lat={LAT}&lon={LON}")
+    assert len(gmap) == 2                                                     # 種類不同，各自查一次
+    assert c.get(f"/api/food/google?kind=bar&lat={LAT}&lon={LON}").status_code == 400

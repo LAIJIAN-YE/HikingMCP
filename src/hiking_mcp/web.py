@@ -506,7 +506,7 @@ FOOD_GRID = 0.02  # 美食地圖查詢的中心點對齊到約 2 公里的格子
 
 
 async def api_food_google(request: Request) -> Response:
-    """美食地圖：地圖中心附近的 Google 高評價餐廳。只接受台灣本島範圍，和登山口查詢共用每日上限與每個 IP 的次數限制。"""
+    """美食地圖：地圖中心附近的 Google 高評價餐廳或小吃（kind=restaurant|snack）。只接受台灣本島範圍，和登山口查詢共用每日上限與每個 IP 的次數限制。"""
     if not google_food.enabled() or not google_food.browser_key():
         return JSONResponse({"enabled": False}, status_code=404)
     try:
@@ -516,15 +516,18 @@ async def api_food_google(request: Request) -> Response:
         return JSONResponse({"error": "座標格式不對"}, status_code=400)
     if not (21.85 <= lat <= 25.35 and 119.95 <= lon <= 122.05) or not extras.on_main_island("", lat, lon):
         return JSONResponse({"error": "請把地圖移到台灣本島再查"}, status_code=404)
+    kind = request.query_params.get("kind", "restaurant")
+    if kind not in google_food.KINDS:
+        return JSONResponse({"error": "種類不對"}, status_code=400)
     if not LIMITS.allow("google", _client_ip(request), *LIMIT_GOOGLE):
         return _too_many()
     lat, lon = (round(round(v / FOOD_GRID) * FOOD_GRID, 5) for v in (lat, lon))
     try:
-        places = await google_food.nearby(lat, lon)
+        places = await google_food.nearby(lat, lon, kind)
     except google_food.Unavailable as e:
         msg = "今天的 Google 美食查詢次數已用完，明天再試。" if e.limited else "Google 美食推薦暫時取不到，請稍後再試。"
         return JSONResponse({"error": msg}, status_code=503)
-    body = json.dumps({"places": places, "center": [lat, lon], "min_rating": google_food.MIN_RATING,
+    body = json.dumps({"places": places, "kind": kind, "center": [lat, lon], "min_rating": google_food.MIN_RATING,
                        "min_reviews": google_food.MIN_REVIEWS}, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     return Response(body, media_type="application/json", headers={"Cache-Control": "private, max-age=3600"})
 

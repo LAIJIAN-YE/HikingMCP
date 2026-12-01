@@ -33,7 +33,15 @@ from .timeutil import today_tw
 API = "https://places.googleapis.com/v1/places:searchText"
 FIELDS = ",".join(f"places.{f}" for f in (
     "id", "displayName", "rating", "userRatingCount", "formattedAddress", "googleMapsUri", "location",
-    "primaryTypeDisplayName"))
+    "primaryTypeDisplayName", "types"))
+# 查詢種類：餐廳只要 Google 分類是餐廳的店；小吃用關鍵字找，再排除夜市、景點這類「地點」
+KINDS = {
+    "restaurant": {"textQuery": "餐廳", "includedType": "restaurant"},
+    "snack": {"textQuery": "小吃"},
+}
+FOOD_TYPES = {"food", "restaurant", "meal_takeaway", "meal_delivery", "bakery", "cafe", "dessert_shop",
+              "fast_food_restaurant", "chinese_restaurant", "taiwanese_restaurant", "noodle_shop"}
+NOT_SHOP_TYPES = {"tourist_attraction", "market", "night_market", "shopping_mall", "park"}
 MIN_RATING = 4.0
 MIN_REVIEWS = 1000
 RADIUS_M = 15_000      # 以登山口為中心，下山順路開車 15 分鐘左右的範圍
@@ -105,7 +113,7 @@ def _km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     return 6371 * 2 * math.asin(math.sqrt(a))
 
 
-def pick(payload: dict, lat: float, lon: float) -> list[dict]:
+def pick(payload: dict, lat: float, lon: float, kind: str = "restaurant") -> list[dict]:
     """Text Search 回應 → 4.0 星以上、1,000 則評論以上、MAX_KM 內的店，依評分、評論數排序。"""
     out = []
     places = payload.get("places") if isinstance(payload, dict) else None
@@ -122,6 +130,9 @@ def pick(payload: dict, lat: float, lon: float) -> list[dict]:
             continue
         if rating < MIN_RATING or count < MIN_REVIEWS or not uri.startswith("https://"):
             continue
+        types = {t for t in p.get("types") or [] if isinstance(t, str)}
+        if kind == "snack" and (not types & FOOD_TYPES or types & NOT_SHOP_TYPES):
+            continue  # 小吃只要賣吃的店，不要整個夜市或景點
         dist = _km(lat, lon, plat, plon)
         if dist > MAX_KM:
             continue
@@ -179,10 +190,9 @@ def _error_message(r: httpx.Response, key: str) -> str:
     return " ".join(msg.split())[:200]
 
 
-async def _search(key: str, lat: float, lon: float) -> list[dict]:
+async def _search(key: str, lat: float, lon: float, kind: str = "restaurant") -> list[dict]:
     body = {
-        "textQuery": "餐廳",
-        "includedType": "restaurant",
+        **KINDS[kind],
         "minRating": MIN_RATING,
         "pageSize": 20,
         "languageCode": "zh-TW",
@@ -197,7 +207,7 @@ async def _search(key: str, lat: float, lon: float) -> list[dict]:
         log.warning("Google Places 錯誤說明：%s", _error_message(r, key))
         raise Unavailable(f"HTTP {r.status_code}" + "".join(f" {c}" for c in _error_codes(r)))
     try:
-        return pick(r.json(), lat, lon)
+        return pick(r.json(), lat, lon, kind)
     except ValueError as e:
         raise Unavailable("格式不符") from e
 
@@ -208,12 +218,14 @@ def _finished(ck: str, task: asyncio.Task) -> None:
         _state.used = max(0, _state.used - 1)  # 沒拿到結果的查詢不算進每日上限（每個查詢只退一次）
 
 
-async def nearby(lat: float, lon: float) -> list[dict]:
-    """登山口附近的 Google 高評價餐廳。同一個登山口 1 小時內只查一次，同時間的查詢共用。"""
+async def nearby(lat: float, lon: float, kind: str = "restaurant") -> list[dict]:
+    """附近的 Google 高評價餐廳或小吃（kind）。同一個地點、種類 1 小時內只查一次，同時間的查詢共用。"""
     key = api_key()
     if not key:
         raise Unavailable("沒有設定 GOOGLE_MAPS_API_KEY")
-    ck = f"{lat:.5f},{lon:.5f}"
+    if kind not in KINDS:
+        raise ValueError(kind)
+    ck = f"{kind}:{lat:.5f},{lon:.5f}"
     now = time.monotonic()
     hit = _state.cache.get(ck)
     if hit and now - hit[0] < CACHE_TTL:
@@ -226,7 +238,7 @@ async def nearby(lat: float, lon: float) -> list[dict]:
         if _state.used >= daily_cap():
             raise Unavailable("今天的查詢次數已達上限", limited=True)
         _state.used += 1
-        task = asyncio.create_task(_search(key, lat, lon))
+        task = asyncio.create_task(_search(key, lat, lon, kind))
         _state.inflight[ck] = task
         task.add_done_callback(lambda t: _finished(ck, t))
     try:
