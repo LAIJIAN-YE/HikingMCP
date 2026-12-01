@@ -148,7 +148,18 @@ async def index(request: Request) -> Response:
     return Response(body, media_type="text/html; charset=utf-8", headers=headers)
 
 
+SITE_URL = "https://hiking-web.onrender.com"
+_SITE_VERIFY = re.compile(r"[A-Za-z0-9_\-]{10,100}")
+
+
 def _build_index(html: str, public: bool, gkey: str) -> tuple[str, dict]:
+    # Google Search Console 的「HTML 標記」驗證碼（環境變數，不是祕密；只接受英數、底線、連字號）
+    verify = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
+    if _SITE_VERIFY.fullmatch(verify):
+        html = html.replace('<meta name="google-site-verification" content="">',
+                            f'<meta name="google-site-verification" content="{verify}">', 1)
+    else:
+        html = html.replace('<meta name="google-site-verification" content="">\n', "", 1)
     if public:
         html = html.replace('data-public="0"', 'data-public="1"', 1)
     html = html.replace('data-ver="0"', f'data-ver="{data_version()}"', 1)
@@ -585,6 +596,20 @@ def _media_targets() -> dict[tuple[str, str], tuple[str, float, float]]:
 
 
 SHARE_KIND_LABEL = {"small": "小百岳", "trail": "步道", "osm": "步道", "hot": "野溪溫泉", "mid": "中級山", "baiyue": "百岳"}
+
+
+async def robots_txt(_: Request) -> Response:
+    """讓搜尋引擎收錄首頁與分享頁，不要爬 API。"""
+    body = f"User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /tracks/\nSitemap: {SITE_URL}/sitemap.xml\n"
+    return Response(body, media_type="text/plain; charset=utf-8", headers={"Cache-Control": "public, max-age=86400"})
+
+
+async def sitemap_xml(_: Request) -> Response:
+    """網站地圖：首頁。"""
+    body = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            f"<url><loc>{SITE_URL}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url></urlset>\n")
+    return Response(body, media_type="application/xml", headers={"Cache-Control": "public, max-age=86400"})
 
 
 async def share_page(request: Request) -> Response:
@@ -1027,6 +1052,8 @@ _routes = [
     Route("/api/google/quota", api_google_quota),
     Route("/api/media", api_media),
     Route("/s/{kind}/{key}", share_page),
+    Route("/robots.txt", robots_txt),
+    Route("/sitemap.xml", sitemap_xml),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

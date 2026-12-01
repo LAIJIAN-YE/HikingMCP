@@ -171,3 +171,22 @@ def test_index_etag_and_304():
     assert c.get("/", headers={"If-None-Match": '"old"'}).status_code == 200
     assert c.get("/", headers={"If-None-Match": "W/" + etag}).status_code == 304          # Cloudflare 改成的弱 ETag
     assert c.get("/", headers={"If-None-Match": '"old", ' + etag}).status_code == 304
+
+
+def test_seo_tags_robots_and_sitemap(monkeypatch):
+    """讓 Google 找得到：首頁有說明、關鍵字、canonical、結構化資料；robots.txt 指向 sitemap、不爬 API。"""
+    c = TestClient(web.app)
+    html = c.get("/").text
+    assert '<meta name="description" content="一站查台灣登山' in html and 'name="keywords"' in html
+    assert '<link rel="canonical" href="https://hiking-web.onrender.com/">' in html
+    assert '"@type":"WebSite"' in html and "google-site-verification" not in html   # 沒設驗證碼就不放
+    r = c.get("/robots.txt")
+    assert "Disallow: /api/" in r.text and "Sitemap: https://hiking-web.onrender.com/sitemap.xml" in r.text
+    assert "<loc>https://hiking-web.onrender.com/</loc>" in c.get("/sitemap.xml").text
+    monkeypatch.setenv("GOOGLE_SITE_VERIFICATION", "abcDEF_123-xyz")
+    web._INDEX_CACHE.clear()
+    assert '<meta name="google-site-verification" content="abcDEF_123-xyz">' in c.get("/").text
+    monkeypatch.setenv("GOOGLE_SITE_VERIFICATION", '"><script>x</script>')
+    web._INDEX_CACHE.clear()
+    assert "<script>x" not in c.get("/").text
+    web._INDEX_CACHE.clear()

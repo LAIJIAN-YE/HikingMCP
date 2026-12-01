@@ -3,7 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>山屋名額</title>
+<title>台灣登山資訊｜百岳山屋名額、郊山步道、登山天氣與行程規劃</title>
+<meta name="description" content="一站查台灣登山：百岳山屋與營地剩餘名額、百岳與小百岳登山路線、中級山與郊山步道、野溪溫泉、未來 7 天登山天氣、行程規劃與撤退時間、登山口美食。資料來自官方與開放資料，免費使用。">
+<meta name="keywords" content="登山,台灣登山,百岳,小百岳,中級山,郊山,步道,登山步道,山屋,山屋名額,排雲山莊,山屋抽籤,入園申請,入山證,登山天氣,山區天氣,行程規劃,撤退時間,野溪溫泉,登山口美食,GPX">
+<meta name="google-site-verification" content="">
+<link rel="canonical" href="https://hiking-web.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="台灣登山資訊">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="台灣登山資訊｜百岳山屋名額、郊山步道、登山天氣與行程規劃">
+<meta property="og:description" content="一站查台灣登山：百岳山屋與營地剩餘名額、百岳與小百岳登山路線、中級山與郊山步道、野溪溫泉、未來 7 天登山天氣、行程規劃與撤退時間、登山口美食。資料來自官方與開放資料，免費使用。">
+<meta property="og:url" content="https://hiking-web.onrender.com/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"台灣登山資訊","url":"https://hiking-web.onrender.com/","inLanguage":"zh-Hant-TW","description":"一站查台灣登山：百岳山屋與營地剩餘名額、百岳與小百岳登山路線、中級山與郊山步道、野溪溫泉、未來 7 天登山天氣、行程規劃與撤退時間、登山口美食。資料來自官方與開放資料，免費使用。"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
@@ -940,7 +951,7 @@
   const downEn = (d, km) => (d < 30 && km >= 2 ? "under 30 m down (small dips are below the terrain data's resolution)" : `${d} m down`);
   const STR = {
     zh: {
-      title: "山屋名額", viewsLabel: "切換頁面", viewCabins: "山屋名額", viewBaiyue: "百岳路線",
+      title: "山屋名額", siteName: "台灣登山資訊", viewsLabel: "切換頁面", viewCabins: "山屋名額", viewBaiyue: "百岳路線",
       source: "資料來源：", sourceName: "臺灣登山申請一站式服務網", parksLabel: "選擇管理單位",
       prevMonth: "上個月", nextMonth: "下個月", metricLabel: "顯示的名額", mTotal: "床位＋營位", mBeds: "床位", mTents: "營位",
       onlyOpen: "只看這個月還有缺額的", infoBtn: "申請須知與費用",
@@ -973,7 +984,7 @@
       height: (h) => `${h} 公尺`,
     },
     en: {
-      title: "Cabin vacancies", viewsLabel: "Switch view", viewCabins: "Cabin vacancies", viewBaiyue: "Top 100 peaks",
+      title: "Cabin vacancies", siteName: "Taiwan hiking", viewsLabel: "Switch view", viewCabins: "Cabin vacancies", viewBaiyue: "Top 100 peaks",
       source: "Data: ", sourceName: "Taiwan Mountaineering Permit Portal", parksLabel: "Choose an area",
       prevMonth: "Previous month", nextMonth: "Next month", metricLabel: "Spaces shown", mTotal: "Beds + tents", mBeds: "Beds", mTents: "Tents",
       onlyOpen: "Only cabins with spaces this month", infoBtn: "Rules and fees",
@@ -1476,7 +1487,7 @@
     renderWeather();
     renderWxmap();
     if (typeof renderWatches === "function" && watch) renderWatches();
-    document.title = t(VIEW_TITLE[state.view]);
+    document.title = `${t(VIEW_TITLE[state.view])}｜${t("siteName")}`;
   }
 
   // ---------------------------------------------------------------- 山屋名額
@@ -4192,7 +4203,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       b.hidden = !subs.includes(b.dataset.sub);
       b.setAttribute("aria-pressed", String(b.dataset.sub === view));
     });
-    document.title = t(VIEW_TITLE[view]);
+    document.title = `${t(VIEW_TITLE[view])}｜${t("siteName")}`;
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
     if (view === "trails") loadTrails();

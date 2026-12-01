@@ -238,7 +238,7 @@ def row(page: Page, cabin_text: str):
 
 def test_default_park_and_month(mocked: Page):
     page = mocked
-    expect(page).to_have_title("山屋名額")
+    expect(page).to_have_title("山屋名額｜台灣登山資訊")
     expect(page.locator('.park[data-park="玉山"]')).to_have_attribute("aria-pressed", "true")
     # 11/27 已過 20 日，預設顯示下個月
     expect(page.locator("#monthLabel")).to_have_text("2026 年 12 月")
