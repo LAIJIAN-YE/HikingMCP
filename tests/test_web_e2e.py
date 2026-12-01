@@ -918,6 +918,31 @@ def test_trip_planner_shows_result_on_open(mocked: Page):
     expect(page.locator("#plTable")).to_contain_text("請用「加入」選要去的山頭")
 
 
+def open_wxmap(page: Page):
+    """天氣地圖併進「登山天氣」分頁：點分頁再切到「地圖」。"""
+    page.get_by_role("tab", name="登山天氣").click()
+    page.locator("#wxMode button[data-wxmode=wxmap]").click()
+
+
+def test_weather_tab_table_and_map_toggle(mocked: Page):
+    """登山天氣只有一個分頁，用「表格／地圖」切換；再點分頁回到上次用的看法。"""
+    page = mocked
+    expect(page.get_by_role("tab", name="天氣地圖")).to_have_count(0)
+    page.get_by_role("tab", name="登山天氣").click()
+    expect(page.locator("#viewWeather")).to_be_visible()
+    expect(page.locator("#wxMode button[data-wxmode=weather]")).to_have_attribute("aria-pressed", "true")
+    page.locator("#wxMode button[data-wxmode=wxmap]").click()
+    expect(page.locator("#viewWxmap")).to_be_visible()
+    expect(page.locator("#viewWeather")).to_be_hidden()
+    expect(page.get_by_role("tab", name="登山天氣")).to_have_attribute("aria-selected", "true")
+    page.get_by_role("tab", name="行程規劃").click()
+    expect(page.locator("#wxModeBar")).to_be_hidden()
+    page.get_by_role("tab", name="登山天氣").click()
+    expect(page.locator("#viewWxmap")).to_be_visible()                       # 記得上次看地圖
+    page.locator("#wxMode button[data-wxmode=weather]").click()
+    expect(page.locator("#viewWeather")).to_be_visible()
+
+
 def _hm(s: str) -> int:
     h, m = s.split(":")
     return int(h) * 60 + int(m)
@@ -1269,7 +1294,7 @@ def test_hiking_weather_table_and_map_page(page: Page, server_url: str, api_call
     expect(grid.locator("tbody th").first).to_contain_text("新北市 1,000–1,499 m")  # 由北到南
     expect(grid.locator("tbody th").first).to_contain_text("12 座")
     # 天氣地圖頁：統計與縣市平均
-    page.get_by_role("tab", name="天氣地圖").click()
+    open_wxmap(page)
     stats = page.locator("#wmStats")
     expect(stats.locator(".wmcounts")).to_have_text("適合 3 處、普通 0 處、不建議 3 處")
     expect(stats.locator(".wmtop li").first).to_contain_text("92 分")
@@ -1295,7 +1320,7 @@ def test_hiking_weather_shows_fallback_and_warning_status(page: Page, server_url
     page.get_by_role("tab", name="登山天氣").click()
     expect(page.locator("#wxSummary")).to_contain_text("改用中央氣象署鄉鎮預報粗估")
     expect(page.locator("#wxSummary")).to_contain_text("這次沒有取得警特報")
-    page.get_by_role("tab", name="天氣地圖").click()
+    open_wxmap(page)
     expect(page.locator("#wmNote")).to_contain_text("Open-Meteo 暫時無法使用")
 
 
@@ -1307,7 +1332,7 @@ def test_hiking_weather_shows_met_norway_fallback(page: Page, server_url: str, a
     page.goto(server_url)
     page.get_by_role("tab", name="登山天氣").click()
     expect(page.locator("#wxSummary")).to_contain_text("改用挪威氣象局 MET Norway 預報")
-    page.get_by_role("tab", name="天氣地圖").click()
+    open_wxmap(page)
     expect(page.locator("#wmNote")).to_contain_text("MET Norway")
 
 
@@ -1347,7 +1372,7 @@ def test_weather_map_search(page: Page, server_url: str, api_calls: list):
     page.route("**/api/weather", lambda r: r.fulfill(status=200, content_type="application/json",
                                                      body=json.dumps(body, ensure_ascii=False)))
     page.goto(server_url)
-    page.get_by_role("tab", name="天氣地圖").click()
+    open_wxmap(page)
     expect(page.locator("#wmStats .wmcounts")).to_be_visible()
     box, found = page.get_by_role("combobox", name="在地圖上找山"), page.locator("#wmFound")
     expect(page.locator("#wxPeaks option[value='戊山']")).to_have_count(1)    # 直接開地圖頁也有建議清單

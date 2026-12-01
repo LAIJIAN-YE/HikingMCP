@@ -554,7 +554,6 @@
       <button role="tab" id="tabSweets" data-view="sweets" aria-selected="false" aria-controls="viewSweets" data-i18n="viewSweets">美食地圖</button>
       <button role="tab" id="tabPlan" data-view="plan" aria-selected="false" aria-controls="viewPlan" data-i18n="viewPlan">行程規劃</button>
       <button role="tab" id="tabWeather" data-view="weather" aria-selected="false" aria-controls="viewWeather" data-i18n="viewWeather">登山天氣</button>
-      <button role="tab" id="tabWxmap" data-view="wxmap" aria-selected="false" aria-controls="viewWxmap" data-i18n="viewWxmap">天氣地圖</button>
       <button role="tab" id="tabGpx" data-view="gpx" aria-selected="false" aria-controls="viewGpx" data-i18n="viewGpx">GPX 估時</button>
       <button role="tab" id="tabMine" data-view="mine" aria-selected="false" aria-controls="viewMine" data-i18n="viewMine">我的百岳</button>
       <button role="tab" id="tabWatch" data-view="watch" aria-selected="false" aria-controls="viewWatch"><span data-i18n="viewWatch">缺額通知</span><b class="pill" id="watchCount" hidden></b></button>
@@ -576,8 +575,7 @@
   <div class="bigtitle" id="baiyueTitle" hidden><span data-i18n="baiyueTitle">臺灣百岳</span><small data-i18n="baiyueSub">每座山要申請什麼、走哪條官方路線、沿線住哪些山屋</small></div>
   <div class="bigtitle" id="sweetsTitle" hidden><span data-i18n="sweetsTitle">美食地圖</span><small data-i18n="sweetsSub">台灣本島的冰品豆花店，也能查地圖上任一區的 Google 高評價餐廳與小吃</small></div>
   <div class="bigtitle" id="planTitle" hidden><span data-i18n="planTitle">百岳行程規劃</span><small data-i18n="planSub">排山頭、選過夜點、切天數，算出每天要走多久</small></div>
-  <div class="bigtitle" id="weatherTitle" hidden><span data-i18n="weatherTitle">哪天適合上山？</span><small data-i18n="weatherSub">百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分</small></div>
-  <div class="bigtitle" id="wxmapTitle" hidden><span data-i18n="wxmapTitle">全台登山天氣圖</span><small data-i18n="wxmapSub">百岳山區、小百岳、中級山同一張地圖：選日期和指標，看哪裡適合上山</small></div>
+  <div class="bigtitle" id="weatherTitle" hidden><span data-i18n="weatherTitle">哪天適合上山？</span><small data-i18n="weatherSub">百岳山區、小百岳、中級山未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分</small></div>
   <div class="bigtitle" id="gpxTitle" hidden><span data-i18n="gpxTitle">要爬多久？</span><small data-i18n="gpxSub">上傳 GPX（自己或別人的紀錄都可以），用公開公式估算行程時間，並算出你的速度</small></div>
   <div class="bigtitle" id="trailsTitle" hidden><span data-i18n="trailsTitle">郊山與步道</span><small data-i18n="trailsSub">小百岳 100 座，以及林業保育署管理的自然步道、國家步道，大多不需申請</small></div>
   <div class="mine-head" id="mineTitle" hidden>
@@ -748,7 +746,13 @@
     </div>
   </section>
 
-  <!-- 登山天氣 -->
+  <!-- 登山天氣：表格與地圖兩種看法 -->
+  <div class="toolbar wxmodebar" id="wxModeBar" hidden>
+    <div class="seg" role="group" id="wxMode" data-i18n-aria="wxModeLabel">
+      <button data-wxmode="weather" aria-pressed="true" data-i18n="wxModeTable">表格</button>
+      <button data-wxmode="wxmap" aria-pressed="false" data-i18n="wxModeMap">地圖</button>
+    </div>
+  </div>
   <section id="viewWeather" role="tabpanel" aria-labelledby="tabWeather" hidden>
     <div class="toolbar">
       <div class="seg" role="group" id="wxKind" data-i18n-aria="wxKindLabel">
@@ -768,7 +772,7 @@
   </section>
 
   <!-- 全台天氣地圖 -->
-  <section id="viewWxmap" role="tabpanel" aria-labelledby="tabWxmap" hidden>
+  <section id="viewWxmap" role="tabpanel" aria-labelledby="tabWeather" hidden>
     <div class="toolbar"><div class="seg wmdays" role="group" id="wmDays" data-i18n-aria="wmDayLabel"></div></div>
     <div class="toolbar">
       <div class="seg" role="group" id="wmMetric" data-i18n-aria="wmMetricLabel">
@@ -2673,7 +2677,8 @@
   const SW_COLOR = { douhua: "#B07A3B", shaved: "#3F86C6", icecream: "#D45F8C", sweet: "#5E8F3A" };
   // ---------------------------------------------------------------- 登山天氣
   Object.assign(STR.zh, {
-    viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳各山區未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
+    viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳山區、小百岳、中級山未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
+    wxModeLabel: "看法", wxModeTable: "表格", wxModeMap: "地圖",
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
     wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）",
@@ -2699,7 +2704,8 @@ wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看
     wxNote: "評分只看 05:00–14:00 的行走時段，以每個山區最高點的座標與海拔估算：降雨 35%、午後雷雨 15%、風 15%、體感溫度 10%、雲量（展望）15%、前三天雨量（路況）10%。小百岳每座山各自估算；中級山依「縣市 × 500 m 海拔帶」分組，每組用最接近中心的一座山代表，同組的山實際天氣可能不同。前三天累積雨量 200 mm 以上、陣風 70 km/h 以上，或行走時段雨量 20 mm 以上，會直接排除；所在縣市行走時段有大雨、豪雨或颱風特報也會直接排除，強風、低溫、濃霧等特報扣 10 分。山區天氣變化快，這只是參考，出發前請以中央氣象署最新預報與警特報為準。",
   });
   Object.assign(STR.en, {
-    viewWeather: "Hiking weather", weatherTitle: "Which day to go up?", weatherSub: "Seven-day hiking weather for each high-mountain area, scored on rain, thunderstorms, wind, temperature and views",
+    viewWeather: "Hiking weather", weatherTitle: "Which day to go up?", weatherSub: "Seven-day hiking weather for high-mountain areas, Small 100 and mid-elevation peaks, scored on rain, thunderstorms, wind, temperature and views",
+    wxModeLabel: "View", wxModeTable: "Table", wxModeMap: "Map",
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
     wxFallback: " Open-Meteo is unavailable right now, so scores are rough estimates from CWA township forecasts (no hourly summit, rainfall or gust data).",
@@ -3017,6 +3023,8 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     if (wm.popup) wm.popup.remove();
     wm.popup = new maplibregl.Popup({ offset: 10, maxWidth: "260px" }).setLngLat(lngLat || [r.lon, r.lat]).setDOMContent(box).addTo(wm.map);
   }
+  // 登山天氣的「表格／地圖」切換：記住上次用的看法，下次點「登山天氣」分頁就開那一種
+  document.querySelectorAll("#wxMode button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.wxmode)));
   $("#wmDays").addEventListener("click", (e) => { const b = e.target.closest("[data-wmd]"); if (b) { wm.date = Number(b.dataset.wmd); if (wm.popup) wm.popup.remove(); renderWxmap(); } });
   document.querySelectorAll("#wmMetric button").forEach((b) => b.addEventListener("click", () => { wm.metric = b.dataset.wm; renderWxmap(); }));
   document.querySelectorAll("#wmKinds button").forEach((b) => b.addEventListener("click", () => {
@@ -3995,15 +4003,14 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   }
 
   // ---------------------------------------------------------------- 頁面切換
-  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", sweets: "viewSweets", plan: "viewPlan", weather: "viewWeather", wxmap: "viewWxmap", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
+  const VIEW_TITLE = { cabins: "title", baiyue: "viewBaiyue", trails: "viewTrails", sweets: "viewSweets", plan: "viewPlan", weather: "viewWeather", wxmap: "viewWeather", gpx: "viewGpx", mine: "viewMine", watch: "viewWatch" };
+  let lastWx = "weather";
   function setView(view) {
     state.view = view;
     const panels = { cabins: "#viewCabins", baiyue: "#viewBaiyue", trails: "#viewTrails", sweets: "#viewSweets", plan: "#viewPlan", weather: "#viewWeather", wxmap: "#viewWxmap", gpx: "#viewGpx", mine: "#viewMine", watch: "#viewWatch" };
-    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", sweets: "#tabSweets", plan: "#tabPlan", weather: "#tabWeather", wxmap: "#tabWxmap", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
-    for (const v of Object.keys(panels)) {
-      $(tabs[v]).setAttribute("aria-selected", String(v === view));
-      $(panels[v]).hidden = v !== view;
-    }
+    const tabs = { cabins: "#tabCabins", baiyue: "#tabBaiyue", trails: "#tabTrails", sweets: "#tabSweets", plan: "#tabPlan", weather: "#tabWeather", wxmap: "#tabWeather", gpx: "#tabGpx", mine: "#tabMine", watch: "#tabWatch" };
+    for (const v of Object.keys(panels)) $(panels[v]).hidden = v !== view;
+    for (const sel of new Set(Object.values(tabs))) $(sel).setAttribute("aria-selected", String(sel === tabs[view]));
     $("#parks").hidden = view !== "cabins";
     $("#baiyueTitle").hidden = view !== "baiyue";
     $("#mineTitle").hidden = view !== "mine";
@@ -4011,8 +4018,11 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     $("#gpxTitle").hidden = view !== "gpx";
     $("#planTitle").hidden = view !== "plan";
     $("#sweetsTitle").hidden = view !== "sweets";
-    $("#weatherTitle").hidden = view !== "weather";
-    $("#wxmapTitle").hidden = view !== "wxmap";
+    const wxView = view === "weather" || view === "wxmap";
+    if (wxView) lastWx = view;
+    $("#weatherTitle").hidden = !wxView;
+    $("#wxModeBar").hidden = !wxView;
+    document.querySelectorAll("#wxMode button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.wxmode === view)));
     document.title = t(VIEW_TITLE[view]);
     if (view !== "cabins") hideDetail();
     if (view === "baiyue") loadBaiyue();
@@ -4064,7 +4074,9 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   $("#detail .close").addEventListener("click", hideDetail);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") hideDetail(); });
 
-  document.querySelectorAll(".views button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+  // 「登山天氣」分頁回到上次用的看法（表格或地圖）
+  document.querySelectorAll(".views button").forEach((b) => b.addEventListener("click", () =>
+    setView(b.dataset.view === "weather" && lastWx === "wxmap" ? "wxmap" : b.dataset.view)));
   $("#langBtn").addEventListener("click", () => { lang = lang === "en" ? "zh" : "en"; save(); applyLang(); });
 
   $("#bySearch").addEventListener("input", (e) => { byState.q = e.target.value; renderBaiyue(); });
