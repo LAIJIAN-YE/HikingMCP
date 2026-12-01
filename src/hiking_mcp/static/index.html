@@ -1999,7 +1999,7 @@
       `<p>${zhNote(p.name)}#${p.rank}・${esc(t("height", p.height_m))}・${esc(nm(p.district))}・${esc(nm(p.area))}</p>` +
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header>` +
       `<div class="sheet-body">` +
-      `<div class="linkrow ytrow">${ytLink(p.name)}</div>` +
+      `<div class="linkrow ytrow">${ytLink(p.name)}${jumpBtns(p.name, "baiyue")}</div>` +
       `<section><h3>${esc(t("secPermits"))}</h3><div class="badges">${badges.join("")}</div>` +
       (p.note ? `<p class="pnote">${esc(p.note)}</p>` : "") + `</section>` +
       (routes.length ? `<section><h3>${esc(t("secRoutes"))}</h3><ul class="routelist">${routes.join("")}</ul>${more}</section>` : "") +
@@ -2227,7 +2227,7 @@
     const rs = p.tracks || [];
     const route = rs.length ? `<ul class="routecards">${rs.map((x, i) => routeCard(x, i, rs.length)).join("")}</ul>` : `<p class="pnote">${esc(t("midNoRouteLong"))}</p>`;
     openSheet(sheetShell(esc(nm(p.name)), [p.name_en && lang === "en" ? p.name_en : "", t("height", num(p.ele)), nm(p.county), p.alias].filter(Boolean).join("・"),
-      `<div class="linkrow ytrow">${ytLink(p.name)}</div>` +
+      `<div class="linkrow ytrow">${ytLink(p.name)}${jumpBtns(p.name, "mid")}</div>` +
       `<section><h3>${esc(rs.length > 1 ? t("secSmallTracks", rs.length) : t("secSmallTrack"))}</h3>${route}` +
       `<div class="linkrow">${ext(p.map_url, t("summitMap"))}${ext(p.osm_url, "OpenStreetMap")}</div>` +
       `<p class="pnote">${esc(t("midTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
@@ -2260,6 +2260,32 @@
       `<span class="go" aria-hidden="true">›</span></button>`).join("");
   }
 
+  // 山頭面板 → 其他頁：看這座山的天氣（百岳、小百岳、中級山都有）、用這座山排行程（行程規劃路網有這座山時）
+  function jumpBtns(name, kind) {
+    const canPlan = kind === "baiyue";
+    return `<button type="button" class="text-btn food" data-gowx="${esc(name)}" data-gokind="${esc(kind)}">${esc(t("goWeather"))}</button>` +
+      (canPlan ? `<button type="button" class="text-btn food" data-goplan="${esc(name)}">${esc(t("goPlan"))}</button>` : "");
+  }
+  function weatherFor(name, kind) {
+    closePeak();
+    wx.kind = kind; wx.q = name; wx.county = "";
+    $("#wxSearch").value = name;
+    setView("weather");
+    renderWeather();
+  }
+  async function planPeak(name) {
+    closePeak();
+    setView("plan");
+    await loadPlanner();
+    const gi = (plan.data?.groups || []).findIndex((g) => (g.peaks || []).includes(name));
+    if (gi < 0) { showToast(t("goPlanNone", nm(name))); return; }
+    if (plan.cur !== 0) switchDay(0);
+    plan.group = gi; plan.start = plan.end = null; plan.via = []; plan.result = null;
+    $("#plGroup").value = String(gi);
+    renderPlanCfg();
+    $("#plTpl").value = name;
+    applyTemplate(name);
+  }
   function sheetShell(title, sub, body) {
     return `<header class="sheet-head"><h2 id="sheetTitle">${title}</h2><p>${esc(sub)}</p>` +
       `<button class="close" value="close" aria-label="${esc(t("close"))}">×</button></header><div class="sheet-body">${body}</div>`;
@@ -2284,7 +2310,7 @@
         (p.map_url ? `<div class="linkrow">${ext(p.map_url, t("summitMap"))}</div>` : "")
       : `<p class="pnote">${esc(t("noSmallTrack"))}</p>${p.map_url ? `<div class="linkrow">${ext(p.map_url, t("summitMap"))}</div>` : ""}`;
     openSheet(sheetShell(esc(nm(p.name)), [lang === "en" ? p.name : "", `#${p.no}`, p.height_m != null ? t("height", num(p.height_m)) : "", nm(p.district), nmList(p.alias)].filter(Boolean).join("・"),
-      `<div class="linkrow ytrow">${ytLink(p.name)}</div>` +
+      `<div class="linkrow ytrow">${ytLink(p.name)}${jumpBtns(p.name, "small")}</div>` +
       `<section><h3>${esc(t("secPermits"))}</h3><p class="pnote">${esc(t("noPermitSmall"))}</p></section>` +
       `<section><h3>${esc(rs.length > 1 ? t("secSmallTracks", rs.length) : t("secSmallTrack"))}</h3>${route}<p class="pnote">${esc(t("smallTrackNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>` +
       (p.note ? `<section><h3>${esc(t("secNote"))}</h3><p class="pnote">${esc(p.note)}</p></section>` : "")));
@@ -2702,6 +2728,7 @@
     viewWeather: "登山天氣", weatherTitle: "哪天適合上山？", weatherSub: "百岳山區、小百岳、中級山未來 7 天的登山天氣，依降雨、雷雨、風、溫度與展望評分",
     wxModeLabel: "看法", wxModeTable: "天氣表格", wxModeMap: "天氣地圖",
     tabFind: "找山", tabTools: "行程工具", tabMy: "我的", subLabel: "子頁",
+    goWeather: "這座山的天氣", goPlan: "用這座山排行程", goPlanNone: (n) => `行程規劃的路網裡沒有「${n}」`,
     wxSrc: "天氣預報：Open-Meteo.com（CC BY 4.0）；天氣警特報：中央氣象署開放資料。", wxLoading: "讀取天氣預報中…", wxRegion: "山區", wxSortHint: "點日期依當天分數排序，點「山區」恢復原順序",
     wxSummary: (u) => `預報更新：${u}・點格子看扣分原因`, wxWarnOn: "・已套用中央氣象署警特報",
     wxFallback: "・Open-Meteo 暫時無法使用，改用中央氣象署鄉鎮預報粗估（沒有山頂逐時、雨量與陣風資料）",
@@ -2730,6 +2757,7 @@ wxNoMatch: (q) => `找不到「${q}」。試試別的寫法，或清除搜尋看
     viewWeather: "Hiking weather", weatherTitle: "Which day to go up?", weatherSub: "Seven-day hiking weather for high-mountain areas, Small 100 and mid-elevation peaks, scored on rain, thunderstorms, wind, temperature and views",
     wxModeLabel: "View", wxModeTable: "Weather table", wxModeMap: "Weather map",
     tabFind: "Find a hike", tabTools: "Trip tools", tabMy: "Mine", subLabel: "Section",
+    goWeather: "Weather here", goPlan: "Plan a trip here", goPlanNone: (n) => `${n} is not in the trip planner's trail network`,
     wxSrc: "Forecast: Open-Meteo.com (CC BY 4.0); weather warnings: Central Weather Administration open data.", wxLoading: "Loading the forecast…", wxRegion: "Area", wxSortHint: "Select a date to sort by that day's score; select Area to restore the order",
     wxSummary: (u) => `Forecast updated ${u}. Select a cell to see why.`, wxWarnOn: " Central Weather Administration warnings applied.",
     wxFallback: " Open-Meteo is unavailable right now, so scores are rough estimates from CWA township forecasts (no hourly summit, rainfall or gust data).",
@@ -4130,6 +4158,10 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     if (chip) { closePeak(); jumpToCabin(chip.dataset.park, chip.dataset.cabin); return; }  // 從百岳跳到這個山屋的缺額
     const food = e.target.closest("button[data-food]");
     if (food) { openFood(food.dataset.food, food.dataset.title || ""); return; }
+    const gw = e.target.closest("button[data-gowx]");
+    if (gw) { weatherFor(gw.dataset.gowx, gw.dataset.gokind); return; }
+    const gp = e.target.closest("button[data-goplan]");
+    if (gp) { planPeak(gp.dataset.goplan); return; }
     if (e.target.closest("button.back") && sheetBack) { const f = sheetBack; sheetBack = null; f(); }
   });
 

@@ -1578,3 +1578,21 @@ def test_osm_trails_load_only_when_needed(mocked: Page, api_calls: list):
     page.locator("#trKindSeg [data-kind=forest]").click()
     expect(page.locator("#trList tbody button[data-osm]").first).to_be_visible(timeout=30_000)
     assert any(p == "/api/osm-trails" for p, _ in api_calls)
+
+
+def test_peak_sheet_links_to_weather_and_planner(mocked: Page):
+    """百岳面板可以直接看這座山的天氣、用這座山排行程。"""
+    page = mocked
+    open_view(page, "baiyue")
+    yushan = page.locator("button.peak").filter(has_text=re.compile(r"玉山(?!東|北|南|西|前)")).first
+    yushan.click()
+    sheet = page.locator("#peakSheet")
+    sheet.get_by_role("button", name="這座山的天氣").click()
+    expect(page.locator("#viewWeather")).to_be_visible()
+    expect(page.locator("#wxSearch")).to_have_value("玉山")
+    open_view(page, "baiyue")
+    yushan.click()
+    sheet.get_by_role("button", name="用這座山排行程").click()
+    expect(page.locator("#viewPlan")).to_be_visible()
+    expect(page.locator("#plVia")).to_contain_text("玉山", timeout=15_000)
+    expect(page.locator(".plturn")).to_contain_text("還沒到「玉山」就撤退")
