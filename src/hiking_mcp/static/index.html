@@ -2683,6 +2683,13 @@
   }
   // MapLibre：固定版本＋SRI（檔案被竄改瀏覽器就拒絕載入），只在打開美食地圖時才下載
   const ML = "https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/";
+  const OFM_STYLE = "https://tiles.openfreemap.org/styles/liberty";
+  // 全站 MapLibre 地圖共用的建立方式：OpenFreeMap 底圖、縮放鈕、不用圖磚伺服器的出處 HTML（出處文字寫在地圖下方）
+  function newMap(el, opts) {
+    const map = new maplibregl.Map({ container: el, style: OFM_STYLE, attributionControl: false, ...opts });
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+    return map;
+  }
   let mlReady = null;
   function loadMapLibre() {
     if (window.maplibregl) return Promise.resolve();
@@ -2709,11 +2716,9 @@
     if (foodMap) { try { foodMap.remove(); } catch {} foodMap = null; }
     const pts = [th, ...(p.store ? [[p.store.lat, p.store.lon]] : []), ...p.food.map((f) => [f.lat, f.lon])];
     const lats = pts.map((x) => x[0]), lons = pts.map((x) => x[1]);
-    const map = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty",
-      bounds: [[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]], fitBoundsOptions: { padding: 40, maxZoom: 15 },
-      attributionControl: false });   // 出處文字寫在地圖下方（自己的文字，不用圖磚伺服器提供的 HTML）
+    const map = newMap(el, { bounds: [[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]],
+      fitBoundsOptions: { padding: 40, maxZoom: 15 } });
     foodMap = map;
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
     const mark = (lat, lon, color, text) => new maplibregl.Marker({ color }).setLngLat([lon, lat])
       .setPopup(new maplibregl.Popup({ offset: 24 }).setText(text)).addTo(map);   // setText：店名不當成 HTML
     mark(th[0], th[1], "#2E7A55", t("lgTrailhead"));
@@ -3041,8 +3046,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     const el = $("#wmMap");
     el.hidden = false;
     if (wm.map) { wm.map.resize(); wmApply(); return; }
-    wm.map = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty", center: [120.9, 23.65], zoom: 6.6, attributionControl: false });
-    wm.map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+    wm.map = newMap(el, { center: [120.9, 23.65], zoom: 6.6 });
     wm.map.on("load", () => {
       wm.map.addSource("wm", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
       wm.map.addLayer({ id: "wm", type: "circle", source: "wm", paint: {
@@ -3303,8 +3307,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       sw.map.fitBounds([[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]], { padding: 30, maxZoom: 14, duration: 0 });
     };
     if (!sw.map) {
-      sw.map = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty", center: [120.97, 23.7], zoom: 6.4, attributionControl: false });
-      sw.map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+      sw.map = newMap(el, { center: [120.97, 23.7], zoom: 6.4 });
       sw.map.on("load", () => {
         sw.map.addSource("sw", { type: "geojson", data: geo });
         sw.map.addLayer({ id: "sw", type: "circle", source: "sw", paint: {
@@ -3665,8 +3668,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       planMap.fitBounds(bounds, { padding: 30, maxZoom: 14 });
     };
     if (!planMap) {
-      planMap = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/liberty", bounds, fitBoundsOptions: { padding: 30 }, attributionControl: false });
-      planMap.addControl(new maplibregl.NavigationControl({ showCompass: false }));
+      planMap = newMap(el, { bounds, fitBoundsOptions: { padding: 30 } });
       planMap.once("load", addLine);
     } else if (planMap.isStyleLoaded()) addLine();
     else planMap.once("load", addLine);   // 連續快速重算時，底圖樣式可能還沒載完：等載完再畫（否則 addSource 會拋錯）
