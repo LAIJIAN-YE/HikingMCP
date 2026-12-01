@@ -918,6 +918,32 @@ def test_trip_planner_shows_result_on_open(mocked: Page):
     expect(page.locator("#plTable")).to_contain_text("請用「加入」選要去的山頭")
 
 
+def _hm(s: str) -> int:
+    h, m = s.split(":")
+    return int(h) * 60 + int(m)
+
+
+def test_trip_planner_turnaround_times(mocked: Page):
+    """每一站的撤退時間＝當天最晚抵達時間－從那裡走到當天終點的行走時間；趕不上時要警告。"""
+    page = mocked
+    page.get_by_role("tab", name="行程規劃").click()
+    turn = page.locator(".plturn")
+    expect(turn).to_contain_text("還沒到", timeout=15_000)                    # 模板有山頂：列出幾點沒到就撤退
+    expect(page.locator("#plTable thead")).to_contain_text("撤退時間")
+    expect(page.locator("#plTable .dayrow").first).to_contain_text("最晚 17:00 到")
+    rows = page.locator("#plTable tbody tr:not(.dayrow)")
+    walks = [int(rows.nth(i).locator("td").nth(2).inner_text()) for i in range(rows.count())]
+    cuts = [_hm(rows.nth(i).locator("td.turn").inner_text()) for i in range(rows.count())]
+    assert cuts[-1] == _hm("17:00")                                          # 終點：就是最晚抵達時間
+    for i in range(len(cuts) - 1):                                           # 單日行程：每站差的就是下一段的行走時間
+        assert cuts[i + 1] - cuts[i] == walks[i + 1]
+    expect(turn.locator("p.late")).to_have_count(0)
+    page.locator("#plCut").fill("09:00")
+    page.locator("#plCut").dispatch_event("change")
+    expect(turn.locator("p.late")).to_contain_text("晚於最晚抵達時間 09:00")
+    expect(page.locator("#plTable td.late").first).to_be_visible()
+
+
 def test_trip_planner(mocked: Page):
     page = mocked
     page.get_by_role("tab", name="行程規劃").click()

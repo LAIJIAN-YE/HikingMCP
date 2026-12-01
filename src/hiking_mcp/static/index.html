@@ -449,6 +449,12 @@
   .pace b { font-size: 18px; }
   .routecards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .gfood { margin: 4px 0 14px; }
+  .plturn { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; }
+  .plturn h3 { margin: 0 0 6px; font-size: 1rem; }
+  .plturn ul { margin: 0 0 6px; padding-left: 1.2em; }
+  .plturn .late, .plt td.late { color: var(--full); font-weight: 700; }
+  .plt td.turn { font-variant-numeric: tabular-nums; }
+  .plt .cutday { font-weight: 400; }
   .gfood h3 { margin: 0 0 4px; font-size: 1rem; }
   /* Google Maps 來源標示：依 Google 規定用 Roboto 400、#5E5E5E，不改字、不換行 */
   .gattr { font-family: Roboto, Arial, sans-serif; font-weight: 400; color: #5E5E5E; font-size: 12px; white-space: nowrap; margin: 6px 0 0; }
@@ -724,6 +730,7 @@
         <div><span data-i18n="plVia">途經（依序）</span><ol id="plVia" class="plvia"></ol>
           <label class="pladd"><select id="plAdd" class="area"></select><button type="button" class="text-btn" id="plAddBtn" data-i18n="plAddBtn">加入</button></label></div>
         <label><span data-i18n="plDep">第 1 天出發</span><input type="time" id="plDep" value="06:00"></label>
+        <label><span data-i18n="plCut">每天最晚抵達</span><input type="time" id="plCut" value="17:00"></label>
         <label><span data-i18n="paceLabel">我的速度係數</span><input type="number" id="plPace" min="0.4" max="2.5" step="0.05" value="1"></label>
         <button class="text-btn primary" id="plGo" data-i18n="plGo">計算行程</button>
       </div>
@@ -1157,6 +1164,11 @@
     plLoading: "讀取路網中…", plEmptyHint: "起點和終點相同，也還沒有途經點：請用「加入」選要去的山頭或山屋，或選一個行程模板，再按「計算行程」。", plNoPath: "這些點之間在路網上沒有連通的路，請換起終點或途經點。", plPick: "先選起點與終點。",
     plDays: "總天數", plWalk: "總步行", plRest: "總休息", plDist: "總距離", plUpDown: "總上升／總下降",
     plColSeg: "區段", plColWalk: "行走(分)", plColArr: "抵達", plColRest: "休息(分)", plColNight: "過夜",
+    plCut: "每天最晚抵達", plColCut: "撤退時間", plCutDay: (hm, n) => `最晚 ${hm} 到${n}`,
+    plTurnTitle: "撤退時間", plTurnLine: (d, hm, n) => `第 ${d} 天 ${hm} 還沒到「${n}」就撤退`,
+    plTurnLate: (d, hm, n, cut) => `照目前安排，第 ${d} 天要 ${hm} 才到「${n}」，晚於最晚抵達時間 ${cut}：請提早出發、減少休息或多排一天。`,
+    plTurnNote: "撤退時間＝每天最晚抵達時間減去從那裡走到當天終點的行走時間（不含休息）。過了這個時間還沒到，就算一路不休息也趕不上，應該折返或就近找安全的地方。山區午後常有雷雨，攻頂最好再提早；天黑前一小時就要開始找營地，冬天天黑更早。",
+    plTurnNone: "—",
     plDay: (n) => `第 ${n} 天`, plDayDep: "出發", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => `${n} 天`,
     kind_peak: "山頭", kind_hut: "山屋", kind_camp: "營地", kind_trailhead: "登山口", kind_junction: "岔路",
   });
@@ -1174,6 +1186,11 @@
     plLoading: "Loading the route network…", plEmptyHint: "Start and end are the same and there are no via points yet. Add a peak or hut with Add, or pick a template, then press Plan trip.", plNoPath: "These points aren't connected on the network. Change the start, end or via points.", plPick: "Choose a start and an end first.",
     plDays: "Days", plWalk: "Walking", plRest: "Rest", plDist: "Distance", plUpDown: "Total climb / descent",
     plColSeg: "Segment", plColWalk: "Walk (min)", plColArr: "Arrive", plColRest: "Rest (min)", plColNight: "Overnight",
+    plCut: "Latest arrival each day", plColCut: "Turn back by", plCutDay: (hm, n) => `arrive at ${n} by ${hm}`,
+    plTurnTitle: "Turnaround times", plTurnLine: (d, hm, n) => `Day ${d}: if you have not reached ${n} by ${hm}, turn back`,
+    plTurnLate: (d, hm, n, cut) => `As planned, you reach ${n} on day ${d} at ${hm}, later than the latest arrival time ${cut}. Start earlier, rest less or add a day.`,
+    plTurnNote: "Turn back by = the latest arrival time minus the walking time from that point to the end of the day (rests not counted). If you are not there by then, you cannot make it even without breaks, so turn back or find a safe place nearby. Afternoon thunderstorms are common in the mountains, so aim to summit earlier, and start looking for a campsite an hour before dark; it gets dark earlier in winter.",
+    plTurnNone: "—",
     plDay: (n) => `Day ${n}`, plDayDep: "Start", plArr: (d, hm) => `D${d} ${hm}`, plDaysN: (n) => (n === 1 ? "1 day" : `${n} days`),
     kind_peak: "Peak", kind_hut: "Hut", kind_camp: "Camp", kind_trailhead: "Trailhead", kind_junction: "Junction",
   });
@@ -3507,12 +3524,21 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
       clock += rs; rest += rs;
       if (plan.night[i] && i < rows.length - 1) { day += 1; clock = parseHM(plan.dayStart[day] || "06:00"); }
     });
-    return { out, day, walk, rest };
+    // 撤退時間：當天最晚抵達時間 − 從這一站走到當天終點的行走時間（倒著累加同一天後面各段）
+    const cut = parseHM($("#plCut").value || "17:00");
+    let left = 0;
+    for (let k = out.length - 1; k >= 0; k--) {
+      if (k === out.length - 1 || out[k + 1].day !== out[k].day) left = 0;
+      out[k].latest = cut - left;
+      out[k].late = out[k].arrive > out[k].latest;
+      left += out[k].mins;
+    }
+    return { out, day, walk, rest, cut };
   }
   function renderPlanResult() {
     const rows = plan.result;
     if (!rows || !rows.length) return;
-    const { out, day, walk, rest } = planTimeline();
+    const { out, day, walk, rest, cut } = planTimeline();
     // 總上升下降用整條路線一次計算（分段加總會累積誤差）；起終點相同時，總上升＝總下降
     const km = rows.reduce((a, r) => a + r.km, 0);
     let up = 0, down = 0;
@@ -3526,22 +3552,32 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     $("#plStats").innerHTML = st("plDays", t("plDaysN", day)) + st("plWalk", t("hm", walk / 60)) + st("plRest", t("hm", rest / 60)) +
       st("plDist", t("km", Math.round(km * 10) / 10)) + st("plUpDown", `↑${Math.round(up)}／↓${Math.round(down)} m`);
     let html = `<div class="lwrap"><table class="ltable plt"><thead><tr><th>#</th><th>${esc(t("plColSeg"))}</th><th>${esc(t("plColWalk"))}</th>` +
-      `<th>${esc(t("plColArr"))}</th><th>${esc(t("plColRest"))}</th><th>${esc(t("plColNight"))}</th></tr></thead><tbody>`;
+      `<th>${esc(t("plColArr"))}</th><th>${esc(t("plColCut"))}</th><th>${esc(t("plColRest"))}</th><th>${esc(t("plColNight"))}</th></tr></thead><tbody>`;
     let lastDay = 0;
     for (const r of out) {
       if (r.day !== lastDay) {
         lastDay = r.day;
         const dep = r.day === 1 ? $("#plDep").value : (plan.dayStart[r.day] || "06:00");
-        html += `<tr class="dayrow"><th colspan="6">${esc(t("plDay", r.day))}　${esc(t("plDayDep"))} ` +
-          (r.day === 1 ? esc(dep) : `<input type="time" data-pldaystart="${r.day}" value="${esc(dep)}">`) + `</th></tr>`;
+        const endRow = out.filter((x) => x.day === r.day).pop();
+        html += `<tr class="dayrow"><th colspan="7">${esc(t("plDay", r.day))}　${esc(t("plDayDep"))} ` +
+          (r.day === 1 ? esc(dep) : `<input type="time" data-pldaystart="${r.day}" value="${esc(dep)}">`) +
+          `<span class="cutday">・${esc(t("plCutDay", plHM(cut), nm(plNode(endRow.to).name)))}</span></th></tr>`;
       }
       const a = plNode(r.from), b = plNode(r.to);
       html += `<tr><td class="num">${r.i + 1}</td><td>${esc(nm(a.name))} → ${esc(nm(b.name))}<span class="alias">${esc(`${Math.round(r.km * 10) / 10} km ↑${Math.round(r.up)} ↓${Math.round(r.down)} m`)}</span></td>` +
-        `<td class="num">${r.mins}</td><td class="nowrap">${esc(t("plArr", r.day, plHM(r.arrive)))}</td>` +
+        `<td class="num">${r.mins}</td><td class="nowrap${r.late ? " late" : ""}">${esc(t("plArr", r.day, plHM(r.arrive)))}</td>` +
+        `<td class="nowrap turn${r.late ? " late" : ""}">${r.latest >= 0 ? esc(plHM(r.latest)) : esc(t("plTurnNone"))}</td>` +
         `<td><input type="number" class="plrest" data-plrest="${r.i}" min="0" max="600" step="5" value="${Number(plan.rest[r.i]) || 0}"></td>` +
         `<td>${r.i < out.length - 1 ? `<input type="checkbox" data-plnight="${r.i}"${plan.night[r.i] ? " checked" : ""}${plan.fixed[r.i] ? " disabled" : ""} aria-label="${esc(t("plColNight"))}">` : ""}</td></tr>`;
     }
-    $("#plTable").innerHTML = html + `</tbody></table></div>`;
+    // 表格上方：每天要攻的山頂撤退時間，和照目前安排會趕不上的地方
+    const peaks = out.filter((r) => plNode(r.to).kind === "peak" && r.latest >= 0);
+    const late = out.filter((r) => r.late && (r === out[out.length - 1] || out[r.i + 1]?.day !== r.day));
+    const turn = (late.length || peaks.length) ? `<div class="plturn"><h3>${esc(t("plTurnTitle"))}</h3>` +
+      late.map((r) => `<p class="late">${esc(t("plTurnLate", r.day, plHM(r.arrive), nm(plNode(r.to).name), plHM(cut)))}</p>`).join("") +
+      (peaks.length ? `<ul>${peaks.map((r) => `<li>${esc(t("plTurnLine", r.day, plHM(r.latest), nm(plNode(r.to).name)))}</li>`).join("")}</ul>` : "") +
+      `<p class="pnote">${esc(t("plTurnNote"))}</p></div>` : "";
+    $("#plTable").innerHTML = turn + html + `</tbody></table></div>`;
     $("#plExport").hidden = false;
     drawPlanMap().catch(() => { $("#plMap").hidden = true; });
   }
@@ -4145,6 +4181,7 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
   });
   $("#plPace").addEventListener("change", (e) => { setPace(e.target.value); $("#plPace").value = String(pace); renderPlanResult(); });
   $("#plDep").addEventListener("change", () => renderPlanResult());
+  $("#plCut").addEventListener("change", () => renderPlanResult());
   $("#plTable").addEventListener("change", (e) => {
     const el = e.target;
     if (el.dataset.plrest != null) plan.rest[el.dataset.plrest] = Math.max(0, Math.min(600, Math.round(Number(el.value) || 0)));
