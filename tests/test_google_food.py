@@ -245,3 +245,9 @@ def test_snack_kind_query_and_filter(gmap):
     c.get(f"/api/food/google?kind=restaurant&lat={LAT}&lon={LON}")
     assert len(gmap) == 2                                                     # 種類不同，各自查一次
     assert c.get(f"/api/food/google?kind=bar&lat={LAT}&lon={LON}").status_code == 400
+
+
+def test_mask_ip_hides_most_of_the_address():
+    assert web._mask_ip("203.0.113.57") == "203.0.x.x"
+    assert web._mask_ip(" 2001:db8:1:2::9") == "2001:db8:…"
+    assert web._mask_ip("nonsense") == "?"

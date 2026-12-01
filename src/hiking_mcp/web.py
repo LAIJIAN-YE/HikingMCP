@@ -580,12 +580,35 @@ LIMIT_BAD_CODE = (20, 3600)   # 每個 IP 每小時最多查錯 20 次代碼
 LIMIT_CALENDAR = (300, 60)    # 每個 IP 每分鐘最多 300 次月曆查詢（一個園區約 30 次）
 
 
+def _mask_ip(ip: str) -> str:
+    """只留前兩段（IPv6 前兩組），足以分辨是不是代理或雲端業者的位址，又不會記下使用者完整 IP。"""
+    ip = ip.strip()
+    if ":" in ip:
+        return ":".join(ip.split(":")[:2]) + ":…"
+    parts = ip.split(".")
+    return ".".join(parts[:2]) + ".x.x" if len(parts) == 4 else "?"
+
+
+_PROXY_SHAPE_LOGGED = 0
+
+
+def _log_proxy_shape(fwd: str, peer: str) -> None:
+    """啟動後前幾個請求記一次 X-Forwarded-For 的長相（遮過的位址），用來確認次數限制是不是算到共用的代理位址。"""
+    global _PROXY_SHAPE_LOGGED
+    if _PROXY_SHAPE_LOGGED >= 3:
+        return
+    _PROXY_SHAPE_LOGGED += 1
+    hops = [_mask_ip(h) for h in fwd.split(",")] if fwd else []
+    logging.getLogger(__name__).warning("代理標頭：X-Forwarded-For %d 個位址 %s；直接連線 %s", len(hops), hops, _mask_ip(peer))
+
+
 def _client_ip(request: Request) -> str:
     # 部署在反向代理後面時，設定 HIKING_TRUST_PROXY=1 才採用 X-Forwarded-For。
     # 取「最右邊」那一個：那是我們信任的代理實際看到的來源；最左邊的值可以由用戶端任意偽造。
     ip = request.client.host if request.client else "?"
     if os.environ.get("HIKING_TRUST_PROXY") == "1":
         fwd = request.headers.get("x-forwarded-for", "")
+        _log_proxy_shape(fwd, ip)
         if fwd:
             ip = fwd.split(",")[-1].strip()
     # IPv6 用戶通常拿到一整段 /64，可以隨意換位址；次數限制以 /64 為單位計算
