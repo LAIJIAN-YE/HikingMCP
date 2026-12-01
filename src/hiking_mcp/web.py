@@ -679,6 +679,30 @@ async def seo_index(_: Request) -> Response:
                                                         "Cache-Control": "public, max-age=86400"})
 
 
+def og_image_url(base: str, kind: str, key: str) -> str:
+    return f"{base}/og/{quote(kind)}/{quote(key, safe='')}.jpg"
+
+
+async def og_image(request: Request) -> Response:
+    """分享預覽圖：這座山或這條步道的第一張維基共享資源照片，由本站抓來提供（LINE、FB 抓得到）。"""
+    kind, key = request.path_params["kind"], request.path_params["key"]
+    key = key[:-4] if key.endswith(".jpg") else key
+    target = _media_targets().get((kind, key))
+    if target is None:
+        return Response(status_code=404)
+    try:
+        m = await asyncio.wait_for(media.trail_media(*target), timeout=6.0)
+        photo = (m.get("photos") or [None])[0]
+        got = await media.og_image(photo["thumb"]) if photo else None
+    except Exception as ex:  # noqa: BLE001 — 預覽圖只是附加的
+        logging.getLogger(__name__).info("預覽圖沒有取得：%s", type(ex).__name__)
+        got = None
+    if not got:
+        return Response(status_code=404, headers={"Cache-Control": "public, max-age=600"})
+    body, ctype = got
+    return Response(body, media_type=ctype, headers={"Cache-Control": "public, max-age=86400"})
+
+
 async def share_page(request: Request) -> Response:
     """分享連結（/s/種類/編號）：給 LINE、FB 等抓預覽用的標題、說明、圖片，然後馬上轉到那條步道的面板。
     「#」後面的部分抓預覽時會被忽略，所以分享用一般路徑。"""
@@ -693,7 +717,7 @@ async def share_page(request: Request) -> Response:
         if m.get("intro"):
             desc = m["intro"]["text"][:150]
         if m.get("photos"):
-            image = m["photos"][0]["thumb"]
+            image = "og"   # 預覽圖改由本站轉提供（維基媒體會擋 LINE 抓圖）
     except Exception as e:  # noqa: BLE001 — 預覽只是附加的，查不到就用預設文字
         logging.getLogger(__name__).info("分享頁預覽沒有介紹或照片：%s", type(e).__name__)
     base = str(request.base_url).rstrip("/")
@@ -711,7 +735,7 @@ async def share_page(request: Request) -> Response:
         f"<meta property=\"og:type\" content=\"website\"><meta property=\"og:title\" content=\"{e(title)}\">"
         f"<meta property=\"og:description\" content=\"{e(desc)}\">"
         f"<meta property=\"og:url\" content=\"{e(canon)}\"><link rel=\"canonical\" href=\"{e(canon)}\">"
-        + (f"<meta property=\"og:image\" content=\"{e(image)}\">" if image else "")
+        + (f"<meta property=\"og:image\" content=\"{e(og_image_url(base, kind, key))}\">" if image else "")
         + f"<meta http-equiv=\"refresh\" content=\"0; url={e(target_url)}\">"
         "</head><body style=\"font-family:sans-serif;padding:24px\">"
         f"<p>正在打開「{e(name)}」…</p><p><a href=\"{e(target_url)}\">沒有自動打開請點這裡</a></p></body></html>"
@@ -1120,6 +1144,7 @@ _routes = [
     Route("/api/google/quota", api_google_quota),
     Route("/api/media", api_media),
     Route("/s/{kind}/{key}", share_page),
+    Route("/og/{kind}/{key}", og_image),
     Route("/robots.txt", robots_txt),
     Route("/sitemap.xml", sitemap_xml),
     Route("/ga.js", ga_js),

@@ -146,7 +146,7 @@ def test_share_page_has_preview_tags_and_redirect(stub):
     t = r.text
     assert r.status_code == 200 and "<title>大屯山｜小百岳｜台灣登山資訊</title>" in t
     assert 'property="og:title" content="大屯山｜小百岳｜台灣登山資訊"' in t
-    assert 'property="og:image" content="https://thumb.wikimedia.org/' in t
+    assert 'property="og:image" content="http://testserver/og/small/1.jpg"' in t          # 預覽圖由本站轉提供
     assert 'http-equiv="refresh" content="0; url=/?share=small:1#small=1"' in t
     assert "<script" not in t and "default-src 'none'" in r.headers["content-security-policy"]
     assert c.get("/s/evil/1", follow_redirects=False).status_code == 302
@@ -157,3 +157,31 @@ def test_share_page_escapes_names(monkeypatch, stub):
     monkeypatch.setattr(web, "_media_targets", lambda: {("small", "1"): ('<b>"x"</b>', 25.0, 121.5)})
     t = TestClient(web.app).get("/s/small/1").text
     assert "<b>" not in t and "&lt;b&gt;" in t
+
+
+
+def test_og_image_proxied_with_our_user_agent(stub, monkeypatch):
+    """LINE、FB 抓預覽圖會被維基媒體擋；本站代抓，只抓維基媒體主機，快取起來。"""
+    media._og_cache.clear()
+    monkeypatch.setattr(media, "_og_fetches", [])
+    seen = []
+
+    def handler(r):
+        seen.append(r)
+        if "wikipedia.org" in r.url.host:
+            return httpx.Response(200, json=SUMMARY)
+        if "commons.wikimedia.org" in r.url.host:
+            return httpx.Response(200, json=COMMONS)
+        return httpx.Response(200, content=bytes([0xFF, 0xD8]) + b"jpeg", headers={"content-type": "image/jpeg"})
+
+    monkeypatch.setattr(media.httpx, "AsyncClient", lambda **kw: REAL_CLIENT(transport=httpx.MockTransport(handler), **kw))
+    c = TestClient(web.app)
+    r = c.get("/og/small/1.jpg")
+    assert r.status_code == 200 and r.headers["content-type"] == "image/jpeg" and r.content.startswith(bytes([0xFF, 0xD8]))
+    img = [x for x in seen if x.url.host.endswith("wikimedia.org") and "/thumb/" in x.url.path]
+    assert img and img[0].headers["user-agent"].startswith("hiking-mcp/") and img[0].url.host in media.IMAGE_HOSTS
+    n = len(seen)
+    c.get("/og/small/1.jpg")
+    assert len([x for x in seen[n:] if "/thumb/" in x.url.path]) == 0                 # 第二次用快取
+    assert c.get("/og/evil/1.jpg").status_code == 404
+    assert asyncio.run(media.og_image("https://evil.example/x.jpg")) is None

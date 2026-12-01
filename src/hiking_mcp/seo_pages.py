@@ -238,7 +238,7 @@ def page(e: dict, media: dict | None, ga: str = "") -> str:
         f"<meta property=\"og:type\" content=\"article\"><meta property=\"og:site_name\" content=\"{SITE_NAME}\">"
         f"<meta property=\"og:title\" content=\"{E(title)}\"><meta property=\"og:description\" content=\"{E(desc)}\">"
         f"<meta property=\"og:url\" content=\"{E(link)}\">"
-        + (f"<meta property=\"og:image\" content=\"{E(photos[0]['thumb'])}\">" if photos else "")
+        + (f"<meta property=\"og:image\" content=\"{SITE}/og/{quote(e['kind'])}/{quote(e['key'], safe='')}.jpg\">" if photos else "")
         + f"<script type=\"application/ld+json\">{ld_text}</script>" + _ga_tag(ga)
         + f"<style>{_STYLE}</style></head><body><main>"
         f"<nav class=\"crumb\"><a href=\"/\">{SITE_NAME}</a> › <a href=\"/p/#{E(e['kind'])}\">{E(KIND_LABEL[e['kind']])}</a> › {E(e['name'])}</nav>"

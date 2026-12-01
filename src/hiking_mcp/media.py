@@ -202,3 +202,40 @@ def _finished(ck: tuple, task: asyncio.Task) -> None:
     _inflight.pop(ck, None)
     if not task.cancelled() and task.exception() is None:
         _store(ck, time.monotonic(), task.result())
+
+
+# ---- 分享預覽圖：維基媒體會擋 LINE、Facebook 抓預覽的程式（回 403），所以由本站抓來轉給它們 ----
+OG_MAX_BYTES = 1_500_000
+OG_CACHE_MAX = 200
+OG_FETCH_PER_MIN = 30
+_og_cache: dict[str, tuple[float, bytes, str]] = {}
+_og_fetches: list[float] = []
+
+
+async def og_image(thumb: str) -> tuple[bytes, str] | None:
+    """抓一張維基媒體縮圖（只接受維基媒體圖片主機），快取一天；抓不到、太大或格式不對就回 None。"""
+    url = _thumb(thumb)
+    if not url:
+        return None
+    now = time.monotonic()
+    hit = _og_cache.get(url)
+    if hit and now - hit[0] < CACHE_TTL:
+        return hit[1], hit[2]
+    while _og_fetches and _og_fetches[0] <= now - 60:
+        _og_fetches.pop(0)
+    if len(_og_fetches) >= OG_FETCH_PER_MIN:
+        return None
+    _og_fetches.append(now)
+    try:
+        async with httpx.AsyncClient(timeout=8.0, headers={"User-Agent": UA}, follow_redirects=False) as c:
+            r = await c.get(url)
+    except httpx.HTTPError as e:
+        log.warning("預覽圖取得失敗：%s", type(e).__name__)
+        return None
+    ctype = r.headers.get("content-type", "").split(";")[0].strip()
+    if r.status_code != 200 or ctype not in ("image/jpeg", "image/png", "image/webp") or len(r.content) > OG_MAX_BYTES:
+        return None
+    if len(_og_cache) >= OG_CACHE_MAX:
+        _og_cache.pop(next(iter(_og_cache)))   # 丟最早放進來的
+    _og_cache[url] = (now, r.content, ctype)
+    return r.content, ctype
