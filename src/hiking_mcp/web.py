@@ -602,8 +602,8 @@ async def share_page(request: Request) -> Response:
             desc = m["intro"]["text"][:150]
         if m.get("photos"):
             image = m["photos"][0]["thumb"]
-    except Exception:  # noqa: BLE001 — 預覽只是附加的，查不到就用預設文字
-        pass
+    except Exception as e:  # noqa: BLE001 — 預覽只是附加的，查不到就用預設文字
+        logging.getLogger(__name__).info("分享頁預覽沒有介紹或照片：%s", type(e).__name__)
     base = str(request.base_url).rstrip("/")
     if request.headers.get("x-forwarded-proto") == "https" and base.startswith("http://"):
         base = "https://" + base[len("http://"):]
