@@ -3,6 +3,7 @@
 # 重抓：林業署自然步道與官方軌跡、小百岳清單、OSM 野溪溫泉、中級山、OSM 步道，再重算重複步道、登山口周邊、英文名稱。
 # 不重抓：百岳軌跡與路網（build_tracks／build_baiyue_approach／build_planner／build_climb_ensemble），
 #         變動少、要逐條人工確認，需要時在本機手動執行。
+# 執行：四組上游各自一個工作同時跑，最後合併；某組失敗就維持那組的上一版，PR 說明會註明。
 # 把關：資料檢查（scripts/check_data.py）、全部離線測試、任何一份資料筆數比上一版少超過 10% 就不開 PR。
 # 安全：建置（裝套件、跑腳本、處理上游資料）只有讀取權限；寫入權限只給最後的發布步驟，那一步不裝也不跑任何第三方程式。
 # 第一次用：Settings → Actions → General → Workflow permissions 勾選
@@ -24,9 +25,72 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  # 四組上游資料各自一個工作、同時跑：單一工作太久（上次 4.6 小時）容易被 GitHub 中斷，某一組失敗也不拖累其他組。
+  fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: forest       # 林業署步道、小百岳清單、林業署官方軌跡
+            run: python scripts/build_extra.py && python scripts/build_forest_tracks.py
+            files: |
+              src/hiking_mcp/data/forest_trails.json
+              src/hiking_mcp/data/small100.json
+              src/hiking_mcp/data/forest_tracks.json
+              src/hiking_mcp/data/tracks/ft-*.gpx
+            prefix: ft
+          - part: hotsprings   # 野溪溫泉
+            run: python scripts/build_hotsprings.py
+            files: |
+              src/hiking_mcp/data/hotsprings.json
+              src/hiking_mcp/data/tracks/hs-*.gpx
+            prefix: hs
+          - part: mid_peaks    # 中級山
+            run: python scripts/build_mid_peaks.py
+            files: |
+              src/hiking_mcp/data/mid_peaks.json
+              src/hiking_mcp/data/tracks/mid-*.gpx
+            prefix: mid
+          - part: osm_trails   # OSM 步道
+            run: python scripts/build_osm_trails.py
+            files: |
+              src/hiking_mcp/data/osm_trails.json
+              src/hiking_mcp/data/tracks/ot-*.gpx
+            prefix: ot
+    env:
+      PYTHONIOENCODING: utf-8
+      HIKING_NO_DISK_CACHE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 安裝套件
+        run: pip install -e ".[dev]" "pypinyin==0.55.0" "pillow==11.3.0"
+      - name: 重抓 ${{ matrix.part }}
+        run: ${{ matrix.run }}
+      - name: 記錄軌跡檔前綴
+        run: echo "${{ matrix.prefix }}" > prefix.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: |
+            prefix.txt
+            ${{ matrix.files }}
+          if-no-files-found: error
+          retention-days: 3
+
+  build:
+    needs: fetch
+    # 至少一組成功就繼續；失敗的那組維持上一版資料
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
     env:
       PYTHONIOENCODING: utf-8
       HIKING_NO_DISK_CACHE: "1"
@@ -44,16 +108,31 @@ jobs:
           cache: pip
       - name: 安裝套件
         run: pip install -e ".[dev]" "pypinyin==0.55.0" "pillow==11.3.0"
-      - name: 林業署步道、小百岳清單
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+      - name: 合併各組結果
         run: |
-          python scripts/build_extra.py
-          python scripts/build_forest_tracks.py
-      - name: 野溪溫泉
-        run: python scripts/build_hotsprings.py
-      - name: 中級山
-        run: python scripts/build_mid_peaks.py
-      - name: OSM 步道
-        run: python scripts/build_osm_trails.py
+          done_parts=""
+          for d in parts/part-*/; do
+            [ -f "$d/prefix.txt" ] || continue
+            pre=$(cat "$d/prefix.txt")
+            case "$pre" in ft|hs|mid|ot) ;; *) echo "::error::未知前綴 $pre"; exit 1;; esac
+            rm -f src/hiking_mcp/data/tracks/"$pre"-*.gpx
+            cp -r "$d/src/." src/
+            done_parts="$done_parts $(basename "$d" | sed 's/^part-//')"
+          done
+          if [ -z "$done_parts" ]; then echo "::error::四組都失敗，沒有資料可以更新"; exit 1; fi
+          missing=""
+          for p in forest hotsprings mid_peaks osm_trails; do
+            case " $done_parts " in *" $p "*) ;; *) missing="$missing $p";; esac
+          done
+          echo "更新：$done_parts"
+          if [ -n "$missing" ]; then
+            echo "::warning::這幾組重抓失敗，維持上一版：$missing"
+            echo "> 這幾組這次重抓失敗，維持上一版資料：$missing" > missing.md
+          fi
       - name: 重複步道、登山口周邊、英文名稱
         run: |
           python scripts/build_trail_dupes.py
@@ -66,6 +145,7 @@ jobs:
           set +e
           python scripts/compare_counts.py > counts.md
           s=$?
+          [ -f missing.md ] && { echo; cat missing.md; } >> counts.md
           cat counts.md
           exit $s
       - name: 離線測試
@@ -77,7 +157,7 @@ jobs:
       - name: 有沒有變動
         id: diff
         run: |
-          if git diff --quiet -- src/hiking_mcp/data docs; then
+          if git diff --quiet -- src/hiking_mcp/data docs && [ -z "$(git ls-files --others --exclude-standard src/hiking_mcp/data docs)" ]; then
             echo "::notice::資料沒有變動，不開 PR"
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -95,7 +175,8 @@ jobs:
 
   publish:
     needs: build
-    if: needs.build.outputs.changed == 'true'
+    # 前面有一組失敗時預設會跳過，所以明確寫出條件
+    if: ${{ !cancelled() && needs.build.result == 'success' && needs.build.outputs.changed == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
