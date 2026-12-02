@@ -14,6 +14,7 @@ import json
 import os
 import re
 import secrets
+import tempfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -141,9 +142,16 @@ def save_progress(climbed: dict[str, dict], path: Path | None = None, small: dic
             raise ValueError(f"日期格式要是 YYYY-MM-DD：{name} {date}")
         clean[name] = {"date": date}
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"climbed": clean, "small": small_clean}, ensure_ascii=False, indent=1), encoding="utf-8")
-    tmp.replace(path)
+    # 每次用不同的暫存檔名，同一組代碼同時存兩次也不會互相蓋到暫存檔
+    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=path.stem[:16], suffix=".tmp")
+    tmp = Path(tmp_name)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(json.dumps({"climbed": clean, "small": small_clean}, ensure_ascii=False, indent=1))
+        tmp.replace(path)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
     return clean
 
 

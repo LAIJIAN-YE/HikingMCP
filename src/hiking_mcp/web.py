@@ -951,7 +951,12 @@ async def api_progress(request: Request) -> JSONResponse:
     except ValueError as e:
         return JSONResponse({"error": str(e)}, status_code=400)
     path = user_progress_path(code)
-    if not path.exists():
+    # 免費方案的伺服器重啟會清掉資料：瀏覽器帶著備份回來時，用同一組代碼重建（和建立新代碼共用次數限制）
+    restoring = not path.exists() and request.method == "PUT" and request.headers.get("x-hike-restore") == "1"
+    # 檔案要等內容檢查通過才由 save_progress 一次寫入，不先建空檔
+    if restoring and not LIMITS.allow("create", ip, *LIMIT_CREATE):
+        return _too_many("還原太頻繁，請一小時後再試。")
+    if not restoring and not path.exists():
         if not LIMITS.allow("badcode", ip, *LIMIT_BAD_CODE):
             return _too_many("查錯代碼太多次，請一小時後再試。")
         return JSONResponse({"error": "找不到這組代碼，請確認有沒有打錯"}, status_code=404)
@@ -971,6 +976,8 @@ async def api_progress(request: Request) -> JSONResponse:
             # 只送百岳或只送小百岳時，另一邊保留原本的
             climbed = save_progress(body["climbed"] if "climbed" in body else load_progress(path), path,
                                     small=body.get("small") if "small" in body else None)
+        except RecursionError:
+            return JSONResponse({"error": "格式錯誤"}, status_code=400)
         except (ValueError, TypeError, AttributeError) as e:
             return JSONResponse({"error": str(e)}, status_code=400)
         except OSError:

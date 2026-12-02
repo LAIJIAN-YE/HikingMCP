@@ -122,6 +122,50 @@ def test_small100_progress_saved_with_same_code(client):
     assert client.put("/api/progress", headers=h, json={"small": ["1"]}).status_code == 400
 
 
+def test_restore_from_browser_backup_after_server_wipe(client, data_dir):
+    code = client.post("/api/users").json()["code"]
+    h = {"X-Hike-Code": code}
+    client.put("/api/progress", headers=h, json={"climbed": {"玉山": {"date": "2026-01-02"}}, "small": {"1": {}}})
+    progress.user_progress_path(code).unlink()   # 模擬免費方案重啟後資料不見
+    # 沒帶還原標頭：還是 404，不會自動建檔
+    assert client.put("/api/progress", headers=h, json={"climbed": {}}).status_code == 404
+    assert not progress.user_progress_path(code).exists()
+    r = client.put("/api/progress", headers={**h, "X-Hike-Restore": "1"},
+                   json={"climbed": {"玉山": {"date": "2026-01-02"}}, "small": {"1": {}}})
+    assert r.status_code == 200 and "玉山" in r.json()["climbed"] and set(r.json()["small"]) == {"1"}
+    assert "玉山" in client.get("/api/progress", headers=h).json()["climbed"]
+
+
+def test_restore_header_does_not_overwrite_existing_or_work_on_get(client):
+    code = client.post("/api/users").json()["code"]
+    h = {"X-Hike-Code": code}
+    client.put("/api/progress", headers=h, json={"climbed": {"玉山": {}}})
+    # 已存在時，還原標頭只是一般存檔
+    r = client.put("/api/progress", headers={**h, "X-Hike-Restore": "1"}, json={"small": {"2": {}}})
+    assert "玉山" in r.json()["climbed"]
+    # GET 帶還原標頭不會建檔
+    r = client.get("/api/progress", headers={"X-Hike-Code": "AAAA-BBBB-CCCC", "X-Hike-Restore": "1"})
+    assert r.status_code == 404
+
+
+def test_restore_with_bad_body_leaves_no_file(client):
+    h = {"X-Hike-Code": "AAAA-BBBB-CCCC", "X-Hike-Restore": "1"}
+    assert client.put("/api/progress", headers=h, json={"climbed": ["玉山"]}).status_code == 400
+    assert client.put("/api/progress", headers=h, content=b"[" * 5000).status_code == 400   # 太深的巢狀
+    assert client.put("/api/progress", headers=h, content=b"x" * 20000).status_code == 413
+    assert not progress.user_progress_path("AAAA-BBBB-CCCC").exists()
+    assert not list(progress.user_progress_path("AAAA-BBBB-CCCC").parent.glob("*.tmp"))
+
+
+def test_restore_shares_creation_limit(client):
+    statuses = []
+    for i in range(7):
+        code = progress.normalize_code(f"AAAA-BBBB-CC{'CDEFGH'[i % 6]}{'CDEFGH'[i // 6]}")
+        statuses.append(client.put("/api/progress", headers={"X-Hike-Code": code, "X-Hike-Restore": "1"},
+                                   json={"climbed": {}}).status_code)
+    assert statuses == [200] * 5 + [429] * 2
+
+
 def test_dates_must_be_real_ascii_dates(client):
     code = client.post("/api/users").json()["code"]
     h = {"X-Hike-Code": code}

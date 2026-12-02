@@ -460,6 +460,8 @@
   .pace b { font-size: 18px; }
   .routecards { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .gfood { margin: 4px 0 14px; }
+  .codebackup { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; }
+  .codebackup .fine { flex-basis: 100%; }
   .seolinks { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
   .seolinks p { margin: 4px 0; }
   .tphotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 6px 0; }
@@ -862,6 +864,12 @@
         <button type="submit" class="text-btn" data-i18n="codeSwitch">切換</button>
         <span id="codeMsg" aria-live="polite"></span>
       </form>
+      <div class="codebackup">
+        <button type="button" class="text-btn" id="backupDl" data-i18n="backupDl">下載備份</button>
+        <button type="button" class="text-btn" id="backupUp" data-i18n="backupUp">匯入備份</button>
+        <input type="file" id="backupFile" accept="application/json,.json" hidden>
+        <span class="fine" data-i18n="backupHint">紀錄也會自動備份在這個瀏覽器；換手機或清除瀏覽器資料前，可以先下載備份。</span>
+      </div>
     </div>
     <div class="seg minetabs" role="tablist" id="mineTabs" data-i18n-aria="mineTabsLabel">
       <button role="tab" data-mtab="baiyue" aria-selected="true" data-i18n="mineTabBaiyue">百岳</button>
@@ -1082,7 +1090,10 @@
     codeLabel: "你的個人代碼", codeCopy: "複製", codeCopied: "已複製",
     codeHint: "沒有帳號密碼，進度跟著這組代碼走。請記下來；換電腦或手機時輸入代碼就能接著用。代碼等於鑰匙，不要給別人。",
     codeUse: "在這台裝置改用另一組代碼", codeSwitch: "切換", codeSwitched: "已切換", codeNew: "已為你建立新代碼，請記下來",
-    codeMissing: "這組代碼在伺服器上找不到了（可能伺服器資料被清除）。可以輸入其他代碼，或重新整理建立新代碼。",
+    codeMissing: "這組代碼在伺服器上找不到了（可能伺服器資料被清除）。可以輸入其他代碼、匯入備份，或重新整理建立新代碼。",
+    backupDl: "下載備份", backupUp: "匯入備份", backupHint: "紀錄也會自動備份在這個瀏覽器；換手機或清除瀏覽器資料前，可以先下載備份。",
+    restored: "伺服器的資料不見了，已用這個瀏覽器的備份還原", imported: "已匯入備份", badBackup: "這不是本站的備份檔",
+    offlineCopy: "暫時連不上伺服器，先顯示這個瀏覽器裡的紀錄（修改會等連上後再存）",
     viewWatch: "缺額通知", watchCheck: "立刻檢查", watchPerm: "開啟瀏覽器通知", watchPermOn: "瀏覽器通知已開啟",
     watchLog: "通知紀錄", watchNote: "在「山屋名額」點任一天，按「有空位時通知我」就能新增。這個網頁伺服器開著時會定期檢查，有空位會跳出 Windows 通知；網頁沒開也想檢查，可以用 hiking-watch 指令搭配工作排程器。空位會扣掉排隊人數，扣完仍夠你的人數才通知。只是提醒，申請請到官網自己送出。",
     dNeed: "人數", dWatchBtn: "有空位時通知我", dWatchOk: "已設定，有空位會通知你", dWatchFail: (m) => `沒設定成功：${m}`,
@@ -1122,7 +1133,10 @@
     codeLabel: "Your personal code", codeCopy: "Copy", codeCopied: "Copied",
     codeHint: "There's no account or password: your progress follows this code. Write it down and enter it on another computer or phone to continue there. Treat it like a key and don't share it.",
     codeUse: "Use a different code on this device", codeSwitch: "Switch", codeSwitched: "Switched", codeNew: "A new code was created for you. Write it down.",
-    codeMissing: "This code no longer exists on the server (its data may have been cleared). Enter another code, or reload to create a new one.",
+    codeMissing: "This code no longer exists on the server (its data may have been cleared). Enter another code, import a backup, or reload to create a new one.",
+    backupDl: "Download backup", backupUp: "Import backup", backupHint: "Your record is also backed up in this browser automatically. Download a backup before switching phones or clearing browser data.",
+    restored: "The server lost your data, so it was restored from this browser's backup", imported: "Backup imported", badBackup: "This is not a backup file from this site",
+    offlineCopy: "The server is unreachable, so this browser's copy is shown (changes are saved once it is back)",
     viewWatch: "Vacancy alerts", watchCheck: "Check now", watchPerm: "Turn on browser alerts", watchPermOn: "Browser alerts are on",
     watchLog: "Alert history", watchNote: "Add an alert from Cabin vacancies: select a day and choose “Alert me when there's space”. While this web server is running it checks regularly and shows a Windows notification when space opens up; to check without the page, use the hiking-watch command with Task Scheduler. Spaces are counted after subtracting the waitlist. Alerts only remind you; apply on the official site yourself.",
     dNeed: "People", dWatchBtn: "Alert me when there's space", dWatchOk: "Alert set", dWatchFail: (m) => `Couldn't set the alert: ${m}`,
@@ -3902,18 +3916,52 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     return true;
   }
 
+  // ---- 瀏覽器備份：免費方案的伺服器重啟就會清掉資料，所以每次讀取、儲存成功都在瀏覽器留一份完整紀錄 ----
+  // 每組代碼各存一份，切換代碼不會蓋掉另一組的備份
+  const backupKey = () => `hike-mine-backup:${userCode}`;
+  function readBackup() {
+    try {
+      const b = JSON.parse(localStorage.getItem(backupKey()) || "null");
+      return b && b.code === userCode && b.climbed && typeof b.climbed === "object" ? b : null;
+    } catch { return null; }
+  }
+  function writeBackup() {
+    if (!userCode || !mine.climbed) return;
+    try { localStorage.setItem(backupKey(), JSON.stringify({ v: 1, code: userCode, climbed: mine.climbed, small: mine.small || {}, saved: new Date().toISOString() })); } catch {}
+  }
+  // 伺服器找不到這組代碼時，用瀏覽器的備份重建（同一組代碼，其他裝置也還能用）
+  async function restoreFromBackup(b) {
+    const r = await fetch("/api/progress", {
+      method: "PUT", headers: { "X-Hike-Code": userCode, "X-Hike-Restore": "1", "Content-Type": "application/json" },
+      body: JSON.stringify({ climbed: b.climbed, small: b.small || {} }),
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.error) { const err = new Error(j.error || `HTTP ${r.status}`); err.status = r.status; throw err; }
+    return j;
+  }
+
   async function loadMine() {
     if (!mine.climbed) renderMine();
     clearTimeout(mine.retry);
     renderCode();
     try {
       await ensureCode();
-      const j = await progressFetch();
+      let j;
+      try { j = await progressFetch(); } catch (e) {
+        const b = e.status === 404 && readBackup();
+        if (!b) throw e;
+        j = await restoreFromBackup(b);
+        renderCode("restored");
+      }
       mine.climbed = j.climbed; mine.summary = j.summary; mine.small = j.small || {}; mine.error = null;
+      writeBackup();
     } catch (e) {
       if (e.status === 404) { mine.error = t("codeMissing"); mine.climbed = null; }
       else {
-        mine.error = friendly(e);
+        const b = readBackup();
+        if (b && !mine.climbed) { mine.climbed = b.climbed; mine.small = b.small || {}; mine.summary = null; }
+        mine.error = b ? null : friendly(e);
+        if (b) setMineStatus("offlineCopy");
         if (state.view === "mine" && !e.status) mine.retry = setTimeout(loadMine, 5000);  // 伺服器回來就自動恢復
       }
     }
@@ -3927,6 +3975,40 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     renderMine();
   }
 
+  $("#backupDl").addEventListener("click", () => {
+    if (!mine.climbed) return;
+    if (IN_APP) { showToast(t("inAppDl", false)); return; }
+    const blob = new Blob([JSON.stringify({ v: 1, site: "hiking-web", code: userCode, climbed: mine.climbed, small: mine.small || {},
+      saved: new Date().toISOString() }, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `my-baiyue-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  $("#backupUp").addEventListener("click", () => $("#backupFile").click());
+  $("#backupFile").addEventListener("change", async (e) => {
+    const f = e.target.files?.[0];
+    e.target.value = "";
+    if (!f) return;
+    if (f.size > 200000) { renderCode("badBackup"); return; }
+    let b;
+    try { b = JSON.parse(await f.text()); } catch { b = null; }
+    if (!b || b.site !== "hiking-web" || !b.climbed || typeof b.climbed !== "object") { renderCode("badBackup"); return; }
+    // 先讓伺服器檢查並存好，成功後才換掉畫面與瀏覽器備份：壞掉的檔案不會蓋掉原本好的備份
+    const body = { climbed: b.climbed, small: b.small && typeof b.small === "object" ? b.small : {} };
+    try {
+      let j;
+      try { j = await progressFetch("PUT", body); } catch (err) { if (err.status !== 404) throw err; j = await restoreFromBackup(body); }
+      mine.climbed = j.climbed; mine.summary = j.summary; mine.small = j.small || {}; mine.error = null;
+      writeBackup();
+      renderMine();
+      renderCode("imported");
+    } catch (err) {
+      $("#codeMsg").textContent = err.status === 400 ? `${t("badBackup")}：${err.message}` : friendly(err);
+    }
+  });
+
   function setMineStatus(...m) { mine.statusMsg = m; $("#mineStatus").textContent = m.length ? t(...m) : ""; }
 
   function saveMine() {
@@ -3934,8 +4016,12 @@ wxNoMatch: (q) => `No match for “${q}”. Try another spelling, or clear the s
     setMineStatus("saving");
     mine.saveTimer = setTimeout(async () => {
       try {
-        const j = await progressFetch("PUT", { climbed: mine.climbed, ...(mine.small ? { small: mine.small } : {}) });   // 小百岳還沒讀到就不送，避免蓋掉
+        writeBackup();   // 先存瀏覽器：就算伺服器這次存不進去，紀錄也不會丟
+        let j;
+        try { j = await progressFetch("PUT", { climbed: mine.climbed, ...(mine.small ? { small: mine.small } : {}) }); }   // 小百岳還沒讀到就不送，避免蓋掉
+        catch (e) { if (e.status !== 404) throw e; j = await restoreFromBackup({ climbed: mine.climbed, small: mine.small }); }   // 伺服器重啟後代碼不見了：用備份重建
         mine.climbed = j.climbed; mine.summary = j.summary; mine.small = j.small || {};
+        writeBackup();
         setMineStatus("saved");
         renderMineSummary();
       } catch (e) {
