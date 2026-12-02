@@ -35,7 +35,7 @@ COORDS = re.compile(r"<coordinates>([^<]{1,2000000})</coordinates>")
 
 
 def main() -> None:
-    c = httpx.Client(timeout=60, headers=bt.UA, follow_redirects=False)
+    c = httpx.Client(timeout=60, headers=bt.UA, follow_redirects=False, max_redirects=3)
     forest = {t["id"]: t for t in json.loads((DATA / "forest_trails.json").read_text(encoding="utf-8"))["trails"]}
     print("1/3 找出各步道的軌跡檔")
     files = {}
@@ -56,8 +56,9 @@ def main() -> None:
     for tid, url in files.items():
         try:
             raw = b""
-            with c.stream("GET", url) as r:   # 邊下載邊算大小，超過上限就放棄
-                if r.status_code != 200 or r.url.host != "data.moa.gov.tw":
+            # 邊下載邊算大小，超過上限就放棄；平台會 302 轉到同站的實際檔案（2026-12 起），轉址後仍須是 https://data.moa.gov.tw
+            with c.stream("GET", url, follow_redirects=True) as r:
+                if r.status_code != 200 or r.url.host != "data.moa.gov.tw" or r.url.scheme != "https":
                     continue
                 for chunk in r.iter_bytes():
                     raw += chunk
