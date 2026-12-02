@@ -7,6 +7,7 @@
 
 from __future__ import annotations
 
+import datetime as _dt
 import html
 import json
 import math
@@ -14,7 +15,7 @@ from functools import lru_cache
 from importlib.resources import files
 from urllib.parse import quote
 
-from . import extras
+from . import effort, extras
 
 SITE = "https://hiking-web.onrender.com"
 SITE_NAME = "台灣登山資訊"
@@ -41,6 +42,59 @@ def _m(v: object, unit: str = " 公尺") -> str:
     return f"{_num(v)}{unit}" if v not in (None, "", 0) else ""
 
 
+def hours(h: float | None) -> str:
+    """1.75 → 「1 小時 45 分」。"""
+    if h is None:
+        return ""
+    m = int(round(float(h) * 60 / 5) * 5)  # 取到 5 分鐘
+    return f"{m // 60} 小時 {m % 60} 分" if m >= 60 and m % 60 else f"{m // 60} 小時" if m >= 60 else f"{m} 分"
+
+
+def _span(r: list | tuple | None) -> str:
+    return f"（{hours(r[0])}～{hours(r[1])}）" if r and len(r) == 2 and r[0] != r[1] else ""
+
+
+def _track_times(tracks: list[dict]) -> list[str]:
+    out = []
+    for x in tracks[:4]:
+        if x.get("round_trip_h") is None:
+            continue
+        label = x.get("label") or x.get("trail_name") or "登頂路線"
+        out.append(f"{label}：來回約 {hours(x['round_trip_h'])}{_span(x.get('round_trip_range_h'))}")
+    return out
+
+
+@lru_cache(maxsize=1)
+def _approach() -> dict:
+    try:
+        return json.loads(files("hiking_mcp").joinpath("data", "baiyue_approach.json").read_text(encoding="utf-8"))["peaks"]
+    except (FileNotFoundError, OSError, ValueError, KeyError):
+        return {}
+
+
+def _baiyue_times(name: str) -> list[str]:
+    a = _approach().get(name)
+    if not a or a.get("distance_km") is None:
+        # 公路旁的山（例如合歡山）不在登山口路網裡：改用以這座山為名的步道
+        try:
+            from .baiyue import load_tracks, peak_tracks
+            tr = next((x for x in peak_tracks(name, load_tracks()) if x.get("name") == f"{name}步道"), None)
+        except (FileNotFoundError, OSError, ValueError):
+            tr = None
+        if not tr or tr.get("distance_km") is None:
+            return []
+        t = effort.times(tr["distance_km"], tr.get("ascent_m"), tr.get("descent_m"), out_and_back=True)
+        return [f"{tr['name']}：單程約 {_num(tr['distance_km'])} 公里、爬升約 {_num(tr.get('ascent_m') or 0)} 公尺，"
+                f"來回約 {hours(t['round_trip_h'])}{_span(t.get('round_trip_range_h'))}"] if t else []
+    t = effort.times(a["distance_km"], a.get("ascent_m"), a.get("descent_m"), out_and_back=True)
+    if not t:
+        return []
+    km = f"單程約 {_num(a['distance_km'])} 公里、爬升約 {_num(a.get('ascent_m') or 0)} 公尺"
+    return [f"從最近的登山口到山頂：{km}，上山約 {hours(t['time_h'])}{_span(t.get('time_range_h'))}",
+            f"來回總步行時間約 {hours(t['round_trip_h'])}{_span(t.get('round_trip_range_h'))}"
+            "（多天行程是幾天加起來的時間）"]
+
+
 def _route_facts(tracks: list[dict]) -> list[str]:
     out = []
     for x in tracks[:4]:
@@ -60,12 +114,12 @@ def entries() -> dict[tuple[str, str], dict]:
     """（種類, 編號）→ 介紹頁需要的資料。"""
     out: dict[tuple[str, str], dict] = {}
 
-    def add(kind, key, name, lat, lon, region, facts, routes=(), lead=""):
+    def add(kind, key, name, lat, lon, region, facts, routes=(), lead="", times=(), area=""):
         if not name or lat is None or lon is None:
             return
         out[(kind, str(key))] = {"kind": kind, "key": str(key), "name": str(name), "lat": float(lat), "lon": float(lon),
                                  "region": region or "", "facts": [f for f in facts if f[1]], "routes": list(routes),
-                                 "lead": lead}
+                                 "lead": lead, "times": list(times), "area": area}
 
     try:
         baiyue = json.loads(files("hiking_mcp").joinpath("data", "baiyue.json").read_text(encoding="utf-8"))
@@ -82,7 +136,8 @@ def entries() -> dict[tuple[str, str], dict]:
             ("難度等級", f"第 {p['grade']} 級（共 5 級）" if p.get("grade") else ""),
             ("別名", p.get("aliases", "")),
         ], lead=_sentence(f"{p['name']}是台灣百岳之一", f"海拔 {_m(p.get('height_m'))}" if p.get("height_m") else "",
-                          f"位於{p['district']}" if p.get("district") else ""))
+                          f"位於{p['district']}" if p.get("district") else ""),
+            times=_baiyue_times(p["name"]), area=p.get("route", ""))
     for p in extras.small100()["peaks"]:
         c = p.get("coords") or {}
         add("small", p.get("no"), p.get("name"), c.get("lat"), c.get("lon"), p.get("district", ""), [
@@ -90,7 +145,8 @@ def entries() -> dict[tuple[str, str], dict]:
             ("所在縣市", p.get("district", "")), ("別名", p.get("alias", "")), ("備註", p.get("note", "")),
         ], _route_facts(p.get("tracks") or []),
             lead=_sentence(f"{p.get('name')}是台灣小百岳第 {p.get('no')} 號", f"海拔 {_m(p.get('height_m'))}" if p.get("height_m") else "",
-                           f"位於{p['district']}" if p.get("district") else ""))
+                           f"位於{p['district']}" if p.get("district") else ""),
+            times=_track_times(p.get("tracks") or []))
     for x in extras.forest_trails()["trails"]:
         e = (x.get("entrances") or [{}])[0]
         add("trail", x.get("id"), x.get("name"), e.get("lat"), e.get("lon"), x.get("county", ""), [
@@ -115,7 +171,8 @@ def entries() -> dict[tuple[str, str], dict]:
             ("別名", p.get("alias", "")),
         ], _route_facts(p.get("tracks") or []),
             lead=_sentence(f"{p.get('name')}是" + (f"{p['county']}的" if p.get("county") else "台灣的") + "中級山",
-                           f"海拔 {_m(p.get('ele'))}" if p.get("ele") else ""))
+                           f"海拔 {_m(p.get('ele'))}" if p.get("ele") else ""),
+            times=_track_times(p.get("tracks") or []))
     return out
 
 
@@ -183,6 +240,10 @@ _STYLE = (
     ".photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}"
     ".photos figure{margin:0}.photos figcaption,.note{font-size:12px;color:#5B6A64}"
     "ul.near{padding-left:1.2em}footer{font-size:13px;color:#5B6A64;margin-top:32px}"
+    "h3{font:700 16px/1.4 'Noto Sans TC',sans-serif;margin:16px 0 6px}"
+    "table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid #CBD3CC;padding:6px 8px;text-align:left;vertical-align:top}"
+    ".scroll{overflow-x:auto}table.cal td{white-space:nowrap;text-align:center;font-size:13px}"
+    ".lv-good{color:#2E7A55;font-weight:700}.lv-poor{color:#A4402B;font-weight:700}"
     "@media (prefers-color-scheme:dark){body{background:#141C1B;color:#E3EAE5}a{color:#7DB4DE}dt,.note,nav.crumb,footer{color:#9AA9A2}}"
 )
 
@@ -195,8 +256,80 @@ def _ga_tag(ga: str) -> str:
     return f'<script src="/ga.js" data-ga="{E(ga)}" async></script>' if ga else ""
 
 
-def page(e: dict, media: dict | None, ga: str = "") -> str:
-    """一座山或一條步道的介紹頁（純 HTML、沒有程式，所有文字都跳脫）。"""
+# 大家常搜尋的主題頁（/g/代號）：內容在 seo_topics.py
+TOPICS = {
+    "paiyun-lottery": "排雲山莊怎麼抽籤：玉山主峰申請時程",
+    "permits": "入園、入山申請流程：要申請哪些證、什麼時候申請",
+    "hehuan": "合歡山登山與住宿：五座百岳、天氣、要不要申請",
+    "grades": "百岳難度怎麼分：步道分級、舊制 ABC 與體力等級",
+}
+
+
+def related_topics(e: dict) -> list[tuple[str, str]]:
+    out: list[str] = []
+    if e["kind"] == "baiyue":
+        if e.get("area") == "玉山群峰":
+            out.append("paiyun-lottery")
+        if e.get("area") == "合歡群峰":
+            out.append("hehuan")
+        out += ["permits", "grades"]
+    elif e["kind"] in ("small", "mid"):
+        out.append("grades")
+    return [(s, TOPICS[s]) for s in out]
+
+
+WEEKDAY = "一二三四五六日"
+LEVEL = {"good": "適合", "fair": "普通", "poor": "不建議"}
+
+
+def _md(iso: str) -> str:
+    try:
+        d = _dt.date.fromisoformat(iso)
+    except ValueError:
+        return iso
+    return f"{d.month}/{d.day}（{WEEKDAY[d.weekday()]}）"
+
+
+def weather_html(w: dict | None, title: str = "未來 7 天登山天氣") -> str:
+    """w：weather.outlook() 裡一個地區（含 days）與整份的 source、updated。"""
+    if not w or not w.get("days"):
+        return ""
+    rows = "".join(
+        f"<tr><td>{E(_md(str(d.get('date') or '')))}</td><td class=\"lv-{E(str(d.get('level') or ''))}\">"
+        f"{E(LEVEL.get(d.get('level'), ''))}</td><td>{E(str(d.get('score') if d.get('score') is not None else ''))}</td>"
+        f"<td>{E('、'.join(str(x) for x in d.get('reasons') or []) or '天氣穩定')}</td></tr>"
+        for d in w["days"][:7] if isinstance(d, dict))
+    return (f"<h2>{E(title)}</h2><p class=\"note\">{E(w.get('area_text', ''))}只看清晨到中午的行走時段，滿分 100。"
+            f"更新：{E(w.get('updated', ''))}</p>"
+            f"<table><thead><tr><th>日期</th><th>建議</th><th>分數</th><th>主要原因</th></tr></thead><tbody>{rows}</tbody></table>"
+            f"<p class=\"note\">{E(w.get('source', ''))}。山區天氣變化快，出發前請以中央氣象署最新預報為準。</p>")
+
+
+def cabins_html(cabins: list[dict] | None) -> str:
+    """cabins：[{name, park, queried_at, days: [{date, status, beds, tents}]}]，只用伺服器已有的查詢快取。"""
+    rows = ""
+    for c in cabins or []:
+        days = [d for d in c.get("days") or [] if d.get("date")][:10]
+        if not days:
+            continue
+        cells = "".join(
+            f"<td>{E(_md(d['date']))}<br>"
+            + (E("額滿") if d.get("status") == "額滿" or (not d.get("beds") and not d.get("tents"))
+               else E("、".join(x for x in (f"床 {d['beds']}" if d.get("beds") else "", f"營位 {d['tents']}" if d.get("tents") else "") if x)))
+            + "</td>" for d in days)
+        rows += (f"<h3>{E(str(c['name']))}</h3><div class=\"scroll\"><table class=\"cal\"><tr>{cells}</tr></table></div>"
+                 f"<p class=\"note\">剩餘數量，查詢時間 {E(str(c.get('queried_at') or ''))}</p>")
+    if not rows:
+        return ""
+    return ("<h2>山屋近期名額</h2>" + rows
+            + "<p class=\"note\">資料來自臺灣登山申請一站式服務網，名額隨時變動；"
+              "抽籤前顯示的是可申請數量，申請請以官網為準。</p>")
+
+
+def page(e: dict, media: dict | None, ga: str = "", live: dict | None = None) -> str:
+    """一座山或一條步道的介紹頁（純 HTML、沒有程式，所有文字都跳脫）。
+    live：本站即時資料（天氣、山屋名額），只用伺服器現有的快取，沒有就不顯示。"""
+    live = live or {}
     intro = (media or {}).get("intro")
     photos = (media or {}).get("photos") or []
     title, link = _title(e), url(e["kind"], e["key"])
@@ -215,6 +348,8 @@ def page(e: dict, media: dict | None, ga: str = "") -> str:
     ld_text = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
     facts = "".join(f"<dt>{E(k)}</dt><dd>{E(str(v))}</dd>" for k, v in e["facts"])
     routes = "".join(f"<li>{E(r)}</li>" for r in e["routes"])
+    times = "".join(f"<li>{E(t)}</li>" for t in e.get("times") or [])
+    topics = "".join(f'<li><a href="/g/{quote(slug)}">{E(name)}</a></li>' for slug, name in related_topics(e))
     near = "".join(f'<li><a href="/p/{quote(x["kind"])}/{quote(x["key"], safe="")}">{E(x["name"])}</a>'
                    f"（{E(KIND_LABEL[x['kind']])}{'・' + E(x['region']) if x['region'] else ''}）</li>" for x in _near(e))
     intro_html = ""
@@ -247,7 +382,12 @@ def page(e: dict, media: dict | None, ga: str = "") -> str:
         + (f"<h2>基本資料</h2><dl>{facts}</dl>" if facts else "")
         + (f"<h2>登頂路線</h2><ul>{routes}</ul><p class=\"note\">距離、爬升由 OpenStreetMap 軌跡與地形資料估算，"
            "實際路況請以官方公告為準。</p>" if routes else "")
+        + (f"<h2>預估步行時間</h2><ul>{times}</ul><p class=\"note\">依距離與爬升用 DIN 33466 等三個公開公式估算，"
+           "括號是三個公式的範圍；不含休息，實際時間依體力、天候、路況而定。</p>" if times else "")
+        + weather_html(live.get("weather"))
+        + cabins_html(live.get("cabins"))
         + intro_html + photo_html
+        + (f"<h2>相關說明</h2><ul class=\"near\">{topics}</ul>" if topics else "")
         + f"<h2>在這裡可以查到</h2><p>{E(FEATURES[e['kind']])}。</p>"
         + (f"<h2>安全提醒</h2><p>{E(HOT_NOTE)}</p>" if e["kind"] == "hot" else "")
         + (f"<h2>附近的山與步道</h2><ul class=\"near\">{near}</ul>" if near else "")
@@ -274,6 +414,8 @@ def directory(ga: str = "") -> str:
         body += (f"<h2 id=\"{k}\">{E(KIND_LABEL[k])}（{len(items)}）</h2><ul class=\"near\">" + "".join(
             f'<li><a href="/p/{quote(k)}/{quote(e["key"], safe="")}">{E(e["name"])}</a>'
             f"{'（' + E(e['region']) + '）' if e['region'] else ''}</li>" for e in items) + "</ul>")
+    guides = ("<h2 id=\"guides\">登山常見問題</h2><ul class=\"near\">"
+              + "".join(f'<li><a href="/g/{quote(s)}">{E(n)}</a></li>' for s, n in TOPICS.items()) + "</ul>")
     title = f"台灣百岳、小百岳、中級山、步道與野溪溫泉總覽｜{SITE_NAME}"
     desc = "台灣百岳、小百岳、中級山、國家森林步道與野溪溫泉的完整清單，每一座山、每一條步道都有路線、天氣與交通資訊。"
     return (
@@ -282,9 +424,10 @@ def directory(ga: str = "") -> str:
         f"<title>{E(title)}</title><meta name=\"description\" content=\"{E(desc)}\">"
         f"<link rel=\"canonical\" href=\"{SITE}/p/\">{_ga_tag(ga)}<style>{_STYLE}</style></head><body><main>"
         f"<nav class=\"crumb\"><a href=\"/\">{SITE_NAME}</a> › 總覽</nav><h1>山與步道總覽</h1><p class=\"lead\">{E(desc)}</p>"
-        f"<a class=\"cta\" href=\"/\">打開{SITE_NAME}</a>{body}</main></body></html>"
+        f"<a class=\"cta\" href=\"/\">打開{SITE_NAME}</a>{guides}{body}</main></body></html>"
     )
 
 
 def sitemap_urls() -> list[str]:
-    return [f"{SITE}/", f"{SITE}/p/"] + [url(e["kind"], e["key"]) for e in entries().values()]
+    return ([f"{SITE}/", f"{SITE}/p/"] + [f"{SITE}/g/{quote(s)}" for s in TOPICS]
+            + [url(e["kind"], e["key"]) for e in entries().values()])

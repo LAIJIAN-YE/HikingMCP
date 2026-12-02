@@ -34,7 +34,8 @@ from starlette.responses import RedirectResponse, HTMLResponse, JSONResponse, Re
 from starlette.routing import Route
 
 from .portal import PARK_CABIN_PAGES, HikePortal, PortalError, _TTLCache
-from . import extras, google_food, media, seo_pages, weather
+from . import baiyue as baiyue_rules
+from . import extras, google_food, media, seo_pages, seo_topics, weather
 from .baiyue import load_tracks
 from .notify import toast
 from .schedule import CABIN_RULES, RULES
@@ -669,9 +670,76 @@ async def seo_page(request: Request) -> Response:
     except Exception as ex:  # noqa: BLE001
         logging.getLogger(__name__).info("介紹頁沒有介紹或照片：%s", type(ex).__name__)
         m = None
-    # 介紹與照片完整時快取一天；維基媒體出錯時短一點，之後重抓
-    cc = "public, max-age=86400" if m and m.get("ok") else "public, max-age=600"
-    return HTMLResponse(seo_pages.page(e, m, ga_id()), headers={"Content-Security-Policy": seo_csp(), "Cache-Control": cc})
+    live = {"weather": _seo_weather(e), "cabins": _seo_cabins(e)}
+    # 有天氣、名額時快取 1 小時（會變）；只有介紹與照片時一天；維基媒體出錯時短一點，之後重抓
+    cc = ("public, max-age=3600" if live["weather"] or live["cabins"] else "public, max-age=86400") if m and m.get("ok") \
+        else "public, max-age=600"
+    return HTMLResponse(seo_pages.page(e, m, ga_id(), live), headers={"Content-Security-Policy": seo_csp(), "Cache-Control": cc})
+
+
+# ---- 介紹頁、主題頁的即時資料：只讀伺服器現有的快取，不為了搜尋引擎多打官網或天氣服務 ----
+def _weather_regions() -> tuple[dict, dict]:
+    data = weather._cache.data
+    if not data:
+        return {}, {}
+    meta = {"source": data.get("source", ""), "updated": data.get("updated", "")}
+    return {(r.get("kind"), r.get("name")): r for r in data.get("regions") or []}, meta
+
+
+def _seo_weather(e: dict) -> dict | None:
+    regions, meta = _weather_regions()
+    if not regions:
+        return None
+    r = None
+    if e["kind"] == "baiyue":
+        r = next((x for x in regions.values() if x.get("kind") == "baiyue" and e["name"] in (x.get("peaks") or [])), None)
+        area = f"{r['name']}山區（以區內最高點 {r.get('ele', '')} 公尺評估）" if r else ""
+    elif e["kind"] == "small":
+        r = regions.get(("small", e["name"]))
+        area = "山頂"
+    elif e["kind"] == "mid":
+        r = next((x for x in regions.values() if x.get("kind") == "mid" and e["name"] in (x.get("find") or [])), None)
+        area = f"{r['name']}（以{r.get('rep', '')}評估）" if r else ""
+    if not r:
+        return None
+    return {**meta, "days": r.get("days") or [], "area_text": area + "，"}
+
+
+def _cached_cabin(park: str, cabin: str, days: int = 10) -> dict | None:
+    today = today_tw()
+    out: list[dict] = []
+    queried = ""
+    for d in (today, (today.replace(day=1) + dt.timedelta(days=32))):
+        entry = STORE.data.get(STORE.key(park, cabin, d.year, d.month))
+        if not entry or entry.get("error") or time.time() - entry["at"] > STORE.MAX_STALE:
+            continue
+        p = entry["payload"]
+        queried = queried or p.get("queried_at", "")
+        out += [{"date": x["date"], "status": x.get("status", ""), "beds": x.get("beds"), "tents": x.get("tents")}
+                for x in p.get("days") or [] if x.get("date", "") >= today.isoformat()]
+    out.sort(key=lambda x: x["date"])
+    return {"name": cabin, "park": park, "queried_at": queried, "days": out[:days]} if out else None
+
+
+def _seo_cabins(e: dict) -> list[dict]:
+    if e["kind"] != "baiyue":
+        return []
+    rule = baiyue_rules.PEAK_RULES.get(e["name"]) or baiyue_rules.GROUP_RULES.get(e.get("area", ""))
+    if not rule:
+        return []
+    return [c for park, names in rule.cabins for n in names if (c := _cached_cabin(park, n))][:4]
+
+
+async def topic_page(request: Request) -> Response:
+    slug = request.path_params["slug"]
+    if slug not in seo_pages.TOPICS:
+        return RedirectResponse("/p/#guides", status_code=302)
+    regions, meta = _weather_regions()
+    live = {"weather": {r["name"]: {**meta, "days": r.get("days") or [], "area_text": f"以{r['name']}最高點評估，"}
+                        for (k, _), r in regions.items() if k == "baiyue"},
+            "cabins": [c for c in [_cached_cabin("玉山", "排雲山莊")] if c]}
+    return HTMLResponse(seo_topics.page(slug, live, ga_id()) or "",
+                        headers={"Content-Security-Policy": seo_csp(), "Cache-Control": "public, max-age=3600"})
 
 
 async def seo_index(_: Request) -> Response:
@@ -1157,6 +1225,7 @@ _routes = [
     Route("/ga.js", ga_js),
     Route("/p/", seo_index),
     Route("/p/{kind}/{key}", seo_page),
+    Route("/g/{slug}", topic_page),
     Route("/api/weather", api_weather),
     Route("/api/planner", api_planner),
     Route("/api/desserts", api_desserts),

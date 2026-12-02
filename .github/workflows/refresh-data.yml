@@ -1,0 +1,136 @@
+# 每月自動重抓開放資料（步道、溫泉、山頭、登山口周邊），通過檢查才開 PR，按「Merge」後 Render 就會部署。
+#
+# 重抓：林業署自然步道與官方軌跡、小百岳清單、OSM 野溪溫泉、中級山、OSM 步道，再重算重複步道、登山口周邊、英文名稱。
+# 不重抓：百岳軌跡與路網（build_tracks／build_baiyue_approach／build_planner／build_climb_ensemble），
+#         變動少、要逐條人工確認，需要時在本機手動執行。
+# 把關：資料檢查（scripts/check_data.py）、全部離線測試、任何一份資料筆數比上一版少超過 10% 就不開 PR。
+# 安全：建置（裝套件、跑腳本、處理上游資料）只有讀取權限；寫入權限只給最後的發布步驟，那一步不裝也不跑任何第三方程式。
+# 第一次用：Settings → Actions → General → Workflow permissions 勾選
+#   「Allow GitHub Actions to create and approve pull requests」，否則只會推分支、不會開 PR。
+# 上游：Overpass API、OpenTopoData、data.moa.gov.tw、維基百科；每月一次、在台灣半夜執行，對公開服務負擔很小。
+
+name: refresh-data
+
+on:
+  schedule:
+    - cron: "0 18 1 * *"   # 每月 1 日 18:00 UTC＝台灣 2 日 02:00
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      PYTHONIOENCODING: utf-8
+      HIKING_NO_DISK_CACHE: "1"
+      HIKING_NO_WATCH_LOOP: "1"
+      HIKING_NO_TOAST: "1"
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: 安裝套件
+        run: pip install -e ".[dev]" "pypinyin==0.55.0" "pillow==11.3.0"
+      - name: 林業署步道、小百岳清單
+        run: |
+          python scripts/build_extra.py
+          python scripts/build_forest_tracks.py
+      - name: 野溪溫泉
+        run: python scripts/build_hotsprings.py
+      - name: 中級山
+        run: python scripts/build_mid_peaks.py
+      - name: OSM 步道
+        run: python scripts/build_osm_trails.py
+      - name: 重複步道、登山口周邊、英文名稱
+        run: |
+          python scripts/build_trail_dupes.py
+          python scripts/build_poi.py
+          python scripts/build_en_names.py
+      - name: 資料檢查
+        run: python scripts/check_data.py
+      - name: 筆數比對（少太多就停止）
+        run: |
+          set +e
+          python scripts/compare_counts.py > counts.md
+          s=$?
+          cat counts.md
+          exit $s
+      - name: 離線測試
+        run: |
+          export HIKING_DATA_DIR="$RUNNER_TEMP/data"
+          export HIKING_PROGRESS_FILE="$RUNNER_TEMP/progress.json"
+          export HIKING_WATCH_FILE="$RUNNER_TEMP/watches.json"
+          python -m pytest -q -p no:cacheprovider -W ignore::pytest.PytestRemovedIn10Warning --ignore=tests/test_web_e2e.py
+      - name: 有沒有變動
+        id: diff
+        run: |
+          if git diff --quiet -- src/hiking_mcp/data docs; then
+            echo "::notice::資料沒有變動，不開 PR"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.diff.outputs.changed == 'true'
+        with:
+          name: refreshed-data
+          path: |
+            src/hiking_mcp/data
+            docs
+            counts.md
+          retention-days: 7
+
+  publish:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: refreshed-data
+          path: refreshed
+      - name: 推分支、開 PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="data-refresh-$(date -u +%Y%m)"
+          if git ls-remote --exit-code --heads origin "$branch" > /dev/null; then
+            branch="$branch-$(date -u +%d%H%M)"   # 這個月已經有分支（可能有人手動修改過）：另開一條，不覆蓋
+          fi
+          rm -rf src/hiking_mcp/data docs
+          cp -r refreshed/src/hiking_mcp/data src/hiking_mcp/data
+          cp -r refreshed/docs docs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A src/hiking_mcp/data docs
+          git commit -q -m "每月資料更新 $(date -u +%Y-%m)"
+          git push origin "$branch"
+          {
+            echo "每月自動重抓的開放資料，已通過資料檢查與離線測試。"
+            echo
+            cat refreshed/counts.md
+            echo
+            echo "資料檢查報告：docs/資料檢查報告.md。確認沒問題就 Merge，Render 會自動部署。"
+          } > "$RUNNER_TEMP/body.md"
+          if ! gh pr create --base main --head "$branch" --title "每月資料更新 $(date -u +%Y-%m)" --body-file "$RUNNER_TEMP/body.md"; then
+            echo "::warning::分支 $branch 已推上去，但沒有開成 PR：請到 Settings → Actions → General 允許 Actions 建立 PR，或手動從這個分支開 PR"
+          fi
