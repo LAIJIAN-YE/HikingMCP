@@ -6,7 +6,7 @@
 <link href="https://www.openstreetmap.org/way/260505976"><text>OpenStreetMap way 260505976</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="24.875114" lon="120.961424"><name>登山口（低端）</name></wpt>
+<wpt lat="24.873386" lon="120.966346"><name>登山口（低端）</name></wpt>
 <trk><name>鳳崎落日環山步道</name>
 <trkseg>
 <trkpt lat="24.875114" lon="120.961424"><ele>56</ele></trkpt>
@@ -20,38 +20,36 @@
 <trkpt lat="24.874670" lon="120.966330"><ele>79</ele></trkpt>
 <trkpt lat="24.874067" lon="120.966479"><ele>61</ele></trkpt>
 <trkpt lat="24.873434" lon="120.966282"><ele>46</ele></trkpt>
-<trkpt lat="24.873429" lon="120.967054"><ele>61</ele></trkpt>
-<trkpt lat="24.873523" lon="120.967818"><ele>74</ele></trkpt>
-<trkpt lat="24.873941" lon="120.968383"><ele>98</ele></trkpt>
-<trkpt lat="24.874072" lon="120.968695"><ele>106</ele></trkpt>
-<trkpt lat="24.874099" lon="120.969182"><ele>97</ele></trkpt>
-<trkpt lat="24.874534" lon="120.969775"><ele>102</ele></trkpt>
-<trkpt lat="24.874549" lon="120.970547"><ele>104</ele></trkpt>
-<trkpt lat="24.873987" lon="120.970773"><ele>93</ele></trkpt>
-<trkpt lat="24.873528" lon="120.971078"><ele>90</ele></trkpt>
-<trkpt lat="24.873193" lon="120.971506"><ele>88</ele></trkpt>
-<trkpt lat="24.873083" lon="120.972107"><ele>106</ele></trkpt>
-<trkpt lat="24.873203" lon="120.972851"><ele>111</ele></trkpt>
-<trkpt lat="24.873454" lon="120.973560"><ele>118</ele></trkpt>
-<trkpt lat="24.873421" lon="120.974243"><ele>119</ele></trkpt>
-<trkpt lat="24.872803" lon="120.974594"><ele>115</ele></trkpt>
-<trkpt lat="24.872124" lon="120.974834"><ele>121</ele></trkpt>
-<trkpt lat="24.871459" lon="120.974966"><ele>122</ele></trkpt>
-<trkpt lat="24.871048" lon="120.975616"><ele>120</ele></trkpt>
-<trkpt lat="24.870601" lon="120.976202"><ele>123</ele></trkpt>
-<trkpt lat="24.869995" lon="120.976143"><ele>118</ele></trkpt>
-<trkpt lat="24.869526" lon="120.976603"><ele>123</ele></trkpt>
-<trkpt lat="24.869032" lon="120.977135"><ele>117</ele></trkpt>
-<trkpt lat="24.868667" lon="120.977808"><ele>111</ele></trkpt>
-<trkpt lat="24.868098" lon="120.978284"><ele>104</ele></trkpt>
+<trkpt lat="24.872831" lon="120.966554"><ele>53</ele></trkpt>
+<trkpt lat="24.872672" lon="120.967165"><ele>61</ele></trkpt>
+<trkpt lat="24.873254" lon="120.967607"><ele>65</ele></trkpt>
+<trkpt lat="24.873830" lon="120.968070"><ele>91</ele></trkpt>
+<trkpt lat="24.874108" lon="120.968339"><ele>102</ele></trkpt>
+<trkpt lat="24.873887" lon="120.969052"><ele>93</ele></trkpt>
+<trkpt lat="24.874413" lon="120.969567"><ele>99</ele></trkpt>
+<trkpt lat="24.874578" lon="120.970311"><ele>103</ele></trkpt>
+<trkpt lat="24.874172" lon="120.970876"><ele>103</ele></trkpt>
+<trkpt lat="24.873552" lon="120.970902"><ele>89</ele></trkpt>
+<trkpt lat="24.873347" lon="120.971472"><ele>92</ele></trkpt>
+<trkpt lat="24.873103" lon="120.972053"><ele>106</ele></trkpt>
+<trkpt lat="24.873211" lon="120.972817"><ele>112</ele></trkpt>
+<trkpt lat="24.873426" lon="120.973551"><ele>118</ele></trkpt>
+<trkpt lat="24.873411" lon="120.974268"><ele>119</ele></trkpt>
+<trkpt lat="24.872764" lon="120.974579"><ele>115</ele></trkpt>
+<trkpt lat="24.872091" lon="120.974838"><ele>121</ele></trkpt>
+<trkpt lat="24.871437" lon="120.975003"><ele>123</ele></trkpt>
+<trkpt lat="24.871025" lon="120.975653"><ele>120</ele></trkpt>
+<trkpt lat="24.870548" lon="120.976170"><ele>122</ele></trkpt>
+<trkpt lat="24.869831" lon="120.976155"><ele>120</ele></trkpt>
+<trkpt lat="24.869408" lon="120.976745"><ele>123</ele></trkpt>
+<trkpt lat="24.868961" lon="120.977315"><ele>114</ele></trkpt>
+<trkpt lat="24.868541" lon="120.977944"><ele>109</ele></trkpt>
+<trkpt lat="24.867948" lon="120.978388"><ele>101</ele></trkpt>
 <trkpt lat="24.867778" lon="120.978334"><ele>95</ele></trkpt>
 </trkseg>
 <trkseg>
 <trkpt lat="24.873330" lon="120.966461"><ele>46</ele></trkpt>
-<trkpt lat="24.873354" lon="120.966355"><ele>44</ele></trkpt>
-<trkpt lat="24.872816" lon="120.966599"><ele>54</ele></trkpt>
-<trkpt lat="24.873029" lon="120.967228"><ele>66</ele></trkpt>
-<trkpt lat="24.873437" lon="120.967741"><ele>70</ele></trkpt>
+<trkpt lat="24.873386" lon="120.966346"><ele>45</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

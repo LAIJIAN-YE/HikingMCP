@@ -1,7 +1,7 @@
 {
  "source": "溫泉位置：© OpenStreetMap contributors（ODbL）natural=hot_spring；路網同上；海拔：SRTM 30 m（OpenTopoData）",
  "note": "野溪溫泉多位於溪谷，常因颱風、豪雨、落石、林道中斷或私有地、保護區而封閉，OSM 標記不代表可以進入。路線為「可開車抵達的道路 → 溫泉」的最短步行路徑估算（單程），往往需要溯溪或涉水，實際路況請查當地公所、林業署或國家公園公告。",
- "built_at": "2026-11-27",
+ "built_at": "2026-12-02",
  "springs": [
   {
    "id": "n7475444486",
@@ -715,10 +715,10 @@
      "label": "芃芃溫泉溪床路徑 (不定)",
      "trail_name": "芃芃溫泉溪床路徑 (不定)",
      "road_name": "",
-     "distance_km": 1.16,
-     "ascent_m": 67,
-     "descent_m": 41,
-     "max_ele_m": 356,
+     "distance_km": 1.02,
+     "ascent_m": 44,
+     "descent_m": 18,
+     "max_ele_m": 346,
      "start_ele_m": 320,
      "end_ele_m": 346,
      "trailhead": {
@@ -745,13 +745,13 @@
    "routes": [
     {
      "file": "hs-4394331229.gpx",
-     "label": "芃芃溫泉溪床路徑 (不定)",
-     "trail_name": "芃芃溫泉溪床路徑 (不定)",
+     "label": "堤上步道",
+     "trail_name": "堤上步道",
      "road_name": "",
-     "distance_km": 1.1,
-     "ascent_m": 53,
-     "descent_m": 41,
-     "max_ele_m": 356,
+     "distance_km": 0.69,
+     "ascent_m": 29,
+     "descent_m": 18,
+     "max_ele_m": 336,
      "start_ele_m": 320,
      "end_ele_m": 331,
      "trailhead": {
@@ -2674,26 +2674,7 @@
    "access_no": false,
    "osm_note": "",
    "water": "",
-   "fee": "",
-   "routes": [
-    {
-     "file": "hs-4268556789.gpx",
-     "label": "由下里路",
-     "trail_name": "",
-     "road_name": "下里路",
-     "distance_km": 0.23,
-     "ascent_m": 5,
-     "descent_m": 45,
-     "max_ele_m": 233,
-     "start_ele_m": 233,
-     "end_ele_m": 193,
-     "trailhead": {
-      "lat": 22.892169,
-      "lon": 121.073246
-     },
-     "road_to_summit": false
-    }
-   ]
+   "fee": ""
   },
   {
    "id": "n4108266265",
@@ -2707,26 +2688,7 @@
    "access_no": false,
    "osm_note": "",
    "water": "",
-   "fee": "",
-   "routes": [
-    {
-     "file": "hs-4108266265.gpx",
-     "label": "路線 1",
-     "trail_name": "",
-     "road_name": "",
-     "distance_km": 0.11,
-     "ascent_m": 0,
-     "descent_m": 3,
-     "max_ele_m": 187,
-     "start_ele_m": 187,
-     "end_ele_m": 184,
-     "trailhead": {
-      "lat": 22.890045,
-      "lon": 121.07001
-     },
-     "road_to_summit": true
-    }
-   ]
+   "fee": ""
   },
   {
    "id": "n4275325690",
@@ -2740,26 +2702,7 @@
    "access_no": false,
    "osm_note": "",
    "water": "",
-   "fee": "",
-   "routes": [
-    {
-     "file": "hs-4275325690.gpx",
-     "label": "路線 1",
-     "trail_name": "",
-     "road_name": "",
-     "distance_km": 0.07,
-     "ascent_m": 0,
-     "descent_m": 0,
-     "max_ele_m": 187,
-     "start_ele_m": 187,
-     "end_ele_m": 185,
-     "trailhead": {
-      "lat": 22.890045,
-      "lon": 121.07001
-     },
-     "road_to_summit": true
-    }
-   ]
+   "fee": ""
   },
   {
    "id": "n10582240055",
@@ -2773,60 +2716,7 @@
    "access_no": false,
    "osm_note": "",
    "water": "",
-   "fee": "",
-   "routes": [
-    {
-     "file": "hs-10582240055.gpx",
-     "label": "情人谷聯絡道",
-     "trail_name": "情人谷聯絡道",
-     "road_name": "茂林巷",
-     "distance_km": 0.72,
-     "ascent_m": 3,
-     "descent_m": 54,
-     "max_ele_m": 254,
-     "start_ele_m": 254,
-     "end_ele_m": 204,
-     "trailhead": {
-      "lat": 22.88585,
-      "lon": 120.663333
-     },
-     "road_to_summit": false
-    },
-    {
-     "file": "hs-10582240055-2.gpx",
-     "label": "情人谷聯絡道",
-     "trail_name": "情人谷聯絡道",
-     "road_name": "",
-     "distance_km": 1.05,
-     "ascent_m": 54,
-     "descent_m": 34,
-     "max_ele_m": 204,
-     "start_ele_m": 184,
-     "end_ele_m": 204,
-     "trailhead": {
-      "lat": 22.878315,
-      "lon": 120.667047
-     },
-     "road_to_summit": false
-    },
-    {
-     "file": "hs-10582240055-3.gpx",
-     "label": "情人谷聯絡道",
-     "trail_name": "情人谷聯絡道",
-     "road_name": "茂林巷",
-     "distance_km": 2.36,
-     "ascent_m": 55,
-     "descent_m": 27,
-     "max_ele_m": 204,
-     "start_ele_m": 170,
-     "end_ele_m": 204,
-     "trailhead": {
-      "lat": 22.88221,
-      "lon": 120.650521
-     },
-     "road_to_summit": false
-    }
-   ]
+   "fee": ""
   },
   {
    "id": "n4104133946",

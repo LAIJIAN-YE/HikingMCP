@@ -6,7 +6,7 @@
 <link href="https://www.openstreetmap.org/way/330795838"><text>OpenStreetMap way 330795838</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.002190" lon="121.324820"><name>登山口（低端）</name></wpt>
+<wpt lat="25.001924" lon="121.324200"><name>登山口（低端）</name></wpt>
 <trk><name>全齡友善步道</name>
 <trkseg>
 <trkpt lat="25.002768" lon="121.327355"><ele>124</ele></trkpt>
@@ -15,9 +15,8 @@
 <trkpt lat="25.001576" lon="121.327948"><ele>127</ele></trkpt>
 </trkseg>
 <trkseg>
-<trkpt lat="25.001988" lon="121.324200"><ele>105</ele></trkpt>
-<trkpt lat="25.002096" lon="121.324790"><ele>109</ele></trkpt>
-<trkpt lat="25.002219" lon="121.324851"><ele>110</ele></trkpt>
+<trkpt lat="25.002250" lon="121.325165"><ele>111</ele></trkpt>
+<trkpt lat="25.002074" lon="121.324445"><ele>105</ele></trkpt>
 <trkpt lat="25.001988" lon="121.324200"><ele>105</ele></trkpt>
 </trkseg>
 <trkseg>
@@ -30,22 +29,27 @@
 <trkpt lat="25.001410" lon="121.328861"><ele>145</ele></trkpt>
 <trkpt lat="25.001778" lon="121.328179"><ele>132</ele></trkpt>
 <trkpt lat="25.002146" lon="121.327496"><ele>127</ele></trkpt>
-<trkpt lat="25.002440" lon="121.327269"><ele>124</ele></trkpt>
-<trkpt lat="25.001987" lon="121.327886"><ele>129</ele></trkpt>
-<trkpt lat="25.001449" lon="121.328371"><ele>137</ele></trkpt>
-<trkpt lat="25.001571" lon="121.328122"><ele>130</ele></trkpt>
-<trkpt lat="25.002081" lon="121.328304"><ele>136</ele></trkpt>
-<trkpt lat="25.001657" lon="121.328945"><ele>151</ele></trkpt>
-<trkpt lat="25.001426" lon="121.328766"><ele>144</ele></trkpt>
-<trkpt lat="25.001523" lon="121.327987"><ele>127</ele></trkpt>
-<trkpt lat="25.002016" lon="121.327743"><ele>128</ele></trkpt>
-<trkpt lat="25.001978" lon="121.328386"><ele>138</ele></trkpt>
-<trkpt lat="25.001405" lon="121.328867"><ele>145</ele></trkpt>
-<trkpt lat="25.001120" lon="121.328695"><ele>141</ele></trkpt>
-<trkpt lat="25.001534" lon="121.328047"><ele>128</ele></trkpt>
-<trkpt lat="25.001949" lon="121.327398"><ele>124</ele></trkpt>
-<trkpt lat="25.002364" lon="121.326749"><ele>118</ele></trkpt>
-<trkpt lat="25.002315" lon="121.326023"><ele>113</ele></trkpt>
+<trkpt lat="25.002514" lon="121.326936"><ele>119</ele></trkpt>
+<trkpt lat="25.002371" lon="121.326158"><ele>115</ele></trkpt>
+<trkpt lat="25.002228" lon="121.325380"><ele>110</ele></trkpt>
+<trkpt lat="25.002030" lon="121.324649"><ele>107</ele></trkpt>
+<trkpt lat="25.001924" lon="121.324200"><ele>105</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.001229" lon="121.328341"><ele>133</ele></trkpt>
+<trkpt lat="25.001801" lon="121.328206"><ele>132</ele></trkpt>
+<trkpt lat="25.001799" lon="121.328137"><ele>131</ele></trkpt>
+<trkpt lat="25.001498" lon="121.328446"><ele>139</ele></trkpt>
+<trkpt lat="25.001531" lon="121.329217"><ele>159</ele></trkpt>
+<trkpt lat="25.001522" lon="121.328462"><ele>139</ele></trkpt>
+<trkpt lat="25.001738" lon="121.327797"><ele>127</ele></trkpt>
+<trkpt lat="25.002120" lon="121.328029"><ele>131</ele></trkpt>
+<trkpt lat="25.001755" lon="121.328573"><ele>142</ele></trkpt>
+<trkpt lat="25.001182" lon="121.329031"><ele>152</ele></trkpt>
+<trkpt lat="25.001281" lon="121.328443"><ele>137</ele></trkpt>
+<trkpt lat="25.001696" lon="121.327794"><ele>126</ele></trkpt>
+<trkpt lat="25.002110" lon="121.327146"><ele>121</ele></trkpt>
+<trkpt lat="25.002439" lon="121.326485"><ele>118</ele></trkpt>
 <trkpt lat="25.002323" lon="121.325877"><ele>112</ele></trkpt>
 </trkseg>
 <trkseg>
@@ -58,7 +62,8 @@
 <trkpt lat="25.002087" lon="121.326922"><ele>119</ele></trkpt>
 <trkpt lat="25.002234" lon="121.326145"><ele>113</ele></trkpt>
 <trkpt lat="25.002281" lon="121.325373"><ele>111</ele></trkpt>
-<trkpt lat="25.002190" lon="121.324820"><ele>109</ele></trkpt>
+<trkpt lat="25.002119" lon="121.324614"><ele>107</ele></trkpt>
+<trkpt lat="25.001924" lon="121.324200"><ele>105</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>園區步道(收費)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/581426755"><text>OpenStreetMap way 581426755</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.947809" lon="121.350418"><name>登山口（低端）</name></wpt>
+<trk><name>園區步道(收費)</name>
+<trkseg>
+<trkpt lat="24.949254" lon="121.351735"><ele>45</ele></trkpt>
+<trkpt lat="24.948815" lon="121.351390"><ele>44</ele></trkpt>
+<trkpt lat="24.948417" lon="121.350948"><ele>46</ele></trkpt>
+<trkpt lat="24.947787" lon="121.350781"><ele>44</ele></trkpt>
+<trkpt lat="24.947186" lon="121.350501"><ele>43</ele></trkpt>
+<trkpt lat="24.946592" lon="121.350113"><ele>40</ele></trkpt>
+<trkpt lat="24.946452" lon="121.349465"><ele>43</ele></trkpt>
+<trkpt lat="24.946559" lon="121.349929"><ele>41</ele></trkpt>
+<trkpt lat="24.946097" lon="121.349883"><ele>42</ele></trkpt>
+<trkpt lat="24.946503" lon="121.349525"><ele>43</ele></trkpt>
+<trkpt lat="24.947133" lon="121.349761"><ele>42</ele></trkpt>
+<trkpt lat="24.947703" lon="121.350165"><ele>43</ele></trkpt>
+<trkpt lat="24.948020" lon="121.350877"><ele>45</ele></trkpt>
+<trkpt lat="24.948048" lon="121.350321"><ele>42</ele></trkpt>
+<trkpt lat="24.947809" lon="121.350418"><ele>43</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -6,15 +6,15 @@
 <link href="https://www.openstreetmap.org/way/1474383420"><text>OpenStreetMap way 1474383420</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.087003" lon="121.360038"><name>登山口（低端）</name></wpt>
+<wpt lat="25.087020" lon="121.360033"><name>登山口（低端）</name></wpt>
 <trk><name>雪花步道</name>
 <trkseg>
 <trkpt lat="25.085846" lon="121.360566"><ele>243</ele></trkpt>
 <trkpt lat="25.085347" lon="121.360441"><ele>240</ele></trkpt>
 <trkpt lat="25.085494" lon="121.359714"><ele>228</ele></trkpt>
 <trkpt lat="25.086182" lon="121.359738"><ele>225</ele></trkpt>
-<trkpt lat="25.086853" lon="121.359945"><ele>215</ele></trkpt>
-<trkpt lat="25.087003" lon="121.360038"><ele>213</ele></trkpt>
+<trkpt lat="25.086852" lon="121.359918"><ele>215</ele></trkpt>
+<trkpt lat="25.087020" lon="121.360033"><ele>212</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>
