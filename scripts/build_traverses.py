@@ -48,11 +48,46 @@ TRAVERSES = [
     # id 9 曾用於那結山－外那結山（OSM 沒有外那結山），不要重用
     {"id": 10, "name": "加里山－哈堪尼山縱走", "stops": [["哈堪尼山"], ["加里山"]], "bbox": (24.48, 120.98, 24.62, 121.15)},
     {"id": 11, "name": "鳶嘴稍來縱走", "stops": [["鳶嘴山"], ["稍來山"]], "bbox": (24.18, 120.92, 24.32, 121.06)},
+    # 北部
+    {"id": 12, "name": "大崙頭山－大崙尾山縱走", "stops": [["大崙頭山"], ["大崙尾山"]], "bbox": (25.08, 121.55, 25.13, 121.61)},
+    {"id": 13, "name": "猴山岳－二格山縱走", "stops": [["猴山岳"], ["二格山"]], "bbox": (24.95, 121.58, 25.0, 121.64)},
+    {"id": 14, "name": "天上山－五城山縱走", "stops": [["天上山"], ["五城山"]], "bbox": (24.93, 121.43, 24.97, 121.49)},
+    {"id": 15, "name": "牛埔頭山－南勢角山縱走（烘爐地）", "stops": [["牛埔頭山"], ["南勢角山"]], "bbox": (24.95, 121.46, 24.99, 121.51)},
+    {"id": 16, "name": "白雞山－雞罩山縱走", "stops": [["白雞山"], ["雞罩山"]], "bbox": (24.87, 121.39, 24.91, 121.43)},
+    {"id": 17, "name": "金面山－白石山縱走", "stops": [["金面山"], ["白石山"]], "bbox": (24.84, 121.3, 24.88, 121.35)},
+    {"id": 18, "name": "姜子寮山－五分山縱走", "stops": [["姜子寮山"], ["五分山"]], "bbox": (25.03, 121.7, 25.09, 121.8)},
+    {"id": 19, "name": "東眼山－拉卡山縱走", "stops": [["東眼山"], ["拉卡山"]], "bbox": (24.79, 121.4, 24.84, 121.46)},
+    {"id": 20, "name": "拉拉山－塔曼山縱走", "stops": [["拉拉山"], ["塔曼山"]], "bbox": (24.69, 121.41, 24.75, 121.47)},
+    {"id": 21, "name": "飛鳳山系縱走（石壁潭山、飛鳳山、中坑山）", "stops": [["石壁潭山"], ["飛鳳山"], ["中坑山"]],
+     "bbox": (24.74, 121.09, 24.78, 121.13)},
+    # 中部
+    {"id": 22, "name": "向天湖山－光天高山縱走", "stops": [["向天湖山"], ["光天高山"]], "bbox": (24.55, 121.0, 24.59, 121.05)},
+    {"id": 23, "name": "細道邦山－馬那邦山縱走", "stops": [["細道邦山"], ["馬那邦山"]], "bbox": (24.35, 120.89, 24.4, 120.93)},
+    {"id": 24, "name": "頭嵙山－二嵙山縱走", "stops": [["頭嵙山"], ["二嵙山"]], "bbox": (24.16, 120.78, 24.21, 120.82)},
+    # 南部
+    {"id": 25, "name": "大凍山－霹靂山縱走", "stops": [["大凍山"], ["霹靂山"]], "bbox": (23.48, 120.69, 23.52, 120.74)},
+    {"id": 26, "name": "太平山－梨子腳山縱走（太平雲梯）", "stops": [["太平山"], ["梨子腳山"]], "bbox": (23.55, 120.59, 23.58, 120.62)},
+    {"id": 27, "name": "大崗山－小崗山縱走", "stops": [["大崗山"], ["小崗山"]], "bbox": (22.8, 120.32, 22.86, 120.36)},
+    # 東部（宜蘭、花蓮、台東）
+    {"id": 28, "name": "五峰旗山－鵲子山縱走", "stops": [["五峰旗山"], ["鵲子山"]], "bbox": (24.83, 121.73, 24.87, 121.78)},
+    {"id": 29, "name": "三角崙山－五峰旗山縱走（抹茶山）", "stops": [["三角崙山"], ["北五峰旗山"], ["五峰旗山"]],
+     "bbox": (24.83, 121.72, 24.87, 121.77)},
+    {"id": 30, "name": "鶯子嶺－石坑山縱走", "stops": [["鶯子嶺"], ["石坑山", "石空山"]], "bbox": (24.89, 121.8, 24.92, 121.85)},
+    {"id": 31, "name": "灣潭山－鶯子嶺縱走", "stops": [["灣潭山"], ["鶯子嶺"]], "bbox": (24.9, 121.8, 24.96, 121.83)},
+    {"id": 32, "name": "大礁溪山－小礁溪山縱走", "stops": [["大礁溪山"], ["小礁溪山"]], "bbox": (24.81, 121.64, 24.83, 121.68)},
+    {"id": 33, "name": "七星嶺－蘇澳山縱走", "stops": [["七星嶺"], ["蘇澳山"]], "bbox": (24.59, 121.83, 24.61, 121.86)},
+    {"id": 34, "name": "舊寮山－新寮山縱走", "stops": [["舊寮山"], ["新寮山"]], "bbox": (24.58, 121.72, 24.61, 121.76)},
+    {"id": 35, "name": "加禮宛山－北加禮宛山縱走", "stops": [["加禮宛山"], ["北加禮宛山"]], "bbox": (24.03, 121.55, 24.07, 121.58)},
+    {"id": 36, "name": "初音山－初音山東峰縱走", "stops": [["初音山"], ["初音山東峰"]], "bbox": (23.96, 121.52, 23.98, 121.55)},
+    {"id": 37, "name": "立霧山－大禮山縱走", "stops": [["立霧山"], ["大禮山"]], "bbox": (24.16, 121.6, 24.19, 121.65)},
+    {"id": 38, "name": "砂卡噹山－大禮山縱走", "stops": [["砂卡噹山"], ["大禮山"]], "bbox": (24.16, 121.6, 24.17, 121.63)},
+    {"id": 39, "name": "利基利基山－西加路蘭山縱走", "stops": [["利基利基山"], ["西加路蘭山"]], "bbox": (22.8, 121.14, 22.82, 121.18)},
 ]
 
 DETOUR = 3.0          # 山頭之間路線長度 ≤ 直線 × 3 + 1 公里
 DETOUR_ADD_M = 1000
 CAR_COST = 2.0        # 車道成本加倍：盡量走步道
+MAX_CAR_SHARE = 0.4   # 山頭之間超過 4 成是車道就不算縱走，不收
 STEP_M = 60
 MAX_PTS = 400
 
@@ -79,12 +114,16 @@ def pick_chain(t: dict, found: dict[str, list[dict]]) -> list[dict] | None:
     s, w, n, e = t["bbox"]
     options = []
     for stop in t["stops"]:
-        c = [p for name in stop for p in found.get(name, []) if s <= p["lat"] <= n and w <= p["lon"] <= e]
+        c = list({p["id"]: p for name in stop for p in found.get(name, []) if s <= p["lat"] <= n and w <= p["lon"] <= e}.values())
         if not c:
             print(f"  {t['name']}：找不到 {'／'.join(stop)}")
             return None
         options.append(c)
-    best = min(itertools.product(*options),
+    chains = [ch for ch in itertools.product(*options) if len({p["id"] for p in ch}) == len(ch)]   # 同一座山不重複當兩站
+    if not chains:
+        print(f"  {t['name']}：山頭重複，無法組成路線")
+        return None
+    best = min(chains,
                key=lambda ch: sum(bt.hav((a["lat"], a["lon"]), (b["lat"], b["lon"])) for a, b in zip(ch, ch[1:])))
     return list(best)
 
@@ -129,9 +168,13 @@ def walk(ways: list[dict], a: tuple[float, float], b: tuple[float, float]) -> li
     path = [g]
     while path[-1] != s:
         path.append(prev[path[-1]])
-    pts = [a] + [pos[x] for x in reversed(path)] + [b]
+    nodes = list(reversed(path))
+    pts = [a] + [pos[x] for x in nodes] + [b]
     length = sum(bt.hav(p, q) for p, q in zip(pts, pts[1:]))
     if length > bt.hav(a, b) * DETOUR + DETOUR_ADD_M:
+        return None
+    on_car = sum(bt.hav(pos[x], pos[y]) for x, y in zip(nodes, nodes[1:]) if x in car and y in car)
+    if length and on_car / length > MAX_CAR_SHARE:
         return None
     return pts
 
@@ -152,7 +195,7 @@ def build_one(t: dict, chain: list[dict]) -> list[tuple[float, float]] | None:
     for a, b in zip(peaks, peaks[1:]):
         leg = walk(ways, a, b)
         if not leg:
-            print(f"  {t['name']}：{chain[peaks.index(a)]['name']} → {chain[peaks.index(b)]['name']} 路網不通或繞太遠")
+            print(f"  {t['name']}：{chain[peaks.index(a)]['name']} → {chain[peaks.index(b)]['name']} 路網不通、繞太遠或多半走車道")
             return None
         pts += leg[1:]
     pts += list(reversed(last[0]["pts"]))[1:]          # 最後一座山頭 → 登山口

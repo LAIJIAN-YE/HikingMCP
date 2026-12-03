@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>白雞山－雞罩山縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2367479494"><text>OpenStreetMap node 2367479494</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.889744" lon="121.404236"><name>登山口（起點）</name></wpt>
+<wpt lat="24.891704" lon="121.407687"><name>白雞山</name></wpt>
+<wpt lat="24.888232" lon="121.410617"><name>雞罩山</name></wpt>
+<wpt lat="24.889744" lon="121.404236"><name>登山口（終點）</name></wpt>
+<trk><name>白雞山－雞罩山縱走</name>
+<trkseg>
+<trkpt lat="24.889744" lon="121.404236"><ele>643</ele></trkpt>
+<trkpt lat="24.890280" lon="121.404307"><ele>648</ele></trkpt>
+<trkpt lat="24.890740" lon="121.404208"><ele>657</ele></trkpt>
+<trkpt lat="24.891044" lon="121.404620"><ele>671</ele></trkpt>
+<trkpt lat="24.891289" lon="121.405137"><ele>686</ele></trkpt>
+<trkpt lat="24.891296" lon="121.405716"><ele>703</ele></trkpt>
+<trkpt lat="24.891217" lon="121.406292"><ele>717</ele></trkpt>
+<trkpt lat="24.891333" lon="121.406870"><ele>728</ele></trkpt>
+<trkpt lat="24.891563" lon="121.407396"><ele>717</ele></trkpt>
+<trkpt lat="24.891598" lon="121.407453"><ele>715</ele></trkpt>
+<trkpt lat="24.891299" lon="121.406993"><ele>730</ele></trkpt>
+<trkpt lat="24.890760" lon="121.407015"><ele>721</ele></trkpt>
+<trkpt lat="24.890248" lon="121.407193"><ele>712</ele></trkpt>
+<trkpt lat="24.889835" lon="121.407546"><ele>712</ele></trkpt>
+<trkpt lat="24.889445" lon="121.407897"><ele>717</ele></trkpt>
+<trkpt lat="24.889297" lon="121.408469"><ele>728</ele></trkpt>
+<trkpt lat="24.889105" lon="121.408992"><ele>744</ele></trkpt>
+<trkpt lat="24.888823" lon="121.409392"><ele>753</ele></trkpt>
+<trkpt lat="24.888981" lon="121.409948"><ele>762</ele></trkpt>
+<trkpt lat="24.888825" lon="121.410326"><ele>760</ele></trkpt>
+<trkpt lat="24.888353" lon="121.410596"><ele>768</ele></trkpt>
+<trkpt lat="24.888520" lon="121.410543"><ele>765</ele></trkpt>
+<trkpt lat="24.888995" lon="121.410280"><ele>758</ele></trkpt>
+<trkpt lat="24.888888" lon="121.409788"><ele>760</ele></trkpt>
+<trkpt lat="24.888799" lon="121.409206"><ele>751</ele></trkpt>
+<trkpt lat="24.889231" lon="121.408859"><ele>739</ele></trkpt>
+<trkpt lat="24.889345" lon="121.408284"><ele>723</ele></trkpt>
+<trkpt lat="24.889575" lon="121.407809"><ele>715</ele></trkpt>
+<trkpt lat="24.889950" lon="121.407401"><ele>711</ele></trkpt>
+<trkpt lat="24.890413" lon="121.407129"><ele>713</ele></trkpt>
+<trkpt lat="24.890935" lon="121.407013"><ele>725</ele></trkpt>
+<trkpt lat="24.891331" lon="121.406848"><ele>728</ele></trkpt>
+<trkpt lat="24.891217" lon="121.406270"><ele>717</ele></trkpt>
+<trkpt lat="24.891304" lon="121.405696"><ele>703</ele></trkpt>
+<trkpt lat="24.891283" lon="121.405116"><ele>686</ele></trkpt>
+<trkpt lat="24.891031" lon="121.404603"><ele>670</ele></trkpt>
+<trkpt lat="24.890728" lon="121.404226"><ele>657</ele></trkpt>
+<trkpt lat="24.890260" lon="121.404306"><ele>648</ele></trkpt>
+<trkpt lat="24.889744" lon="121.404236"><ele>643</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

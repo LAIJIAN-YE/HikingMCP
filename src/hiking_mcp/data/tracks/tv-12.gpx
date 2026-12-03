@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大崙頭山－大崙尾山縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/1662377765"><text>OpenStreetMap node 1662377765</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.106107" lon="121.583719"><name>登山口（起點）</name></wpt>
+<wpt lat="25.108831" lon="121.585323"><name>大崙頭山</name></wpt>
+<wpt lat="25.106385" lon="121.573519"><name>大崙尾山</name></wpt>
+<wpt lat="25.105705" lon="121.579108"><name>登山口（終點）</name></wpt>
+<trk><name>大崙頭山－大崙尾山縱走</name>
+<trkseg>
+<trkpt lat="25.106107" lon="121.583719"><ele>389</ele></trkpt>
+<trkpt lat="25.106246" lon="121.584277"><ele>398</ele></trkpt>
+<trkpt lat="25.106482" lon="121.584811"><ele>407</ele></trkpt>
+<trkpt lat="25.106836" lon="121.585190"><ele>417</ele></trkpt>
+<trkpt lat="25.107333" lon="121.585187"><ele>437</ele></trkpt>
+<trkpt lat="25.107850" lon="121.585160"><ele>451</ele></trkpt>
+<trkpt lat="25.108336" lon="121.585331"><ele>461</ele></trkpt>
+<trkpt lat="25.108854" lon="121.585328"><ele>464</ele></trkpt>
+<trkpt lat="25.109302" lon="121.585650"><ele>463</ele></trkpt>
+<trkpt lat="25.109620" lon="121.585759"><ele>461</ele></trkpt>
+<trkpt lat="25.109696" lon="121.585187"><ele>453</ele></trkpt>
+<trkpt lat="25.109712" lon="121.584635"><ele>435</ele></trkpt>
+<trkpt lat="25.109402" lon="121.584203"><ele>425</ele></trkpt>
+<trkpt lat="25.108940" lon="121.583909"><ele>419</ele></trkpt>
+<trkpt lat="25.108789" lon="121.583360"><ele>403</ele></trkpt>
+<trkpt lat="25.108851" lon="121.582790"><ele>384</ele></trkpt>
+<trkpt lat="25.108477" lon="121.582428"><ele>374</ele></trkpt>
+<trkpt lat="25.108445" lon="121.582025"><ele>361</ele></trkpt>
+<trkpt lat="25.108333" lon="121.581455"><ele>343</ele></trkpt>
+<trkpt lat="25.108720" lon="121.581076"><ele>329</ele></trkpt>
+<trkpt lat="25.108722" lon="121.580752"><ele>325</ele></trkpt>
+<trkpt lat="25.108329" lon="121.580431"><ele>330</ele></trkpt>
+<trkpt lat="25.108703" lon="121.580093"><ele>335</ele></trkpt>
+<trkpt lat="25.108699" lon="121.579613"><ele>344</ele></trkpt>
+<trkpt lat="25.108368" lon="121.579149"><ele>346</ele></trkpt>
+<trkpt lat="25.108099" lon="121.578633"><ele>356</ele></trkpt>
+<trkpt lat="25.107694" lon="121.578256"><ele>368</ele></trkpt>
+<trkpt lat="25.107262" lon="121.577913"><ele>379</ele></trkpt>
+<trkpt lat="25.107046" lon="121.577381"><ele>384</ele></trkpt>
+<trkpt lat="25.106812" lon="121.576915"><ele>388</ele></trkpt>
+<trkpt lat="25.106747" lon="121.576366"><ele>393</ele></trkpt>
+<trkpt lat="25.106796" lon="121.575779"><ele>400</ele></trkpt>
+<trkpt lat="25.106912" lon="121.575207"><ele>412</ele></trkpt>
+<trkpt lat="25.106808" lon="121.574636"><ele>431</ele></trkpt>
+<trkpt lat="25.106589" lon="121.574103"><ele>444</ele></trkpt>
+<trkpt lat="25.106359" lon="121.573576"><ele>448</ele></trkpt>
+<trkpt lat="25.106547" lon="121.573984"><ele>445</ele></trkpt>
+<trkpt lat="25.106728" lon="121.574544"><ele>434</ele></trkpt>
+<trkpt lat="25.106902" lon="121.575079"><ele>416</ele></trkpt>
+<trkpt lat="25.106811" lon="121.575652"><ele>403</ele></trkpt>
+<trkpt lat="25.106777" lon="121.576242"><ele>394</ele></trkpt>
+<trkpt lat="25.106617" lon="121.576731"><ele>390</ele></trkpt>
+<trkpt lat="25.106254" lon="121.577117"><ele>384</ele></trkpt>
+<trkpt lat="25.105857" lon="121.577513"><ele>380</ele></trkpt>
+<trkpt lat="25.105708" lon="121.577947"><ele>377</ele></trkpt>
+<trkpt lat="25.105708" lon="121.578542"><ele>371</ele></trkpt>
+<trkpt lat="25.105705" lon="121.579108"><ele>370</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

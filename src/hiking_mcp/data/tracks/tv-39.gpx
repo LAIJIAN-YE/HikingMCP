@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>利基利基山－西加路蘭山縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2482609223"><text>OpenStreetMap node 2482609223</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="22.810353" lon="121.151385"><name>登山口（起點）</name></wpt>
+<wpt lat="22.810395" lon="121.151197"><name>利基利基山</name></wpt>
+<wpt lat="22.815068" lon="121.171365"><name>西加路蘭山</name></wpt>
+<wpt lat="22.805135" lon="121.155301"><name>登山口（終點）</name></wpt>
+<trk><name>利基利基山－西加路蘭山縱走</name>
+<trkseg>
+<trkpt lat="22.810353" lon="121.151385"><ele>237</ele></trkpt>
+<trkpt lat="22.810179" lon="121.151448"><ele>236</ele></trkpt>
+<trkpt lat="22.809701" lon="121.151715"><ele>232</ele></trkpt>
+<trkpt lat="22.809243" lon="121.152023"><ele>232</ele></trkpt>
+<trkpt lat="22.808729" lon="121.152201"><ele>229</ele></trkpt>
+<trkpt lat="22.808202" lon="121.152319"><ele>224</ele></trkpt>
+<trkpt lat="22.807663" lon="121.152346"><ele>223</ele></trkpt>
+<trkpt lat="22.807129" lon="121.152392"><ele>220</ele></trkpt>
+<trkpt lat="22.806844" lon="121.152845"><ele>220</ele></trkpt>
+<trkpt lat="22.806635" lon="121.153382"><ele>215</ele></trkpt>
+<trkpt lat="22.806343" lon="121.153874"><ele>209</ele></trkpt>
+<trkpt lat="22.806017" lon="121.154341"><ele>205</ele></trkpt>
+<trkpt lat="22.805691" lon="121.154805"><ele>204</ele></trkpt>
+<trkpt lat="22.805292" lon="121.155197"><ele>198</ele></trkpt>
+<trkpt lat="22.805462" lon="121.155453"><ele>198</ele></trkpt>
+<trkpt lat="22.805874" lon="121.155803"><ele>197</ele></trkpt>
+<trkpt lat="22.806253" lon="121.156218"><ele>191</ele></trkpt>
+<trkpt lat="22.806557" lon="121.156702"><ele>187</ele></trkpt>
+<trkpt lat="22.806858" lon="121.157187"><ele>183</ele></trkpt>
+<trkpt lat="22.807160" lon="121.157672"><ele>182</ele></trkpt>
+<trkpt lat="22.807449" lon="121.158164"><ele>180</ele></trkpt>
+<trkpt lat="22.807570" lon="121.158732"><ele>181</ele></trkpt>
+<trkpt lat="22.807813" lon="121.159239"><ele>185</ele></trkpt>
+<trkpt lat="22.808286" lon="121.159489"><ele>190</ele></trkpt>
+<trkpt lat="22.808690" lon="121.159804"><ele>193</ele></trkpt>
+<trkpt lat="22.808959" lon="121.160306"><ele>195</ele></trkpt>
+<trkpt lat="22.808963" lon="121.160880"><ele>195</ele></trkpt>
+<trkpt lat="22.809045" lon="121.161433"><ele>190</ele></trkpt>
+<trkpt lat="22.809295" lon="121.161952"><ele>185</ele></trkpt>
+<trkpt lat="22.809579" lon="121.162450"><ele>179</ele></trkpt>
+<trkpt lat="22.809873" lon="121.162941"><ele>177</ele></trkpt>
+<trkpt lat="22.810166" lon="121.163432"><ele>171</ele></trkpt>
+<trkpt lat="22.810445" lon="121.163933"><ele>169</ele></trkpt>
+<trkpt lat="22.810621" lon="121.164480"><ele>168</ele></trkpt>
+<trkpt lat="22.810889" lon="121.164962"><ele>168</ele></trkpt>
+<trkpt lat="22.811199" lon="121.165428"><ele>163</ele></trkpt>
+<trkpt lat="22.811486" lon="121.165915"><ele>161</ele></trkpt>
+<trkpt lat="22.811720" lon="121.166433"><ele>162</ele></trkpt>
+<trkpt lat="22.811783" lon="121.167006"><ele>164</ele></trkpt>
+<trkpt lat="22.811883" lon="121.167579"><ele>165</ele></trkpt>
+<trkpt lat="22.812193" lon="121.168053"><ele>172</ele></trkpt>
+<trkpt lat="22.812404" lon="121.168571"><ele>180</ele></trkpt>
+<trkpt lat="22.812371" lon="121.169118"><ele>185</ele></trkpt>
+<trkpt lat="22.812844" lon="121.169294"><ele>189</ele></trkpt>
+<trkpt lat="22.813353" lon="121.169420"><ele>190</ele></trkpt>
+<trkpt lat="22.813872" lon="121.169491"><ele>194</ele></trkpt>
+<trkpt lat="22.814328" lon="121.169684"><ele>200</ele></trkpt>
+<trkpt lat="22.814614" lon="121.170105"><ele>199</ele></trkpt>
+<trkpt lat="22.814702" lon="121.170678"><ele>200</ele></trkpt>
+<trkpt lat="22.814737" lon="121.171254"><ele>206</ele></trkpt>
+<trkpt lat="22.814984" lon="121.171368"><ele>207</ele></trkpt>
+<trkpt lat="22.814750" lon="121.171072"><ele>205</ele></trkpt>
+<trkpt lat="22.814659" lon="121.170502"><ele>198</ele></trkpt>
+<trkpt lat="22.814614" lon="121.169923"><ele>201</ele></trkpt>
+<trkpt lat="22.814172" lon="121.169713"><ele>198</ele></trkpt>
+<trkpt lat="22.813710" lon="121.169473"><ele>192</ele></trkpt>
+<trkpt lat="22.813205" lon="121.169335"><ele>189</ele></trkpt>
+<trkpt lat="22.812679" lon="121.169329"><ele>187</ele></trkpt>
+<trkpt lat="22.812381" lon="121.168960"><ele>184</ele></trkpt>
+<trkpt lat="22.812339" lon="121.168410"><ele>178</ele></trkpt>
+<trkpt lat="22.812095" lon="121.167907"><ele>169</ele></trkpt>
+<trkpt lat="22.811842" lon="121.167403"><ele>165</ele></trkpt>
+<trkpt lat="22.811768" lon="121.166824"><ele>162</ele></trkpt>
+<trkpt lat="22.811667" lon="121.166261"><ele>162</ele></trkpt>
+<trkpt lat="22.811382" lon="121.165772"><ele>160</ele></trkpt>
+<trkpt lat="22.811132" lon="121.165264"><ele>166</ele></trkpt>
+<trkpt lat="22.810760" lon="121.164847"><ele>167</ele></trkpt>
+<trkpt lat="22.810582" lon="121.164303"><ele>169</ele></trkpt>
+<trkpt lat="22.810360" lon="121.163776"><ele>170</ele></trkpt>
+<trkpt lat="22.810075" lon="121.163279"><ele>173</ele></trkpt>
+<trkpt lat="22.809782" lon="121.162788"><ele>177</ele></trkpt>
+<trkpt lat="22.809490" lon="121.162296"><ele>182</ele></trkpt>
+<trkpt lat="22.809217" lon="121.161791"><ele>187</ele></trkpt>
+<trkpt lat="22.808972" lon="121.161270"><ele>192</ele></trkpt>
+<trkpt lat="22.808983" lon="121.160700"><ele>196</ele></trkpt>
+<trkpt lat="22.808901" lon="121.160136"><ele>194</ele></trkpt>
+<trkpt lat="22.808605" lon="121.159647"><ele>192</ele></trkpt>
+<trkpt lat="22.808123" lon="121.159446"><ele>188</ele></trkpt>
+<trkpt lat="22.807706" lon="121.159099"><ele>184</ele></trkpt>
+<trkpt lat="22.807544" lon="121.158552"><ele>181</ele></trkpt>
+<trkpt lat="22.807370" lon="121.158005"><ele>180</ele></trkpt>
+<trkpt lat="22.807066" lon="121.157522"><ele>182</ele></trkpt>
+<trkpt lat="22.806764" lon="121.157036"><ele>184</ele></trkpt>
+<trkpt lat="22.806463" lon="121.156551"><ele>188</ele></trkpt>
+<trkpt lat="22.806132" lon="121.156093"><ele>193</ele></trkpt>
+<trkpt lat="22.805775" lon="121.155656"><ele>199</ele></trkpt>
+<trkpt lat="22.805308" lon="121.155381"><ele>197</ele></trkpt>
+<trkpt lat="22.805135" lon="121.155301"><ele>196</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

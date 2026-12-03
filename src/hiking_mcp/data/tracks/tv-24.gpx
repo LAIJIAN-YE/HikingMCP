@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>頭嵙山－二嵙山縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/2110803156"><text>OpenStreetMap node 2110803156</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.185007" lon="120.795794"><name>登山口（起點）</name></wpt>
+<wpt lat="24.179365" lon="120.800146"><name>頭嵙山</name></wpt>
+<wpt lat="24.188642" lon="120.800228"><name>二嵙山</name></wpt>
+<wpt lat="24.185736" lon="120.801523"><name>登山口（終點）</name></wpt>
+<trk><name>頭嵙山－二嵙山縱走</name>
+<trkseg>
+<trkpt lat="24.185007" lon="120.795794"><ele>727</ele></trkpt>
+<trkpt lat="24.184498" lon="120.795935"><ele>744</ele></trkpt>
+<trkpt lat="24.184072" lon="120.796257"><ele>758</ele></trkpt>
+<trkpt lat="24.183680" lon="120.796614"><ele>773</ele></trkpt>
+<trkpt lat="24.183413" lon="120.797093"><ele>794</ele></trkpt>
+<trkpt lat="24.183027" lon="120.797365"><ele>798</ele></trkpt>
+<trkpt lat="24.182590" lon="120.797302"><ele>792</ele></trkpt>
+<trkpt lat="24.182230" lon="120.797689"><ele>789</ele></trkpt>
+<trkpt lat="24.181768" lon="120.797882"><ele>782</ele></trkpt>
+<trkpt lat="24.181472" lon="120.798310"><ele>784</ele></trkpt>
+<trkpt lat="24.180986" lon="120.798499"><ele>777</ele></trkpt>
+<trkpt lat="24.180569" lon="120.798766"><ele>782</ele></trkpt>
+<trkpt lat="24.180040" lon="120.798773"><ele>783</ele></trkpt>
+<trkpt lat="24.179795" lon="120.799058"><ele>801</ele></trkpt>
+<trkpt lat="24.179639" lon="120.799572"><ele>823</ele></trkpt>
+<trkpt lat="24.179516" lon="120.799918"><ele>840</ele></trkpt>
+<trkpt lat="24.179424" lon="120.799982"><ele>847</ele></trkpt>
+<trkpt lat="24.179548" lon="120.799685"><ele>831</ele></trkpt>
+<trkpt lat="24.179829" lon="120.799207"><ele>808</ele></trkpt>
+<trkpt lat="24.179967" lon="120.798872"><ele>788</ele></trkpt>
+<trkpt lat="24.180428" lon="120.798796"><ele>783</ele></trkpt>
+<trkpt lat="24.180846" lon="120.798519"><ele>775</ele></trkpt>
+<trkpt lat="24.181341" lon="120.798347"><ele>783</ele></trkpt>
+<trkpt lat="24.181685" lon="120.798005"><ele>784</ele></trkpt>
+<trkpt lat="24.182122" lon="120.797759"><ele>786</ele></trkpt>
+<trkpt lat="24.182482" lon="120.797400"><ele>793</ele></trkpt>
+<trkpt lat="24.182896" lon="120.797424"><ele>797</ele></trkpt>
+<trkpt lat="24.183407" lon="120.797447"><ele>799</ele></trkpt>
+<trkpt lat="24.183932" lon="120.797536"><ele>798</ele></trkpt>
+<trkpt lat="24.184307" lon="120.797941"><ele>792</ele></trkpt>
+<trkpt lat="24.184831" lon="120.798058"><ele>783</ele></trkpt>
+<trkpt lat="24.185291" lon="120.798349"><ele>778</ele></trkpt>
+<trkpt lat="24.185811" lon="120.798479"><ele>779</ele></trkpt>
+<trkpt lat="24.186229" lon="120.798780"><ele>772</ele></trkpt>
+<trkpt lat="24.186707" lon="120.799041"><ele>762</ele></trkpt>
+<trkpt lat="24.187126" lon="120.799393"><ele>762</ele></trkpt>
+<trkpt lat="24.187618" lon="120.799634"><ele>765</ele></trkpt>
+<trkpt lat="24.188068" lon="120.799957"><ele>770</ele></trkpt>
+<trkpt lat="24.188550" lon="120.800211"><ele>766</ele></trkpt>
+<trkpt lat="24.188304" lon="120.800097"><ele>768</ele></trkpt>
+<trkpt lat="24.187900" lon="120.800183"><ele>768</ele></trkpt>
+<trkpt lat="24.187527" lon="120.800604"><ele>755</ele></trkpt>
+<trkpt lat="24.187079" lon="120.800887"><ele>736</ele></trkpt>
+<trkpt lat="24.186677" lon="120.800870"><ele>720</ele></trkpt>
+<trkpt lat="24.186609" lon="120.800604"><ele>717</ele></trkpt>
+<trkpt lat="24.186185" lon="120.800866"><ele>697</ele></trkpt>
+<trkpt lat="24.185851" lon="120.801329"><ele>683</ele></trkpt>
+<trkpt lat="24.185736" lon="120.801523"><ele>678</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

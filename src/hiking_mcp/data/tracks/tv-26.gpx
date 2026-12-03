@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>太平山－梨子腳山縱走（太平雲梯）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/4129372626"><text>OpenStreetMap node 4129372626</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.562982" lon="120.603555"><name>登山口（起點）</name></wpt>
+<wpt lat="23.563908" lon="120.602401"><name>太平山</name></wpt>
+<wpt lat="23.567183" lon="120.608099"><name>梨子腳山</name></wpt>
+<wpt lat="23.564577" lon="120.605903"><name>登山口（終點）</name></wpt>
+<trk><name>太平山－梨子腳山縱走（太平雲梯）</name>
+<trkseg>
+<trkpt lat="23.562982" lon="120.603555"><ele>1044</ele></trkpt>
+<trkpt lat="23.562882" lon="120.602979"><ele>1053</ele></trkpt>
+<trkpt lat="23.563063" lon="120.602747"><ele>1066</ele></trkpt>
+<trkpt lat="23.563458" lon="120.603144"><ele>1078</ele></trkpt>
+<trkpt lat="23.563890" lon="120.603434"><ele>1084</ele></trkpt>
+<trkpt lat="23.563818" lon="120.603106"><ele>1089</ele></trkpt>
+<trkpt lat="23.564002" lon="120.602781"><ele>1092</ele></trkpt>
+<trkpt lat="23.563892" lon="120.602363"><ele>1093</ele></trkpt>
+<trkpt lat="23.564107" lon="120.602862"><ele>1091</ele></trkpt>
+<trkpt lat="23.564382" lon="120.603354"><ele>1091</ele></trkpt>
+<trkpt lat="23.564799" lon="120.603688"><ele>1093</ele></trkpt>
+<trkpt lat="23.565192" lon="120.604082"><ele>1087</ele></trkpt>
+<trkpt lat="23.565553" lon="120.604508"><ele>1082</ele></trkpt>
+<trkpt lat="23.565973" lon="120.604777"><ele>1074</ele></trkpt>
+<trkpt lat="23.566279" lon="120.605206"><ele>1068</ele></trkpt>
+<trkpt lat="23.566566" lon="120.605601"><ele>1070</ele></trkpt>
+<trkpt lat="23.566649" lon="120.606161"><ele>1089</ele></trkpt>
+<trkpt lat="23.566450" lon="120.606573"><ele>1105</ele></trkpt>
+<trkpt lat="23.566528" lon="120.606862"><ele>1120</ele></trkpt>
+<trkpt lat="23.566784" lon="120.607369"><ele>1149</ele></trkpt>
+<trkpt lat="23.567018" lon="120.607896"><ele>1159</ele></trkpt>
+<trkpt lat="23.567062" lon="120.607963"><ele>1160</ele></trkpt>
+<trkpt lat="23.566817" lon="120.607446"><ele>1151</ele></trkpt>
+<trkpt lat="23.566585" lon="120.606919"><ele>1125</ele></trkpt>
+<trkpt lat="23.566374" lon="120.606590"><ele>1105</ele></trkpt>
+<trkpt lat="23.566684" lon="120.606234"><ele>1092</ele></trkpt>
+<trkpt lat="23.566544" lon="120.605682"><ele>1074</ele></trkpt>
+<trkpt lat="23.566191" lon="120.605564"><ele>1069</ele></trkpt>
+<trkpt lat="23.565665" lon="120.605629"><ele>1055</ele></trkpt>
+<trkpt lat="23.565182" lon="120.605873"><ele>1043</ele></trkpt>
+<trkpt lat="23.564676" lon="120.605925"><ele>1032</ele></trkpt>
+<trkpt lat="23.564577" lon="120.605903"><ele>1029</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

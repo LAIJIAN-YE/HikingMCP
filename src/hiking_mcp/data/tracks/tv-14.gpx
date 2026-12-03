@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>天上山－五城山縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/5585899083"><text>OpenStreetMap node 5585899083</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.947863" lon="121.453726"><name>登山口（起點）</name></wpt>
+<wpt lat="24.946293" lon="121.456085"><name>天上山</name></wpt>
+<wpt lat="24.951139" lon="121.466003"><name>五城山</name></wpt>
+<wpt lat="24.955601" lon="121.469453"><name>登山口（終點）</name></wpt>
+<trk><name>天上山－五城山縱走</name>
+<trkseg>
+<trkpt lat="24.947863" lon="121.453726"><ele>304</ele></trkpt>
+<trkpt lat="24.947795" lon="121.454315"><ele>324</ele></trkpt>
+<trkpt lat="24.947638" lon="121.454862"><ele>342</ele></trkpt>
+<trkpt lat="24.947733" lon="121.455341"><ele>343</ele></trkpt>
+<trkpt lat="24.947231" lon="121.455451"><ele>359</ele></trkpt>
+<trkpt lat="24.946862" lon="121.455836"><ele>391</ele></trkpt>
+<trkpt lat="24.946372" lon="121.456052"><ele>407</ele></trkpt>
+<trkpt lat="24.946269" lon="121.456532"><ele>405</ele></trkpt>
+<trkpt lat="24.946139" lon="121.457089"><ele>400</ele></trkpt>
+<trkpt lat="24.946380" lon="121.457407"><ele>394</ele></trkpt>
+<trkpt lat="24.946761" lon="121.457633"><ele>372</ele></trkpt>
+<trkpt lat="24.947075" lon="121.458087"><ele>364</ele></trkpt>
+<trkpt lat="24.947361" lon="121.458582"><ele>355</ele></trkpt>
+<trkpt lat="24.947584" lon="121.459088"><ele>355</ele></trkpt>
+<trkpt lat="24.947733" lon="121.459526"><ele>366</ele></trkpt>
+<trkpt lat="24.947823" lon="121.460093"><ele>364</ele></trkpt>
+<trkpt lat="24.947761" lon="121.460681"><ele>359</ele></trkpt>
+<trkpt lat="24.947742" lon="121.461262"><ele>362</ele></trkpt>
+<trkpt lat="24.947344" lon="121.461654"><ele>375</ele></trkpt>
+<trkpt lat="24.947474" lon="121.462203"><ele>379</ele></trkpt>
+<trkpt lat="24.947720" lon="121.462724"><ele>373</ele></trkpt>
+<trkpt lat="24.948053" lon="121.462912"><ele>370</ele></trkpt>
+<trkpt lat="24.948427" lon="121.462837"><ele>367</ele></trkpt>
+<trkpt lat="24.948766" lon="121.463293"><ele>367</ele></trkpt>
+<trkpt lat="24.949130" lon="121.463701"><ele>367</ele></trkpt>
+<trkpt lat="24.949547" lon="121.464012"><ele>360</ele></trkpt>
+<trkpt lat="24.949831" lon="121.464518"><ele>358</ele></trkpt>
+<trkpt lat="24.950172" lon="121.464978"><ele>363</ele></trkpt>
+<trkpt lat="24.950573" lon="121.465358"><ele>374</ele></trkpt>
+<trkpt lat="24.950890" lon="121.465824"><ele>392</ele></trkpt>
+<trkpt lat="24.951193" lon="121.466090"><ele>397</ele></trkpt>
+<trkpt lat="24.951422" lon="121.466517"><ele>387</ele></trkpt>
+<trkpt lat="24.951557" lon="121.467055"><ele>370</ele></trkpt>
+<trkpt lat="24.951946" lon="121.467464"><ele>360</ele></trkpt>
+<trkpt lat="24.952328" lon="121.467324"><ele>355</ele></trkpt>
+<trkpt lat="24.952770" lon="121.467024"><ele>334</ele></trkpt>
+<trkpt lat="24.953149" lon="121.466999"><ele>328</ele></trkpt>
+<trkpt lat="24.953610" lon="121.467258"><ele>325</ele></trkpt>
+<trkpt lat="24.954055" lon="121.467549"><ele>319</ele></trkpt>
+<trkpt lat="24.954354" lon="121.468033"><ele>312</ele></trkpt>
+<trkpt lat="24.954572" lon="121.468573"><ele>294</ele></trkpt>
+<trkpt lat="24.954827" lon="121.468960"><ele>282</ele></trkpt>
+<trkpt lat="24.954630" lon="121.469276"><ele>278</ele></trkpt>
+<trkpt lat="24.955079" lon="121.469557"><ele>272</ele></trkpt>
+<trkpt lat="24.955592" lon="121.469447"><ele>253</ele></trkpt>
+<trkpt lat="24.955601" lon="121.469453"><ele>253</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
