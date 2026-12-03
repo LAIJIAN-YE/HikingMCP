@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>華山4-1號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16834679"><text>OpenStreetMap relation 16834679</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.585543" lon="120.602918"><name>登山口（低端）</name></wpt>
+<trk><name>華山4-1號步道</name>
+<trkseg>
+<trkpt lat="23.585543" lon="120.602918"><ele>635</ele></trkpt>
+<trkpt lat="23.585861" lon="120.602241"><ele>631</ele></trkpt>
+<trkpt lat="23.585581" lon="120.602708"><ele>634</ele></trkpt>
+<trkpt lat="23.585102" lon="120.603282"><ele>642</ele></trkpt>
+<trkpt lat="23.584676" lon="120.603888"><ele>668</ele></trkpt>
+<trkpt lat="23.584369" lon="120.604591"><ele>686</ele></trkpt>
+<trkpt lat="23.584014" lon="120.605242"><ele>709</ele></trkpt>
+<trkpt lat="23.584100" lon="120.606001"><ele>728</ele></trkpt>
+<trkpt lat="23.584150" lon="120.606779"><ele>751</ele></trkpt>
+<trkpt lat="23.583844" lon="120.607344"><ele>767</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

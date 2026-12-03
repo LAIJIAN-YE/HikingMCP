@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>福隆山步道支線一</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16268264"><text>OpenStreetMap relation 16268264</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.124292" lon="121.426035"><name>登山口（低端）</name></wpt>
+<trk><name>福隆山步道支線一</name>
+<trkseg>
+<trkpt lat="25.124292" lon="121.426035"><ele>215</ele></trkpt>
+<trkpt lat="25.124844" lon="121.425708"><ele>224</ele></trkpt>
+<trkpt lat="25.125288" lon="121.425118"><ele>227</ele></trkpt>
+<trkpt lat="25.125997" lon="121.425111"><ele>241</ele></trkpt>
+<trkpt lat="25.126455" lon="121.424628"><ele>267</ele></trkpt>
+<trkpt lat="25.126534" lon="121.423997"><ele>285</ele></trkpt>
+<trkpt lat="25.126516" lon="121.423581"><ele>302</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

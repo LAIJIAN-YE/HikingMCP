@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>埔頂地區空中廊道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/21918714"><text>OpenStreetMap relation 21918714</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.791329" lon="121.012324"><name>登山口（低端）</name></wpt>
+<trk><name>埔頂地區空中廊道</name>
+<trkseg>
+<trkpt lat="24.791329" lon="121.012324"><ele>55</ele></trkpt>
+<trkpt lat="24.790670" lon="121.012042"><ele>60</ele></trkpt>
+<trkpt lat="24.790289" lon="121.012563"><ele>66</ele></trkpt>
+<trkpt lat="24.789963" lon="121.013269"><ele>68</ele></trkpt>
+<trkpt lat="24.790249" lon="121.013751"><ele>66</ele></trkpt>
+<trkpt lat="24.790224" lon="121.013732"><ele>66</ele></trkpt>
+<trkpt lat="24.789688" lon="121.013337"><ele>67</ele></trkpt>
+<trkpt lat="24.790027" lon="121.012639"><ele>64</ele></trkpt>
+<trkpt lat="24.790367" lon="121.011940"><ele>63</ele></trkpt>
+<trkpt lat="24.789758" lon="121.011640"><ele>62</ele></trkpt>
+<trkpt lat="24.789290" lon="121.012059"><ele>67</ele></trkpt>
+<trkpt lat="24.789258" lon="121.012114"><ele>67</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.791460" lon="121.011149"><ele>57</ele></trkpt>
+<trkpt lat="24.790957" lon="121.011323"><ele>62</ele></trkpt>
+<trkpt lat="24.791073" lon="121.011805"><ele>56</ele></trkpt>
+<trkpt lat="24.791281" lon="121.011888"><ele>55</ele></trkpt>
+<trkpt lat="24.790603" lon="121.011625"><ele>66</ele></trkpt>
+<trkpt lat="24.789935" lon="121.011330"><ele>62</ele></trkpt>
+<trkpt lat="24.790349" lon="121.011632"><ele>65</ele></trkpt>
+<trkpt lat="24.790963" lon="121.012046"><ele>55</ele></trkpt>
+<trkpt lat="24.791576" lon="121.012459"><ele>57</ele></trkpt>
+<trkpt lat="24.792229" lon="121.012792"><ele>55</ele></trkpt>
+<trkpt lat="24.792787" lon="121.012812"><ele>64</ele></trkpt>
+<trkpt lat="24.793498" lon="121.012879"><ele>63</ele></trkpt>
+<trkpt lat="24.793854" lon="121.012825"><ele>65</ele></trkpt>
+<trkpt lat="24.793173" lon="121.012572"><ele>62</ele></trkpt>
+<trkpt lat="24.792491" lon="121.012318"><ele>60</ele></trkpt>
+<trkpt lat="24.791809" lon="121.012065"><ele>62</ele></trkpt>
+<trkpt lat="24.791883" lon="121.011750"><ele>60</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.790784" lon="121.014032"><ele>59</ele></trkpt>
+<trkpt lat="24.791421" lon="121.014400"><ele>66</ele></trkpt>
+<trkpt lat="24.792063" lon="121.014759"><ele>64</ele></trkpt>
+<trkpt lat="24.792705" lon="121.015117"><ele>65</ele></trkpt>
+<trkpt lat="24.792199" lon="121.014833"><ele>63</ele></trkpt>
+<trkpt lat="24.791558" lon="121.014474"><ele>68</ele></trkpt>
+<trkpt lat="24.791880" lon="121.013973"><ele>60</ele></trkpt>
+<trkpt lat="24.792414" lon="121.013442"><ele>59</ele></trkpt>
+<trkpt lat="24.792948" lon="121.012911"><ele>63</ele></trkpt>
+<trkpt lat="24.793616" lon="121.013127"><ele>63</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

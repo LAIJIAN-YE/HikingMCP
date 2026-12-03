@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀音山林梢步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16306933"><text>OpenStreetMap relation 16306933</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.127449" lon="121.423037"><name>登山口（低端）</name></wpt>
+<trk><name>觀音山林梢步道</name>
+<trkseg>
+<trkpt lat="25.128731" lon="121.419376"><ele>343</ele></trkpt>
+<trkpt lat="25.128340" lon="121.419888"><ele>343</ele></trkpt>
+<trkpt lat="25.127840" lon="121.420288"><ele>338</ele></trkpt>
+<trkpt lat="25.127678" lon="121.421018"><ele>341</ele></trkpt>
+<trkpt lat="25.127899" lon="121.421061"><ele>354</ele></trkpt>
+<trkpt lat="25.128128" lon="121.420308"><ele>345</ele></trkpt>
+<trkpt lat="25.128353" lon="121.419554"><ele>343</ele></trkpt>
+<trkpt lat="25.128311" lon="121.419657"><ele>343</ele></trkpt>
+<trkpt lat="25.128088" lon="121.420412"><ele>347</ele></trkpt>
+<trkpt lat="25.127865" lon="121.421168"><ele>353</ele></trkpt>
+<trkpt lat="25.127874" lon="121.421948"><ele>349</ele></trkpt>
+<trkpt lat="25.127777" lon="121.422301"><ele>341</ele></trkpt>
+<trkpt lat="25.127640" lon="121.422853"><ele>339</ele></trkpt>
+<trkpt lat="25.127449" lon="121.423037"><ele>335</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

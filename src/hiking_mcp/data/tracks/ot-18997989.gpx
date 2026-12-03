@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>觀瀑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18997989"><text>OpenStreetMap relation 18997989</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.834486" lon="121.526537"><name>登山口（低端）</name></wpt>
+<trk><name>觀瀑步道</name>
+<trkseg>
+<trkpt lat="24.834486" lon="121.526537"><ele>223</ele></trkpt>
+<trkpt lat="24.834022" lon="121.525952"><ele>213</ele></trkpt>
+<trkpt lat="24.833416" lon="121.525525"><ele>216</ele></trkpt>
+<trkpt lat="24.832727" lon="121.525566"><ele>222</ele></trkpt>
+<trkpt lat="24.832311" lon="121.526178"><ele>224</ele></trkpt>
+<trkpt lat="24.831937" lon="121.526835"><ele>236</ele></trkpt>
+<trkpt lat="24.831409" lon="121.527358"><ele>257</ele></trkpt>
+<trkpt lat="24.830709" lon="121.527479"><ele>241</ele></trkpt>
+<trkpt lat="24.830010" lon="121.527355"><ele>230</ele></trkpt>
+<trkpt lat="24.829404" lon="121.526944"><ele>234</ele></trkpt>
+<trkpt lat="24.828977" lon="121.526306"><ele>233</ele></trkpt>
+<trkpt lat="24.828410" lon="121.525854"><ele>236</ele></trkpt>
+<trkpt lat="24.827712" lon="121.525866"><ele>256</ele></trkpt>
+<trkpt lat="24.827981" lon="121.525998"><ele>253</ele></trkpt>
+<trkpt lat="24.827667" lon="121.526472"><ele>277</ele></trkpt>
+<trkpt lat="24.827452" lon="121.527061"><ele>289</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

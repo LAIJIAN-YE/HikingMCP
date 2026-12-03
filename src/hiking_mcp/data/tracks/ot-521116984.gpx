@@ -6,26 +6,25 @@
 <link href="https://www.openstreetmap.org/way/521116984"><text>OpenStreetMap way 521116984</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="24.829360" lon="121.240088"><name>登山口（低端）</name></wpt>
+<wpt lat="24.830095" lon="121.240073"><name>登山口（低端）</name></wpt>
 <trk><name>打鐵坑溪步道</name>
 <trkseg>
-<trkpt lat="24.829360" lon="121.240088"><ele>191</ele></trkpt>
-<trkpt lat="24.829800" lon="121.240715"><ele>192</ele></trkpt>
-<trkpt lat="24.829985" lon="121.241465"><ele>187</ele></trkpt>
-<trkpt lat="24.829868" lon="121.242233"><ele>189</ele></trkpt>
-<trkpt lat="24.830328" lon="121.242781"><ele>184</ele></trkpt>
-<trkpt lat="24.830589" lon="121.243434"><ele>190</ele></trkpt>
-<trkpt lat="24.830378" lon="121.244022"><ele>188</ele></trkpt>
+<trkpt lat="24.830095" lon="121.240073"><ele>196</ele></trkpt>
+<trkpt lat="24.829422" lon="121.240062"><ele>192</ele></trkpt>
+<trkpt lat="24.829760" lon="121.240657"><ele>191</ele></trkpt>
+<trkpt lat="24.830000" lon="121.241396"><ele>188</ele></trkpt>
+<trkpt lat="24.829861" lon="121.242161"><ele>189</ele></trkpt>
+<trkpt lat="24.830275" lon="121.242737"><ele>184</ele></trkpt>
+<trkpt lat="24.830630" lon="121.243144"><ele>185</ele></trkpt>
 </trkseg>
 <trkseg>
-<trkpt lat="24.830095" lon="121.240073"><ele>196</ele></trkpt>
-<trkpt lat="24.829509" lon="121.239700"><ele>194</ele></trkpt>
-<trkpt lat="24.829218" lon="121.238991"><ele>198</ele></trkpt>
-<trkpt lat="24.828950" lon="121.238264"><ele>199</ele></trkpt>
-<trkpt lat="24.828504" lon="121.237654"><ele>201</ele></trkpt>
-<trkpt lat="24.828004" lon="121.237086"><ele>202</ele></trkpt>
-<trkpt lat="24.827519" lon="121.236560"><ele>204</ele></trkpt>
-<trkpt lat="24.827357" lon="121.235846"><ele>209</ele></trkpt>
+<trkpt lat="24.829624" lon="121.239854"><ele>193</ele></trkpt>
+<trkpt lat="24.829248" lon="121.239188"><ele>198</ele></trkpt>
+<trkpt lat="24.829043" lon="121.238435"><ele>199</ele></trkpt>
+<trkpt lat="24.828631" lon="121.237794"><ele>202</ele></trkpt>
+<trkpt lat="24.828141" lon="121.237216"><ele>201</ele></trkpt>
+<trkpt lat="24.827591" lon="121.236706"><ele>204</ele></trkpt>
+<trkpt lat="24.827332" lon="121.236042"><ele>208</ele></trkpt>
 <trkpt lat="24.827419" lon="121.235671"><ele>210</ele></trkpt>
 </trkseg>
 </trk>

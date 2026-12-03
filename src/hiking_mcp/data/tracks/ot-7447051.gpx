@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>福隆山步道(日本凌雲禪寺參拜道)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7447051"><text>OpenStreetMap relation 7447051</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.118277" lon="121.430308"><name>登山口（低端）</name></wpt>
+<trk><name>福隆山步道(日本凌雲禪寺參拜道)</name>
+<trkseg>
+<trkpt lat="25.118277" lon="121.430308"><ele>101</ele></trkpt>
+<trkpt lat="25.118906" lon="121.429924"><ele>105</ele></trkpt>
+<trkpt lat="25.119479" lon="121.429444"><ele>117</ele></trkpt>
+<trkpt lat="25.119815" lon="121.428766"><ele>132</ele></trkpt>
+<trkpt lat="25.120336" lon="121.428295"><ele>137</ele></trkpt>
+<trkpt lat="25.121007" lon="121.428099"><ele>147</ele></trkpt>
+<trkpt lat="25.121679" lon="121.427824"><ele>156</ele></trkpt>
+<trkpt lat="25.122273" lon="121.427416"><ele>168</ele></trkpt>
+<trkpt lat="25.122813" lon="121.426890"><ele>172</ele></trkpt>
+<trkpt lat="25.123332" lon="121.426344"><ele>184</ele></trkpt>
+<trkpt lat="25.123923" lon="121.426035"><ele>203</ele></trkpt>
+<trkpt lat="25.124625" lon="121.426116"><ele>227</ele></trkpt>
+<trkpt lat="25.125338" lon="121.426050"><ele>246</ele></trkpt>
+<trkpt lat="25.126057" lon="121.426020"><ele>255</ele></trkpt>
+<trkpt lat="25.126776" lon="121.426034"><ele>273</ele></trkpt>
+<trkpt lat="25.127379" lon="121.426075"><ele>295</ele></trkpt>
+<trkpt lat="25.127731" lon="121.425875"><ele>306</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

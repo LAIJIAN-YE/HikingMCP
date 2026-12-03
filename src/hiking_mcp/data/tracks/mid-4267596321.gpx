@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>中級山 馬鞍山：由嘉151</name>
+<name>中級山 馬鞍山：路線 1</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/node/4267596321"><text>OpenStreetMap node 4267596321</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="23.573342" lon="120.615991"><ele>1265</ele><name>馬鞍山</name></wpt>
-<wpt lat="23.570916" lon="120.617932"><name>登山口（嘉151）</name></wpt>
-<trk><name>中級山 馬鞍山：由嘉151</name>
+<wpt lat="23.570916" lon="120.617932"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 馬鞍山：路線 1</name>
 <trkseg>
 <trkpt lat="23.570916" lon="120.617932"><ele>1092</ele></trkpt>
 <trkpt lat="23.570636" lon="120.617625"><ele>1101</ele></trkpt>

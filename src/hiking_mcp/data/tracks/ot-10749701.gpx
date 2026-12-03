@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>水山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/10749701"><text>OpenStreetMap relation 10749701</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.512923" lon="120.812153"><name>登山口（低端）</name></wpt>
+<trk><name>水山步道</name>
+<trkseg>
+<trkpt lat="23.505887" lon="120.803193"><ele>2289</ele></trkpt>
+<trkpt lat="23.505258" lon="120.803134"><ele>2307</ele></trkpt>
+<trkpt lat="23.505099" lon="120.803352"><ele>2305</ele></trkpt>
+<trkpt lat="23.505718" lon="120.803185"><ele>2293</ele></trkpt>
+<trkpt lat="23.506335" lon="120.803534"><ele>2290</ele></trkpt>
+<trkpt lat="23.506995" lon="120.803770"><ele>2292</ele></trkpt>
+<trkpt lat="23.507620" lon="120.804075"><ele>2292</ele></trkpt>
+<trkpt lat="23.508146" lon="120.804569"><ele>2295</ele></trkpt>
+<trkpt lat="23.508798" lon="120.804857"><ele>2294</ele></trkpt>
+<trkpt lat="23.509025" lon="120.805574"><ele>2289</ele></trkpt>
+<trkpt lat="23.509362" lon="120.806245"><ele>2291</ele></trkpt>
+<trkpt lat="23.509831" lon="120.806827"><ele>2294</ele></trkpt>
+<trkpt lat="23.510479" lon="120.807160"><ele>2296</ele></trkpt>
+<trkpt lat="23.511147" lon="120.807392"><ele>2289</ele></trkpt>
+<trkpt lat="23.511680" lon="120.807904"><ele>2287</ele></trkpt>
+<trkpt lat="23.511808" lon="120.808666"><ele>2296</ele></trkpt>
+<trkpt lat="23.512221" lon="120.809307"><ele>2295</ele></trkpt>
+<trkpt lat="23.512708" lon="120.809871"><ele>2286</ele></trkpt>
+<trkpt lat="23.512736" lon="120.810605"><ele>2291</ele></trkpt>
+<trkpt lat="23.512638" lon="120.811381"><ele>2289</ele></trkpt>
+<trkpt lat="23.512842" lon="120.812083"><ele>2286</ele></trkpt>
+<trkpt lat="23.512923" lon="120.812153"><ele>2284</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

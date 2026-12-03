@@ -1,28 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>麟山鼻地質景觀步道</name>
+<name>麟山鼻步道</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/way/423303042"><text>OpenStreetMap way 423303042</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.286379" lon="121.511963"><name>登山口（低端）</name></wpt>
-<trk><name>麟山鼻地質景觀步道</name>
+<wpt lat="25.284751" lon="121.510105"><name>登山口（低端）</name></wpt>
+<trk><name>麟山鼻步道</name>
 <trkseg>
-<trkpt lat="25.284932" lon="121.510123"><ele>13</ele></trkpt>
-<trkpt lat="25.285616" lon="121.510013"><ele>15</ele></trkpt>
-<trkpt lat="25.286243" lon="121.509748"><ele>12</ele></trkpt>
-<trkpt lat="25.286816" lon="121.509517"><ele>8</ele></trkpt>
-<trkpt lat="25.287472" lon="121.509447"><ele>12</ele></trkpt>
-<trkpt lat="25.288154" lon="121.509344"><ele>10</ele></trkpt>
-<trkpt lat="25.288840" lon="121.509339"><ele>8</ele></trkpt>
-<trkpt lat="25.289252" lon="121.509844"><ele>6</ele></trkpt>
-<trkpt lat="25.289218" lon="121.510636"><ele>6</ele></trkpt>
-<trkpt lat="25.288844" lon="121.511289"><ele>9</ele></trkpt>
-<trkpt lat="25.288301" lon="121.511707"><ele>7</ele></trkpt>
-<trkpt lat="25.287653" lon="121.511958"><ele>7</ele></trkpt>
-<trkpt lat="25.286970" lon="121.511952"><ele>7</ele></trkpt>
-<trkpt lat="25.286379" lon="121.511963"><ele>12</ele></trkpt>
+<trkpt lat="25.284753" lon="121.510185"><ele>11</ele></trkpt>
+<trkpt lat="25.285379" lon="121.509963"><ele>13</ele></trkpt>
+<trkpt lat="25.286070" lon="121.509896"><ele>14</ele></trkpt>
+<trkpt lat="25.286625" lon="121.509456"><ele>8</ele></trkpt>
+<trkpt lat="25.287231" lon="121.509446"><ele>8</ele></trkpt>
+<trkpt lat="25.287929" lon="121.509441"><ele>12</ele></trkpt>
+<trkpt lat="25.288605" lon="121.509314"><ele>9</ele></trkpt>
+<trkpt lat="25.289238" lon="121.509586"><ele>6</ele></trkpt>
+<trkpt lat="25.289229" lon="121.510370"><ele>7</ele></trkpt>
+<trkpt lat="25.288998" lon="121.511086"><ele>8</ele></trkpt>
+<trkpt lat="25.288957" lon="121.511119"><ele>8</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.284442" lon="121.510372"><ele>7</ele></trkpt>
+<trkpt lat="25.284751" lon="121.510105"><ele>10</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

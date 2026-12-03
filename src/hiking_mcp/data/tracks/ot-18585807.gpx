@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>泰山府景觀步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18585807"><text>OpenStreetMap relation 18585807</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="26.367105" lon="120.489962"><name>登山口（低端）</name></wpt>
+<trk><name>泰山府景觀步道</name>
+<trkseg>
+<trkpt lat="26.362426" lon="120.486834"><ele>92</ele></trkpt>
+<trkpt lat="26.362982" lon="120.487322"><ele>91</ele></trkpt>
+<trkpt lat="26.363604" lon="120.487724"><ele>96</ele></trkpt>
+<trkpt lat="26.364135" lon="120.488266"><ele>93</ele></trkpt>
+<trkpt lat="26.364677" lon="120.488787"><ele>103</ele></trkpt>
+<trkpt lat="26.365073" lon="120.489438"><ele>99</ele></trkpt>
+<trkpt lat="26.365732" lon="120.489720"><ele>87</ele></trkpt>
+<trkpt lat="26.366445" lon="120.489818"><ele>73</ele></trkpt>
+<trkpt lat="26.367105" lon="120.489962"><ele>70</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

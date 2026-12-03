@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>天母古道親山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/5731414"><text>OpenStreetMap relation 5731414</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.127656" lon="121.533761"><name>登山口（低端）</name></wpt>
+<trk><name>天母古道親山步道</name>
+<trkseg>
+<trkpt lat="25.127656" lon="121.533761"><ele>90</ele></trkpt>
+<trkpt lat="25.128250" lon="121.534098"><ele>110</ele></trkpt>
+<trkpt lat="25.128897" lon="121.534346"><ele>138</ele></trkpt>
+<trkpt lat="25.129320" lon="121.534962"><ele>157</ele></trkpt>
+<trkpt lat="25.129996" lon="121.535166"><ele>182</ele></trkpt>
+<trkpt lat="25.130640" lon="121.535450"><ele>203</ele></trkpt>
+<trkpt lat="25.131266" lon="121.535722"><ele>229</ele></trkpt>
+<trkpt lat="25.131756" lon="121.535548"><ele>249</ele></trkpt>
+<trkpt lat="25.132394" lon="121.535491"><ele>274</ele></trkpt>
+<trkpt lat="25.133056" lon="121.535779"><ele>293</ele></trkpt>
+<trkpt lat="25.133513" lon="121.535537"><ele>305</ele></trkpt>
+<trkpt lat="25.133935" lon="121.534964"><ele>308</ele></trkpt>
+<trkpt lat="25.134533" lon="121.534586"><ele>299</ele></trkpt>
+<trkpt lat="25.135187" lon="121.534301"><ele>293</ele></trkpt>
+<trkpt lat="25.135834" lon="121.534620"><ele>298</ele></trkpt>
+<trkpt lat="25.136412" lon="121.535082"><ele>298</ele></trkpt>
+<trkpt lat="25.136964" lon="121.535580"><ele>289</ele></trkpt>
+<trkpt lat="25.137333" lon="121.536228"><ele>296</ele></trkpt>
+<trkpt lat="25.137645" lon="121.536929"><ele>305</ele></trkpt>
+<trkpt lat="25.138230" lon="121.537370"><ele>287</ele></trkpt>
+<trkpt lat="25.138684" lon="121.537986"><ele>296</ele></trkpt>
+<trkpt lat="25.139016" lon="121.538690"><ele>301</ele></trkpt>
+<trkpt lat="25.139209" lon="121.539455"><ele>303</ele></trkpt>
+<trkpt lat="25.139296" lon="121.540236"><ele>312</ele></trkpt>
+<trkpt lat="25.139585" lon="121.540860"><ele>316</ele></trkpt>
+<trkpt lat="25.140277" lon="121.540662"><ele>300</ele></trkpt>
+<trkpt lat="25.140478" lon="121.541387"><ele>314</ele></trkpt>
+<trkpt lat="25.140914" lon="121.541950"><ele>308</ele></trkpt>
+<trkpt lat="25.141211" lon="121.542628"><ele>311</ele></trkpt>
+<trkpt lat="25.140919" lon="121.543324"><ele>338</ele></trkpt>
+<trkpt lat="25.140914" lon="121.543600"><ele>345</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

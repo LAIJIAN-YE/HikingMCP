@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>風尾步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7424386"><text>OpenStreetMap relation 7424386</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.150936" lon="121.528618"><name>登山口（低端）</name></wpt>
+<trk><name>風尾步道</name>
+<trkseg>
+<trkpt lat="25.150936" lon="121.528618"><ele>300</ele></trkpt>
+<trkpt lat="25.151377" lon="121.529072"><ele>314</ele></trkpt>
+<trkpt lat="25.152072" lon="121.529269"><ele>323</ele></trkpt>
+<trkpt lat="25.152720" lon="121.529241"><ele>330</ele></trkpt>
+<trkpt lat="25.153214" lon="121.528786"><ele>346</ele></trkpt>
+<trkpt lat="25.153897" lon="121.529019"><ele>358</ele></trkpt>
+<trkpt lat="25.154108" lon="121.529142"><ele>363</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

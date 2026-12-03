@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>坤坵步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18585407"><text>OpenStreetMap relation 18585407</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.976874" lon="119.926074"><name>登山口（低端）</name></wpt>
+<trk><name>坤坵步道</name>
+<trkseg>
+<trkpt lat="25.975870" lon="119.930249"><ele>146</ele></trkpt>
+<trkpt lat="25.975529" lon="119.930344"><ele>138</ele></trkpt>
+<trkpt lat="25.975273" lon="119.930156"><ele>128</ele></trkpt>
+<trkpt lat="25.975306" lon="119.929471"><ele>111</ele></trkpt>
+<trkpt lat="25.975639" lon="119.928786"><ele>104</ele></trkpt>
+<trkpt lat="25.976073" lon="119.928235"><ele>99</ele></trkpt>
+<trkpt lat="25.976452" lon="119.927584"><ele>89</ele></trkpt>
+<trkpt lat="25.976905" lon="119.927111"><ele>65</ele></trkpt>
+<trkpt lat="25.976837" lon="119.926787"><ele>52</ele></trkpt>
+<trkpt lat="25.976874" lon="119.926076"><ele>22</ele></trkpt>
+<trkpt lat="25.976874" lon="119.926074"><ele>22</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

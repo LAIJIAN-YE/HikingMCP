@@ -1,31 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>中級山 千兩山北峰：千兩山主峰步道</name>
+<name>中級山 千兩山北峰：千兩山步道</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/node/2449071631"><text>OpenStreetMap node 2449071631</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="24.379874" lon="120.942141"><ele>1292</ele><name>千兩山北峰</name></wpt>
-<wpt lat="24.377379" lon="120.937368"><name>登山口（中象道路）</name></wpt>
-<trk><name>中級山 千兩山北峰：千兩山主峰步道</name>
+<wpt lat="24.377334" lon="120.937351"><name>登山口（中象道路）</name></wpt>
+<trk><name>中級山 千兩山北峰：千兩山步道</name>
 <trkseg>
-<trkpt lat="24.377379" lon="120.937368"><ele>1117</ele></trkpt>
-<trkpt lat="24.377429" lon="120.937689"><ele>1120</ele></trkpt>
-<trkpt lat="24.377076" lon="120.937971"><ele>1134</ele></trkpt>
-<trkpt lat="24.377250" lon="120.938415"><ele>1136</ele></trkpt>
-<trkpt lat="24.377496" lon="120.938800"><ele>1151</ele></trkpt>
-<trkpt lat="24.377626" lon="120.939236"><ele>1171</ele></trkpt>
-<trkpt lat="24.377416" lon="120.939664"><ele>1185</ele></trkpt>
-<trkpt lat="24.377383" lon="120.940085"><ele>1199</ele></trkpt>
-<trkpt lat="24.377624" lon="120.940482"><ele>1204</ele></trkpt>
-<trkpt lat="24.378038" lon="120.940614"><ele>1213</ele></trkpt>
-<trkpt lat="24.378306" lon="120.941002"><ele>1220</ele></trkpt>
-<trkpt lat="24.378546" lon="120.941411"><ele>1238</ele></trkpt>
-<trkpt lat="24.378734" lon="120.941777"><ele>1259</ele></trkpt>
-<trkpt lat="24.379004" lon="120.942161"><ele>1276</ele></trkpt>
-<trkpt lat="24.379372" lon="120.942220"><ele>1285</ele></trkpt>
-<trkpt lat="24.379768" lon="120.942253"><ele>1293</ele></trkpt>
+<trkpt lat="24.377334" lon="120.937351"><ele>1115</ele></trkpt>
+<trkpt lat="24.377330" lon="120.937759"><ele>1124</ele></trkpt>
+<trkpt lat="24.377181" lon="120.938172"><ele>1133</ele></trkpt>
+<trkpt lat="24.377392" lon="120.938595"><ele>1141</ele></trkpt>
+<trkpt lat="24.377609" lon="120.938991"><ele>1160</ele></trkpt>
+<trkpt lat="24.377587" lon="120.939463"><ele>1181</ele></trkpt>
+<trkpt lat="24.377366" lon="120.939861"><ele>1191</ele></trkpt>
+<trkpt lat="24.377546" lon="120.940296"><ele>1201</ele></trkpt>
+<trkpt lat="24.377911" lon="120.940542"><ele>1216</ele></trkpt>
+<trkpt lat="24.378236" lon="120.940869"><ele>1217</ele></trkpt>
+<trkpt lat="24.378488" lon="120.941267"><ele>1227</ele></trkpt>
+<trkpt lat="24.378712" lon="120.941690"><ele>1253</ele></trkpt>
+<trkpt lat="24.378960" lon="120.942101"><ele>1274</ele></trkpt>
+<trkpt lat="24.379328" lon="120.942182"><ele>1284</ele></trkpt>
+<trkpt lat="24.379723" lon="120.942365"><ele>1291</ele></trkpt>
 <trkpt lat="24.379874" lon="120.942141"><ele>1290</ele></trkpt>
 </trkseg>
 </trk>

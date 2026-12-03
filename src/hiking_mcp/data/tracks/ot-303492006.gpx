@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>高島縱走(山腰路)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/303492006"><text>OpenStreetMap way 303492006</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.649510" lon="121.238684"><name>登山口（低端）</name></wpt>
+<trk><name>高島縱走(山腰路)</name>
+<trkseg>
+<trkpt lat="24.642119" lon="121.245974"><ele>1758</ele></trkpt>
+<trkpt lat="24.642534" lon="121.245354"><ele>1743</ele></trkpt>
+<trkpt lat="24.643063" lon="121.244844"><ele>1722</ele></trkpt>
+<trkpt lat="24.643728" lon="121.244594"><ele>1702</ele></trkpt>
+<trkpt lat="24.644347" lon="121.244255"><ele>1698</ele></trkpt>
+<trkpt lat="24.644577" lon="121.243510"><ele>1683</ele></trkpt>
+<trkpt lat="24.645049" lon="121.243005"><ele>1688</ele></trkpt>
+<trkpt lat="24.645606" lon="121.242527"><ele>1680</ele></trkpt>
+<trkpt lat="24.646208" lon="121.242115"><ele>1678</ele></trkpt>
+<trkpt lat="24.646249" lon="121.241342"><ele>1672</ele></trkpt>
+<trkpt lat="24.646606" lon="121.240666"><ele>1681</ele></trkpt>
+<trkpt lat="24.647160" lon="121.240191"><ele>1691</ele></trkpt>
+<trkpt lat="24.647848" lon="121.240381"><ele>1693</ele></trkpt>
+<trkpt lat="24.648548" lon="121.240544"><ele>1688</ele></trkpt>
+<trkpt lat="24.648998" lon="121.241063"><ele>1695</ele></trkpt>
+<trkpt lat="24.649432" lon="121.240491"><ele>1673</ele></trkpt>
+<trkpt lat="24.649862" lon="121.239931"><ele>1666</ele></trkpt>
+<trkpt lat="24.649518" lon="121.239480"><ele>1653</ele></trkpt>
+<trkpt lat="24.649432" lon="121.238919"><ele>1632</ele></trkpt>
+<trkpt lat="24.649510" lon="121.238684"><ele>1623</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

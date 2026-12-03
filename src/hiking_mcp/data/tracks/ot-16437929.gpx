@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>千里步道宜蘭支線3</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16437929"><text>OpenStreetMap relation 16437929</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.658049" lon="121.801405"><name>登山口（低端）</name></wpt>
+<trk><name>千里步道宜蘭支線3</name>
+<trkseg>
+<trkpt lat="24.658049" lon="121.801405"><ele>2</ele></trkpt>
+<trkpt lat="24.658521" lon="121.802002"><ele>4</ele></trkpt>
+<trkpt lat="24.658993" lon="121.802600"><ele>1</ele></trkpt>
+<trkpt lat="24.659469" lon="121.803192"><ele>2</ele></trkpt>
+<trkpt lat="24.659960" lon="121.803771"><ele>0</ele></trkpt>
+<trkpt lat="24.660451" lon="121.804351"><ele>3</ele></trkpt>
+<trkpt lat="24.660941" lon="121.804930"><ele>5</ele></trkpt>
+<trkpt lat="24.661432" lon="121.805509"><ele>4</ele></trkpt>
+<trkpt lat="24.661922" lon="121.806088"><ele>1</ele></trkpt>
+<trkpt lat="24.662413" lon="121.806667"><ele>1</ele></trkpt>
+<trkpt lat="24.662904" lon="121.807246"><ele>1</ele></trkpt>
+<trkpt lat="24.663394" lon="121.807825"><ele>3</ele></trkpt>
+<trkpt lat="24.663885" lon="121.808404"><ele>2</ele></trkpt>
+<trkpt lat="24.664375" lon="121.808983"><ele>2</ele></trkpt>
+<trkpt lat="24.664866" lon="121.809562"><ele>5</ele></trkpt>
+<trkpt lat="24.665356" lon="121.810141"><ele>6</ele></trkpt>
+<trkpt lat="24.665847" lon="121.810720"><ele>4</ele></trkpt>
+<trkpt lat="24.666338" lon="121.811300"><ele>1</ele></trkpt>
+<trkpt lat="24.666433" lon="121.812027"><ele>1</ele></trkpt>
+<trkpt lat="24.667049" lon="121.812268"><ele>2</ele></trkpt>
+<trkpt lat="24.667614" lon="121.812711"><ele>2</ele></trkpt>
+<trkpt lat="24.668107" lon="121.813287"><ele>1</ele></trkpt>
+<trkpt lat="24.668595" lon="121.813867"><ele>4</ele></trkpt>
+<trkpt lat="24.668814" lon="121.814621"><ele>5</ele></trkpt>
+<trkpt lat="24.669365" lon="121.815117"><ele>5</ele></trkpt>
+<trkpt lat="24.669948" lon="121.815553"><ele>2</ele></trkpt>
+<trkpt lat="24.670485" lon="121.816079"><ele>2</ele></trkpt>
+<trkpt lat="24.671002" lon="121.816630"><ele>4</ele></trkpt>
+<trkpt lat="24.671506" lon="121.817194"><ele>4</ele></trkpt>
+<trkpt lat="24.672010" lon="121.817759"><ele>5</ele></trkpt>
+<trkpt lat="24.672515" lon="121.818324"><ele>6</ele></trkpt>
+<trkpt lat="24.672976" lon="121.818902"><ele>3</ele></trkpt>
+<trkpt lat="24.673276" lon="121.819388"><ele>5</ele></trkpt>
+<trkpt lat="24.673871" lon="121.819797"><ele>4</ele></trkpt>
+<trkpt lat="24.674387" lon="121.820349"><ele>3</ele></trkpt>
+<trkpt lat="24.674902" lon="121.820901"><ele>3</ele></trkpt>
+<trkpt lat="24.675417" lon="121.821454"><ele>3</ele></trkpt>
+<trkpt lat="24.675933" lon="121.822006"><ele>1</ele></trkpt>
+<trkpt lat="24.676366" lon="121.822471"><ele>2</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

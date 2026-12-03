@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>騎龍古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/260545514"><text>OpenStreetMap way 260545514</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.688747" lon="121.138221"><name>登山口（低端）</name></wpt>
+<trk><name>騎龍古道</name>
+<trkseg>
+<trkpt lat="24.692886" lon="121.136329"><ele>438</ele></trkpt>
+<trkpt lat="24.692445" lon="121.136937"><ele>432</ele></trkpt>
+<trkpt lat="24.692052" lon="121.137569"><ele>414</ele></trkpt>
+<trkpt lat="24.691553" lon="121.138127"><ele>400</ele></trkpt>
+<trkpt lat="24.690963" lon="121.138501"><ele>389</ele></trkpt>
+<trkpt lat="24.690587" lon="121.139058"><ele>370</ele></trkpt>
+<trkpt lat="24.690095" lon="121.139369"><ele>364</ele></trkpt>
+<trkpt lat="24.689526" lon="121.138885"><ele>372</ele></trkpt>
+<trkpt lat="24.688957" lon="121.138400"><ele>368</ele></trkpt>
+<trkpt lat="24.688504" lon="121.137830"><ele>372</ele></trkpt>
+<trkpt lat="24.687964" lon="121.137389"><ele>382</ele></trkpt>
+<trkpt lat="24.687419" lon="121.137671"><ele>407</ele></trkpt>
+<trkpt lat="24.687205" lon="121.137931"><ele>418</ele></trkpt>
+<trkpt lat="24.686538" lon="121.138134"><ele>431</ele></trkpt>
+<trkpt lat="24.686226" lon="121.138765"><ele>445</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.689715" lon="121.139422"><ele>357</ele></trkpt>
+<trkpt lat="24.689243" lon="121.138940"><ele>362</ele></trkpt>
+<trkpt lat="24.688833" lon="121.138365"><ele>367</ele></trkpt>
+<trkpt lat="24.688747" lon="121.138221"><ele>369</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

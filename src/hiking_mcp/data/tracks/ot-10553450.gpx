@@ -6,7 +6,7 @@
 <link href="https://www.openstreetmap.org/relation/10553450"><text>OpenStreetMap relation 10553450</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="24.950974" lon="121.546367"><name>登山口（低端）</name></wpt>
+<wpt lat="24.950927" lon="121.546287"><name>登山口（低端）</name></wpt>
 <trk><name>小油山登山步道</name>
 <trkseg>
 <trkpt lat="24.943607" lon="121.564139"><ele>342</ele></trkpt>
@@ -39,9 +39,9 @@
 <trkpt lat="24.948203" lon="121.547188"><ele>123</ele></trkpt>
 <trkpt lat="24.948858" lon="121.546882"><ele>78</ele></trkpt>
 <trkpt lat="24.949493" lon="121.546676"><ele>51</ele></trkpt>
-<trkpt lat="24.950185" lon="121.546529"><ele>44</ele></trkpt>
-<trkpt lat="24.950894" lon="121.546406"><ele>38</ele></trkpt>
-<trkpt lat="24.950974" lon="121.546367"><ele>37</ele></trkpt>
+<trkpt lat="24.950186" lon="121.546557"><ele>44</ele></trkpt>
+<trkpt lat="24.950869" lon="121.546368"><ele>38</ele></trkpt>
+<trkpt lat="24.950927" lon="121.546287"><ele>37</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

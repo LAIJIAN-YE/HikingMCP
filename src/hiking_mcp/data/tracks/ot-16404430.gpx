@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>園區串連步道A線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16404430"><text>OpenStreetMap relation 16404430</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.883042" lon="120.614037"><name>登山口（低端）</name></wpt>
+<trk><name>園區串連步道A線</name>
+<trkseg>
+<trkpt lat="23.883042" lon="120.614037"><ele>144</ele></trkpt>
+<trkpt lat="23.882565" lon="120.614266"><ele>159</ele></trkpt>
+<trkpt lat="23.882595" lon="120.614488"><ele>165</ele></trkpt>
+<trkpt lat="23.882009" lon="120.614790"><ele>188</ele></trkpt>
+<trkpt lat="23.881749" lon="120.615217"><ele>199</ele></trkpt>
+<trkpt lat="23.881658" lon="120.615366"><ele>198</ele></trkpt>
+<trkpt lat="23.881117" lon="120.615849"><ele>194</ele></trkpt>
+<trkpt lat="23.880940" lon="120.616492"><ele>198</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

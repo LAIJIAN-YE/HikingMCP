@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大坑9-1號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/8375501"><text>OpenStreetMap relation 8375501</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.182076" lon="120.735116"><name>登山口（低端）</name></wpt>
+<trk><name>大坑9-1號步道</name>
+<trkseg>
+<trkpt lat="24.185146" lon="120.735591"><ele>290</ele></trkpt>
+<trkpt lat="24.184500" lon="120.735700"><ele>259</ele></trkpt>
+<trkpt lat="24.183965" lon="120.735701"><ele>243</ele></trkpt>
+<trkpt lat="24.183560" lon="120.735616"><ele>229</ele></trkpt>
+<trkpt lat="24.182965" lon="120.735196"><ele>217</ele></trkpt>
+<trkpt lat="24.182303" lon="120.735111"><ele>217</ele></trkpt>
+<trkpt lat="24.182076" lon="120.735116"><ele>219</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

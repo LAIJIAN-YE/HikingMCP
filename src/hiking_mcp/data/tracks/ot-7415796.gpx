@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>坪頂古圳步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7415796"><text>OpenStreetMap relation 7415796</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.137367" lon="121.587203"><name>登山口（低端）</name></wpt>
+<trk><name>坪頂古圳步道</name>
+<trkseg>
+<trkpt lat="25.133662" lon="121.581809"><ele>451</ele></trkpt>
+<trkpt lat="25.134117" lon="121.582406"><ele>465</ele></trkpt>
+<trkpt lat="25.134516" lon="121.583051"><ele>481</ele></trkpt>
+<trkpt lat="25.134783" lon="121.583243"><ele>474</ele></trkpt>
+<trkpt lat="25.135363" lon="121.583501"><ele>459</ele></trkpt>
+<trkpt lat="25.135828" lon="121.583645"><ele>451</ele></trkpt>
+<trkpt lat="25.136255" lon="121.583847"><ele>440</ele></trkpt>
+<trkpt lat="25.136448" lon="121.584570"><ele>411</ele></trkpt>
+<trkpt lat="25.136254" lon="121.585258"><ele>377</ele></trkpt>
+<trkpt lat="25.136630" lon="121.585685"><ele>374</ele></trkpt>
+<trkpt lat="25.137047" lon="121.586314"><ele>401</ele></trkpt>
+<trkpt lat="25.136926" lon="121.586881"><ele>406</ele></trkpt>
+<trkpt lat="25.136238" lon="121.586745"><ele>388</ele></trkpt>
+<trkpt lat="25.135743" lon="121.586630"><ele>369</ele></trkpt>
+<trkpt lat="25.135140" lon="121.586346"><ele>347</ele></trkpt>
+<trkpt lat="25.134549" lon="121.586577"><ele>333</ele></trkpt>
+<trkpt lat="25.134063" lon="121.586800"><ele>328</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.137017" lon="121.586947"><ele>411</ele></trkpt>
+<trkpt lat="25.137367" lon="121.587203"><ele>422</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

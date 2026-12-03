@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>龍鳳巖登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16329368"><text>OpenStreetMap relation 16329368</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.084716" lon="121.431878"><name>登山口（低端）</name></wpt>
+<trk><name>龍鳳巖登山步道</name>
+<trkseg>
+<trkpt lat="25.084716" lon="121.431878"><ele>82</ele></trkpt>
+<trkpt lat="25.085062" lon="121.431683"><ele>84</ele></trkpt>
+<trkpt lat="25.084720" lon="121.431369"><ele>98</ele></trkpt>
+<trkpt lat="25.084197" lon="121.430925"><ele>112</ele></trkpt>
+<trkpt lat="25.084147" lon="121.430165"><ele>111</ele></trkpt>
+<trkpt lat="25.083881" lon="121.429430"><ele>118</ele></trkpt>
+<trkpt lat="25.083365" lon="121.428974"><ele>120</ele></trkpt>
+<trkpt lat="25.082793" lon="121.428555"><ele>133</ele></trkpt>
+<trkpt lat="25.082258" lon="121.428037"><ele>146</ele></trkpt>
+<trkpt lat="25.081928" lon="121.427440"><ele>152</ele></trkpt>
+<trkpt lat="25.081605" lon="121.426739"><ele>162</ele></trkpt>
+<trkpt lat="25.081113" lon="121.426175"><ele>168</ele></trkpt>
+<trkpt lat="25.080647" lon="121.425576"><ele>181</ele></trkpt>
+<trkpt lat="25.080231" lon="121.424942"><ele>182</ele></trkpt>
+<trkpt lat="25.079778" lon="121.424412"><ele>182</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

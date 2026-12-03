@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>世尾山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18585806"><text>OpenStreetMap relation 18585806</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="26.368229" lon="120.507342"><name>登山口（低端）</name></wpt>
+<trk><name>世尾山步道</name>
+<trkseg>
+<trkpt lat="26.366157" lon="120.508385"><ele>70</ele></trkpt>
+<trkpt lat="26.365783" lon="120.509041"><ele>72</ele></trkpt>
+<trkpt lat="26.365673" lon="120.509786"><ele>71</ele></trkpt>
+<trkpt lat="26.365740" lon="120.510277"><ele>63</ele></trkpt>
+<trkpt lat="26.366082" lon="120.509685"><ele>97</ele></trkpt>
+<trkpt lat="26.366481" lon="120.509244"><ele>118</ele></trkpt>
+<trkpt lat="26.367008" lon="120.508723"><ele>118</ele></trkpt>
+<trkpt lat="26.367560" lon="120.508333"><ele>105</ele></trkpt>
+<trkpt lat="26.368035" lon="120.507767"><ele>88</ele></trkpt>
+<trkpt lat="26.368229" lon="120.507342"><ele>69</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

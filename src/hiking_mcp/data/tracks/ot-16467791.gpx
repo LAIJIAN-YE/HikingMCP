@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>千里步道花蓮支線5</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16467791"><text>OpenStreetMap relation 16467791</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.506929" lon="121.391059"><name>登山口（低端）</name></wpt>
+<trk><name>千里步道花蓮支線5</name>
+<trkseg>
+<trkpt lat="23.506929" lon="121.391059"><ele>85</ele></trkpt>
+<trkpt lat="23.506625" lon="121.390350"><ele>85</ele></trkpt>
+<trkpt lat="23.506400" lon="121.389605"><ele>82</ele></trkpt>
+<trkpt lat="23.506177" lon="121.388859"><ele>82</ele></trkpt>
+<trkpt lat="23.505954" lon="121.388113"><ele>83</ele></trkpt>
+<trkpt lat="23.505731" lon="121.387367"><ele>82</ele></trkpt>
+<trkpt lat="23.505508" lon="121.386622"><ele>81</ele></trkpt>
+<trkpt lat="23.505284" lon="121.385876"><ele>81</ele></trkpt>
+<trkpt lat="23.505044" lon="121.385137"><ele>78</ele></trkpt>
+<trkpt lat="23.504796" lon="121.384400"><ele>83</ele></trkpt>
+<trkpt lat="23.504570" lon="121.384871"><ele>82</ele></trkpt>
+<trkpt lat="23.504005" lon="121.385357"><ele>84</ele></trkpt>
+<trkpt lat="23.503439" lon="121.385842"><ele>83</ele></trkpt>
+<trkpt lat="23.502874" lon="121.386327"><ele>82</ele></trkpt>
+<trkpt lat="23.502276" lon="121.386755"><ele>80</ele></trkpt>
+<trkpt lat="23.501744" lon="121.387269"><ele>82</ele></trkpt>
+<trkpt lat="23.501166" lon="121.387736"><ele>80</ele></trkpt>
+<trkpt lat="23.500590" lon="121.388206"><ele>80</ele></trkpt>
+<trkpt lat="23.500017" lon="121.388681"><ele>80</ele></trkpt>
+<trkpt lat="23.499449" lon="121.389163"><ele>79</ele></trkpt>
+<trkpt lat="23.498889" lon="121.389655"><ele>78</ele></trkpt>
+<trkpt lat="23.498345" lon="121.390169"><ele>78</ele></trkpt>
+<trkpt lat="23.497824" lon="121.390709"><ele>79</ele></trkpt>
+<trkpt lat="23.497316" lon="121.391265"><ele>78</ele></trkpt>
+<trkpt lat="23.496816" lon="121.391828"><ele>77</ele></trkpt>
+<trkpt lat="23.496362" lon="121.392437"><ele>73</ele></trkpt>
+<trkpt lat="23.495908" lon="121.393046"><ele>73</ele></trkpt>
+<trkpt lat="23.495425" lon="121.393470"><ele>73</ele></trkpt>
+<trkpt lat="23.494841" lon="121.393576"><ele>74</ele></trkpt>
+<trkpt lat="23.494170" lon="121.393485"><ele>77</ele></trkpt>
+<trkpt lat="23.493526" lon="121.393136"><ele>84</ele></trkpt>
+<trkpt lat="23.493196" lon="121.392957"><ele>87</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

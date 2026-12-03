@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>溪頭神木步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16229192"><text>OpenStreetMap relation 16229192</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.670457" lon="120.796432"><name>登山口（低端）</name></wpt>
+<trk><name>溪頭神木步道</name>
+<trkseg>
+<trkpt lat="23.661689" lon="120.797402"><ele>1322</ele></trkpt>
+<trkpt lat="23.661160" lon="120.797903"><ele>1329</ele></trkpt>
+<trkpt lat="23.661294" lon="120.797773"><ele>1327</ele></trkpt>
+<trkpt lat="23.661882" lon="120.797348"><ele>1320</ele></trkpt>
+<trkpt lat="23.662571" lon="120.797159"><ele>1306</ele></trkpt>
+<trkpt lat="23.663039" lon="120.796715"><ele>1298</ele></trkpt>
+<trkpt lat="23.663686" lon="120.796700"><ele>1285</ele></trkpt>
+<trkpt lat="23.664278" lon="120.796494"><ele>1270</ele></trkpt>
+<trkpt lat="23.664933" lon="120.796465"><ele>1256</ele></trkpt>
+<trkpt lat="23.665540" lon="120.796763"><ele>1242</ele></trkpt>
+<trkpt lat="23.666148" lon="120.796989"><ele>1230</ele></trkpt>
+<trkpt lat="23.666833" lon="120.796929"><ele>1220</ele></trkpt>
+<trkpt lat="23.667470" lon="120.797189"><ele>1206</ele></trkpt>
+<trkpt lat="23.667966" lon="120.796793"><ele>1197</ele></trkpt>
+<trkpt lat="23.668476" lon="120.796571"><ele>1185</ele></trkpt>
+<trkpt lat="23.669084" lon="120.796664"><ele>1171</ele></trkpt>
+<trkpt lat="23.669777" lon="120.796625"><ele>1166</ele></trkpt>
+<trkpt lat="23.670449" lon="120.796434"><ele>1156</ele></trkpt>
+<trkpt lat="23.670457" lon="120.796432"><ele>1156</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

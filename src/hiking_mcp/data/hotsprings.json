@@ -1,7 +1,7 @@
 {
  "source": "溫泉位置：© OpenStreetMap contributors（ODbL）natural=hot_spring；路網同上；海拔：SRTM 30 m（OpenTopoData）",
  "note": "野溪溫泉多位於溪谷，常因颱風、豪雨、落石、林道中斷或私有地、保護區而封閉，OSM 標記不代表可以進入。路線為「可開車抵達的道路 → 溫泉」的最短步行路徑估算（單程），往往需要溯溪或涉水，實際路況請查當地公所、林業署或國家公園公告。",
- "built_at": "2026-11-27",
+ "built_at": "2026-12-03",
  "springs": [
   {
    "id": "n7475444486",
@@ -715,10 +715,10 @@
      "label": "芃芃溫泉溪床路徑 (不定)",
      "trail_name": "芃芃溫泉溪床路徑 (不定)",
      "road_name": "",
-     "distance_km": 1.16,
-     "ascent_m": 67,
-     "descent_m": 41,
-     "max_ele_m": 356,
+     "distance_km": 1.02,
+     "ascent_m": 44,
+     "descent_m": 18,
+     "max_ele_m": 346,
      "start_ele_m": 320,
      "end_ele_m": 346,
      "trailhead": {
@@ -745,13 +745,13 @@
    "routes": [
     {
      "file": "hs-4394331229.gpx",
-     "label": "芃芃溫泉溪床路徑 (不定)",
-     "trail_name": "芃芃溫泉溪床路徑 (不定)",
+     "label": "堤上步道",
+     "trail_name": "堤上步道",
      "road_name": "",
-     "distance_km": 1.1,
-     "ascent_m": 53,
-     "descent_m": 41,
-     "max_ele_m": 356,
+     "distance_km": 0.69,
+     "ascent_m": 29,
+     "descent_m": 18,
+     "max_ele_m": 336,
      "start_ele_m": 320,
      "end_ele_m": 331,
      "trailhead": {

@@ -6,16 +6,17 @@
 <link href="https://www.openstreetmap.org/relation/14334651"><text>OpenStreetMap relation 14334651</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.106866" lon="121.827860"><name>登山口（低端）</name></wpt>
+<wpt lat="25.106893" lon="121.827790"><name>登山口（低端）</name></wpt>
 <trk><name>苧仔潭古道</name>
 <trkseg>
 <trkpt lat="25.108959" lon="121.828394"><ele>107</ele></trkpt>
-<trkpt lat="25.108433" lon="121.828893"><ele>110</ele></trkpt>
-<trkpt lat="25.108222" lon="121.829602"><ele>116</ele></trkpt>
-<trkpt lat="25.107862" lon="121.829447"><ele>102</ele></trkpt>
-<trkpt lat="25.107595" lon="121.828710"><ele>95</ele></trkpt>
-<trkpt lat="25.107307" lon="121.828012"><ele>91</ele></trkpt>
-<trkpt lat="25.106866" lon="121.827860"><ele>75</ele></trkpt>
+<trkpt lat="25.108412" lon="121.828841"><ele>111</ele></trkpt>
+<trkpt lat="25.108248" lon="121.829557"><ele>115</ele></trkpt>
+<trkpt lat="25.107860" lon="121.829500"><ele>102</ele></trkpt>
+<trkpt lat="25.107613" lon="121.828759"><ele>96</ele></trkpt>
+<trkpt lat="25.107326" lon="121.828058"><ele>92</ele></trkpt>
+<trkpt lat="25.106906" lon="121.827791"><ele>77</ele></trkpt>
+<trkpt lat="25.106893" lon="121.827790"><ele>77</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

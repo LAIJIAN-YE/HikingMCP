@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>千里步道花蓮支線3</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16467778"><text>OpenStreetMap relation 16467778</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.659388" lon="121.457834"><name>登山口（低端）</name></wpt>
+<trk><name>千里步道花蓮支線3</name>
+<trkseg>
+<trkpt lat="23.659388" lon="121.457834"><ele>114</ele></trkpt>
+<trkpt lat="23.659142" lon="121.457189"><ele>113</ele></trkpt>
+<trkpt lat="23.659431" lon="121.456470"><ele>116</ele></trkpt>
+<trkpt lat="23.659733" lon="121.455757"><ele>118</ele></trkpt>
+<trkpt lat="23.660045" lon="121.455050"><ele>117</ele></trkpt>
+<trkpt lat="23.660364" lon="121.454346"><ele>116</ele></trkpt>
+<trkpt lat="23.660676" lon="121.453639"><ele>116</ele></trkpt>
+<trkpt lat="23.660993" lon="121.452934"><ele>114</ele></trkpt>
+<trkpt lat="23.661310" lon="121.452229"><ele>114</ele></trkpt>
+<trkpt lat="23.661624" lon="121.451522"><ele>113</ele></trkpt>
+<trkpt lat="23.661720" lon="121.450816"><ele>111</ele></trkpt>
+<trkpt lat="23.661331" lon="121.450183"><ele>114</ele></trkpt>
+<trkpt lat="23.660825" lon="121.449625"><ele>113</ele></trkpt>
+<trkpt lat="23.660346" lon="121.449040"><ele>114</ele></trkpt>
+<trkpt lat="23.659727" lon="121.448640"><ele>116</ele></trkpt>
+<trkpt lat="23.659140" lon="121.448191"><ele>117</ele></trkpt>
+<trkpt lat="23.658785" lon="121.447576"><ele>117</ele></trkpt>
+<trkpt lat="23.658318" lon="121.447676"><ele>118</ele></trkpt>
+<trkpt lat="23.657888" lon="121.448305"><ele>118</ele></trkpt>
+<trkpt lat="23.657436" lon="121.448916"><ele>119</ele></trkpt>
+<trkpt lat="23.656987" lon="121.449453"><ele>117</ele></trkpt>
+<trkpt lat="23.656413" lon="121.449249"><ele>116</ele></trkpt>
+<trkpt lat="23.655980" lon="121.449875"><ele>117</ele></trkpt>
+<trkpt lat="23.655541" lon="121.450497"><ele>118</ele></trkpt>
+<trkpt lat="23.655248" lon="121.450911"><ele>118</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

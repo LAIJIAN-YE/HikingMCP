@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>坑內坑步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16338259"><text>OpenStreetMap relation 16338259</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.828765" lon="120.614562"><name>登山口（低端）</name></wpt>
+<trk><name>坑內坑步道</name>
+<trkseg>
+<trkpt lat="23.829924" lon="120.615922"><ele>164</ele></trkpt>
+<trkpt lat="23.830510" lon="120.616372"><ele>174</ele></trkpt>
+<trkpt lat="23.830925" lon="120.616994"><ele>178</ele></trkpt>
+<trkpt lat="23.831186" lon="120.617673"><ele>190</ele></trkpt>
+<trkpt lat="23.831506" lon="120.618325"><ele>201</ele></trkpt>
+<trkpt lat="23.831776" lon="120.619044"><ele>217</ele></trkpt>
+<trkpt lat="23.832195" lon="120.619670"><ele>216</ele></trkpt>
+<trkpt lat="23.832587" lon="120.620316"><ele>220</ele></trkpt>
+<trkpt lat="23.832986" lon="120.620935"><ele>227</ele></trkpt>
+<trkpt lat="23.833169" lon="120.621678"><ele>241</ele></trkpt>
+<trkpt lat="23.833229" lon="120.622422"><ele>255</ele></trkpt>
+<trkpt lat="23.833396" lon="120.623142"><ele>262</ele></trkpt>
+<trkpt lat="23.833559" lon="120.623901"><ele>274</ele></trkpt>
+<trkpt lat="23.833596" lon="120.624673"><ele>282</ele></trkpt>
+<trkpt lat="23.833537" lon="120.625427"><ele>286</ele></trkpt>
+<trkpt lat="23.833363" lon="120.626135"><ele>299</ele></trkpt>
+<trkpt lat="23.833226" lon="120.626857"><ele>312</ele></trkpt>
+<trkpt lat="23.833207" lon="120.627635"><ele>325</ele></trkpt>
+<trkpt lat="23.832982" lon="120.628353"><ele>329</ele></trkpt>
+<trkpt lat="23.832886" lon="120.629096"><ele>354</ele></trkpt>
+<trkpt lat="23.832716" lon="120.629645"><ele>382</ele></trkpt>
+<trkpt lat="23.832521" lon="120.629934"><ele>388</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.829847" lon="120.615760"><ele>161</ele></trkpt>
+<trkpt lat="23.829679" lon="120.615402"><ele>154</ele></trkpt>
+<trkpt lat="23.829105" lon="120.614945"><ele>147</ele></trkpt>
+<trkpt lat="23.828765" lon="120.614562"><ele>143</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

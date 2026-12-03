@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>郵政訓練所步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/4612504"><text>OpenStreetMap relation 4612504</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.145767" lon="121.513215"><name>登山口（低端）</name></wpt>
+<trk><name>郵政訓練所步道</name>
+<trkseg>
+<trkpt lat="25.145767" lon="121.513215"><ele>153</ele></trkpt>
+<trkpt lat="25.146316" lon="121.513529"><ele>167</ele></trkpt>
+<trkpt lat="25.146759" lon="121.513837"><ele>181</ele></trkpt>
+<trkpt lat="25.146123" lon="121.513465"><ele>161</ele></trkpt>
+<trkpt lat="25.145459" lon="121.513186"><ele>150</ele></trkpt>
+<trkpt lat="25.144891" lon="121.512745"><ele>130</ele></trkpt>
+<trkpt lat="25.144578" lon="121.512031"><ele>116</ele></trkpt>
+<trkpt lat="25.144151" lon="121.511400"><ele>102</ele></trkpt>
+<trkpt lat="25.143607" lon="121.510903"><ele>91</ele></trkpt>
+<trkpt lat="25.143156" lon="121.510344"><ele>78</ele></trkpt>
+<trkpt lat="25.142612" lon="121.509957"><ele>70</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.146820" lon="121.513666"><ele>190</ele></trkpt>
+<trkpt lat="25.147497" lon="121.513853"><ele>221</ele></trkpt>
+<trkpt lat="25.147946" lon="121.514088"><ele>230</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

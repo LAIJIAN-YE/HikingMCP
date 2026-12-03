@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>土地公嶺古道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/12504704"><text>OpenStreetMap relation 12504704</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.008164" lon="121.566283"><name>登山口（低端）</name></wpt>
+<trk><name>土地公嶺古道</name>
+<trkseg>
+<trkpt lat="25.008164" lon="121.566283"><ele>94</ele></trkpt>
+<trkpt lat="25.008453" lon="121.566858"><ele>102</ele></trkpt>
+<trkpt lat="25.008808" lon="121.567532"><ele>117</ele></trkpt>
+<trkpt lat="25.009125" lon="121.568222"><ele>128</ele></trkpt>
+<trkpt lat="25.009529" lon="121.568850"><ele>137</ele></trkpt>
+<trkpt lat="25.009920" lon="121.569474"><ele>150</ele></trkpt>
+<trkpt lat="25.010593" lon="121.569615"><ele>137</ele></trkpt>
+<trkpt lat="25.010925" lon="121.570309"><ele>137</ele></trkpt>
+<trkpt lat="25.011245" lon="121.570993"><ele>133</ele></trkpt>
+<trkpt lat="25.011331" lon="121.571073"><ele>134</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

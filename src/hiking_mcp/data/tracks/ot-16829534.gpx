@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大尖山登山步道竹仔嶺線</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16829534"><text>OpenStreetMap relation 16829534</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.589315" lon="120.629718"><name>登山口（低端）</name></wpt>
+<trk><name>大尖山登山步道竹仔嶺線</name>
+<trkseg>
+<trkpt lat="23.590599" lon="120.624172"><ele>1256</ele></trkpt>
+<trkpt lat="23.590118" lon="120.623661"><ele>1279</ele></trkpt>
+<trkpt lat="23.590052" lon="120.623165"><ele>1293</ele></trkpt>
+<trkpt lat="23.590439" lon="120.623827"><ele>1267</ele></trkpt>
+<trkpt lat="23.590816" lon="120.624494"><ele>1244</ele></trkpt>
+<trkpt lat="23.590922" lon="120.625199"><ele>1229</ele></trkpt>
+<trkpt lat="23.590905" lon="120.625970"><ele>1207</ele></trkpt>
+<trkpt lat="23.591007" lon="120.626687"><ele>1180</ele></trkpt>
+<trkpt lat="23.590335" lon="120.626908"><ele>1173</ele></trkpt>
+<trkpt lat="23.590128" lon="120.627648"><ele>1143</ele></trkpt>
+<trkpt lat="23.589922" lon="120.628366"><ele>1116</ele></trkpt>
+<trkpt lat="23.589661" lon="120.629090"><ele>1090</ele></trkpt>
+<trkpt lat="23.589315" lon="120.629718"><ele>1061</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

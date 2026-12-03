@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>松柏嶺登廟步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16338258"><text>OpenStreetMap relation 16338258</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.823210" lon="120.618774"><name>登山口（低端）</name></wpt>
+<trk><name>松柏嶺登廟步道</name>
+<trkseg>
+<trkpt lat="23.823210" lon="120.618774"><ele>142</ele></trkpt>
+<trkpt lat="23.823481" lon="120.619499"><ele>145</ele></trkpt>
+<trkpt lat="23.823619" lon="120.620253"><ele>157</ele></trkpt>
+<trkpt lat="23.823529" lon="120.620575"><ele>160</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.827392" lon="120.627977"><ele>255</ele></trkpt>
+<trkpt lat="23.827860" lon="120.628575"><ele>263</ele></trkpt>
+<trkpt lat="23.828409" lon="120.629006"><ele>269</ele></trkpt>
+<trkpt lat="23.829120" lon="120.628901"><ele>288</ele></trkpt>
+<trkpt lat="23.829832" lon="120.629005"><ele>309</ele></trkpt>
+<trkpt lat="23.830548" lon="120.629067"><ele>324</ele></trkpt>
+<trkpt lat="23.831191" lon="120.629217"><ele>343</ele></trkpt>
+<trkpt lat="23.831313" lon="120.629275"><ele>349</ele></trkpt>
+<trkpt lat="23.831823" lon="120.629589"><ele>374</ele></trkpt>
+<trkpt lat="23.832428" lon="120.629990"><ele>386</ele></trkpt>
+<trkpt lat="23.832530" lon="120.629959"><ele>388</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="23.823529" lon="120.620575"><ele>160</ele></trkpt>
+<trkpt lat="23.823617" lon="120.621336"><ele>168</ele></trkpt>
+<trkpt lat="23.823709" lon="120.622101"><ele>172</ele></trkpt>
+<trkpt lat="23.824045" lon="120.622795"><ele>176</ele></trkpt>
+<trkpt lat="23.824500" lon="120.623397"><ele>185</ele></trkpt>
+<trkpt lat="23.824978" lon="120.623970"><ele>200</ele></trkpt>
+<trkpt lat="23.825246" lon="120.624628"><ele>206</ele></trkpt>
+<trkpt lat="23.825637" lon="120.625287"><ele>213</ele></trkpt>
+<trkpt lat="23.825796" lon="120.626040"><ele>221</ele></trkpt>
+<trkpt lat="23.826146" lon="120.626669"><ele>229</ele></trkpt>
+<trkpt lat="23.826725" lon="120.627130"><ele>239</ele></trkpt>
+<trkpt lat="23.827242" lon="120.627662"><ele>251</ele></trkpt>
+<trkpt lat="23.827392" lon="120.627977"><ele>255</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

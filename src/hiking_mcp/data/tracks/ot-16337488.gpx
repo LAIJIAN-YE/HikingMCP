@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>竹子湖海芋步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16337488"><text>OpenStreetMap relation 16337488</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.176811" lon="121.538067"><name>登山口（低端）</name></wpt>
+<trk><name>竹子湖海芋步道</name>
+<trkseg>
+<trkpt lat="25.176811" lon="121.538067"><ele>685</ele></trkpt>
+<trkpt lat="25.176365" lon="121.537552"><ele>696</ele></trkpt>
+<trkpt lat="25.176702" lon="121.538089"><ele>688</ele></trkpt>
+<trkpt lat="25.176737" lon="121.538849"><ele>681</ele></trkpt>
+<trkpt lat="25.176407" lon="121.539360"><ele>682</ele></trkpt>
+<trkpt lat="25.176887" lon="121.538983"><ele>681</ele></trkpt>
+<trkpt lat="25.177380" lon="121.539150"><ele>681</ele></trkpt>
+<trkpt lat="25.177960" lon="121.539524"><ele>684</ele></trkpt>
+<trkpt lat="25.178239" lon="121.540179"><ele>689</ele></trkpt>
+<trkpt lat="25.178593" lon="121.540561"><ele>695</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

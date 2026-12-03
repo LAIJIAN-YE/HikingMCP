@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>華山5號步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16834680"><text>OpenStreetMap relation 16834680</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.587242" lon="120.607236"><name>登山口（低端）</name></wpt>
+<trk><name>華山5號步道</name>
+<trkseg>
+<trkpt lat="23.587242" lon="120.607236"><ele>584</ele></trkpt>
+<trkpt lat="23.586819" lon="120.607839"><ele>598</ele></trkpt>
+<trkpt lat="23.586577" lon="120.608338"><ele>607</ele></trkpt>
+<trkpt lat="23.586374" lon="120.607586"><ele>620</ele></trkpt>
+<trkpt lat="23.585983" lon="120.607180"><ele>632</ele></trkpt>
+<trkpt lat="23.585788" lon="120.607906"><ele>645</ele></trkpt>
+<trkpt lat="23.585865" lon="120.608607"><ele>653</ele></trkpt>
+<trkpt lat="23.585260" lon="120.608663"><ele>677</ele></trkpt>
+<trkpt lat="23.585287" lon="120.609441"><ele>694</ele></trkpt>
+<trkpt lat="23.584963" lon="120.609547"><ele>707</ele></trkpt>
+<trkpt lat="23.584473" lon="120.609190"><ele>720</ele></trkpt>
+<trkpt lat="23.584325" lon="120.609613"><ele>732</ele></trkpt>
+<trkpt lat="23.583922" lon="120.608967"><ele>757</ele></trkpt>
+<trkpt lat="23.583878" lon="120.608188"><ele>760</ele></trkpt>
+<trkpt lat="23.583877" lon="120.607405"><ele>768</ele></trkpt>
+<trkpt lat="23.583366" lon="120.607793"><ele>786</ele></trkpt>
+<trkpt lat="23.583150" lon="120.608447"><ele>796</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

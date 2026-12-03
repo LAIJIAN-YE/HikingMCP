@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>溪頭神木林道(左環)</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/16228536"><text>OpenStreetMap relation 16228536</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="23.671638" lon="120.796729"><name>登山口（低端）</name></wpt>
+<trk><name>溪頭神木林道(左環)</name>
+<trkseg>
+<trkpt lat="23.671638" lon="120.796729"><ele>1147</ele></trkpt>
+<trkpt lat="23.671494" lon="120.797176"><ele>1154</ele></trkpt>
+<trkpt lat="23.670894" lon="120.797598"><ele>1163</ele></trkpt>
+<trkpt lat="23.670317" lon="120.797689"><ele>1166</ele></trkpt>
+<trkpt lat="23.669607" lon="120.797700"><ele>1176</ele></trkpt>
+<trkpt lat="23.668954" lon="120.798016"><ele>1186</ele></trkpt>
+<trkpt lat="23.668262" lon="120.798110"><ele>1206</ele></trkpt>
+<trkpt lat="23.667544" lon="120.798132"><ele>1210</ele></trkpt>
+<trkpt lat="23.666826" lon="120.798190"><ele>1213</ele></trkpt>
+<trkpt lat="23.666129" lon="120.798067"><ele>1226</ele></trkpt>
+<trkpt lat="23.665567" lon="120.797590"><ele>1231</ele></trkpt>
+<trkpt lat="23.665236" lon="120.797996"><ele>1251</ele></trkpt>
+<trkpt lat="23.665484" lon="120.798604"><ele>1249</ele></trkpt>
+<trkpt lat="23.666071" lon="120.799059"><ele>1248</ele></trkpt>
+<trkpt lat="23.666624" lon="120.799561"><ele>1248</ele></trkpt>
+<trkpt lat="23.666860" lon="120.800215"><ele>1266</ele></trkpt>
+<trkpt lat="23.666277" lon="120.799789"><ele>1267</ele></trkpt>
+<trkpt lat="23.665587" lon="120.799569"><ele>1276</ele></trkpt>
+<trkpt lat="23.665879" lon="120.799962"><ele>1282</ele></trkpt>
+<trkpt lat="23.666115" lon="120.800694"><ele>1310</ele></trkpt>
+<trkpt lat="23.666214" lon="120.801332"><ele>1317</ele></trkpt>
+<trkpt lat="23.665608" lon="120.800954"><ele>1329</ele></trkpt>
+<trkpt lat="23.664980" lon="120.800600"><ele>1349</ele></trkpt>
+<trkpt lat="23.664436" lon="120.800092"><ele>1356</ele></trkpt>
+<trkpt lat="23.663775" lon="120.799893"><ele>1367</ele></trkpt>
+<trkpt lat="23.663181" lon="120.799510"><ele>1363</ele></trkpt>
+<trkpt lat="23.662486" lon="120.799513"><ele>1374</ele></trkpt>
+<trkpt lat="23.661790" lon="120.799550"><ele>1364</ele></trkpt>
+<trkpt lat="23.661273" lon="120.800003"><ele>1366</ele></trkpt>
+<trkpt lat="23.660613" lon="120.799717"><ele>1356</ele></trkpt>
+<trkpt lat="23.660681" lon="120.798966"><ele>1342</ele></trkpt>
+<trkpt lat="23.660950" lon="120.798259"><ele>1329</ele></trkpt>
+<trkpt lat="23.660952" lon="120.798209"><ele>1329</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

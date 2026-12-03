@@ -6,21 +6,23 @@
 <link href="https://www.openstreetmap.org/relation/17653264"><text>OpenStreetMap relation 17653264</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.038552" lon="121.866396"><name>登山口（低端）</name></wpt>
+<wpt lat="25.039007" lon="121.867251"><name>登山口（低端）</name></wpt>
 <trk><name>鐵道迷牡丹坡S彎</name>
 <trkseg>
-<trkpt lat="25.038552" lon="121.866396"><ele>35</ele></trkpt>
-<trkpt lat="25.038936" lon="121.866899"><ele>36</ele></trkpt>
-<trkpt lat="25.039387" lon="121.867337"><ele>36</ele></trkpt>
-<trkpt lat="25.040080" lon="121.867521"><ele>40</ele></trkpt>
-<trkpt lat="25.040746" lon="121.867762"><ele>44</ele></trkpt>
-<trkpt lat="25.041020" lon="121.868122"><ele>54</ele></trkpt>
-<trkpt lat="25.041535" lon="121.868226"><ele>62</ele></trkpt>
-<trkpt lat="25.042154" lon="121.868320"><ele>77</ele></trkpt>
-<trkpt lat="25.042646" lon="121.868885"><ele>90</ele></trkpt>
-<trkpt lat="25.043122" lon="121.869445"><ele>100</ele></trkpt>
-<trkpt lat="25.043756" lon="121.869784"><ele>104</ele></trkpt>
-<trkpt lat="25.044338" lon="121.870211"><ele>122</ele></trkpt>
+<trkpt lat="25.039007" lon="121.867251"><ele>37</ele></trkpt>
+<trkpt lat="25.038851" lon="121.866476"><ele>35</ele></trkpt>
+<trkpt lat="25.038818" lon="121.866716"><ele>35</ele></trkpt>
+<trkpt lat="25.039310" lon="121.867294"><ele>36</ele></trkpt>
+<trkpt lat="25.040002" lon="121.867479"><ele>39</ele></trkpt>
+<trkpt lat="25.040676" lon="121.867705"><ele>43</ele></trkpt>
+<trkpt lat="25.041080" lon="121.868052"><ele>52</ele></trkpt>
+<trkpt lat="25.041483" lon="121.868150"><ele>58</ele></trkpt>
+<trkpt lat="25.042084" lon="121.868263"><ele>75</ele></trkpt>
+<trkpt lat="25.042597" lon="121.868807"><ele>88</ele></trkpt>
+<trkpt lat="25.043038" lon="121.869430"><ele>101</ele></trkpt>
+<trkpt lat="25.043683" lon="121.869733"><ele>102</ele></trkpt>
+<trkpt lat="25.044308" lon="121.870123"><ele>122</ele></trkpt>
+<trkpt lat="25.044609" lon="121.870821"><ele>119</ele></trkpt>
 <trkpt lat="25.044611" lon="121.870824"><ele>119</ele></trkpt>
 </trkseg>
 </trk>

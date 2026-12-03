@@ -6,7 +6,7 @@
 <link href="https://www.openstreetmap.org/way/303769754"><text>OpenStreetMap way 303769754</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="24.642119" lon="121.245974"><name>登山口（低端）</name></wpt>
+<wpt lat="24.649510" lon="121.238684"><name>登山口（低端）</name></wpt>
 <trk><name>高島縱走(稜線路)</name>
 <trkseg>
 <trkpt lat="24.625350" lon="121.250168"><ele>1927</ele></trkpt>
@@ -36,7 +36,26 @@
 <trkpt lat="24.640500" lon="121.246067"><ele>1772</ele></trkpt>
 <trkpt lat="24.641154" lon="121.245790"><ele>1758</ele></trkpt>
 <trkpt lat="24.641833" lon="121.245985"><ele>1755</ele></trkpt>
-<trkpt lat="24.642119" lon="121.245974"><ele>1758</ele></trkpt>
+<trkpt lat="24.642459" lon="121.246117"><ele>1768</ele></trkpt>
+<trkpt lat="24.643155" lon="121.245963"><ele>1788</ele></trkpt>
+<trkpt lat="24.643825" lon="121.245962"><ele>1805</ele></trkpt>
+<trkpt lat="24.644431" lon="121.246317"><ele>1811</ele></trkpt>
+<trkpt lat="24.644860" lon="121.245743"><ele>1792</ele></trkpt>
+<trkpt lat="24.645014" lon="121.245128"><ele>1773</ele></trkpt>
+<trkpt lat="24.645447" lon="121.244562"><ele>1767</ele></trkpt>
+<trkpt lat="24.646078" lon="121.244231"><ele>1782</ele></trkpt>
+<trkpt lat="24.646685" lon="121.243887"><ele>1803</ele></trkpt>
+<trkpt lat="24.646974" lon="121.243261"><ele>1774</ele></trkpt>
+<trkpt lat="24.647275" lon="121.242559"><ele>1756</ele></trkpt>
+<trkpt lat="24.647605" lon="121.241866"><ele>1753</ele></trkpt>
+<trkpt lat="24.648262" lon="121.242078"><ele>1732</ele></trkpt>
+<trkpt lat="24.648760" lon="121.241966"><ele>1708</ele></trkpt>
+<trkpt lat="24.649269" lon="121.241452"><ele>1697</ele></trkpt>
+<trkpt lat="24.649591" lon="121.240757"><ele>1679</ele></trkpt>
+<trkpt lat="24.650007" lon="121.240209"><ele>1673</ele></trkpt>
+<trkpt lat="24.649892" lon="121.239509"><ele>1651</ele></trkpt>
+<trkpt lat="24.649572" lon="121.238838"><ele>1630</ele></trkpt>
+<trkpt lat="24.649510" lon="121.238684"><ele>1623</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

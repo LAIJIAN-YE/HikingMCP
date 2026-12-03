@@ -6,17 +6,17 @@
 <link href="https://www.openstreetmap.org/way/489252484"><text>OpenStreetMap way 489252484</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.128890" lon="121.923704"><name>登山口（低端）</name></wpt>
+<wpt lat="25.128878" lon="121.923716"><name>登山口（低端）</name></wpt>
 <trk><name>鼻頭角燈塔步道</name>
 <trkseg>
 <trkpt lat="25.124976" lon="121.921348"><ele>52</ele></trkpt>
-<trkpt lat="25.125425" lon="121.921821"><ele>45</ele></trkpt>
-<trkpt lat="25.125835" lon="121.922325"><ele>37</ele></trkpt>
-<trkpt lat="25.126368" lon="121.922712"><ele>29</ele></trkpt>
-<trkpt lat="25.127011" lon="121.923037"><ele>28</ele></trkpt>
-<trkpt lat="25.127668" lon="121.923284"><ele>41</ele></trkpt>
-<trkpt lat="25.128307" lon="121.923621"><ele>34</ele></trkpt>
-<trkpt lat="25.128890" lon="121.923704"><ele>35</ele></trkpt>
+<trkpt lat="25.125429" lon="121.921824"><ele>45</ele></trkpt>
+<trkpt lat="25.125842" lon="121.922336"><ele>36</ele></trkpt>
+<trkpt lat="25.126379" lon="121.922716"><ele>29</ele></trkpt>
+<trkpt lat="25.127019" lon="121.923045"><ele>28</ele></trkpt>
+<trkpt lat="25.127681" lon="121.923287"><ele>41</ele></trkpt>
+<trkpt lat="25.128322" lon="121.923623"><ele>35</ele></trkpt>
+<trkpt lat="25.128878" lon="121.923716"><ele>35</ele></trkpt>
 </trkseg>
 </trk>
 </gpx>

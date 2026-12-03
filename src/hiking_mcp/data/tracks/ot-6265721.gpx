@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>清溪步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/6265721"><text>OpenStreetMap relation 6265721</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.949017" lon="121.449454"><name>登山口（低端）</name></wpt>
+<trk><name>清溪步道</name>
+<trkseg>
+<trkpt lat="24.949017" lon="121.449454"><ele>157</ele></trkpt>
+<trkpt lat="24.948351" lon="121.449217"><ele>175</ele></trkpt>
+<trkpt lat="24.947688" lon="121.449145"><ele>194</ele></trkpt>
+<trkpt lat="24.947032" lon="121.449069"><ele>202</ele></trkpt>
+<trkpt lat="24.946335" lon="121.449060"><ele>211</ele></trkpt>
+<trkpt lat="24.946010" lon="121.449759"><ele>227</ele></trkpt>
+<trkpt lat="24.945528" lon="121.450183"><ele>239</ele></trkpt>
+<trkpt lat="24.945240" lon="121.450009"><ele>244</ele></trkpt>
+<trkpt lat="24.945609" lon="121.449494"><ele>225</ele></trkpt>
+<trkpt lat="24.946192" lon="121.449082"><ele>212</ele></trkpt>
+<trkpt lat="24.946354" lon="121.449028"><ele>211</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

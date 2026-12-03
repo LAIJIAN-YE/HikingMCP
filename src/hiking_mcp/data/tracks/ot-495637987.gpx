@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>貓空越嶺步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/495637987"><text>OpenStreetMap way 495637987</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.968328" lon="121.588155"><name>登山口（低端）</name></wpt>
+<trk><name>貓空越嶺步道</name>
+<trkseg>
+<trkpt lat="24.968023" lon="121.588166"><ele>303</ele></trkpt>
+<trkpt lat="24.967363" lon="121.588471"><ele>314</ele></trkpt>
+<trkpt lat="24.966687" lon="121.588663"><ele>326</ele></trkpt>
+<trkpt lat="24.965995" lon="121.588838"><ele>349</ele></trkpt>
+<trkpt lat="24.965397" lon="121.588585"><ele>365</ele></trkpt>
+<trkpt lat="24.964734" lon="121.588699"><ele>390</ele></trkpt>
+<trkpt lat="24.964438" lon="121.589303"><ele>417</ele></trkpt>
+<trkpt lat="24.964253" lon="121.590037"><ele>440</ele></trkpt>
+<trkpt lat="24.963950" lon="121.590089"><ele>449</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="24.968233" lon="121.588160"><ele>301</ele></trkpt>
+<trkpt lat="24.968328" lon="121.588155"><ele>301</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

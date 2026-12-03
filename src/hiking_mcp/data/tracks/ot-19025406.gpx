@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>山尖路觀光步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/19025406"><text>OpenStreetMap relation 19025406</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.113144" lon="121.855152"><name>登山口（低端）</name></wpt>
+<trk><name>山尖路觀光步道</name>
+<trkseg>
+<trkpt lat="25.111997" lon="121.848016"><ele>324</ele></trkpt>
+<trkpt lat="25.112539" lon="121.848500"><ele>300</ele></trkpt>
+<trkpt lat="25.112610" lon="121.849277"><ele>283</ele></trkpt>
+<trkpt lat="25.112662" lon="121.850045"><ele>265</ele></trkpt>
+<trkpt lat="25.112771" lon="121.850773"><ele>249</ele></trkpt>
+<trkpt lat="25.112844" lon="121.851532"><ele>234</ele></trkpt>
+<trkpt lat="25.112739" lon="121.852302"><ele>217</ele></trkpt>
+<trkpt lat="25.112684" lon="121.853030"><ele>201</ele></trkpt>
+<trkpt lat="25.112300" lon="121.853571"><ele>188</ele></trkpt>
+<trkpt lat="25.112342" lon="121.854232"><ele>181</ele></trkpt>
+<trkpt lat="25.112747" lon="121.854785"><ele>170</ele></trkpt>
+<trkpt lat="25.113144" lon="121.855152"><ele>165</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

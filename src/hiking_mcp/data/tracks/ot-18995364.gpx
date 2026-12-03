@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>萬華堤內健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18995364"><text>OpenStreetMap relation 18995364</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.033879" lon="121.489322"><name>登山口（低端）</name></wpt>
+<trk><name>萬華堤內健康步道</name>
+<trkseg>
+<trkpt lat="25.029272" lon="121.488456"><ele>9</ele></trkpt>
+<trkpt lat="25.028572" lon="121.488613"><ele>9</ele></trkpt>
+<trkpt lat="25.027929" lon="121.488855"><ele>7</ele></trkpt>
+<trkpt lat="25.027268" lon="121.489098"><ele>5</ele></trkpt>
+<trkpt lat="25.026622" lon="121.489448"><ele>8</ele></trkpt>
+<trkpt lat="25.025976" lon="121.489774"><ele>9</ele></trkpt>
+<trkpt lat="25.025307" lon="121.490065"><ele>11</ele></trkpt>
+<trkpt lat="25.024641" lon="121.490365"><ele>13</ele></trkpt>
+<trkpt lat="25.023978" lon="121.490672"><ele>14</ele></trkpt>
+<trkpt lat="25.023311" lon="121.490969"><ele>6</ele></trkpt>
+<trkpt lat="25.022645" lon="121.491269"><ele>8</ele></trkpt>
+<trkpt lat="25.021979" lon="121.491570"><ele>6</ele></trkpt>
+<trkpt lat="25.021313" lon="121.491870"><ele>7</ele></trkpt>
+<trkpt lat="25.020646" lon="121.492166"><ele>10</ele></trkpt>
+<trkpt lat="25.019990" lon="121.492469"><ele>10</ele></trkpt>
+<trkpt lat="25.019340" lon="121.492753"><ele>6</ele></trkpt>
+<trkpt lat="25.018673" lon="121.493051"><ele>7</ele></trkpt>
+<trkpt lat="25.018011" lon="121.493361"><ele>7</ele></trkpt>
+<trkpt lat="25.017398" lon="121.493751"><ele>8</ele></trkpt>
+<trkpt lat="25.016891" lon="121.494310"><ele>10</ele></trkpt>
+<trkpt lat="25.016539" lon="121.494993"><ele>6</ele></trkpt>
+<trkpt lat="25.016489" lon="121.495318"><ele>6</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.030507" lon="121.488365"><ele>9</ele></trkpt>
+<trkpt lat="25.029867" lon="121.488330"><ele>8</ele></trkpt>
+<trkpt lat="25.029343" lon="121.488452"><ele>8</ele></trkpt>
+<trkpt lat="25.030061" lon="121.488406"><ele>9</ele></trkpt>
+<trkpt lat="25.030780" lon="121.488363"><ele>6</ele></trkpt>
+<trkpt lat="25.031496" lon="121.488433"><ele>5</ele></trkpt>
+<trkpt lat="25.032201" lon="121.488589"><ele>7</ele></trkpt>
+<trkpt lat="25.032887" lon="121.488827"><ele>9</ele></trkpt>
+<trkpt lat="25.033550" lon="121.489133"><ele>7</ele></trkpt>
+<trkpt lat="25.033879" lon="121.489322"><ele>6</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

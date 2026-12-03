@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>官帽山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18579898"><text>OpenStreetMap relation 18579898</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="26.140401" lon="119.924265"><name>登山口（低端）</name></wpt>
+<trk><name>官帽山步道</name>
+<trkseg>
+<trkpt lat="26.139008" lon="119.924455"><ele>40</ele></trkpt>
+<trkpt lat="26.139236" lon="119.924974"><ele>49</ele></trkpt>
+<trkpt lat="26.138953" lon="119.924291"><ele>35</ele></trkpt>
+<trkpt lat="26.139440" lon="119.924017"><ele>27</ele></trkpt>
+<trkpt lat="26.139856" lon="119.923902"><ele>21</ele></trkpt>
+<trkpt lat="26.140401" lon="119.924265"><ele>19</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

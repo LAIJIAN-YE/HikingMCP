@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>楓櫃斗湖步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7447013"><text>OpenStreetMap relation 7447013</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.131967" lon="121.420711"><name>登山口（低端）</name></wpt>
+<trk><name>楓櫃斗湖步道</name>
+<trkseg>
+<trkpt lat="25.131967" lon="121.420711"><ele>385</ele></trkpt>
+<trkpt lat="25.132203" lon="121.421038"><ele>392</ele></trkpt>
+<trkpt lat="25.132070" lon="121.421788"><ele>418</ele></trkpt>
+<trkpt lat="25.132349" lon="121.422495"><ele>452</ele></trkpt>
+<trkpt lat="25.132282" lon="121.423246"><ele>476</ele></trkpt>
+<trkpt lat="25.132359" lon="121.423967"><ele>503</ele></trkpt>
+<trkpt lat="25.132717" lon="121.424471"><ele>519</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.129801" lon="121.419003"><ele>366</ele></trkpt>
+<trkpt lat="25.130436" lon="121.419268"><ele>372</ele></trkpt>
+<trkpt lat="25.130798" lon="121.419936"><ele>369</ele></trkpt>
+<trkpt lat="25.131416" lon="121.420290"><ele>375</ele></trkpt>
+<trkpt lat="25.131959" lon="121.420706"><ele>385</ele></trkpt>
+<trkpt lat="25.131967" lon="121.420711"><ele>385</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>信賢步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7458259"><text>OpenStreetMap relation 7458259</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.841872" lon="121.540992"><name>登山口（低端）</name></wpt>
+<trk><name>信賢步道</name>
+<trkseg>
+<trkpt lat="24.839436" lon="121.530543"><ele>199</ele></trkpt>
+<trkpt lat="24.839265" lon="121.531294"><ele>218</ele></trkpt>
+<trkpt lat="24.838902" lon="121.531978"><ele>219</ele></trkpt>
+<trkpt lat="24.838527" lon="121.532654"><ele>214</ele></trkpt>
+<trkpt lat="24.838258" lon="121.533386"><ele>214</ele></trkpt>
+<trkpt lat="24.838049" lon="121.534144"><ele>219</ele></trkpt>
+<trkpt lat="24.838152" lon="121.534886"><ele>219</ele></trkpt>
+<trkpt lat="24.838630" lon="121.535453"><ele>201</ele></trkpt>
+<trkpt lat="24.839011" lon="121.536098"><ele>210</ele></trkpt>
+<trkpt lat="24.839454" lon="121.536708"><ele>220</ele></trkpt>
+<trkpt lat="24.839932" lon="121.537294"><ele>204</ele></trkpt>
+<trkpt lat="24.839998" lon="121.538064"><ele>211</ele></trkpt>
+<trkpt lat="24.839833" lon="121.538833"><ele>223</ele></trkpt>
+<trkpt lat="24.839957" lon="121.539611"><ele>204</ele></trkpt>
+<trkpt lat="24.840223" lon="121.540255"><ele>205</ele></trkpt>
+<trkpt lat="24.840704" lon="121.540825"><ele>200</ele></trkpt>
+<trkpt lat="24.841296" lon="121.541264"><ele>204</ele></trkpt>
+<trkpt lat="24.841872" lon="121.540992"><ele>198</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

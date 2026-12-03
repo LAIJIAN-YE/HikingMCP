@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>磺溪彩虹健康步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/15641413"><text>OpenStreetMap relation 15641413</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.110629" lon="121.522758"><name>登山口（低端）</name></wpt>
+<trk><name>磺溪彩虹健康步道</name>
+<trkseg>
+<trkpt lat="25.110629" lon="121.522758"><ele>5</ele></trkpt>
+<trkpt lat="25.110908" lon="121.523425"><ele>11</ele></trkpt>
+<trkpt lat="25.111028" lon="121.524208"><ele>11</ele></trkpt>
+<trkpt lat="25.111160" lon="121.524989"><ele>11</ele></trkpt>
+<trkpt lat="25.111645" lon="121.525540"><ele>12</ele></trkpt>
+<trkpt lat="25.112320" lon="121.525816"><ele>11</ele></trkpt>
+<trkpt lat="25.113017" lon="121.525924"><ele>11</ele></trkpt>
+<trkpt lat="25.113687" lon="121.525667"><ele>15</ele></trkpt>
+<trkpt lat="25.114334" lon="121.525333"><ele>14</ele></trkpt>
+<trkpt lat="25.115029" lon="121.525199"><ele>15</ele></trkpt>
+<trkpt lat="25.115748" lon="121.525235"><ele>19</ele></trkpt>
+<trkpt lat="25.116360" lon="121.524873"><ele>15</ele></trkpt>
+<trkpt lat="25.116813" lon="121.524256"><ele>33</ele></trkpt>
+<trkpt lat="25.117331" lon="121.523722"><ele>26</ele></trkpt>
+<trkpt lat="25.118015" lon="121.523857"><ele>21</ele></trkpt>
+<trkpt lat="25.118539" lon="121.524182"><ele>26</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.109271" lon="121.522487"><ele>9</ele></trkpt>
+<trkpt lat="25.109932" lon="121.522738"><ele>7</ele></trkpt>
+<trkpt lat="25.110607" lon="121.522754"><ele>5</ele></trkpt>
+<trkpt lat="25.109903" lon="121.522593"><ele>8</ele></trkpt>
+<trkpt lat="25.109213" lon="121.522405"><ele>9</ele></trkpt>
+<trkpt lat="25.108963" lon="121.521663"><ele>11</ele></trkpt>
+<trkpt lat="25.108440" lon="121.521299"><ele>12</ele></trkpt>
+<trkpt lat="25.107726" lon="121.521401"><ele>9</ele></trkpt>
+<trkpt lat="25.107011" lon="121.521490"><ele>9</ele></trkpt>
+<trkpt lat="25.106339" lon="121.521236"><ele>7</ele></trkpt>
+<trkpt lat="25.105700" lon="121.520873"><ele>10</ele></trkpt>
+<trkpt lat="25.105060" lon="121.520533"><ele>11</ele></trkpt>
+<trkpt lat="25.104411" lon="121.520191"><ele>16</ele></trkpt>
+<trkpt lat="25.103862" lon="121.519710"><ele>9</ele></trkpt>
+<trkpt lat="25.104170" lon="121.519662"><ele>9</ele></trkpt>
+<trkpt lat="25.104761" lon="121.520027"><ele>13</ele></trkpt>
+<trkpt lat="25.105416" lon="121.520346"><ele>8</ele></trkpt>
+<trkpt lat="25.106058" lon="121.520698"><ele>8</ele></trkpt>
+<trkpt lat="25.106689" lon="121.520979"><ele>9</ele></trkpt>
+<trkpt lat="25.107380" lon="121.521117"><ele>9</ele></trkpt>
+<trkpt lat="25.108095" lon="121.521037"><ele>12</ele></trkpt>
+<trkpt lat="25.108809" lon="121.520993"><ele>10</ele></trkpt>
+<trkpt lat="25.109229" lon="121.521571"><ele>12</ele></trkpt>
+<trkpt lat="25.109521" lon="121.522275"><ele>10</ele></trkpt>
+<trkpt lat="25.110181" lon="121.522460"><ele>7</ele></trkpt>
+<trkpt lat="25.110880" lon="121.522587"><ele>8</ele></trkpt>
+<trkpt lat="25.111149" lon="121.523293"><ele>14</ele></trkpt>
+<trkpt lat="25.111258" lon="121.524078"><ele>13</ele></trkpt>
+<trkpt lat="25.111382" lon="121.524861"><ele>10</ele></trkpt>
+<trkpt lat="25.111902" lon="121.525352"><ele>11</ele></trkpt>
+<trkpt lat="25.112579" lon="121.525622"><ele>9</ele></trkpt>
+<trkpt lat="25.113266" lon="121.525519"><ele>13</ele></trkpt>
+<trkpt lat="25.113911" lon="121.525187"><ele>14</ele></trkpt>
+<trkpt lat="25.114590" lon="121.524930"><ele>14</ele></trkpt>
+<trkpt lat="25.115308" lon="121.524937"><ele>17</ele></trkpt>
+<trkpt lat="25.116009" lon="121.524863"><ele>16</ele></trkpt>
+<trkpt lat="25.116480" lon="121.524267"><ele>20</ele></trkpt>
+<trkpt lat="25.116945" lon="121.523661"><ele>31</ele></trkpt>
+<trkpt lat="25.117605" lon="121.523412"><ele>19</ele></trkpt>
+<trkpt lat="25.118267" lon="121.523706"><ele>21</ele></trkpt>
+<trkpt lat="25.118631" lon="121.523838"><ele>25</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

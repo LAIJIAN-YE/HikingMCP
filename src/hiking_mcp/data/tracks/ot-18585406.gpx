@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>東洋山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/18585406"><text>OpenStreetMap relation 18585406</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.962980" lon="119.981924"><name>登山口（低端）</name></wpt>
+<trk><name>東洋山步道</name>
+<trkseg>
+<trkpt lat="25.962980" lon="119.981924"><ele>30</ele></trkpt>
+<trkpt lat="25.962296" lon="119.981920"><ele>33</ele></trkpt>
+<trkpt lat="25.961714" lon="119.981502"><ele>29</ele></trkpt>
+<trkpt lat="25.961157" lon="119.981044"><ele>19</ele></trkpt>
+<trkpt lat="25.960784" lon="119.980534"><ele>26</ele></trkpt>
+<trkpt lat="25.960312" lon="119.980079"><ele>20</ele></trkpt>
+<trkpt lat="25.960437" lon="119.980024"><ele>19</ele></trkpt>
+<trkpt lat="25.961002" lon="119.980431"><ele>24</ele></trkpt>
+<trkpt lat="25.961204" lon="119.980996"><ele>19</ele></trkpt>
+<trkpt lat="25.961762" lon="119.981501"><ele>29</ele></trkpt>
+<trkpt lat="25.962311" lon="119.982015"><ele>34</ele></trkpt>
+<trkpt lat="25.962258" lon="119.982698"><ele>41</ele></trkpt>
+<trkpt lat="25.962468" lon="119.983359"><ele>52</ele></trkpt>
+<trkpt lat="25.962612" lon="119.983686"><ele>49</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

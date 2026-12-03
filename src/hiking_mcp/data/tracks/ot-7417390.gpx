@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>大崎頭步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/relation/7417390"><text>OpenStreetMap relation 7417390</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.130217" lon="121.586436"><name>登山口（低端）</name></wpt>
+<trk><name>大崎頭步道</name>
+<trkseg>
+<trkpt lat="25.132807" lon="121.585667"><ele>376</ele></trkpt>
+<trkpt lat="25.133251" lon="121.585151"><ele>396</ele></trkpt>
+<trkpt lat="25.133504" lon="121.584527"><ele>419</ele></trkpt>
+<trkpt lat="25.133504" lon="121.583775"><ele>449</ele></trkpt>
+<trkpt lat="25.133783" lon="121.583188"><ele>480</ele></trkpt>
+<trkpt lat="25.134443" lon="121.583209"><ele>475</ele></trkpt>
+<trkpt lat="25.134505" lon="121.583136"><ele>478</ele></trkpt>
+</trkseg>
+<trkseg>
+<trkpt lat="25.132807" lon="121.585667"><ele>376</ele></trkpt>
+<trkpt lat="25.132484" lon="121.585050"><ele>367</ele></trkpt>
+<trkpt lat="25.132144" lon="121.584979"><ele>367</ele></trkpt>
+<trkpt lat="25.131544" lon="121.585259"><ele>358</ele></trkpt>
+<trkpt lat="25.131050" lon="121.585269"><ele>343</ele></trkpt>
+<trkpt lat="25.130722" lon="121.585717"><ele>316</ele></trkpt>
+<trkpt lat="25.130284" lon="121.586242"><ele>292</ele></trkpt>
+<trkpt lat="25.130217" lon="121.586436"><ele>287</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

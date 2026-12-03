@@ -6,22 +6,22 @@
 <link href="https://www.openstreetmap.org/way/413232343"><text>OpenStreetMap way 413232343</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
-<wpt lat="25.163978" lon="121.494844"><name>登山口（低端）</name></wpt>
+<wpt lat="25.163508" lon="121.501464"><name>登山口（低端）</name></wpt>
 <trk><name>頂青礐古道</name>
 <trkseg>
-<trkpt lat="25.163978" lon="121.494844"><ele>428</ele></trkpt>
-<trkpt lat="25.163955" lon="121.495639"><ele>444</ele></trkpt>
-<trkpt lat="25.163866" lon="121.496414"><ele>478</ele></trkpt>
-<trkpt lat="25.164153" lon="121.497040"><ele>515</ele></trkpt>
-<trkpt lat="25.164462" lon="121.497740"><ele>528</ele></trkpt>
-<trkpt lat="25.164728" lon="121.498456"><ele>537</ele></trkpt>
-<trkpt lat="25.165382" lon="121.498587"><ele>553</ele></trkpt>
-<trkpt lat="25.165438" lon="121.499286"><ele>548</ele></trkpt>
-<trkpt lat="25.165053" lon="121.499796"><ele>533</ele></trkpt>
-<trkpt lat="25.164590" lon="121.500321"><ele>531</ele></trkpt>
-<trkpt lat="25.164009" lon="121.500767"><ele>530</ele></trkpt>
-<trkpt lat="25.163561" lon="121.501273"><ele>533</ele></trkpt>
 <trkpt lat="25.163508" lon="121.501464"><ele>536</ele></trkpt>
+<trkpt lat="25.163833" lon="121.500856"><ele>528</ele></trkpt>
+<trkpt lat="25.164424" lon="121.500427"><ele>529</ele></trkpt>
+<trkpt lat="25.164865" lon="121.499829"><ele>529</ele></trkpt>
+<trkpt lat="25.165415" lon="121.499498"><ele>544</ele></trkpt>
+<trkpt lat="25.165501" lon="121.498709"><ele>556</ele></trkpt>
+<trkpt lat="25.164894" lon="121.498428"><ele>541</ele></trkpt>
+<trkpt lat="25.164565" lon="121.497920"><ele>529</ele></trkpt>
+<trkpt lat="25.164248" lon="121.497218"><ele>522</ele></trkpt>
+<trkpt lat="25.163850" lon="121.496627"><ele>490</ele></trkpt>
+<trkpt lat="25.163942" lon="121.495852"><ele>453</ele></trkpt>
+<trkpt lat="25.163968" lon="121.495058"><ele>430</ele></trkpt>
+<trkpt lat="25.163978" lon="121.494844"><ele>428</ele></trkpt>
 </trkseg>
 <trkseg>
 <trkpt lat="25.164484" lon="121.497775"><ele>528</ele></trkpt>

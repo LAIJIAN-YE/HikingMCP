@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>烘爐地登山步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/177102621"><text>OpenStreetMap way 177102621</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.974824" lon="121.501045"><name>登山口（低端）</name></wpt>
+<trk><name>烘爐地登山步道</name>
+<trkseg>
+<trkpt lat="24.974824" lon="121.501045"><ele>49</ele></trkpt>
+<trkpt lat="24.974207" lon="121.500833"><ele>66</ele></trkpt>
+<trkpt lat="24.973829" lon="121.500201"><ele>83</ele></trkpt>
+<trkpt lat="24.973452" lon="121.499645"><ele>109</ele></trkpt>
+<trkpt lat="24.973166" lon="121.499263"><ele>129</ele></trkpt>
+<trkpt lat="24.972698" lon="121.499009"><ele>155</ele></trkpt>
+<trkpt lat="24.972876" lon="121.499022"><ele>145</ele></trkpt>
+<trkpt lat="24.973235" lon="121.499333"><ele>125</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>
