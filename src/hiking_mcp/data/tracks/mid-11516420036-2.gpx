@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>中級山 內樹皮山東南峰：路線 2</name>
+<name>中級山 內樹皮山東南峰：由溪山路</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/node/11516420036"><text>OpenStreetMap node 11516420036</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="23.659437" lon="120.771121"><ele>1779</ele><name>內樹皮山東南峰</name></wpt>
-<wpt lat="23.663151" lon="120.771537"><name>登山口（車道）</name></wpt>
-<trk><name>中級山 內樹皮山東南峰：路線 2</name>
+<wpt lat="23.663151" lon="120.771537"><name>登山口（溪山路）</name></wpt>
+<trk><name>中級山 內樹皮山東南峰：由溪山路</name>
 <trkseg>
 <trkpt lat="23.663151" lon="120.771537"><ele>1619</ele></trkpt>
 <trkpt lat="23.663493" lon="120.771308"><ele>1623</ele></trkpt>

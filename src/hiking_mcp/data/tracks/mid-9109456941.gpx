@@ -1,22 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>中級山 酒保坪山：路線 1</name>
+<name>中級山 酒保坪山：由東坑路</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/node/9109456941"><text>OpenStreetMap node 9109456941</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="24.207304" lon="120.898077"><ele>1200</ele><name>酒保坪山</name></wpt>
-<wpt lat="24.207066" lon="120.896569"><name>登山口（車道）</name></wpt>
-<trk><name>中級山 酒保坪山：路線 1</name>
+<wpt lat="24.212614" lon="120.894583"><name>登山口（東坑路）</name></wpt>
+<trk><name>中級山 酒保坪山：由東坑路</name>
 <trkseg>
-<trkpt lat="24.207066" lon="120.896569"><ele>1148</ele></trkpt>
-<trkpt lat="24.206620" lon="120.896527"><ele>1147</ele></trkpt>
-<trkpt lat="24.206582" lon="120.896918"><ele>1152</ele></trkpt>
-<trkpt lat="24.206494" lon="120.897273"><ele>1162</ele></trkpt>
-<trkpt lat="24.206626" lon="120.897612"><ele>1173</ele></trkpt>
-<trkpt lat="24.207019" lon="120.897785"><ele>1190</ele></trkpt>
-<trkpt lat="24.207299" lon="120.898086"><ele>1195</ele></trkpt>
+<trkpt lat="24.212614" lon="120.894583"><ele>1083</ele></trkpt>
+<trkpt lat="24.212474" lon="120.894871"><ele>1091</ele></trkpt>
+<trkpt lat="24.212182" lon="120.895215"><ele>1097</ele></trkpt>
+<trkpt lat="24.211753" lon="120.895291"><ele>1097</ele></trkpt>
+<trkpt lat="24.211309" lon="120.895364"><ele>1101</ele></trkpt>
+<trkpt lat="24.210868" lon="120.895428"><ele>1106</ele></trkpt>
+<trkpt lat="24.210586" lon="120.895785"><ele>1107</ele></trkpt>
+<trkpt lat="24.210140" lon="120.895825"><ele>1107</ele></trkpt>
+<trkpt lat="24.209706" lon="120.895912"><ele>1107</ele></trkpt>
+<trkpt lat="24.209304" lon="120.896035"><ele>1113</ele></trkpt>
+<trkpt lat="24.209011" lon="120.896363"><ele>1121</ele></trkpt>
+<trkpt lat="24.208624" lon="120.896498"><ele>1125</ele></trkpt>
+<trkpt lat="24.208191" lon="120.896434"><ele>1135</ele></trkpt>
+<trkpt lat="24.207805" lon="120.896631"><ele>1145</ele></trkpt>
+<trkpt lat="24.207375" lon="120.896524"><ele>1146</ele></trkpt>
+<trkpt lat="24.206933" lon="120.896569"><ele>1148</ele></trkpt>
+<trkpt lat="24.206543" lon="120.896576"><ele>1146</ele></trkpt>
+<trkpt lat="24.206576" lon="120.897051"><ele>1156</ele></trkpt>
+<trkpt lat="24.206604" lon="120.897269"><ele>1163</ele></trkpt>
+<trkpt lat="24.206730" lon="120.897698"><ele>1180</ele></trkpt>
+<trkpt lat="24.207114" lon="120.897859"><ele>1193</ele></trkpt>
 <trkpt lat="24.207304" lon="120.898077"><ele>1195</ele></trkpt>
 </trkseg>
 </trk>

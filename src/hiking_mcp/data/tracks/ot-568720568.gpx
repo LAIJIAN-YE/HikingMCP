@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>六堵險圳景觀步道</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/way/568720568"><text>OpenStreetMap way 568720568</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.090612" lon="121.707418"><name>登山口（低端）</name></wpt>
+<trk><name>六堵險圳景觀步道</name>
+<trkseg>
+<trkpt lat="25.093113" lon="121.703674"><ele>29</ele></trkpt>
+<trkpt lat="25.092584" lon="121.704150"><ele>24</ele></trkpt>
+<trkpt lat="25.092109" lon="121.704747"><ele>19</ele></trkpt>
+<trkpt lat="25.091641" lon="121.705348"><ele>26</ele></trkpt>
+<trkpt lat="25.091206" lon="121.705811"><ele>34</ele></trkpt>
+<trkpt lat="25.090894" lon="121.706487"><ele>24</ele></trkpt>
+<trkpt lat="25.090813" lon="121.707267"><ele>21</ele></trkpt>
+<trkpt lat="25.090612" lon="121.707418"><ele>24</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

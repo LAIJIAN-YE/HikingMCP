@@ -1,31 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>中級山 稍來坑山南峰：由東關路三段崑崙巷</name>
+<name>中級山 稍來坑山南峰：東關路三段崑崙巷</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/node/10289741133"><text>OpenStreetMap node 10289741133</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="24.195222" lon="120.895028"><ele>1105</ele><name>稍來坑山南峰</name></wpt>
-<wpt lat="24.190343" lon="120.899426"><name>登山口（東關路三段崑崙巷）</name></wpt>
-<trk><name>中級山 稍來坑山南峰：由東關路三段崑崙巷</name>
+<wpt lat="24.184358" lon="120.901294"><name>登山口（車道）</name></wpt>
+<trk><name>中級山 稍來坑山南峰：東關路三段崑崙巷</name>
 <trkseg>
-<trkpt lat="24.190343" lon="120.899426"><ele>969</ele></trkpt>
-<trkpt lat="24.190671" lon="120.899094"><ele>969</ele></trkpt>
-<trkpt lat="24.191025" lon="120.898794"><ele>985</ele></trkpt>
-<trkpt lat="24.191437" lon="120.898619"><ele>989</ele></trkpt>
-<trkpt lat="24.191765" lon="120.898286"><ele>989</ele></trkpt>
-<trkpt lat="24.192185" lon="120.898126"><ele>999</ele></trkpt>
-<trkpt lat="24.192586" lon="120.897940"><ele>1019</ele></trkpt>
-<trkpt lat="24.192987" lon="120.898062"><ele>1012</ele></trkpt>
-<trkpt lat="24.193101" lon="120.897709"><ele>1019</ele></trkpt>
-<trkpt lat="24.193345" lon="120.897331"><ele>1025</ele></trkpt>
-<trkpt lat="24.193528" lon="120.896905"><ele>1037</ele></trkpt>
-<trkpt lat="24.193774" lon="120.896514"><ele>1053</ele></trkpt>
-<trkpt lat="24.194096" lon="120.896209"><ele>1054</ele></trkpt>
-<trkpt lat="24.194371" lon="120.895857"><ele>1072</ele></trkpt>
-<trkpt lat="24.194759" lon="120.895627"><ele>1084</ele></trkpt>
-<trkpt lat="24.195086" lon="120.895300"><ele>1101</ele></trkpt>
+<trkpt lat="24.184358" lon="120.901294"><ele>953</ele></trkpt>
+<trkpt lat="24.184793" lon="120.901189"><ele>948</ele></trkpt>
+<trkpt lat="24.185242" lon="120.901171"><ele>944</ele></trkpt>
+<trkpt lat="24.185679" lon="120.901235"><ele>955</ele></trkpt>
+<trkpt lat="24.186120" lon="120.901233"><ele>971</ele></trkpt>
+<trkpt lat="24.186544" lon="120.901092"><ele>960</ele></trkpt>
+<trkpt lat="24.186971" lon="120.900943"><ele>959</ele></trkpt>
+<trkpt lat="24.187360" lon="120.900708"><ele>956</ele></trkpt>
+<trkpt lat="24.187781" lon="120.900566"><ele>959</ele></trkpt>
+<trkpt lat="24.188204" lon="120.900399"><ele>965</ele></trkpt>
+<trkpt lat="24.188641" lon="120.900285"><ele>978</ele></trkpt>
+<trkpt lat="24.189082" lon="120.900190"><ele>992</ele></trkpt>
+<trkpt lat="24.189528" lon="120.900162"><ele>996</ele></trkpt>
+<trkpt lat="24.189894" lon="120.899964"><ele>981</ele></trkpt>
+<trkpt lat="24.190188" lon="120.899611"><ele>969</ele></trkpt>
+<trkpt lat="24.190477" lon="120.899315"><ele>972</ele></trkpt>
+<trkpt lat="24.190793" lon="120.898964"><ele>975</ele></trkpt>
+<trkpt lat="24.191171" lon="120.898700"><ele>986</ele></trkpt>
+<trkpt lat="24.191570" lon="120.898505"><ele>993</ele></trkpt>
+<trkpt lat="24.191916" lon="120.898213"><ele>993</ele></trkpt>
+<trkpt lat="24.192347" lon="120.898074"><ele>1004</ele></trkpt>
+<trkpt lat="24.192732" lon="120.898032"><ele>1020</ele></trkpt>
+<trkpt lat="24.192931" lon="120.897922"><ele>1018</ele></trkpt>
+<trkpt lat="24.193168" lon="120.897548"><ele>1025</ele></trkpt>
+<trkpt lat="24.193424" lon="120.897189"><ele>1024</ele></trkpt>
+<trkpt lat="24.193596" lon="120.896745"><ele>1047</ele></trkpt>
+<trkpt lat="24.193914" lon="120.896433"><ele>1053</ele></trkpt>
+<trkpt lat="24.194145" lon="120.896032"><ele>1062</ele></trkpt>
+<trkpt lat="24.194522" lon="120.895774"><ele>1079</ele></trkpt>
+<trkpt lat="24.194863" lon="120.895480"><ele>1094</ele></trkpt>
+<trkpt lat="24.195183" lon="120.895152"><ele>1104</ele></trkpt>
 <trkpt lat="24.195222" lon="120.895028"><ele>1104</ele></trkpt>
 </trkseg>
 </trk>

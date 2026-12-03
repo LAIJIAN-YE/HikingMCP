@@ -7,25 +7,34 @@
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="24.168791" lon="120.980008"><ele>1004</ele><name>南松鶴山</name></wpt>
-<wpt lat="24.170185" lon="120.973774"><name>登山口（車道）</name></wpt>
+<wpt lat="24.173252" lon="120.977616"><name>登山口（東關路一段林場巷）</name></wpt>
 <trk><name>中級山 南松鶴山：南松鶴八仙山流籠頭線</name>
 <trkseg>
-<trkpt lat="24.170185" lon="120.973774"><ele>693</ele></trkpt>
-<trkpt lat="24.170016" lon="120.974169"><ele>698</ele></trkpt>
-<trkpt lat="24.170056" lon="120.974481"><ele>716</ele></trkpt>
-<trkpt lat="24.169995" lon="120.974946"><ele>740</ele></trkpt>
-<trkpt lat="24.169717" lon="120.975304"><ele>763</ele></trkpt>
-<trkpt lat="24.169454" lon="120.975672"><ele>799</ele></trkpt>
-<trkpt lat="24.169379" lon="120.976129"><ele>818</ele></trkpt>
-<trkpt lat="24.169287" lon="120.976609"><ele>849</ele></trkpt>
-<trkpt lat="24.169314" lon="120.977060"><ele>872</ele></trkpt>
-<trkpt lat="24.169464" lon="120.977489"><ele>903</ele></trkpt>
-<trkpt lat="24.169498" lon="120.977967"><ele>905</ele></trkpt>
-<trkpt lat="24.169239" lon="120.978352"><ele>929</ele></trkpt>
-<trkpt lat="24.169126" lon="120.978826"><ele>954</ele></trkpt>
-<trkpt lat="24.169041" lon="120.979302"><ele>977</ele></trkpt>
-<trkpt lat="24.169115" lon="120.979692"><ele>980</ele></trkpt>
-<trkpt lat="24.168840" lon="120.979995"><ele>997</ele></trkpt>
+<trkpt lat="24.173252" lon="120.977616"><ele>682</ele></trkpt>
+<trkpt lat="24.172815" lon="120.977730"><ele>689</ele></trkpt>
+<trkpt lat="24.172384" lon="120.977867"><ele>697</ele></trkpt>
+<trkpt lat="24.172255" lon="120.978285"><ele>703</ele></trkpt>
+<trkpt lat="24.172284" lon="120.978760"><ele>711</ele></trkpt>
+<trkpt lat="24.172365" lon="120.979224"><ele>718</ele></trkpt>
+<trkpt lat="24.172214" lon="120.979594"><ele>725</ele></trkpt>
+<trkpt lat="24.172011" lon="120.979199"><ele>734</ele></trkpt>
+<trkpt lat="24.171671" lon="120.978889"><ele>745</ele></trkpt>
+<trkpt lat="24.171461" lon="120.978458"><ele>747</ele></trkpt>
+<trkpt lat="24.171185" lon="120.978098"><ele>755</ele></trkpt>
+<trkpt lat="24.171091" lon="120.978405"><ele>766</ele></trkpt>
+<trkpt lat="24.171144" lon="120.978874"><ele>776</ele></trkpt>
+<trkpt lat="24.171052" lon="120.979340"><ele>790</ele></trkpt>
+<trkpt lat="24.171317" lon="120.979728"><ele>800</ele></trkpt>
+<trkpt lat="24.171526" lon="120.980105"><ele>802</ele></trkpt>
+<trkpt lat="24.171279" lon="120.980254"><ele>824</ele></trkpt>
+<trkpt lat="24.171227" lon="120.980727"><ele>837</ele></trkpt>
+<trkpt lat="24.170981" lon="120.980936"><ele>855</ele></trkpt>
+<trkpt lat="24.170664" lon="120.980642"><ele>883</ele></trkpt>
+<trkpt lat="24.170309" lon="120.980351"><ele>895</ele></trkpt>
+<trkpt lat="24.170005" lon="120.980454"><ele>915</ele></trkpt>
+<trkpt lat="24.169600" lon="120.980362"><ele>933</ele></trkpt>
+<trkpt lat="24.169491" lon="120.979909"><ele>952</ele></trkpt>
+<trkpt lat="24.169060" lon="120.979836"><ele>984</ele></trkpt>
 <trkpt lat="24.168791" lon="120.980008"><ele>998</ele></trkpt>
 </trkseg>
 </trk>

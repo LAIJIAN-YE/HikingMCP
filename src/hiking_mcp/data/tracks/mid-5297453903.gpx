@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
 <metadata>
-<name>中級山 水桶寮山：路線 1</name>
+<name>中級山 水桶寮山：由溪山路</name>
 <copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
 <link href="https://www.openstreetmap.org/node/5297453903"><text>OpenStreetMap node 5297453903</text></link>
 <desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
 </metadata>
 <wpt lat="23.666777" lon="120.769214"><ele>1580</ele><name>水桶寮山</name></wpt>
-<wpt lat="23.663151" lon="120.771537"><name>登山口（車道）</name></wpt>
-<trk><name>中級山 水桶寮山：路線 1</name>
+<wpt lat="23.663151" lon="120.771537"><name>登山口（溪山路）</name></wpt>
+<trk><name>中級山 水桶寮山：由溪山路</name>
 <trkseg>
 <trkpt lat="23.663151" lon="120.771537"><ele>1619</ele></trkpt>
 <trkpt lat="23.663493" lon="120.771308"><ele>1623</ele></trkpt>
