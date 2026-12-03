@@ -521,11 +521,12 @@ def search_popular_trails(
 
 @mcp.tool(annotations=ToolAnnotations(readOnlyHint=True, openWorldHint=False, idempotentHint=True))
 def search_more_trails(keyword: str = "", county: str = "", max_level: int = 6, limit: int = 20) -> dict:
-    """查 OpenStreetMap 上全台具名的步道、古道、登山路線（林業署步道以外的大眾路線，約上千條）：
-    長度、上升下降、最高海拔、體力等級、來回時間、登山口導航與 GPX。
+    """查 OpenStreetMap 上全台具名的步道、古道、登山路線（林業署步道以外的大眾路線，約上千條），
+    也包含郊山縱走（例如三員縱走、高島縱走、大屯連峰；traverse=true，單程或 O 型，peaks 為依序經過的山頭）：
+    長度、上升下降、最高海拔、體力等級、時間（一般步道為來回、縱走為單程／一圈）、登山口導航與 GPX。
 
     Args:
-        keyword: 步道名稱，例如「皇帝殿」「鳶山」「淡蘭」。
+        keyword: 步道名稱，例如「皇帝殿」「鳶山」「淡蘭」「縱走」。
         county: 縣市（依最近的已知地點估算），例如「新北」「臺中」。
         max_level: 只列體力等級不超過此值的（1 輕鬆～6 很困難）。
         limit: 最多回傳幾條（預設 20）。

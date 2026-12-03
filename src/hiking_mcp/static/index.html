@@ -1323,7 +1323,12 @@
     calibTitle: "用參考時間校正我的速度", calibKm: "距離（公里）", calibUp: "上升（公尺）", calibDown: "下降（公尺）", calibRef: "參考時間（小時）",
     calibBtn: "算出係數並套用", calibHint: "填一條你知道參考時間的路線（例如自己地圖上的時間）：會用 DIN 公式算出你的速度係數並套用到全站。數字只存在你的瀏覽器，不會上傳。",
     calibBad: "請填距離與參考時間（大於 0）", calibDone: (f) => `已套用：速度係數 ${f}`,
-    hours: (n) => `約 ${n} 小時`, underHour: "1 小時內", rtHours: (s) => `來回${s}`, secSmallTracks: (n) => `登頂路線（${n} 條，最近車道 → 山頂）`,
+    hours: (n) => `約 ${n} 小時`, underHour: "1 小時內", rtHours: (s) => `來回${s}`, tvHours: (s) => `單程${s}`, tvLoopHours: (s) => `一圈${s}`, tvTag: "縱走・起訖點不同", tvLoopTag: "縱走・O 型", tvPlainTag: "縱走", secTraverse: "縱走路線",
+    traverseLine: (x) => `單程 ${x.distance_km} 公里，上升約 ${x.ascent_m} 公尺、下降約 ${x.descent_m} 公尺；起點登山口海拔約 ${x.start_ele_m} 公尺，終點在另一端，需安排接駁或原路折返`,
+    traverseOsmLine: (x) => `單程 ${x.distance_km} 公里，上升約 ${x.ascent_m} 公尺、下降約 ${x.descent_m} 公尺（以海拔較低的一端為起點）；縱走通常起訖點不同，需安排接駁或原路折返`,
+    traverseLoopLine: (x) => `繞一圈 ${x.distance_km} 公里，上升約 ${x.ascent_m} 公尺、下降約 ${x.descent_m} 公尺；回到同一個登山口（海拔約 ${x.start_ele_m} 公尺）`,
+    traversePeaks: (s) => `依序經過：${s}`,
+    traverseNote: "縱走路線由「依序經過的山頭」沿 OpenStreetMap 路網算出：登山口 → 各山頭 → 另一端登山口的最短步行路徑，不一定是最熱門的走法；海拔為 SRTM 30 公尺估算。岔路多，請帶離線地圖並注意天黑前下山。© OpenStreetMap contributors（ODbL）。", secSmallTracks: (n) => `登頂路線（${n} 條，最近車道 → 山頂）`,
     srcTitle: "資料來源與參考網站", srcNote: "本站只整理公開與開放資料，申請、規定與路況請以各官方網站最新公告為準。",
   });
   Object.assign(STR.en, {
@@ -1378,7 +1383,12 @@
     calibTitle: "Calibrate my pace with a reference time", calibKm: "Distance (km)", calibUp: "Climb (m)", calibDown: "Descent (m)", calibRef: "Reference time (h)",
     calibBtn: "Calculate and apply", calibHint: "Enter a route whose reference time you know (for example from your own map). Your pace factor is computed with the DIN formula and applied across the site. The numbers stay in your browser and are never uploaded.",
     calibBad: "Enter a distance and a reference time greater than 0", calibDone: (f) => `Applied: pace factor ${f}`,
-    hours: (n) => `about ${n} h`, underHour: "under 1 h", rtHours: (s) => `round trip ${s}`, secSmallTracks: (n) => `Summit routes (${n}, nearest road → summit)`,
+    hours: (n) => `about ${n} h`, underHour: "under 1 h", rtHours: (s) => `round trip ${s}`, tvHours: (s) => `one way ${s}`, tvLoopHours: (s) => `loop ${s}`, tvTag: "Traverse, ends elsewhere", tvLoopTag: "Traverse, loop", tvPlainTag: "Traverse", secTraverse: "Traverse route",
+    traverseLine: (x) => `One way ${x.distance_km} km, about ${x.ascent_m} m up and ${x.descent_m} m down; starts at about ${x.start_ele_m} m and finishes at a different trailhead, so arrange a pickup or walk back`,
+    traverseOsmLine: (x) => `One way ${x.distance_km} km, about ${x.ascent_m} m up and ${x.descent_m} m down (starting from the lower end); traverses usually finish elsewhere, so arrange a pickup or walk back`,
+    traverseLoopLine: (x) => `Loop of ${x.distance_km} km, about ${x.ascent_m} m up and ${x.descent_m} m down, back to the same trailhead (about ${x.start_ele_m} m)`,
+    traversePeaks: (s) => `Peaks in order: ${s}`,
+    traverseNote: "Traverses are computed on the OpenStreetMap path network from the peaks they pass: the shortest walk from a trailhead over each peak in order to a trailhead at the other end. It may not be the most popular way. Elevation is an SRTM 30 m estimate. There are many junctions, so carry an offline map and finish before dark. © OpenStreetMap contributors (ODbL).", secSmallTracks: (n) => `Summit routes (${n}, nearest road → summit)`,
     srcTitle: "Data sources and references", srcNote: "This site only compiles public and open data. Check each official site for the latest rules, applications and trail conditions.",
   });
   Object.assign(STR.zh, {
@@ -2300,10 +2310,11 @@
   }
   function osmTr(x) {
     const b = x.track;
-    return `<tr><td><button class="nm" data-osm="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button><span class="alias">${esc(dupText(x) || "OpenStreetMap")}</span></td>` +
+    return `<tr><td><button class="nm" data-osm="${esc(x.id)}" aria-haspopup="dialog">${esc(nm(x.name))}</button><span class="alias">${esc(x.traverse ? t(x.loop ? "tvLoopTag" : x.peaks ? "tvTag" : "tvPlainTag") : dupText(x) || "OpenStreetMap")}</span></td>` +
       `<td class="nowrap">${esc(nm(x.county))}</td><td class="num">${esc(t("km", b.distance_km))}</td>` +
       `<td class="nowrap">${x.max_ele_m != null ? esc(`${num(x.max_ele_m)} m`) : "—"}</td><td class="nowrap">${upDown(b)}</td><td class="nowrap">${effBadge(b)}${altBadge(x)}</td>` +
-      `<td class="nowrap">${b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h))) : "—"}</td>` +
+      `<td class="nowrap">${b.round_trip_h != null ? esc(t("rtHours", b.round_trip_range_h ? fmtRange(b.round_trip_range_h, true) : hrs(b.round_trip_h)))
+        : x.traverse && b.time_h != null ? esc(t(x.loop ? "tvLoopHours" : "tvHours", b.time_range_h ? fmtRange(b.time_range_h, true) : hrs(b.time_h))) : "—"}</td>` +
       `<td class="season">—</td><td class="nowrap">${b.trailhead_nav_url ? navLink(b.trailhead_nav_url, t("nav")) : "—"}</td>` +
       `<td class="nowrap gpxlinks">${gpxLinks(x)}</td></tr>`;
   }
@@ -2416,7 +2427,7 @@
   function routeCard(x, i, n) {
     const head = n > 1 ? `${t("routeNo", i + 1)}：${x.label || ""}` : (x.label || "");
     return `<li><span class="rt">${effBadge(x)} ${esc(head)}</span>` +
-      `<span class="rm">${esc(x.road_to_summit ? t("roadSummit") : t("smallTrackLine", x))}</span>` +
+      `<span class="rm">${esc(x.road_to_summit ? t("roadSummit") : x.traverse ? t(x.loop ? "traverseLoopLine" : x.peaks_known ? "traverseLine" : "traverseOsmLine", x) : t("smallTrackLine", x))}</span>` +
       `<span class="timeline">${esc(timeText(x, true))}</span>` +
       `<span class="linkrow">${thLinks(x.trailhead.lat, x.trailhead.lon, x.start_ele_m != null ? t("navAt", x.start_ele_m) : t("nav"), x.label || "")}` +
       `<a href="/tracks/${encodeURIComponent(x.file)}" download>GPX</a>${ext(x.trailhead_map_url, t("trailheadMap"))}</span></li>`;
@@ -2660,7 +2671,8 @@
   function osmRows(items) {
     return items.map((x) => {
       const b = x.track;
-      const meta = [t("km", b.distance_km), b.round_trip_h != null ? t("rtHours", hrs(b.round_trip_h)) : "", nm(x.county), dupText(x)];
+      const meta = [t("km", b.distance_km), b.round_trip_h != null ? t("rtHours", hrs(b.round_trip_h)) : x.traverse && b.time_h != null ? t(x.loop ? "tvLoopHours" : "tvHours", hrs(b.time_h)) : "",
+        nm(x.county), x.traverse ? t(x.loop ? "tvLoopTag" : x.peaks ? "tvTag" : "tvPlainTag") : dupText(x)];
       return `<button class="peak" data-osm="${esc(x.id)}" aria-haspopup="dialog"><span class="rank">${effBadge(b)}</span>` +
         `<span class="pname"><b>${esc(nm(x.name))}</b><span>${meta.filter(Boolean).map(esc).join("・")}</span></span>` +
         `<span class="pmeta">${x.high_altitude ? `<span class="badges">${altBadge(x)}</span>` : ""}</span><span class="go" aria-hidden="true">›</span></button>`;
@@ -2671,8 +2683,9 @@
     if (!x) return;
     openSheet(sheetShell(esc(nm(x.name)) + altBadge(x), [lang === "en" ? x.name : "", nm(x.county), x.max_ele_m != null ? t("height", num(x.max_ele_m)) : ""].filter(Boolean).join("・"),
       `<div class="linkrow ytrow">${ytLink(x.name)}</div>` +
-      `<section><h3>${esc(t("secSmallTrack").replace("山頂", "步道"))}</h3><ul class="routecards">${routeCard(x.track, 0, 1)}</ul>` +
-      `<div class="linkrow">${ext(x.osm_url, t("osmLink"))}</div><p class="pnote">${esc(t("osmNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>`));
+      (x.traverse && x.peaks?.length ? `<p class="pnote">${esc(t("traversePeaks", x.peaks.map((p) => nm(p.name)).join(" → ")))}</p>` : "") +
+      `<section><h3>${esc(x.traverse ? t("secTraverse") : t("secSmallTrack").replace("山頂", "步道"))}</h3><ul class="routecards">${routeCard(x.track, 0, 1)}</ul>` +
+      `<div class="linkrow">${ext(x.osm_url, t("osmLink"))}</div><p class="pnote">${esc(t(x.peaks ? "traverseNote" : "osmNote"))}</p><p class="pnote">${esc(t("effortNote"))}</p></section>`));
     sheetExtras("osm", x.id, x.name, x.trailhead?.lat, x.trailhead?.lon);
   }
   // ---- 野溪溫泉：表格／手機列／面板 ----

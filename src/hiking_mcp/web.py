@@ -120,7 +120,7 @@ def data_version() -> str:
     global _DATA_VERSION
     if _DATA_VERSION is None:
         h = hashlib.sha256(PAYLOAD_FORMAT.encode())  # 靜態 API 的格式改了也要換版
-        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "forest_tracks.json", "baiyue_approach.json", "planner.json", "desserts.json", "mid_peaks.json", "trail_dupes.json"):
+        for name in ("small100.json", "small_tracks.json", "forest_trails.json", "en_names.json", "tracks.json", "hotsprings.json", "poi.json", "osm_trails.json", "traverses.json", "forest_tracks.json", "baiyue_approach.json", "planner.json", "desserts.json", "mid_peaks.json", "trail_dupes.json"):
             try:
                 h.update(files("hiking_mcp").joinpath("data", name).read_bytes())
             except (FileNotFoundError, OSError):
@@ -1184,7 +1184,7 @@ async def healthz(_: Request) -> JSONResponse:
     return JSONResponse({"ok": True, "public": PUBLIC})
 
 
-_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft|ap|mid)-\d{1,12}(?:-\d)?\.gpx$")
+_GPX_NAME = re.compile(r"^(?:osm|small|hs|ot|ft|ap|mid|tv)-\d{1,12}(?:-\d)?\.gpx$")
 
 
 async def gpx_file(request: Request) -> Response:

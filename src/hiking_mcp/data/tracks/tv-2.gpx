@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>皇帝殿東西峰縱走</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/676491015"><text>OpenStreetMap node 676491015</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="24.998989" lon="121.687173"><name>登山口（起點）</name></wpt>
+<wpt lat="24.995343" lon="121.687936"><name>皇帝殿東峰</name></wpt>
+<wpt lat="24.992071" lon="121.673923"><name>皇帝殿西峰</name></wpt>
+<wpt lat="24.994887" lon="121.668842"><name>登山口（終點）</name></wpt>
+<trk><name>皇帝殿東西峰縱走</name>
+<trkseg>
+<trkpt lat="24.998989" lon="121.687173"><ele>361</ele></trkpt>
+<trkpt lat="24.999473" lon="121.687378"><ele>356</ele></trkpt>
+<trkpt lat="24.999142" lon="121.687693"><ele>364</ele></trkpt>
+<trkpt lat="24.998888" lon="121.687644"><ele>373</ele></trkpt>
+<trkpt lat="24.999208" lon="121.687963"><ele>369</ele></trkpt>
+<trkpt lat="24.998798" lon="121.688018"><ele>391</ele></trkpt>
+<trkpt lat="24.998703" lon="121.688162"><ele>399</ele></trkpt>
+<trkpt lat="24.998638" lon="121.688475"><ele>407</ele></trkpt>
+<trkpt lat="24.998218" lon="121.688766"><ele>436</ele></trkpt>
+<trkpt lat="24.997687" lon="121.688744"><ele>478</ele></trkpt>
+<trkpt lat="24.997210" lon="121.688491"><ele>505</ele></trkpt>
+<trkpt lat="24.996895" lon="121.688097"><ele>521</ele></trkpt>
+<trkpt lat="24.996577" lon="121.687749"><ele>549</ele></trkpt>
+<trkpt lat="24.996203" lon="121.687593"><ele>556</ele></trkpt>
+<trkpt lat="24.995812" lon="121.687953"><ele>555</ele></trkpt>
+<trkpt lat="24.995358" lon="121.687924"><ele>563</ele></trkpt>
+<trkpt lat="24.994947" lon="121.687558"><ele>542</ele></trkpt>
+<trkpt lat="24.994590" lon="121.687128"><ele>534</ele></trkpt>
+<trkpt lat="24.994150" lon="121.686811"><ele>536</ele></trkpt>
+<trkpt lat="24.993798" lon="121.686375"><ele>535</ele></trkpt>
+<trkpt lat="24.993681" lon="121.685809"><ele>534</ele></trkpt>
+<trkpt lat="24.993889" lon="121.685316"><ele>516</ele></trkpt>
+<trkpt lat="24.993796" lon="121.684732"><ele>510</ele></trkpt>
+<trkpt lat="24.993629" lon="121.684194"><ele>516</ele></trkpt>
+<trkpt lat="24.993405" lon="121.683716"><ele>508</ele></trkpt>
+<trkpt lat="24.993420" lon="121.683136"><ele>518</ele></trkpt>
+<trkpt lat="24.993695" lon="121.682770"><ele>517</ele></trkpt>
+<trkpt lat="24.993918" lon="121.682241"><ele>526</ele></trkpt>
+<trkpt lat="24.993888" lon="121.681657"><ele>540</ele></trkpt>
+<trkpt lat="24.993929" lon="121.681144"><ele>543</ele></trkpt>
+<trkpt lat="24.993813" lon="121.680572"><ele>532</ele></trkpt>
+<trkpt lat="24.993655" lon="121.680009"><ele>520</ele></trkpt>
+<trkpt lat="24.993329" lon="121.679542"><ele>500</ele></trkpt>
+<trkpt lat="24.993172" lon="121.678994"><ele>496</ele></trkpt>
+<trkpt lat="24.993038" lon="121.678420"><ele>498</ele></trkpt>
+<trkpt lat="24.992953" lon="121.677835"><ele>498</ele></trkpt>
+<trkpt lat="24.992739" lon="121.677304"><ele>495</ele></trkpt>
+<trkpt lat="24.992533" lon="121.676756"><ele>490</ele></trkpt>
+<trkpt lat="24.992122" lon="121.676433"><ele>489</ele></trkpt>
+<trkpt lat="24.992018" lon="121.675862"><ele>493</ele></trkpt>
+<trkpt lat="24.991966" lon="121.675299"><ele>503</ele></trkpt>
+<trkpt lat="24.991920" lon="121.674722"><ele>511</ele></trkpt>
+<trkpt lat="24.992199" lon="121.674305"><ele>523</ele></trkpt>
+<trkpt lat="24.992083" lon="121.673915"><ele>522</ele></trkpt>
+<trkpt lat="24.991908" lon="121.673411"><ele>512</ele></trkpt>
+<trkpt lat="24.991748" lon="121.672848"><ele>501</ele></trkpt>
+<trkpt lat="24.991844" lon="121.672334"><ele>490</ele></trkpt>
+<trkpt lat="24.991650" lon="121.671792"><ele>493</ele></trkpt>
+<trkpt lat="24.991881" lon="121.671281"><ele>478</ele></trkpt>
+<trkpt lat="24.992250" lon="121.670967"><ele>470</ele></trkpt>
+<trkpt lat="24.992704" lon="121.670750"><ele>455</ele></trkpt>
+<trkpt lat="24.992960" lon="121.670507"><ele>433</ele></trkpt>
+<trkpt lat="24.993431" lon="121.670256"><ele>410</ele></trkpt>
+<trkpt lat="24.993470" lon="121.669795"><ele>396</ele></trkpt>
+<trkpt lat="24.993736" lon="121.669567"><ele>386</ele></trkpt>
+<trkpt lat="24.994081" lon="121.669253"><ele>372</ele></trkpt>
+<trkpt lat="24.994445" lon="121.668867"><ele>352</ele></trkpt>
+<trkpt lat="24.994660" lon="121.668956"><ele>341</ele></trkpt>
+<trkpt lat="24.994887" lon="121.668842"><ele>330</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

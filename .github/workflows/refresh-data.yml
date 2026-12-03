@@ -1,6 +1,6 @@
 # 每月自動重抓開放資料（步道、溫泉、山頭、登山口周邊），通過檢查才開 PR，按「Merge」後 Render 就會部署。
 #
-# 重抓：林業署自然步道與官方軌跡、小百岳清單、OSM 野溪溫泉、中級山、OSM 步道，再重算重複步道、登山口周邊、英文名稱。
+# 重抓：林業署自然步道與官方軌跡、小百岳清單、OSM 野溪溫泉、中級山、OSM 步道、郊山縱走，再重算重複步道、登山口周邊、英文名稱。
 # 不重抓：百岳軌跡與路網（build_tracks／build_baiyue_approach／build_planner／build_climb_ensemble），
 #         變動少、要逐條人工確認，需要時在本機手動執行。
 # 執行：四組上游各自一個工作同時跑，最後合併；某組失敗就維持那組的上一版，PR 說明會註明。
@@ -53,12 +53,14 @@ jobs:
               src/hiking_mcp/data/mid_peaks.json
               src/hiking_mcp/data/tracks/mid-*.gpx
             prefix: mid
-          - part: osm_trails   # OSM 步道
-            run: python scripts/build_osm_trails.py
+          - part: osm_trails   # OSM 步道、郊山縱走
+            run: python scripts/build_osm_trails.py && python scripts/build_traverses.py
             files: |
               src/hiking_mcp/data/osm_trails.json
+              src/hiking_mcp/data/traverses.json
               src/hiking_mcp/data/tracks/ot-*.gpx
-            prefix: ot
+              src/hiking_mcp/data/tracks/tv-*.gpx
+            prefix: ot tv
     env:
       PYTHONIOENCODING: utf-8
       HIKING_NO_DISK_CACHE: "1"
@@ -117,9 +119,10 @@ jobs:
           done_parts=""
           for d in parts/part-*/; do
             [ -f "$d/prefix.txt" ] || continue
-            pre=$(cat "$d/prefix.txt")
-            case "$pre" in ft|hs|mid|ot) ;; *) echo "::error::未知前綴 $pre"; exit 1;; esac
-            rm -f src/hiking_mcp/data/tracks/"$pre"-*.gpx
+            for pre in $(cat "$d/prefix.txt"); do
+              case "$pre" in ft|hs|mid|ot|tv) ;; *) echo "::error::未知前綴 $pre"; exit 1;; esac
+              rm -f src/hiking_mcp/data/tracks/"$pre"-*.gpx
+            done
             cp -r "$d/src/." src/
             done_parts="$done_parts $(basename "$d" | sed 's/^part-//')"
           done

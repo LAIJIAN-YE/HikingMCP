@@ -226,7 +226,7 @@ def hot_springs() -> dict:
     return data
 
 
-_FILE_OK = re.compile(r"(?:osm|small|hs|ot|ft|ap|mid)-\d{1,12}(?:-\d)?\.gpx")
+_FILE_OK = re.compile(r"(?:osm|small|hs|ot|ft|ap|mid|tv)-\d{1,12}(?:-\d)?\.gpx")
 
 
 # 名稱太籠統（看不出是哪裡的步道）就不列在「更多步道」
@@ -393,13 +393,22 @@ def osm_trails() -> dict:
     try:
         data = _load("osm_trails.json")
     except FileNotFoundError:
-        return {"source": "", "note": "", "trails": []}
+        data = {"source": "", "note": "", "trails": []}
+    try:   # 郊山縱走（scripts/build_traverses.py）：依序經過的山頭沿 OSM 路網算出，格式與 OSM 步道相同
+        tv = _load("traverses.json")
+        data["trails"] = [x for x in tv.get("trails", []) if x.get("traverse") is True] + data["trails"]
+        data["traverse_source"], data["traverse_note"] = tv.get("source", ""), tv.get("note", "")
+    except FileNotFoundError:
+        pass
     known = _county_points()
     dup = _dupes("osm")
     # 林業署同名步道的軌跡已併到林業署那邊；檔名或數值不合格的項目一律略過（防建置資料被汙染）
     data["trails"] = [t for t in data["trails"] if not t.get("forest_id") and _ok_track(t) and t["name"] not in GENERIC_NAMES]
     for t in data["trails"]:
         th = t["trailhead"]
+        if "縱走" in t["name"] and not t.get("traverse"):
+            # OSM 上的縱走路線：時間以單程計，不算來回；路段由多段拼成，頭尾不可靠，不判斷是否 O 型
+            t["traverse"], t["loop"] = True, False
         near = min(known, key=lambda k: (k[0] - th["lat"]) ** 2 + (k[1] - th["lon"]) ** 2) if known else None
         t["county"] = near[2] if near else ""
         top = t.get("max_ele_m") or 0
@@ -407,10 +416,10 @@ def osm_trails() -> dict:
         t["high_altitude"] = top >= HIGH_ALTITUDE_M
         route = {"file": t["file"], "label": t["name"], "distance_km": t["distance_km"], "ascent_m": t["ascent_m"],
                  "descent_m": t["descent_m"], "max_ele_m": t["max_ele_m"], "start_ele_m": t["start_ele_m"],
-                 "trailhead": th, "road_to_summit": False,
+                 "trailhead": th, "road_to_summit": False, "traverse": bool(t.get("traverse")), "loop": bool(t.get("loop")), "peaks_known": bool(t.get("peaks")),
                  "trailhead_map_url": f"{GMAPS}{th['lat']},{th['lon']}", "trailhead_nav_url": nav_url(th["lat"], th["lon"]),
                  **(effort(t["distance_km"], t["ascent_m"]) or {}),
-                 **times(t["distance_km"], t["ascent_m"], t["descent_m"], out_and_back=True)}
+                 **times(t["distance_km"], t["ascent_m"], t["descent_m"], out_and_back=not t.get("traverse"))}
         t["tracks"] = [route]
         t["track"] = route
         t["osm_url"] = f"https://www.openstreetmap.org/{t['osm']}"

@@ -2,7 +2,7 @@
 
 資料來源：OpenStreetMap（© OpenStreetMap contributors，ODbL），經 Overpass API。
 - 具名的步道類路段：highway=path/footway/steps/track/bridleway，名稱含「步道、古道、山徑、登山、稜線、縱走…」
-- 登山路線關係：route=hiking
+- 登山路線關係：route=hiking 與 route=foot（例如南港山縱走）
 同名、相連（端點 80 公尺內）的路段合併成一條步道；海拔用 SRTM 30 m（OpenTopoData），50 公尺取樣。
 已經在林業署步道、小百岳、百岳清單裡的同名步道會略過。
 
@@ -43,7 +43,7 @@ def fetch_tile(b) -> list[dict]:
     s, w, n, e = b
     bb = f"({s},{w},{n},{e})"
     q = (f'[out:json][timeout:170];(way["highway"~"^(path|footway|steps|track|bridleway)$"]["name"~"{NAME_RX}"]{bb};'
-         f'relation["route"="hiking"]["name"]{bb};);out geom;')
+         f'relation["route"~"^(hiking|foot)$"]["name"]{bb};);out geom;')
     try:
         return st.overpass_strict(q, deadline=170)["elements"]
     except RuntimeError as err:
@@ -108,7 +108,8 @@ def main() -> None:
     by_name: dict[str, list] = {}
     for w in ways.values():
         name = w.get("tags", {}).get("name", "").strip()
-        if not name or w["id"] in used_ways or not KEEP.search(name) or SKIP.search(name) or not w.get("geometry"):
+        # 已併入路線關係的路段不另列；但路段本身名稱是「…縱走」時另列（例如五指山系縱走屬於台北大縱走第三段）
+        if not name or (w["id"] in used_ways and "縱走" not in name) or not KEEP.search(name) or SKIP.search(name)                 or not w.get("geometry"):
             continue
         by_name.setdefault(name, []).append((w["id"], [(g["lat"], g["lon"]) for g in w["geometry"]]))
     for name, items in by_name.items():

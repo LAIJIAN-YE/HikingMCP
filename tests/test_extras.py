@@ -300,7 +300,7 @@ def test_osm_trails(monkeypatch, tmp_path):
     forest_names = {re.sub(r"(登山步道|自然步道|國家步道|步道|古道|山徑)$", "", x["name"].replace("臺", "台"))
                     for x in extras.forest_trails()["trails"]}
     for t in trails:
-        assert t["distance_km"] >= 0.3 and t["file"].startswith("ot-") and t["county"]
+        assert t["distance_km"] >= 0.3 and t["file"].startswith("tv-" if t["id"].startswith("tv") else "ot-") and t["county"]
         assert t["track"]["trailhead_nav_url"].startswith("https://www.google.com/maps/dir/")
         assert t["osm_url"].startswith("https://www.openstreetmap.org/")
         assert re.sub(r"(登山步道|自然步道|國家步道|步道|古道|山徑)$", "", t["name"].replace("臺", "台")) not in forest_names
@@ -314,6 +314,32 @@ def test_osm_trails(monkeypatch, tmp_path):
         assert c.get(f"/tracks/{trails[0]['file']}").status_code == 200
     names = extras.en_names()["names"]
     assert sum(1 for t in trails if t["name"] in names) / len(trails) > 0.95
+
+
+def test_traverses(monkeypatch, tmp_path):
+    """郊山縱走：依序經過的山頭沿路網算出，單程（起訖點不同），列在步道清單裡、可下載 GPX。"""
+    tv = [t for t in extras.osm_trails()["trails"] if t["id"].startswith("tv")]
+    assert len(tv) >= 5
+    names = {t["name"] for t in tv}
+    assert "三員縱走" in names
+    for t in tv:
+        assert re.fullmatch(r"tv\d+", t["id"]) and re.fullmatch(r"tv-\d+\.gpx", t["file"])
+        assert len(t["peaks"]) >= 2 and all(p["osm"].startswith("node/") for p in t["peaks"])
+        assert t["distance_km"] > 1 and t["ascent_m"] > 0
+        assert t["track"]["traverse"] is True and t["track"]["peaks_known"] and "round_trip_h" not in t["track"]   # 單程，不算來回
+        assert t["track"]["time_h"] > 0
+        th, end = t["trailhead"], t["end"]
+        assert t["loop"] or (th["lat"], th["lon"]) != (end["lat"], end["lon"])   # 不是 O 型就必須起訖不同
+    # 一般 OSM 步道仍是來回；OSM 上名稱含「縱走」的也當縱走（單程）
+    allt = extras.osm_trails()["trails"]
+    assert all("round_trip_h" in t["track"] for t in allt if not t.get("traverse"))
+    assert all(t.get("traverse") and "round_trip_h" not in t["track"] for t in allt if "縱走" in t["name"])
+    assert any(t["name"] == "三員縱走" for t in extras.search_osm_trails("縱走"))
+    monkeypatch.setenv("HIKING_DATA_DIR", str(tmp_path))
+    with TestClient(web.app) as c:
+        r = c.get(f"/tracks/{tv[0]['file']}")
+        assert r.status_code == 200 and "<trkpt" in r.text
+        assert c.get("/tracks/tv-..%2F1.gpx").status_code == 404
 
 
 def test_baiyue_approach_from_trailhead():

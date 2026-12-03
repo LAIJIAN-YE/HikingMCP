@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="HikingMCP build_tracks.py" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata>
+<name>平溪三尖縱走（孝子山、慈母峰、普陀山）</name>
+<copyright author="OpenStreetMap contributors"><license>https://opendatacommons.org/licenses/odbl/</license></copyright>
+<link href="https://www.openstreetmap.org/node/739399150"><text>OpenStreetMap node 739399150</text></link>
+<desc>軌跡：© OpenStreetMap contributors（ODbL）。海拔：SRTM 30 m（OpenTopoData），為估算值。僅供行前參考，請搭配正式地圖與現地判斷。</desc>
+</metadata>
+<wpt lat="25.024393" lon="121.739256"><name>登山口（起點）</name></wpt>
+<wpt lat="25.020049" lon="121.739705"><name>孝子山</name></wpt>
+<wpt lat="25.019062" lon="121.738200"><name>慈母峰</name></wpt>
+<wpt lat="25.019608" lon="121.738122"><name>普陀山</name></wpt>
+<wpt lat="25.024393" lon="121.739256"><name>登山口（終點）</name></wpt>
+<trk><name>平溪三尖縱走（孝子山、慈母峰、普陀山）</name>
+<trkseg>
+<trkpt lat="25.024393" lon="121.739256"><ele>211</ele></trkpt>
+<trkpt lat="25.023986" lon="121.738994"><ele>224</ele></trkpt>
+<trkpt lat="25.023454" lon="121.739064"><ele>243</ele></trkpt>
+<trkpt lat="25.023006" lon="121.739387"><ele>250</ele></trkpt>
+<trkpt lat="25.022498" lon="121.739489"><ele>264</ele></trkpt>
+<trkpt lat="25.021973" lon="121.739555"><ele>275</ele></trkpt>
+<trkpt lat="25.021504" lon="121.739678"><ele>278</ele></trkpt>
+<trkpt lat="25.021782" lon="121.739336"><ele>281</ele></trkpt>
+<trkpt lat="25.021263" lon="121.739468"><ele>286</ele></trkpt>
+<trkpt lat="25.020754" lon="121.739331"><ele>302</ele></trkpt>
+<trkpt lat="25.020238" lon="121.739173"><ele>331</ele></trkpt>
+<trkpt lat="25.019790" lon="121.739278"><ele>354</ele></trkpt>
+<trkpt lat="25.019982" lon="121.739738"><ele>346</ele></trkpt>
+<trkpt lat="25.019904" lon="121.739715"><ele>350</ele></trkpt>
+<trkpt lat="25.019786" lon="121.739157"><ele>355</ele></trkpt>
+<trkpt lat="25.019476" lon="121.738905"><ele>371</ele></trkpt>
+<trkpt lat="25.019160" lon="121.738456"><ele>387</ele></trkpt>
+<trkpt lat="25.018950" lon="121.738233"><ele>392</ele></trkpt>
+<trkpt lat="25.018999" lon="121.737704"><ele>377</ele></trkpt>
+<trkpt lat="25.019091" lon="121.738063"><ele>389</ele></trkpt>
+<trkpt lat="25.019124" lon="121.737753"><ele>376</ele></trkpt>
+<trkpt lat="25.018899" lon="121.737963"><ele>389</ele></trkpt>
+<trkpt lat="25.019056" lon="121.738260"><ele>391</ele></trkpt>
+<trkpt lat="25.019409" lon="121.738266"><ele>381</ele></trkpt>
+<trkpt lat="25.019848" lon="121.738585"><ele>355</ele></trkpt>
+<trkpt lat="25.019696" lon="121.738203"><ele>368</ele></trkpt>
+<trkpt lat="25.019864" lon="121.738484"><ele>356</ele></trkpt>
+<trkpt lat="25.019592" lon="121.738460"><ele>371</ele></trkpt>
+<trkpt lat="25.019857" lon="121.738870"><ele>352</ele></trkpt>
+<trkpt lat="25.020196" lon="121.739171"><ele>333</ele></trkpt>
+<trkpt lat="25.020716" lon="121.739311"><ele>303</ele></trkpt>
+<trkpt lat="25.021226" lon="121.739488"><ele>288</ele></trkpt>
+<trkpt lat="25.021741" lon="121.739338"><ele>281</ele></trkpt>
+<trkpt lat="25.021533" lon="121.739646"><ele>278</ele></trkpt>
+<trkpt lat="25.021932" lon="121.739547"><ele>276</ele></trkpt>
+<trkpt lat="25.022456" lon="121.739493"><ele>265</ele></trkpt>
+<trkpt lat="25.022972" lon="121.739413"><ele>251</ele></trkpt>
+<trkpt lat="25.023414" lon="121.739077"><ele>244</ele></trkpt>
+<trkpt lat="25.023946" lon="121.738993"><ele>225</ele></trkpt>
+<trkpt lat="25.024353" lon="121.739266"><ele>212</ele></trkpt>
+<trkpt lat="25.024393" lon="121.739256"><ele>211</ele></trkpt>
+</trkseg>
+</trk>
+</gpx>

@@ -21,6 +21,7 @@ SETS = {
     "hotsprings.json": "springs",
     "mid_peaks.json": "peaks",
     "osm_trails.json": "trails",
+    "traverses.json": "trails",
     "poi.json": None,
     "forest_tracks.json": None,
 }
